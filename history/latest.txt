@@ -1,1 +1,1 @@
-000007	2021-12-07T17:41:27	build(deps): surface parse errors early
+000008	2021-12-07T17:59:06	refactor(build): avoid double close
