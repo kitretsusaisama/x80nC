@@ -1,1 +1,1 @@
-000006	2021-12-07T16:23:04	chore(docs): simplify state machine
+000007	2021-12-07T17:41:27	build(deps): surface parse errors early
