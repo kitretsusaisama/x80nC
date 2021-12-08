@@ -1,1 +1,1 @@
-000039	2021-12-08T16:48:26	feat(runtime): add guard for stale cursor
+000040	2021-12-08T17:02:03	chore(core): add retry backoff to client
