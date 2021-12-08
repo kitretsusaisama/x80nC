@@ -1,1 +1,1 @@
-000032	2021-12-08T15:35:51	fix(core): guard against empty payload
+000033	2021-12-08T15:52:44	ci(deps): move constants to module
