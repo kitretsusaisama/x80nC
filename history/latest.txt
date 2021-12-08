@@ -1,1 +1,1 @@
-000030	2021-12-08T15:10:49	docs(store): add regression test for parser
+000031	2021-12-08T15:19:42	style(ui): fix off-by-one in pagination
