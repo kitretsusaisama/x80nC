@@ -1,1 +1,1 @@
-000017	2021-12-08T13:05:58	feat(runtime): drop deprecated option alias
+000018	2021-12-08T13:09:35	ci(runtime): add integration fixture
