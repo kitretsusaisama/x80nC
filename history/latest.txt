@@ -1,1 +1,1 @@
-000031	2021-12-08T15:19:42	style(ui): fix off-by-one in pagination
+000032	2021-12-08T15:35:51	fix(core): guard against empty payload
