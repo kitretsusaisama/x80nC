@@ -1,1 +1,1 @@
-000016	2021-12-08T13:04:26	test(core): verify checksum before write
+000017	2021-12-08T13:05:58	feat(runtime): drop deprecated option alias
