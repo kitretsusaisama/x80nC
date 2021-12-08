@@ -1,1 +1,1 @@
-000021	2021-12-08T13:24:27	refactor(api): avoid double close
+000022	2021-12-08T13:39:20	fix(ui): guard against empty payload
