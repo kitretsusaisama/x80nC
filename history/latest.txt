@@ -1,1 +1,1 @@
-000019	2021-12-08T13:18:25	test(deps): add missing null check
+000020	2021-12-08T13:21:48	build(cli): add schema version field
