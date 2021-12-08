@@ -1,1 +1,1 @@
-000020	2021-12-08T13:21:48	build(cli): add schema version field
+000021	2021-12-08T13:24:27	refactor(api): avoid double close
