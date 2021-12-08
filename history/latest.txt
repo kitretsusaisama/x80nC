@@ -1,1 +1,1 @@
-000038	2021-12-08T16:33:16	refactor(deps): split loader from parser
+000039	2021-12-08T16:48:26	feat(runtime): add guard for stale cursor
