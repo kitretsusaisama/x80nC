@@ -1,1 +1,1 @@
-000058	2021-12-09T14:29:14	feat(cli): split loader from parser
+000059	2021-12-09T14:47:54	fix(core): normalise unicode input
