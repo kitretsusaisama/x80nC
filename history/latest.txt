@@ -1,1 +1,1 @@
-000049	2021-12-09T11:12:06	refactor(config): fix race in init order
+000050	2021-12-09T11:16:03	perf(config): cache resolved config
