@@ -1,1 +1,1 @@
-000053	2021-12-09T11:55:24	build(store): add integration fixture
+000054	2021-12-09T12:26:17	test(store): replace magic number with constant

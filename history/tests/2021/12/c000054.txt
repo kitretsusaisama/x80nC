@@ -1,0 +1,3 @@
+2021-12-09T12:26:17 test(store)
+test(store): replace magic number with constant
+synthetic commit 54/60000
