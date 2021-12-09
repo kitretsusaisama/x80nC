@@ -1,1 +1,1 @@
-000059	2021-12-09T14:47:54	fix(core): normalise unicode input
+000060	2021-12-09T15:11:13	chore(ui): add integration fixture
