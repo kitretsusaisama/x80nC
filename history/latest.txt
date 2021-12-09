@@ -1,1 +1,1 @@
-000060	2021-12-09T15:11:13	chore(ui): add integration fixture
+000061	2021-12-09T15:15:22	refactor(ui): verify checksum before write
