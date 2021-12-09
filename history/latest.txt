@@ -1,1 +1,1 @@
-000046	2021-12-08T17:55:29	build(runtime): extract shared serializer
+000047	2021-12-09T10:32:44	chore(store): simplify state machine
