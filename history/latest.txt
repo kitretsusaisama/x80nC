@@ -1,1 +1,1 @@
-000061	2021-12-09T15:15:22	refactor(ui): verify checksum before write
+000062	2021-12-09T15:52:09	refactor(store): split loader from parser
