@@ -1,1 +1,1 @@
-000067	2021-12-10T12:58:34	perf(deps): batch writes before flush
+000068	2021-12-10T13:01:13	feat(core): guard against empty payload
