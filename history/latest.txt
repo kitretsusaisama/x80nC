@@ -1,1 +1,1 @@
-000085	2021-12-10T15:12:46	fix(ui): fix off-by-one in pagination
+000086	2021-12-10T15:21:46	chore(store): document error codes
