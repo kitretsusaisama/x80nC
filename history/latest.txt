@@ -1,1 +1,1 @@
-000076	2021-12-10T14:16:47	docs(config): pin dependency range
+000077	2021-12-10T14:24:33	perf(api): cache resolved config
