@@ -1,1 +1,1 @@
-000102	2021-12-10T17:19:32	build(api): add bench for sort path
+000103	2021-12-10T17:34:06	chore(store): verify checksum before write
