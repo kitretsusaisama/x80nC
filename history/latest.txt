@@ -1,1 +1,1 @@
-000080	2021-12-10T14:41:42	docs(store): cache resolved config
+000081	2021-12-10T14:53:04	chore(store): verify checksum before write
