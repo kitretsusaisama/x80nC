@@ -1,1 +1,1 @@
-000097	2021-12-10T16:48:15	fix(cli): add integration fixture
+000098	2021-12-10T16:52:58	ci(cli): surface parse errors early
