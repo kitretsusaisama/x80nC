@@ -1,1 +1,1 @@
-000078	2021-12-10T14:26:15	docs(config): add bench for sort path
+000079	2021-12-10T14:28:03	ci(build): add guard for stale cursor
