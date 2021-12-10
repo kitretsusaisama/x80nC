@@ -1,1 +1,1 @@
-000098	2021-12-10T16:52:58	ci(cli): surface parse errors early
+000099	2021-12-10T16:54:31	test(deps): add structured log fields
