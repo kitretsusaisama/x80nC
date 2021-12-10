@@ -1,1 +1,1 @@
-000095	2021-12-10T16:27:33	build(core): normalise unicode input
+000096	2021-12-10T16:41:58	build(api): add guard for stale cursor
