@@ -1,1 +1,1 @@
-000087	2021-12-10T15:32:58	test(ui): avoid double close
+000088	2021-12-10T15:38:16	perf(build): guard against empty payload
