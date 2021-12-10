@@ -1,1 +1,1 @@
-000092	2021-12-10T16:19:51	test(core): add schema version field
+000093	2021-12-10T16:23:37	refactor(ui): add regression test for parser
