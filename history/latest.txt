@@ -1,1 +1,1 @@
-000127	2021-12-11T13:47:50	fix(ui): remove dead branch
+000128	2021-12-11T13:59:18	style(deps): make shutdown idempotent
