@@ -1,1 +1,1 @@
-000118	2021-12-11T12:40:44	ci(api): add regression test for parser
+000119	2021-12-11T12:45:26	docs(api): normalise unicode input
