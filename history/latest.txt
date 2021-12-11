@@ -1,1 +1,1 @@
-000158	2021-12-11T18:05:29	refactor(store): document migration steps
+000159	2021-12-11T18:11:12	style(cli): surface parse errors early
