@@ -1,1 +1,1 @@
-000152	2021-12-11T17:25:07	build(cli): document error codes
+000153	2021-12-11T17:31:20	refactor(config): normalise unicode input
