@@ -1,1 +1,1 @@
-000161	2021-12-11T18:28:36	fix(cli): extract shared serializer
+000162	2021-12-11T18:31:21	chore(core): add regression test for parser
