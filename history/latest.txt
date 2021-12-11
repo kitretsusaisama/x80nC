@@ -1,1 +1,1 @@
-000107	2021-12-11T11:11:20	test(deps): pin dependency range
+000108	2021-12-11T11:21:54	test(config): add regression test for parser
