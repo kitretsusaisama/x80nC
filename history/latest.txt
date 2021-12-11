@@ -1,1 +1,1 @@
-000124	2021-12-11T13:21:28	refactor(store): add retry backoff to client
+000125	2021-12-11T13:26:04	test(docs): document error codes
