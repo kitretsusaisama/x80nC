@@ -1,1 +1,1 @@
-000139	2021-12-11T15:56:37	chore(runtime): verify checksum before write
+000140	2021-12-11T16:09:11	refactor(api): reduce allocation in hot loop
