@@ -1,1 +1,1 @@
-000146	2021-12-11T16:47:45	chore(store): add guard for stale cursor
+000147	2021-12-11T16:52:47	chore(config): drop deprecated option alias
