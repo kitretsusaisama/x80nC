@@ -1,1 +1,1 @@
-000117	2021-12-11T12:37:38	fix(build): add retry backoff to client
+000118	2021-12-11T12:40:44	ci(api): add regression test for parser
