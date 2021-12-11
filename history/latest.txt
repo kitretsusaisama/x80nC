@@ -1,1 +1,1 @@
-000137	2021-12-11T15:48:09	build(store): verify checksum before write
+000138	2021-12-11T15:51:00	feat(config): drop deprecated option alias
