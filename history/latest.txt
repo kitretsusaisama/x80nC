@@ -1,1 +1,1 @@
-000112	2021-12-11T11:55:13	test(config): pin dependency range
+000113	2021-12-11T11:57:49	test(build): drop deprecated option alias
