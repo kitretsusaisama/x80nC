@@ -1,1 +1,1 @@
-000143	2021-12-11T16:31:30	chore(store): verify checksum before write
+000144	2021-12-11T16:35:29	fix(ui): add integration fixture
