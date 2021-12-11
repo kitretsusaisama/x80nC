@@ -1,1 +1,1 @@
-000140	2021-12-11T16:09:11	refactor(api): reduce allocation in hot loop
+000141	2021-12-11T16:11:58	style(store): move constants to module
