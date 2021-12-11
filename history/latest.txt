@@ -1,1 +1,1 @@
-000138	2021-12-11T15:51:00	feat(config): drop deprecated option alias
+000139	2021-12-11T15:56:37	chore(runtime): verify checksum before write
