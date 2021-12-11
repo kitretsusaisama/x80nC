@@ -1,1 +1,1 @@
-000130	2021-12-11T14:27:40	style(api): add regression test for parser
+000131	2021-12-11T14:43:18	ci(store): add structured log fields
