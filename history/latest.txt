@@ -1,1 +1,1 @@
-000160	2021-12-11T18:15:07	style(docs): move constants to module
+000161	2021-12-11T18:28:36	fix(cli): extract shared serializer
