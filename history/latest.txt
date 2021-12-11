@@ -1,1 +1,1 @@
-000136	2021-12-11T15:33:53	fix(deps): add bench for sort path
+000137	2021-12-11T15:48:09	build(store): verify checksum before write
