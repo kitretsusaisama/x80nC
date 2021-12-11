@@ -1,1 +1,1 @@
-000145	2021-12-11T16:38:12	ci(build): make shutdown idempotent
+000146	2021-12-11T16:47:45	chore(store): add guard for stale cursor
