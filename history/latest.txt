@@ -1,1 +1,1 @@
-000125	2021-12-11T13:26:04	test(docs): document error codes
+000126	2021-12-11T13:40:06	fix(docs): add regression test for parser
