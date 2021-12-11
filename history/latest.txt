@@ -1,1 +1,1 @@
-000142	2021-12-11T16:27:17	refactor(core): add schema version field
+000143	2021-12-11T16:31:30	chore(store): verify checksum before write
