@@ -1,1 +1,1 @@
-000180	2021-12-12T12:56:59	docs(ui): move constants to module
+000181	2021-12-12T13:02:51	docs(docs): avoid double close
