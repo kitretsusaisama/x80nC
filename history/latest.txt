@@ -1,1 +1,1 @@
-000166	2021-12-12T11:40:10	fix(config): pin dependency range
+000167	2021-12-12T11:48:04	refactor(config): move constants to module
