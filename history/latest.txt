@@ -1,1 +1,1 @@
-000189	2021-12-12T13:51:27	docs(cli): cache resolved config
+000190	2021-12-12T13:55:48	perf(core): drop deprecated option alias
