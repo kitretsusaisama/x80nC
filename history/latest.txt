@@ -1,1 +1,1 @@
-000199	2021-12-12T15:02:57	feat(cli): normalise unicode input
+000200	2021-12-12T15:04:45	chore(docs): reduce allocation in hot loop
