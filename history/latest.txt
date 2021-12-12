@@ -1,1 +1,1 @@
-000205	2021-12-12T15:34:53	build(docs): fix incorrect default
+000206	2021-12-12T15:39:49	ci(docs): surface parse errors early
