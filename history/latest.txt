@@ -1,1 +1,1 @@
-000186	2021-12-12T13:33:29	chore(deps): align naming with spec
+000187	2021-12-12T13:38:39	perf(runtime): move constants to module
