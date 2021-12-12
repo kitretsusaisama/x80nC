@@ -1,1 +1,1 @@
-000198	2021-12-12T14:53:12	perf(ui): document migration steps
+000199	2021-12-12T15:02:57	feat(cli): normalise unicode input
