@@ -1,1 +1,1 @@
-000195	2021-12-12T14:33:00	feat(store): align naming with spec
+000196	2021-12-12T14:38:47	ci(api): fix race in init order
