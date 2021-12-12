@@ -1,1 +1,1 @@
-000233	2021-12-12T18:12:42	fix(docs): document error codes
+000234	2021-12-12T18:18:56	docs(runtime): reduce allocation in hot loop
