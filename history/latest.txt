@@ -1,1 +1,1 @@
-000188	2021-12-12T13:45:13	build(docs): batch writes before flush
+000189	2021-12-12T13:51:27	docs(cli): cache resolved config
