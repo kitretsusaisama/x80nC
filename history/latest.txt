@@ -1,1 +1,1 @@
-000235	2021-12-12T18:21:27	feat(config): add guard for stale cursor
+000236	2021-12-12T18:26:56	build(store): move constants to module
