@@ -1,1 +1,1 @@
-000227	2021-12-12T17:34:03	style(config): add schema version field
+000228	2021-12-12T17:40:04	style(core): drop deprecated option alias
