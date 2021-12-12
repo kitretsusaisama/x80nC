@@ -1,1 +1,1 @@
-000234	2021-12-12T18:18:56	docs(runtime): reduce allocation in hot loop
+000235	2021-12-12T18:21:27	feat(config): add guard for stale cursor
