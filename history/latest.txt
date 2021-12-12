@@ -1,1 +1,1 @@
-000202	2021-12-12T15:14:44	test(runtime): batch writes before flush
+000203	2021-12-12T15:25:10	fix(ui): reduce allocation in hot loop
