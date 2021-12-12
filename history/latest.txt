@@ -1,1 +1,1 @@
-000228	2021-12-12T17:40:04	style(core): drop deprecated option alias
+000229	2021-12-12T17:45:49	style(api): extract shared serializer
