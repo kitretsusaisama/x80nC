@@ -1,1 +1,1 @@
-000216	2021-12-12T16:43:13	build(deps): extract shared serializer
+000217	2021-12-12T16:46:51	ci(store): drop deprecated option alias
