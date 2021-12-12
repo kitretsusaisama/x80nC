@@ -1,1 +1,1 @@
-000200	2021-12-12T15:04:45	chore(docs): reduce allocation in hot loop
+000201	2021-12-12T15:11:29	perf(ui): drop deprecated option alias
