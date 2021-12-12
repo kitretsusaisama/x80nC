@@ -1,1 +1,1 @@
-000207	2021-12-12T15:49:03	test(ui): batch writes before flush
+000208	2021-12-12T15:52:12	style(ui): tighten input validation
