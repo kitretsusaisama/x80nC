@@ -1,1 +1,1 @@
-000177	2021-12-12T12:39:33	build(api): collapse duplicate helpers
+000178	2021-12-12T12:49:21	refactor(core): cache resolved config
