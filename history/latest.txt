@@ -1,1 +1,1 @@
-000279	2021-12-13T18:32:43	docs(cli): add guard for stale cursor
+000280	2021-12-13T18:35:25	fix(cli): verify checksum before write
