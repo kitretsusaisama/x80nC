@@ -1,1 +1,1 @@
-000297	2021-12-13T21:34:01	fix(docs): add schema version field
+000298	2021-12-13T21:46:22	build(store): surface parse errors early
