@@ -1,1 +1,1 @@
-000293	2021-12-13T20:51:31	perf(core): guard against empty payload
+000294	2021-12-13T21:08:44	feat(api): simplify state machine
