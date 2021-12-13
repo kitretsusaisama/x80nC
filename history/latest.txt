@@ -1,1 +1,1 @@
-000241	2021-12-13T12:22:00	chore(cli): add timeout to outbound call
+000242	2021-12-13T12:27:32	feat(config): add retry backoff to client
