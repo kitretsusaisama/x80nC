@@ -1,1 +1,1 @@
-000263	2021-12-13T15:31:53	perf(cli): document error codes
+000264	2021-12-13T15:50:23	test(config): extract shared serializer
