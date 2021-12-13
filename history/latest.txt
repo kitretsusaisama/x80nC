@@ -1,1 +1,1 @@
-000242	2021-12-13T12:27:32	feat(config): add retry backoff to client
+000243	2021-12-13T12:40:55	build(config): pin dependency range
