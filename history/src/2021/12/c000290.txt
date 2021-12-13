@@ -1,0 +1,3 @@
+2021-12-13T20:15:07 perf(deps)
+perf(deps): drop deprecated option alias
+synthetic commit 290/60000

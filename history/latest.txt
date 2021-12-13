@@ -1,1 +1,1 @@
-000289	2021-12-13T20:03:57	build(store): guard against empty payload
+000290	2021-12-13T20:15:07	perf(deps): drop deprecated option alias
