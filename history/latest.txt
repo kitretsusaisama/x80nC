@@ -1,1 +1,1 @@
-000283	2021-12-13T19:10:55	refactor(ui): cache resolved config
+000284	2021-12-13T19:21:31	feat(deps): surface parse errors early
