@@ -1,1 +1,1 @@
-000254	2021-12-13T14:07:16	refactor(cli): harden path normalisation
+000255	2021-12-13T14:19:50	perf(deps): cache resolved config
