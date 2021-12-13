@@ -1,1 +1,1 @@
-000282	2021-12-13T19:01:25	docs(build): add bench for sort path
+000283	2021-12-13T19:10:55	refactor(ui): cache resolved config
