@@ -1,1 +1,1 @@
-000266	2021-12-13T16:00:49	ci(build): harden path normalisation
+000267	2021-12-13T16:06:13	test(cli): add missing null check
