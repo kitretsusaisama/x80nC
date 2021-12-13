@@ -1,1 +1,1 @@
-000288	2021-12-13T19:49:17	docs(config): verify checksum before write
+000289	2021-12-13T20:03:57	build(store): guard against empty payload
