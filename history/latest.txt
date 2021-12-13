@@ -1,1 +1,1 @@
-000290	2021-12-13T20:15:07	perf(deps): drop deprecated option alias
+000291	2021-12-13T20:30:06	ci(build): fix incorrect default
