@@ -1,0 +1,3 @@
+2021-12-13T18:32:43 docs(cli)
+docs(cli): add guard for stale cursor
+synthetic commit 279/60000
