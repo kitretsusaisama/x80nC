@@ -1,1 +1,1 @@
-000247	2021-12-13T12:57:16	chore(build): add guard for stale cursor
+000248	2021-12-13T12:59:41	refactor(docs): simplify state machine
