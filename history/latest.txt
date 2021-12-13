@@ -1,1 +1,1 @@
-000239	2021-12-13T12:10:02	docs(api): bound queue growth
+000240	2021-12-13T12:20:59	fix(cli): verify checksum before write
