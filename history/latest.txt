@@ -1,1 +1,1 @@
-000276	2021-12-13T17:48:11	test(ui): bound queue growth
+000277	2021-12-13T18:01:38	perf(ui): add guard for stale cursor
