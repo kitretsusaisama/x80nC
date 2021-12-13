@@ -1,1 +1,1 @@
-000248	2021-12-13T12:59:41	refactor(docs): simplify state machine
+000249	2021-12-13T13:10:04	fix(cli): bound queue growth
