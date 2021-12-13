@@ -1,1 +1,1 @@
-000280	2021-12-13T18:35:25	fix(cli): verify checksum before write
+000281	2021-12-13T18:49:37	feat(cli): verify checksum before write
