@@ -1,1 +1,1 @@
-000287	2021-12-13T19:47:26	feat(docs): document migration steps
+000288	2021-12-13T19:49:17	docs(config): verify checksum before write
