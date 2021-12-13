@@ -1,1 +1,1 @@
-000259	2021-12-13T14:46:58	chore(build): cache resolved config
+000260	2021-12-13T15:04:35	ci(build): batch writes before flush
