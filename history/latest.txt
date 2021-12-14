@@ -1,1 +1,1 @@
-000311	2021-12-14T14:22:44	chore(cli): drop deprecated option alias
+000312	2021-12-14T14:26:56	feat(store): make shutdown idempotent
