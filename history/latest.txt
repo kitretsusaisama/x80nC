@@ -1,1 +1,1 @@
-000372	2021-12-14T17:51:53	refactor(core): cache resolved config
+000373	2021-12-14T17:55:06	refactor(config): add timeout to outbound call
