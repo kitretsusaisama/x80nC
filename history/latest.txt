@@ -1,1 +1,1 @@
-000355	2021-12-14T16:48:40	build(build): split loader from parser
+000356	2021-12-14T16:49:48	refactor(config): add regression test for parser
