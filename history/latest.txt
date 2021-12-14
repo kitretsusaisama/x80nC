@@ -1,1 +1,1 @@
-000300	2021-12-14T13:30:29	style(config): surface parse errors early
+000301	2021-12-14T13:36:35	feat(core): harden path normalisation
