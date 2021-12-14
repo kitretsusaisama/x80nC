@@ -1,1 +1,1 @@
-000299	2021-12-14T13:24:44	refactor(ui): add structured log fields
+000300	2021-12-14T13:30:29	style(config): surface parse errors early
