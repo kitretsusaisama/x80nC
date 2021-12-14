@@ -1,1 +1,1 @@
-000352	2021-12-14T16:41:09	docs(runtime): cache resolved config
+000353	2021-12-14T16:46:20	perf(api): move constants to module
