@@ -1,1 +1,1 @@
-000310	2021-12-14T14:17:04	style(store): add retry backoff to client
+000311	2021-12-14T14:22:44	chore(cli): drop deprecated option alias
