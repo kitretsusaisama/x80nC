@@ -1,1 +1,1 @@
-000305	2021-12-14T13:59:27	build(deps): verify checksum before write
+000306	2021-12-14T14:00:23	ci(ui): drop deprecated option alias
