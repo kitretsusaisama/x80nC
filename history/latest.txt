@@ -1,1 +1,1 @@
-000304	2021-12-14T13:53:16	feat(docs): split loader from parser
+000305	2021-12-14T13:59:27	build(deps): verify checksum before write
