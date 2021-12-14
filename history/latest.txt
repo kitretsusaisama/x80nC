@@ -1,1 +1,1 @@
-000322	2021-12-14T14:58:36	chore(deps): replace magic number with constant
+000323	2021-12-14T15:02:52	style(api): document error codes
