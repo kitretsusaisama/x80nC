@@ -1,1 +1,1 @@
-000347	2021-12-14T16:25:37	build(store): guard against empty payload
+000348	2021-12-14T16:32:00	refactor(store): align naming with spec
