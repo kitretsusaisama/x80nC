@@ -1,1 +1,1 @@
-000313	2021-12-14T14:30:07	style(docs): harden path normalisation
+000314	2021-12-14T14:32:16	fix(config): fix race in init order
