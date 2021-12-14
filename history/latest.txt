@@ -1,1 +1,1 @@
-000348	2021-12-14T16:32:00	refactor(store): align naming with spec
+000349	2021-12-14T16:34:58	docs(cli): bound queue growth
