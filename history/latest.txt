@@ -1,1 +1,1 @@
-000316	2021-12-14T14:42:44	test(runtime): surface parse errors early
+000317	2021-12-14T14:44:17	refactor(store): align naming with spec
