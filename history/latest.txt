@@ -1,1 +1,1 @@
-000350	2021-12-14T16:37:28	docs(build): add guard for stale cursor
+000351	2021-12-14T16:38:26	fix(ui): add integration fixture
