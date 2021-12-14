@@ -1,1 +1,1 @@
-000356	2021-12-14T16:49:48	refactor(config): add regression test for parser
+000357	2021-12-14T16:51:56	perf(build): avoid double close
