@@ -1,1 +1,1 @@
-000321	2021-12-14T14:56:24	style(store): add regression test for parser
+000322	2021-12-14T14:58:36	chore(deps): replace magic number with constant
