@@ -1,1 +1,1 @@
-000319	2021-12-14T14:50:37	refactor(api): simplify state machine
+000320	2021-12-14T14:51:44	feat(docs): normalise unicode input
