@@ -1,1 +1,1 @@
-000314	2021-12-14T14:32:16	fix(config): fix race in init order
+000315	2021-12-14T14:37:49	ci(api): cache resolved config
