@@ -1,1 +1,1 @@
-000333	2021-12-14T15:34:49	feat(build): reduce allocation in hot loop
+000334	2021-12-14T15:38:12	chore(deps): extract shared serializer
