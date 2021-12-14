@@ -1,1 +1,1 @@
-000298	2021-12-13T21:46:22	build(store): surface parse errors early
+000299	2021-12-14T13:24:44	refactor(ui): add structured log fields
