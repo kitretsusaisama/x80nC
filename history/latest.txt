@@ -1,1 +1,1 @@
-000357	2021-12-14T16:51:56	perf(build): avoid double close
+000358	2021-12-14T16:53:45	docs(build): document error codes
