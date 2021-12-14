@@ -1,1 +1,1 @@
-000371	2021-12-14T17:45:56	docs(ui): move constants to module
+000372	2021-12-14T17:51:53	refactor(core): cache resolved config
