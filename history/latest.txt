@@ -1,1 +1,1 @@
-000353	2021-12-14T16:46:20	perf(api): move constants to module
+000354	2021-12-14T16:47:46	ci(runtime): add missing null check
