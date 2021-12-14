@@ -1,1 +1,1 @@
-000331	2021-12-14T15:31:04	ci(api): reduce allocation in hot loop
+000332	2021-12-14T15:32:01	docs(config): add integration fixture
