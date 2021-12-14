@@ -1,1 +1,1 @@
-000359	2021-12-14T16:57:05	fix(store): bound queue growth
+000360	2021-12-14T17:02:11	chore(cli): move constants to module
