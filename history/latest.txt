@@ -1,1 +1,1 @@
-000387	2021-12-15T17:08:12	build(build): verify checksum before write
+000388	2021-12-15T17:52:13	refactor(runtime): simplify state machine
