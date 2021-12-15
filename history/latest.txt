@@ -1,1 +1,1 @@
-000388	2021-12-15T17:52:13	refactor(runtime): simplify state machine
+000389	2021-12-15T18:18:16	chore(cli): add compat shim
