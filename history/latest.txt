@@ -1,1 +1,1 @@
-000392	2021-12-15T20:01:26	chore(build): extract shared serializer
+000393	2021-12-15T20:08:07	perf(config): extract shared serializer
