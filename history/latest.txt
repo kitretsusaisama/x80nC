@@ -1,1 +1,1 @@
-000393	2021-12-15T20:08:07	perf(config): extract shared serializer
+000394	2021-12-15T21:11:53	build(api): add integration fixture
