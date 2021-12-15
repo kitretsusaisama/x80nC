@@ -1,1 +1,1 @@
-000380	2021-12-15T11:09:30	refactor(cli): add guard for stale cursor
+000381	2021-12-15T11:43:09	test(cli): align naming with spec
