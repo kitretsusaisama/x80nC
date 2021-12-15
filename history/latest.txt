@@ -1,1 +1,1 @@
-000385	2021-12-15T14:42:57	build(store): harden path normalisation
+000386	2021-12-15T16:01:12	refactor(cli): shorten critical section
