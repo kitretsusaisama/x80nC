@@ -1,1 +1,1 @@
-000381	2021-12-15T11:43:09	test(cli): align naming with spec
+000382	2021-12-15T12:24:32	perf(cli): add guard for stale cursor
