@@ -1,1 +1,1 @@
-000403	2021-12-16T14:36:38	build(store): normalise unicode input
+000404	2021-12-16T14:59:30	test(store): tighten input validation
