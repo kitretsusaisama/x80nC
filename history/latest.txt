@@ -1,1 +1,1 @@
-000420	2021-12-16T19:28:56	style(api): drop deprecated option alias
+000421	2021-12-16T19:39:37	build(ui): batch writes before flush
