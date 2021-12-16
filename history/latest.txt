@@ -1,1 +1,1 @@
-000417	2021-12-16T18:40:32	style(api): pin dependency range
+000418	2021-12-16T19:05:15	feat(deps): add missing null check
