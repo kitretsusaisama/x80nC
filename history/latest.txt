@@ -1,1 +1,1 @@
-000421	2021-12-16T19:39:37	build(ui): batch writes before flush
+000422	2021-12-16T19:43:29	ci(cli): add guard for stale cursor
