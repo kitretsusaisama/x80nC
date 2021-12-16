@@ -1,1 +1,1 @@
-000409	2021-12-16T16:33:48	perf(store): extract shared serializer
+000410	2021-12-16T16:51:42	style(store): guard against empty payload
