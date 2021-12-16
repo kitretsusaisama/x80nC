@@ -1,1 +1,1 @@
-000419	2021-12-16T19:24:13	perf(cli): verify checksum before write
+000420	2021-12-16T19:28:56	style(api): drop deprecated option alias
