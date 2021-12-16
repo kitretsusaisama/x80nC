@@ -1,1 +1,1 @@
-000413	2021-12-16T17:47:31	docs(ui): drop deprecated option alias
+000414	2021-12-16T18:07:30	build(deps): add guard for stale cursor
