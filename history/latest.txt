@@ -1,1 +1,1 @@
-000422	2021-12-16T19:43:29	ci(cli): add guard for stale cursor
+000423	2021-12-16T20:04:15	test(docs): make shutdown idempotent
