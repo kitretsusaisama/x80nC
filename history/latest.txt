@@ -1,1 +1,1 @@
-000397	2021-12-16T12:43:46	test(docs): make shutdown idempotent
+000398	2021-12-16T13:03:07	ci(build): add schema version field
