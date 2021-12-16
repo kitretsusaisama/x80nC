@@ -1,1 +1,1 @@
-000406	2021-12-16T15:39:58	docs(runtime): cache resolved config
+000407	2021-12-16T16:07:03	build(runtime): surface parse errors early
