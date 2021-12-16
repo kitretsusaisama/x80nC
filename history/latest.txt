@@ -1,1 +1,1 @@
-000402	2021-12-16T14:08:33	refactor(deps): align naming with spec
+000403	2021-12-16T14:36:38	build(store): normalise unicode input
