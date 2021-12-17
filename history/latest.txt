@@ -1,1 +1,1 @@
-000427	2021-12-17T11:30:25	style(api): align naming with spec
+000428	2021-12-17T13:16:44	ci(api): verify checksum before write
