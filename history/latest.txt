@@ -1,1 +1,1 @@
-000430	2021-12-17T16:46:47	feat(deps): drop deprecated option alias
+000431	2021-12-17T18:54:52	build(core): add compat shim
