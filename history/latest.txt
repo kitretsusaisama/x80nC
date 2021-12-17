@@ -1,1 +1,1 @@
-000429	2021-12-17T16:33:33	chore(deps): remove dead branch
+000430	2021-12-17T16:46:47	feat(deps): drop deprecated option alias
