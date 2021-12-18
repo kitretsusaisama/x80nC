@@ -1,1 +1,1 @@
-000435	2021-12-18T12:58:39	feat(deps): shorten critical section
+000436	2021-12-18T14:35:44	build(config): add guard for stale cursor
