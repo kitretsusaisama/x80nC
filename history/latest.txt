@@ -1,1 +1,1 @@
-000436	2021-12-18T14:35:44	build(config): add guard for stale cursor
+000437	2021-12-18T16:34:14	ci(config): pin dependency range
