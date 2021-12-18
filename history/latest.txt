@@ -1,1 +1,1 @@
-000434	2021-12-18T12:48:50	feat(cli): add regression test for parser
+000435	2021-12-18T12:58:39	feat(deps): shorten critical section
