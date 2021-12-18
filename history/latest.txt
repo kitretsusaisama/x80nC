@@ -1,1 +1,1 @@
-000439	2021-12-18T18:10:15	perf(config): add retry backoff to client
+000440	2021-12-18T19:02:30	fix(config): fix incorrect default
