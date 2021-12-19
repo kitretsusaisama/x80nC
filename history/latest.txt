@@ -1,1 +1,1 @@
-000445	2021-12-19T15:06:52	docs(ui): add structured log fields
+000446	2021-12-19T16:26:58	test(cli): add missing null check
