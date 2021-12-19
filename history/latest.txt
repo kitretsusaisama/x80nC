@@ -1,1 +1,1 @@
-000446	2021-12-19T16:26:58	test(cli): add missing null check
+000447	2021-12-19T17:59:21	perf(api): replace magic number with constant
