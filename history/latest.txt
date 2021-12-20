@@ -1,1 +1,1 @@
-000457	2021-12-20T21:39:44	perf(deps): guard against empty payload
+000458	2021-12-20T22:47:08	test(core): add compat shim
