@@ -1,1 +1,1 @@
-000476	2021-12-21T16:18:46	ci(api): align naming with spec
+000477	2021-12-21T16:45:02	feat(ui): move constants to module
