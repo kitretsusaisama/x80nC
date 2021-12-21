@@ -1,1 +1,1 @@
-000472	2021-12-21T14:37:51	ci(core): add timeout to outbound call
+000473	2021-12-21T15:04:19	feat(build): add regression test for parser
