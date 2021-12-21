@@ -1,1 +1,1 @@
-000458	2021-12-20T22:47:08	test(core): add compat shim
+000459	2021-12-21T10:21:41	docs(runtime): add missing null check
