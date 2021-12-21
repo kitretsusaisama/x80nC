@@ -1,1 +1,1 @@
-000492	2021-12-21T21:48:35	ci(config): normalise unicode input
+000493	2021-12-21T22:19:56	refactor(build): move constants to module
