@@ -1,1 +1,1 @@
-000488	2021-12-21T20:27:51	test(cli): add regression test for parser
+000489	2021-12-21T20:41:44	docs(cli): verify checksum before write
