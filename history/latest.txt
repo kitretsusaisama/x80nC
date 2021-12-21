@@ -1,1 +1,1 @@
-000465	2021-12-21T12:13:47	feat(core): tighten input validation
+000466	2021-12-21T12:49:39	build(config): add compat shim
