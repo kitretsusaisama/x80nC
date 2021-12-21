@@ -1,1 +1,1 @@
-000485	2021-12-21T19:34:37	feat(cli): cache resolved config
+000486	2021-12-21T20:10:06	feat(docs): make shutdown idempotent
