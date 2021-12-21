@@ -1,1 +1,1 @@
-000466	2021-12-21T12:49:39	build(config): add compat shim
+000467	2021-12-21T12:58:33	fix(build): add structured log fields
