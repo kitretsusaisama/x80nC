@@ -1,1 +1,1 @@
-000469	2021-12-21T13:24:36	feat(cli): harden path normalisation
+000470	2021-12-21T13:51:02	style(store): replace magic number with constant
