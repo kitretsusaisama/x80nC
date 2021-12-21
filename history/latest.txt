@@ -1,1 +1,1 @@
-000480	2021-12-21T17:36:44	feat(api): add structured log fields
+000481	2021-12-21T17:50:28	feat(docs): reduce allocation in hot loop
