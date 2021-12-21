@@ -1,1 +1,1 @@
-000487	2021-12-21T20:18:32	fix(config): harden path normalisation
+000488	2021-12-21T20:27:51	test(cli): add regression test for parser
