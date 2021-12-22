@@ -1,1 +1,1 @@
-000538	2021-12-22T18:17:03	test(deps): batch writes before flush
+000539	2021-12-22T18:32:50	chore(core): fix race in init order
