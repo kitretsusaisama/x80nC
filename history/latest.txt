@@ -1,1 +1,1 @@
-000535	2021-12-22T17:43:54	fix(store): add retry backoff to client
+000536	2021-12-22T17:57:50	build(docs): document migration steps
