@@ -1,1 +1,1 @@
-000551	2021-12-22T20:53:10	chore(docs): add retry backoff to client
+000552	2021-12-22T21:00:39	refactor(runtime): add retry backoff to client
