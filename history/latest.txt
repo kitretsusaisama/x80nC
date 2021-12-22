@@ -1,1 +1,1 @@
-000544	2021-12-22T19:23:56	build(runtime): reduce allocation in hot loop
+000545	2021-12-22T19:42:58	ci(runtime): make shutdown idempotent
