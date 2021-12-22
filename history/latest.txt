@@ -1,1 +1,1 @@
-000533	2021-12-22T17:31:26	refactor(build): collapse duplicate helpers
+000534	2021-12-22T17:38:58	fix(config): batch writes before flush
