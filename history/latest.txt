@@ -1,1 +1,1 @@
-000523	2021-12-22T15:41:58	test(config): make shutdown idempotent
+000524	2021-12-22T15:58:14	style(ui): stabilise ordering of results
