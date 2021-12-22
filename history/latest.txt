@@ -1,1 +1,1 @@
-000494	2021-12-22T10:35:04	build(cli): simplify state machine
+000495	2021-12-22T10:44:56	perf(api): add structured log fields
