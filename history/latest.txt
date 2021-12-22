@@ -1,1 +1,1 @@
-000548	2021-12-22T20:13:44	chore(config): stabilise ordering of results
+000549	2021-12-22T20:29:04	fix(api): verify checksum before write
