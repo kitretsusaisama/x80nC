@@ -1,1 +1,1 @@
-000543	2021-12-22T19:14:48	chore(runtime): fix incorrect default
+000544	2021-12-22T19:23:56	build(runtime): reduce allocation in hot loop
