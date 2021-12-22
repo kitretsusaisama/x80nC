@@ -1,1 +1,1 @@
-000537	2021-12-22T18:10:45	perf(core): add schema version field
+000538	2021-12-22T18:17:03	test(deps): batch writes before flush
