@@ -1,1 +1,1 @@
-000549	2021-12-22T20:29:04	fix(api): verify checksum before write
+000550	2021-12-22T20:49:03	perf(docs): align naming with spec
