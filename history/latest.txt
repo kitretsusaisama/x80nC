@@ -1,1 +1,1 @@
-000504	2021-12-22T12:17:52	build(core): stabilise ordering of results
+000505	2021-12-22T12:29:40	test(api): add compat shim
