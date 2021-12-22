@@ -1,1 +1,1 @@
-000500	2021-12-22T11:32:09	docs(store): stabilise ordering of results
+000501	2021-12-22T11:42:36	style(cli): verify checksum before write
