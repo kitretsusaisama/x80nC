@@ -1,1 +1,1 @@
-000513	2021-12-22T13:53:57	refactor(core): avoid double close
+000514	2021-12-22T14:06:35	chore(config): add timeout to outbound call
