@@ -1,1 +1,1 @@
-000521	2021-12-22T15:21:37	refactor(ui): fix off-by-one in pagination
+000522	2021-12-22T15:35:30	test(build): split loader from parser
