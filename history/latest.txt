@@ -1,1 +1,1 @@
-000529	2021-12-22T17:03:56	docs(core): add integration fixture
+000530	2021-12-22T17:19:41	test(build): add missing null check
