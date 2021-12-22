@@ -1,1 +1,1 @@
-000512	2021-12-22T13:51:58	perf(config): move constants to module
+000513	2021-12-22T13:53:57	refactor(core): avoid double close
