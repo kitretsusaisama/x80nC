@@ -1,1 +1,1 @@
-000541	2021-12-22T18:54:23	fix(store): add compat shim
+000542	2021-12-22T19:12:59	style(deps): add regression test for parser
