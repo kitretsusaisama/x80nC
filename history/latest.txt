@@ -1,1 +1,1 @@
-000536	2021-12-22T17:57:50	build(docs): document migration steps
+000537	2021-12-22T18:10:45	perf(core): add schema version field
