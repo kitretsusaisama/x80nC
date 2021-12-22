@@ -1,1 +1,1 @@
-000550	2021-12-22T20:49:03	perf(docs): align naming with spec
+000551	2021-12-22T20:53:10	chore(docs): add retry backoff to client
