@@ -1,1 +1,1 @@
-000524	2021-12-22T15:58:14	style(ui): stabilise ordering of results
+000525	2021-12-22T16:13:48	refactor(config): make shutdown idempotent
