@@ -1,1 +1,1 @@
-000539	2021-12-22T18:32:50	chore(core): fix race in init order
+000540	2021-12-22T18:38:20	docs(deps): stabilise ordering of results
