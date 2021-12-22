@@ -1,1 +1,1 @@
-000522	2021-12-22T15:35:30	test(build): split loader from parser
+000523	2021-12-22T15:41:58	test(config): make shutdown idempotent
