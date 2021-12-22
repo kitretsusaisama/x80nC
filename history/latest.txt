@@ -1,1 +1,1 @@
-000534	2021-12-22T17:38:58	fix(config): batch writes before flush
+000535	2021-12-22T17:43:54	fix(store): add retry backoff to client
