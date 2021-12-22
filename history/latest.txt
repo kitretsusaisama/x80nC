@@ -1,1 +1,1 @@
-000503	2021-12-22T11:58:54	build(ui): drop deprecated option alias
+000504	2021-12-22T12:17:52	build(core): stabilise ordering of results
