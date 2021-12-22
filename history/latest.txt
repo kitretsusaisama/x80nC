@@ -1,1 +1,1 @@
-000532	2021-12-22T17:25:21	perf(store): replace magic number with constant
+000533	2021-12-22T17:31:26	refactor(build): collapse duplicate helpers
