@@ -1,1 +1,1 @@
-000540	2021-12-22T18:38:20	docs(deps): stabilise ordering of results
+000541	2021-12-22T18:54:23	fix(store): add compat shim
