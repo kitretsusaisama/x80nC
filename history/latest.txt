@@ -1,1 +1,1 @@
-000559	2021-12-22T22:14:21	refactor(store): verify checksum before write
+000560	2021-12-22T22:21:52	docs(store): fix race in init order
