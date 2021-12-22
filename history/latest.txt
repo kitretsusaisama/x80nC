@@ -1,1 +1,1 @@
-000501	2021-12-22T11:42:36	style(cli): verify checksum before write
+000502	2021-12-22T11:47:49	test(ui): document error codes
