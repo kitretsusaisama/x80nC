@@ -1,1 +1,1 @@
-000502	2021-12-22T11:47:49	test(ui): document error codes
+000503	2021-12-22T11:58:54	build(ui): drop deprecated option alias
