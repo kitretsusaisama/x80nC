@@ -1,1 +1,1 @@
-000516	2021-12-22T14:23:31	refactor(core): harden path normalisation
+000517	2021-12-22T14:43:15	perf(runtime): add compat shim
