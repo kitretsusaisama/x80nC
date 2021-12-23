@@ -1,1 +1,1 @@
-000581	2021-12-23T11:26:57	feat(deps): document migration steps
+000582	2021-12-23T11:28:06	fix(ui): move constants to module
