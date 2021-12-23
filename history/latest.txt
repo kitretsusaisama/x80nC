@@ -1,1 +1,1 @@
-000572	2021-12-23T10:18:42	test(build): move constants to module
+000573	2021-12-23T10:25:46	style(cli): replace magic number with constant
