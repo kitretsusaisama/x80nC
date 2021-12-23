@@ -1,1 +1,1 @@
-000622	2021-12-23T16:33:18	refactor(config): simplify state machine
+000623	2021-12-23T16:41:43	refactor(core): tighten input validation
