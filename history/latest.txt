@@ -1,1 +1,1 @@
-000607	2021-12-23T14:41:36	test(cli): add guard for stale cursor
+000608	2021-12-23T14:55:14	ci(cli): fix race in init order
