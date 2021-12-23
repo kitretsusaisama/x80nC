@@ -1,1 +1,1 @@
-000575	2021-12-23T10:44:51	chore(deps): split loader from parser
+000576	2021-12-23T10:53:05	test(store): add regression test for parser
