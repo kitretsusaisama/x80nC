@@ -1,1 +1,1 @@
-000626	2021-12-23T17:06:32	perf(core): add structured log fields
+000627	2021-12-23T17:18:29	style(store): make shutdown idempotent
