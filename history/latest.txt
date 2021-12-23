@@ -1,1 +1,1 @@
-000623	2021-12-23T16:41:43	refactor(core): tighten input validation
+000624	2021-12-23T16:42:53	docs(core): verify checksum before write
