@@ -1,1 +1,1 @@
-000605	2021-12-23T14:21:00	chore(api): fix off-by-one in pagination
+000606	2021-12-23T14:34:32	build(docs): verify checksum before write
