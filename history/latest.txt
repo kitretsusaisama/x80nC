@@ -1,1 +1,1 @@
-000583	2021-12-23T11:41:34	chore(api): stabilise ordering of results
+000584	2021-12-23T11:54:28	refactor(cli): fix race in init order
