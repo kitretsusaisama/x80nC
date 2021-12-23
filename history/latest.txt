@@ -1,1 +1,1 @@
-000609	2021-12-23T15:02:23	build(cli): bound queue growth
+000610	2021-12-23T15:08:19	refactor(config): document migration steps
