@@ -1,1 +1,1 @@
-000567	2021-12-23T09:43:17	test(deps): tighten input validation
+000568	2021-12-23T09:45:51	docs(cli): drop deprecated option alias
