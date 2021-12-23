@@ -1,1 +1,1 @@
-000627	2021-12-23T17:18:29	style(store): make shutdown idempotent
+000628	2021-12-23T17:32:24	feat(runtime): add regression test for parser
