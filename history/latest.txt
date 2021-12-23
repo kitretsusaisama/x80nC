@@ -1,1 +1,1 @@
-000576	2021-12-23T10:53:05	test(store): add regression test for parser
+000577	2021-12-23T10:56:51	fix(config): document error codes
