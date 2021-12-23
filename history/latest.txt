@@ -1,1 +1,1 @@
-000593	2021-12-23T13:03:04	perf(core): tighten input validation
+000594	2021-12-23T13:14:23	feat(runtime): batch writes before flush
