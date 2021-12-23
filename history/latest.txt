@@ -1,1 +1,1 @@
-000589	2021-12-23T12:33:01	perf(core): document migration steps
+000590	2021-12-23T12:37:08	refactor(config): align naming with spec
