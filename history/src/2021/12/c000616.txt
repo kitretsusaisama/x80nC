@@ -1,0 +1,3 @@
+2021-12-23T15:47:19 fix(api)
+fix(api): add structured log fields
+synthetic commit 616/60000
