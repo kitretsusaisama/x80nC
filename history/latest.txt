@@ -1,1 +1,1 @@
-000591	2021-12-23T12:48:16	chore(core): clean up unused imports
+000592	2021-12-23T12:51:39	feat(store): stabilise ordering of results
