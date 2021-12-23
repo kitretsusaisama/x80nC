@@ -1,1 +1,1 @@
-000629	2021-12-23T17:39:21	fix(deps): drop deprecated option alias
+000630	2021-12-23T17:40:11	style(build): make shutdown idempotent
