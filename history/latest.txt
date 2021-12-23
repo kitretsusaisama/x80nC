@@ -1,1 +1,1 @@
-000587	2021-12-23T12:23:26	feat(deps): pin dependency range
+000588	2021-12-23T12:31:18	test(config): cache resolved config
