@@ -1,1 +1,1 @@
-000586	2021-12-23T12:16:16	ci(docs): harden path normalisation
+000587	2021-12-23T12:23:26	feat(deps): pin dependency range
