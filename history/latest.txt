@@ -1,1 +1,1 @@
-000611	2021-12-23T15:12:42	style(config): surface parse errors early
+000612	2021-12-23T15:13:27	fix(runtime): move constants to module
