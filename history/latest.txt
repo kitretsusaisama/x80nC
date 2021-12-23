@@ -1,1 +1,1 @@
-000603	2021-12-23T14:10:40	build(runtime): harden path normalisation
+000604	2021-12-23T14:15:42	perf(cli): add structured log fields
