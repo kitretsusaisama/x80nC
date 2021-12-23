@@ -1,1 +1,1 @@
-000624	2021-12-23T16:42:53	docs(core): verify checksum before write
+000625	2021-12-23T16:56:57	build(ui): add integration fixture
