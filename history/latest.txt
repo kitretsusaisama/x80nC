@@ -1,1 +1,1 @@
-000594	2021-12-23T13:14:23	feat(runtime): batch writes before flush
+000595	2021-12-23T13:17:08	style(config): pin dependency range
