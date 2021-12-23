@@ -1,1 +1,1 @@
-000610	2021-12-23T15:08:19	refactor(config): document migration steps
+000611	2021-12-23T15:12:42	style(config): surface parse errors early
