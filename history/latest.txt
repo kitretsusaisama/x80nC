@@ -1,1 +1,1 @@
-000600	2021-12-23T13:51:28	feat(docs): stabilise ordering of results
+000601	2021-12-23T13:54:53	chore(store): avoid double close
