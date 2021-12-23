@@ -1,1 +1,1 @@
-000618	2021-12-23T15:52:06	chore(core): fix race in init order
+000619	2021-12-23T15:58:01	chore(deps): simplify state machine
