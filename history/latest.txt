@@ -1,1 +1,1 @@
-000608	2021-12-23T14:55:14	ci(cli): fix race in init order
+000609	2021-12-23T15:02:23	build(cli): bound queue growth
