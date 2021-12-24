@@ -1,1 +1,1 @@
-000673	2021-12-24T17:52:13	chore(api): batch writes before flush
+000674	2021-12-24T18:10:36	ci(api): add bench for sort path
