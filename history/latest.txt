@@ -1,1 +1,1 @@
-000643	2021-12-24T13:08:53	docs(deps): document migration steps
+000644	2021-12-24T13:22:00	feat(deps): split loader from parser
