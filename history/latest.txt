@@ -1,1 +1,1 @@
-000649	2021-12-24T13:58:17	docs(build): document migration steps
+000650	2021-12-24T13:59:33	fix(runtime): add compat shim
