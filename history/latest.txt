@@ -1,1 +1,1 @@
-000671	2021-12-24T17:24:09	refactor(cli): add guard for stale cursor
+000672	2021-12-24T17:41:49	docs(runtime): fix off-by-one in pagination
