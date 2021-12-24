@@ -1,1 +1,1 @@
-000647	2021-12-24T13:40:48	style(store): document migration steps
+000648	2021-12-24T13:44:46	feat(config): add bench for sort path
