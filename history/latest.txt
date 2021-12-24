@@ -1,1 +1,1 @@
-000635	2021-12-24T11:39:27	test(api): fix off-by-one in pagination
+000636	2021-12-24T11:47:39	feat(docs): verify checksum before write
