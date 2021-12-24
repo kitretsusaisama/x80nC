@@ -1,1 +1,1 @@
-000637	2021-12-24T11:51:47	feat(core): make shutdown idempotent
+000638	2021-12-24T12:05:14	build(config): document error codes
