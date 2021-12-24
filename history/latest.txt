@@ -1,1 +1,1 @@
-000667	2021-12-24T16:53:48	feat(api): add compat shim
+000668	2021-12-24T17:02:46	test(core): verify checksum before write
