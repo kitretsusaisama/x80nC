@@ -1,1 +1,1 @@
-000666	2021-12-24T16:50:37	refactor(store): make shutdown idempotent
+000667	2021-12-24T16:53:48	feat(api): add compat shim
