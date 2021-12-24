@@ -1,1 +1,1 @@
-000665	2021-12-24T16:49:04	style(runtime): add structured log fields
+000666	2021-12-24T16:50:37	refactor(store): make shutdown idempotent
