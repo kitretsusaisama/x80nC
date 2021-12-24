@@ -1,1 +1,1 @@
-000651	2021-12-24T14:12:56	ci(store): shorten critical section
+000652	2021-12-24T14:17:43	ci(cli): add missing null check
