@@ -1,1 +1,1 @@
-000638	2021-12-24T12:05:14	build(config): document error codes
+000639	2021-12-24T12:21:59	test(core): avoid double close
