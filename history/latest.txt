@@ -1,1 +1,1 @@
-000636	2021-12-24T11:47:39	feat(docs): verify checksum before write
+000637	2021-12-24T11:51:47	feat(core): make shutdown idempotent
