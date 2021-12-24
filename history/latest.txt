@@ -1,1 +1,1 @@
-000655	2021-12-24T14:46:47	chore(runtime): guard against empty payload
+000656	2021-12-24T15:04:04	ci(cli): add bench for sort path
