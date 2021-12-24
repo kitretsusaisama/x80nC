@@ -1,1 +1,1 @@
-000650	2021-12-24T13:59:33	fix(runtime): add compat shim
+000651	2021-12-24T14:12:56	ci(store): shorten critical section
