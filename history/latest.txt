@@ -1,1 +1,1 @@
-000672	2021-12-24T17:41:49	docs(runtime): fix off-by-one in pagination
+000673	2021-12-24T17:52:13	chore(api): batch writes before flush
