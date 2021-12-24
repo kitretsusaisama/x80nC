@@ -1,1 +1,1 @@
-000639	2021-12-24T12:21:59	test(core): avoid double close
+000640	2021-12-24T12:39:31	refactor(api): pin dependency range
