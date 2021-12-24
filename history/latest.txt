@@ -1,1 +1,1 @@
-000670	2021-12-24T17:17:03	test(docs): batch writes before flush
+000671	2021-12-24T17:24:09	refactor(cli): add guard for stale cursor
