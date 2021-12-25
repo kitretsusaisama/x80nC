@@ -1,1 +1,1 @@
-000689	2021-12-25T13:40:32	style(core): add bench for sort path
+000690	2021-12-25T13:44:45	perf(config): add retry backoff to client
