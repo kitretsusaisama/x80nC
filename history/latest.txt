@@ -1,1 +1,1 @@
-000690	2021-12-25T13:44:45	perf(config): add retry backoff to client
+000691	2021-12-25T13:49:25	fix(store): batch writes before flush
