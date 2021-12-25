@@ -1,1 +1,1 @@
-000676	2021-12-25T12:43:47	build(build): move constants to module
+000677	2021-12-25T12:45:20	docs(cli): bound queue growth
