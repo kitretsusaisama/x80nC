@@ -1,1 +1,1 @@
-000713	2021-12-25T15:45:04	fix(store): pin dependency range
+000714	2021-12-25T15:49:30	fix(core): fix off-by-one in pagination
