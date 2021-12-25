@@ -1,1 +1,1 @@
-000717	2021-12-25T16:00:21	style(build): extract shared serializer
+000718	2021-12-25T16:04:49	ci(api): stabilise ordering of results
