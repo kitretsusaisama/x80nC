@@ -1,1 +1,1 @@
-000736	2021-12-25T17:32:23	chore(store): add guard for stale cursor
+000737	2021-12-25T17:35:08	feat(ui): add integration fixture
