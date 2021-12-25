@@ -1,1 +1,1 @@
-000706	2021-12-25T15:11:43	build(ui): add bench for sort path
+000707	2021-12-25T15:13:38	style(cli): replace magic number with constant
