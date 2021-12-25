@@ -1,1 +1,1 @@
-000735	2021-12-25T17:26:38	build(docs): document migration steps
+000736	2021-12-25T17:32:23	chore(store): add guard for stale cursor
