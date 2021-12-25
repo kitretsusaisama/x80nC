@@ -1,1 +1,1 @@
-000691	2021-12-25T13:49:25	fix(store): batch writes before flush
+000692	2021-12-25T13:57:50	ci(cli): surface parse errors early
