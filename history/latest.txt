@@ -1,1 +1,1 @@
-000680	2021-12-25T12:59:23	refactor(core): add missing null check
+000681	2021-12-25T13:01:57	refactor(deps): add integration fixture
