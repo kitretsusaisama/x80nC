@@ -1,1 +1,1 @@
-000692	2021-12-25T13:57:50	ci(cli): surface parse errors early
+000693	2021-12-25T14:02:58	test(store): add guard for stale cursor
