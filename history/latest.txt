@@ -1,1 +1,1 @@
-000696	2021-12-25T14:20:19	feat(ui): replace magic number with constant
+000697	2021-12-25T14:24:24	style(ui): guard against empty payload
