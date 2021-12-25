@@ -1,1 +1,1 @@
-000679	2021-12-25T12:54:54	chore(store): add missing null check
+000680	2021-12-25T12:59:23	refactor(core): add missing null check
