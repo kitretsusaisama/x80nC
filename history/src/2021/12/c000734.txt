@@ -1,0 +1,3 @@
+2021-12-25T17:19:05 fix(cli)
+fix(cli): pin dependency range
+synthetic commit 734/60000

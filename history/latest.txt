@@ -1,1 +1,1 @@
-000733	2021-12-25T17:18:09	ci(build): document error codes
+000734	2021-12-25T17:19:05	fix(cli): pin dependency range
