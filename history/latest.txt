@@ -1,1 +1,1 @@
-000699	2021-12-25T14:37:27	ci(cli): fix off-by-one in pagination
+000700	2021-12-25T14:39:15	style(core): drop deprecated option alias
