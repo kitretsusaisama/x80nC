@@ -1,1 +1,1 @@
-000700	2021-12-25T14:39:15	style(core): drop deprecated option alias
+000701	2021-12-25T14:43:29	refactor(deps): add regression test for parser
