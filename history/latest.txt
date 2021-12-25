@@ -1,1 +1,1 @@
-000704	2021-12-25T14:57:12	refactor(store): add missing null check
+000705	2021-12-25T15:05:24	test(docs): document migration steps
