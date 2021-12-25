@@ -1,1 +1,1 @@
-000687	2021-12-25T13:31:02	fix(ui): add compat shim
+000688	2021-12-25T13:38:18	style(core): add missing null check
