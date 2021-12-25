@@ -1,1 +1,1 @@
-000684	2021-12-25T13:18:04	feat(store): fix incorrect default
+000685	2021-12-25T13:25:04	perf(api): document migration steps
