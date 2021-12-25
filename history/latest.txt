@@ -1,1 +1,1 @@
-000730	2021-12-25T16:59:37	feat(store): fix incorrect default
+000731	2021-12-25T17:03:47	feat(config): add structured log fields
