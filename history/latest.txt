@@ -1,1 +1,1 @@
-000707	2021-12-25T15:13:38	style(cli): replace magic number with constant
+000708	2021-12-25T15:20:34	perf(cli): add retry backoff to client
