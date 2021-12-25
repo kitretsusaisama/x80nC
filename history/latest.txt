@@ -1,1 +1,1 @@
-000683	2021-12-25T13:10:17	build(docs): pin dependency range
+000684	2021-12-25T13:18:04	feat(store): fix incorrect default
