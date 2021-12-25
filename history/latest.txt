@@ -1,1 +1,1 @@
-000712	2021-12-25T15:38:58	fix(ui): replace magic number with constant
+000713	2021-12-25T15:45:04	fix(store): pin dependency range
