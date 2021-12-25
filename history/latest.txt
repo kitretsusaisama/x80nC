@@ -1,1 +1,1 @@
-000731	2021-12-25T17:03:47	feat(config): add structured log fields
+000732	2021-12-25T17:11:02	ci(store): add integration fixture
