@@ -1,1 +1,1 @@
-000695	2021-12-25T14:11:53	test(ui): clean up unused imports
+000696	2021-12-25T14:20:19	feat(ui): replace magic number with constant
