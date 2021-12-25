@@ -1,1 +1,1 @@
-000726	2021-12-25T16:39:36	fix(config): reduce allocation in hot loop
+000727	2021-12-25T16:45:12	perf(runtime): batch writes before flush
