@@ -1,1 +1,1 @@
-000674	2021-12-24T18:10:36	ci(api): add bench for sort path
+000675	2021-12-25T12:42:00	style(cli): verify checksum before write
