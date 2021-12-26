@@ -1,1 +1,1 @@
-000814	2021-12-26T19:23:36	refactor(deps): bound queue growth
+000815	2021-12-26T19:26:23	build(runtime): add guard for stale cursor
