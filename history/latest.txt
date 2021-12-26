@@ -1,1 +1,1 @@
-000745	2021-12-26T10:28:01	style(runtime): bound queue growth
+000746	2021-12-26T10:32:28	perf(config): extract shared serializer
