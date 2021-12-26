@@ -1,1 +1,1 @@
-000785	2021-12-26T15:32:35	perf(core): batch writes before flush
+000786	2021-12-26T15:45:49	ci(store): add guard for stale cursor
