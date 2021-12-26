@@ -1,1 +1,1 @@
-000773	2021-12-26T13:52:36	fix(ui): guard against empty payload
+000774	2021-12-26T13:55:16	build(core): align naming with spec
