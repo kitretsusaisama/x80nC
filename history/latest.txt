@@ -1,1 +1,1 @@
-000770	2021-12-26T13:28:28	fix(docs): shorten critical section
+000771	2021-12-26T13:35:49	fix(deps): extract shared serializer
