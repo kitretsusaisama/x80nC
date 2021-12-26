@@ -1,1 +1,1 @@
-000789	2021-12-26T16:07:50	feat(api): move constants to module
+000790	2021-12-26T16:13:05	fix(store): shorten critical section
