@@ -1,1 +1,1 @@
-000793	2021-12-26T16:40:43	feat(ui): document migration steps
+000794	2021-12-26T16:55:07	chore(deps): fix off-by-one in pagination
