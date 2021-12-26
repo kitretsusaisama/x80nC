@@ -1,1 +1,1 @@
-000799	2021-12-26T17:40:03	feat(cli): shorten critical section
+000800	2021-12-26T17:41:35	test(deps): fix incorrect default
