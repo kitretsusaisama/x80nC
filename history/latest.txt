@@ -1,1 +1,1 @@
-000791	2021-12-26T16:16:32	perf(store): drop deprecated option alias
+000792	2021-12-26T16:30:59	perf(cli): add bench for sort path
