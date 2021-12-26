@@ -1,1 +1,1 @@
-000742	2021-12-26T09:56:25	docs(api): avoid double close
+000743	2021-12-26T10:05:07	fix(core): add missing null check
