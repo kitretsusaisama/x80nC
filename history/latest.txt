@@ -1,1 +1,1 @@
-000754	2021-12-26T11:41:45	style(build): fix race in init order
+000755	2021-12-26T11:50:22	docs(runtime): add missing null check
