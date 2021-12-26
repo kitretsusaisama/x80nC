@@ -1,1 +1,1 @@
-000775	2021-12-26T14:05:21	perf(store): make shutdown idempotent
+000776	2021-12-26T14:18:11	refactor(api): add structured log fields
