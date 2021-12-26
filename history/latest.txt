@@ -1,1 +1,1 @@
-000796	2021-12-26T17:08:41	build(ui): add retry backoff to client
+000797	2021-12-26T17:21:40	feat(docs): add missing null check
