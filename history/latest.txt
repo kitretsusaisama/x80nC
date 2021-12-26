@@ -1,1 +1,1 @@
-000811	2021-12-26T18:51:38	build(config): reduce allocation in hot loop
+000812	2021-12-26T19:06:07	refactor(config): add missing null check
