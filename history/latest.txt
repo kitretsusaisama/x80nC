@@ -1,1 +1,1 @@
-000778	2021-12-26T14:28:50	fix(config): guard against empty payload
+000779	2021-12-26T14:35:08	ci(store): split loader from parser
