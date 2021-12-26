@@ -1,1 +1,1 @@
-000803	2021-12-26T17:58:35	perf(core): move constants to module
+000804	2021-12-26T18:00:00	docs(ui): reduce allocation in hot loop
