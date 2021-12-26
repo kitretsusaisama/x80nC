@@ -1,1 +1,1 @@
-000748	2021-12-26T10:52:34	fix(build): add regression test for parser
+000749	2021-12-26T11:06:02	refactor(cli): surface parse errors early
