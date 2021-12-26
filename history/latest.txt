@@ -1,1 +1,1 @@
-000783	2021-12-26T15:12:29	feat(ui): align naming with spec
+000784	2021-12-26T15:22:55	ci(api): split loader from parser
