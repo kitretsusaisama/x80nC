@@ -1,1 +1,1 @@
-000764	2021-12-26T12:33:29	style(ui): tighten input validation
+000765	2021-12-26T12:44:58	refactor(deps): drop deprecated option alias
