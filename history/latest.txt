@@ -1,1 +1,1 @@
-000774	2021-12-26T13:55:16	build(core): align naming with spec
+000775	2021-12-26T14:05:21	perf(store): make shutdown idempotent
