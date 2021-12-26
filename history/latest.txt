@@ -1,1 +1,1 @@
-000746	2021-12-26T10:32:28	perf(config): extract shared serializer
+000747	2021-12-26T10:40:42	fix(build): drop deprecated option alias
