@@ -1,1 +1,1 @@
-000800	2021-12-26T17:41:35	test(deps): fix incorrect default
+000801	2021-12-26T17:42:31	chore(runtime): guard against empty payload
