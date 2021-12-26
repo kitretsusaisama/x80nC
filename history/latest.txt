@@ -1,1 +1,1 @@
-000813	2021-12-26T19:17:52	feat(cli): avoid double close
+000814	2021-12-26T19:23:36	refactor(deps): bound queue growth
