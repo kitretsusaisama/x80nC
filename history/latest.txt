@@ -1,1 +1,1 @@
-000760	2021-12-26T12:15:12	feat(build): reduce allocation in hot loop
+000761	2021-12-26T12:20:36	docs(ui): extract shared serializer
