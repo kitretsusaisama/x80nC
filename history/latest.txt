@@ -1,1 +1,1 @@
-000787	2021-12-26T15:54:43	docs(core): tighten input validation
+000788	2021-12-26T16:01:10	style(cli): add retry backoff to client
