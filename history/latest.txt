@@ -1,1 +1,1 @@
-000816	2021-12-26T19:28:44	docs(ui): add timeout to outbound call
+000817	2021-12-26T19:37:45	ci(runtime): extract shared serializer
