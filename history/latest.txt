@@ -1,1 +1,1 @@
-000820	2021-12-26T20:03:58	perf(core): bound queue growth
+000821	2021-12-26T20:13:12	feat(build): add compat shim
