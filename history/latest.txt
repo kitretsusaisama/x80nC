@@ -1,1 +1,1 @@
-000759	2021-12-26T12:10:14	style(config): batch writes before flush
+000760	2021-12-26T12:15:12	feat(build): reduce allocation in hot loop
