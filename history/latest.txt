@@ -1,1 +1,1 @@
-000797	2021-12-26T17:21:40	feat(docs): add missing null check
+000798	2021-12-26T17:25:33	test(store): simplify state machine
