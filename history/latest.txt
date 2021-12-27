@@ -1,1 +1,1 @@
-000821	2021-12-26T20:13:12	feat(build): add compat shim
+000822	2021-12-27T11:27:48	feat(ui): extract shared serializer
