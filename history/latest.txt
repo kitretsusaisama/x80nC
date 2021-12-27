@@ -1,1 +1,1 @@
-000826	2021-12-27T19:07:08	docs(store): align naming with spec
+000827	2021-12-27T19:37:57	build(deps): drop deprecated option alias
