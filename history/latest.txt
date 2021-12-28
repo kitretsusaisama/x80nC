@@ -1,1 +1,1 @@
-000827	2021-12-27T19:37:57	build(deps): drop deprecated option alias
+000828	2021-12-28T11:27:45	build(build): document migration steps
