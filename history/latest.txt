@@ -1,1 +1,1 @@
-000846	2021-12-28T15:47:34	style(build): fix race in init order
+000847	2021-12-28T15:57:14	perf(core): reduce allocation in hot loop
