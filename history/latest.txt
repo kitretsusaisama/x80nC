@@ -1,1 +1,1 @@
-000849	2021-12-28T16:05:33	chore(store): split loader from parser
+000850	2021-12-28T16:16:39	style(core): add guard for stale cursor
