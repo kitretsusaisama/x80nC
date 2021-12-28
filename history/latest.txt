@@ -1,1 +1,1 @@
-000853	2021-12-28T17:07:05	feat(config): avoid double close
+000854	2021-12-28T17:16:04	chore(core): cache resolved config
