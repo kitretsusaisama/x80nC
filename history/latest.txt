@@ -1,1 +1,1 @@
-000851	2021-12-28T16:39:20	perf(core): avoid double close
+000852	2021-12-28T17:03:14	refactor(core): add guard for stale cursor
