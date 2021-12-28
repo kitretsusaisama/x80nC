@@ -1,1 +1,1 @@
-000850	2021-12-28T16:16:39	style(core): add guard for stale cursor
+000851	2021-12-28T16:39:20	perf(core): avoid double close
