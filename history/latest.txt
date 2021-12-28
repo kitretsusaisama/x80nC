@@ -1,1 +1,1 @@
-000857	2021-12-28T17:58:17	test(core): extract shared serializer
+000858	2021-12-28T18:22:57	perf(ui): fix off-by-one in pagination
