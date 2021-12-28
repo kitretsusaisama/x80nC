@@ -1,1 +1,1 @@
-000836	2021-12-28T12:58:26	refactor(docs): stabilise ordering of results
+000837	2021-12-28T13:23:25	perf(core): pin dependency range
