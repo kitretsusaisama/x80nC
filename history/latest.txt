@@ -1,1 +1,1 @@
-000840	2021-12-28T14:03:22	style(cli): add schema version field
+000841	2021-12-28T14:13:56	style(store): make shutdown idempotent
