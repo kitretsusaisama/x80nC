@@ -1,1 +1,1 @@
-000832	2021-12-28T11:53:40	test(ui): add structured log fields
+000833	2021-12-28T12:10:33	style(api): surface parse errors early
