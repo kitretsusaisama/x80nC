@@ -1,1 +1,1 @@
-000839	2021-12-28T13:42:21	ci(docs): fix incorrect default
+000840	2021-12-28T14:03:22	style(cli): add schema version field
