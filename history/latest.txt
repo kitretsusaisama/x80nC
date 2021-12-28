@@ -1,1 +1,1 @@
-000861	2021-12-28T19:08:24	perf(build): split loader from parser
+000862	2021-12-28T19:25:16	fix(store): simplify state machine
