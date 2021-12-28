@@ -1,1 +1,1 @@
-000855	2021-12-28T17:27:59	build(ui): stabilise ordering of results
+000856	2021-12-28T17:50:53	refactor(store): make shutdown idempotent
