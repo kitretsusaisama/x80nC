@@ -1,1 +1,1 @@
-000859	2021-12-28T18:41:34	ci(ui): surface parse errors early
+000860	2021-12-28T18:53:06	feat(ui): simplify state machine
