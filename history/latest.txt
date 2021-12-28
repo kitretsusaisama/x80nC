@@ -1,1 +1,1 @@
-000860	2021-12-28T18:53:06	feat(ui): simplify state machine
+000861	2021-12-28T19:08:24	perf(build): split loader from parser
