@@ -1,1 +1,1 @@
-000862	2021-12-28T19:25:16	fix(store): simplify state machine
+000863	2021-12-28T19:36:37	perf(docs): normalise unicode input
