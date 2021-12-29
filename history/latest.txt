@@ -1,1 +1,1 @@
-000869	2021-12-29T17:13:22	feat(store): bound queue growth
+000870	2021-12-29T19:12:51	fix(config): document migration steps
