@@ -1,1 +1,1 @@
-000867	2021-12-29T12:53:20	test(core): add timeout to outbound call
+000868	2021-12-29T14:18:01	ci(cli): replace magic number with constant
