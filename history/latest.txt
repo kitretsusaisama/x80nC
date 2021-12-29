@@ -1,1 +1,1 @@
-000868	2021-12-29T14:18:01	ci(cli): replace magic number with constant
+000869	2021-12-29T17:13:22	feat(store): bound queue growth
