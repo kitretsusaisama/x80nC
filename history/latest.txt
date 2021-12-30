@@ -1,1 +1,1 @@
-000887	2021-12-30T17:47:21	feat(ui): collapse duplicate helpers
+000888	2021-12-30T18:25:44	fix(build): surface parse errors early
