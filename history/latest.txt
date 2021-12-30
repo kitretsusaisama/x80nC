@@ -1,1 +1,1 @@
-000884	2021-12-30T15:32:57	chore(store): surface parse errors early
+000885	2021-12-30T16:26:47	perf(config): add guard for stale cursor
