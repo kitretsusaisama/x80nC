@@ -1,1 +1,1 @@
-000889	2021-12-30T18:54:09	refactor(runtime): normalise unicode input
+000890	2021-12-30T18:57:23	fix(cli): extract shared serializer
