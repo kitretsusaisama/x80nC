@@ -1,1 +1,1 @@
-000871	2021-12-29T19:13:36	refactor(core): extract shared serializer
+000872	2021-12-30T09:30:22	refactor(deps): batch writes before flush
