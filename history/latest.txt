@@ -1,1 +1,1 @@
-000874	2021-12-30T10:01:51	refactor(store): add structured log fields
+000875	2021-12-30T10:03:43	docs(ui): add schema version field
