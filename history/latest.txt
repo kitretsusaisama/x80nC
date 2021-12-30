@@ -1,1 +1,1 @@
-000878	2021-12-30T11:50:10	fix(ui): bound queue growth
+000879	2021-12-30T11:58:00	fix(store): cache resolved config
