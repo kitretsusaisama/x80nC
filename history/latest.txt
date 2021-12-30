@@ -1,1 +1,1 @@
-000883	2021-12-30T14:33:15	style(deps): fix incorrect default
+000884	2021-12-30T15:32:57	chore(store): surface parse errors early
