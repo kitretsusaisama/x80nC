@@ -1,1 +1,1 @@
-000872	2021-12-30T09:30:22	refactor(deps): batch writes before flush
+000873	2021-12-30T09:38:20	fix(cli): add compat shim
