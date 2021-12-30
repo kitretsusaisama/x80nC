@@ -1,1 +1,1 @@
-000891	2021-12-30T19:08:52	test(config): add bench for sort path
+000892	2021-12-30T19:41:30	fix(api): fix race in init order
