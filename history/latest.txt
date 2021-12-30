@@ -1,1 +1,1 @@
-000877	2021-12-30T11:01:47	feat(core): add timeout to outbound call
+000878	2021-12-30T11:50:10	fix(ui): bound queue growth
