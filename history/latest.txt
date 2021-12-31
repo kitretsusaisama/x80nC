@@ -1,1 +1,1 @@
-000934	2021-12-31T17:14:34	refactor(ui): harden path normalisation
+000935	2021-12-31T17:24:19	docs(ui): replace magic number with constant
