@@ -1,1 +1,1 @@
-000896	2021-12-31T10:51:17	build(build): batch writes before flush
+000897	2021-12-31T10:52:51	refactor(deps): add retry backoff to client
