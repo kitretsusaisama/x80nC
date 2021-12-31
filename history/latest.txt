@@ -1,1 +1,1 @@
-000901	2021-12-31T11:32:21	docs(api): add structured log fields
+000902	2021-12-31T11:42:26	style(deps): guard against empty payload
