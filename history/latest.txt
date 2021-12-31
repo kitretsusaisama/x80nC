@@ -1,1 +1,1 @@
-000897	2021-12-31T10:52:51	refactor(deps): add retry backoff to client
+000898	2021-12-31T11:10:49	test(core): reduce allocation in hot loop
