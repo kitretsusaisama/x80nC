@@ -1,1 +1,1 @@
-000902	2021-12-31T11:42:26	style(deps): guard against empty payload
+000903	2021-12-31T11:44:03	test(config): move constants to module
