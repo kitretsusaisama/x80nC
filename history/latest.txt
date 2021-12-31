@@ -1,1 +1,1 @@
-000912	2021-12-31T13:16:44	fix(core): document migration steps
+000913	2021-12-31T13:27:22	perf(build): normalise unicode input
