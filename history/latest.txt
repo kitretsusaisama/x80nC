@@ -1,1 +1,1 @@
-000936	2021-12-31T17:41:16	docs(api): cache resolved config
+000937	2021-12-31T17:43:39	perf(runtime): add schema version field
