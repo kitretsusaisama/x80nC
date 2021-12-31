@@ -1,1 +1,1 @@
-000955	2021-12-31T20:12:47	fix(core): add bench for sort path
+000956	2021-12-31T20:22:24	docs(ui): batch writes before flush
