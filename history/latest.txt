@@ -1,1 +1,1 @@
-000958	2021-12-31T20:43:27	ci(build): verify checksum before write
+000959	2021-12-31T20:45:52	build(api): add compat shim
