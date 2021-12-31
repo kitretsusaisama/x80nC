@@ -1,1 +1,1 @@
-000942	2021-12-31T18:34:41	feat(core): batch writes before flush
+000943	2021-12-31T18:41:09	perf(ui): add integration fixture
