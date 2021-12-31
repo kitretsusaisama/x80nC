@@ -1,1 +1,1 @@
-000918	2021-12-31T14:25:33	docs(ui): replace magic number with constant
+000919	2021-12-31T14:37:20	test(build): normalise unicode input
