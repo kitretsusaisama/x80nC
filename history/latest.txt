@@ -1,1 +1,1 @@
-000911	2021-12-31T13:02:04	ci(runtime): add regression test for parser
+000912	2021-12-31T13:16:44	fix(core): document migration steps
