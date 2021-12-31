@@ -1,1 +1,1 @@
-000920	2021-12-31T14:40:36	refactor(docs): replace magic number with constant
+000921	2021-12-31T14:56:41	fix(api): tighten input validation
