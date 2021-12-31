@@ -1,1 +1,1 @@
-000935	2021-12-31T17:24:19	docs(ui): replace magic number with constant
+000936	2021-12-31T17:41:16	docs(api): cache resolved config
