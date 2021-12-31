@@ -1,1 +1,1 @@
-000957	2021-12-31T20:30:02	ci(deps): remove dead branch
+000958	2021-12-31T20:43:27	ci(build): verify checksum before write
