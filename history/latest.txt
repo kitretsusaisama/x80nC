@@ -1,1 +1,1 @@
-000910	2021-12-31T12:46:04	chore(build): add schema version field
+000911	2021-12-31T13:02:04	ci(runtime): add regression test for parser
