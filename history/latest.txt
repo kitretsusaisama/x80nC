@@ -1,1 +1,1 @@
-000909	2021-12-31T12:41:53	ci(core): document error codes
+000910	2021-12-31T12:46:04	chore(build): add schema version field
