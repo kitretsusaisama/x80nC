@@ -1,1 +1,1 @@
-000924	2021-12-31T15:38:04	build(core): remove dead branch
+000925	2021-12-31T15:41:48	docs(runtime): replace magic number with constant
