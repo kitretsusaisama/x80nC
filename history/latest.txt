@@ -1,1 +1,1 @@
-000926	2021-12-31T15:49:40	ci(cli): drop deprecated option alias
+000927	2021-12-31T16:06:11	perf(store): pin dependency range
