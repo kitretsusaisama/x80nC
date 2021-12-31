@@ -1,1 +1,1 @@
-000941	2021-12-31T18:22:44	ci(core): document migration steps
+000942	2021-12-31T18:34:41	feat(core): batch writes before flush
