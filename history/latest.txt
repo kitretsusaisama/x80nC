@@ -1,1 +1,1 @@
-000943	2021-12-31T18:41:09	perf(ui): add integration fixture
+000944	2021-12-31T18:46:42	ci(core): batch writes before flush
