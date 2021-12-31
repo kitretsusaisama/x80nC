@@ -1,1 +1,1 @@
-000961	2021-12-31T21:02:38	fix(cli): split loader from parser
+000962	2021-12-31T21:12:10	test(config): document migration steps
