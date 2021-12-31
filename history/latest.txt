@@ -1,1 +1,1 @@
-000928	2021-12-31T16:13:09	feat(core): add retry backoff to client
+000929	2021-12-31T16:27:20	feat(api): document migration steps
