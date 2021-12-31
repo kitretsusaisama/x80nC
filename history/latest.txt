@@ -1,1 +1,1 @@
-000914	2021-12-31T13:34:01	test(cli): remove dead branch
+000915	2021-12-31T13:50:03	ci(store): add missing null check
