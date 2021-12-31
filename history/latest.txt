@@ -1,1 +1,1 @@
-000905	2021-12-31T11:58:59	build(docs): extract shared serializer
+000906	2021-12-31T12:16:34	docs(api): avoid double close
