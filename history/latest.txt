@@ -1,1 +1,1 @@
-000921	2021-12-31T14:56:41	fix(api): tighten input validation
+000922	2021-12-31T15:08:38	style(cli): add compat shim
