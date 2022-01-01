@@ -1,1 +1,1 @@
-000962	2021-12-31T21:12:10	test(config): document migration steps
+000963	2022-01-01T10:43:44	docs(build): split loader from parser
