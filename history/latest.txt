@@ -1,1 +1,1 @@
-000965	2022-01-01T12:03:07	test(cli): simplify state machine
+000966	2022-01-01T13:00:27	perf(ui): shorten critical section
