@@ -1,1 +1,1 @@
-000967	2022-01-01T13:01:12	chore(config): make shutdown idempotent
+000968	2022-01-01T13:48:16	fix(core): fix incorrect default
