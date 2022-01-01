@@ -1,1 +1,1 @@
-000966	2022-01-01T13:00:27	perf(ui): shorten critical section
+000967	2022-01-01T13:01:12	chore(config): make shutdown idempotent
