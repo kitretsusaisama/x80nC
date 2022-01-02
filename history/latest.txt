@@ -1,1 +1,1 @@
-000981	2022-01-02T19:30:54	test(docs): add compat shim
+000982	2022-01-02T22:46:38	ci(build): verify checksum before write
