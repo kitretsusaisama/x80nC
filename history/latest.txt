@@ -1,1 +1,1 @@
-000976	2022-01-01T19:48:13	style(build): document migration steps
+000977	2022-01-02T12:59:51	build(store): replace magic number with constant
