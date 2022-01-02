@@ -1,1 +1,1 @@
-000977	2022-01-02T12:59:51	build(store): replace magic number with constant
+000978	2022-01-02T16:17:36	docs(store): surface parse errors early
