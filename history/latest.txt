@@ -1,1 +1,1 @@
-000998	2022-01-03T15:04:18	test(cli): clean up unused imports
+000999	2022-01-03T15:06:00	style(docs): add retry backoff to client
