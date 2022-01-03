@@ -1,1 +1,1 @@
-000991	2022-01-03T14:05:59	ci(api): drop deprecated option alias
+000992	2022-01-03T14:13:26	chore(ui): reduce allocation in hot loop
