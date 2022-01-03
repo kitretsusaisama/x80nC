@@ -1,1 +1,1 @@
-001008	2022-01-03T16:39:35	ci(core): harden path normalisation
+001009	2022-01-03T16:41:25	style(api): drop deprecated option alias
