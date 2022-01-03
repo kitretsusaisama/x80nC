@@ -1,1 +1,1 @@
-001017	2022-01-03T18:13:19	fix(store): add schema version field
+001018	2022-01-03T18:16:49	feat(ui): add compat shim
