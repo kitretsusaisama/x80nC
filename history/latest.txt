@@ -1,1 +1,1 @@
-000996	2022-01-03T14:50:03	perf(runtime): batch writes before flush
+000997	2022-01-03T15:03:21	ci(deps): document error codes
