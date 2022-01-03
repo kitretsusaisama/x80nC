@@ -1,1 +1,1 @@
-000995	2022-01-03T14:34:56	feat(docs): move constants to module
+000996	2022-01-03T14:50:03	perf(runtime): batch writes before flush
