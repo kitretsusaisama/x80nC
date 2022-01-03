@@ -1,1 +1,1 @@
-001026	2022-01-03T19:09:44	chore(ui): drop deprecated option alias
+001027	2022-01-03T19:11:00	fix(ui): surface parse errors early
