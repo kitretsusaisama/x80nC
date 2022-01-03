@@ -1,1 +1,1 @@
-001002	2022-01-03T15:36:42	refactor(runtime): bound queue growth
+001003	2022-01-03T15:50:25	test(api): surface parse errors early
