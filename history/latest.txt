@@ -1,1 +1,1 @@
-000988	2022-01-03T13:33:23	ci(config): add regression test for parser
+000989	2022-01-03T13:43:10	refactor(core): stabilise ordering of results
