@@ -1,1 +1,1 @@
-001027	2022-01-03T19:11:00	fix(ui): surface parse errors early
+001028	2022-01-03T19:20:58	perf(deps): reduce allocation in hot loop
