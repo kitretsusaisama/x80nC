@@ -1,1 +1,1 @@
-000986	2022-01-03T13:20:21	ci(core): shorten critical section
+000987	2022-01-03T13:24:33	fix(config): remove dead branch
