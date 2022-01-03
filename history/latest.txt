@@ -1,1 +1,1 @@
-001029	2022-01-03T19:27:50	test(ui): add missing null check
+001030	2022-01-03T19:29:26	perf(config): guard against empty payload
