@@ -1,1 +1,1 @@
-001018	2022-01-03T18:16:49	feat(ui): add compat shim
+001019	2022-01-03T18:18:56	chore(docs): split loader from parser
