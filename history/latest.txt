@@ -1,1 +1,1 @@
-001004	2022-01-03T16:01:05	test(runtime): normalise unicode input
+001005	2022-01-03T16:12:39	style(store): add regression test for parser
