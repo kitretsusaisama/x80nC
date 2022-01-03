@@ -1,1 +1,1 @@
-000982	2022-01-02T22:46:38	ci(build): verify checksum before write
+000983	2022-01-03T13:09:33	test(docs): surface parse errors early
