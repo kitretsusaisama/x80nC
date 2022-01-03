@@ -1,1 +1,1 @@
-000994	2022-01-03T14:23:02	docs(ui): add retry backoff to client
+000995	2022-01-03T14:34:56	feat(docs): move constants to module
