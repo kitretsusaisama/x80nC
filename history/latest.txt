@@ -1,1 +1,1 @@
-001010	2022-01-03T16:54:30	refactor(config): add timeout to outbound call
+001011	2022-01-03T17:03:02	chore(ui): make shutdown idempotent
