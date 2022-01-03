@@ -1,1 +1,1 @@
-000983	2022-01-03T13:09:33	test(docs): surface parse errors early
+000984	2022-01-03T13:10:24	style(runtime): add structured log fields
