@@ -1,1 +1,1 @@
-001044	2022-01-04T12:13:56	ci(store): split loader from parser
+001045	2022-01-04T12:25:29	fix(core): make shutdown idempotent
