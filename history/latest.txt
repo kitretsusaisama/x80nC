@@ -1,1 +1,1 @@
-001055	2022-01-04T15:45:12	refactor(api): fix race in init order
+001056	2022-01-04T15:59:16	fix(ui): add schema version field
