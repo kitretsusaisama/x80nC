@@ -1,1 +1,1 @@
-001051	2022-01-04T14:14:31	perf(core): pin dependency range
+001052	2022-01-04T14:38:34	fix(deps): add compat shim
