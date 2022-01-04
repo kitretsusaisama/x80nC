@@ -1,1 +1,1 @@
-001064	2022-01-04T17:41:48	refactor(core): pin dependency range
+001065	2022-01-04T18:08:17	perf(cli): add schema version field
