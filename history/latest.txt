@@ -1,1 +1,1 @@
-001043	2022-01-04T12:02:10	feat(config): add regression test for parser
+001044	2022-01-04T12:13:56	ci(store): split loader from parser
