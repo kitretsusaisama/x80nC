@@ -1,1 +1,1 @@
-001072	2022-01-04T20:04:46	test(docs): shorten critical section
+001073	2022-01-04T20:13:30	test(config): move constants to module
