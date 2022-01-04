@@ -1,1 +1,1 @@
-001045	2022-01-04T12:25:29	fix(core): make shutdown idempotent
+001046	2022-01-04T12:51:51	test(runtime): avoid double close
