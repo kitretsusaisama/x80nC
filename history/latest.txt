@@ -1,1 +1,1 @@
-001065	2022-01-04T18:08:17	perf(cli): add schema version field
+001066	2022-01-04T18:37:55	ci(build): reduce allocation in hot loop
