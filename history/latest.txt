@@ -1,1 +1,1 @@
-001041	2022-01-04T11:33:54	docs(api): avoid double close
+001042	2022-01-04T11:39:45	test(deps): document error codes
