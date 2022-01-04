@@ -1,1 +1,1 @@
-001063	2022-01-04T17:23:11	docs(deps): verify checksum before write
+001064	2022-01-04T17:41:48	refactor(core): pin dependency range
