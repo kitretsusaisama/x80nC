@@ -1,1 +1,1 @@
-001037	2022-01-04T10:27:26	test(docs): simplify state machine
+001038	2022-01-04T10:50:00	build(core): guard against empty payload
