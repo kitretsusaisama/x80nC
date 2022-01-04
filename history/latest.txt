@@ -1,1 +1,1 @@
-001068	2022-01-04T18:56:41	docs(cli): avoid double close
+001069	2022-01-04T19:07:47	feat(config): document error codes
