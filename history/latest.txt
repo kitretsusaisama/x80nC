@@ -1,1 +1,1 @@
-001047	2022-01-04T13:15:06	test(cli): surface parse errors early
+001048	2022-01-04T13:20:29	perf(cli): add schema version field

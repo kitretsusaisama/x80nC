@@ -1,0 +1,3 @@
+2022-01-04T13:20:29 perf(cli)
+perf(cli): add schema version field
+synthetic commit 1048/60000
