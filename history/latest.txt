@@ -1,1 +1,1 @@
-001049	2022-01-04T13:50:51	test(api): move constants to module
+001050	2022-01-04T14:00:44	ci(core): replace magic number with constant
