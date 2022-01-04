@@ -1,1 +1,1 @@
-001069	2022-01-04T19:07:47	feat(config): document error codes
+001070	2022-01-04T19:15:09	docs(docs): replace magic number with constant
