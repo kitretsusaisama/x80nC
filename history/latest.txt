@@ -1,1 +1,1 @@
-001050	2022-01-04T14:00:44	ci(core): replace magic number with constant
+001051	2022-01-04T14:14:31	perf(core): pin dependency range
