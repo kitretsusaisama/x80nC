@@ -1,1 +1,1 @@
-001038	2022-01-04T10:50:00	build(core): guard against empty payload
+001039	2022-01-04T11:19:09	test(store): verify checksum before write
