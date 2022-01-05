@@ -1,1 +1,1 @@
-001076	2022-01-05T13:22:42	fix(store): move constants to module
+001077	2022-01-05T13:45:05	chore(deps): cache resolved config
