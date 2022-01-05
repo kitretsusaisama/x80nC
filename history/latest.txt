@@ -1,1 +1,1 @@
-001081	2022-01-05T17:46:29	fix(ui): make shutdown idempotent
+001082	2022-01-05T18:09:08	perf(api): add structured log fields
