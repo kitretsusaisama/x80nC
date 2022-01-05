@@ -1,1 +1,1 @@
-001073	2022-01-04T20:13:30	test(config): move constants to module
+001074	2022-01-05T09:44:01	refactor(config): simplify state machine
