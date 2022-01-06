@@ -1,1 +1,1 @@
-001085	2022-01-06T11:22:05	fix(runtime): guard against empty payload
+001086	2022-01-06T11:54:00	chore(config): move constants to module
