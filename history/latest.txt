@@ -1,1 +1,1 @@
-001088	2022-01-06T14:16:10	ci(cli): add missing null check
+001089	2022-01-06T14:56:19	docs(api): add schema version field
