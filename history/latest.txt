@@ -1,1 +1,1 @@
-001084	2022-01-05T20:17:46	refactor(store): add integration fixture
+001085	2022-01-06T11:22:05	fix(runtime): guard against empty payload
