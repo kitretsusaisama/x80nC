@@ -1,0 +1,3 @@
+2022-01-06T16:07:54 test(cli)
+test(cli): replace magic number with constant
+synthetic commit 1090/60000

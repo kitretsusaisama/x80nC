@@ -1,1 +1,1 @@
-001089	2022-01-06T14:56:19	docs(api): add schema version field
+001090	2022-01-06T16:07:54	test(cli): replace magic number with constant
