@@ -1,1 +1,1 @@
-001099	2022-01-07T16:20:56	ci(config): split loader from parser
+001100	2022-01-07T19:37:00	chore(cli): extract shared serializer
