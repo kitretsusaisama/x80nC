@@ -1,1 +1,1 @@
-001096	2022-01-07T13:23:42	chore(docs): normalise unicode input
+001097	2022-01-07T14:06:25	test(config): add guard for stale cursor
