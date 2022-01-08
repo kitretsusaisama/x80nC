@@ -1,1 +1,1 @@
-001116	2022-01-08T19:46:37	feat(core): add missing null check
+001117	2022-01-08T20:19:36	perf(core): add schema version field
