@@ -1,1 +1,1 @@
-001117	2022-01-08T20:19:36	perf(core): add schema version field
+001118	2022-01-08T21:00:16	refactor(build): add structured log fields
