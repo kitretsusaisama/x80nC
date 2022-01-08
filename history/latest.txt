@@ -1,1 +1,1 @@
-001106	2022-01-08T14:48:01	refactor(store): add timeout to outbound call
+001107	2022-01-08T15:31:16	build(runtime): pin dependency range
