@@ -1,1 +1,1 @@
-001109	2022-01-08T16:44:23	feat(api): add schema version field
+001110	2022-01-08T17:07:58	ci(store): document error codes
