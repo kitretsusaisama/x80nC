@@ -1,1 +1,1 @@
-001113	2022-01-08T17:47:07	chore(runtime): add guard for stale cursor
+001114	2022-01-08T17:51:51	fix(store): reduce allocation in hot loop
