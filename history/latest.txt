@@ -1,1 +1,1 @@
-001102	2022-01-08T13:18:07	style(api): avoid double close
+001103	2022-01-08T13:40:59	build(ui): drop deprecated option alias
