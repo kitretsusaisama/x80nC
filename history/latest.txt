@@ -1,1 +1,1 @@
-001104	2022-01-08T14:18:28	style(config): surface parse errors early
+001105	2022-01-08T14:32:59	build(core): add schema version field
