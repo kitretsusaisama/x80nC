@@ -1,1 +1,1 @@
-001137	2022-01-09T12:53:13	build(api): align naming with spec
+001138	2022-01-09T13:18:51	fix(config): simplify state machine
