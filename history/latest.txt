@@ -1,1 +1,1 @@
-001135	2022-01-09T12:20:56	ci(cli): verify checksum before write
+001136	2022-01-09T12:25:53	build(core): add regression test for parser
