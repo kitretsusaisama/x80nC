@@ -1,1 +1,1 @@
-001147	2022-01-09T15:50:56	chore(ui): add schema version field
+001148	2022-01-09T15:52:27	chore(core): fix incorrect default
