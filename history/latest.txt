@@ -1,1 +1,1 @@
-001141	2022-01-09T14:11:52	feat(store): cache resolved config
+001142	2022-01-09T14:19:23	refactor(ui): add structured log fields
