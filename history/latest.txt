@@ -1,1 +1,1 @@
-001128	2022-01-09T11:12:59	style(deps): pin dependency range
+001129	2022-01-09T11:13:46	fix(build): move constants to module
