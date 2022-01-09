@@ -1,1 +1,1 @@
-001150	2022-01-09T16:17:56	docs(docs): fix race in init order
+001151	2022-01-09T16:21:14	build(deps): align naming with spec
