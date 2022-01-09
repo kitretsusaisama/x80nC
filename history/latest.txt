@@ -1,1 +1,1 @@
-001132	2022-01-09T11:50:36	refactor(build): shorten critical section
+001133	2022-01-09T12:10:16	chore(deps): move constants to module
