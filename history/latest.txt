@@ -1,1 +1,1 @@
-001123	2022-01-09T10:08:09	build(api): verify checksum before write
+001124	2022-01-09T10:27:12	ci(deps): pin dependency range
