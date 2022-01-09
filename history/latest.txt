@@ -1,1 +1,1 @@
-001120	2022-01-09T09:33:01	chore(store): document error codes
+001121	2022-01-09T09:53:36	build(runtime): add schema version field
