@@ -1,1 +1,1 @@
-001140	2022-01-09T13:59:46	fix(store): extract shared serializer
+001141	2022-01-09T14:11:52	feat(store): cache resolved config
