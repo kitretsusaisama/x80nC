@@ -1,1 +1,1 @@
-001122	2022-01-09T10:00:54	ci(api): add compat shim
+001123	2022-01-09T10:08:09	build(api): verify checksum before write
