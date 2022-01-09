@@ -1,1 +1,1 @@
-001152	2022-01-09T16:49:13	refactor(build): pin dependency range
+001153	2022-01-09T17:09:13	ci(deps): add schema version field
