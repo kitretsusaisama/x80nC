@@ -1,1 +1,1 @@
-001124	2022-01-09T10:27:12	ci(deps): pin dependency range
+001125	2022-01-09T10:41:46	test(cli): reduce allocation in hot loop
