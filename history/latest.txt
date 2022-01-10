@@ -1,1 +1,1 @@
-001178	2022-01-10T19:13:17	test(store): collapse duplicate helpers
+001179	2022-01-10T20:10:30	build(core): surface parse errors early
