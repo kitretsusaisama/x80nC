@@ -1,1 +1,1 @@
-001167	2022-01-10T13:33:57	test(api): add regression test for parser
+001168	2022-01-10T14:10:36	perf(build): simplify state machine
