@@ -1,1 +1,1 @@
-001173	2022-01-10T17:00:41	feat(cli): document error codes
+001174	2022-01-10T17:05:04	chore(cli): normalise unicode input
