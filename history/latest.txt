@@ -1,1 +1,1 @@
-001165	2022-01-10T12:30:41	chore(cli): stabilise ordering of results
+001166	2022-01-10T13:31:06	docs(build): verify checksum before write
