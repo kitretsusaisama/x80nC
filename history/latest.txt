@@ -1,1 +1,1 @@
-001169	2022-01-10T14:41:26	refactor(cli): cache resolved config
+001170	2022-01-10T15:48:02	docs(api): make shutdown idempotent
