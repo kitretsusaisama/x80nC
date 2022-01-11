@@ -1,1 +1,1 @@
-001236	2022-01-11T19:13:09	test(core): move constants to module
+001237	2022-01-11T19:17:56	style(api): simplify state machine
