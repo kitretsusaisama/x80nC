@@ -1,1 +1,1 @@
-001190	2022-01-11T13:41:58	refactor(core): document error codes
+001191	2022-01-11T13:43:17	refactor(deps): shorten critical section
