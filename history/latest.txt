@@ -1,1 +1,1 @@
-001247	2022-01-11T20:18:47	docs(cli): move constants to module
+001248	2022-01-11T20:20:17	style(core): verify checksum before write
