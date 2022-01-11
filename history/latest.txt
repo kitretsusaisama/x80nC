@@ -1,1 +1,1 @@
-001233	2022-01-11T18:52:20	refactor(deps): add guard for stale cursor
+001234	2022-01-11T19:00:29	refactor(core): add missing null check
