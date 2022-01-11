@@ -1,1 +1,1 @@
-001192	2022-01-11T13:46:52	style(store): add bench for sort path
+001193	2022-01-11T13:59:19	chore(deps): surface parse errors early
