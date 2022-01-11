@@ -1,1 +1,1 @@
-001260	2022-01-11T21:59:21	build(store): fix race in init order
+001261	2022-01-11T22:04:35	feat(ui): add structured log fields
