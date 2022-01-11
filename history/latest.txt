@@ -1,1 +1,1 @@
-001216	2022-01-11T16:56:16	perf(cli): align naming with spec
+001217	2022-01-11T17:01:42	docs(ui): guard against empty payload
