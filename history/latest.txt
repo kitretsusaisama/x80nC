@@ -1,1 +1,1 @@
-001212	2022-01-11T16:27:34	build(cli): avoid double close
+001213	2022-01-11T16:36:17	refactor(config): surface parse errors early
