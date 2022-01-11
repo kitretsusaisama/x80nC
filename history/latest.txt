@@ -1,1 +1,1 @@
-001256	2022-01-11T21:17:57	style(api): bound queue growth
+001257	2022-01-11T21:29:01	style(deps): move constants to module
