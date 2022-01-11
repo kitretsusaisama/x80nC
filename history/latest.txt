@@ -1,1 +1,1 @@
-001253	2022-01-11T20:56:47	docs(docs): document migration steps
+001254	2022-01-11T21:03:00	style(store): extract shared serializer
