@@ -1,1 +1,1 @@
-001248	2022-01-11T20:20:17	style(core): verify checksum before write
+001249	2022-01-11T20:29:23	feat(cli): add retry backoff to client
