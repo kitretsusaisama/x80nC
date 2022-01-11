@@ -1,1 +1,1 @@
-001234	2022-01-11T19:00:29	refactor(core): add missing null check
+001235	2022-01-11T19:02:02	chore(core): guard against empty payload
