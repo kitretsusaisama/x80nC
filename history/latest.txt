@@ -1,1 +1,1 @@
-001227	2022-01-11T18:06:32	perf(ui): add regression test for parser
+001228	2022-01-11T18:07:41	perf(runtime): make shutdown idempotent
