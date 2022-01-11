@@ -1,1 +1,1 @@
-001228	2022-01-11T18:07:41	perf(runtime): make shutdown idempotent
+001229	2022-01-11T18:16:25	fix(deps): pin dependency range
