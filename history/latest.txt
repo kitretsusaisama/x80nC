@@ -1,1 +1,1 @@
-001223	2022-01-11T17:41:24	feat(docs): batch writes before flush
+001224	2022-01-11T17:45:02	fix(store): document migration steps
