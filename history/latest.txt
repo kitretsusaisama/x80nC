@@ -1,1 +1,1 @@
-001194	2022-01-11T14:00:04	style(build): batch writes before flush
+001195	2022-01-11T14:08:39	refactor(build): align naming with spec
