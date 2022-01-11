@@ -1,1 +1,1 @@
-001232	2022-01-11T18:40:05	refactor(core): drop deprecated option alias
+001233	2022-01-11T18:52:20	refactor(deps): add guard for stale cursor
