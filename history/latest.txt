@@ -1,1 +1,1 @@
-001193	2022-01-11T13:59:19	chore(deps): surface parse errors early
+001194	2022-01-11T14:00:04	style(build): batch writes before flush
