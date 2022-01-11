@@ -1,1 +1,1 @@
-001225	2022-01-11T17:51:06	build(store): pin dependency range
+001226	2022-01-11T18:00:12	perf(api): normalise unicode input
