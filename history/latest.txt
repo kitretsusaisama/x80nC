@@ -1,1 +1,1 @@
-001201	2022-01-11T14:45:10	perf(core): add schema version field
+001202	2022-01-11T14:52:47	test(docs): stabilise ordering of results
