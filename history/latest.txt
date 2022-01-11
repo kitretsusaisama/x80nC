@@ -1,1 +1,1 @@
-001226	2022-01-11T18:00:12	perf(api): normalise unicode input
+001227	2022-01-11T18:06:32	perf(ui): add regression test for parser
