@@ -1,1 +1,1 @@
-001187	2022-01-11T13:33:54	perf(store): align naming with spec
+001188	2022-01-11T13:35:55	style(cli): verify checksum before write
