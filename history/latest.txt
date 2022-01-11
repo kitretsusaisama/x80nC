@@ -1,1 +1,1 @@
-001189	2022-01-11T13:39:25	build(build): extract shared serializer
+001190	2022-01-11T13:41:58	refactor(core): document error codes
