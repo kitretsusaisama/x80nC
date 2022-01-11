@@ -1,1 +1,1 @@
-001204	2022-01-11T15:11:00	build(runtime): add timeout to outbound call
+001205	2022-01-11T15:22:18	docs(cli): add retry backoff to client
