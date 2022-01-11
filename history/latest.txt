@@ -1,1 +1,1 @@
-001196	2022-01-11T14:12:50	fix(build): fix off-by-one in pagination
+001197	2022-01-11T14:17:31	chore(deps): add compat shim
