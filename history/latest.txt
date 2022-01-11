@@ -1,1 +1,1 @@
-001261	2022-01-11T22:04:35	feat(ui): add structured log fields
+001262	2022-01-11T22:07:15	fix(config): split loader from parser
