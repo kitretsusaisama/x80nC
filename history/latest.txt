@@ -1,1 +1,1 @@
-001220	2022-01-11T17:19:44	feat(store): fix off-by-one in pagination
+001221	2022-01-11T17:27:47	docs(docs): extract shared serializer
