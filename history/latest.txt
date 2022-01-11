@@ -1,1 +1,1 @@
-001246	2022-01-11T20:12:33	fix(config): document error codes
+001247	2022-01-11T20:18:47	docs(cli): move constants to module
