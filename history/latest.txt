@@ -1,1 +1,1 @@
-001243	2022-01-11T19:49:13	feat(config): add compat shim
+001244	2022-01-11T19:57:14	feat(docs): batch writes before flush
