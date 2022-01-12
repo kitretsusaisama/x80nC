@@ -1,1 +1,1 @@
-001262	2022-01-11T22:07:15	fix(config): split loader from parser
+001263	2022-01-12T11:48:40	build(docs): drop deprecated option alias
