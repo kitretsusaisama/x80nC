@@ -1,1 +1,1 @@
-001264	2022-01-12T12:07:55	chore(config): pin dependency range
+001265	2022-01-12T13:27:16	style(store): add structured log fields
