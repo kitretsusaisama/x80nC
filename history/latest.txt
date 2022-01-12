@@ -1,1 +1,1 @@
-001266	2022-01-12T16:32:08	ci(store): fix off-by-one in pagination
+001267	2022-01-12T18:18:39	ci(api): surface parse errors early
