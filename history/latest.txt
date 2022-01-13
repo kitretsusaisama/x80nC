@@ -1,1 +1,1 @@
-001270	2022-01-13T13:22:02	style(ui): avoid double close
+001271	2022-01-13T13:31:19	fix(api): add guard for stale cursor
