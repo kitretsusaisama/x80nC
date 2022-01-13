@@ -1,1 +1,1 @@
-001291	2022-01-13T19:33:20	chore(runtime): tighten input validation
+001292	2022-01-13T19:40:55	perf(config): pin dependency range
