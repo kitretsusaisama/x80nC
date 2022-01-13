@@ -1,1 +1,1 @@
-001269	2022-01-13T13:21:17	test(ui): document migration steps
+001270	2022-01-13T13:22:02	style(ui): avoid double close
