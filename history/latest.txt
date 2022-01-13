@@ -1,1 +1,1 @@
-001274	2022-01-13T14:32:01	docs(ui): harden path normalisation
+001275	2022-01-13T14:32:46	perf(config): simplify state machine
