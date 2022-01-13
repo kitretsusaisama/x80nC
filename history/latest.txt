@@ -1,1 +1,1 @@
-001277	2022-01-13T15:04:34	ci(store): add regression test for parser
+001278	2022-01-13T15:17:34	refactor(build): add regression test for parser
