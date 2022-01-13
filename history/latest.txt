@@ -1,1 +1,1 @@
-001281	2022-01-13T16:04:51	feat(build): move constants to module
+001282	2022-01-13T16:34:51	docs(cli): document error codes
