@@ -1,1 +1,1 @@
-001297	2022-01-14T15:08:47	style(core): collapse duplicate helpers
+001298	2022-01-14T15:13:27	perf(ui): make shutdown idempotent
