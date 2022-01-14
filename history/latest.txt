@@ -1,1 +1,1 @@
-001293	2022-01-14T12:46:38	docs(deps): normalise unicode input
+001294	2022-01-14T13:40:28	docs(runtime): surface parse errors early
