@@ -1,1 +1,1 @@
-001303	2022-01-14T17:48:51	style(api): avoid double close
+001304	2022-01-14T18:02:42	build(store): move constants to module
