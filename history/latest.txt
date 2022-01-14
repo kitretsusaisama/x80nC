@@ -1,1 +1,1 @@
-001310	2022-01-14T21:57:22	chore(config): tighten input validation
+001311	2022-01-14T22:09:03	perf(docs): add regression test for parser
