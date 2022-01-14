@@ -1,1 +1,1 @@
-001302	2022-01-14T17:36:36	feat(cli): harden path normalisation
+001303	2022-01-14T17:48:51	style(api): avoid double close
