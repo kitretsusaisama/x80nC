@@ -1,1 +1,1 @@
-001330	2022-01-15T15:26:14	fix(runtime): fix off-by-one in pagination
+001331	2022-01-15T15:36:35	docs(config): document error codes
