@@ -1,1 +1,1 @@
-001338	2022-01-15T17:00:58	style(config): align naming with spec
+001339	2022-01-15T17:06:27	style(docs): surface parse errors early
