@@ -1,1 +1,1 @@
-001312	2022-01-15T11:51:10	style(api): document error codes
+001313	2022-01-15T11:55:26	perf(core): add integration fixture
