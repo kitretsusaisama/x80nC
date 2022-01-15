@@ -1,1 +1,1 @@
-001341	2022-01-15T17:19:59	chore(ui): add regression test for parser
+001342	2022-01-15T17:32:26	build(store): add structured log fields
