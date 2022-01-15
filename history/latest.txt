@@ -1,1 +1,1 @@
-001361	2022-01-15T20:39:48	fix(ui): bound queue growth
+001362	2022-01-15T20:55:06	refactor(core): reduce allocation in hot loop
