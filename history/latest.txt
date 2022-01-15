@@ -1,1 +1,1 @@
-001313	2022-01-15T11:55:26	perf(core): add integration fixture
+001314	2022-01-15T12:01:03	feat(api): extract shared serializer
