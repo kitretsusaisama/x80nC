@@ -1,1 +1,1 @@
-001360	2022-01-15T20:16:20	ci(ui): shorten critical section
+001361	2022-01-15T20:39:48	fix(ui): bound queue growth
