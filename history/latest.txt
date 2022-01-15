@@ -1,1 +1,1 @@
-001362	2022-01-15T20:55:06	refactor(core): reduce allocation in hot loop
+001363	2022-01-15T21:02:12	feat(build): avoid double close
