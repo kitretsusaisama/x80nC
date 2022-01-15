@@ -1,1 +1,1 @@
-001336	2022-01-15T16:39:34	feat(api): add regression test for parser
+001337	2022-01-15T16:50:57	chore(ui): add missing null check
