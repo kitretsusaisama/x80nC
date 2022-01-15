@@ -1,1 +1,1 @@
-001345	2022-01-15T17:54:12	ci(runtime): add timeout to outbound call
+001346	2022-01-15T18:02:42	fix(core): add schema version field
