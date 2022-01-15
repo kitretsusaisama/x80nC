@@ -1,1 +1,1 @@
-001355	2022-01-15T19:40:17	fix(store): verify checksum before write
+001356	2022-01-15T19:43:24	build(deps): add integration fixture
