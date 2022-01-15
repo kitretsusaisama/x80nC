@@ -1,1 +1,1 @@
-001323	2022-01-15T13:57:24	style(docs): pin dependency range
+001324	2022-01-15T14:03:01	docs(core): add retry backoff to client
