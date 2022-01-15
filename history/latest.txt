@@ -1,1 +1,1 @@
-001321	2022-01-15T13:37:24	build(docs): document error codes
+001322	2022-01-15T13:43:40	perf(docs): add timeout to outbound call
