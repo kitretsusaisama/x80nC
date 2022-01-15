@@ -1,1 +1,1 @@
-001354	2022-01-15T19:16:48	docs(cli): add compat shim
+001355	2022-01-15T19:40:17	fix(store): verify checksum before write
