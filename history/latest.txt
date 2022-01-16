@@ -1,1 +1,1 @@
-001368	2022-01-15T22:10:43	style(api): guard against empty payload
+001369	2022-01-16T12:35:31	refactor(cli): replace magic number with constant
