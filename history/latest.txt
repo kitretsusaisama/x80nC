@@ -1,1 +1,1 @@
-001371	2022-01-16T13:38:16	feat(build): add schema version field
+001372	2022-01-16T13:48:46	perf(api): add missing null check
