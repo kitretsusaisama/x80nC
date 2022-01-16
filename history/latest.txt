@@ -1,1 +1,1 @@
-001382	2022-01-16T17:47:25	fix(build): document error codes
+001383	2022-01-16T18:13:56	docs(runtime): batch writes before flush
