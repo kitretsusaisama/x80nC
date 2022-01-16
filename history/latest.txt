@@ -1,1 +1,1 @@
-001370	2022-01-16T13:10:47	fix(deps): drop deprecated option alias
+001371	2022-01-16T13:38:16	feat(build): add schema version field
