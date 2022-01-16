@@ -1,1 +1,1 @@
-001383	2022-01-16T18:13:56	docs(runtime): batch writes before flush
+001384	2022-01-16T18:44:14	ci(store): add guard for stale cursor
