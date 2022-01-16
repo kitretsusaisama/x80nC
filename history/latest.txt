@@ -1,1 +1,1 @@
-001378	2022-01-16T16:52:43	style(build): fix incorrect default
+001379	2022-01-16T17:13:56	fix(cli): shorten critical section
