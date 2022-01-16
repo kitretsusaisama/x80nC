@@ -1,1 +1,1 @@
-001381	2022-01-16T17:20:21	feat(runtime): add schema version field
+001382	2022-01-16T17:47:25	fix(build): document error codes
