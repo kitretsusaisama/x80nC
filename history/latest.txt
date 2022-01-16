@@ -1,1 +1,1 @@
-001369	2022-01-16T12:35:31	refactor(cli): replace magic number with constant
+001370	2022-01-16T13:10:47	fix(deps): drop deprecated option alias
