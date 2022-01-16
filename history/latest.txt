@@ -1,1 +1,1 @@
-001376	2022-01-16T15:49:22	build(api): add integration fixture
+001377	2022-01-16T16:22:13	refactor(deps): add missing null check
