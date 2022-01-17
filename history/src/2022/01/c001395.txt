@@ -1,0 +1,3 @@
+2022-01-17T12:02:47 fix(build)
+fix(build): add guard for stale cursor
+synthetic commit 1395/60000

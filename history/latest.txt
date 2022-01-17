@@ -1,1 +1,1 @@
-001394	2022-01-17T11:52:47	ci(cli): collapse duplicate helpers
+001395	2022-01-17T12:02:47	fix(build): add guard for stale cursor
