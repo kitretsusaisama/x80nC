@@ -1,1 +1,1 @@
-001424	2022-01-17T16:19:17	docs(cli): add guard for stale cursor
+001425	2022-01-17T16:29:41	feat(config): add guard for stale cursor
