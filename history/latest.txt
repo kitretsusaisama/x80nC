@@ -1,1 +1,1 @@
-001408	2022-01-17T13:57:48	refactor(runtime): tighten input validation
+001409	2022-01-17T14:04:17	build(core): verify checksum before write
