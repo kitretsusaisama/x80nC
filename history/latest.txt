@@ -1,1 +1,1 @@
-001389	2022-01-17T11:14:36	chore(docs): tighten input validation
+001390	2022-01-17T11:28:59	fix(deps): add missing null check
