@@ -1,1 +1,1 @@
-001403	2022-01-17T13:14:12	build(ui): normalise unicode input
+001404	2022-01-17T13:22:36	build(docs): extract shared serializer
