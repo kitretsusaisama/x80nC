@@ -1,1 +1,1 @@
-001445	2022-01-17T19:13:52	chore(config): add compat shim
+001446	2022-01-17T19:19:28	test(store): batch writes before flush
