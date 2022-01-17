@@ -1,1 +1,1 @@
-001390	2022-01-17T11:28:59	fix(deps): add missing null check
+001391	2022-01-17T11:30:32	refactor(docs): align naming with spec
