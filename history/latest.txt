@@ -1,1 +1,1 @@
-001400	2022-01-17T12:40:55	feat(build): harden path normalisation
+001401	2022-01-17T12:55:33	feat(core): add guard for stale cursor
