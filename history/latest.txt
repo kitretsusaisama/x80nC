@@ -1,1 +1,1 @@
-001462	2022-01-17T21:18:10	docs(deps): batch writes before flush
+001463	2022-01-17T21:33:07	docs(config): drop deprecated option alias
