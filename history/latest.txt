@@ -1,1 +1,1 @@
-001426	2022-01-17T16:44:48	docs(runtime): extract shared serializer
+001427	2022-01-17T16:49:44	style(runtime): fix race in init order
