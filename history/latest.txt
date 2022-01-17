@@ -1,1 +1,1 @@
-001406	2022-01-17T13:42:33	refactor(api): add bench for sort path
+001407	2022-01-17T13:44:39	docs(api): make shutdown idempotent
