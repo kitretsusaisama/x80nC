@@ -1,1 +1,1 @@
-001432	2022-01-17T17:29:27	ci(api): add schema version field
+001433	2022-01-17T17:42:27	feat(api): add missing null check
