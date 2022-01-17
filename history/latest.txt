@@ -1,1 +1,1 @@
-001439	2022-01-17T18:06:53	feat(docs): replace magic number with constant
+001440	2022-01-17T18:14:05	feat(core): simplify state machine
