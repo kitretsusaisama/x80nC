@@ -1,1 +1,1 @@
-001387	2022-01-17T10:58:53	build(core): guard against empty payload
+001388	2022-01-17T11:08:33	feat(docs): drop deprecated option alias
