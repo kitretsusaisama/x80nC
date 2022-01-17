@@ -1,1 +1,1 @@
-001404	2022-01-17T13:22:36	build(docs): extract shared serializer
+001405	2022-01-17T13:37:32	chore(docs): batch writes before flush
