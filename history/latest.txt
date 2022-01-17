@@ -1,1 +1,1 @@
-001416	2022-01-17T15:05:51	test(runtime): avoid double close
+001417	2022-01-17T15:20:47	style(api): make shutdown idempotent
