@@ -1,1 +1,1 @@
-001437	2022-01-17T18:00:31	docs(docs): fix incorrect default
+001438	2022-01-17T18:02:04	feat(core): reduce allocation in hot loop
