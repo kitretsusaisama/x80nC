@@ -1,1 +1,1 @@
-001443	2022-01-17T18:49:18	docs(ui): fix race in init order
+001444	2022-01-17T19:05:00	chore(cli): cache resolved config
