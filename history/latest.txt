@@ -1,1 +1,1 @@
-001401	2022-01-17T12:55:33	feat(core): add guard for stale cursor
+001402	2022-01-17T12:59:39	feat(config): document error codes
