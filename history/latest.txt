@@ -1,1 +1,1 @@
-001458	2022-01-17T20:57:21	ci(runtime): align naming with spec
+001459	2022-01-17T20:59:27	ci(ui): verify checksum before write
