@@ -1,1 +1,1 @@
-001419	2022-01-17T15:30:57	refactor(cli): pin dependency range
+001420	2022-01-17T15:40:10	refactor(ui): add schema version field
