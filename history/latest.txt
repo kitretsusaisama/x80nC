@@ -1,1 +1,1 @@
-001454	2022-01-17T20:21:21	docs(deps): reduce allocation in hot loop
+001455	2022-01-17T20:30:34	perf(deps): add missing null check
