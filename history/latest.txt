@@ -1,1 +1,1 @@
-001442	2022-01-17T18:39:07	chore(config): reduce allocation in hot loop
+001443	2022-01-17T18:49:18	docs(ui): fix race in init order
