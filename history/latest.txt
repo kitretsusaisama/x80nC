@@ -1,1 +1,1 @@
-001392	2022-01-17T11:34:47	ci(deps): cache resolved config
+001393	2022-01-17T11:41:19	feat(build): surface parse errors early
