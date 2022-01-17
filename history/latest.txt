@@ -1,1 +1,1 @@
-001396	2022-01-17T12:05:30	fix(store): batch writes before flush
+001397	2022-01-17T12:16:44	ci(deps): stabilise ordering of results
