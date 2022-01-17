@@ -1,1 +1,1 @@
-001447	2022-01-17T19:21:11	test(store): remove dead branch
+001448	2022-01-17T19:35:47	ci(docs): move constants to module
