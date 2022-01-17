@@ -1,1 +1,1 @@
-001398	2022-01-17T12:27:56	style(deps): add schema version field
+001399	2022-01-17T12:35:46	fix(store): shorten critical section
