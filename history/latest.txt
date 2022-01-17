@@ -1,1 +1,1 @@
-001434	2022-01-17T17:45:41	refactor(store): add schema version field
+001435	2022-01-17T17:46:51	perf(core): tighten input validation
