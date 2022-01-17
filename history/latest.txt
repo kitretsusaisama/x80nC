@@ -1,1 +1,1 @@
-001460	2022-01-17T21:05:18	perf(config): align naming with spec
+001461	2022-01-17T21:08:29	build(cli): tighten input validation
