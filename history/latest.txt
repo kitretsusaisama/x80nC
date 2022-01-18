@@ -1,1 +1,1 @@
-001469	2022-01-18T12:01:31	fix(runtime): document migration steps
+001470	2022-01-18T12:25:35	ci(ui): shorten critical section
