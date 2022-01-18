@@ -1,1 +1,1 @@
-001464	2022-01-17T21:43:37	fix(core): batch writes before flush
+001465	2022-01-18T10:01:21	chore(api): shorten critical section
