@@ -1,1 +1,1 @@
-001466	2022-01-18T10:34:09	feat(api): verify checksum before write
+001467	2022-01-18T10:57:30	chore(api): add retry backoff to client
