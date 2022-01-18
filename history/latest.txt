@@ -1,1 +1,1 @@
-001467	2022-01-18T10:57:30	chore(api): add retry backoff to client
+001468	2022-01-18T11:47:09	chore(config): add structured log fields
