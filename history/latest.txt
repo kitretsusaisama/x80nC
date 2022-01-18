@@ -1,1 +1,1 @@
-001465	2022-01-18T10:01:21	chore(api): shorten critical section
+001466	2022-01-18T10:34:09	feat(api): verify checksum before write
