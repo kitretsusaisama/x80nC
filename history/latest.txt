@@ -1,1 +1,1 @@
-001483	2022-01-18T20:53:30	build(runtime): make shutdown idempotent
+001484	2022-01-18T21:13:23	build(core): add compat shim
