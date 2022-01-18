@@ -1,1 +1,1 @@
-001476	2022-01-18T16:14:13	fix(store): cache resolved config
+001477	2022-01-18T17:09:58	chore(core): add guard for stale cursor
