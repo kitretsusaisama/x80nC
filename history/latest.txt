@@ -1,1 +1,1 @@
-001514	2022-01-19T13:16:18	build(deps): add structured log fields
+001515	2022-01-19T13:17:03	build(store): surface parse errors early
