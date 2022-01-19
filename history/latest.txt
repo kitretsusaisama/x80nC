@@ -1,1 +1,1 @@
-001487	2022-01-19T09:17:39	test(ui): pin dependency range
+001488	2022-01-19T09:24:52	chore(core): make shutdown idempotent
