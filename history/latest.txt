@@ -1,1 +1,1 @@
-001499	2022-01-19T10:43:30	build(api): drop deprecated option alias
+001500	2022-01-19T10:54:21	perf(ui): make shutdown idempotent
