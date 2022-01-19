@@ -1,1 +1,1 @@
-001526	2022-01-19T14:51:08	style(store): add regression test for parser
+001527	2022-01-19T14:52:39	perf(core): normalise unicode input
