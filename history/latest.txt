@@ -1,1 +1,1 @@
-001551	2022-01-19T18:59:58	fix(core): add structured log fields
+001552	2022-01-19T19:01:04	refactor(deps): document error codes
