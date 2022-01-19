@@ -1,1 +1,1 @@
-001512	2022-01-19T13:01:26	style(cli): bound queue growth
+001513	2022-01-19T13:09:51	build(docs): add retry backoff to client
