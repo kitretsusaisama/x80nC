@@ -1,1 +1,1 @@
-001516	2022-01-19T13:26:29	style(store): avoid double close
+001517	2022-01-19T13:40:50	refactor(deps): surface parse errors early
