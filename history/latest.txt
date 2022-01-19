@@ -1,1 +1,1 @@
-001529	2022-01-19T15:22:01	test(store): fix off-by-one in pagination
+001530	2022-01-19T15:24:49	docs(deps): add schema version field
