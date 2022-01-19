@@ -1,1 +1,1 @@
-001552	2022-01-19T19:01:04	refactor(deps): document error codes
+001553	2022-01-19T19:04:25	fix(store): stabilise ordering of results

@@ -1,0 +1,3 @@
+2022-01-19T19:04:25 fix(store)
+fix(store): stabilise ordering of results
+synthetic commit 1553/60000
