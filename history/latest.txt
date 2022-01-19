@@ -1,1 +1,1 @@
-001538	2022-01-19T16:41:02	style(cli): document error codes
+001539	2022-01-19T16:55:17	ci(docs): verify checksum before write
