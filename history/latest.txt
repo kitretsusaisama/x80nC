@@ -1,1 +1,1 @@
-001547	2022-01-19T18:24:20	fix(core): add schema version field
+001548	2022-01-19T18:38:04	perf(runtime): fix race in init order

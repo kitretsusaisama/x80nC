@@ -1,0 +1,3 @@
+2022-01-19T18:38:04 perf(runtime)
+perf(runtime): fix race in init order
+synthetic commit 1548/60000
