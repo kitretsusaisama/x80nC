@@ -1,1 +1,1 @@
-001484	2022-01-18T21:13:23	build(core): add compat shim
+001485	2022-01-19T09:14:14	chore(core): tighten input validation
