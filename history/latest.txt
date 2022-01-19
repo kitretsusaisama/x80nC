@@ -1,1 +1,1 @@
-001491	2022-01-19T09:33:31	docs(docs): stabilise ordering of results
+001492	2022-01-19T09:40:46	build(store): add compat shim
