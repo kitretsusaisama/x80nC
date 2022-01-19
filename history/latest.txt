@@ -1,1 +1,1 @@
-001521	2022-01-19T14:16:48	chore(store): verify checksum before write
+001522	2022-01-19T14:21:38	feat(api): tighten input validation
