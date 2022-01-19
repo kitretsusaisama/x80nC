@@ -1,1 +1,1 @@
-001507	2022-01-19T12:11:58	feat(runtime): add regression test for parser
+001508	2022-01-19T12:28:17	perf(store): cache resolved config
