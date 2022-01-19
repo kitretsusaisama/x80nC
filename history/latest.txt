@@ -1,1 +1,1 @@
-001497	2022-01-19T10:16:59	feat(ui): replace magic number with constant
+001498	2022-01-19T10:27:17	ci(docs): add retry backoff to client
