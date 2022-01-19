@@ -1,1 +1,1 @@
-001546	2022-01-19T18:10:10	ci(deps): guard against empty payload
+001547	2022-01-19T18:24:20	fix(core): add schema version field
