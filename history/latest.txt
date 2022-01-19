@@ -1,1 +1,1 @@
-001520	2022-01-19T14:10:16	fix(docs): extract shared serializer
+001521	2022-01-19T14:16:48	chore(store): verify checksum before write
