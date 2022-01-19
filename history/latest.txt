@@ -1,1 +1,1 @@
-001542	2022-01-19T17:36:47	build(ui): drop deprecated option alias
+001543	2022-01-19T17:42:22	test(api): add regression test for parser
