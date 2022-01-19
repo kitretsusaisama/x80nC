@@ -1,1 +1,1 @@
-001541	2022-01-19T17:23:25	build(config): clean up unused imports
+001542	2022-01-19T17:36:47	build(ui): drop deprecated option alias
