@@ -1,1 +1,1 @@
-001536	2022-01-19T16:26:15	style(store): make shutdown idempotent
+001537	2022-01-19T16:33:57	style(ui): normalise unicode input
