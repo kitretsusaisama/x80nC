@@ -1,1 +1,1 @@
-001548	2022-01-19T18:38:04	perf(runtime): fix race in init order
+001549	2022-01-19T18:39:06	build(cli): align naming with spec
