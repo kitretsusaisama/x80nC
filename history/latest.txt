@@ -1,1 +1,1 @@
-001511	2022-01-19T12:58:07	fix(build): shorten critical section
+001512	2022-01-19T13:01:26	style(cli): bound queue growth
