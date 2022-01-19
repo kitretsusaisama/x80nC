@@ -1,1 +1,1 @@
-001510	2022-01-19T12:43:44	refactor(docs): fix race in init order
+001511	2022-01-19T12:58:07	fix(build): shorten critical section
