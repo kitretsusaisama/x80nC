@@ -1,1 +1,1 @@
-001494	2022-01-19T09:55:54	perf(config): add integration fixture
+001495	2022-01-19T10:00:21	build(core): guard against empty payload
