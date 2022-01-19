@@ -1,1 +1,1 @@
-001522	2022-01-19T14:21:38	feat(api): tighten input validation
+001523	2022-01-19T14:33:39	fix(api): fix race in init order
