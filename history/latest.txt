@@ -1,1 +1,1 @@
-001532	2022-01-19T15:43:56	chore(core): add retry backoff to client
+001533	2022-01-19T15:56:54	chore(build): simplify state machine
