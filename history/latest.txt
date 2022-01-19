@@ -1,1 +1,1 @@
-001535	2022-01-19T16:23:58	fix(api): guard against empty payload
+001536	2022-01-19T16:26:15	style(store): make shutdown idempotent
