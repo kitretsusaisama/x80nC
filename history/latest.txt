@@ -1,1 +1,1 @@
-001528	2022-01-19T15:06:47	ci(config): document migration steps
+001529	2022-01-19T15:22:01	test(store): fix off-by-one in pagination
