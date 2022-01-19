@@ -1,1 +1,1 @@
-001492	2022-01-19T09:40:46	build(store): add compat shim
+001493	2022-01-19T09:41:56	build(ui): move constants to module
