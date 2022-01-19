@@ -1,1 +1,1 @@
-001500	2022-01-19T10:54:21	perf(ui): make shutdown idempotent
+001501	2022-01-19T11:01:12	fix(deps): split loader from parser
