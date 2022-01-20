@@ -1,1 +1,1 @@
-001574	2022-01-20T14:20:41	feat(store): add bench for sort path
+001575	2022-01-20T14:25:38	test(config): avoid double close
