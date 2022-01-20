@@ -1,1 +1,1 @@
-001553	2022-01-19T19:04:25	fix(store): stabilise ordering of results
+001554	2022-01-20T10:48:27	test(build): pin dependency range
