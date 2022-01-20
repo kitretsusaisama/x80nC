@@ -1,1 +1,1 @@
-001567	2022-01-20T13:13:46	test(store): extract shared serializer
+001568	2022-01-20T13:25:29	refactor(docs): add regression test for parser
