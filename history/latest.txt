@@ -1,1 +1,1 @@
-001575	2022-01-20T14:25:38	test(config): avoid double close
+001576	2022-01-20T14:44:30	perf(deps): fix incorrect default
