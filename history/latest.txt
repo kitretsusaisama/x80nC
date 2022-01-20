@@ -1,1 +1,1 @@
-001600	2022-01-20T20:15:05	test(api): avoid double close
+001601	2022-01-20T20:16:27	docs(cli): add schema version field
