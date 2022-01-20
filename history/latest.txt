@@ -1,1 +1,1 @@
-001571	2022-01-20T13:41:17	feat(runtime): add schema version field
+001572	2022-01-20T13:58:17	perf(cli): batch writes before flush
