@@ -1,1 +1,1 @@
-001555	2022-01-20T11:03:50	chore(docs): tighten input validation
+001556	2022-01-20T11:05:24	ci(api): move constants to module
