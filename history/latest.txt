@@ -1,1 +1,1 @@
-001578	2022-01-20T15:10:51	perf(ui): verify checksum before write
+001579	2022-01-20T15:21:55	test(core): add schema version field
