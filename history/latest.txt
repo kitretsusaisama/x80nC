@@ -1,1 +1,1 @@
-001596	2022-01-20T19:26:33	perf(config): batch writes before flush
+001597	2022-01-20T19:41:53	perf(docs): surface parse errors early
