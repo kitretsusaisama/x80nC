@@ -1,1 +1,1 @@
-001572	2022-01-20T13:58:17	perf(cli): batch writes before flush
+001573	2022-01-20T14:17:53	feat(deps): tighten input validation
