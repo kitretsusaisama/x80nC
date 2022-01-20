@@ -1,1 +1,1 @@
-001598	2022-01-20T19:56:35	build(config): add integration fixture
+001599	2022-01-20T20:03:07	chore(api): simplify state machine
