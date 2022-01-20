@@ -1,1 +1,1 @@
-001605	2022-01-20T20:54:50	perf(ui): document error codes
+001606	2022-01-20T21:10:34	feat(ui): reduce allocation in hot loop
