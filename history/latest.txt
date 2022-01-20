@@ -1,1 +1,1 @@
-001606	2022-01-20T21:10:34	feat(ui): reduce allocation in hot loop
+001607	2022-01-20T21:21:15	chore(store): simplify state machine
