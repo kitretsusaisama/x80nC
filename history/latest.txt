@@ -1,1 +1,1 @@
-001570	2022-01-20T13:40:04	test(core): simplify state machine
+001571	2022-01-20T13:41:17	feat(runtime): add schema version field
