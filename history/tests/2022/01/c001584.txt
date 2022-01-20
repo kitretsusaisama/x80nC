@@ -1,0 +1,3 @@
+2022-01-20T16:50:58 test(ui)
+test(ui): make shutdown idempotent
+synthetic commit 1584/60000
