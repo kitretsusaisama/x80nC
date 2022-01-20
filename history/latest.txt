@@ -1,1 +1,1 @@
-001569	2022-01-20T13:26:58	ci(ui): split loader from parser
+001570	2022-01-20T13:40:04	test(core): simplify state machine
