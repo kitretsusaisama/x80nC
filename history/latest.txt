@@ -1,1 +1,1 @@
-001556	2022-01-20T11:05:24	ci(api): move constants to module
+001557	2022-01-20T11:12:16	ci(cli): normalise unicode input
