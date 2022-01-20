@@ -1,1 +1,1 @@
-001576	2022-01-20T14:44:30	perf(deps): fix incorrect default
+001577	2022-01-20T14:53:19	feat(store): guard against empty payload
