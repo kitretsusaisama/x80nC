@@ -1,1 +1,1 @@
-001588	2022-01-20T17:39:01	feat(runtime): reduce allocation in hot loop
+001589	2022-01-20T17:51:21	fix(runtime): make shutdown idempotent
