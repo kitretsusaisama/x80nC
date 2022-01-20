@@ -1,1 +1,1 @@
-001594	2022-01-20T18:53:24	test(runtime): replace magic number with constant
+001595	2022-01-20T19:05:53	style(cli): shorten critical section
