@@ -1,1 +1,1 @@
-001563	2022-01-20T12:22:03	feat(runtime): cache resolved config
+001564	2022-01-20T12:24:48	chore(docs): avoid double close
