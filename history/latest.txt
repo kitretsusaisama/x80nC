@@ -1,1 +1,1 @@
-001566	2022-01-20T12:55:43	perf(ui): tighten input validation
+001567	2022-01-20T13:13:46	test(store): extract shared serializer
