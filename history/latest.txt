@@ -1,1 +1,1 @@
-001595	2022-01-20T19:05:53	style(cli): shorten critical section
+001596	2022-01-20T19:26:33	perf(config): batch writes before flush
