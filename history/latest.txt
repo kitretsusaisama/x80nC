@@ -1,1 +1,1 @@
-001557	2022-01-20T11:12:16	ci(cli): normalise unicode input
+001558	2022-01-20T11:29:41	test(api): add structured log fields
