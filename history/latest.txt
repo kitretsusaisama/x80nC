@@ -1,1 +1,1 @@
-001577	2022-01-20T14:53:19	feat(store): guard against empty payload
+001578	2022-01-20T15:10:51	perf(ui): verify checksum before write
