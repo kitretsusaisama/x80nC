@@ -1,1 +1,1 @@
-001633	2022-01-21T18:31:23	fix(config): add guard for stale cursor
+001634	2022-01-21T18:36:57	test(cli): simplify state machine
