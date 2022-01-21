@@ -1,1 +1,1 @@
-001624	2022-01-21T15:56:02	chore(ui): stabilise ordering of results
+001625	2022-01-21T16:07:29	chore(store): add structured log fields
