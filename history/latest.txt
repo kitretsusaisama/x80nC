@@ -1,1 +1,1 @@
-001632	2022-01-21T18:26:49	test(config): avoid double close
+001633	2022-01-21T18:31:23	fix(config): add guard for stale cursor
