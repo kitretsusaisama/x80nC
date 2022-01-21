@@ -1,1 +1,1 @@
-001615	2022-01-21T13:27:48	test(build): align naming with spec
+001616	2022-01-21T13:46:01	style(build): add guard for stale cursor
