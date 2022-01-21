@@ -1,1 +1,1 @@
-001621	2022-01-21T15:06:06	docs(deps): verify checksum before write
+001622	2022-01-21T15:14:43	perf(ui): avoid double close
