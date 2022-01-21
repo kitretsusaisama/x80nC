@@ -1,1 +1,1 @@
-001620	2022-01-21T15:03:40	build(core): harden path normalisation
+001621	2022-01-21T15:06:06	docs(deps): verify checksum before write
