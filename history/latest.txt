@@ -1,1 +1,1 @@
-001617	2022-01-21T14:05:13	feat(store): add schema version field
+001618	2022-01-21T14:17:56	fix(config): cache resolved config
