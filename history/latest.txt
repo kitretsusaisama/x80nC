@@ -1,1 +1,1 @@
-001625	2022-01-21T16:07:29	chore(store): add structured log fields
+001626	2022-01-21T16:34:52	build(core): add compat shim
