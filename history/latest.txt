@@ -1,1 +1,1 @@
-001640	2022-01-22T15:26:51	ci(cli): cache resolved config
+001641	2022-01-22T16:53:41	style(runtime): reduce allocation in hot loop
