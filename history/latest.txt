@@ -1,1 +1,1 @@
-001638	2022-01-22T09:40:17	refactor(ui): document error codes
+001639	2022-01-22T12:34:11	docs(core): surface parse errors early
