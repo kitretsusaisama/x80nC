@@ -1,1 +1,1 @@
-001641	2022-01-22T16:53:41	style(runtime): reduce allocation in hot loop
+001642	2022-01-22T16:54:26	feat(core): add regression test for parser
