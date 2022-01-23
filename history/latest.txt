@@ -1,1 +1,1 @@
-001657	2022-01-23T13:40:36	docs(store): add regression test for parser
+001658	2022-01-23T13:48:00	style(runtime): verify checksum before write
