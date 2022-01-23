@@ -1,1 +1,1 @@
-001643	2022-01-22T18:30:31	fix(cli): normalise unicode input
+001644	2022-01-23T12:34:53	refactor(build): batch writes before flush
