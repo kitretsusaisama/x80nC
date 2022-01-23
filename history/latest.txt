@@ -1,1 +1,1 @@
-001653	2022-01-23T13:26:56	feat(store): stabilise ordering of results
+001654	2022-01-23T13:30:12	refactor(core): fix incorrect default
