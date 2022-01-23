@@ -1,1 +1,1 @@
-001680	2022-01-23T15:36:55	docs(build): cache resolved config
+001681	2022-01-23T15:40:57	chore(core): drop deprecated option alias
