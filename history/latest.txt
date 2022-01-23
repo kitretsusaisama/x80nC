@@ -1,1 +1,1 @@
-001669	2022-01-23T14:41:23	refactor(ui): reduce allocation in hot loop
+001670	2022-01-23T14:45:07	refactor(core): bound queue growth
