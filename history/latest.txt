@@ -1,1 +1,1 @@
-001649	2022-01-23T13:09:15	fix(deps): stabilise ordering of results
+001650	2022-01-23T13:14:51	perf(deps): cache resolved config
