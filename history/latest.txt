@@ -1,1 +1,1 @@
-001654	2022-01-23T13:30:12	refactor(core): fix incorrect default
+001655	2022-01-23T13:38:37	fix(deps): surface parse errors early
