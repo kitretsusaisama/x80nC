@@ -1,1 +1,1 @@
-001645	2022-01-23T12:39:29	ci(store): remove dead branch
+001646	2022-01-23T12:47:21	chore(deps): move constants to module
