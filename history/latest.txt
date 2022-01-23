@@ -1,1 +1,1 @@
-001674	2022-01-23T15:09:26	refactor(cli): reduce allocation in hot loop
+001675	2022-01-23T15:12:53	test(runtime): move constants to module
