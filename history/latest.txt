@@ -1,1 +1,1 @@
-001695	2022-01-23T17:07:25	chore(api): stabilise ordering of results
+001696	2022-01-23T17:13:01	ci(core): extract shared serializer
