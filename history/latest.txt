@@ -1,1 +1,1 @@
-001686	2022-01-23T16:12:57	fix(config): batch writes before flush
+001687	2022-01-23T16:13:42	fix(docs): tighten input validation
