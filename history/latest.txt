@@ -1,1 +1,1 @@
-001671	2022-01-23T14:52:38	style(api): extract shared serializer
+001672	2022-01-23T15:01:14	perf(deps): add integration fixture
