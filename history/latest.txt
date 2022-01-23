@@ -1,1 +1,1 @@
-001651	2022-01-23T13:15:58	fix(cli): replace magic number with constant
+001652	2022-01-23T13:23:36	feat(api): batch writes before flush
