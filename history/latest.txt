@@ -1,1 +1,1 @@
-001661	2022-01-23T14:04:44	fix(runtime): add missing null check
+001662	2022-01-23T14:05:58	build(store): surface parse errors early
