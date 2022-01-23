@@ -1,1 +1,1 @@
-001687	2022-01-23T16:13:42	fix(docs): tighten input validation
+001688	2022-01-23T16:20:02	ci(api): add missing null check
