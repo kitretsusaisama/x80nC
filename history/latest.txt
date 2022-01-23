@@ -1,1 +1,1 @@
-001663	2022-01-23T14:06:56	chore(ui): add compat shim
+001664	2022-01-23T14:10:00	refactor(build): drop deprecated option alias
