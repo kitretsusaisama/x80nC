@@ -1,1 +1,1 @@
-001668	2022-01-23T14:32:41	chore(ui): surface parse errors early
+001669	2022-01-23T14:41:23	refactor(ui): reduce allocation in hot loop
