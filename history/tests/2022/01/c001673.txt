@@ -1,0 +1,3 @@
+2022-01-23T15:07:17 test(core)
+test(core): add missing null check
+synthetic commit 1673/60000
