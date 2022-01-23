@@ -1,1 +1,1 @@
-001673	2022-01-23T15:07:17	test(core): add missing null check
+001674	2022-01-23T15:09:26	refactor(cli): reduce allocation in hot loop
