@@ -1,1 +1,1 @@
-001685	2022-01-23T16:03:28	perf(build): fix incorrect default
+001686	2022-01-23T16:12:57	fix(config): batch writes before flush
