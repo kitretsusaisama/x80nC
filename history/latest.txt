@@ -1,1 +1,1 @@
-001652	2022-01-23T13:23:36	feat(api): batch writes before flush
+001653	2022-01-23T13:26:56	feat(store): stabilise ordering of results
