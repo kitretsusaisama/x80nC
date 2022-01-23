@@ -1,1 +1,1 @@
-001693	2022-01-23T16:54:06	refactor(docs): replace magic number with constant
+001694	2022-01-23T17:01:58	style(ui): add integration fixture
