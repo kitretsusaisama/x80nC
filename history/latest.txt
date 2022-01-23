@@ -1,1 +1,1 @@
-001662	2022-01-23T14:05:58	build(store): surface parse errors early
+001663	2022-01-23T14:06:56	chore(ui): add compat shim
