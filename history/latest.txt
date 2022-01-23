@@ -1,1 +1,1 @@
-001698	2022-01-23T17:26:11	perf(config): document migration steps
+001699	2022-01-23T17:35:48	ci(deps): surface parse errors early
