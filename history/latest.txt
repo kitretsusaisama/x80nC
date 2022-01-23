@@ -1,1 +1,1 @@
-001650	2022-01-23T13:14:51	perf(deps): cache resolved config
+001651	2022-01-23T13:15:58	fix(cli): replace magic number with constant
