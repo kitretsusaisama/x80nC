@@ -1,1 +1,1 @@
-001667	2022-01-23T14:29:50	feat(runtime): add missing null check
+001668	2022-01-23T14:32:41	chore(ui): surface parse errors early
