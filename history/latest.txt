@@ -1,1 +1,1 @@
-001646	2022-01-23T12:47:21	chore(deps): move constants to module
+001647	2022-01-23T12:53:34	feat(runtime): extract shared serializer
