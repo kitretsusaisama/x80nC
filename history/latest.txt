@@ -1,1 +1,1 @@
-001740	2022-01-24T17:15:44	refactor(runtime): add missing null check
+001741	2022-01-24T17:28:26	feat(docs): replace magic number with constant
