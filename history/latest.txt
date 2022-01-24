@@ -1,1 +1,1 @@
-001719	2022-01-24T14:28:32	test(ui): verify checksum before write
+001720	2022-01-24T14:36:52	refactor(docs): add retry backoff to client
