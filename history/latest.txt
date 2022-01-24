@@ -1,1 +1,1 @@
-001738	2022-01-24T16:54:58	build(api): drop deprecated option alias
+001739	2022-01-24T17:02:35	feat(cli): fix race in init order
