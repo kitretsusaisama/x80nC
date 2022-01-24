@@ -1,1 +1,1 @@
-001731	2022-01-24T16:00:37	chore(core): add regression test for parser
+001732	2022-01-24T16:08:10	style(ui): add guard for stale cursor
