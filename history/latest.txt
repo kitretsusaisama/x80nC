@@ -1,1 +1,1 @@
-001732	2022-01-24T16:08:10	style(ui): add guard for stale cursor
+001733	2022-01-24T16:20:30	style(api): add compat shim
