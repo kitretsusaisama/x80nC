@@ -1,1 +1,1 @@
-001715	2022-01-24T13:57:02	refactor(cli): make shutdown idempotent
+001716	2022-01-24T14:09:14	docs(core): extract shared serializer
