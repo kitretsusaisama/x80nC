@@ -1,0 +1,3 @@
+2022-01-24T16:54:58 build(api)
+build(api): drop deprecated option alias
+synthetic commit 1738/60000

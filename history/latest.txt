@@ -1,1 +1,1 @@
-001737	2022-01-24T16:49:10	feat(ui): add bench for sort path
+001738	2022-01-24T16:54:58	build(api): drop deprecated option alias
