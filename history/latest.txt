@@ -1,1 +1,1 @@
-001707	2022-01-24T12:47:43	chore(config): document error codes
+001708	2022-01-24T12:57:53	style(runtime): drop deprecated option alias
