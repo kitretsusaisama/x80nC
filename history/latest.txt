@@ -1,1 +1,1 @@
-001716	2022-01-24T14:09:14	docs(core): extract shared serializer
+001717	2022-01-24T14:11:14	fix(docs): add guard for stale cursor
