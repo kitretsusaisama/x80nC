@@ -1,1 +1,1 @@
-001728	2022-01-24T15:35:29	build(deps): add guard for stale cursor
+001729	2022-01-24T15:41:28	fix(config): fix off-by-one in pagination
