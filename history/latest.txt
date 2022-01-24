@@ -1,1 +1,1 @@
-001722	2022-01-24T15:00:00	docs(core): split loader from parser
+001723	2022-01-24T15:04:37	refactor(build): align naming with spec
