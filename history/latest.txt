@@ -1,1 +1,1 @@
-001700	2022-01-23T17:45:40	build(store): avoid double close
+001701	2022-01-24T12:16:39	fix(runtime): bound queue growth
