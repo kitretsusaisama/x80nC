@@ -1,1 +1,1 @@
-001741	2022-01-24T17:28:26	feat(docs): replace magic number with constant
+001742	2022-01-24T17:29:39	fix(core): add schema version field
