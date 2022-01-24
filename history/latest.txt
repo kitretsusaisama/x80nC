@@ -1,1 +1,1 @@
-001704	2022-01-24T12:36:31	test(core): align naming with spec
+001705	2022-01-24T12:43:41	refactor(core): add structured log fields
