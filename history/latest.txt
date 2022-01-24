@@ -1,1 +1,1 @@
-001734	2022-01-24T16:31:06	build(core): document error codes
+001735	2022-01-24T16:34:19	refactor(cli): shorten critical section
