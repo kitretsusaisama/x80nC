@@ -1,1 +1,1 @@
-001743	2022-01-24T17:34:08	docs(docs): add bench for sort path
+001744	2022-01-24T17:36:54	build(api): add retry backoff to client
