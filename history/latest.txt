@@ -1,1 +1,1 @@
-001727	2022-01-24T15:34:24	fix(cli): shorten critical section
+001728	2022-01-24T15:35:29	build(deps): add guard for stale cursor
