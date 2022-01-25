@@ -1,1 +1,1 @@
-001762	2022-01-25T13:53:08	perf(docs): shorten critical section
+001763	2022-01-25T14:10:36	perf(cli): drop deprecated option alias
