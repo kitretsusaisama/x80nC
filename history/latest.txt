@@ -1,1 +1,1 @@
-001793	2022-01-25T19:15:31	ci(deps): add integration fixture
+001794	2022-01-25T19:31:03	feat(deps): cache resolved config
