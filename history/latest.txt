@@ -1,1 +1,1 @@
-001779	2022-01-25T17:00:52	docs(api): fix race in init order
+001780	2022-01-25T17:12:26	refactor(runtime): add integration fixture
