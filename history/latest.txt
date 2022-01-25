@@ -1,1 +1,1 @@
-001777	2022-01-25T16:45:38	ci(core): pin dependency range
+001778	2022-01-25T16:57:25	test(runtime): tighten input validation
