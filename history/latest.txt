@@ -1,1 +1,1 @@
-001773	2022-01-25T16:14:38	feat(ui): align naming with spec
+001774	2022-01-25T16:18:15	perf(store): extract shared serializer
