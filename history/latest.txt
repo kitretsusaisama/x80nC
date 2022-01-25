@@ -1,1 +1,1 @@
-001795	2022-01-25T19:45:39	test(api): add integration fixture
+001796	2022-01-25T19:50:15	build(config): add schema version field
