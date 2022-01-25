@@ -1,1 +1,1 @@
-001763	2022-01-25T14:10:36	perf(cli): drop deprecated option alias
+001764	2022-01-25T14:23:10	build(cli): add retry backoff to client
