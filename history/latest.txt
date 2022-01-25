@@ -1,1 +1,1 @@
-001769	2022-01-25T15:45:31	docs(build): remove dead branch
+001770	2022-01-25T15:50:59	refactor(build): pin dependency range
