@@ -1,1 +1,1 @@
-001771	2022-01-25T16:09:22	docs(core): add structured log fields
+001772	2022-01-25T16:10:56	refactor(core): document error codes
