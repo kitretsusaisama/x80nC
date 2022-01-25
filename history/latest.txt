@@ -1,1 +1,1 @@
-001774	2022-01-25T16:18:15	perf(store): extract shared serializer
+001775	2022-01-25T16:19:51	perf(cli): extract shared serializer
