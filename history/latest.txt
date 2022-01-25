@@ -1,1 +1,1 @@
-001787	2022-01-25T18:25:56	docs(build): avoid double close
+001788	2022-01-25T18:31:29	test(cli): add regression test for parser
