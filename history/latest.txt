@@ -1,1 +1,1 @@
-001758	2022-01-25T12:49:48	build(runtime): split loader from parser
+001759	2022-01-25T13:09:24	feat(ui): verify checksum before write
