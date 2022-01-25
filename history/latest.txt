@@ -1,1 +1,1 @@
-001760	2022-01-25T13:17:53	chore(cli): split loader from parser
+001761	2022-01-25T13:33:20	fix(ui): document migration steps
