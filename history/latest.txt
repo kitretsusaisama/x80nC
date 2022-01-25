@@ -1,1 +1,1 @@
-001788	2022-01-25T18:31:29	test(cli): add regression test for parser
+001789	2022-01-25T18:38:07	build(config): extract shared serializer
