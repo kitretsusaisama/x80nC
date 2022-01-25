@@ -1,1 +1,1 @@
-001748	2022-01-25T10:35:37	docs(store): replace magic number with constant
+001749	2022-01-25T10:54:10	refactor(cli): guard against empty payload
