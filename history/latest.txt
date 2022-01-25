@@ -1,1 +1,1 @@
-001765	2022-01-25T14:40:37	docs(docs): pin dependency range
+001766	2022-01-25T14:58:37	ci(ui): guard against empty payload
