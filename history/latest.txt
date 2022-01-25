@@ -1,1 +1,1 @@
-001778	2022-01-25T16:57:25	test(runtime): tighten input validation
+001779	2022-01-25T17:00:52	docs(api): fix race in init order
