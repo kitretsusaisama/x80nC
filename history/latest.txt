@@ -1,1 +1,1 @@
-001775	2022-01-25T16:19:51	perf(cli): extract shared serializer
+001776	2022-01-25T16:24:23	perf(runtime): batch writes before flush
