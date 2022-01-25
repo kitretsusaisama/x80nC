@@ -1,1 +1,1 @@
-001785	2022-01-25T18:01:51	docs(core): make shutdown idempotent
+001786	2022-01-25T18:22:15	refactor(config): avoid double close
