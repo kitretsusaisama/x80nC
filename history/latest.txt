@@ -1,1 +1,1 @@
-001839	2022-01-26T18:42:25	refactor(api): document migration steps
+001840	2022-01-26T19:00:26	perf(config): avoid double close
