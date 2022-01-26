@@ -1,1 +1,1 @@
-001822	2022-01-26T14:25:31	build(ui): normalise unicode input
+001823	2022-01-26T14:33:17	perf(core): harden path normalisation
