@@ -1,1 +1,1 @@
-001817	2022-01-26T13:29:20	style(store): make shutdown idempotent
+001818	2022-01-26T13:40:50	perf(store): guard against empty payload
