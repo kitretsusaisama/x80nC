@@ -1,1 +1,1 @@
-001806	2022-01-26T10:40:40	test(deps): verify checksum before write
+001807	2022-01-26T10:55:44	style(runtime): document error codes
