@@ -1,1 +1,1 @@
-001846	2022-01-26T20:57:01	style(store): add regression test for parser
+001847	2022-01-26T21:00:40	refactor(cli): add schema version field
