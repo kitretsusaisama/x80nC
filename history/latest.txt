@@ -1,1 +1,1 @@
-001835	2022-01-26T17:30:20	docs(cli): replace magic number with constant
+001836	2022-01-26T17:45:06	style(ui): fix off-by-one in pagination
