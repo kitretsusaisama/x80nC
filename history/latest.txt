@@ -1,1 +1,1 @@
-001828	2022-01-26T15:36:56	fix(cli): bound queue growth
+001829	2022-01-26T16:00:44	style(deps): verify checksum before write
