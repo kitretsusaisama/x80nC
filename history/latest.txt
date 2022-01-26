@@ -1,1 +1,1 @@
-001831	2022-01-26T16:43:15	test(cli): clean up unused imports
+001832	2022-01-26T17:06:44	build(docs): verify checksum before write
