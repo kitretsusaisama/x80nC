@@ -1,1 +1,1 @@
-001834	2022-01-26T17:19:15	chore(api): normalise unicode input
+001835	2022-01-26T17:30:20	docs(cli): replace magic number with constant
