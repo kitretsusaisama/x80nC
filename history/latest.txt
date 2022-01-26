@@ -1,1 +1,1 @@
-001815	2022-01-26T13:02:56	build(ui): fix incorrect default
+001816	2022-01-26T13:05:32	fix(core): fix race in init order
