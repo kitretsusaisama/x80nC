@@ -1,1 +1,1 @@
-001823	2022-01-26T14:33:17	perf(core): harden path normalisation
+001824	2022-01-26T14:55:39	perf(api): move constants to module
