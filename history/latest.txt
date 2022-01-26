@@ -1,1 +1,1 @@
-001811	2022-01-26T12:04:54	docs(docs): stabilise ordering of results
+001812	2022-01-26T12:20:12	ci(config): move constants to module
