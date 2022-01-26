@@ -1,1 +1,1 @@
-001802	2022-01-26T09:24:11	feat(runtime): extract shared serializer
+001803	2022-01-26T09:52:41	feat(deps): guard against empty payload
