@@ -1,1 +1,1 @@
-001826	2022-01-26T15:30:04	refactor(api): add retry backoff to client
+001827	2022-01-26T15:35:05	refactor(build): surface parse errors early
