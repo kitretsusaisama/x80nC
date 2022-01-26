@@ -1,1 +1,1 @@
-001813	2022-01-26T12:33:46	test(cli): normalise unicode input
+001814	2022-01-26T12:37:25	refactor(runtime): extract shared serializer

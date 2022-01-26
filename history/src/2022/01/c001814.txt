@@ -1,0 +1,3 @@
+2022-01-26T12:37:25 refactor(runtime)
+refactor(runtime): extract shared serializer
+synthetic commit 1814/60000
