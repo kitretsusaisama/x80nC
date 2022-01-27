@@ -1,1 +1,1 @@
-001891	2022-01-27T18:09:07	perf(store): simplify state machine
+001892	2022-01-27T18:16:51	chore(docs): add retry backoff to client
