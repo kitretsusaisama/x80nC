@@ -1,1 +1,1 @@
-001869	2022-01-27T14:48:31	refactor(docs): drop deprecated option alias
+001870	2022-01-27T14:56:38	fix(api): surface parse errors early
