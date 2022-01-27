@@ -1,1 +1,1 @@
-001867	2022-01-27T14:24:54	test(build): align naming with spec
+001868	2022-01-27T14:39:17	ci(runtime): reduce allocation in hot loop
