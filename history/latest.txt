@@ -1,1 +1,1 @@
-001856	2022-01-27T12:58:14	ci(deps): drop deprecated option alias
+001857	2022-01-27T13:05:19	build(build): avoid double close
