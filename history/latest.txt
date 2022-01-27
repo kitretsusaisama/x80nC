@@ -1,1 +1,1 @@
-001888	2022-01-27T17:38:53	refactor(core): verify checksum before write
+001889	2022-01-27T17:54:31	feat(cli): fix incorrect default
