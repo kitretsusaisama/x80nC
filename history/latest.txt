@@ -1,1 +1,1 @@
-001895	2022-01-27T18:31:11	test(deps): pin dependency range
+001896	2022-01-27T18:40:49	refactor(config): verify checksum before write
