@@ -1,1 +1,1 @@
-001874	2022-01-27T15:29:24	feat(store): add guard for stale cursor
+001875	2022-01-27T15:44:16	docs(config): drop deprecated option alias
