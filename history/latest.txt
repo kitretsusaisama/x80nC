@@ -1,1 +1,1 @@
-001866	2022-01-27T14:10:12	fix(api): split loader from parser
+001867	2022-01-27T14:24:54	test(build): align naming with spec
