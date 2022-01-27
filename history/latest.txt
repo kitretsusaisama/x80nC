@@ -1,1 +1,1 @@
-001868	2022-01-27T14:39:17	ci(runtime): reduce allocation in hot loop
+001869	2022-01-27T14:48:31	refactor(docs): drop deprecated option alias
