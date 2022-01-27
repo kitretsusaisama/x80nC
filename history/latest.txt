@@ -1,1 +1,1 @@
-001860	2022-01-27T13:28:27	perf(api): extract shared serializer
+001861	2022-01-27T13:38:33	feat(config): tighten input validation
