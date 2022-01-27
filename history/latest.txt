@@ -1,1 +1,1 @@
-001911	2022-01-27T20:38:17	ci(api): add regression test for parser
+001912	2022-01-27T20:47:58	fix(store): drop deprecated option alias
