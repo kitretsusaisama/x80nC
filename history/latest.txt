@@ -1,1 +1,1 @@
-001878	2022-01-27T16:02:03	feat(docs): normalise unicode input
+001879	2022-01-27T16:16:01	build(runtime): bound queue growth
