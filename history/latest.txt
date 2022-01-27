@@ -1,1 +1,1 @@
-001865	2022-01-27T14:09:21	feat(docs): move constants to module
+001866	2022-01-27T14:10:12	fix(api): split loader from parser
