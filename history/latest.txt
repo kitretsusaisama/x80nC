@@ -1,1 +1,1 @@
-001863	2022-01-27T13:44:02	docs(config): verify checksum before write
+001864	2022-01-27T13:57:40	perf(runtime): document migration steps
