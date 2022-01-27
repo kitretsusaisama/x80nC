@@ -1,1 +1,1 @@
-001886	2022-01-27T17:18:17	style(deps): simplify state machine
+001887	2022-01-27T17:25:08	perf(store): add compat shim
