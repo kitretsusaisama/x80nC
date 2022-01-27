@@ -1,1 +1,1 @@
-001902	2022-01-27T19:25:50	feat(api): reduce allocation in hot loop
+001903	2022-01-27T19:27:23	perf(deps): surface parse errors early
