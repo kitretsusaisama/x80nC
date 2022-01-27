@@ -1,1 +1,1 @@
-001885	2022-01-27T17:14:10	style(core): harden path normalisation
+001886	2022-01-27T17:18:17	style(deps): simplify state machine
