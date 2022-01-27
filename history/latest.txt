@@ -1,1 +1,1 @@
-001898	2022-01-27T18:48:45	test(docs): add structured log fields
+001899	2022-01-27T18:59:34	chore(cli): fix race in init order
