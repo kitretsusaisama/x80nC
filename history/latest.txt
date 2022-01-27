@@ -1,1 +1,1 @@
-001893	2022-01-27T18:22:05	build(deps): fix incorrect default
+001894	2022-01-27T18:27:18	refactor(config): drop deprecated option alias
