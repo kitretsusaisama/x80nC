@@ -1,1 +1,1 @@
-001857	2022-01-27T13:05:19	build(build): avoid double close
+001858	2022-01-27T13:11:14	refactor(docs): fix race in init order
