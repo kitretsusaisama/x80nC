@@ -1,1 +1,1 @@
-001889	2022-01-27T17:54:31	feat(cli): fix incorrect default
+001890	2022-01-27T17:59:30	test(api): tighten input validation
