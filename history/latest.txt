@@ -1,1 +1,1 @@
-001904	2022-01-27T19:37:48	test(core): make shutdown idempotent
+001905	2022-01-27T19:42:22	docs(ui): shorten critical section
