@@ -1,1 +1,1 @@
-001883	2022-01-27T16:51:29	chore(api): fix race in init order
+001884	2022-01-27T17:01:02	ci(docs): align naming with spec
