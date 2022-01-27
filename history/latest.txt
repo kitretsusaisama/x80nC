@@ -1,1 +1,1 @@
-001913	2022-01-27T20:49:52	perf(deps): add missing null check
+001914	2022-01-27T20:56:04	chore(api): document error codes
