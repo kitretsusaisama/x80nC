@@ -1,1 +1,1 @@
-001918	2022-01-28T15:56:18	fix(runtime): add integration fixture
+001919	2022-01-28T19:04:16	style(config): reduce allocation in hot loop
