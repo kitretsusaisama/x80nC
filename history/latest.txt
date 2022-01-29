@@ -1,1 +1,1 @@
-001934	2022-01-29T18:06:27	build(config): add structured log fields
+001935	2022-01-29T18:40:58	chore(api): pin dependency range
