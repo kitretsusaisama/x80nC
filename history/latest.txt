@@ -1,1 +1,1 @@
-001929	2022-01-29T15:39:56	fix(store): add retry backoff to client
+001930	2022-01-29T16:23:19	fix(docs): move constants to module
