@@ -1,1 +1,1 @@
-001930	2022-01-29T16:23:19	fix(docs): move constants to module
+001931	2022-01-29T16:54:05	build(core): add structured log fields
