@@ -1,1 +1,1 @@
-001928	2022-01-29T15:31:40	build(config): add structured log fields
+001929	2022-01-29T15:39:56	fix(store): add retry backoff to client
