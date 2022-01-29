@@ -1,1 +1,1 @@
-001922	2022-01-29T13:12:51	build(docs): fix race in init order
+001923	2022-01-29T13:30:46	feat(config): surface parse errors early
