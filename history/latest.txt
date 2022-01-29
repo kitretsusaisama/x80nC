@@ -1,1 +1,1 @@
-001931	2022-01-29T16:54:05	build(core): add structured log fields
+001932	2022-01-29T17:17:18	feat(runtime): make shutdown idempotent
