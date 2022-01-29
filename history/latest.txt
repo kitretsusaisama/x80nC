@@ -1,1 +1,1 @@
-001923	2022-01-29T13:30:46	feat(config): surface parse errors early
+001924	2022-01-29T14:04:16	style(cli): tighten input validation
