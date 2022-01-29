@@ -1,1 +1,1 @@
-001925	2022-01-29T14:40:59	test(build): stabilise ordering of results
+001926	2022-01-29T14:55:25	ci(ui): batch writes before flush
