@@ -1,1 +1,1 @@
-001921	2022-01-29T12:43:13	build(docs): verify checksum before write
+001922	2022-01-29T13:12:51	build(docs): fix race in init order
