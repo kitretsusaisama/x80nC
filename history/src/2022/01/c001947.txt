@@ -1,0 +1,3 @@
+2022-01-31T12:52:43 refactor(store)
+refactor(store): simplify state machine
+synthetic commit 1947/60000
