@@ -1,1 +1,1 @@
-001951	2022-01-31T16:12:56	test(deps): fix off-by-one in pagination
+001952	2022-01-31T17:09:43	perf(core): normalise unicode input
