@@ -1,1 +1,1 @@
-001942	2022-01-30T18:37:53	refactor(deps): make shutdown idempotent
+001943	2022-01-31T10:33:39	perf(store): verify checksum before write
