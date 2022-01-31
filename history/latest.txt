@@ -1,1 +1,1 @@
-001948	2022-01-31T13:38:15	fix(docs): collapse duplicate helpers
+001949	2022-01-31T14:12:32	style(api): make shutdown idempotent
