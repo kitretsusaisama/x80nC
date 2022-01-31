@@ -1,1 +1,1 @@
-001943	2022-01-31T10:33:39	perf(store): verify checksum before write
+001944	2022-01-31T10:50:47	style(api): fix race in init order
