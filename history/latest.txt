@@ -1,1 +1,1 @@
-001952	2022-01-31T17:09:43	perf(core): normalise unicode input
+001953	2022-01-31T17:16:19	perf(build): simplify state machine
