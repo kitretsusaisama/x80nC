@@ -1,1 +1,1 @@
-001976	2022-02-01T20:43:04	refactor(runtime): fix incorrect default
+001977	2022-02-01T20:52:34	docs(api): batch writes before flush
