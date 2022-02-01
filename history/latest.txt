@@ -1,1 +1,1 @@
-001968	2022-02-01T16:27:09	perf(ui): guard against empty payload
+001969	2022-02-01T16:55:23	build(cli): surface parse errors early
