@@ -1,1 +1,1 @@
-001963	2022-02-01T14:35:31	docs(api): tighten input validation
+001964	2022-02-01T15:17:15	ci(build): guard against empty payload
