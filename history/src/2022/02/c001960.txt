@@ -1,0 +1,3 @@
+2022-02-01T12:59:04 perf(ui)
+perf(ui): split loader from parser
+synthetic commit 1960/60000
