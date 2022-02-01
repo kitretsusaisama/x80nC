@@ -1,1 +1,1 @@
-001964	2022-02-01T15:17:15	ci(build): guard against empty payload
+001965	2022-02-01T15:18:00	perf(store): extract shared serializer
