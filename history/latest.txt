@@ -1,1 +1,1 @@
-001977	2022-02-01T20:52:34	docs(api): batch writes before flush
+001978	2022-02-01T21:41:38	fix(ui): normalise unicode input
