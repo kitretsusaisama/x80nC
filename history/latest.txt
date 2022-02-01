@@ -1,1 +1,1 @@
-001960	2022-02-01T12:59:04	perf(ui): split loader from parser
+001961	2022-02-01T13:23:34	test(docs): tighten input validation
