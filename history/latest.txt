@@ -1,1 +1,1 @@
-002013	2022-02-02T17:36:36	perf(config): add schema version field
+002014	2022-02-02T17:50:18	perf(docs): normalise unicode input
