@@ -1,1 +1,1 @@
-001980	2022-02-02T13:27:34	feat(store): make shutdown idempotent
+001981	2022-02-02T13:42:14	ci(build): add missing null check
