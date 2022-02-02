@@ -1,1 +1,1 @@
-002031	2022-02-02T20:36:43	build(deps): reduce allocation in hot loop
+002032	2022-02-02T20:39:24	refactor(ui): reduce allocation in hot loop
