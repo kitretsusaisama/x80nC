@@ -1,1 +1,1 @@
-002020	2022-02-02T18:33:34	style(config): bound queue growth
+002021	2022-02-02T18:45:48	test(docs): reduce allocation in hot loop
