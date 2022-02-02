@@ -1,1 +1,1 @@
-002033	2022-02-02T20:49:51	fix(deps): split loader from parser
+002034	2022-02-02T20:53:26	perf(runtime): add regression test for parser
