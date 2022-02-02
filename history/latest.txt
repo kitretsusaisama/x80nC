@@ -1,1 +1,1 @@
-002030	2022-02-02T20:21:40	fix(runtime): align naming with spec
+002031	2022-02-02T20:36:43	build(deps): reduce allocation in hot loop
