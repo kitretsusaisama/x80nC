@@ -1,1 +1,1 @@
-002016	2022-02-02T18:08:21	style(core): normalise unicode input
+002017	2022-02-02T18:12:14	style(api): make shutdown idempotent
