@@ -1,1 +1,1 @@
-002027	2022-02-02T19:54:35	ci(store): reduce allocation in hot loop
+002028	2022-02-02T20:06:05	refactor(ui): cache resolved config
