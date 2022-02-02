@@ -1,1 +1,1 @@
-002026	2022-02-02T19:39:43	ci(config): fix off-by-one in pagination
+002027	2022-02-02T19:54:35	ci(store): reduce allocation in hot loop
