@@ -1,1 +1,1 @@
-002007	2022-02-02T16:42:57	docs(docs): align naming with spec
+002008	2022-02-02T16:52:31	ci(api): normalise unicode input
