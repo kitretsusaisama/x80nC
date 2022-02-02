@@ -1,1 +1,1 @@
-001983	2022-02-02T13:51:37	build(config): split loader from parser
+001984	2022-02-02T13:53:56	perf(ui): normalise unicode input
