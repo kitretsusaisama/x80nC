@@ -1,1 +1,1 @@
-001979	2022-02-02T13:25:34	feat(ui): align naming with spec
+001980	2022-02-02T13:27:34	feat(store): make shutdown idempotent
