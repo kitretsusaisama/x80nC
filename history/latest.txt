@@ -1,1 +1,1 @@
-002032	2022-02-02T20:39:24	refactor(ui): reduce allocation in hot loop
+002033	2022-02-02T20:49:51	fix(deps): split loader from parser
