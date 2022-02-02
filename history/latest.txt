@@ -1,1 +1,1 @@
-002018	2022-02-02T18:15:29	docs(ui): guard against empty payload
+002019	2022-02-02T18:24:58	chore(runtime): extract shared serializer
