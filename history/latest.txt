@@ -1,1 +1,1 @@
-001981	2022-02-02T13:42:14	ci(build): add missing null check
+001982	2022-02-02T13:44:02	build(store): document error codes
