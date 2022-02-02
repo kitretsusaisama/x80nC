@@ -1,1 +1,1 @@
-001996	2022-02-02T15:17:39	refactor(ui): document error codes
+001997	2022-02-02T15:26:33	style(build): move constants to module
