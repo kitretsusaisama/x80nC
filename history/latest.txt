@@ -1,1 +1,1 @@
-002010	2022-02-02T17:05:13	fix(build): harden path normalisation
+002011	2022-02-02T17:13:31	feat(runtime): cache resolved config
