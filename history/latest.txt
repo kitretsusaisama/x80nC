@@ -1,1 +1,1 @@
-002000	2022-02-02T15:45:38	test(cli): pin dependency range
+002001	2022-02-02T15:51:52	docs(config): verify checksum before write
