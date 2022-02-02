@@ -1,1 +1,1 @@
-001989	2022-02-02T14:29:50	ci(store): shorten critical section
+001990	2022-02-02T14:32:39	fix(cli): make shutdown idempotent
