@@ -1,1 +1,1 @@
-001999	2022-02-02T15:38:14	chore(build): bound queue growth
+002000	2022-02-02T15:45:38	test(cli): pin dependency range
