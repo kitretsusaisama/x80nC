@@ -1,1 +1,1 @@
-002017	2022-02-02T18:12:14	style(api): make shutdown idempotent
+002018	2022-02-02T18:15:29	docs(ui): guard against empty payload
