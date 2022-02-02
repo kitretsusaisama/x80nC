@@ -1,1 +1,1 @@
-001988	2022-02-02T14:18:45	perf(config): clean up unused imports
+001989	2022-02-02T14:29:50	ci(store): shorten critical section
