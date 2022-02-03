@@ -1,1 +1,1 @@
-002061	2022-02-03T16:11:05	docs(store): make shutdown idempotent
+002062	2022-02-03T16:16:33	chore(api): add schema version field
