@@ -1,1 +1,1 @@
-002066	2022-02-03T17:39:25	style(core): add retry backoff to client
+002067	2022-02-03T17:42:41	feat(api): add guard for stale cursor
