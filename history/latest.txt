@@ -1,1 +1,1 @@
-002063	2022-02-03T16:50:53	build(docs): collapse duplicate helpers
+002064	2022-02-03T17:02:58	perf(deps): extract shared serializer
