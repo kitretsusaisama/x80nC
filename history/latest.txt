@@ -1,1 +1,1 @@
-002053	2022-02-03T13:00:07	perf(docs): batch writes before flush
+002054	2022-02-03T13:36:00	feat(runtime): make shutdown idempotent
