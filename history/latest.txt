@@ -1,1 +1,1 @@
-002054	2022-02-03T13:36:00	feat(runtime): make shutdown idempotent
+002055	2022-02-03T13:58:38	build(core): align naming with spec
