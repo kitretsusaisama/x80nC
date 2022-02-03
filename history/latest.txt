@@ -1,1 +1,1 @@
-002067	2022-02-03T17:42:41	feat(api): add guard for stale cursor
+002068	2022-02-03T18:20:16	ci(docs): cache resolved config
