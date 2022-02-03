@@ -1,1 +1,1 @@
-002072	2022-02-03T20:34:32	style(build): harden path normalisation
+002073	2022-02-03T20:35:17	chore(store): surface parse errors early
