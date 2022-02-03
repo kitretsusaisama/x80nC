@@ -1,1 +1,1 @@
-002059	2022-02-03T15:01:44	perf(cli): clean up unused imports
+002060	2022-02-03T15:39:54	docs(core): add guard for stale cursor
