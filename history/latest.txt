@@ -1,1 +1,1 @@
-002079	2022-02-04T15:17:04	style(ui): remove dead branch
+002080	2022-02-04T15:22:35	style(config): guard against empty payload
