@@ -1,1 +1,1 @@
-002074	2022-02-04T13:19:59	build(config): avoid double close
+002075	2022-02-04T13:51:34	docs(store): guard against empty payload
