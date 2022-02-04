@@ -1,1 +1,1 @@
-002081	2022-02-04T15:48:37	feat(config): simplify state machine
+002082	2022-02-04T16:19:21	docs(store): extract shared serializer
