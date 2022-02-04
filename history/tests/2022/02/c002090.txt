@@ -1,0 +1,3 @@
+2022-02-04T19:17:13 test(api)
+test(api): make shutdown idempotent
+synthetic commit 2090/60000
