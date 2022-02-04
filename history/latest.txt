@@ -1,1 +1,1 @@
-002083	2022-02-04T16:21:48	test(cli): move constants to module
+002084	2022-02-04T17:01:21	perf(ui): pin dependency range
