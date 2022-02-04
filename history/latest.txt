@@ -1,1 +1,1 @@
-002090	2022-02-04T19:17:13	test(api): make shutdown idempotent
+002091	2022-02-04T19:49:30	chore(store): verify checksum before write
