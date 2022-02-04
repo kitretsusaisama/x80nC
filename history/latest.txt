@@ -1,1 +1,1 @@
-002096	2022-02-04T21:58:05	refactor(core): add guard for stale cursor
+002097	2022-02-04T22:08:15	ci(api): document migration steps
