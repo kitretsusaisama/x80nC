@@ -1,1 +1,1 @@
-002094	2022-02-04T21:11:39	build(api): clean up unused imports
+002095	2022-02-04T21:32:20	feat(store): add structured log fields
