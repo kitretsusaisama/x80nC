@@ -1,1 +1,1 @@
-002080	2022-02-04T15:22:35	style(config): guard against empty payload
+002081	2022-02-04T15:48:37	feat(config): simplify state machine
