@@ -1,1 +1,1 @@
-002125	2022-02-05T17:21:42	fix(ui): bound queue growth
+002126	2022-02-05T17:27:42	feat(core): split loader from parser
