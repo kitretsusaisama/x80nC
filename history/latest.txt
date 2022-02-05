@@ -1,1 +1,1 @@
-002104	2022-02-05T13:32:12	build(deps): simplify state machine
+002105	2022-02-05T13:41:41	refactor(api): guard against empty payload
