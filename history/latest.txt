@@ -1,1 +1,1 @@
-002113	2022-02-05T15:12:02	chore(api): shorten critical section
+002114	2022-02-05T15:29:52	perf(api): reduce allocation in hot loop
