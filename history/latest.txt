@@ -1,1 +1,1 @@
-002119	2022-02-05T16:02:49	refactor(cli): reduce allocation in hot loop
+002120	2022-02-05T16:19:54	docs(store): drop deprecated option alias
