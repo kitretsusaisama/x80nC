@@ -1,1 +1,1 @@
-002100	2022-02-05T12:57:43	chore(deps): clean up unused imports
+002101	2022-02-05T12:58:52	fix(build): drop deprecated option alias
