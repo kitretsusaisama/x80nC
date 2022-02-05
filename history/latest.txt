@@ -1,1 +1,1 @@
-002105	2022-02-05T13:41:41	refactor(api): guard against empty payload
+002106	2022-02-05T13:52:21	ci(store): add guard for stale cursor
