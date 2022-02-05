@@ -1,1 +1,1 @@
-002101	2022-02-05T12:58:52	fix(build): drop deprecated option alias
+002102	2022-02-05T13:16:02	docs(deps): avoid double close
