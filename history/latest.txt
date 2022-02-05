@@ -1,1 +1,1 @@
-002111	2022-02-05T14:58:10	docs(store): fix race in init order
+002112	2022-02-05T15:06:12	feat(docs): add structured log fields
