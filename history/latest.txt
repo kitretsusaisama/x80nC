@@ -1,1 +1,1 @@
-002145	2022-02-06T13:55:39	ci(runtime): guard against empty payload
+002146	2022-02-06T14:05:52	perf(api): surface parse errors early
