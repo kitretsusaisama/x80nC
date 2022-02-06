@@ -1,1 +1,1 @@
-002148	2022-02-06T14:25:21	chore(core): add structured log fields
+002149	2022-02-06T14:27:05	perf(runtime): reduce allocation in hot loop
