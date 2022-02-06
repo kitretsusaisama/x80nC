@@ -1,1 +1,1 @@
-002163	2022-02-06T16:29:45	fix(build): replace magic number with constant
+002164	2022-02-06T16:33:56	docs(api): add guard for stale cursor
