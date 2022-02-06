@@ -1,1 +1,1 @@
-002162	2022-02-06T16:17:06	fix(build): split loader from parser
+002163	2022-02-06T16:29:45	fix(build): replace magic number with constant
