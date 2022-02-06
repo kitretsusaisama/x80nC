@@ -1,1 +1,1 @@
-002147	2022-02-06T14:16:32	fix(build): add retry backoff to client
+002148	2022-02-06T14:25:21	chore(core): add structured log fields
