@@ -1,1 +1,1 @@
-002138	2022-02-06T13:00:18	chore(docs): add regression test for parser
+002139	2022-02-06T13:01:03	chore(docs): move constants to module
