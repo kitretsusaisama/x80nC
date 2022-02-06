@@ -1,1 +1,1 @@
-002157	2022-02-06T15:18:29	ci(ui): document error codes
+002158	2022-02-06T15:30:06	fix(core): batch writes before flush
