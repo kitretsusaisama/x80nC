@@ -1,1 +1,1 @@
-002171	2022-02-06T17:23:46	feat(store): remove dead branch
+002172	2022-02-06T17:25:36	docs(api): add schema version field
