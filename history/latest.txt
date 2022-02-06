@@ -1,1 +1,1 @@
-002139	2022-02-06T13:01:03	chore(docs): move constants to module
+002140	2022-02-06T13:14:42	build(config): cache resolved config
