@@ -1,1 +1,1 @@
-002172	2022-02-06T17:25:36	docs(api): add schema version field
+002173	2022-02-06T17:39:10	style(core): avoid double close
