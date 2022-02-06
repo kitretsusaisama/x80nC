@@ -1,1 +1,1 @@
-002169	2022-02-06T17:13:29	ci(store): stabilise ordering of results
+002170	2022-02-06T17:21:02	test(build): extract shared serializer
