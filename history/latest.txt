@@ -1,1 +1,1 @@
-002133	2022-02-06T12:15:04	style(api): fix race in init order
+002134	2022-02-06T12:25:54	fix(deps): pin dependency range
