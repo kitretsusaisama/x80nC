@@ -1,1 +1,1 @@
-002176	2022-02-07T10:22:35	docs(core): cache resolved config
+002177	2022-02-07T10:43:18	test(build): add compat shim
