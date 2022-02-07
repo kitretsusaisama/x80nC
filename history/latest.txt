@@ -1,1 +1,1 @@
-002200	2022-02-07T17:38:58	ci(build): cache resolved config
+002201	2022-02-07T17:56:45	perf(build): simplify state machine
