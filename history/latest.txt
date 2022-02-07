@@ -1,1 +1,1 @@
-002184	2022-02-07T12:59:36	docs(deps): fix off-by-one in pagination
+002185	2022-02-07T13:18:32	perf(config): normalise unicode input
