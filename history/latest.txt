@@ -1,1 +1,1 @@
-002178	2022-02-07T11:09:49	feat(store): verify checksum before write
+002179	2022-02-07T11:39:07	docs(api): simplify state machine
