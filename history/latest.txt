@@ -1,1 +1,1 @@
-002207	2022-02-07T19:54:38	perf(ui): collapse duplicate helpers
+002208	2022-02-07T20:16:19	test(store): surface parse errors early
