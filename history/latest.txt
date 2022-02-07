@@ -1,1 +1,1 @@
-002195	2022-02-07T15:52:50	ci(ui): split loader from parser
+002196	2022-02-07T16:08:09	build(runtime): add integration fixture
