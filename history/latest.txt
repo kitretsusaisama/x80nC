@@ -1,1 +1,1 @@
-002194	2022-02-07T15:36:08	build(ui): add schema version field
+002195	2022-02-07T15:52:50	ci(ui): split loader from parser
