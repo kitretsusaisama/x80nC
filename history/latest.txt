@@ -1,1 +1,1 @@
-002199	2022-02-07T17:11:20	chore(cli): extract shared serializer
+002200	2022-02-07T17:38:58	ci(build): cache resolved config
