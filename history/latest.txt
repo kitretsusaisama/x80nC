@@ -1,1 +1,1 @@
-002198	2022-02-07T17:04:20	feat(deps): align naming with spec
+002199	2022-02-07T17:11:20	chore(cli): extract shared serializer
