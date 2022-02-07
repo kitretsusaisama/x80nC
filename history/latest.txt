@@ -1,1 +1,1 @@
-002204	2022-02-07T19:00:19	build(cli): add guard for stale cursor
+002205	2022-02-07T19:28:28	fix(build): bound queue growth
