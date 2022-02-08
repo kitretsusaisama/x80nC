@@ -1,1 +1,1 @@
-002240	2022-02-08T14:37:18	build(api): fix incorrect default
+002241	2022-02-08T14:50:22	feat(docs): tighten input validation
