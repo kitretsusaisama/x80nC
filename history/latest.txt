@@ -1,1 +1,1 @@
-002250	2022-02-08T15:56:35	style(docs): stabilise ordering of results
+002251	2022-02-08T15:58:55	fix(core): add schema version field
