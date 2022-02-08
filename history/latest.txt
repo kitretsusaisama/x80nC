@@ -1,1 +1,1 @@
-002227	2022-02-08T12:49:13	test(config): normalise unicode input
+002228	2022-02-08T12:54:21	perf(ui): drop deprecated option alias
