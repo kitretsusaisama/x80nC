@@ -1,0 +1,3 @@
+2022-02-08T14:32:09 perf(runtime)
+perf(runtime): make shutdown idempotent
+synthetic commit 2239/60000

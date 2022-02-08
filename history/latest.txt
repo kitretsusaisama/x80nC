@@ -1,1 +1,1 @@
-002238	2022-02-08T14:21:47	style(core): document error codes
+002239	2022-02-08T14:32:09	perf(runtime): make shutdown idempotent
