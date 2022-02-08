@@ -1,1 +1,1 @@
-002211	2022-02-08T10:33:48	feat(store): harden path normalisation
+002212	2022-02-08T10:46:55	chore(config): verify checksum before write
