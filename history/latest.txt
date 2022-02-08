@@ -1,1 +1,1 @@
-002220	2022-02-08T11:56:01	chore(store): drop deprecated option alias
+002221	2022-02-08T12:02:11	docs(cli): verify checksum before write
