@@ -1,1 +1,1 @@
-002226	2022-02-08T12:45:49	chore(deps): simplify state machine
+002227	2022-02-08T12:49:13	test(config): normalise unicode input
