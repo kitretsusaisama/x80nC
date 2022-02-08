@@ -1,1 +1,1 @@
-002224	2022-02-08T12:23:48	chore(ui): add bench for sort path
+002225	2022-02-08T12:30:37	feat(build): fix race in init order
