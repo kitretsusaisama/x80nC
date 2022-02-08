@@ -1,1 +1,1 @@
-002259	2022-02-08T16:58:38	style(cli): guard against empty payload
+002260	2022-02-08T17:13:08	feat(ui): replace magic number with constant
