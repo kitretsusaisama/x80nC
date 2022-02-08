@@ -1,1 +1,1 @@
-002260	2022-02-08T17:13:08	feat(ui): replace magic number with constant
+002261	2022-02-08T17:28:30	refactor(store): remove dead branch
