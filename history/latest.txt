@@ -1,1 +1,1 @@
-002251	2022-02-08T15:58:55	fix(core): add schema version field
+002252	2022-02-08T16:00:47	docs(docs): add missing null check
