@@ -1,1 +1,1 @@
-002215	2022-02-08T11:12:14	style(runtime): stabilise ordering of results
+002216	2022-02-08T11:22:11	fix(deps): verify checksum before write
