@@ -1,1 +1,1 @@
-002258	2022-02-08T16:44:59	docs(api): make shutdown idempotent
+002259	2022-02-08T16:58:38	style(cli): guard against empty payload
