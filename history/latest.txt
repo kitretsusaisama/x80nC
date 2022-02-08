@@ -1,1 +1,1 @@
-002257	2022-02-08T16:42:23	ci(build): stabilise ordering of results
+002258	2022-02-08T16:44:59	docs(api): make shutdown idempotent
