@@ -1,1 +1,1 @@
-002245	2022-02-08T15:36:36	build(ui): harden path normalisation
+002246	2022-02-08T15:42:03	build(store): verify checksum before write
