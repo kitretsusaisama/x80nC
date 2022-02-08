@@ -1,1 +1,1 @@
-002212	2022-02-08T10:46:55	chore(config): verify checksum before write
+002213	2022-02-08T10:55:05	docs(cli): reduce allocation in hot loop
