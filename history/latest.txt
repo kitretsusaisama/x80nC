@@ -1,1 +1,1 @@
-002219	2022-02-08T11:41:43	chore(deps): add timeout to outbound call
+002220	2022-02-08T11:56:01	chore(store): drop deprecated option alias
