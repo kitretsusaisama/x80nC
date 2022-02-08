@@ -1,1 +1,1 @@
-002243	2022-02-08T15:13:12	fix(core): add guard for stale cursor
+002244	2022-02-08T15:23:29	style(store): make shutdown idempotent
