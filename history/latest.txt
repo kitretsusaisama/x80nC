@@ -1,1 +1,1 @@
-002225	2022-02-08T12:30:37	feat(build): fix race in init order
+002226	2022-02-08T12:45:49	chore(deps): simplify state machine
