@@ -1,1 +1,1 @@
-002229	2022-02-08T13:04:16	docs(build): reduce allocation in hot loop
+002230	2022-02-08T13:14:53	chore(cli): add compat shim
