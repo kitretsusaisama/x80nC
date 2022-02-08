@@ -1,1 +1,1 @@
-002234	2022-02-08T13:44:06	style(docs): collapse duplicate helpers
+002235	2022-02-08T13:51:01	docs(runtime): verify checksum before write
