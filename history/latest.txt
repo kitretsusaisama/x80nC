@@ -1,1 +1,1 @@
-002216	2022-02-08T11:22:11	fix(deps): verify checksum before write
+002217	2022-02-08T11:23:42	style(store): cache resolved config
