@@ -1,1 +1,1 @@
-002247	2022-02-08T15:45:12	perf(cli): shorten critical section
+002248	2022-02-08T15:46:42	test(runtime): add structured log fields
