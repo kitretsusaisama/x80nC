@@ -1,1 +1,1 @@
-002261	2022-02-08T17:28:30	refactor(store): remove dead branch
+002262	2022-02-08T17:31:45	docs(config): move constants to module
