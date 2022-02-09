@@ -1,1 +1,1 @@
-002269	2022-02-09T16:31:18	fix(store): verify checksum before write
+002270	2022-02-09T17:30:51	fix(api): replace magic number with constant
