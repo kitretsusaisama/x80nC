@@ -1,1 +1,1 @@
-002268	2022-02-09T15:40:33	build(docs): align naming with spec
+002269	2022-02-09T16:31:18	fix(store): verify checksum before write
