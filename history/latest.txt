@@ -1,1 +1,1 @@
-002266	2022-02-09T12:46:43	ci(cli): verify checksum before write
+002267	2022-02-09T14:48:01	fix(ui): shorten critical section
