@@ -1,1 +1,1 @@
-002276	2022-02-10T13:51:03	build(docs): add guard for stale cursor
+002277	2022-02-10T13:51:48	chore(core): guard against empty payload
