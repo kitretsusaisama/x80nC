@@ -1,1 +1,1 @@
-002307	2022-02-10T17:17:18	refactor(core): avoid double close
+002308	2022-02-10T17:22:28	perf(cli): pin dependency range
