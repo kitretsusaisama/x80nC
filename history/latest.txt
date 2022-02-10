@@ -1,1 +1,1 @@
-002271	2022-02-10T13:07:24	refactor(deps): add integration fixture
+002272	2022-02-10T13:12:16	fix(runtime): document error codes
