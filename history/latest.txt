@@ -1,1 +1,1 @@
-002277	2022-02-10T13:51:48	chore(core): guard against empty payload
+002278	2022-02-10T13:53:08	ci(deps): avoid double close
