@@ -1,1 +1,1 @@
-002313	2022-02-10T17:57:59	ci(deps): verify checksum before write
+002314	2022-02-10T18:02:15	feat(deps): add retry backoff to client
