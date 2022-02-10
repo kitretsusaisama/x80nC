@@ -1,1 +1,1 @@
-002301	2022-02-10T16:43:16	chore(build): guard against empty payload
+002302	2022-02-10T16:47:05	docs(runtime): align naming with spec
