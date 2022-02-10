@@ -1,1 +1,1 @@
-002302	2022-02-10T16:47:05	docs(runtime): align naming with spec
+002303	2022-02-10T16:48:31	fix(store): split loader from parser
