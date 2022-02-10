@@ -1,1 +1,1 @@
-002291	2022-02-10T15:36:06	refactor(store): split loader from parser
+002292	2022-02-10T15:43:09	test(deps): add compat shim
