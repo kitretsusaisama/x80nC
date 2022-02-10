@@ -1,1 +1,1 @@
-002315	2022-02-10T18:08:35	perf(docs): stabilise ordering of results
+002316	2022-02-10T18:17:50	feat(api): shorten critical section
