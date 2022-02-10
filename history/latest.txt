@@ -1,1 +1,1 @@
-002284	2022-02-10T14:37:28	build(build): remove dead branch
+002285	2022-02-10T14:45:29	ci(store): add guard for stale cursor
