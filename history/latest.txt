@@ -1,1 +1,1 @@
-002305	2022-02-10T17:04:27	ci(cli): remove dead branch
+002306	2022-02-10T17:11:06	feat(store): extract shared serializer
