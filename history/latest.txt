@@ -1,1 +1,1 @@
-002294	2022-02-10T16:00:36	fix(ui): add regression test for parser
+002295	2022-02-10T16:03:59	feat(store): normalise unicode input
