@@ -1,1 +1,1 @@
-002298	2022-02-10T16:25:28	build(docs): split loader from parser
+002299	2022-02-10T16:32:10	ci(build): tighten input validation
