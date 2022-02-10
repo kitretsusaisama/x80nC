@@ -1,1 +1,1 @@
-002311	2022-02-10T17:45:09	test(core): collapse duplicate helpers
+002312	2022-02-10T17:46:43	build(api): batch writes before flush
