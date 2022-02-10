@@ -1,1 +1,1 @@
-002312	2022-02-10T17:46:43	build(api): batch writes before flush
+002313	2022-02-10T17:57:59	ci(deps): verify checksum before write
