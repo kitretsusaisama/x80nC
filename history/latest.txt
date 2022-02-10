@@ -1,1 +1,1 @@
-002306	2022-02-10T17:11:06	feat(store): extract shared serializer
+002307	2022-02-10T17:17:18	refactor(core): avoid double close
