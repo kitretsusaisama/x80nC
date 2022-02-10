@@ -1,1 +1,1 @@
-002293	2022-02-10T15:51:36	ci(config): batch writes before flush
+002294	2022-02-10T16:00:36	fix(ui): add regression test for parser
