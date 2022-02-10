@@ -1,1 +1,1 @@
-002300	2022-02-10T16:32:55	fix(docs): drop deprecated option alias
+002301	2022-02-10T16:43:16	chore(build): guard against empty payload
