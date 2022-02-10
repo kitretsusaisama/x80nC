@@ -1,1 +1,1 @@
-002275	2022-02-10T13:41:07	perf(ui): align naming with spec
+002276	2022-02-10T13:51:03	build(docs): add guard for stale cursor
