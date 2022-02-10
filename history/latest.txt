@@ -1,1 +1,1 @@
-002309	2022-02-10T17:34:28	style(docs): surface parse errors early
+002310	2022-02-10T17:41:35	perf(core): add structured log fields
