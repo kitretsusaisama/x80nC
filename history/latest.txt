@@ -1,1 +1,1 @@
-002296	2022-02-10T16:14:09	perf(build): extract shared serializer
+002297	2022-02-10T16:20:49	perf(cli): fix incorrect default
