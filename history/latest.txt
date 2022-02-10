@@ -1,1 +1,1 @@
-002317	2022-02-10T18:27:40	perf(runtime): replace magic number with constant
+002318	2022-02-10T18:40:23	test(build): extract shared serializer
