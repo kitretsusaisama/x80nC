@@ -1,1 +1,1 @@
-002292	2022-02-10T15:43:09	test(deps): add compat shim
+002293	2022-02-10T15:51:36	ci(config): batch writes before flush
