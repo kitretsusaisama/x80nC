@@ -1,1 +1,1 @@
-002320	2022-02-11T13:29:37	build(config): replace magic number with constant
+002321	2022-02-11T13:36:16	test(build): add missing null check
