@@ -1,1 +1,1 @@
-002322	2022-02-11T15:31:12	build(build): add guard for stale cursor
+002323	2022-02-11T17:38:01	perf(core): tighten input validation
