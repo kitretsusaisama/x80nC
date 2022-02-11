@@ -1,1 +1,1 @@
-002319	2022-02-11T10:09:12	chore(store): align naming with spec
+002320	2022-02-11T13:29:37	build(config): replace magic number with constant
