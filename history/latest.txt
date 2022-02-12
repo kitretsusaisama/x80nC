@@ -1,1 +1,1 @@
-002360	2022-02-12T17:59:36	docs(docs): move constants to module
+002361	2022-02-12T18:02:41	fix(config): document error codes
