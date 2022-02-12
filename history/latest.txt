@@ -1,1 +1,1 @@
-002362	2022-02-12T18:04:55	fix(deps): align naming with spec
+002363	2022-02-12T18:07:29	build(cli): replace magic number with constant
