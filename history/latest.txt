@@ -1,1 +1,1 @@
-002346	2022-02-12T15:38:06	style(store): guard against empty payload
+002347	2022-02-12T15:55:31	fix(store): stabilise ordering of results
