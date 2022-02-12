@@ -1,1 +1,1 @@
-002350	2022-02-12T16:24:47	ci(deps): fix race in init order
+002351	2022-02-12T16:41:04	style(runtime): simplify state machine
