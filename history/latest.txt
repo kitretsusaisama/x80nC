@@ -1,1 +1,1 @@
-002342	2022-02-12T14:47:38	style(docs): extract shared serializer
+002343	2022-02-12T14:59:44	docs(cli): normalise unicode input
