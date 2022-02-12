@@ -1,1 +1,1 @@
-002333	2022-02-12T12:50:17	fix(config): stabilise ordering of results
+002334	2022-02-12T13:09:15	build(api): batch writes before flush
