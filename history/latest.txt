@@ -1,1 +1,1 @@
-002341	2022-02-12T14:35:01	refactor(runtime): stabilise ordering of results
+002342	2022-02-12T14:47:38	style(docs): extract shared serializer
