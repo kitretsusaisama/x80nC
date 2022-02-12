@@ -1,1 +1,1 @@
-002330	2022-02-12T12:18:52	build(docs): reduce allocation in hot loop
+002331	2022-02-12T12:29:23	refactor(api): cache resolved config
