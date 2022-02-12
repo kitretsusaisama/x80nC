@@ -1,1 +1,1 @@
-002348	2022-02-12T16:05:29	fix(cli): drop deprecated option alias
+002349	2022-02-12T16:09:52	test(deps): add regression test for parser
