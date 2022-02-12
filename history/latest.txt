@@ -1,1 +1,1 @@
-002329	2022-02-12T12:00:34	fix(deps): add missing null check
+002330	2022-02-12T12:18:52	build(docs): reduce allocation in hot loop
