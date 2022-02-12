@@ -1,1 +1,1 @@
-002326	2022-02-12T11:32:12	chore(cli): normalise unicode input
+002327	2022-02-12T11:39:04	chore(core): replace magic number with constant
