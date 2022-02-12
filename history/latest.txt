@@ -1,1 +1,1 @@
-002345	2022-02-12T15:25:57	feat(deps): fix race in init order
+002346	2022-02-12T15:38:06	style(store): guard against empty payload
