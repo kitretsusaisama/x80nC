@@ -1,1 +1,1 @@
-002336	2022-02-12T13:32:21	fix(ui): reduce allocation in hot loop
+002337	2022-02-12T13:51:59	refactor(deps): replace magic number with constant
