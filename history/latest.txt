@@ -1,1 +1,1 @@
-002327	2022-02-12T11:39:04	chore(core): replace magic number with constant
+002328	2022-02-12T11:44:35	style(core): replace magic number with constant
