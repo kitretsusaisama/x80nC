@@ -1,1 +1,1 @@
-002356	2022-02-12T17:23:57	perf(api): add schema version field
+002357	2022-02-12T17:29:41	refactor(ui): normalise unicode input
