@@ -1,1 +1,1 @@
-002403	2022-02-13T16:26:16	feat(docs): add regression test for parser
+002404	2022-02-13T16:34:05	perf(cli): add structured log fields
