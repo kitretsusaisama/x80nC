@@ -1,1 +1,1 @@
-002418	2022-02-13T17:29:26	docs(store): surface parse errors early
+002419	2022-02-13T17:37:30	perf(store): add missing null check
