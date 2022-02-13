@@ -1,1 +1,1 @@
-002386	2022-02-13T15:14:26	docs(core): extract shared serializer
+002387	2022-02-13T15:20:51	feat(docs): add regression test for parser
