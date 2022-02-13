@@ -1,1 +1,1 @@
-002400	2022-02-13T16:10:51	build(deps): align naming with spec
+002401	2022-02-13T16:18:29	feat(docs): guard against empty payload
