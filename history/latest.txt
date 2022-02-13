@@ -1,1 +1,1 @@
-002374	2022-02-13T14:10:31	refactor(core): guard against empty payload
+002375	2022-02-13T14:13:41	build(cli): cache resolved config
