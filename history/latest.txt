@@ -1,1 +1,1 @@
-002414	2022-02-13T17:12:19	fix(deps): guard against empty payload
+002415	2022-02-13T17:20:18	style(cli): add guard for stale cursor
