@@ -1,1 +1,1 @@
-002398	2022-02-13T16:03:42	style(docs): tighten input validation
+002399	2022-02-13T16:05:23	build(api): batch writes before flush
