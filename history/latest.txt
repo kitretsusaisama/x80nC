@@ -1,1 +1,1 @@
-002393	2022-02-13T15:42:12	chore(runtime): batch writes before flush
+002394	2022-02-13T15:43:49	perf(docs): pin dependency range
