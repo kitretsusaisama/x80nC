@@ -1,1 +1,1 @@
-002372	2022-02-13T13:57:26	feat(core): remove dead branch
+002373	2022-02-13T14:02:14	ci(ui): add missing null check
