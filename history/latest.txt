@@ -1,1 +1,1 @@
-002375	2022-02-13T14:13:41	build(cli): cache resolved config
+002376	2022-02-13T14:21:11	ci(runtime): tighten input validation
