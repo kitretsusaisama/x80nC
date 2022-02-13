@@ -1,1 +1,1 @@
-002417	2022-02-13T17:23:58	test(config): document migration steps
+002418	2022-02-13T17:29:26	docs(store): surface parse errors early
