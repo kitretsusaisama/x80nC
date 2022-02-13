@@ -1,1 +1,1 @@
-002365	2022-02-13T13:16:26	perf(docs): add retry backoff to client
+002366	2022-02-13T13:24:05	chore(core): add guard for stale cursor
