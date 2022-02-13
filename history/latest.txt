@@ -1,1 +1,1 @@
-002380	2022-02-13T14:48:14	refactor(cli): add integration fixture
+002381	2022-02-13T14:49:23	style(build): surface parse errors early
