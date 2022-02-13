@@ -1,1 +1,1 @@
-002381	2022-02-13T14:49:23	style(build): surface parse errors early
+002382	2022-02-13T14:56:41	feat(core): cache resolved config
