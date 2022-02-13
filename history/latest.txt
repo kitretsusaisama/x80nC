@@ -1,1 +1,1 @@
-002390	2022-02-13T15:35:28	feat(cli): batch writes before flush
+002391	2022-02-13T15:39:17	ci(build): tighten input validation
