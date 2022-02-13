@@ -1,1 +1,1 @@
-002407	2022-02-13T16:45:23	build(deps): add bench for sort path
+002408	2022-02-13T16:46:10	perf(cli): drop deprecated option alias
