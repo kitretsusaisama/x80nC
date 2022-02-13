@@ -1,1 +1,1 @@
-002364	2022-02-13T13:09:58	refactor(cli): move constants to module
+002365	2022-02-13T13:16:26	perf(docs): add retry backoff to client
