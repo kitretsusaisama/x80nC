@@ -1,1 +1,1 @@
-002405	2022-02-13T16:35:37	chore(runtime): collapse duplicate helpers
+002406	2022-02-13T16:41:42	refactor(runtime): reduce allocation in hot loop
