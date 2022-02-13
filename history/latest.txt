@@ -1,1 +1,1 @@
-002389	2022-02-13T15:28:31	feat(config): avoid double close
+002390	2022-02-13T15:35:28	feat(cli): batch writes before flush
