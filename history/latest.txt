@@ -1,1 +1,1 @@
-002411	2022-02-13T16:57:03	build(api): document migration steps
+002412	2022-02-13T17:02:59	feat(build): extract shared serializer
