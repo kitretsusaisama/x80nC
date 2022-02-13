@@ -1,1 +1,1 @@
-002388	2022-02-13T15:22:27	ci(runtime): make shutdown idempotent
+002389	2022-02-13T15:28:31	feat(config): avoid double close
