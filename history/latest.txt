@@ -1,1 +1,1 @@
-002373	2022-02-13T14:02:14	ci(ui): add missing null check
+002374	2022-02-13T14:10:31	refactor(core): guard against empty payload
