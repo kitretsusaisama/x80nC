@@ -1,1 +1,1 @@
-002392	2022-02-13T15:41:27	ci(deps): add integration fixture
+002393	2022-02-13T15:42:12	chore(runtime): batch writes before flush
