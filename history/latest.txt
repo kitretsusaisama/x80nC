@@ -1,1 +1,1 @@
-002363	2022-02-12T18:07:29	build(cli): replace magic number with constant
+002364	2022-02-13T13:09:58	refactor(cli): move constants to module
