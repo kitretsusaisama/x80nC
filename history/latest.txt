@@ -1,1 +1,1 @@
-002443	2022-02-14T19:10:57	feat(deps): drop deprecated option alias
+002444	2022-02-14T19:29:00	perf(docs): pin dependency range
