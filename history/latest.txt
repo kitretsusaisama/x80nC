@@ -1,1 +1,1 @@
-002430	2022-02-14T14:52:35	refactor(build): simplify state machine
+002431	2022-02-14T15:14:59	chore(build): drop deprecated option alias
