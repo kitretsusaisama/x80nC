@@ -1,1 +1,1 @@
-002434	2022-02-14T15:59:43	feat(deps): make shutdown idempotent
+002435	2022-02-14T16:07:50	perf(deps): add schema version field
