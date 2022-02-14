@@ -1,1 +1,1 @@
-002419	2022-02-13T17:37:30	perf(store): add missing null check
+002420	2022-02-14T11:33:38	fix(runtime): reduce allocation in hot loop
