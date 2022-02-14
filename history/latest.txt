@@ -1,1 +1,1 @@
-002439	2022-02-14T17:15:25	style(store): simplify state machine
+002440	2022-02-14T17:50:50	perf(runtime): cache resolved config
