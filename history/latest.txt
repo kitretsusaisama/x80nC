@@ -1,1 +1,1 @@
-002442	2022-02-14T18:36:14	build(config): add regression test for parser
+002443	2022-02-14T19:10:57	feat(deps): drop deprecated option alias
