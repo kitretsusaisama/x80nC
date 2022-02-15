@@ -1,1 +1,1 @@
-002453	2022-02-15T12:21:39	docs(build): add retry backoff to client
+002454	2022-02-15T12:39:09	chore(api): add compat shim
