@@ -1,1 +1,1 @@
-002464	2022-02-15T14:57:13	fix(core): verify checksum before write
+002465	2022-02-15T15:22:19	perf(docs): add guard for stale cursor
