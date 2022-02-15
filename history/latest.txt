@@ -1,1 +1,1 @@
-002457	2022-02-15T13:32:36	chore(store): extract shared serializer
+002458	2022-02-15T13:51:29	fix(core): pin dependency range
