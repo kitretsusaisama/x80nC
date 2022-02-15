@@ -1,1 +1,1 @@
-002450	2022-02-15T11:35:03	style(store): add guard for stale cursor
+002451	2022-02-15T11:37:06	build(core): verify checksum before write
