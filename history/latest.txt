@@ -1,1 +1,1 @@
-002459	2022-02-15T14:06:30	chore(docs): surface parse errors early
+002460	2022-02-15T14:18:03	fix(cli): bound queue growth
