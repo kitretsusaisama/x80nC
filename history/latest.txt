@@ -1,1 +1,1 @@
-002454	2022-02-15T12:39:09	chore(api): add compat shim
+002455	2022-02-15T13:02:51	test(docs): batch writes before flush
