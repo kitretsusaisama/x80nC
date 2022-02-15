@@ -1,1 +1,1 @@
-002483	2022-02-15T18:44:31	docs(cli): add missing null check
+002484	2022-02-15T18:51:13	ci(runtime): make shutdown idempotent
