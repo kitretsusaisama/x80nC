@@ -1,1 +1,1 @@
-002481	2022-02-15T18:22:09	style(api): avoid double close
+002482	2022-02-15T18:34:50	refactor(docs): add structured log fields
