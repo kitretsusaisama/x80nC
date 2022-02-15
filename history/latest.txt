@@ -1,1 +1,1 @@
-002463	2022-02-15T14:49:31	feat(deps): normalise unicode input
+002464	2022-02-15T14:57:13	fix(core): verify checksum before write
