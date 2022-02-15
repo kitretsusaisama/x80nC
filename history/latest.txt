@@ -1,1 +1,1 @@
-002458	2022-02-15T13:51:29	fix(core): pin dependency range
+002459	2022-02-15T14:06:30	chore(docs): surface parse errors early
