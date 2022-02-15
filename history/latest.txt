@@ -1,1 +1,1 @@
-002449	2022-02-15T11:18:07	feat(build): add bench for sort path
+002450	2022-02-15T11:35:03	style(store): add guard for stale cursor
