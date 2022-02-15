@@ -1,0 +1,3 @@
+2022-02-15T10:46:48 feat(core)
+feat(core): extract shared serializer
+synthetic commit 2447/60000

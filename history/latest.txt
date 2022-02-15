@@ -1,1 +1,1 @@
-002446	2022-02-14T20:08:51	perf(docs): clean up unused imports
+002447	2022-02-15T10:46:48	feat(core): extract shared serializer
