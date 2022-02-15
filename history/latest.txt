@@ -1,1 +1,1 @@
-002455	2022-02-15T13:02:51	test(docs): batch writes before flush
+002456	2022-02-15T13:12:54	fix(docs): add compat shim
