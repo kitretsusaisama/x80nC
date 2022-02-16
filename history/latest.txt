@@ -1,1 +1,1 @@
-002489	2022-02-16T14:59:40	perf(build): add regression test for parser
+002490	2022-02-16T16:06:20	chore(deps): bound queue growth
