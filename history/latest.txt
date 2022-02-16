@@ -1,1 +1,1 @@
-002487	2022-02-16T13:23:42	chore(ui): move constants to module
+002488	2022-02-16T13:30:13	test(config): add integration fixture
