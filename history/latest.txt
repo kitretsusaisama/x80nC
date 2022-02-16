@@ -1,1 +1,1 @@
-002488	2022-02-16T13:30:13	test(config): add integration fixture
+002489	2022-02-16T14:59:40	perf(build): add regression test for parser
