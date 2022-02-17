@@ -1,1 +1,1 @@
-002497	2022-02-17T13:40:53	chore(api): extract shared serializer
+002498	2022-02-17T13:44:47	chore(api): fix off-by-one in pagination
