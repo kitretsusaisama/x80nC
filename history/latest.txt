@@ -1,1 +1,1 @@
-002532	2022-02-17T16:00:07	test(runtime): add regression test for parser
+002533	2022-02-17T16:07:45	style(deps): shorten critical section
