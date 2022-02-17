@@ -1,1 +1,1 @@
-002521	2022-02-17T15:31:28	perf(build): add missing null check
+002522	2022-02-17T15:37:43	fix(core): add guard for stale cursor

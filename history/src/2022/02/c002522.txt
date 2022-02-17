@@ -1,0 +1,3 @@
+2022-02-17T15:37:43 fix(core)
+fix(core): add guard for stale cursor
+synthetic commit 2522/60000
