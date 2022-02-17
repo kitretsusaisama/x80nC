@@ -1,1 +1,1 @@
-002491	2022-02-16T17:47:05	fix(runtime): fix race in init order
+002492	2022-02-17T13:19:16	perf(core): fix race in init order
