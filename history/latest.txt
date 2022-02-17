@@ -1,1 +1,1 @@
-002545	2022-02-17T17:06:41	docs(build): add guard for stale cursor
+002546	2022-02-17T17:14:26	refactor(store): simplify state machine
