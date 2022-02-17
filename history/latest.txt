@@ -1,1 +1,1 @@
-002502	2022-02-17T14:01:57	refactor(cli): fix off-by-one in pagination
+002503	2022-02-17T14:08:49	fix(docs): reduce allocation in hot loop
