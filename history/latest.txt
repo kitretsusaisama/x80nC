@@ -1,1 +1,1 @@
-002562	2022-02-17T18:33:01	chore(ui): document migration steps
+002563	2022-02-17T18:35:16	fix(api): verify checksum before write
