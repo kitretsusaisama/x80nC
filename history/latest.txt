@@ -1,1 +1,1 @@
-002509	2022-02-17T14:38:32	test(api): avoid double close
+002510	2022-02-17T14:42:11	style(cli): bound queue growth
