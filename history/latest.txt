@@ -1,1 +1,1 @@
-002554	2022-02-17T18:01:02	feat(cli): replace magic number with constant
+002555	2022-02-17T18:05:24	perf(store): add regression test for parser
