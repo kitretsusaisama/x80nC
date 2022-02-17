@@ -1,1 +1,1 @@
-002501	2022-02-17T14:00:18	build(docs): pin dependency range
+002502	2022-02-17T14:01:57	refactor(cli): fix off-by-one in pagination
