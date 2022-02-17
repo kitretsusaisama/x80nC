@@ -1,1 +1,1 @@
-002520	2022-02-17T15:24:01	fix(build): move constants to module
+002521	2022-02-17T15:31:28	perf(build): add missing null check
