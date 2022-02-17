@@ -1,1 +1,1 @@
-002512	2022-02-17T14:50:50	chore(runtime): add regression test for parser
+002513	2022-02-17T14:53:27	test(runtime): surface parse errors early
