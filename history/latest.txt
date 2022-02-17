@@ -1,1 +1,1 @@
-002565	2022-02-17T18:41:21	fix(config): split loader from parser
+002566	2022-02-17T18:46:10	refactor(docs): add regression test for parser
