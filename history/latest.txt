@@ -1,1 +1,1 @@
-002541	2022-02-17T16:46:40	refactor(ui): replace magic number with constant
+002542	2022-02-17T16:50:03	build(deps): fix off-by-one in pagination
