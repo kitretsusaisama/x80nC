@@ -1,1 +1,1 @@
-002548	2022-02-17T17:23:48	docs(runtime): drop deprecated option alias
+002549	2022-02-17T17:29:41	docs(config): fix off-by-one in pagination
