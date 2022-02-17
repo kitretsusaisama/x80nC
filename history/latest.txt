@@ -1,1 +1,1 @@
-002511	2022-02-17T14:47:25	fix(cli): remove dead branch
+002512	2022-02-17T14:50:50	chore(runtime): add regression test for parser
