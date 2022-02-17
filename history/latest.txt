@@ -1,1 +1,1 @@
-002517	2022-02-17T15:09:02	build(docs): guard against empty payload
+002518	2022-02-17T15:14:45	build(core): avoid double close
