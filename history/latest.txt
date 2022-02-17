@@ -1,1 +1,1 @@
-002494	2022-02-17T13:28:51	ci(api): simplify state machine
+002495	2022-02-17T13:34:46	chore(cli): shorten critical section
