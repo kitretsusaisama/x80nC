@@ -1,0 +1,3 @@
+2022-02-17T18:01:02 feat(cli)
+feat(cli): replace magic number with constant
+synthetic commit 2554/60000
