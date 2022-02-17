@@ -1,1 +1,1 @@
-002529	2022-02-17T15:53:38	docs(ui): add structured log fields
+002530	2022-02-17T15:56:30	refactor(core): add compat shim
