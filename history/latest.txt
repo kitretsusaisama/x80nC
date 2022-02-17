@@ -1,1 +1,1 @@
-002527	2022-02-17T15:50:38	style(ui): add schema version field
+002528	2022-02-17T15:52:47	docs(ui): split loader from parser
