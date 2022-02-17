@@ -1,1 +1,1 @@
-002524	2022-02-17T15:45:43	feat(runtime): fix off-by-one in pagination
+002525	2022-02-17T15:46:52	ci(store): avoid double close
