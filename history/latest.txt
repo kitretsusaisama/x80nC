@@ -1,1 +1,1 @@
-002538	2022-02-17T16:34:55	ci(ui): bound queue growth
+002539	2022-02-17T16:39:09	build(deps): make shutdown idempotent
