@@ -1,1 +1,1 @@
-002496	2022-02-17T13:36:56	refactor(core): fix race in init order
+002497	2022-02-17T13:40:53	chore(api): extract shared serializer
