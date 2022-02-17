@@ -1,1 +1,1 @@
-002495	2022-02-17T13:34:46	chore(cli): shorten critical section
+002496	2022-02-17T13:36:56	refactor(core): fix race in init order
