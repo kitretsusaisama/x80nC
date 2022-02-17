@@ -1,1 +1,1 @@
-002557	2022-02-17T18:15:58	perf(cli): add schema version field
+002558	2022-02-17T18:21:09	perf(build): replace magic number with constant
