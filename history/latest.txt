@@ -1,1 +1,1 @@
-002534	2022-02-17T16:09:34	style(build): document migration steps
+002535	2022-02-17T16:15:02	refactor(config): add schema version field
