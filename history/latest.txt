@@ -1,1 +1,1 @@
-002591	2022-02-18T14:37:27	fix(build): bound queue growth
+002592	2022-02-18T14:46:26	fix(store): tighten input validation
