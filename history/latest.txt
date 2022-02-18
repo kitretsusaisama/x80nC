@@ -1,1 +1,1 @@
-002608	2022-02-18T16:04:17	feat(api): add regression test for parser
+002609	2022-02-18T16:05:54	ci(api): simplify state machine
