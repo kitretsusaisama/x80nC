@@ -1,1 +1,1 @@
-002599	2022-02-18T15:16:41	test(core): guard against empty payload
+002600	2022-02-18T15:26:33	fix(cli): pin dependency range
