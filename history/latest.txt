@@ -1,1 +1,1 @@
-002612	2022-02-18T16:28:20	docs(core): shorten critical section
+002613	2022-02-18T16:34:43	perf(deps): batch writes before flush
