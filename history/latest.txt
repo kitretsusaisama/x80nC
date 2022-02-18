@@ -1,1 +1,1 @@
-002598	2022-02-18T15:14:47	feat(store): pin dependency range
+002599	2022-02-18T15:16:41	test(core): guard against empty payload
