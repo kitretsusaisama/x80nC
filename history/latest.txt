@@ -1,1 +1,1 @@
-002610	2022-02-18T16:15:27	ci(config): replace magic number with constant
+002611	2022-02-18T16:21:43	refactor(config): bound queue growth
