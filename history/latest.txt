@@ -1,1 +1,1 @@
-002582	2022-02-18T13:53:42	build(cli): cache resolved config
+002583	2022-02-18T13:57:18	style(deps): simplify state machine
