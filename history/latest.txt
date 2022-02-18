@@ -1,1 +1,1 @@
-002622	2022-02-18T17:26:07	feat(build): add structured log fields
+002623	2022-02-18T17:35:48	test(config): add missing null check
