@@ -1,1 +1,1 @@
-002621	2022-02-18T17:20:50	test(runtime): add missing null check
+002622	2022-02-18T17:26:07	feat(build): add structured log fields
