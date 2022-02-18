@@ -1,1 +1,1 @@
-002586	2022-02-18T14:16:10	build(docs): add timeout to outbound call
+002587	2022-02-18T14:21:53	build(cli): drop deprecated option alias
