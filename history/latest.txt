@@ -1,1 +1,1 @@
-002637	2022-02-18T18:44:25	docs(docs): batch writes before flush
+002638	2022-02-18T18:45:41	chore(docs): make shutdown idempotent
