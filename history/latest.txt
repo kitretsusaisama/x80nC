@@ -1,1 +1,1 @@
-002636	2022-02-18T18:40:01	chore(core): add bench for sort path
+002637	2022-02-18T18:44:25	docs(docs): batch writes before flush
