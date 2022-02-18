@@ -1,1 +1,1 @@
-002595	2022-02-18T14:54:32	test(cli): verify checksum before write
+002596	2022-02-18T15:01:29	refactor(ui): replace magic number with constant
