@@ -1,1 +1,1 @@
-002593	2022-02-18T14:49:11	refactor(api): avoid double close
+002594	2022-02-18T14:52:30	fix(store): make shutdown idempotent
