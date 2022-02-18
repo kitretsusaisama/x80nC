@@ -1,1 +1,1 @@
-002575	2022-02-18T13:14:27	style(store): add compat shim
+002576	2022-02-18T13:23:05	feat(deps): bound queue growth
