@@ -1,1 +1,1 @@
-002625	2022-02-18T17:50:29	chore(api): align naming with spec
+002626	2022-02-18T17:58:16	build(docs): move constants to module
