@@ -1,1 +1,1 @@
-002580	2022-02-18T13:41:08	feat(ui): cache resolved config
+002581	2022-02-18T13:47:20	fix(runtime): add schema version field
