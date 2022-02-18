@@ -1,1 +1,1 @@
-002606	2022-02-18T15:57:42	refactor(docs): fix race in init order
+002607	2022-02-18T16:00:19	style(api): shorten critical section
