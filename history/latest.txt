@@ -1,1 +1,1 @@
-002616	2022-02-18T16:53:26	ci(runtime): fix race in init order
+002617	2022-02-18T17:02:33	ci(deps): reduce allocation in hot loop
