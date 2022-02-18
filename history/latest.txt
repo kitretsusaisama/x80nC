@@ -1,1 +1,1 @@
-002574	2022-02-18T13:10:37	feat(api): move constants to module
+002575	2022-02-18T13:14:27	style(store): add compat shim
