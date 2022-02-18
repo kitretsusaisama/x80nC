@@ -1,1 +1,1 @@
-002611	2022-02-18T16:21:43	refactor(config): bound queue growth
+002612	2022-02-18T16:28:20	docs(core): shorten critical section
