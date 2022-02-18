@@ -1,1 +1,1 @@
-002594	2022-02-18T14:52:30	fix(store): make shutdown idempotent
+002595	2022-02-18T14:54:32	test(cli): verify checksum before write
