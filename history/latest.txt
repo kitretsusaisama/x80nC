@@ -1,1 +1,1 @@
-002581	2022-02-18T13:47:20	fix(runtime): add schema version field
+002582	2022-02-18T13:53:42	build(cli): cache resolved config
