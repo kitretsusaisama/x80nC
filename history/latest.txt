@@ -1,1 +1,1 @@
-002600	2022-02-18T15:26:33	fix(cli): pin dependency range
+002601	2022-02-18T15:34:20	chore(store): align naming with spec
