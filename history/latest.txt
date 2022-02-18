@@ -1,1 +1,1 @@
-002584	2022-02-18T14:03:29	test(cli): document migration steps
+002585	2022-02-18T14:08:32	fix(cli): pin dependency range
