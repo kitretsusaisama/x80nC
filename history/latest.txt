@@ -1,1 +1,1 @@
-002618	2022-02-18T17:05:36	feat(config): fix off-by-one in pagination
+002619	2022-02-18T17:10:38	test(config): add guard for stale cursor
