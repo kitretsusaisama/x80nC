@@ -1,1 +1,1 @@
-002597	2022-02-18T15:10:42	refactor(ui): guard against empty payload
+002598	2022-02-18T15:14:47	feat(store): pin dependency range
