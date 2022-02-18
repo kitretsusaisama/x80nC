@@ -1,1 +1,1 @@
-002630	2022-02-18T18:16:29	style(ui): replace magic number with constant
+002631	2022-02-18T18:18:03	ci(deps): simplify state machine
