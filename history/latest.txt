@@ -1,1 +1,1 @@
-002573	2022-02-18T13:02:46	docs(runtime): simplify state machine
+002574	2022-02-18T13:10:37	feat(api): move constants to module
