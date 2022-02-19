@@ -1,1 +1,1 @@
-002651	2022-02-19T15:42:21	feat(api): document migration steps
+002652	2022-02-19T15:43:43	style(cli): pin dependency range
