@@ -1,1 +1,1 @@
-002655	2022-02-19T17:33:47	ci(core): add timeout to outbound call
+002656	2022-02-19T18:40:21	style(ui): move constants to module
