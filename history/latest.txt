@@ -1,1 +1,1 @@
-002656	2022-02-19T18:40:21	style(ui): move constants to module
+002657	2022-02-19T19:36:45	ci(core): avoid double close
