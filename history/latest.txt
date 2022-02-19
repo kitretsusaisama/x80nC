@@ -1,1 +1,1 @@
-002650	2022-02-19T14:48:31	refactor(ui): add schema version field
+002651	2022-02-19T15:42:21	feat(api): document migration steps
