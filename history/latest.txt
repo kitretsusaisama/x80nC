@@ -1,1 +1,1 @@
-002646	2022-02-19T13:14:44	test(core): add compat shim
+002647	2022-02-19T14:09:40	test(core): add schema version field
