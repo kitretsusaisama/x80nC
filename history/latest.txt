@@ -1,1 +1,1 @@
-002660	2022-02-20T10:55:57	fix(core): stabilise ordering of results
+002661	2022-02-20T14:41:46	fix(cli): fix off-by-one in pagination
