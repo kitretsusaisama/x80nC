@@ -1,1 +1,1 @@
-002662	2022-02-20T18:27:34	fix(deps): add guard for stale cursor
+002663	2022-02-20T20:35:39	fix(cli): normalise unicode input
