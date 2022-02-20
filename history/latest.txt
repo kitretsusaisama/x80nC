@@ -1,1 +1,1 @@
-002657	2022-02-19T19:36:45	ci(core): avoid double close
+002658	2022-02-20T09:56:22	ci(deps): add schema version field
