@@ -1,1 +1,1 @@
-002661	2022-02-20T14:41:46	fix(cli): fix off-by-one in pagination
+002662	2022-02-20T18:27:34	fix(deps): add guard for stale cursor
