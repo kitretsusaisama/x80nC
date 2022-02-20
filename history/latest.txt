@@ -1,1 +1,1 @@
-002659	2022-02-20T10:18:07	ci(core): batch writes before flush
+002660	2022-02-20T10:55:57	fix(core): stabilise ordering of results
