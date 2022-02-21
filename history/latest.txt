@@ -1,1 +1,1 @@
-002707	2022-02-21T18:28:10	build(deps): simplify state machine
+002708	2022-02-21T18:40:07	chore(deps): add retry backoff to client
