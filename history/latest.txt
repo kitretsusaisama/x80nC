@@ -1,1 +1,1 @@
-002674	2022-02-21T11:10:56	feat(store): replace magic number with constant
+002675	2022-02-21T11:36:22	docs(cli): add schema version field
