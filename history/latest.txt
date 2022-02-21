@@ -1,1 +1,1 @@
-002671	2022-02-21T10:31:13	feat(store): simplify state machine
+002672	2022-02-21T10:36:08	chore(cli): add structured log fields
