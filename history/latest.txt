@@ -1,1 +1,1 @@
-002710	2022-02-21T18:53:59	feat(docs): add retry backoff to client
+002711	2022-02-21T19:08:45	refactor(docs): shorten critical section
