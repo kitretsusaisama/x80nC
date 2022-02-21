@@ -1,1 +1,1 @@
-002677	2022-02-21T12:15:26	fix(build): make shutdown idempotent
+002678	2022-02-21T12:29:29	test(config): verify checksum before write
