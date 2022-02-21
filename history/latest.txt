@@ -1,1 +1,1 @@
-002672	2022-02-21T10:36:08	chore(cli): add structured log fields
+002673	2022-02-21T10:46:22	perf(core): normalise unicode input
