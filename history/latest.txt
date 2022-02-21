@@ -1,1 +1,1 @@
-002717	2022-02-21T20:32:52	test(docs): align naming with spec
+002718	2022-02-21T20:48:00	test(build): verify checksum before write
