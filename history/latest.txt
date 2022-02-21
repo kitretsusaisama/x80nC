@@ -1,1 +1,1 @@
-002663	2022-02-20T20:35:39	fix(cli): normalise unicode input
+002664	2022-02-21T09:07:57	ci(deps): extract shared serializer
