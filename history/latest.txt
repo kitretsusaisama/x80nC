@@ -1,1 +1,1 @@
-002683	2022-02-21T13:41:38	ci(api): make shutdown idempotent
+002684	2022-02-21T13:45:14	test(config): align naming with spec
