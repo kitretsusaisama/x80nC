@@ -1,1 +1,1 @@
-002665	2022-02-21T09:18:17	perf(core): stabilise ordering of results
+002666	2022-02-21T09:23:05	docs(cli): reduce allocation in hot loop
