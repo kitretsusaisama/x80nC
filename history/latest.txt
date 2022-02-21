@@ -1,1 +1,1 @@
-002702	2022-02-21T17:40:03	feat(config): document migration steps
+002703	2022-02-21T17:47:10	docs(docs): fix race in init order
