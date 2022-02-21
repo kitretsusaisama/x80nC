@@ -1,1 +1,1 @@
-002699	2022-02-21T16:47:39	ci(docs): make shutdown idempotent
+002700	2022-02-21T17:06:04	style(runtime): batch writes before flush
