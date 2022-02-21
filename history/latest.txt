@@ -1,1 +1,1 @@
-002712	2022-02-21T19:34:23	ci(deps): add schema version field
+002713	2022-02-21T19:46:48	ci(deps): move constants to module
