@@ -1,1 +1,1 @@
-002701	2022-02-21T17:18:40	feat(store): move constants to module
+002702	2022-02-21T17:40:03	feat(config): document migration steps
