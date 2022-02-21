@@ -1,1 +1,1 @@
-002675	2022-02-21T11:36:22	docs(cli): add schema version field
+002676	2022-02-21T12:01:49	feat(config): add schema version field
