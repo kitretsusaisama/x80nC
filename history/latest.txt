@@ -1,1 +1,1 @@
-002700	2022-02-21T17:06:04	style(runtime): batch writes before flush
+002701	2022-02-21T17:18:40	feat(store): move constants to module
