@@ -1,1 +1,1 @@
-002676	2022-02-21T12:01:49	feat(config): add schema version field
+002677	2022-02-21T12:15:26	fix(build): make shutdown idempotent
