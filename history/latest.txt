@@ -1,1 +1,1 @@
-002787	2022-02-22T20:22:25	chore(store): fix incorrect default
+002788	2022-02-22T20:26:28	build(docs): make shutdown idempotent
