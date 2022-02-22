@@ -1,1 +1,1 @@
-002799	2022-02-22T22:29:22	chore(config): add regression test for parser
+002800	2022-02-22T22:43:19	perf(core): simplify state machine
