@@ -1,1 +1,1 @@
-002778	2022-02-22T18:42:00	fix(config): remove dead branch
+002779	2022-02-22T18:43:46	build(core): pin dependency range
