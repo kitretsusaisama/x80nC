@@ -1,1 +1,1 @@
-002770	2022-02-22T17:58:51	docs(docs): collapse duplicate helpers
+002771	2022-02-22T18:01:30	ci(store): reduce allocation in hot loop
