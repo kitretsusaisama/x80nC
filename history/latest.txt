@@ -1,1 +1,1 @@
-002747	2022-02-22T13:48:34	perf(deps): add integration fixture
+002748	2022-02-22T13:58:28	chore(deps): drop deprecated option alias
