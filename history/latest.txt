@@ -1,1 +1,1 @@
-002759	2022-02-22T15:49:09	chore(ui): replace magic number with constant
+002760	2022-02-22T15:53:48	feat(api): add regression test for parser
