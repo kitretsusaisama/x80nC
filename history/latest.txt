@@ -1,1 +1,1 @@
-002748	2022-02-22T13:58:28	chore(deps): drop deprecated option alias
+002749	2022-02-22T14:08:50	refactor(deps): avoid double close
