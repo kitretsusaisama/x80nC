@@ -1,1 +1,1 @@
-002727	2022-02-22T10:22:09	build(core): fix off-by-one in pagination
+002728	2022-02-22T10:25:47	docs(cli): reduce allocation in hot loop
