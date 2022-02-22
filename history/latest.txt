@@ -1,1 +1,1 @@
-002771	2022-02-22T18:01:30	ci(store): reduce allocation in hot loop
+002772	2022-02-22T18:04:18	ci(build): drop deprecated option alias
