@@ -1,1 +1,1 @@
-002735	2022-02-22T11:35:45	refactor(config): add missing null check
+002736	2022-02-22T11:44:18	perf(runtime): reduce allocation in hot loop
