@@ -1,1 +1,1 @@
-002761	2022-02-22T16:01:49	build(store): add schema version field
+002762	2022-02-22T16:09:11	refactor(api): guard against empty payload
