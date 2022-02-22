@@ -1,1 +1,1 @@
-002728	2022-02-22T10:25:47	docs(cli): reduce allocation in hot loop
+002729	2022-02-22T10:34:10	ci(config): add missing null check
