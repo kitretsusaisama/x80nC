@@ -1,1 +1,1 @@
-002720	2022-02-22T09:21:37	perf(store): normalise unicode input
+002721	2022-02-22T09:35:22	perf(build): add structured log fields
