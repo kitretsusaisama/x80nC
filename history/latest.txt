@@ -1,1 +1,1 @@
-002749	2022-02-22T14:08:50	refactor(deps): avoid double close
+002750	2022-02-22T14:27:41	build(cli): simplify state machine
