@@ -1,1 +1,1 @@
-002763	2022-02-22T16:25:41	test(config): collapse duplicate helpers
+002764	2022-02-22T16:30:27	build(build): extract shared serializer
