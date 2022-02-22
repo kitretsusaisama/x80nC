@@ -1,1 +1,1 @@
-002753	2022-02-22T14:37:58	style(cli): add schema version field
+002754	2022-02-22T14:44:38	docs(runtime): guard against empty payload
