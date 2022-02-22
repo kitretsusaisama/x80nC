@@ -1,1 +1,1 @@
-002722	2022-02-22T09:48:07	build(api): make shutdown idempotent
+002723	2022-02-22T09:56:21	ci(api): guard against empty payload
