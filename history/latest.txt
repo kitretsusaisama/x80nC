@@ -1,1 +1,1 @@
-002784	2022-02-22T19:52:57	refactor(build): cache resolved config
+002785	2022-02-22T19:58:52	perf(store): shorten critical section
