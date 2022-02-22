@@ -1,1 +1,1 @@
-002758	2022-02-22T15:42:41	docs(core): batch writes before flush
+002759	2022-02-22T15:49:09	chore(ui): replace magic number with constant
