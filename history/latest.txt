@@ -1,1 +1,1 @@
-002736	2022-02-22T11:44:18	perf(runtime): reduce allocation in hot loop
+002737	2022-02-22T11:57:46	docs(ui): surface parse errors early
