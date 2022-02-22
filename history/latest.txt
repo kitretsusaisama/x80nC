@@ -1,1 +1,1 @@
-002782	2022-02-22T19:25:02	style(core): split loader from parser
+002783	2022-02-22T19:33:09	style(cli): add integration fixture
