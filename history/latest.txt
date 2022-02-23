@@ -1,1 +1,1 @@
-002805	2022-02-23T17:50:31	docs(deps): simplify state machine
+002806	2022-02-23T19:05:17	test(cli): remove dead branch
