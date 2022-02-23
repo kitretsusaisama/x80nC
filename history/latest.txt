@@ -1,1 +1,1 @@
-002801	2022-02-23T10:19:14	test(cli): fix race in init order
+002802	2022-02-23T11:02:26	refactor(core): add compat shim
