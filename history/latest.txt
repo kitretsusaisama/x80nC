@@ -1,1 +1,1 @@
-002802	2022-02-23T11:02:26	refactor(core): add compat shim
+002803	2022-02-23T13:29:34	fix(config): verify checksum before write
