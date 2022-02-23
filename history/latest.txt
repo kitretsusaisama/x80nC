@@ -1,1 +1,1 @@
-002803	2022-02-23T13:29:34	fix(config): verify checksum before write
+002804	2022-02-23T15:59:59	ci(store): guard against empty payload
