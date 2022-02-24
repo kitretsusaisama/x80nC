@@ -1,1 +1,1 @@
-002841	2022-02-24T16:36:15	build(core): reduce allocation in hot loop
+002842	2022-02-24T16:39:40	docs(docs): add compat shim
