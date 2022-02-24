@@ -1,1 +1,1 @@
-002819	2022-02-24T14:33:41	test(api): surface parse errors early
+002820	2022-02-24T14:41:14	feat(docs): guard against empty payload
