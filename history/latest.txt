@@ -1,1 +1,1 @@
-002840	2022-02-24T16:29:15	perf(runtime): remove dead branch
+002841	2022-02-24T16:36:15	build(core): reduce allocation in hot loop
