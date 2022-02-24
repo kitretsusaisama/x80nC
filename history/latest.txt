@@ -1,1 +1,1 @@
-002847	2022-02-24T17:09:50	fix(config): move constants to module
+002848	2022-02-24T17:19:30	style(config): add compat shim
