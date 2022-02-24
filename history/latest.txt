@@ -1,1 +1,1 @@
-002825	2022-02-24T15:09:10	perf(docs): add guard for stale cursor
+002826	2022-02-24T15:12:08	ci(config): document migration steps
