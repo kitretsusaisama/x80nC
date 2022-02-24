@@ -1,1 +1,1 @@
-002857	2022-02-24T17:57:52	docs(build): add compat shim
+002858	2022-02-24T18:03:54	ci(api): surface parse errors early
