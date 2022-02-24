@@ -1,1 +1,1 @@
-002834	2022-02-24T15:50:23	feat(api): clean up unused imports
+002835	2022-02-24T15:51:24	perf(store): surface parse errors early
