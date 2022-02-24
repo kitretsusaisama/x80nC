@@ -1,1 +1,1 @@
-002808	2022-02-24T13:38:32	perf(core): add schema version field
+002809	2022-02-24T13:39:57	build(build): shorten critical section
