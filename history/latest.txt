@@ -1,1 +1,1 @@
-002835	2022-02-24T15:51:24	perf(store): surface parse errors early
+002836	2022-02-24T15:54:48	test(core): extract shared serializer
