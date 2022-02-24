@@ -1,1 +1,1 @@
-002810	2022-02-24T13:41:31	docs(docs): align naming with spec
+002811	2022-02-24T13:45:16	fix(config): verify checksum before write
