@@ -1,1 +1,1 @@
-002807	2022-02-24T13:28:56	ci(deps): pin dependency range
+002808	2022-02-24T13:38:32	perf(core): add schema version field
