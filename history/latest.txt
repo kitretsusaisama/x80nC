@@ -1,1 +1,1 @@
-002836	2022-02-24T15:54:48	test(core): extract shared serializer
+002837	2022-02-24T16:03:32	build(store): verify checksum before write
