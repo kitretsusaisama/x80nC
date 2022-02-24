@@ -1,1 +1,1 @@
-002846	2022-02-24T17:01:27	refactor(ui): fix race in init order
+002847	2022-02-24T17:09:50	fix(config): move constants to module
