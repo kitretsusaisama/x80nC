@@ -1,1 +1,1 @@
-002848	2022-02-24T17:19:30	style(config): add compat shim
+002849	2022-02-24T17:21:30	fix(deps): pin dependency range
