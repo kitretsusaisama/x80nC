@@ -1,1 +1,1 @@
-002818	2022-02-24T14:23:33	build(runtime): add structured log fields
+002819	2022-02-24T14:33:41	test(api): surface parse errors early
