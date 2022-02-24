@@ -1,1 +1,1 @@
-002854	2022-02-24T17:43:27	refactor(build): remove dead branch
+002855	2022-02-24T17:47:33	docs(core): extract shared serializer
