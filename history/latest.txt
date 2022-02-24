@@ -1,1 +1,1 @@
-002826	2022-02-24T15:12:08	ci(config): document migration steps
+002827	2022-02-24T15:15:19	ci(config): add retry backoff to client
