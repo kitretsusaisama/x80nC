@@ -1,1 +1,1 @@
-002928	2022-02-25T17:37:00	perf(store): reduce allocation in hot loop
+002929	2022-02-25T17:37:47	perf(cli): add regression test for parser
