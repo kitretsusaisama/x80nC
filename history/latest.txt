@@ -1,1 +1,1 @@
-002862	2022-02-25T13:33:38	docs(build): fix incorrect default
+002863	2022-02-25T13:37:14	build(core): cache resolved config
