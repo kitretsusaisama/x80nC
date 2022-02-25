@@ -1,1 +1,1 @@
-002876	2022-02-25T14:26:41	test(core): fix incorrect default
+002877	2022-02-25T14:31:39	style(config): reduce allocation in hot loop
