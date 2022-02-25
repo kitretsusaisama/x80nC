@@ -1,1 +1,1 @@
-002890	2022-02-25T15:05:40	ci(docs): add timeout to outbound call
+002891	2022-02-25T15:11:08	chore(cli): drop deprecated option alias
