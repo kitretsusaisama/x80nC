@@ -1,1 +1,1 @@
-002888	2022-02-25T14:58:19	test(store): verify checksum before write
+002889	2022-02-25T15:00:55	chore(deps): tighten input validation
