@@ -1,1 +1,1 @@
-002920	2022-02-25T17:02:19	feat(build): add guard for stale cursor
+002921	2022-02-25T17:06:21	style(core): batch writes before flush
