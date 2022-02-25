@@ -1,1 +1,1 @@
-002925	2022-02-25T17:22:55	build(ui): add guard for stale cursor
+002926	2022-02-25T17:28:11	docs(core): fix incorrect default
