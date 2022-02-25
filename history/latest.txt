@@ -1,1 +1,1 @@
-002919	2022-02-25T16:57:42	feat(api): split loader from parser
+002920	2022-02-25T17:02:19	feat(build): add guard for stale cursor
