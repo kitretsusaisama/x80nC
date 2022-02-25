@@ -1,1 +1,1 @@
-002924	2022-02-25T17:18:23	build(deps): reduce allocation in hot loop
+002925	2022-02-25T17:22:55	build(ui): add guard for stale cursor
