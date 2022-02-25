@@ -1,1 +1,1 @@
-002933	2022-02-25T17:53:42	docs(config): fix race in init order
+002934	2022-02-25T17:56:45	feat(store): document migration steps
