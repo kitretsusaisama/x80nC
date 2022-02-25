@@ -1,1 +1,1 @@
-002860	2022-02-25T13:28:08	refactor(store): reduce allocation in hot loop
+002861	2022-02-25T13:32:47	docs(build): shorten critical section
