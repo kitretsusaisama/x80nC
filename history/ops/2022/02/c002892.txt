@@ -1,0 +1,3 @@
+2022-02-25T15:13:16 build(deps)
+build(deps): extract shared serializer
+synthetic commit 2892/60000

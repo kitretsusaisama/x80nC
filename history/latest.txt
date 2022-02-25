@@ -1,1 +1,1 @@
-002891	2022-02-25T15:11:08	chore(cli): drop deprecated option alias
+002892	2022-02-25T15:13:16	build(deps): extract shared serializer
