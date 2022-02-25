@@ -1,1 +1,1 @@
-002906	2022-02-25T16:01:44	perf(cli): document migration steps
+002907	2022-02-25T16:02:39	chore(deps): make shutdown idempotent
