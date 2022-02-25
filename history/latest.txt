@@ -1,1 +1,1 @@
-002887	2022-02-25T14:57:16	fix(docs): extract shared serializer
+002888	2022-02-25T14:58:19	test(store): verify checksum before write
