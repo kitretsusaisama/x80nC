@@ -1,1 +1,1 @@
-002902	2022-02-25T15:48:15	fix(store): batch writes before flush
+002903	2022-02-25T15:51:47	style(docs): shorten critical section
