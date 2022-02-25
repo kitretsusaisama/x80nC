@@ -1,1 +1,1 @@
-002926	2022-02-25T17:28:11	docs(core): fix incorrect default
+002927	2022-02-25T17:32:59	build(cli): replace magic number with constant
