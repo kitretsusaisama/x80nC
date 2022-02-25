@@ -1,1 +1,1 @@
-002900	2022-02-25T15:41:50	fix(config): normalise unicode input
+002901	2022-02-25T15:46:45	test(store): add compat shim
