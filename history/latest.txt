@@ -1,1 +1,1 @@
-002864	2022-02-25T13:39:20	docs(deps): add structured log fields
+002865	2022-02-25T13:44:17	chore(store): replace magic number with constant
