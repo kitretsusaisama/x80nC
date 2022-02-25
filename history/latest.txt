@@ -1,1 +1,1 @@
-002909	2022-02-25T16:13:02	refactor(config): avoid double close
+002910	2022-02-25T16:18:20	refactor(core): reduce allocation in hot loop
