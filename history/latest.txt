@@ -1,1 +1,1 @@
-002934	2022-02-25T17:56:45	feat(store): document migration steps
+002935	2022-02-25T17:59:31	fix(deps): guard against empty payload
