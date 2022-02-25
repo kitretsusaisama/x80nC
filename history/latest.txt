@@ -1,1 +1,1 @@
-002859	2022-02-24T18:13:01	ci(api): document migration steps
+002860	2022-02-25T13:28:08	refactor(store): reduce allocation in hot loop
