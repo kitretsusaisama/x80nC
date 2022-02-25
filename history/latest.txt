@@ -1,1 +1,1 @@
-002927	2022-02-25T17:32:59	build(cli): replace magic number with constant
+002928	2022-02-25T17:37:00	perf(store): reduce allocation in hot loop
