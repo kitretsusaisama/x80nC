@@ -1,1 +1,1 @@
-002865	2022-02-25T13:44:17	chore(store): replace magic number with constant
+002866	2022-02-25T13:48:04	docs(config): shorten critical section
