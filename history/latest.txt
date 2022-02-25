@@ -1,1 +1,1 @@
-002918	2022-02-25T16:53:52	feat(cli): verify checksum before write
+002919	2022-02-25T16:57:42	feat(api): split loader from parser
