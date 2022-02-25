@@ -1,1 +1,1 @@
-002901	2022-02-25T15:46:45	test(store): add compat shim
+002902	2022-02-25T15:48:15	fix(store): batch writes before flush
