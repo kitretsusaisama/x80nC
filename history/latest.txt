@@ -1,1 +1,1 @@
-002910	2022-02-25T16:18:20	refactor(core): reduce allocation in hot loop
+002911	2022-02-25T16:24:28	test(core): add structured log fields
