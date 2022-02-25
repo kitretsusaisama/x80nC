@@ -1,1 +1,1 @@
-002923	2022-02-25T17:13:42	chore(runtime): add schema version field
+002924	2022-02-25T17:18:23	build(deps): reduce allocation in hot loop
