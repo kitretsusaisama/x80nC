@@ -1,1 +1,1 @@
-002907	2022-02-25T16:02:39	chore(deps): make shutdown idempotent
+002908	2022-02-25T16:08:21	feat(deps): add compat shim
