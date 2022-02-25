@@ -1,1 +1,1 @@
-002870	2022-02-25T14:06:16	chore(docs): simplify state machine
+002871	2022-02-25T14:07:04	test(config): fix race in init order
