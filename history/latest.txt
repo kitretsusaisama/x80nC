@@ -1,1 +1,1 @@
-002939	2022-02-26T13:49:02	test(build): add structured log fields
+002940	2022-02-26T14:05:00	build(build): move constants to module
