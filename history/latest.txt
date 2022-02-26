@@ -1,1 +1,1 @@
-002941	2022-02-26T15:53:28	feat(deps): add integration fixture
+002942	2022-02-26T16:54:07	refactor(core): guard against empty payload
