@@ -1,1 +1,1 @@
-002959	2022-02-27T13:15:22	fix(cli): verify checksum before write
+002960	2022-02-27T13:25:55	ci(api): pin dependency range
