@@ -1,1 +1,1 @@
-002973	2022-02-27T14:34:55	test(api): bound queue growth
+002974	2022-02-27T14:35:54	feat(deps): batch writes before flush
