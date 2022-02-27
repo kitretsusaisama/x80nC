@@ -1,1 +1,1 @@
-002950	2022-02-27T12:21:35	test(cli): batch writes before flush
+002951	2022-02-27T12:29:49	style(store): cache resolved config
