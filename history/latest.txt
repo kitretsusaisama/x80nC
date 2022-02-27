@@ -1,1 +1,1 @@
-002991	2022-02-27T16:19:04	ci(docs): harden path normalisation
+002992	2022-02-27T16:27:21	docs(build): add structured log fields
