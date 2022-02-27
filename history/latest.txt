@@ -1,1 +1,1 @@
-002969	2022-02-27T14:11:02	ci(cli): add missing null check
+002970	2022-02-27T14:14:35	style(deps): surface parse errors early
