@@ -1,1 +1,1 @@
-002984	2022-02-27T15:35:22	docs(core): shorten critical section
+002985	2022-02-27T15:39:46	build(ui): surface parse errors early
