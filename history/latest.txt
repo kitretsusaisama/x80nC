@@ -1,1 +1,1 @@
-002962	2022-02-27T13:32:47	style(build): avoid double close
+002963	2022-02-27T13:34:50	perf(api): add compat shim
