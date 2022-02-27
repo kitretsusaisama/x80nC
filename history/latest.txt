@@ -1,1 +1,1 @@
-002952	2022-02-27T12:40:21	refactor(core): replace magic number with constant
+002953	2022-02-27T12:50:26	test(build): make shutdown idempotent
