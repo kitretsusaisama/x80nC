@@ -1,1 +1,1 @@
-002975	2022-02-27T14:43:25	perf(runtime): move constants to module
+002976	2022-02-27T14:51:31	refactor(store): add guard for stale cursor
