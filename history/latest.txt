@@ -1,1 +1,1 @@
-002977	2022-02-27T15:02:14	fix(cli): drop deprecated option alias
+002978	2022-02-27T15:04:21	perf(api): split loader from parser
