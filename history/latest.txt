@@ -1,1 +1,1 @@
-002986	2022-02-27T15:45:41	style(config): add schema version field
+002987	2022-02-27T15:53:01	build(config): batch writes before flush
