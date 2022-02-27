@@ -1,1 +1,1 @@
-002968	2022-02-27T14:06:02	refactor(cli): document error codes
+002969	2022-02-27T14:11:02	ci(cli): add missing null check
