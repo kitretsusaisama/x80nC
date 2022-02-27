@@ -1,1 +1,1 @@
-002948	2022-02-27T12:06:09	style(deps): add retry backoff to client
+002949	2022-02-27T12:13:10	perf(runtime): batch writes before flush
