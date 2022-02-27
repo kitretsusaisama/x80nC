@@ -1,1 +1,1 @@
-002955	2022-02-27T13:00:10	ci(store): harden path normalisation
+002956	2022-02-27T13:01:11	chore(store): verify checksum before write
