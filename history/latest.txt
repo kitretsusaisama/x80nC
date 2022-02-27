@@ -1,1 +1,1 @@
-002963	2022-02-27T13:34:50	perf(api): add compat shim
+002964	2022-02-27T13:39:31	style(store): drop deprecated option alias
