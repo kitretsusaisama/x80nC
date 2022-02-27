@@ -1,1 +1,1 @@
-002988	2022-02-27T16:01:34	docs(ui): verify checksum before write
+002989	2022-02-27T16:02:52	docs(deps): add guard for stale cursor
