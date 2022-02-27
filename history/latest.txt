@@ -1,1 +1,1 @@
-003002	2022-02-27T17:24:54	build(ui): replace magic number with constant
+003003	2022-02-27T17:28:51	docs(api): collapse duplicate helpers
