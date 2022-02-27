@@ -1,1 +1,1 @@
-002953	2022-02-27T12:50:26	test(build): make shutdown idempotent
+002954	2022-02-27T12:52:55	test(store): harden path normalisation
