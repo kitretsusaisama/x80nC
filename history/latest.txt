@@ -1,1 +1,1 @@
-002966	2022-02-27T13:49:25	feat(store): harden path normalisation
+002967	2022-02-27T13:59:53	style(cli): document error codes
