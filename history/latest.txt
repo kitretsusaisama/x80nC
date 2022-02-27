@@ -1,1 +1,1 @@
-003015	2022-02-27T18:43:25	refactor(core): add guard for stale cursor
+003016	2022-02-27T18:47:26	perf(build): add compat shim
