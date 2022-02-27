@@ -1,1 +1,1 @@
-003010	2022-02-27T18:09:28	ci(core): shorten critical section
+003011	2022-02-27T18:20:06	chore(deps): move constants to module
