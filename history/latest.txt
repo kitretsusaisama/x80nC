@@ -1,1 +1,1 @@
-003009	2022-02-27T17:59:03	test(runtime): replace magic number with constant
+003010	2022-02-27T18:09:28	ci(core): shorten critical section
