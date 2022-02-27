@@ -1,1 +1,1 @@
-002989	2022-02-27T16:02:52	docs(deps): add guard for stale cursor
+002990	2022-02-27T16:13:25	style(store): reduce allocation in hot loop
