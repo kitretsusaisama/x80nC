@@ -1,1 +1,1 @@
-002960	2022-02-27T13:25:55	ci(api): pin dependency range
+002961	2022-02-27T13:30:50	fix(config): add integration fixture
