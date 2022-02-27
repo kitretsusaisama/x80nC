@@ -1,1 +1,1 @@
-002951	2022-02-27T12:29:49	style(store): cache resolved config
+002952	2022-02-27T12:40:21	refactor(core): replace magic number with constant
