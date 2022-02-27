@@ -1,1 +1,1 @@
-002999	2022-02-27T17:11:16	build(core): split loader from parser
+003000	2022-02-27T17:13:04	refactor(api): replace magic number with constant
