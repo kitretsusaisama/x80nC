@@ -1,1 +1,1 @@
-003018	2022-02-28T13:22:57	build(docs): make shutdown idempotent
+003019	2022-02-28T13:25:16	fix(build): document error codes
