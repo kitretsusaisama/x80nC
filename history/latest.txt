@@ -1,1 +1,1 @@
-003033	2022-02-28T16:49:24	style(core): avoid double close
+003034	2022-02-28T16:51:19	chore(build): bound queue growth
