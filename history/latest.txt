@@ -1,1 +1,1 @@
-003041	2022-02-28T18:27:25	fix(docs): add structured log fields
+003042	2022-02-28T18:46:34	fix(core): simplify state machine
