@@ -1,1 +1,1 @@
-003030	2022-02-28T16:14:13	feat(build): shorten critical section
+003031	2022-02-28T16:33:08	feat(config): drop deprecated option alias
