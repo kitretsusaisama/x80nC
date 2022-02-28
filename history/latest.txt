@@ -1,1 +1,1 @@
-003019	2022-02-28T13:25:16	fix(build): document error codes
+003020	2022-02-28T13:32:06	ci(store): move constants to module
