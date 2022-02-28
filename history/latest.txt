@@ -1,1 +1,1 @@
-003020	2022-02-28T13:32:06	ci(store): move constants to module
+003021	2022-02-28T13:45:50	chore(docs): batch writes before flush
