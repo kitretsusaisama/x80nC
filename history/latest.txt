@@ -1,1 +1,1 @@
-003029	2022-02-28T15:57:53	chore(api): add missing null check
+003030	2022-02-28T16:14:13	feat(build): shorten critical section
