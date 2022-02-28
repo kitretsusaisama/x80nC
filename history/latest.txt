@@ -1,1 +1,1 @@
-003040	2022-02-28T18:13:15	feat(deps): split loader from parser
+003041	2022-02-28T18:27:25	fix(docs): add structured log fields
