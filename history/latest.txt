@@ -1,1 +1,1 @@
-003037	2022-02-28T17:30:18	feat(build): simplify state machine
+003038	2022-02-28T17:51:01	docs(ui): move constants to module
