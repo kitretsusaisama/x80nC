@@ -1,1 +1,1 @@
-003031	2022-02-28T16:33:08	feat(config): drop deprecated option alias
+003032	2022-02-28T16:36:36	chore(api): add regression test for parser
