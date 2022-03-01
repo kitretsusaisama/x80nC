@@ -1,1 +1,1 @@
-003048	2022-03-01T14:35:39	ci(config): split loader from parser
+003049	2022-03-01T14:41:51	style(cli): shorten critical section
