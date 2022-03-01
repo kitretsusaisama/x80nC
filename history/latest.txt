@@ -1,1 +1,1 @@
-003051	2022-03-01T15:09:20	build(core): add structured log fields
+003052	2022-03-01T15:31:09	feat(cli): surface parse errors early
