@@ -1,1 +1,1 @@
-003055	2022-03-01T15:57:12	refactor(runtime): align naming with spec
+003056	2022-03-01T16:10:35	feat(core): verify checksum before write
