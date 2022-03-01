@@ -1,1 +1,1 @@
-003062	2022-03-01T17:55:14	fix(deps): add compat shim
+003063	2022-03-01T18:04:24	feat(runtime): add structured log fields
