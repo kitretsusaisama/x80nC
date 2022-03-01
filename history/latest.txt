@@ -1,1 +1,1 @@
-003052	2022-03-01T15:31:09	feat(cli): surface parse errors early
+003053	2022-03-01T15:32:27	feat(docs): add regression test for parser
