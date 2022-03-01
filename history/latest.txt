@@ -1,1 +1,1 @@
-003057	2022-03-01T16:26:07	chore(runtime): avoid double close
+003058	2022-03-01T16:49:20	perf(ui): bound queue growth
