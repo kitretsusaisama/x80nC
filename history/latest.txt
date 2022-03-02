@@ -1,1 +1,1 @@
-003078	2022-03-02T14:14:00	refactor(store): bound queue growth
+003079	2022-03-02T15:05:34	fix(config): drop deprecated option alias
