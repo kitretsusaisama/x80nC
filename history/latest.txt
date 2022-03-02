@@ -1,1 +1,1 @@
-003085	2022-03-02T17:45:35	ci(config): verify checksum before write
+003086	2022-03-02T18:05:53	test(docs): add regression test for parser
