@@ -1,1 +1,1 @@
-003082	2022-03-02T16:04:46	ci(docs): avoid double close
+003083	2022-03-02T17:00:34	perf(docs): add guard for stale cursor
