@@ -1,1 +1,1 @@
-003072	2022-03-01T19:39:32	ci(ui): replace magic number with constant
+003073	2022-03-02T11:53:22	build(cli): add schema version field
