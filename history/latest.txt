@@ -1,1 +1,1 @@
-003090	2022-03-02T20:25:04	feat(build): tighten input validation
+003091	2022-03-02T20:57:08	ci(config): verify checksum before write
