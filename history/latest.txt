@@ -1,1 +1,1 @@
-003089	2022-03-02T19:30:46	chore(store): fix off-by-one in pagination
+003090	2022-03-02T20:25:04	feat(build): tighten input validation
