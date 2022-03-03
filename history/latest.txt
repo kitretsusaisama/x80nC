@@ -1,1 +1,1 @@
-003126	2022-03-03T15:53:23	refactor(docs): harden path normalisation
+003127	2022-03-03T15:58:24	test(docs): verify checksum before write
