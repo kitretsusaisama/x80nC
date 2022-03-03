@@ -1,1 +1,1 @@
-003146	2022-03-03T18:34:10	style(ui): simplify state machine
+003147	2022-03-03T18:37:16	chore(core): surface parse errors early
