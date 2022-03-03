@@ -1,1 +1,1 @@
-003107	2022-03-03T13:34:14	style(build): add compat shim
+003108	2022-03-03T13:38:58	refactor(runtime): replace magic number with constant
