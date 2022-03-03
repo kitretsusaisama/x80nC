@@ -1,1 +1,1 @@
-003098	2022-03-03T12:25:07	fix(store): bound queue growth
+003099	2022-03-03T12:29:45	ci(core): reduce allocation in hot loop
