@@ -1,1 +1,1 @@
-003138	2022-03-03T17:42:34	fix(ui): add timeout to outbound call
+003139	2022-03-03T17:45:36	chore(deps): add schema version field
