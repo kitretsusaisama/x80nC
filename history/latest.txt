@@ -1,1 +1,1 @@
-003150	2022-03-03T19:11:05	feat(docs): guard against empty payload
+003151	2022-03-03T19:23:03	ci(deps): surface parse errors early
