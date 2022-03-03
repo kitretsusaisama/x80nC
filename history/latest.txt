@@ -1,1 +1,1 @@
-003099	2022-03-03T12:29:45	ci(core): reduce allocation in hot loop
+003100	2022-03-03T12:39:39	docs(config): shorten critical section
