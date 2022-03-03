@@ -1,1 +1,1 @@
-003141	2022-03-03T17:57:56	docs(cli): verify checksum before write
+003142	2022-03-03T18:09:28	refactor(store): add guard for stale cursor
