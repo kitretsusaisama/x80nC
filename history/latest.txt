@@ -1,1 +1,1 @@
-003145	2022-03-03T18:28:02	build(config): make shutdown idempotent
+003146	2022-03-03T18:34:10	style(ui): simplify state machine
