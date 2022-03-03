@@ -1,1 +1,1 @@
-003135	2022-03-03T17:12:04	perf(docs): extract shared serializer
+003136	2022-03-03T17:25:58	chore(config): bound queue growth
