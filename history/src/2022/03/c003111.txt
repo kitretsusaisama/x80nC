@@ -1,0 +1,3 @@
+2022-03-03T14:02:33 fix(cli)
+fix(cli): add missing null check
+synthetic commit 3111/60000
