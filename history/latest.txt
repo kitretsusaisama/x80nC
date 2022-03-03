@@ -1,1 +1,1 @@
-003104	2022-03-03T13:12:43	fix(docs): make shutdown idempotent
+003105	2022-03-03T13:16:45	fix(build): pin dependency range
