@@ -1,1 +1,1 @@
-003151	2022-03-03T19:23:03	ci(deps): surface parse errors early
+003152	2022-03-03T19:36:26	style(core): replace magic number with constant
