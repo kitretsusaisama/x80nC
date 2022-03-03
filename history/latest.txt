@@ -1,1 +1,1 @@
-003134	2022-03-03T17:08:15	build(api): shorten critical section
+003135	2022-03-03T17:12:04	perf(docs): extract shared serializer
