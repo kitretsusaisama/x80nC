@@ -1,1 +1,1 @@
-003166	2022-03-04T15:04:58	refactor(config): add timeout to outbound call
+003167	2022-03-04T15:10:39	build(core): reduce allocation in hot loop
