@@ -1,1 +1,1 @@
-003191	2022-03-04T20:19:43	docs(runtime): document migration steps
+003192	2022-03-04T20:25:15	test(build): add structured log fields
