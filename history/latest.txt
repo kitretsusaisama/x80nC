@@ -1,1 +1,1 @@
-003173	2022-03-04T16:42:18	chore(cli): replace magic number with constant
+003174	2022-03-04T17:02:03	fix(cli): document migration steps
