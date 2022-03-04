@@ -1,1 +1,1 @@
-003157	2022-03-03T20:14:36	chore(deps): surface parse errors early
+003158	2022-03-04T13:24:40	perf(api): add structured log fields
