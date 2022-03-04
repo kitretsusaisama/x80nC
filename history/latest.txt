@@ -1,1 +1,1 @@
-003179	2022-03-04T17:46:56	refactor(api): add bench for sort path
+003180	2022-03-04T18:08:20	style(docs): verify checksum before write
