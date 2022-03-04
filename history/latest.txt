@@ -1,1 +1,1 @@
-003159	2022-03-04T13:41:51	docs(cli): tighten input validation
+003160	2022-03-04T13:54:51	feat(core): move constants to module
