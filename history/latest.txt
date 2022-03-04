@@ -1,1 +1,1 @@
-003168	2022-03-04T15:21:41	docs(cli): make shutdown idempotent
+003169	2022-03-04T15:29:13	chore(docs): document error codes
