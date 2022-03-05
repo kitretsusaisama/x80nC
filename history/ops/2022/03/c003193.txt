@@ -1,0 +1,3 @@
+2022-03-05T12:11:59 ci(core)
+ci(core): verify checksum before write
+synthetic commit 3193/60000
