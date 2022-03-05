@@ -1,1 +1,1 @@
-003198	2022-03-05T14:54:02	feat(build): fix race in init order
+003199	2022-03-05T15:41:13	build(deps): reduce allocation in hot loop
