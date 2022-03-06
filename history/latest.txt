@@ -1,1 +1,1 @@
-003206	2022-03-06T10:59:14	docs(docs): fix race in init order
+003207	2022-03-06T12:37:05	chore(ui): drop deprecated option alias
