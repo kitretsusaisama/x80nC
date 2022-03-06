@@ -1,1 +1,1 @@
-003208	2022-03-06T15:46:59	refactor(store): add missing null check
+003209	2022-03-06T17:49:37	feat(docs): replace magic number with constant
