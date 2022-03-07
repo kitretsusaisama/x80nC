@@ -1,1 +1,1 @@
-003215	2022-03-07T18:57:18	build(cli): normalise unicode input
+003216	2022-03-07T21:40:05	perf(build): document error codes
