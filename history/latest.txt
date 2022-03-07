@@ -1,1 +1,1 @@
-003211	2022-03-07T11:55:03	test(store): add guard for stale cursor
+003212	2022-03-07T14:10:24	perf(config): pin dependency range
