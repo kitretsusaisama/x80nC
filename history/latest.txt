@@ -1,1 +1,1 @@
-003210	2022-03-06T20:16:12	fix(ui): pin dependency range
+003211	2022-03-07T11:55:03	test(store): add guard for stale cursor
