@@ -1,1 +1,1 @@
-003221	2022-03-08T18:26:19	perf(ui): stabilise ordering of results
+003222	2022-03-08T19:34:14	feat(api): surface parse errors early
