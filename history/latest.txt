@@ -1,1 +1,1 @@
-003222	2022-03-08T19:34:14	feat(api): surface parse errors early
+003223	2022-03-08T22:59:19	refactor(store): avoid double close
