@@ -1,1 +1,1 @@
-003234	2022-03-09T13:29:04	test(core): avoid double close
+003235	2022-03-09T13:54:03	style(store): move constants to module
