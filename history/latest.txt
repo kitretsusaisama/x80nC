@@ -1,1 +1,1 @@
-003235	2022-03-09T13:54:03	style(store): move constants to module
+003236	2022-03-09T14:05:48	refactor(runtime): batch writes before flush
