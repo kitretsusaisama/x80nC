@@ -1,1 +1,1 @@
-003223	2022-03-08T22:59:19	refactor(store): avoid double close
+003224	2022-03-09T09:32:49	fix(cli): pin dependency range
