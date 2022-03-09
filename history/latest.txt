@@ -1,1 +1,1 @@
-003239	2022-03-09T15:07:51	refactor(build): shorten critical section
+003240	2022-03-09T15:40:19	feat(deps): drop deprecated option alias
