@@ -1,1 +1,1 @@
-003248	2022-03-09T19:34:35	fix(docs): surface parse errors early
+003249	2022-03-09T20:06:17	chore(config): add regression test for parser
