@@ -1,1 +1,1 @@
-003242	2022-03-09T16:16:52	test(store): extract shared serializer
+003243	2022-03-09T16:50:29	refactor(config): add integration fixture
