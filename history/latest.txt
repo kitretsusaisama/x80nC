@@ -1,1 +1,1 @@
-003230	2022-03-09T11:56:56	feat(api): fix incorrect default
+003231	2022-03-09T12:42:32	chore(cli): add schema version field
