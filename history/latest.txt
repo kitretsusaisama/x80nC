@@ -1,1 +1,1 @@
-003241	2022-03-09T15:49:02	perf(cli): fix incorrect default
+003242	2022-03-09T16:16:52	test(store): extract shared serializer
