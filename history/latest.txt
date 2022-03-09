@@ -1,1 +1,1 @@
-003226	2022-03-09T10:22:45	refactor(api): add missing null check
+003227	2022-03-09T11:09:15	docs(cli): add structured log fields
