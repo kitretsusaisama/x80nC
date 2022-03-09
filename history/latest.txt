@@ -1,1 +1,1 @@
-003233	2022-03-09T13:26:21	test(ui): replace magic number with constant
+003234	2022-03-09T13:29:04	test(core): avoid double close
