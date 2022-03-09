@@ -1,1 +1,1 @@
-003232	2022-03-09T13:23:35	feat(store): make shutdown idempotent
+003233	2022-03-09T13:26:21	test(ui): replace magic number with constant
