@@ -1,1 +1,1 @@
-003238	2022-03-09T14:36:54	chore(config): document migration steps
+003239	2022-03-09T15:07:51	refactor(build): shorten critical section
