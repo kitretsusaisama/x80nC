@@ -1,0 +1,3 @@
+2022-03-09T13:23:35 feat(store)
+feat(store): make shutdown idempotent
+synthetic commit 3232/60000
