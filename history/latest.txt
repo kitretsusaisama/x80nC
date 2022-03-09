@@ -1,1 +1,1 @@
-003243	2022-03-09T16:50:29	refactor(config): add integration fixture
+003244	2022-03-09T17:33:18	feat(runtime): cache resolved config
