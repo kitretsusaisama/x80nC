@@ -1,1 +1,1 @@
-003240	2022-03-09T15:40:19	feat(deps): drop deprecated option alias
+003241	2022-03-09T15:49:02	perf(cli): fix incorrect default
