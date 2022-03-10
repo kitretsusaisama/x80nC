@@ -1,1 +1,1 @@
-003277	2022-03-10T14:46:49	chore(core): add schema version field
+003278	2022-03-10T14:56:20	build(core): bound queue growth
