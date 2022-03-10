@@ -1,1 +1,1 @@
-003296	2022-03-10T17:32:12	refactor(ui): split loader from parser
+003297	2022-03-10T17:36:06	style(docs): fix off-by-one in pagination
