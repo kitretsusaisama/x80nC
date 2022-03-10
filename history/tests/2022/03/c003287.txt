@@ -1,0 +1,3 @@
+2022-03-10T16:21:20 test(docs)
+test(docs): reduce allocation in hot loop
+synthetic commit 3287/60000
