@@ -1,1 +1,1 @@
-003289	2022-03-10T16:42:06	feat(api): shorten critical section
+003290	2022-03-10T16:45:44	ci(build): replace magic number with constant
