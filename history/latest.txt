@@ -1,1 +1,1 @@
-003266	2022-03-10T13:00:48	ci(build): avoid double close
+003267	2022-03-10T13:15:06	test(config): extract shared serializer
