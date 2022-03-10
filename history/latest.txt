@@ -1,1 +1,1 @@
-003263	2022-03-10T12:41:21	refactor(core): document error codes
+003264	2022-03-10T12:45:16	build(ui): replace magic number with constant
