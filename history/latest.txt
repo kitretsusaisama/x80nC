@@ -1,1 +1,1 @@
-003267	2022-03-10T13:15:06	test(config): extract shared serializer
+003268	2022-03-10T13:17:00	perf(store): shorten critical section
