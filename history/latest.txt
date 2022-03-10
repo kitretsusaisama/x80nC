@@ -1,1 +1,1 @@
-003270	2022-03-10T13:21:14	fix(ui): make shutdown idempotent
+003271	2022-03-10T13:30:29	build(ui): document migration steps
