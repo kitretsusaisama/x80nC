@@ -1,1 +1,1 @@
-003297	2022-03-10T17:36:06	style(docs): fix off-by-one in pagination
+003298	2022-03-10T17:39:37	chore(build): avoid double close
