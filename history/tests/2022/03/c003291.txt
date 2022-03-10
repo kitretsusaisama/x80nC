@@ -1,0 +1,3 @@
+2022-03-10T16:58:26 test(cli)
+test(cli): add regression test for parser
+synthetic commit 3291/60000

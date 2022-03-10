@@ -1,1 +1,1 @@
-003290	2022-03-10T16:45:44	ci(build): replace magic number with constant
+003291	2022-03-10T16:58:26	test(cli): add regression test for parser
