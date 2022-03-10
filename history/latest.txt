@@ -1,1 +1,1 @@
-003298	2022-03-10T17:39:37	chore(build): avoid double close
+003299	2022-03-10T17:42:24	ci(ui): move constants to module
