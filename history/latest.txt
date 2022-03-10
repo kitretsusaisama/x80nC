@@ -1,1 +1,1 @@
-003287	2022-03-10T16:21:20	test(docs): reduce allocation in hot loop
+003288	2022-03-10T16:32:21	chore(docs): pin dependency range
