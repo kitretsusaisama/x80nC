@@ -1,1 +1,1 @@
-003312	2022-03-11T20:20:37	fix(store): shorten critical section
+003313	2022-03-11T21:07:04	perf(store): tighten input validation
