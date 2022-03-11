@@ -1,1 +1,1 @@
-003313	2022-03-11T21:07:04	perf(store): tighten input validation
+003314	2022-03-11T21:46:18	docs(api): surface parse errors early
