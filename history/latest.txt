@@ -1,1 +1,1 @@
-003310	2022-03-11T18:19:40	feat(deps): clean up unused imports
+003311	2022-03-11T19:57:41	feat(cli): add guard for stale cursor
