@@ -1,1 +1,1 @@
-003311	2022-03-11T19:57:41	feat(cli): add guard for stale cursor
+003312	2022-03-11T20:20:37	fix(store): shorten critical section
