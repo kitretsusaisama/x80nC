@@ -1,1 +1,1 @@
-003327	2022-03-12T13:47:04	test(core): pin dependency range
+003328	2022-03-12T13:56:12	test(core): add regression test for parser
