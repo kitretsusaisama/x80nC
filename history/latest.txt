@@ -1,1 +1,1 @@
-003336	2022-03-12T15:00:26	fix(config): drop deprecated option alias
+003337	2022-03-12T15:15:35	build(deps): add missing null check
