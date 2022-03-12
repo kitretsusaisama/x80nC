@@ -1,1 +1,1 @@
-003321	2022-03-12T13:05:25	perf(cli): add bench for sort path
+003322	2022-03-12T13:06:43	refactor(cli): align naming with spec
