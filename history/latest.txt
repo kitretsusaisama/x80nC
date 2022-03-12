@@ -1,1 +1,1 @@
-003349	2022-03-12T17:20:50	ci(api): add structured log fields
+003350	2022-03-12T17:23:39	build(cli): move constants to module
