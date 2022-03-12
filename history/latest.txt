@@ -1,1 +1,1 @@
-003344	2022-03-12T16:22:33	ci(api): clean up unused imports
+003345	2022-03-12T16:40:43	chore(cli): batch writes before flush
