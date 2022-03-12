@@ -1,1 +1,1 @@
-003347	2022-03-12T17:07:37	style(build): guard against empty payload
+003348	2022-03-12T17:12:46	style(runtime): document error codes
