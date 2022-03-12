@@ -1,1 +1,1 @@
-003365	2022-03-12T19:57:56	test(docs): split loader from parser
+003366	2022-03-12T20:14:07	build(store): pin dependency range
