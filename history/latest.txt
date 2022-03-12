@@ -1,1 +1,1 @@
-003372	2022-03-12T21:12:40	perf(docs): align naming with spec
+003373	2022-03-12T21:17:18	perf(ui): move constants to module
