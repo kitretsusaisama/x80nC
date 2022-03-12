@@ -1,1 +1,1 @@
-003354	2022-03-12T17:56:05	style(deps): simplify state machine
+003355	2022-03-12T17:59:34	refactor(build): verify checksum before write
