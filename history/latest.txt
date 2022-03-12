@@ -1,1 +1,1 @@
-003351	2022-03-12T17:24:51	refactor(deps): verify checksum before write
+003352	2022-03-12T17:34:01	docs(config): shorten critical section
