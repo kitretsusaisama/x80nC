@@ -1,1 +1,1 @@
-003335	2022-03-12T14:52:34	feat(ui): add bench for sort path
+003336	2022-03-12T15:00:26	fix(config): drop deprecated option alias
