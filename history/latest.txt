@@ -1,1 +1,1 @@
-003323	2022-03-12T13:10:21	feat(ui): remove dead branch
+003324	2022-03-12T13:23:14	refactor(deps): drop deprecated option alias
