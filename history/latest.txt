@@ -1,1 +1,1 @@
-003342	2022-03-12T16:03:11	ci(build): add compat shim
+003343	2022-03-12T16:04:49	fix(ui): extract shared serializer
