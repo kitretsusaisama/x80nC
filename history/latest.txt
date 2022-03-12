@@ -1,1 +1,1 @@
-003368	2022-03-12T20:26:20	test(build): align naming with spec
+003369	2022-03-12T20:38:19	style(deps): replace magic number with constant
