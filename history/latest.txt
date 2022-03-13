@@ -1,1 +1,1 @@
-003379	2022-03-13T14:44:57	style(docs): normalise unicode input
+003380	2022-03-13T16:20:18	build(store): replace magic number with constant
