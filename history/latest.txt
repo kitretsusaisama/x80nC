@@ -1,1 +1,1 @@
-003381	2022-03-13T17:24:56	docs(deps): fix race in init order
+003382	2022-03-13T18:20:35	fix(config): shorten critical section
