@@ -1,1 +1,1 @@
-003375	2022-03-13T11:23:45	build(docs): shorten critical section
+003376	2022-03-13T13:01:48	ci(api): fix race in init order
