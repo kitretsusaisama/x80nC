@@ -1,1 +1,1 @@
-003430	2022-03-14T20:24:18	feat(ui): add missing null check
+003431	2022-03-14T20:29:35	refactor(ui): surface parse errors early
