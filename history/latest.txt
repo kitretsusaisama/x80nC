@@ -1,1 +1,1 @@
-003421	2022-03-14T19:04:55	feat(config): bound queue growth
+003422	2022-03-14T19:08:56	refactor(config): surface parse errors early
