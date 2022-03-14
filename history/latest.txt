@@ -1,1 +1,1 @@
-003420	2022-03-14T19:00:04	ci(config): shorten critical section
+003421	2022-03-14T19:04:55	feat(config): bound queue growth
