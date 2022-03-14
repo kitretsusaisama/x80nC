@@ -1,1 +1,1 @@
-003402	2022-03-14T15:36:54	perf(store): add bench for sort path
+003403	2022-03-14T15:46:31	chore(docs): harden path normalisation
