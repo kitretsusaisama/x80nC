@@ -1,1 +1,1 @@
-003431	2022-03-14T20:29:35	refactor(ui): surface parse errors early
+003432	2022-03-14T20:33:29	refactor(deps): extract shared serializer
