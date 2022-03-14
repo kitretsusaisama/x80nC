@@ -1,1 +1,1 @@
-003432	2022-03-14T20:33:29	refactor(deps): extract shared serializer
+003433	2022-03-14T20:35:26	perf(cli): extract shared serializer
