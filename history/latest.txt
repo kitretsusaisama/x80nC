@@ -1,1 +1,1 @@
-003406	2022-03-14T16:17:00	docs(build): replace magic number with constant
+003407	2022-03-14T16:17:45	ci(docs): pin dependency range
