@@ -1,1 +1,1 @@
-003387	2022-03-14T13:20:14	test(store): verify checksum before write
+003388	2022-03-14T13:26:39	perf(config): add compat shim
