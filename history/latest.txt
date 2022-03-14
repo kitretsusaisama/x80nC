@@ -1,1 +1,1 @@
-003413	2022-03-14T17:39:17	chore(docs): add regression test for parser
+003414	2022-03-14T17:54:39	build(runtime): verify checksum before write
