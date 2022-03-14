@@ -1,1 +1,1 @@
-003405	2022-03-14T16:01:05	fix(core): stabilise ordering of results
+003406	2022-03-14T16:17:00	docs(build): replace magic number with constant
