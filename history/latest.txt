@@ -1,1 +1,1 @@
-003398	2022-03-14T15:06:45	build(config): add guard for stale cursor
+003399	2022-03-14T15:07:30	style(config): add structured log fields
