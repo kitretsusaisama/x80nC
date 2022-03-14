@@ -1,1 +1,1 @@
-003422	2022-03-14T19:08:56	refactor(config): surface parse errors early
+003423	2022-03-14T19:19:16	build(ui): fix race in init order
