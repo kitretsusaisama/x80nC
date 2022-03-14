@@ -1,1 +1,1 @@
-003423	2022-03-14T19:19:16	build(ui): fix race in init order
+003424	2022-03-14T19:25:22	feat(cli): align naming with spec
