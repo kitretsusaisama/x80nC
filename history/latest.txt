@@ -1,1 +1,1 @@
-003395	2022-03-14T14:50:32	test(docs): reduce allocation in hot loop
+003396	2022-03-14T14:53:46	test(core): verify checksum before write
