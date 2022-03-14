@@ -1,1 +1,1 @@
-003388	2022-03-14T13:26:39	perf(config): add compat shim
+003389	2022-03-14T13:42:53	test(build): add structured log fields
