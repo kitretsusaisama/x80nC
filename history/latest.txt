@@ -1,1 +1,1 @@
-003419	2022-03-14T18:50:52	build(runtime): guard against empty payload
+003420	2022-03-14T19:00:04	ci(config): shorten critical section
