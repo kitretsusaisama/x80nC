@@ -1,1 +1,1 @@
-003453	2022-03-16T16:17:38	docs(ui): add retry backoff to client
+003454	2022-03-16T17:54:34	feat(cli): document error codes
