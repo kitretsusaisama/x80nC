@@ -1,1 +1,1 @@
-003454	2022-03-16T17:54:34	feat(cli): document error codes
+003455	2022-03-16T19:09:15	perf(build): add schema version field
