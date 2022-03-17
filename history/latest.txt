@@ -1,1 +1,1 @@
-003470	2022-03-17T14:13:45	refactor(build): add schema version field
+003471	2022-03-17T14:20:00	style(core): fix incorrect default
