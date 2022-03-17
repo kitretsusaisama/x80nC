@@ -1,1 +1,1 @@
-003467	2022-03-17T13:35:03	test(config): fix off-by-one in pagination
+003468	2022-03-17T13:40:22	style(api): shorten critical section
