@@ -1,1 +1,1 @@
-003460	2022-03-17T12:35:02	feat(ui): make shutdown idempotent
+003461	2022-03-17T12:37:45	chore(store): align naming with spec
