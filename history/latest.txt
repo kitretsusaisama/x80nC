@@ -1,1 +1,1 @@
-003461	2022-03-17T12:37:45	chore(store): align naming with spec
+003462	2022-03-17T12:54:41	refactor(store): add regression test for parser
