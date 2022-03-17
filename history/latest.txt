@@ -1,1 +1,1 @@
-003459	2022-03-17T12:18:25	refactor(store): drop deprecated option alias
+003460	2022-03-17T12:35:02	feat(ui): make shutdown idempotent
