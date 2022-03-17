@@ -1,1 +1,1 @@
-003472	2022-03-17T14:38:31	perf(store): make shutdown idempotent
+003473	2022-03-17T14:51:21	refactor(core): extract shared serializer
