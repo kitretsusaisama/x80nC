@@ -1,1 +1,1 @@
-003468	2022-03-17T13:40:22	style(api): shorten critical section
+003469	2022-03-17T13:53:11	build(store): move constants to module
