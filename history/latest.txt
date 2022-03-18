@@ -1,1 +1,1 @@
-003507	2022-03-18T16:50:57	perf(cli): pin dependency range
+003508	2022-03-18T17:00:22	ci(cli): simplify state machine
