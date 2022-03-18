@@ -1,1 +1,1 @@
-003511	2022-03-18T17:40:31	docs(store): split loader from parser
+003512	2022-03-18T17:50:58	ci(deps): surface parse errors early
