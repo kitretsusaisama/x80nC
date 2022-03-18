@@ -1,1 +1,1 @@
-003510	2022-03-18T17:20:24	fix(config): align naming with spec
+003511	2022-03-18T17:40:31	docs(store): split loader from parser
