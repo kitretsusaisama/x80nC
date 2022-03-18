@@ -1,1 +1,1 @@
-003492	2022-03-18T12:24:10	ci(ui): make shutdown idempotent
+003493	2022-03-18T12:44:27	build(docs): surface parse errors early
