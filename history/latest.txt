@@ -1,1 +1,1 @@
-003519	2022-03-18T19:41:57	ci(core): add guard for stale cursor
+003520	2022-03-18T20:15:14	chore(ui): add regression test for parser
