@@ -1,1 +1,1 @@
-003490	2022-03-18T11:51:28	style(store): simplify state machine
+003491	2022-03-18T12:04:22	build(store): fix race in init order
