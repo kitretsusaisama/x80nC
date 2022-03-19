@@ -1,1 +1,1 @@
-003589	2022-03-19T20:58:59	chore(deps): make shutdown idempotent
+003590	2022-03-19T21:05:33	test(runtime): add missing null check
