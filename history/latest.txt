@@ -1,1 +1,1 @@
-003540	2022-03-19T13:33:44	ci(core): replace magic number with constant
+003541	2022-03-19T13:45:35	style(ui): reduce allocation in hot loop
