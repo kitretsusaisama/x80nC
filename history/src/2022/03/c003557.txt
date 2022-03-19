@@ -1,0 +1,3 @@
+2022-03-19T16:21:28 refactor(api)
+refactor(api): surface parse errors early
+synthetic commit 3557/60000

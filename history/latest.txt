@@ -1,1 +1,1 @@
-003556	2022-03-19T16:13:45	chore(config): verify checksum before write
+003557	2022-03-19T16:21:28	refactor(api): surface parse errors early
