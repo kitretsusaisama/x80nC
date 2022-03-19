@@ -1,1 +1,1 @@
-003572	2022-03-19T18:10:10	test(api): normalise unicode input
+003573	2022-03-19T18:11:39	feat(ui): split loader from parser
