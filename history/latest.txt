@@ -1,1 +1,1 @@
-003574	2022-03-19T18:15:22	perf(config): add retry backoff to client
+003575	2022-03-19T18:25:55	style(ui): cache resolved config
