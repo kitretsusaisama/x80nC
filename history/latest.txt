@@ -1,1 +1,1 @@
-003555	2022-03-19T15:57:56	refactor(cli): pin dependency range
+003556	2022-03-19T16:13:45	chore(config): verify checksum before write
