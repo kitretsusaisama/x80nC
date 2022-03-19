@@ -1,1 +1,1 @@
-003554	2022-03-19T15:56:35	perf(ui): extract shared serializer
+003555	2022-03-19T15:57:56	refactor(cli): pin dependency range
