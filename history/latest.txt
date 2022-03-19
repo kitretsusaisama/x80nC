@@ -1,1 +1,1 @@
-003526	2022-03-19T11:40:51	chore(docs): fix off-by-one in pagination
+003527	2022-03-19T11:41:41	style(api): extract shared serializer
