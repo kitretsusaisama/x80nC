@@ -1,1 +1,1 @@
-003567	2022-03-19T17:37:20	chore(runtime): tighten input validation
+003568	2022-03-19T17:44:17	chore(runtime): drop deprecated option alias
