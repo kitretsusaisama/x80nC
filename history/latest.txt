@@ -1,1 +1,1 @@
-003548	2022-03-19T15:00:37	fix(core): document migration steps
+003549	2022-03-19T15:01:52	perf(config): move constants to module
