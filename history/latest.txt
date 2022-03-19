@@ -1,1 +1,1 @@
-003553	2022-03-19T15:41:23	test(deps): clean up unused imports
+003554	2022-03-19T15:56:35	perf(ui): extract shared serializer
