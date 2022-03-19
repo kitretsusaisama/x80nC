@@ -1,1 +1,1 @@
-003530	2022-03-19T12:07:27	test(docs): add integration fixture
+003531	2022-03-19T12:12:48	chore(cli): surface parse errors early
