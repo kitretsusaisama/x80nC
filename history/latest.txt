@@ -1,1 +1,1 @@
-003566	2022-03-19T17:20:25	perf(deps): extract shared serializer
+003567	2022-03-19T17:37:20	chore(runtime): tighten input validation
