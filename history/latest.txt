@@ -1,1 +1,1 @@
-003576	2022-03-19T18:32:36	style(store): normalise unicode input
+003577	2022-03-19T18:35:34	perf(store): reduce allocation in hot loop
