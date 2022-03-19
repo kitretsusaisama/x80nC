@@ -1,1 +1,1 @@
-003541	2022-03-19T13:45:35	style(ui): reduce allocation in hot loop
+003542	2022-03-19T14:01:37	build(ui): document error codes
