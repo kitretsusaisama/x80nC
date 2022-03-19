@@ -1,1 +1,1 @@
-003563	2022-03-19T16:44:56	fix(config): document error codes
+003564	2022-03-19T16:58:39	fix(docs): move constants to module
