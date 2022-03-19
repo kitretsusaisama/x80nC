@@ -1,0 +1,3 @@
+2022-03-19T13:33:44 ci(core)
+ci(core): replace magic number with constant
+synthetic commit 3540/60000
