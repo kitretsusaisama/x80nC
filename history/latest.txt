@@ -1,1 +1,1 @@
-003579	2022-03-19T18:50:57	refactor(deps): move constants to module
+003580	2022-03-19T18:57:39	build(ui): pin dependency range
