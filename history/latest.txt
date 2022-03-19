@@ -1,1 +1,1 @@
-003565	2022-03-19T17:10:28	refactor(cli): add timeout to outbound call
+003566	2022-03-19T17:20:25	perf(deps): extract shared serializer
