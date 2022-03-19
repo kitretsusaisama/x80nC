@@ -1,1 +1,1 @@
-003542	2022-03-19T14:01:37	build(ui): document error codes
+003543	2022-03-19T14:18:06	build(config): add structured log fields
