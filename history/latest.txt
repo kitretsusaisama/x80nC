@@ -1,1 +1,1 @@
-003531	2022-03-19T12:12:48	chore(cli): surface parse errors early
+003532	2022-03-19T12:23:30	feat(core): add guard for stale cursor
