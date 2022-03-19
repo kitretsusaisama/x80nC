@@ -1,1 +1,1 @@
-003524	2022-03-19T11:30:42	feat(core): cache resolved config
+003525	2022-03-19T11:35:34	test(build): fix race in init order
