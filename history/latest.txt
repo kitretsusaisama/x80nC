@@ -1,1 +1,1 @@
-003550	2022-03-19T15:12:31	fix(build): pin dependency range
+003551	2022-03-19T15:20:34	test(runtime): add integration fixture
