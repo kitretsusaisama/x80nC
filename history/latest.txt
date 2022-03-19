@@ -1,1 +1,1 @@
-003583	2022-03-19T19:39:40	build(cli): make shutdown idempotent
+003584	2022-03-19T19:55:03	perf(config): add schema version field
