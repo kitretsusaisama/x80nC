@@ -1,1 +1,1 @@
-003558	2022-03-19T16:23:59	chore(store): stabilise ordering of results
+003559	2022-03-19T16:25:00	refactor(config): fix off-by-one in pagination
