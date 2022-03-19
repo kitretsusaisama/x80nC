@@ -1,1 +1,1 @@
-003573	2022-03-19T18:11:39	feat(ui): split loader from parser
+003574	2022-03-19T18:15:22	perf(config): add retry backoff to client
