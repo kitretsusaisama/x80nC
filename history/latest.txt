@@ -1,1 +1,1 @@
-003595	2022-03-20T12:02:18	perf(config): replace magic number with constant
+003596	2022-03-20T13:12:56	perf(deps): tighten input validation
