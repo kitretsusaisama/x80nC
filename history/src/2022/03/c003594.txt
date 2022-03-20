@@ -1,0 +1,3 @@
+2022-03-20T11:44:51 perf(core)
+perf(core): batch writes before flush
+synthetic commit 3594/60000
