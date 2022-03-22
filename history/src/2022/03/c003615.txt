@@ -1,0 +1,3 @@
+2022-03-22T12:50:44 fix(ui)
+fix(ui): drop deprecated option alias
+synthetic commit 3615/60000

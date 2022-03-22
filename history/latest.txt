@@ -1,1 +1,1 @@
-003614	2022-03-22T12:38:58	docs(runtime): add structured log fields
+003615	2022-03-22T12:50:44	fix(ui): drop deprecated option alias
