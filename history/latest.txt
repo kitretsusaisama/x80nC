@@ -1,1 +1,1 @@
-003658	2022-03-22T19:38:38	perf(ui): shorten critical section
+003659	2022-03-22T19:39:38	ci(ui): add bench for sort path
