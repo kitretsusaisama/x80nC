@@ -1,1 +1,1 @@
-003646	2022-03-22T17:47:21	build(core): normalise unicode input
+003647	2022-03-22T17:56:58	build(config): add compat shim
