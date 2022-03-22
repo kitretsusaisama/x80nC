@@ -1,1 +1,1 @@
-003631	2022-03-22T15:30:56	ci(runtime): replace magic number with constant
+003632	2022-03-22T15:42:54	fix(core): guard against empty payload
