@@ -1,1 +1,1 @@
-003622	2022-03-22T14:04:08	chore(build): guard against empty payload
+003623	2022-03-22T14:14:18	style(config): document error codes
