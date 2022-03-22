@@ -1,1 +1,1 @@
-003618	2022-03-22T13:18:32	build(docs): fix race in init order
+003619	2022-03-22T13:30:38	refactor(core): drop deprecated option alias
