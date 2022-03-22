@@ -1,1 +1,1 @@
-003623	2022-03-22T14:14:18	style(config): document error codes
+003624	2022-03-22T14:22:17	chore(runtime): reduce allocation in hot loop
