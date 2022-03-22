@@ -1,1 +1,1 @@
-003613	2022-03-22T12:33:14	test(build): fix incorrect default
+003614	2022-03-22T12:38:58	docs(runtime): add structured log fields
