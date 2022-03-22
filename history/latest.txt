@@ -1,1 +1,1 @@
-003639	2022-03-22T16:46:58	docs(store): simplify state machine
+003640	2022-03-22T16:58:26	docs(build): verify checksum before write
