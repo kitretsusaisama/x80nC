@@ -1,1 +1,1 @@
-003616	2022-03-22T13:07:23	build(docs): fix incorrect default
+003617	2022-03-22T13:11:45	fix(cli): pin dependency range
