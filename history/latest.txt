@@ -1,1 +1,1 @@
-003640	2022-03-22T16:58:26	docs(build): verify checksum before write
+003641	2022-03-22T17:15:45	build(cli): cache resolved config
