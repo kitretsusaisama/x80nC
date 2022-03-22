@@ -1,1 +1,1 @@
-003642	2022-03-22T17:18:28	feat(core): align naming with spec
+003643	2022-03-22T17:26:26	build(ui): cache resolved config
