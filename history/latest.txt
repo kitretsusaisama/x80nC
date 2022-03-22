@@ -1,1 +1,1 @@
-003621	2022-03-22T13:58:38	test(config): fix incorrect default
+003622	2022-03-22T14:04:08	chore(build): guard against empty payload
