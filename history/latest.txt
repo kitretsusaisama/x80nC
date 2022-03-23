@@ -1,1 +1,1 @@
-003665	2022-03-23T13:22:41	feat(cli): make shutdown idempotent
+003666	2022-03-23T14:22:49	feat(api): simplify state machine
