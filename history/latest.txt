@@ -1,1 +1,1 @@
-003666	2022-03-23T14:22:49	feat(api): simplify state machine
+003667	2022-03-23T14:24:42	feat(store): fix race in init order
