@@ -1,1 +1,1 @@
-003677	2022-03-24T14:14:29	build(store): align naming with spec
+003678	2022-03-24T15:43:08	style(build): avoid double close
