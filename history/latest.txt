@@ -1,1 +1,1 @@
-003679	2022-03-24T16:21:48	build(core): add schema version field
+003680	2022-03-24T17:13:58	build(store): move constants to module
