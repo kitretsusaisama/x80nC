@@ -1,1 +1,1 @@
-003684	2022-03-25T12:22:50	perf(deps): align naming with spec
+003685	2022-03-25T13:44:30	chore(runtime): shorten critical section
