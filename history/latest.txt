@@ -1,1 +1,1 @@
-003699	2022-03-26T14:01:27	perf(config): reduce allocation in hot loop
+003700	2022-03-26T14:13:04	chore(deps): move constants to module
