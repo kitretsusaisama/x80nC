@@ -1,1 +1,1 @@
-003697	2022-03-26T13:45:58	build(build): add retry backoff to client
+003698	2022-03-26T13:51:29	feat(deps): surface parse errors early
