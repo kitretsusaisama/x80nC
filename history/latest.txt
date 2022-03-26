@@ -1,1 +1,1 @@
-003744	2022-03-26T20:31:56	test(build): guard against empty payload
+003745	2022-03-26T20:34:01	docs(runtime): reduce allocation in hot loop
