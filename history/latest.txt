@@ -1,1 +1,1 @@
-003691	2022-03-25T20:59:49	test(config): remove dead branch
+003692	2022-03-26T12:58:48	ci(runtime): surface parse errors early
