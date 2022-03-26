@@ -1,1 +1,1 @@
-003741	2022-03-26T19:59:26	refactor(docs): fix incorrect default
+003742	2022-03-26T20:02:50	style(config): make shutdown idempotent
