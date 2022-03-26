@@ -1,1 +1,1 @@
-003742	2022-03-26T20:02:50	style(config): make shutdown idempotent
+003743	2022-03-26T20:17:00	chore(cli): add structured log fields
