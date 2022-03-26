@@ -1,1 +1,1 @@
-003701	2022-03-26T14:21:30	style(core): verify checksum before write
+003702	2022-03-26T14:35:13	refactor(build): shorten critical section
