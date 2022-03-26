@@ -1,1 +1,1 @@
-003707	2022-03-26T15:12:45	ci(config): simplify state machine
+003708	2022-03-26T15:14:16	fix(config): document error codes
