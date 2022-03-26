@@ -1,1 +1,1 @@
-003726	2022-03-26T17:56:12	docs(docs): add missing null check
+003727	2022-03-26T17:57:13	test(cli): surface parse errors early
