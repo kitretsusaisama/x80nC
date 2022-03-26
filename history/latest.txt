@@ -1,1 +1,1 @@
-003727	2022-03-26T17:57:13	test(cli): surface parse errors early
+003728	2022-03-26T18:10:07	refactor(cli): reduce allocation in hot loop
