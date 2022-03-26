@@ -1,1 +1,1 @@
-003705	2022-03-26T14:58:56	build(deps): add guard for stale cursor
+003706	2022-03-26T14:59:41	docs(api): batch writes before flush
