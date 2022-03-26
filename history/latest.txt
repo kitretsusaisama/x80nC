@@ -1,1 +1,1 @@
-003729	2022-03-26T18:12:07	perf(core): move constants to module
+003730	2022-03-26T18:22:00	docs(api): extract shared serializer
