@@ -1,1 +1,1 @@
-003724	2022-03-26T17:41:51	fix(core): add integration fixture
+003725	2022-03-26T17:52:12	docs(core): split loader from parser
