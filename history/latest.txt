@@ -1,1 +1,1 @@
-003700	2022-03-26T14:13:04	chore(deps): move constants to module
+003701	2022-03-26T14:21:30	style(core): verify checksum before write
