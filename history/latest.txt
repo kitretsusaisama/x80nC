@@ -1,1 +1,1 @@
-003693	2022-03-26T13:09:49	style(ui): add compat shim
+003694	2022-03-26T13:17:56	fix(core): move constants to module
