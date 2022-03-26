@@ -1,1 +1,1 @@
-003694	2022-03-26T13:17:56	fix(core): move constants to module
+003695	2022-03-26T13:28:28	test(core): pin dependency range
