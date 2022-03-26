@@ -1,1 +1,1 @@
-003695	2022-03-26T13:28:28	test(core): pin dependency range
+003696	2022-03-26T13:35:21	refactor(build): bound queue growth
