@@ -1,1 +1,1 @@
-003735	2022-03-26T19:04:33	ci(cli): harden path normalisation
+003736	2022-03-26T19:08:18	build(core): surface parse errors early
