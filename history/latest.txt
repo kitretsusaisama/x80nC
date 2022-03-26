@@ -1,1 +1,1 @@
-003711	2022-03-26T15:49:01	feat(build): add missing null check
+003712	2022-03-26T15:55:59	test(api): verify checksum before write
