@@ -1,1 +1,1 @@
-003766	2022-03-27T19:47:36	perf(core): add regression test for parser
+003767	2022-03-27T20:31:07	refactor(store): add compat shim
