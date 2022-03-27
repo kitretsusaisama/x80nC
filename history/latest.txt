@@ -1,1 +1,1 @@
-003755	2022-03-27T14:28:59	docs(api): avoid double close
+003756	2022-03-27T15:13:53	refactor(api): add missing null check
