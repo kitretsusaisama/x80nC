@@ -1,1 +1,1 @@
-003763	2022-03-27T19:27:45	feat(build): add guard for stale cursor
+003764	2022-03-27T19:33:53	perf(cli): avoid double close
