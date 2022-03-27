@@ -1,1 +1,1 @@
-003757	2022-03-27T16:13:36	fix(core): add regression test for parser
+003758	2022-03-27T16:40:05	chore(cli): batch writes before flush
