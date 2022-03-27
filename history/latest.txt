@@ -1,1 +1,1 @@
-003765	2022-03-27T19:41:31	refactor(cli): harden path normalisation
+003766	2022-03-27T19:47:36	perf(core): add regression test for parser
