@@ -1,1 +1,1 @@
-003754	2022-03-27T13:38:07	docs(config): document error codes
+003755	2022-03-27T14:28:59	docs(api): avoid double close
