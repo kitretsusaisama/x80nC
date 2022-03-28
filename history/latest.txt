@@ -1,1 +1,1 @@
-003772	2022-03-28T18:07:27	docs(build): cache resolved config
+003773	2022-03-28T19:17:41	feat(core): add compat shim
