@@ -1,1 +1,1 @@
-003768	2022-03-28T09:37:21	feat(docs): add compat shim
+003769	2022-03-28T10:50:29	feat(docs): move constants to module
