@@ -1,1 +1,1 @@
-003807	2022-03-29T18:39:51	fix(config): replace magic number with constant
+003808	2022-03-29T18:59:40	fix(core): bound queue growth
