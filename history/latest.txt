@@ -1,1 +1,1 @@
-003805	2022-03-29T18:11:12	perf(deps): add guard for stale cursor
+003806	2022-03-29T18:28:58	build(core): surface parse errors early
