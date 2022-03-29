@@ -1,1 +1,1 @@
-003782	2022-03-29T14:03:57	refactor(runtime): drop deprecated option alias
+003783	2022-03-29T14:18:12	test(ui): batch writes before flush
