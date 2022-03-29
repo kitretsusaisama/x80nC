@@ -1,1 +1,1 @@
-003786	2022-03-29T14:47:19	test(ui): add schema version field
+003787	2022-03-29T14:50:28	fix(config): harden path normalisation
