@@ -1,1 +1,1 @@
-003792	2022-03-29T16:04:36	feat(store): bound queue growth
+003793	2022-03-29T16:11:24	docs(runtime): reduce allocation in hot loop
