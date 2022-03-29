@@ -1,1 +1,1 @@
-003793	2022-03-29T16:11:24	docs(runtime): reduce allocation in hot loop
+003794	2022-03-29T16:14:47	refactor(cli): add integration fixture
