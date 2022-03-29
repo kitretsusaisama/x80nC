@@ -1,1 +1,1 @@
-003804	2022-03-29T18:08:56	build(ui): fix incorrect default
+003805	2022-03-29T18:11:12	perf(deps): add guard for stale cursor
