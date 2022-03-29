@@ -1,1 +1,1 @@
-003774	2022-03-29T12:16:51	style(store): batch writes before flush
+003775	2022-03-29T12:23:16	refactor(docs): replace magic number with constant
