@@ -1,1 +1,1 @@
-003802	2022-03-29T18:00:40	build(ui): extract shared serializer
+003803	2022-03-29T18:02:51	refactor(api): collapse duplicate helpers
