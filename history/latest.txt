@@ -1,1 +1,1 @@
-003865	2022-03-30T20:56:43	refactor(docs): pin dependency range
+003866	2022-03-30T21:02:11	test(core): batch writes before flush
