@@ -1,1 +1,1 @@
-003822	2022-03-30T10:56:56	perf(docs): document migration steps
+003823	2022-03-30T11:12:47	fix(store): add integration fixture
