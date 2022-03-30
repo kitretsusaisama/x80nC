@@ -1,1 +1,1 @@
-003863	2022-03-30T20:19:01	perf(deps): bound queue growth
+003864	2022-03-30T20:41:38	perf(core): make shutdown idempotent
