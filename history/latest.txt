@@ -1,1 +1,1 @@
-003855	2022-03-30T18:32:50	fix(config): add structured log fields
+003856	2022-03-30T18:34:20	fix(build): normalise unicode input

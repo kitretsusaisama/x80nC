@@ -1,0 +1,3 @@
+2022-03-30T18:34:20 fix(build)
+fix(build): normalise unicode input
+synthetic commit 3856/60000
