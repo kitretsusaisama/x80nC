@@ -1,1 +1,1 @@
-003866	2022-03-30T21:02:11	test(core): batch writes before flush
+003867	2022-03-30T21:15:08	docs(config): fix incorrect default
