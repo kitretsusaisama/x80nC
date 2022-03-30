@@ -1,1 +1,1 @@
-003835	2022-03-30T13:44:09	build(runtime): harden path normalisation
+003836	2022-03-30T14:08:09	chore(config): replace magic number with constant
