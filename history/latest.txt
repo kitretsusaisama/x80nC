@@ -1,1 +1,1 @@
-003830	2022-03-30T12:53:22	ci(store): cache resolved config
+003831	2022-03-30T13:14:59	feat(cli): drop deprecated option alias
