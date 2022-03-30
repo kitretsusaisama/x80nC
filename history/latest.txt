@@ -1,1 +1,1 @@
-003832	2022-03-30T13:21:15	style(cli): harden path normalisation
+003833	2022-03-30T13:34:55	style(deps): shorten critical section
