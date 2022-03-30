@@ -1,1 +1,1 @@
-003859	2022-03-30T19:10:32	chore(cli): extract shared serializer
+003860	2022-03-30T19:27:36	refactor(config): guard against empty payload
