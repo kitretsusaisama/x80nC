@@ -1,1 +1,1 @@
-003813	2022-03-30T09:09:09	refactor(docs): collapse duplicate helpers
+003814	2022-03-30T09:11:16	ci(build): surface parse errors early
