@@ -1,1 +1,1 @@
-003841	2022-03-30T15:23:33	refactor(api): move constants to module
+003842	2022-03-30T15:25:07	fix(ui): batch writes before flush
