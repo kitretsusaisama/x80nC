@@ -1,1 +1,1 @@
-003817	2022-03-30T09:40:18	fix(cli): guard against empty payload
+003818	2022-03-30T09:58:12	refactor(build): add integration fixture
