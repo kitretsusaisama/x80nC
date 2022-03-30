@@ -1,1 +1,1 @@
-003826	2022-03-30T12:14:24	feat(build): add timeout to outbound call
+003827	2022-03-30T12:33:32	feat(cli): verify checksum before write
