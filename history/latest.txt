@@ -1,1 +1,1 @@
-003840	2022-03-30T15:09:02	style(docs): pin dependency range
+003841	2022-03-30T15:23:33	refactor(api): move constants to module
