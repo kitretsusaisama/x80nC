@@ -1,1 +1,1 @@
-003856	2022-03-30T18:34:20	fix(build): normalise unicode input
+003857	2022-03-30T18:41:09	refactor(api): align naming with spec
