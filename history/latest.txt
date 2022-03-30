@@ -1,1 +1,1 @@
-003829	2022-03-30T12:52:13	ci(runtime): shorten critical section
+003830	2022-03-30T12:53:22	ci(store): cache resolved config
