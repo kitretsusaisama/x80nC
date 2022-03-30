@@ -1,1 +1,1 @@
-003836	2022-03-30T14:08:09	chore(config): replace magic number with constant
+003837	2022-03-30T14:16:59	refactor(docs): split loader from parser
