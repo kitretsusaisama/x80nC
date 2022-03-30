@@ -1,1 +1,1 @@
-003867	2022-03-30T21:15:08	docs(config): fix incorrect default
+003868	2022-03-30T21:19:21	build(core): add guard for stale cursor
