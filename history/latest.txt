@@ -1,1 +1,1 @@
-003858	2022-03-30T18:52:52	feat(api): replace magic number with constant
+003859	2022-03-30T19:10:32	chore(cli): extract shared serializer
