@@ -1,1 +1,1 @@
-003875	2022-03-31T19:22:30	chore(runtime): avoid double close
+003876	2022-03-31T20:35:54	build(config): document error codes
