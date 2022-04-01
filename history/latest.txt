@@ -1,1 +1,1 @@
-003898	2022-04-01T13:44:11	fix(build): add structured log fields
+003899	2022-04-01T13:48:41	style(api): drop deprecated option alias
