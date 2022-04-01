@@ -1,1 +1,1 @@
-003890	2022-04-01T12:05:43	chore(core): fix incorrect default
+003891	2022-04-01T12:18:36	refactor(store): add missing null check
