@@ -1,1 +1,1 @@
-003888	2022-04-01T11:53:51	refactor(store): harden path normalisation
+003889	2022-04-01T11:57:21	chore(config): verify checksum before write
