@@ -1,1 +1,1 @@
-003928	2022-04-01T19:08:12	refactor(cli): add compat shim
+003929	2022-04-01T19:17:35	build(core): verify checksum before write
