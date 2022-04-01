@@ -1,1 +1,1 @@
-003896	2022-04-01T13:13:44	ci(config): shorten critical section
+003897	2022-04-01T13:25:56	fix(store): stabilise ordering of results
