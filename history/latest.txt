@@ -1,1 +1,1 @@
-003934	2022-04-01T19:49:16	fix(config): make shutdown idempotent
+003935	2022-04-01T20:05:21	fix(docs): move constants to module
