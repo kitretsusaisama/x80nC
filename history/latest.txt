@@ -1,1 +1,1 @@
-003893	2022-04-01T12:45:38	build(build): align naming with spec
+003894	2022-04-01T13:00:06	build(cli): extract shared serializer

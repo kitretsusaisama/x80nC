@@ -1,0 +1,3 @@
+2022-04-01T13:00:06 build(cli)
+build(cli): extract shared serializer
+synthetic commit 3894/60000
