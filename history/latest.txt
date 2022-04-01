@@ -1,1 +1,1 @@
-003906	2022-04-01T15:11:54	feat(ui): stabilise ordering of results
+003907	2022-04-01T15:22:44	test(config): drop deprecated option alias
