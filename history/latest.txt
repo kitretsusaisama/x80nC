@@ -1,1 +1,1 @@
-003883	2022-04-01T11:01:26	feat(api): document migration steps
+003884	2022-04-01T11:16:27	docs(deps): add guard for stale cursor
