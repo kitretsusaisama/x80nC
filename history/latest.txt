@@ -1,1 +1,1 @@
-003931	2022-04-01T19:29:56	fix(ui): tighten input validation
+003932	2022-04-01T19:43:43	build(store): simplify state machine
