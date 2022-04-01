@@ -1,1 +1,1 @@
-003897	2022-04-01T13:25:56	fix(store): stabilise ordering of results
+003898	2022-04-01T13:44:11	fix(build): add structured log fields
