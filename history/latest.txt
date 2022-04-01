@@ -1,1 +1,1 @@
-003933	2022-04-01T19:44:28	fix(api): pin dependency range
+003934	2022-04-01T19:49:16	fix(config): make shutdown idempotent
