@@ -1,1 +1,1 @@
-003877	2022-04-01T10:10:00	build(cli): add retry backoff to client
+003878	2022-04-01T10:13:48	ci(cli): fix race in init order
