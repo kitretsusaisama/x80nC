@@ -1,1 +1,1 @@
-003908	2022-04-01T15:36:13	chore(store): add timeout to outbound call
+003909	2022-04-01T15:46:00	docs(config): tighten input validation
