@@ -1,1 +1,1 @@
-003938	2022-04-01T20:34:02	chore(cli): add structured log fields
+003939	2022-04-01T20:37:02	chore(config): simplify state machine
