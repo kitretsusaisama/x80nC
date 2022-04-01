@@ -1,1 +1,1 @@
-003891	2022-04-01T12:18:36	refactor(store): add missing null check
+003892	2022-04-01T12:32:35	feat(config): add regression test for parser
