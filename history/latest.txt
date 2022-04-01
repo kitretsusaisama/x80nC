@@ -1,1 +1,1 @@
-003932	2022-04-01T19:43:43	build(store): simplify state machine
+003933	2022-04-01T19:44:28	fix(api): pin dependency range
