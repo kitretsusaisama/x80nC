@@ -1,1 +1,1 @@
-003946	2022-04-01T22:07:31	feat(ui): add structured log fields
+003947	2022-04-02T09:01:08	style(cli): make shutdown idempotent
