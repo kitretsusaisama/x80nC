@@ -1,1 +1,1 @@
-003959	2022-04-03T15:35:59	docs(deps): document error codes
+003960	2022-04-03T16:16:28	fix(api): reduce allocation in hot loop

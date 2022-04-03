@@ -1,0 +1,3 @@
+2022-04-03T16:16:28 fix(api)
+fix(api): reduce allocation in hot loop
+synthetic commit 3960/60000
