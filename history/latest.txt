@@ -1,1 +1,1 @@
-003968	2022-04-04T19:33:19	feat(runtime): drop deprecated option alias
+003969	2022-04-04T20:32:45	style(docs): add structured log fields
