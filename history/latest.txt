@@ -1,1 +1,1 @@
-003970	2022-04-05T12:16:34	perf(deps): normalise unicode input
+003971	2022-04-05T12:18:54	style(cli): guard against empty payload
