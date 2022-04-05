@@ -1,1 +1,1 @@
-004007	2022-04-05T17:40:54	perf(api): add schema version field
+004008	2022-04-05T17:52:47	feat(cli): collapse duplicate helpers
