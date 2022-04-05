@@ -1,1 +1,1 @@
-003977	2022-04-05T13:13:33	test(ui): shorten critical section
+003978	2022-04-05T13:20:43	ci(config): add guard for stale cursor
