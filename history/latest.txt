@@ -1,1 +1,1 @@
-004013	2022-04-05T18:48:05	docs(store): shorten critical section
+004014	2022-04-05T18:55:45	chore(docs): make shutdown idempotent
