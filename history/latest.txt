@@ -1,1 +1,1 @@
-003975	2022-04-05T12:54:52	style(build): simplify state machine
+003976	2022-04-05T13:05:56	ci(api): extract shared serializer
