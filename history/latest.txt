@@ -1,1 +1,1 @@
-003988	2022-04-05T14:44:22	feat(ui): make shutdown idempotent
+003989	2022-04-05T14:48:43	style(docs): fix race in init order
