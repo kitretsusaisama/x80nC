@@ -1,1 +1,1 @@
-003993	2022-04-05T15:46:38	feat(ui): batch writes before flush
+003994	2022-04-05T16:04:30	chore(build): extract shared serializer
