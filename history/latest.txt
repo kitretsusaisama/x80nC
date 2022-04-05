@@ -1,1 +1,1 @@
-004006	2022-04-05T17:35:22	fix(config): shorten critical section
+004007	2022-04-05T17:40:54	perf(api): add schema version field
