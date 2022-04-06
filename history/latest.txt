@@ -1,1 +1,1 @@
-004062	2022-04-06T14:21:07	chore(config): extract shared serializer
+004063	2022-04-06T14:23:04	perf(deps): collapse duplicate helpers
