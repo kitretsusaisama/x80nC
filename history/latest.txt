@@ -1,1 +1,1 @@
-004033	2022-04-06T11:15:04	docs(docs): shorten critical section
+004034	2022-04-06T11:18:08	feat(api): make shutdown idempotent

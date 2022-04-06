@@ -1,0 +1,3 @@
+2022-04-06T11:18:08 feat(api)
+feat(api): make shutdown idempotent
+synthetic commit 4034/60000
