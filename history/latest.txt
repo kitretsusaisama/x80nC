@@ -1,1 +1,1 @@
-004052	2022-04-06T13:25:49	refactor(core): drop deprecated option alias
+004053	2022-04-06T13:28:11	fix(runtime): add compat shim
