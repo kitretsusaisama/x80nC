@@ -1,1 +1,1 @@
-004054	2022-04-06T13:31:31	refactor(config): verify checksum before write
+004055	2022-04-06T13:41:47	ci(ui): document migration steps
