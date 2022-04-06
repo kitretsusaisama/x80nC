@@ -1,1 +1,1 @@
-004043	2022-04-06T12:20:45	docs(config): add guard for stale cursor
+004044	2022-04-06T12:24:34	docs(core): simplify state machine
