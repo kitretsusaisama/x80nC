@@ -1,1 +1,1 @@
-004076	2022-04-06T15:56:44	fix(docs): add missing null check
+004077	2022-04-06T16:00:17	docs(runtime): guard against empty payload
