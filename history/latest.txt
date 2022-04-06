@@ -1,1 +1,1 @@
-004055	2022-04-06T13:41:47	ci(ui): document migration steps
+004056	2022-04-06T13:44:03	build(runtime): extract shared serializer
