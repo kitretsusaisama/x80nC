@@ -1,1 +1,1 @@
-004044	2022-04-06T12:24:34	docs(core): simplify state machine
+004045	2022-04-06T12:34:50	refactor(deps): add retry backoff to client
