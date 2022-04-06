@@ -1,1 +1,1 @@
-004077	2022-04-06T16:00:17	docs(runtime): guard against empty payload
+004078	2022-04-06T16:07:40	style(cli): document error codes
