@@ -1,1 +1,1 @@
-004057	2022-04-06T13:53:36	feat(core): cache resolved config
+004058	2022-04-06T13:56:05	build(build): simplify state machine
