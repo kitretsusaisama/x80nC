@@ -1,1 +1,1 @@
-004064	2022-04-06T14:25:15	ci(core): add schema version field
+004065	2022-04-06T14:35:27	docs(store): document migration steps
