@@ -1,1 +1,1 @@
-004084	2022-04-06T16:44:06	chore(ui): stabilise ordering of results
+004085	2022-04-06T16:45:36	chore(cli): simplify state machine
