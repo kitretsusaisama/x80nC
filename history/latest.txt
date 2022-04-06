@@ -1,1 +1,1 @@
-004068	2022-04-06T15:03:26	chore(api): document migration steps
+004069	2022-04-06T15:11:37	test(cli): make shutdown idempotent
