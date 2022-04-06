@@ -1,1 +1,1 @@
-004042	2022-04-06T12:14:04	feat(core): stabilise ordering of results
+004043	2022-04-06T12:20:45	docs(config): add guard for stale cursor
