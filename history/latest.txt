@@ -1,1 +1,1 @@
-004053	2022-04-06T13:28:11	fix(runtime): add compat shim
+004054	2022-04-06T13:31:31	refactor(config): verify checksum before write
