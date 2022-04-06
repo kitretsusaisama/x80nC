@@ -1,1 +1,1 @@
-004056	2022-04-06T13:44:03	build(runtime): extract shared serializer
+004057	2022-04-06T13:53:36	feat(core): cache resolved config
