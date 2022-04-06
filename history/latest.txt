@@ -1,1 +1,1 @@
-004061	2022-04-06T14:17:55	perf(ui): harden path normalisation
+004062	2022-04-06T14:21:07	chore(config): extract shared serializer
