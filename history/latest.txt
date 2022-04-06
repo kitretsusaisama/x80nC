@@ -1,1 +1,1 @@
-004027	2022-04-06T10:38:03	feat(ui): add integration fixture
+004028	2022-04-06T10:43:02	perf(ui): replace magic number with constant
