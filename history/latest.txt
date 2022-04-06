@@ -1,1 +1,1 @@
-004075	2022-04-06T15:44:43	docs(deps): add schema version field
+004076	2022-04-06T15:56:44	fix(docs): add missing null check
