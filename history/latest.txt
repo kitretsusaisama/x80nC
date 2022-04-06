@@ -1,1 +1,1 @@
-004031	2022-04-06T11:03:22	perf(config): add retry backoff to client
+004032	2022-04-06T11:12:03	style(core): document error codes
