@@ -1,1 +1,1 @@
-004048	2022-04-06T13:03:59	test(config): simplify state machine
+004049	2022-04-06T13:12:13	fix(store): simplify state machine
