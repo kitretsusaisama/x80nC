@@ -1,1 +1,1 @@
-004074	2022-04-06T15:42:36	ci(docs): fix incorrect default
+004075	2022-04-06T15:44:43	docs(deps): add schema version field
