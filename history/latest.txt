@@ -1,1 +1,1 @@
-004023	2022-04-06T10:15:24	perf(docs): move constants to module
+004024	2022-04-06T10:27:20	feat(core): align naming with spec
