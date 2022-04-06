@@ -1,1 +1,1 @@
-004024	2022-04-06T10:27:20	feat(core): align naming with spec
+004025	2022-04-06T10:33:34	refactor(build): add structured log fields
