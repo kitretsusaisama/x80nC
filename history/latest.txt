@@ -1,1 +1,1 @@
-004097	2022-04-07T11:28:09	fix(api): document migration steps
+004098	2022-04-07T11:42:25	test(deps): add guard for stale cursor
