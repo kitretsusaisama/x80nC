@@ -1,1 +1,1 @@
-004119	2022-04-07T17:26:01	refactor(config): fix off-by-one in pagination
+004120	2022-04-07T17:36:30	ci(core): extract shared serializer
