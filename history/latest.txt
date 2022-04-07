@@ -1,1 +1,1 @@
-004100	2022-04-07T12:22:37	test(core): add missing null check
+004101	2022-04-07T12:34:04	chore(docs): avoid double close
