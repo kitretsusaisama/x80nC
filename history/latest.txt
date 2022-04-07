@@ -1,1 +1,1 @@
-004109	2022-04-07T14:43:27	test(cli): fix race in init order
+004110	2022-04-07T14:54:43	style(config): shorten critical section
