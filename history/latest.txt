@@ -1,1 +1,1 @@
-004093	2022-04-07T09:59:15	refactor(ui): fix off-by-one in pagination
+004094	2022-04-07T10:17:37	feat(docs): document error codes
