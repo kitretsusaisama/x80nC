@@ -1,1 +1,1 @@
-004104	2022-04-07T13:14:40	build(build): drop deprecated option alias
+004105	2022-04-07T13:32:32	docs(runtime): surface parse errors early
