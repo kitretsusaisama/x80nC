@@ -1,1 +1,1 @@
-004120	2022-04-07T17:36:30	ci(core): extract shared serializer
+004121	2022-04-07T17:48:50	chore(deps): batch writes before flush
