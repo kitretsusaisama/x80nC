@@ -1,1 +1,1 @@
-004094	2022-04-07T10:17:37	feat(docs): document error codes
+004095	2022-04-07T10:49:48	ci(config): move constants to module
