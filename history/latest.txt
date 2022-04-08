@@ -1,1 +1,1 @@
-004150	2022-04-08T14:54:00	fix(deps): harden path normalisation
+004151	2022-04-08T15:03:30	feat(config): align naming with spec
