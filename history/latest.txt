@@ -1,1 +1,1 @@
-004134	2022-04-08T13:36:24	fix(cli): add schema version field
+004135	2022-04-08T13:38:17	docs(config): make shutdown idempotent
