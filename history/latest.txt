@@ -1,1 +1,1 @@
-004171	2022-04-08T16:39:52	fix(core): tighten input validation
+004172	2022-04-08T16:45:49	fix(deps): align naming with spec
