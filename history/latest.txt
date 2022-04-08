@@ -1,1 +1,1 @@
-004161	2022-04-08T15:50:59	chore(build): tighten input validation
+004162	2022-04-08T15:52:10	perf(api): add guard for stale cursor
