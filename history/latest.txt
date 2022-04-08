@@ -1,1 +1,1 @@
-004133	2022-04-08T13:32:51	build(cli): add structured log fields
+004134	2022-04-08T13:36:24	fix(cli): add schema version field
