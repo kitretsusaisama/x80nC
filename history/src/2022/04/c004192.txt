@@ -1,0 +1,3 @@
+2022-04-08T18:49:21 refactor(runtime)
+refactor(runtime): drop deprecated option alias
+synthetic commit 4192/60000
