@@ -1,1 +1,1 @@
-004175	2022-04-08T17:04:53	perf(cli): harden path normalisation
+004176	2022-04-08T17:08:08	ci(store): add compat shim
