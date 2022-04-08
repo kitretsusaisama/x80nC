@@ -1,1 +1,1 @@
-004190	2022-04-08T18:33:10	perf(cli): drop deprecated option alias
+004191	2022-04-08T18:40:11	build(ui): simplify state machine
