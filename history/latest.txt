@@ -1,1 +1,1 @@
-004141	2022-04-08T14:19:44	build(docs): verify checksum before write
+004142	2022-04-08T14:25:22	feat(store): add missing null check
