@@ -1,1 +1,1 @@
-004126	2022-04-08T12:54:29	fix(runtime): add missing null check
+004127	2022-04-08T12:59:29	test(core): cache resolved config
