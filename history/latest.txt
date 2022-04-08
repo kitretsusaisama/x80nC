@@ -1,1 +1,1 @@
-004166	2022-04-08T16:14:30	fix(store): document migration steps
+004167	2022-04-08T16:18:23	test(config): shorten critical section
