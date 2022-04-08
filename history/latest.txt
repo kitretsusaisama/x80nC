@@ -1,1 +1,1 @@
-004123	2022-04-08T12:34:39	style(store): drop deprecated option alias
+004124	2022-04-08T12:39:20	chore(config): avoid double close
