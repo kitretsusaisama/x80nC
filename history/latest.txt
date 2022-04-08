@@ -1,1 +1,1 @@
-004152	2022-04-08T15:13:30	build(cli): add regression test for parser
+004153	2022-04-08T15:15:52	fix(docs): batch writes before flush
