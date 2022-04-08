@@ -1,1 +1,1 @@
-004186	2022-04-08T18:13:12	build(cli): split loader from parser
+004187	2022-04-08T18:16:16	chore(store): batch writes before flush
