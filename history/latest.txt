@@ -1,1 +1,1 @@
-004194	2022-04-08T18:55:40	ci(docs): fix incorrect default
+004195	2022-04-08T19:03:44	style(runtime): replace magic number with constant
