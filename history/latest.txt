@@ -1,1 +1,1 @@
-004143	2022-04-08T14:34:53	build(build): add schema version field
+004144	2022-04-08T14:42:38	chore(build): avoid double close
