@@ -1,1 +1,1 @@
-004187	2022-04-08T18:16:16	chore(store): batch writes before flush
+004188	2022-04-08T18:21:31	chore(deps): add guard for stale cursor
