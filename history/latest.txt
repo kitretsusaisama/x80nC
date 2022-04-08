@@ -1,1 +1,1 @@
-004151	2022-04-08T15:03:30	feat(config): align naming with spec
+004152	2022-04-08T15:13:30	build(cli): add regression test for parser
