@@ -1,1 +1,1 @@
-004212	2022-04-09T13:39:31	ci(store): add missing null check
+004213	2022-04-09T14:01:46	ci(api): make shutdown idempotent
