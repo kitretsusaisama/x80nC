@@ -1,1 +1,1 @@
-004216	2022-04-09T15:13:13	style(deps): add missing null check
+004217	2022-04-09T15:43:02	build(api): reduce allocation in hot loop
