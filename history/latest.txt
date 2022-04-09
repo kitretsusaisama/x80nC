@@ -1,1 +1,1 @@
-004204	2022-04-09T11:44:26	build(store): add guard for stale cursor
+004205	2022-04-09T11:45:30	ci(store): normalise unicode input
