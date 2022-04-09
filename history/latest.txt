@@ -1,1 +1,1 @@
-004209	2022-04-09T12:48:50	build(cli): add schema version field
+004210	2022-04-09T13:17:30	style(build): cache resolved config
