@@ -1,1 +1,1 @@
-004226	2022-04-09T17:54:26	build(docs): add regression test for parser
+004227	2022-04-09T18:02:00	perf(docs): verify checksum before write
