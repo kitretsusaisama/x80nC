@@ -1,1 +1,1 @@
-004200	2022-04-09T10:57:47	build(build): shorten critical section
+004201	2022-04-09T10:58:32	perf(api): replace magic number with constant
