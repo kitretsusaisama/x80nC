@@ -1,1 +1,1 @@
-004218	2022-04-09T16:07:37	test(deps): guard against empty payload
+004219	2022-04-09T16:13:34	feat(ui): simplify state machine
