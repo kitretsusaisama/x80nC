@@ -1,0 +1,3 @@
+2022-04-09T14:17:22 style(cli)
+style(cli): reduce allocation in hot loop
+synthetic commit 4214/60000
