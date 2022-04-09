@@ -1,1 +1,1 @@
-004215	2022-04-09T14:47:08	feat(docs): drop deprecated option alias
+004216	2022-04-09T15:13:13	style(deps): add missing null check
