@@ -1,1 +1,1 @@
-004208	2022-04-09T12:38:39	build(api): shorten critical section
+004209	2022-04-09T12:48:50	build(cli): add schema version field
