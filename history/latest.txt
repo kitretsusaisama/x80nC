@@ -1,1 +1,1 @@
-004232	2022-04-10T14:36:37	build(cli): split loader from parser
+004233	2022-04-10T16:05:59	style(cli): simplify state machine
