@@ -1,1 +1,1 @@
-004230	2022-04-10T13:45:11	fix(store): split loader from parser
+004231	2022-04-10T14:20:26	docs(api): align naming with spec
