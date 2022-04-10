@@ -1,0 +1,3 @@
+2022-04-10T17:46:01 fix(config)
+fix(config): verify checksum before write
+synthetic commit 4234/60000
