@@ -1,1 +1,1 @@
-004241	2022-04-11T13:55:11	feat(cli): tighten input validation
+004242	2022-04-11T14:11:57	fix(docs): fix race in init order
