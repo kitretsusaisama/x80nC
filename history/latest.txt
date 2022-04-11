@@ -1,1 +1,1 @@
-004247	2022-04-11T14:45:47	style(deps): collapse duplicate helpers
+004248	2022-04-11T14:55:21	docs(store): add schema version field
