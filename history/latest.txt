@@ -1,1 +1,1 @@
-004272	2022-04-11T18:19:56	style(api): add structured log fields
+004273	2022-04-11T18:25:45	fix(api): fix race in init order
