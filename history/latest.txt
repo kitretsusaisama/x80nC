@@ -1,1 +1,1 @@
-004274	2022-04-11T18:34:30	build(cli): fix race in init order
+004275	2022-04-11T18:40:53	style(api): verify checksum before write
