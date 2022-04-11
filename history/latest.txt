@@ -1,1 +1,1 @@
-004269	2022-04-11T18:00:04	fix(runtime): add compat shim
+004270	2022-04-11T18:12:44	feat(runtime): reduce allocation in hot loop
