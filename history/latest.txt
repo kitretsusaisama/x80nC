@@ -1,1 +1,1 @@
-004249	2022-04-11T15:04:08	docs(config): remove dead branch
+004250	2022-04-11T15:17:50	refactor(config): drop deprecated option alias
