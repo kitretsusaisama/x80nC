@@ -1,1 +1,1 @@
-004271	2022-04-11T18:17:47	fix(store): drop deprecated option alias
+004272	2022-04-11T18:19:56	style(api): add structured log fields
