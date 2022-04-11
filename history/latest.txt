@@ -1,1 +1,1 @@
-004270	2022-04-11T18:12:44	feat(runtime): reduce allocation in hot loop
+004271	2022-04-11T18:17:47	fix(store): drop deprecated option alias
