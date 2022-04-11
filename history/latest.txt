@@ -1,1 +1,1 @@
-004255	2022-04-11T16:10:59	fix(ui): avoid double close
+004256	2022-04-11T16:13:12	style(core): reduce allocation in hot loop
