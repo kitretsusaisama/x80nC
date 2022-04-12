@@ -1,1 +1,1 @@
-004287	2022-04-12T09:24:33	chore(runtime): move constants to module
+004288	2022-04-12T09:48:05	style(build): extract shared serializer
