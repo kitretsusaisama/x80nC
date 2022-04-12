@@ -1,1 +1,1 @@
-004324	2022-04-12T17:31:26	style(docs): cache resolved config
+004325	2022-04-12T17:39:37	fix(deps): add regression test for parser
