@@ -1,1 +1,1 @@
-004291	2022-04-12T10:14:08	docs(ui): add regression test for parser
+004292	2022-04-12T10:35:24	style(core): add compat shim
