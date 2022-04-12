@@ -1,1 +1,1 @@
-004335	2022-04-12T19:48:42	feat(api): fix incorrect default
+004336	2022-04-12T19:56:30	style(ui): batch writes before flush
