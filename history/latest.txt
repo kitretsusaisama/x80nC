@@ -1,1 +1,1 @@
-004297	2022-04-12T11:57:33	fix(cli): add bench for sort path
+004298	2022-04-12T12:21:16	ci(docs): batch writes before flush
