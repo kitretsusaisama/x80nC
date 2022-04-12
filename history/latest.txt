@@ -1,1 +1,1 @@
-004319	2022-04-12T16:40:27	chore(build): cache resolved config
+004320	2022-04-12T16:41:12	build(cli): reduce allocation in hot loop
