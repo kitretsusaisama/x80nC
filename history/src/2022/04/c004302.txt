@@ -1,0 +1,3 @@
+2022-04-12T13:19:25 refactor(cli)
+refactor(cli): add missing null check
+synthetic commit 4302/60000

@@ -1,1 +1,1 @@
-004301	2022-04-12T12:57:37	ci(runtime): align naming with spec
+004302	2022-04-12T13:19:25	refactor(cli): add missing null check
