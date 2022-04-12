@@ -1,1 +1,1 @@
-004289	2022-04-12T10:06:18	test(store): drop deprecated option alias
+004290	2022-04-12T10:10:09	chore(cli): fix off-by-one in pagination
