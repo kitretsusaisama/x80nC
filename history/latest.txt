@@ -1,1 +1,1 @@
-004316	2022-04-12T16:03:55	docs(runtime): move constants to module
+004317	2022-04-12T16:20:25	build(api): align naming with spec
