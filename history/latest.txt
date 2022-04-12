@@ -1,1 +1,1 @@
-004347	2022-04-12T22:24:24	style(cli): drop deprecated option alias
+004348	2022-04-12T22:31:50	style(config): batch writes before flush
