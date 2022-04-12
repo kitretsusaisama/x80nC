@@ -1,1 +1,1 @@
-004312	2022-04-12T15:26:30	ci(docs): split loader from parser
+004313	2022-04-12T15:46:55	refactor(docs): surface parse errors early
