@@ -1,1 +1,1 @@
-004346	2022-04-12T22:01:05	perf(api): fix incorrect default
+004347	2022-04-12T22:24:24	style(cli): drop deprecated option alias
