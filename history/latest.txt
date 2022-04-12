@@ -1,1 +1,1 @@
-004327	2022-04-12T18:12:00	test(store): cache resolved config
+004328	2022-04-12T18:17:47	feat(build): add compat shim
