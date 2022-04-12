@@ -1,0 +1,3 @@
+2022-04-12T20:25:15 style(api)
+style(api): extract shared serializer
+synthetic commit 4338/60000
