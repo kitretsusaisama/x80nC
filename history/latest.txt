@@ -1,1 +1,1 @@
-004329	2022-04-12T18:21:31	docs(store): add guard for stale cursor
+004330	2022-04-12T18:24:20	docs(runtime): batch writes before flush
