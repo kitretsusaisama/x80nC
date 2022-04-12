@@ -1,1 +1,1 @@
-004298	2022-04-12T12:21:16	ci(docs): batch writes before flush
+004299	2022-04-12T12:34:45	feat(cli): guard against empty payload
