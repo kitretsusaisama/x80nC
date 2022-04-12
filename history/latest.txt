@@ -1,1 +1,1 @@
-004288	2022-04-12T09:48:05	style(build): extract shared serializer
+004289	2022-04-12T10:06:18	test(store): drop deprecated option alias
