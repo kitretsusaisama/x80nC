@@ -1,1 +1,1 @@
-004293	2022-04-12T10:57:28	refactor(store): normalise unicode input
+004294	2022-04-12T11:02:07	fix(runtime): add guard for stale cursor
