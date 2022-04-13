@@ -1,1 +1,1 @@
-004351	2022-04-13T12:15:57	style(build): extract shared serializer
+004352	2022-04-13T12:22:00	refactor(cli): guard against empty payload
