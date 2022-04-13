@@ -1,1 +1,1 @@
-004392	2022-04-13T19:36:54	docs(docs): batch writes before flush
+004393	2022-04-13T19:56:16	feat(ui): add retry backoff to client
