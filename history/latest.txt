@@ -1,1 +1,1 @@
-004367	2022-04-13T15:02:22	feat(deps): collapse duplicate helpers
+004368	2022-04-13T15:03:53	chore(build): extract shared serializer
