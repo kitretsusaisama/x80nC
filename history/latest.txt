@@ -1,1 +1,1 @@
-004391	2022-04-13T19:23:53	test(store): add regression test for parser
+004392	2022-04-13T19:36:54	docs(docs): batch writes before flush
