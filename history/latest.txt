@@ -1,1 +1,1 @@
-004371	2022-04-13T15:30:02	fix(core): document error codes
+004372	2022-04-13T15:36:03	fix(ui): simplify state machine
