@@ -1,1 +1,1 @@
-004373	2022-04-13T15:51:25	ci(build): drop deprecated option alias
+004374	2022-04-13T15:54:20	fix(ui): align naming with spec
