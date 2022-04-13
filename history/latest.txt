@@ -1,1 +1,1 @@
-004358	2022-04-13T13:38:46	ci(docs): add integration fixture
+004359	2022-04-13T13:45:14	perf(cli): add structured log fields
