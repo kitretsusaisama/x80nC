@@ -1,1 +1,1 @@
-004382	2022-04-13T17:31:33	style(api): shorten critical section
+004383	2022-04-13T17:50:02	fix(docs): bound queue growth
