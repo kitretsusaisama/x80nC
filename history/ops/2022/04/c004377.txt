@@ -1,0 +1,3 @@
+2022-04-13T16:30:53 build(cli)
+build(cli): make shutdown idempotent
+synthetic commit 4377/60000
