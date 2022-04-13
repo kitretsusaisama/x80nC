@@ -1,1 +1,1 @@
-004361	2022-04-13T13:56:27	feat(core): document migration steps
+004362	2022-04-13T14:15:38	chore(api): add guard for stale cursor
