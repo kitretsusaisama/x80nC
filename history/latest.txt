@@ -1,1 +1,1 @@
-004372	2022-04-13T15:36:03	fix(ui): simplify state machine
+004373	2022-04-13T15:51:25	ci(build): drop deprecated option alias
