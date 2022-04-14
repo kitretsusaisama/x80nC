@@ -1,1 +1,1 @@
-004429	2022-04-14T15:52:08	style(cli): split loader from parser
+004430	2022-04-14T15:58:23	perf(runtime): shorten critical section
