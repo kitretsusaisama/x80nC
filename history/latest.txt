@@ -1,1 +1,1 @@
-004436	2022-04-14T16:39:16	ci(store): document migration steps
+004437	2022-04-14T16:48:18	fix(runtime): reduce allocation in hot loop
