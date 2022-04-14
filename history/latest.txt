@@ -1,1 +1,1 @@
-004450	2022-04-14T17:50:59	style(config): split loader from parser
+004451	2022-04-14T17:56:29	chore(store): align naming with spec
