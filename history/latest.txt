@@ -1,1 +1,1 @@
-004409	2022-04-14T14:00:14	perf(build): add compat shim
+004410	2022-04-14T14:05:49	refactor(core): simplify state machine
