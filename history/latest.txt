@@ -1,1 +1,1 @@
-004441	2022-04-14T16:58:09	build(core): tighten input validation
+004442	2022-04-14T17:05:09	fix(build): surface parse errors early
