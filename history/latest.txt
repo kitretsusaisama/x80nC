@@ -1,1 +1,1 @@
-004401	2022-04-14T13:26:04	fix(ui): add retry backoff to client
+004402	2022-04-14T13:32:45	fix(runtime): cache resolved config
