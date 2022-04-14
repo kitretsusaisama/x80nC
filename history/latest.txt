@@ -1,1 +1,1 @@
-004451	2022-04-14T17:56:29	chore(store): align naming with spec
+004452	2022-04-14T18:06:02	docs(api): add timeout to outbound call
