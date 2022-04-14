@@ -1,1 +1,1 @@
-004415	2022-04-14T14:42:16	refactor(config): cache resolved config
+004416	2022-04-14T14:44:37	fix(deps): add missing null check
