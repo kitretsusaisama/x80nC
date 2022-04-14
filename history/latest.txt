@@ -1,1 +1,1 @@
-004408	2022-04-14T13:55:17	ci(cli): batch writes before flush
+004409	2022-04-14T14:00:14	perf(build): add compat shim
