@@ -1,1 +1,1 @@
-004412	2022-04-14T14:16:07	fix(core): move constants to module
+004413	2022-04-14T14:24:26	style(core): tighten input validation
