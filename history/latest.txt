@@ -1,1 +1,1 @@
-004440	2022-04-14T16:55:30	perf(cli): normalise unicode input
+004441	2022-04-14T16:58:09	build(core): tighten input validation
