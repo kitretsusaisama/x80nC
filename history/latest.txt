@@ -1,1 +1,1 @@
-004422	2022-04-14T15:14:29	fix(cli): surface parse errors early
+004423	2022-04-14T15:24:09	chore(config): tighten input validation
