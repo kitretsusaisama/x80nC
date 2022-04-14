@@ -1,1 +1,1 @@
-004407	2022-04-14T13:48:06	perf(store): fix off-by-one in pagination
+004408	2022-04-14T13:55:17	ci(cli): batch writes before flush
