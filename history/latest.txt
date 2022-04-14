@@ -1,1 +1,1 @@
-004427	2022-04-14T15:45:48	perf(cli): add compat shim
+004428	2022-04-14T15:48:10	fix(cli): extract shared serializer
