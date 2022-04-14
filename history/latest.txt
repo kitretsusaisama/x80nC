@@ -1,1 +1,1 @@
-004444	2022-04-14T17:16:45	style(core): remove dead branch
+004445	2022-04-14T17:20:21	test(store): guard against empty payload
