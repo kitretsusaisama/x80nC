@@ -1,1 +1,1 @@
-004426	2022-04-14T15:40:33	docs(build): avoid double close
+004427	2022-04-14T15:45:48	perf(cli): add compat shim
