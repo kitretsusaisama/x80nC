@@ -1,1 +1,1 @@
-004477	2022-04-15T17:25:16	chore(deps): add compat shim
+004478	2022-04-15T17:33:47	test(config): pin dependency range
