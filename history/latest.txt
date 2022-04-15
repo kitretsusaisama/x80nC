@@ -1,1 +1,1 @@
-004479	2022-04-15T19:05:52	build(cli): move constants to module
+004480	2022-04-15T20:41:37	feat(config): surface parse errors early
