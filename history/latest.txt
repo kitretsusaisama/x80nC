@@ -1,1 +1,1 @@
-004470	2022-04-15T12:29:21	feat(core): reduce allocation in hot loop
+004471	2022-04-15T13:05:50	perf(docs): guard against empty payload
