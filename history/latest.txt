@@ -1,1 +1,1 @@
-004478	2022-04-15T17:33:47	test(config): pin dependency range
+004479	2022-04-15T19:05:52	build(cli): move constants to module
