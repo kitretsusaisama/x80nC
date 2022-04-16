@@ -1,1 +1,1 @@
-004489	2022-04-16T19:11:54	perf(deps): add timeout to outbound call
+004490	2022-04-16T21:24:45	chore(cli): reduce allocation in hot loop
