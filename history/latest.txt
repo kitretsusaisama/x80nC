@@ -1,1 +1,1 @@
-004486	2022-04-16T15:56:59	docs(docs): add regression test for parser
+004487	2022-04-16T16:16:08	refactor(runtime): batch writes before flush
