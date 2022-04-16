@@ -1,1 +1,1 @@
-004490	2022-04-16T21:24:45	chore(cli): reduce allocation in hot loop
+004491	2022-04-16T21:55:50	style(deps): document error codes
