@@ -1,1 +1,1 @@
-004515	2022-04-17T17:21:52	feat(cli): guard against empty payload
+004516	2022-04-17T17:52:08	style(api): bound queue growth
