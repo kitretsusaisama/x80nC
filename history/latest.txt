@@ -1,1 +1,1 @@
-004498	2022-04-17T12:25:03	test(core): surface parse errors early
+004499	2022-04-17T12:56:34	fix(cli): document error codes
