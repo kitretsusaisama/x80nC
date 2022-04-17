@@ -1,1 +1,1 @@
-004507	2022-04-17T15:24:56	feat(core): clean up unused imports
+004508	2022-04-17T15:36:33	feat(cli): add structured log fields
