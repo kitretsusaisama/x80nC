@@ -1,1 +1,1 @@
-004496	2022-04-17T12:03:20	fix(api): add guard for stale cursor
+004497	2022-04-17T12:14:28	ci(core): simplify state machine
