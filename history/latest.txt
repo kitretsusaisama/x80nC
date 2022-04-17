@@ -1,1 +1,1 @@
-004495	2022-04-17T11:34:07	ci(deps): make shutdown idempotent
+004496	2022-04-17T12:03:20	fix(api): add guard for stale cursor
