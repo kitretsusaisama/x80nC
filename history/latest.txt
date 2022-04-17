@@ -1,1 +1,1 @@
-004523	2022-04-17T19:42:57	fix(deps): guard against empty payload
+004524	2022-04-17T19:49:29	feat(cli): make shutdown idempotent
