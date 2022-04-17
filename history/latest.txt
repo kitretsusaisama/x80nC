@@ -1,1 +1,1 @@
-004517	2022-04-17T18:21:10	chore(deps): align naming with spec
+004518	2022-04-17T18:28:15	ci(store): add structured log fields
