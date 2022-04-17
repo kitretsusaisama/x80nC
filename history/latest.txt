@@ -1,1 +1,1 @@
-004522	2022-04-17T19:27:37	perf(core): cache resolved config
+004523	2022-04-17T19:42:57	fix(deps): guard against empty payload
