@@ -1,1 +1,1 @@
-004514	2022-04-17T17:18:10	style(docs): remove dead branch
+004515	2022-04-17T17:21:52	feat(cli): guard against empty payload
