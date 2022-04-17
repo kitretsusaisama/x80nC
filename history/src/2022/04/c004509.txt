@@ -1,0 +1,3 @@
+2022-04-17T16:09:48 fix(cli)
+fix(cli): add schema version field
+synthetic commit 4509/60000

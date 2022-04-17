@@ -1,1 +1,1 @@
-004508	2022-04-17T15:36:33	feat(cli): add structured log fields
+004509	2022-04-17T16:09:48	fix(cli): add schema version field
