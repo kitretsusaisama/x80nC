@@ -1,1 +1,1 @@
-004518	2022-04-17T18:28:15	ci(store): add structured log fields
+004519	2022-04-17T18:47:08	style(store): cache resolved config
