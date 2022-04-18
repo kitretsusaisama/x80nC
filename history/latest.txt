@@ -1,1 +1,1 @@
-004529	2022-04-18T20:36:39	fix(cli): add timeout to outbound call
+004530	2022-04-18T22:51:39	style(ui): fix race in init order
