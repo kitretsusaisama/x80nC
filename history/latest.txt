@@ -1,1 +1,1 @@
-004524	2022-04-17T19:49:29	feat(cli): make shutdown idempotent
+004525	2022-04-18T10:55:14	refactor(api): add guard for stale cursor
