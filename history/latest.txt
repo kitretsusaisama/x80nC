@@ -1,1 +1,1 @@
-004558	2022-04-19T14:17:44	docs(cli): extract shared serializer
+004559	2022-04-19T14:18:57	docs(config): make shutdown idempotent

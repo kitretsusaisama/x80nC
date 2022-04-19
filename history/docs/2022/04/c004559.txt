@@ -1,0 +1,3 @@
+2022-04-19T14:18:57 docs(config)
+docs(config): make shutdown idempotent
+synthetic commit 4559/60000
