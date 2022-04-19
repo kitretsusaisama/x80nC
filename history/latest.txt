@@ -1,1 +1,1 @@
-004585	2022-04-19T17:41:51	perf(core): add schema version field
+004586	2022-04-19T17:55:48	refactor(deps): add missing null check
