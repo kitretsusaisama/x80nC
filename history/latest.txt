@@ -1,1 +1,1 @@
-004593	2022-04-19T18:48:55	docs(docs): drop deprecated option alias
+004594	2022-04-19T18:52:58	ci(cli): add missing null check
