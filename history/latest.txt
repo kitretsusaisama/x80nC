@@ -1,1 +1,1 @@
-004568	2022-04-19T15:26:47	feat(ui): guard against empty payload
+004569	2022-04-19T15:33:25	test(cli): add schema version field
