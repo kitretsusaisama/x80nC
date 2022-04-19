@@ -1,1 +1,1 @@
-004541	2022-04-19T12:16:59	refactor(cli): batch writes before flush
+004542	2022-04-19T12:30:33	style(runtime): fix race in init order
