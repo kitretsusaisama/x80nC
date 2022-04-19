@@ -1,1 +1,1 @@
-004552	2022-04-19T13:45:26	docs(ui): add guard for stale cursor
+004553	2022-04-19T13:47:12	perf(runtime): collapse duplicate helpers
