@@ -1,1 +1,1 @@
-004553	2022-04-19T13:47:12	perf(runtime): collapse duplicate helpers
+004554	2022-04-19T13:52:44	style(build): simplify state machine
