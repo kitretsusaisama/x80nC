@@ -1,1 +1,1 @@
-004588	2022-04-19T18:06:46	fix(deps): tighten input validation
+004589	2022-04-19T18:08:55	test(cli): align naming with spec
