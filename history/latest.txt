@@ -1,1 +1,1 @@
-004577	2022-04-19T16:34:26	fix(cli): pin dependency range
+004578	2022-04-19T16:44:26	chore(store): drop deprecated option alias
