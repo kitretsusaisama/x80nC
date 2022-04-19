@@ -1,1 +1,1 @@
-004545	2022-04-19T12:54:34	test(config): shorten critical section
+004546	2022-04-19T13:04:11	build(deps): guard against empty payload
