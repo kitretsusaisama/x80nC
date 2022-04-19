@@ -1,1 +1,1 @@
-004560	2022-04-19T14:26:37	build(cli): reduce allocation in hot loop
+004561	2022-04-19T14:38:40	fix(ui): simplify state machine
