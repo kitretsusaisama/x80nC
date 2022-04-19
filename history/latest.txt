@@ -1,1 +1,1 @@
-004587	2022-04-19T18:04:08	perf(docs): bound queue growth
+004588	2022-04-19T18:06:46	fix(deps): tighten input validation
