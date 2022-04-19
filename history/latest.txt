@@ -1,1 +1,1 @@
-004582	2022-04-19T17:20:48	chore(store): document migration steps
+004583	2022-04-19T17:25:12	feat(config): add missing null check
