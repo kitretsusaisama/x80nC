@@ -1,1 +1,1 @@
-004555	2022-04-19T13:57:36	chore(config): surface parse errors early
+004556	2022-04-19T13:59:12	docs(deps): harden path normalisation
