@@ -1,1 +1,1 @@
-004576	2022-04-19T16:32:34	feat(api): surface parse errors early
+004577	2022-04-19T16:34:26	fix(cli): pin dependency range
