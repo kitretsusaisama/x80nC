@@ -1,1 +1,1 @@
-004540	2022-04-19T12:03:44	feat(cli): stabilise ordering of results
+004541	2022-04-19T12:16:59	refactor(cli): batch writes before flush
