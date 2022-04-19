@@ -1,1 +1,1 @@
-004566	2022-04-19T15:12:05	test(deps): document migration steps
+004567	2022-04-19T15:21:44	refactor(deps): cache resolved config
