@@ -1,1 +1,1 @@
-004537	2022-04-19T11:48:03	ci(api): add guard for stale cursor
+004538	2022-04-19T11:53:23	perf(cli): add structured log fields
