@@ -1,1 +1,1 @@
-004559	2022-04-19T14:18:57	docs(config): make shutdown idempotent
+004560	2022-04-19T14:26:37	build(cli): reduce allocation in hot loop
