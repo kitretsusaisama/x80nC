@@ -1,1 +1,1 @@
-004554	2022-04-19T13:52:44	style(build): simplify state machine
+004555	2022-04-19T13:57:36	chore(config): surface parse errors early
