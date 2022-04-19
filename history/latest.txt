@@ -1,1 +1,1 @@
-004550	2022-04-19T13:33:49	docs(config): avoid double close
+004551	2022-04-19T13:38:35	ci(build): guard against empty payload
