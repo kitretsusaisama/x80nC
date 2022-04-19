@@ -1,1 +1,1 @@
-004575	2022-04-19T16:29:09	refactor(cli): harden path normalisation
+004576	2022-04-19T16:32:34	feat(api): surface parse errors early
