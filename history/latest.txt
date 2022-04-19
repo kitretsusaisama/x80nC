@@ -1,1 +1,1 @@
-004569	2022-04-19T15:33:25	test(cli): add schema version field
+004570	2022-04-19T15:43:11	test(deps): pin dependency range
