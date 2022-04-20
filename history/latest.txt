@@ -1,1 +1,1 @@
-004604	2022-04-20T20:09:10	perf(deps): add integration fixture
+004605	2022-04-20T20:27:04	build(docs): verify checksum before write
