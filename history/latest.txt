@@ -1,1 +1,1 @@
-004605	2022-04-20T20:27:04	build(docs): verify checksum before write
+004606	2022-04-20T20:42:30	style(build): drop deprecated option alias
