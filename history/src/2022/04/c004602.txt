@@ -1,0 +1,3 @@
+2022-04-20T18:03:21 feat(cli)
+feat(cli): surface parse errors early
+synthetic commit 4602/60000
