@@ -1,1 +1,1 @@
-004602	2022-04-20T18:03:21	feat(cli): surface parse errors early
+004603	2022-04-20T19:31:52	build(cli): drop deprecated option alias
