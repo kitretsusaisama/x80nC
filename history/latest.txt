@@ -1,1 +1,1 @@
-004594	2022-04-19T18:52:58	ci(cli): add missing null check
+004595	2022-04-20T13:23:25	feat(store): fix race in init order
