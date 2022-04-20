@@ -1,1 +1,1 @@
-004598	2022-04-20T15:18:44	chore(core): fix off-by-one in pagination
+004599	2022-04-20T16:00:37	perf(store): avoid double close
