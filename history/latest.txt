@@ -1,1 +1,1 @@
-004599	2022-04-20T16:00:37	perf(store): avoid double close
+004600	2022-04-20T16:53:50	refactor(api): add compat shim
