@@ -1,1 +1,1 @@
-004618	2022-04-21T15:04:11	feat(core): replace magic number with constant
+004619	2022-04-21T15:05:31	feat(cli): bound queue growth
