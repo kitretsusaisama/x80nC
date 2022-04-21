@@ -1,1 +1,1 @@
-004620	2022-04-21T15:15:25	build(config): tighten input validation
+004621	2022-04-21T15:18:49	feat(build): avoid double close
