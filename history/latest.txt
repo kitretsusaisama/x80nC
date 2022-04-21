@@ -1,1 +1,1 @@
-004626	2022-04-21T16:02:12	feat(build): fix race in init order
+004627	2022-04-21T16:10:16	fix(ui): extract shared serializer
