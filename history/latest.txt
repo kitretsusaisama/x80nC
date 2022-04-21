@@ -1,1 +1,1 @@
-004611	2022-04-21T13:28:15	build(core): bound queue growth
+004612	2022-04-21T13:39:32	style(docs): reduce allocation in hot loop
