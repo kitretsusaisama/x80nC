@@ -1,1 +1,1 @@
-004625	2022-04-21T15:57:38	style(runtime): guard against empty payload
+004626	2022-04-21T16:02:12	feat(build): fix race in init order
