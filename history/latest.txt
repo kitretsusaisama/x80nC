@@ -1,1 +1,1 @@
-004641	2022-04-21T18:58:19	refactor(api): fix race in init order
+004642	2022-04-21T19:08:11	docs(api): make shutdown idempotent
