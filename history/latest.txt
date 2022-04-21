@@ -1,1 +1,1 @@
-004610	2022-04-21T13:21:39	build(deps): avoid double close
+004611	2022-04-21T13:28:15	build(core): bound queue growth
