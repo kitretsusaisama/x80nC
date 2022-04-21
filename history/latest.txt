@@ -1,1 +1,1 @@
-004642	2022-04-21T19:08:11	docs(api): make shutdown idempotent
+004643	2022-04-21T19:21:16	docs(store): drop deprecated option alias
