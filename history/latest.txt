@@ -1,1 +1,1 @@
-004606	2022-04-20T20:42:30	style(build): drop deprecated option alias
+004607	2022-04-21T12:49:39	build(config): add structured log fields
