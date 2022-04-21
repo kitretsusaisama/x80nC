@@ -1,1 +1,1 @@
-004619	2022-04-21T15:05:31	feat(cli): bound queue growth
+004620	2022-04-21T15:15:25	build(config): tighten input validation
