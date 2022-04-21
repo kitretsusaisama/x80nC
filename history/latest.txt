@@ -1,1 +1,1 @@
-004616	2022-04-21T14:47:20	chore(ui): drop deprecated option alias
+004617	2022-04-21T15:00:09	perf(api): move constants to module
