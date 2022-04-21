@@ -1,1 +1,1 @@
-004617	2022-04-21T15:00:09	perf(api): move constants to module
+004618	2022-04-21T15:04:11	feat(core): replace magic number with constant
