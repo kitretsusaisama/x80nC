@@ -1,1 +1,1 @@
-004640	2022-04-21T18:49:42	docs(cli): drop deprecated option alias
+004641	2022-04-21T18:58:19	refactor(api): fix race in init order
