@@ -1,1 +1,1 @@
-004713	2022-04-23T18:01:12	feat(api): harden path normalisation
+004714	2022-04-23T18:08:39	feat(store): surface parse errors early
