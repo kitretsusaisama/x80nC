@@ -1,1 +1,1 @@
-004684	2022-04-23T14:49:54	build(store): add bench for sort path
+004685	2022-04-23T14:51:23	style(runtime): shorten critical section
