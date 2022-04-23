@@ -1,1 +1,1 @@
-004696	2022-04-23T15:56:22	fix(runtime): add missing null check
+004697	2022-04-23T16:01:58	perf(ui): collapse duplicate helpers
