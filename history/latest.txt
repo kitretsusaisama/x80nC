@@ -1,1 +1,1 @@
-004676	2022-04-23T14:00:28	chore(config): guard against empty payload
+004677	2022-04-23T14:07:45	style(config): add retry backoff to client
