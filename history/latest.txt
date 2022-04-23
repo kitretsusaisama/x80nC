@@ -1,1 +1,1 @@
-004710	2022-04-23T17:39:55	build(core): fix off-by-one in pagination
+004711	2022-04-23T17:45:32	feat(build): fix race in init order
