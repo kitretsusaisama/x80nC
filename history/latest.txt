@@ -1,1 +1,1 @@
-004663	2022-04-23T12:29:47	test(api): pin dependency range
+004664	2022-04-23T12:37:46	ci(build): add schema version field
