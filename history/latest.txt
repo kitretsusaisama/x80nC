@@ -1,1 +1,1 @@
-004664	2022-04-23T12:37:46	ci(build): add schema version field
+004665	2022-04-23T12:44:50	feat(store): simplify state machine
