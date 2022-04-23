@@ -1,1 +1,1 @@
-004669	2022-04-23T13:05:59	build(deps): add integration fixture
+004670	2022-04-23T13:08:39	test(store): shorten critical section
