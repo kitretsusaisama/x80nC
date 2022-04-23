@@ -1,1 +1,1 @@
-004707	2022-04-23T17:18:38	test(deps): remove dead branch
+004708	2022-04-23T17:30:37	docs(store): guard against empty payload
