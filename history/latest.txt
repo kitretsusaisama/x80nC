@@ -1,1 +1,1 @@
-004719	2022-04-23T18:33:53	test(ui): add integration fixture
+004720	2022-04-23T18:43:05	refactor(ui): cache resolved config
