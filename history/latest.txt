@@ -1,1 +1,1 @@
-004703	2022-04-23T16:47:53	refactor(deps): add compat shim
+004704	2022-04-23T17:00:10	build(core): add structured log fields
