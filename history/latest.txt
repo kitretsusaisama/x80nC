@@ -1,1 +1,1 @@
-004716	2022-04-23T18:24:26	refactor(build): replace magic number with constant
+004717	2022-04-23T18:28:07	perf(build): add regression test for parser
