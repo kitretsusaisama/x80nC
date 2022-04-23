@@ -1,1 +1,1 @@
-004695	2022-04-23T15:48:33	feat(cli): add retry backoff to client
+004696	2022-04-23T15:56:22	fix(runtime): add missing null check
