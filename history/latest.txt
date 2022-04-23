@@ -1,1 +1,1 @@
-004715	2022-04-23T18:12:01	build(api): surface parse errors early
+004716	2022-04-23T18:24:26	refactor(build): replace magic number with constant
