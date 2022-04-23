@@ -1,1 +1,1 @@
-004670	2022-04-23T13:08:39	test(store): shorten critical section
+004671	2022-04-23T13:22:28	refactor(deps): drop deprecated option alias
