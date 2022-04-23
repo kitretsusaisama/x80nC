@@ -1,1 +1,1 @@
-004675	2022-04-23T13:58:19	chore(store): drop deprecated option alias
+004676	2022-04-23T14:00:28	chore(config): guard against empty payload
