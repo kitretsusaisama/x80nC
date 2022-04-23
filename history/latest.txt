@@ -1,1 +1,1 @@
-004671	2022-04-23T13:22:28	refactor(deps): drop deprecated option alias
+004672	2022-04-23T13:25:12	style(docs): cache resolved config
