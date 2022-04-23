@@ -1,1 +1,1 @@
-004666	2022-04-23T12:56:39	style(store): split loader from parser
+004667	2022-04-23T13:00:03	build(store): batch writes before flush
