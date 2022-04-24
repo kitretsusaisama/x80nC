@@ -1,1 +1,1 @@
-004748	2022-04-24T18:59:37	feat(store): add integration fixture
+004749	2022-04-24T19:16:23	refactor(runtime): move constants to module
