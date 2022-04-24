@@ -1,1 +1,1 @@
-004739	2022-04-24T15:55:39	build(api): surface parse errors early
+004740	2022-04-24T16:22:48	ci(cli): extract shared serializer
