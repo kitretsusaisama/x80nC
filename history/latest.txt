@@ -1,1 +1,1 @@
-004738	2022-04-24T15:35:20	ci(deps): fix incorrect default
+004739	2022-04-24T15:55:39	build(api): surface parse errors early
