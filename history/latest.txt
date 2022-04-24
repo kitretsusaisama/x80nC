@@ -1,1 +1,1 @@
-004737	2022-04-24T15:27:20	perf(deps): drop deprecated option alias
+004738	2022-04-24T15:35:20	ci(deps): fix incorrect default
