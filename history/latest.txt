@@ -1,1 +1,1 @@
-004751	2022-04-24T20:01:34	refactor(core): verify checksum before write
+004752	2022-04-24T20:40:17	perf(deps): add missing null check
