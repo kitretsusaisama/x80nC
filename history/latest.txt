@@ -1,1 +1,1 @@
-004725	2022-04-24T11:03:05	perf(deps): add compat shim
+004726	2022-04-24T11:23:30	docs(ui): add guard for stale cursor
