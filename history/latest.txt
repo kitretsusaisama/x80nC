@@ -1,1 +1,1 @@
-004734	2022-04-24T14:16:03	chore(store): reduce allocation in hot loop
+004735	2022-04-24T14:41:31	style(config): extract shared serializer
