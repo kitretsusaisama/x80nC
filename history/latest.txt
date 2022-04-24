@@ -1,1 +1,1 @@
-004736	2022-04-24T15:01:54	perf(deps): add regression test for parser
+004737	2022-04-24T15:27:20	perf(deps): drop deprecated option alias
