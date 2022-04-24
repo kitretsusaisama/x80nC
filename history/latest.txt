@@ -1,1 +1,1 @@
-004731	2022-04-24T13:00:17	style(core): add timeout to outbound call
+004732	2022-04-24T13:32:05	test(config): avoid double close
