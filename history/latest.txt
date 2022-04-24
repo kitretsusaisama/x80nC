@@ -1,1 +1,1 @@
-004730	2022-04-24T12:57:41	docs(build): align naming with spec
+004731	2022-04-24T13:00:17	style(core): add timeout to outbound call
