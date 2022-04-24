@@ -1,0 +1,3 @@
+2022-04-24T20:01:34 refactor(core)
+refactor(core): verify checksum before write
+synthetic commit 4751/60000

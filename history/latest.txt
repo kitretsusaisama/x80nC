@@ -1,1 +1,1 @@
-004750	2022-04-24T19:47:48	test(store): add missing null check
+004751	2022-04-24T20:01:34	refactor(core): verify checksum before write
