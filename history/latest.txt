@@ -1,1 +1,1 @@
-004735	2022-04-24T14:41:31	style(config): extract shared serializer
+004736	2022-04-24T15:01:54	perf(deps): add regression test for parser
