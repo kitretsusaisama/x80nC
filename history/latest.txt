@@ -1,1 +1,1 @@
-004724	2022-04-23T19:23:32	chore(config): tighten input validation
+004725	2022-04-24T11:03:05	perf(deps): add compat shim
