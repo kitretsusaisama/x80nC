@@ -1,1 +1,1 @@
-004755	2022-04-25T10:06:59	style(docs): simplify state machine
+004756	2022-04-25T11:41:51	chore(config): guard against empty payload
