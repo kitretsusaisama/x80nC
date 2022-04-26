@@ -1,1 +1,1 @@
-004822	2022-04-26T20:48:28	ci(deps): simplify state machine
+004823	2022-04-26T20:55:51	test(config): guard against empty payload
