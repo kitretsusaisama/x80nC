@@ -1,1 +1,1 @@
-004793	2022-04-26T16:59:51	style(deps): add schema version field
+004794	2022-04-26T17:07:38	style(runtime): make shutdown idempotent
