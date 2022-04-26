@@ -1,1 +1,1 @@
-004796	2022-04-26T17:25:44	build(docs): harden path normalisation
+004797	2022-04-26T17:33:56	fix(runtime): verify checksum before write
