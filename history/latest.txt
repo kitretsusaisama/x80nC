@@ -1,1 +1,1 @@
-004772	2022-04-26T13:39:46	perf(config): add schema version field
+004773	2022-04-26T13:42:52	refactor(config): fix incorrect default
