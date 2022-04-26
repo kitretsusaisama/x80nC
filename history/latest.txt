@@ -1,1 +1,1 @@
-004778	2022-04-26T14:29:58	chore(runtime): add integration fixture
+004779	2022-04-26T14:43:39	style(store): add compat shim
