@@ -1,1 +1,1 @@
-004811	2022-04-26T19:18:22	ci(docs): avoid double close
+004812	2022-04-26T19:19:07	style(cli): fix race in init order
