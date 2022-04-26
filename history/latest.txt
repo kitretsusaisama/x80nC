@@ -1,1 +1,1 @@
-004769	2022-04-26T13:12:22	style(build): guard against empty payload
+004770	2022-04-26T13:18:32	perf(runtime): surface parse errors early
