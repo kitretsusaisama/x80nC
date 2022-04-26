@@ -1,1 +1,1 @@
-004779	2022-04-26T14:43:39	style(store): add compat shim
+004780	2022-04-26T14:57:14	perf(deps): cache resolved config
