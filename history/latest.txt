@@ -1,1 +1,1 @@
-004792	2022-04-26T16:55:43	refactor(store): avoid double close
+004793	2022-04-26T16:59:51	style(deps): add schema version field
