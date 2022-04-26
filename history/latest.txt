@@ -1,1 +1,1 @@
-004814	2022-04-26T19:33:01	feat(store): normalise unicode input
+004815	2022-04-26T19:44:41	chore(runtime): add guard for stale cursor
