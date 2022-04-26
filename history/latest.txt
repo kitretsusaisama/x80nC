@@ -1,1 +1,1 @@
-004820	2022-04-26T20:29:18	chore(config): replace magic number with constant
+004821	2022-04-26T20:37:49	build(core): cache resolved config
