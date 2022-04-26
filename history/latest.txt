@@ -1,1 +1,1 @@
-004786	2022-04-26T15:46:06	chore(core): fix race in init order
+004787	2022-04-26T15:59:37	test(cli): drop deprecated option alias
