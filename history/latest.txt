@@ -1,1 +1,1 @@
-004767	2022-04-26T12:56:36	fix(config): extract shared serializer
+004768	2022-04-26T13:11:37	build(config): document migration steps
