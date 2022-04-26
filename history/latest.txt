@@ -1,1 +1,1 @@
-004794	2022-04-26T17:07:38	style(runtime): make shutdown idempotent
+004795	2022-04-26T17:21:14	style(config): pin dependency range
