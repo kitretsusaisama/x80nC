@@ -1,1 +1,1 @@
-004766	2022-04-26T12:51:32	test(deps): replace magic number with constant
+004767	2022-04-26T12:56:36	fix(config): extract shared serializer
