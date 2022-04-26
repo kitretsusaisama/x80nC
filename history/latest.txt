@@ -1,1 +1,1 @@
-004785	2022-04-26T15:44:10	style(api): simplify state machine
+004786	2022-04-26T15:46:06	chore(core): fix race in init order
