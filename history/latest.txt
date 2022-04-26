@@ -1,1 +1,1 @@
-004765	2022-04-26T12:39:18	feat(runtime): drop deprecated option alias
+004766	2022-04-26T12:51:32	test(deps): replace magic number with constant
