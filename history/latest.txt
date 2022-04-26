@@ -1,1 +1,1 @@
-004768	2022-04-26T13:11:37	build(config): document migration steps
+004769	2022-04-26T13:12:22	style(build): guard against empty payload
