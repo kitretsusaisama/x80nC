@@ -1,1 +1,1 @@
-004831	2022-04-26T22:08:25	chore(config): add schema version field
+004832	2022-04-26T22:19:47	refactor(config): batch writes before flush
