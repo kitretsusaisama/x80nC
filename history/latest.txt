@@ -1,1 +1,1 @@
-004787	2022-04-26T15:59:37	test(cli): drop deprecated option alias
+004788	2022-04-26T16:15:22	docs(api): add guard for stale cursor
