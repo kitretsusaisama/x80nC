@@ -1,1 +1,1 @@
-004833	2022-04-27T09:46:04	ci(deps): surface parse errors early
+004834	2022-04-27T10:09:12	chore(deps): add missing null check
