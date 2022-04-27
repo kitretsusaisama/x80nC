@@ -1,1 +1,1 @@
-004860	2022-04-27T18:14:40	feat(deps): normalise unicode input
+004861	2022-04-27T18:21:47	test(cli): document error codes
