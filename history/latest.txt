@@ -1,1 +1,1 @@
-004846	2022-04-27T14:08:44	chore(build): add compat shim
+004847	2022-04-27T14:38:38	build(config): move constants to module
