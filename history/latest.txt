@@ -1,1 +1,1 @@
-004834	2022-04-27T10:09:12	chore(deps): add missing null check
+004835	2022-04-27T10:39:16	docs(docs): add retry backoff to client
