@@ -1,1 +1,1 @@
-004854	2022-04-27T16:15:13	style(store): avoid double close
+004855	2022-04-27T16:42:05	refactor(store): add structured log fields
