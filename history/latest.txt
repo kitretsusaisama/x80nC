@@ -1,1 +1,1 @@
-004844	2022-04-27T13:42:55	ci(deps): add compat shim
+004845	2022-04-27T14:02:37	test(store): shorten critical section
