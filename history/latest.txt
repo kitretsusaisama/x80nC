@@ -1,1 +1,1 @@
-004868	2022-04-27T19:35:54	fix(deps): drop deprecated option alias
+004869	2022-04-27T20:02:35	chore(docs): fix off-by-one in pagination
