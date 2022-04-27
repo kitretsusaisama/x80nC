@@ -1,1 +1,1 @@
-004867	2022-04-27T19:34:00	test(store): make shutdown idempotent
+004868	2022-04-27T19:35:54	fix(deps): drop deprecated option alias
