@@ -1,1 +1,1 @@
-004856	2022-04-27T16:59:18	test(config): add guard for stale cursor
+004857	2022-04-27T17:20:25	refactor(deps): simplify state machine
