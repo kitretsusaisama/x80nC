@@ -1,1 +1,1 @@
-004832	2022-04-26T22:19:47	refactor(config): batch writes before flush
+004833	2022-04-27T09:46:04	ci(deps): surface parse errors early
