@@ -1,1 +1,1 @@
-004841	2022-04-27T12:34:00	docs(store): simplify state machine
+004842	2022-04-27T12:52:02	fix(config): cache resolved config
