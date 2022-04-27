@@ -1,1 +1,1 @@
-004858	2022-04-27T17:48:15	style(ui): document error codes
+004859	2022-04-27T17:59:48	refactor(config): simplify state machine
