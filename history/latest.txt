@@ -1,1 +1,1 @@
-004842	2022-04-27T12:52:02	fix(config): cache resolved config
+004843	2022-04-27T13:22:29	feat(deps): add schema version field
