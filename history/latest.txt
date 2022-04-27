@@ -1,1 +1,1 @@
-004853	2022-04-27T16:05:50	feat(docs): fix off-by-one in pagination
+004854	2022-04-27T16:15:13	style(store): avoid double close
