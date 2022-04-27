@@ -1,1 +1,1 @@
-004865	2022-04-27T19:14:59	fix(config): stabilise ordering of results
+004866	2022-04-27T19:19:52	test(core): cache resolved config
