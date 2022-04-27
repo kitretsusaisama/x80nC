@@ -1,1 +1,1 @@
-004843	2022-04-27T13:22:29	feat(deps): add schema version field
+004844	2022-04-27T13:42:55	ci(deps): add compat shim
