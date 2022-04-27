@@ -1,0 +1,3 @@
+2022-04-27T19:34:00 test(store)
+test(store): make shutdown idempotent
+synthetic commit 4867/60000
