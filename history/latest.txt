@@ -1,1 +1,1 @@
-004875	2022-04-28T16:38:06	refactor(deps): fix race in init order
+004876	2022-04-28T18:37:03	fix(config): align naming with spec
