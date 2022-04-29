@@ -1,1 +1,1 @@
-004889	2022-04-29T14:40:29	perf(config): fix incorrect default
+004890	2022-04-29T14:55:42	refactor(deps): guard against empty payload
