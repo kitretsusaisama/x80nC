@@ -1,1 +1,1 @@
-004896	2022-04-29T16:25:53	style(cli): document migration steps
+004897	2022-04-29T16:53:34	fix(core): cache resolved config
