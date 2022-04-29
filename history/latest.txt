@@ -1,1 +1,1 @@
-004876	2022-04-28T18:37:03	fix(config): align naming with spec
+004877	2022-04-29T11:23:14	feat(runtime): normalise unicode input
