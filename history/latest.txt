@@ -1,1 +1,1 @@
-004878	2022-04-29T11:51:37	style(store): fix off-by-one in pagination
+004879	2022-04-29T12:12:49	refactor(docs): split loader from parser
