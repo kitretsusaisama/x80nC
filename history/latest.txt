@@ -1,1 +1,1 @@
-004879	2022-04-29T12:12:49	refactor(docs): split loader from parser
+004880	2022-04-29T12:41:32	ci(core): move constants to module
