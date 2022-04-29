@@ -1,1 +1,1 @@
-004891	2022-04-29T15:26:38	feat(docs): make shutdown idempotent
+004892	2022-04-29T15:27:23	docs(runtime): shorten critical section
