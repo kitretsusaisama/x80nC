@@ -1,1 +1,1 @@
-004897	2022-04-29T16:53:34	fix(core): cache resolved config
+004898	2022-04-29T17:14:51	ci(docs): avoid double close
