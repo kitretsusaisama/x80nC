@@ -1,1 +1,1 @@
-004890	2022-04-29T14:55:42	refactor(deps): guard against empty payload
+004891	2022-04-29T15:26:38	feat(docs): make shutdown idempotent

@@ -1,0 +1,3 @@
+2022-04-29T15:26:38 feat(docs)
+feat(docs): make shutdown idempotent
+synthetic commit 4891/60000
