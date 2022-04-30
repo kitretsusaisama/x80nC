@@ -1,1 +1,1 @@
-004901	2022-04-30T10:57:51	ci(store): align naming with spec
+004902	2022-04-30T12:15:00	ci(api): reduce allocation in hot loop
