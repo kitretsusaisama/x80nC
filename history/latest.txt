@@ -1,1 +1,1 @@
-004903	2022-04-30T14:01:21	ci(docs): bound queue growth
+004904	2022-04-30T15:36:20	docs(api): replace magic number with constant
