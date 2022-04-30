@@ -1,1 +1,1 @@
-004900	2022-04-29T18:03:35	refactor(config): add regression test for parser
+004901	2022-04-30T10:57:51	ci(store): align naming with spec
