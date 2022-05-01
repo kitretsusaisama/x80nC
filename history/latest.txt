@@ -1,1 +1,1 @@
-004941	2022-05-01T16:18:41	chore(store): cache resolved config
+004942	2022-05-01T16:21:51	build(cli): verify checksum before write
