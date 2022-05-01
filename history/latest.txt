@@ -1,1 +1,1 @@
-004918	2022-05-01T11:48:51	chore(cli): align naming with spec
+004919	2022-05-01T12:06:15	test(runtime): cache resolved config
