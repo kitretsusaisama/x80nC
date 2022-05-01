@@ -1,1 +1,1 @@
-004923	2022-05-01T13:09:12	chore(deps): extract shared serializer
+004924	2022-05-01T13:27:45	refactor(store): add regression test for parser
