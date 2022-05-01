@@ -1,1 +1,1 @@
-004922	2022-05-01T12:53:53	chore(build): add guard for stale cursor
+004923	2022-05-01T13:09:12	chore(deps): extract shared serializer
