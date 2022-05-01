@@ -1,1 +1,1 @@
-004936	2022-05-01T15:38:56	ci(runtime): extract shared serializer
+004937	2022-05-01T15:41:14	refactor(config): cache resolved config
