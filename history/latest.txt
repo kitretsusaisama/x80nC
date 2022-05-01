@@ -1,1 +1,1 @@
-004940	2022-05-01T16:13:51	build(api): drop deprecated option alias
+004941	2022-05-01T16:18:41	chore(store): cache resolved config
