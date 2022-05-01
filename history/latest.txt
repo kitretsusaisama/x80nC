@@ -1,1 +1,1 @@
-004926	2022-05-01T13:47:52	docs(ui): fix off-by-one in pagination
+004927	2022-05-01T13:51:22	fix(config): pin dependency range
