@@ -1,1 +1,1 @@
-004924	2022-05-01T13:27:45	refactor(store): add regression test for parser
+004925	2022-05-01T13:37:40	ci(config): tighten input validation
