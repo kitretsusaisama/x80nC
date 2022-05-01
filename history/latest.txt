@@ -1,1 +1,1 @@
-004970	2022-05-01T20:44:12	chore(core): normalise unicode input
+004971	2022-05-01T20:51:18	build(core): cache resolved config
