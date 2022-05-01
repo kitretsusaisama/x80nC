@@ -1,1 +1,1 @@
-004971	2022-05-01T20:51:18	build(core): cache resolved config
+004972	2022-05-01T20:57:38	ci(docs): reduce allocation in hot loop
