@@ -1,1 +1,1 @@
-004939	2022-05-01T16:02:43	build(api): add timeout to outbound call
+004940	2022-05-01T16:13:51	build(api): drop deprecated option alias
