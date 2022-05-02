@@ -1,1 +1,1 @@
-005039	2022-05-02T17:21:04	build(runtime): add compat shim
+005040	2022-05-02T17:29:09	fix(store): add schema version field
