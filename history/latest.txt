@@ -1,1 +1,1 @@
-004976	2022-05-02T11:11:43	ci(api): add missing null check
+004977	2022-05-02T11:19:01	test(docs): shorten critical section
