@@ -1,1 +1,1 @@
-004984	2022-05-02T12:10:18	chore(cli): add regression test for parser
+004985	2022-05-02T12:11:03	build(store): shorten critical section
