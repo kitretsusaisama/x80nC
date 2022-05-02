@@ -1,1 +1,1 @@
-004975	2022-05-02T11:10:58	style(store): remove dead branch
+004976	2022-05-02T11:11:43	ci(api): add missing null check
