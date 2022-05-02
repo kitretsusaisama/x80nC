@@ -1,1 +1,1 @@
-004986	2022-05-02T12:20:47	ci(api): add guard for stale cursor
+004987	2022-05-02T12:24:40	docs(cli): add timeout to outbound call
