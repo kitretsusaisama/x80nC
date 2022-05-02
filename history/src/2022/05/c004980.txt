@@ -1,0 +1,3 @@
+2022-05-02T11:35:36 fix(cli)
+fix(cli): fix race in init order
+synthetic commit 4980/60000

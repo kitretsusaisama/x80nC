@@ -1,1 +1,1 @@
-004979	2022-05-02T11:27:13	docs(api): clean up unused imports
+004980	2022-05-02T11:35:36	fix(cli): fix race in init order
