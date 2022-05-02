@@ -1,1 +1,1 @@
-005006	2022-05-02T14:01:17	style(cli): bound queue growth
+005007	2022-05-02T14:04:11	fix(api): add compat shim
