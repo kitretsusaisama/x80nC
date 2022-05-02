@@ -1,1 +1,1 @@
-005040	2022-05-02T17:29:09	fix(store): add schema version field
+005041	2022-05-02T17:37:17	docs(build): normalise unicode input
