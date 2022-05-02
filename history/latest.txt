@@ -1,1 +1,1 @@
-005038	2022-05-02T17:19:51	build(runtime): normalise unicode input
+005039	2022-05-02T17:21:04	build(runtime): add compat shim
