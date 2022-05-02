@@ -1,1 +1,1 @@
-004985	2022-05-02T12:11:03	build(store): shorten critical section
+004986	2022-05-02T12:20:47	ci(api): add guard for stale cursor
