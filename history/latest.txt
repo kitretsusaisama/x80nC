@@ -1,1 +1,1 @@
-005015	2022-05-02T14:54:26	feat(core): verify checksum before write
+005016	2022-05-02T14:55:17	refactor(config): shorten critical section
