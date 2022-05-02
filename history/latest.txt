@@ -1,1 +1,1 @@
-005007	2022-05-02T14:04:11	fix(api): add compat shim
+005008	2022-05-02T14:12:01	style(api): harden path normalisation
