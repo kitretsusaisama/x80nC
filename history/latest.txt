@@ -1,1 +1,1 @@
-004977	2022-05-02T11:19:01	test(docs): shorten critical section
+004978	2022-05-02T11:26:23	style(store): replace magic number with constant
