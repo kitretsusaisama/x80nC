@@ -1,1 +1,1 @@
-005013	2022-05-02T14:43:43	docs(config): extract shared serializer
+005014	2022-05-02T14:49:17	style(build): simplify state machine
