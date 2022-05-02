@@ -1,1 +1,1 @@
-005026	2022-05-02T15:58:52	perf(ui): bound queue growth
+005027	2022-05-02T16:07:03	build(deps): add retry backoff to client
