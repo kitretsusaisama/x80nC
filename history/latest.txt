@@ -1,1 +1,1 @@
-005022	2022-05-02T15:38:06	build(deps): batch writes before flush
+005023	2022-05-02T15:45:23	build(ui): add compat shim
