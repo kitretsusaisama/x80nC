@@ -1,1 +1,1 @@
-005021	2022-05-02T15:29:04	feat(deps): add regression test for parser
+005022	2022-05-02T15:38:06	build(deps): batch writes before flush
