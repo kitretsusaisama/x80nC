@@ -1,1 +1,1 @@
-005045	2022-05-02T18:02:20	feat(docs): bound queue growth
+005046	2022-05-02T18:11:56	build(ui): drop deprecated option alias
