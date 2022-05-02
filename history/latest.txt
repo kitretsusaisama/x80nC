@@ -1,1 +1,1 @@
-005048	2022-05-02T18:24:50	test(api): normalise unicode input
+005049	2022-05-02T18:25:58	style(cli): verify checksum before write
