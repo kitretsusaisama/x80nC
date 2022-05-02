@@ -1,1 +1,1 @@
-004997	2022-05-02T13:20:19	test(cli): move constants to module
+004998	2022-05-02T13:28:06	refactor(deps): replace magic number with constant
