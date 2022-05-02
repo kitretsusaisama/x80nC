@@ -1,1 +1,1 @@
-004996	2022-05-02T13:10:37	fix(docs): avoid double close
+004997	2022-05-02T13:20:19	test(cli): move constants to module
