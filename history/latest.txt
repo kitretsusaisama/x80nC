@@ -1,1 +1,1 @@
-005041	2022-05-02T17:37:17	docs(build): normalise unicode input
+005042	2022-05-02T17:38:43	chore(core): bound queue growth
