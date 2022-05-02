@@ -1,1 +1,1 @@
-004998	2022-05-02T13:28:06	refactor(deps): replace magic number with constant
+004999	2022-05-02T13:30:24	build(config): fix race in init order
