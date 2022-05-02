@@ -1,1 +1,1 @@
-004989	2022-05-02T12:39:55	style(build): verify checksum before write
+004990	2022-05-02T12:40:55	feat(build): move constants to module
