@@ -1,1 +1,1 @@
-005054	2022-05-03T14:33:37	feat(store): make shutdown idempotent
+005055	2022-05-03T15:57:00	docs(runtime): extract shared serializer
