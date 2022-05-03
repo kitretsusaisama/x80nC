@@ -1,1 +1,1 @@
-005053	2022-05-03T13:29:21	build(build): pin dependency range
+005054	2022-05-03T14:33:37	feat(store): make shutdown idempotent
