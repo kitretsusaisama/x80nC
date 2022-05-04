@@ -1,1 +1,1 @@
-005066	2022-05-04T14:39:15	fix(build): clean up unused imports
+005067	2022-05-04T15:03:17	fix(core): add integration fixture
