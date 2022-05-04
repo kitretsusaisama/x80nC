@@ -1,1 +1,1 @@
-005086	2022-05-04T19:02:57	chore(build): normalise unicode input
+005087	2022-05-04T19:28:42	refactor(build): surface parse errors early
