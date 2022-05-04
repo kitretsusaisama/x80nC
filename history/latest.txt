@@ -1,1 +1,1 @@
-005079	2022-05-04T18:03:09	feat(cli): avoid double close
+005080	2022-05-04T18:20:55	build(docs): guard against empty payload
