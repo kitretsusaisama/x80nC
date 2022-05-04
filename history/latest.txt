@@ -1,1 +1,1 @@
-005064	2022-05-04T14:20:48	build(runtime): add guard for stale cursor
+005065	2022-05-04T14:25:58	feat(docs): collapse duplicate helpers
