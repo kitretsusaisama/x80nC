@@ -1,1 +1,1 @@
-005067	2022-05-04T15:03:17	fix(core): add integration fixture
+005068	2022-05-04T15:22:44	build(cli): extract shared serializer
