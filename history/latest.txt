@@ -1,1 +1,1 @@
-005118	2022-05-05T14:40:20	test(config): move constants to module
+005119	2022-05-05T14:55:56	style(ui): add regression test for parser
