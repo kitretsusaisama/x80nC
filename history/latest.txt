@@ -1,1 +1,1 @@
-005123	2022-05-05T15:25:52	test(api): add schema version field
+005124	2022-05-05T15:31:36	style(build): fix race in init order
