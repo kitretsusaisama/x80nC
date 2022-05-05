@@ -1,1 +1,1 @@
-005136	2022-05-05T17:13:24	build(core): batch writes before flush
+005137	2022-05-05T17:24:31	refactor(build): tighten input validation
