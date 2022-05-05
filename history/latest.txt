@@ -1,1 +1,1 @@
-005095	2022-05-05T11:06:50	test(core): remove dead branch
+005096	2022-05-05T11:20:11	ci(cli): add schema version field
