@@ -1,1 +1,1 @@
-005106	2022-05-05T12:42:09	chore(api): add retry backoff to client
+005107	2022-05-05T12:52:56	fix(core): document error codes
