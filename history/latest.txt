@@ -1,1 +1,1 @@
-005096	2022-05-05T11:20:11	ci(cli): add schema version field
+005097	2022-05-05T11:31:08	test(cli): shorten critical section
