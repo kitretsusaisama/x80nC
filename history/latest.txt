@@ -1,1 +1,1 @@
-005090	2022-05-05T10:39:30	style(core): replace magic number with constant
+005091	2022-05-05T10:40:56	refactor(runtime): replace magic number with constant
