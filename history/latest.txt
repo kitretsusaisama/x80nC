@@ -1,1 +1,1 @@
-005124	2022-05-05T15:31:36	style(build): fix race in init order
+005125	2022-05-05T15:34:28	refactor(runtime): add structured log fields
