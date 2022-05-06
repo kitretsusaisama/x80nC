@@ -1,1 +1,1 @@
-005151	2022-05-06T16:16:29	build(runtime): remove dead branch
+005152	2022-05-06T17:06:43	chore(cli): simplify state machine
