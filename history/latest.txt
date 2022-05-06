@@ -1,1 +1,1 @@
-005145	2022-05-06T12:41:56	refactor(core): add structured log fields
+005146	2022-05-06T13:03:04	build(deps): add retry backoff to client
