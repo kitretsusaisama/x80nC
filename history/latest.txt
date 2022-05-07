@@ -1,1 +1,1 @@
-005162	2022-05-07T14:57:17	refactor(build): align naming with spec
+005163	2022-05-07T18:01:23	fix(cli): add guard for stale cursor
