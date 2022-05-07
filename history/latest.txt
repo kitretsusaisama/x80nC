@@ -1,1 +1,1 @@
-005164	2022-05-07T21:10:51	refactor(cli): add guard for stale cursor
+005165	2022-05-07T22:14:04	perf(config): add guard for stale cursor
