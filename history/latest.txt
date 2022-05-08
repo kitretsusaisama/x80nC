@@ -1,1 +1,1 @@
-005186	2022-05-08T17:46:11	refactor(docs): cache resolved config
+005187	2022-05-08T18:03:23	feat(config): surface parse errors early
