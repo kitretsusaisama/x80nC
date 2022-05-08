@@ -1,1 +1,1 @@
-005188	2022-05-08T18:16:17	feat(config): tighten input validation
+005189	2022-05-08T18:28:42	fix(deps): fix incorrect default
