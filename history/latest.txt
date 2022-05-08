@@ -1,1 +1,1 @@
-005178	2022-05-08T15:14:47	refactor(config): surface parse errors early
+005179	2022-05-08T15:30:39	perf(cli): reduce allocation in hot loop
