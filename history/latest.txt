@@ -1,1 +1,1 @@
-005175	2022-05-08T14:06:04	perf(docs): collapse duplicate helpers
+005176	2022-05-08T14:14:28	build(build): verify checksum before write
