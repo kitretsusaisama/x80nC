@@ -1,1 +1,1 @@
-005166	2022-05-08T11:30:44	fix(cli): add guard for stale cursor
+005167	2022-05-08T12:01:25	refactor(docs): add structured log fields
