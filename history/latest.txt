@@ -1,1 +1,1 @@
-005185	2022-05-08T17:33:23	docs(config): move constants to module
+005186	2022-05-08T17:46:11	refactor(docs): cache resolved config
