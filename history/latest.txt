@@ -1,1 +1,1 @@
-005181	2022-05-08T16:05:59	refactor(api): add schema version field
+005182	2022-05-08T16:32:13	fix(store): add structured log fields
