@@ -1,1 +1,1 @@
-005169	2022-05-08T12:18:42	docs(api): add structured log fields
+005170	2022-05-08T12:29:52	refactor(api): document migration steps
