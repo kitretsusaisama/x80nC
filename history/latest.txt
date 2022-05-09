@@ -1,1 +1,1 @@
-005201	2022-05-09T13:04:26	ci(docs): align naming with spec
+005202	2022-05-09T13:18:47	feat(cli): make shutdown idempotent
