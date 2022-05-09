@@ -1,1 +1,1 @@
-005212	2022-05-09T18:09:00	perf(ui): fix race in init order
+005213	2022-05-09T18:19:42	perf(core): add retry backoff to client
