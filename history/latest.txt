@@ -1,1 +1,1 @@
-005213	2022-05-09T18:19:42	perf(core): add retry backoff to client
+005214	2022-05-09T18:52:05	perf(core): move constants to module
