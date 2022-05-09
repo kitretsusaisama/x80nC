@@ -1,1 +1,1 @@
-005216	2022-05-09T19:29:49	perf(deps): document migration steps
+005217	2022-05-09T19:44:21	feat(store): batch writes before flush
