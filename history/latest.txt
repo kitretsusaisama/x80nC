@@ -1,1 +1,1 @@
-005202	2022-05-09T13:18:47	feat(cli): make shutdown idempotent
+005203	2022-05-09T14:10:28	feat(deps): avoid double close
