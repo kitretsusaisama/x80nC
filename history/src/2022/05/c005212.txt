@@ -1,0 +1,3 @@
+2022-05-09T18:09:00 perf(ui)
+perf(ui): fix race in init order
+synthetic commit 5212/60000
