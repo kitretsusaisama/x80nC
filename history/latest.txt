@@ -1,1 +1,1 @@
-005278	2022-05-10T18:49:17	perf(core): add schema version field
+005279	2022-05-10T18:55:33	feat(ui): document migration steps
