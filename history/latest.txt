@@ -1,1 +1,1 @@
-005271	2022-05-10T18:00:56	fix(ui): add timeout to outbound call
+005272	2022-05-10T18:07:11	chore(api): cache resolved config
