@@ -1,1 +1,1 @@
-005226	2022-05-10T12:45:00	fix(runtime): document migration steps
+005227	2022-05-10T12:55:22	feat(core): drop deprecated option alias
