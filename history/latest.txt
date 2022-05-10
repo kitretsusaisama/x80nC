@@ -1,1 +1,1 @@
-005230	2022-05-10T13:18:17	perf(docs): add schema version field
+005231	2022-05-10T13:28:16	refactor(docs): bound queue growth
