@@ -1,1 +1,1 @@
-005276	2022-05-10T18:38:55	style(store): stabilise ordering of results
+005277	2022-05-10T18:46:03	refactor(runtime): add guard for stale cursor
