@@ -1,1 +1,1 @@
-005247	2022-05-10T15:18:35	build(api): add missing null check
+005248	2022-05-10T15:26:00	style(config): cache resolved config
