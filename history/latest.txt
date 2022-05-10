@@ -1,1 +1,1 @@
-005274	2022-05-10T18:22:51	chore(store): reduce allocation in hot loop
+005275	2022-05-10T18:30:32	fix(build): add guard for stale cursor
