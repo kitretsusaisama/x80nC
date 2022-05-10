@@ -1,1 +1,1 @@
-005262	2022-05-10T16:58:57	refactor(store): surface parse errors early
+005263	2022-05-10T17:04:07	ci(cli): add retry backoff to client
