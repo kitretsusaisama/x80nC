@@ -1,1 +1,1 @@
-005260	2022-05-10T16:43:26	feat(deps): extract shared serializer
+005261	2022-05-10T16:50:21	test(build): add schema version field
