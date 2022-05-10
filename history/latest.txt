@@ -1,1 +1,1 @@
-005253	2022-05-10T15:45:23	perf(cli): align naming with spec
+005254	2022-05-10T15:56:56	chore(cli): pin dependency range
