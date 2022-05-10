@@ -1,1 +1,1 @@
-005277	2022-05-10T18:46:03	refactor(runtime): add guard for stale cursor
+005278	2022-05-10T18:49:17	perf(core): add schema version field
