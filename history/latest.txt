@@ -1,1 +1,1 @@
-005275	2022-05-10T18:30:32	fix(build): add guard for stale cursor
+005276	2022-05-10T18:38:55	style(store): stabilise ordering of results
