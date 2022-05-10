@@ -1,0 +1,3 @@
+2022-05-10T19:12:34 perf(deps)
+perf(deps): split loader from parser
+synthetic commit 5282/60000
