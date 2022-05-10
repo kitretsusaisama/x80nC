@@ -1,1 +1,1 @@
-005241	2022-05-10T14:26:56	build(config): add timeout to outbound call
+005242	2022-05-10T14:37:12	fix(runtime): add guard for stale cursor
