@@ -1,1 +1,1 @@
-005236	2022-05-10T14:09:05	refactor(docs): add compat shim
+005237	2022-05-10T14:11:59	ci(docs): fix off-by-one in pagination
