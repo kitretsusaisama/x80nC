@@ -1,1 +1,1 @@
-005250	2022-05-10T15:39:20	build(config): add retry backoff to client
+005251	2022-05-10T15:43:00	fix(runtime): add structured log fields
