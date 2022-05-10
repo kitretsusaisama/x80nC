@@ -1,1 +1,1 @@
-005234	2022-05-10T13:51:47	fix(api): align naming with spec
+005235	2022-05-10T14:00:24	perf(runtime): avoid double close
