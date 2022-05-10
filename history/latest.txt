@@ -1,1 +1,1 @@
-005238	2022-05-10T14:18:11	style(store): add structured log fields
+005239	2022-05-10T14:20:13	chore(deps): align naming with spec
