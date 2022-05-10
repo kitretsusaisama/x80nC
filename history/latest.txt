@@ -1,1 +1,1 @@
-005255	2022-05-10T16:05:00	style(cli): document migration steps
+005256	2022-05-10T16:11:59	feat(api): simplify state machine
