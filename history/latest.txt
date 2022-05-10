@@ -1,1 +1,1 @@
-005273	2022-05-10T18:20:03	ci(api): harden path normalisation
+005274	2022-05-10T18:22:51	chore(store): reduce allocation in hot loop
