@@ -1,1 +1,1 @@
-005229	2022-05-10T13:13:49	refactor(api): fix off-by-one in pagination
+005230	2022-05-10T13:18:17	perf(docs): add schema version field
