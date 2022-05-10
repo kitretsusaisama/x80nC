@@ -1,1 +1,1 @@
-005235	2022-05-10T14:00:24	perf(runtime): avoid double close
+005236	2022-05-10T14:09:05	refactor(docs): add compat shim
