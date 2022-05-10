@@ -1,1 +1,1 @@
-005225	2022-05-10T12:38:43	test(core): normalise unicode input
+005226	2022-05-10T12:45:00	fix(runtime): document migration steps
