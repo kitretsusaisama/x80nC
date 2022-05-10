@@ -1,1 +1,1 @@
-005245	2022-05-10T15:01:29	docs(cli): normalise unicode input
+005246	2022-05-10T15:08:37	refactor(build): move constants to module
