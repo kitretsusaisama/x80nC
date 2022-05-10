@@ -1,1 +1,1 @@
-005222	2022-05-10T12:20:16	fix(api): pin dependency range
+005223	2022-05-10T12:21:06	fix(cli): split loader from parser
