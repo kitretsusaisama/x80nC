@@ -1,1 +1,1 @@
-005265	2022-05-10T17:12:48	build(config): avoid double close
+005266	2022-05-10T17:20:43	docs(store): drop deprecated option alias
