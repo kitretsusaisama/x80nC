@@ -1,1 +1,1 @@
-005261	2022-05-10T16:50:21	test(build): add schema version field
+005262	2022-05-10T16:58:57	refactor(store): surface parse errors early
