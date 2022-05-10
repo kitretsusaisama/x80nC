@@ -1,1 +1,1 @@
-005258	2022-05-10T16:28:48	build(build): fix race in init order
+005259	2022-05-10T16:37:58	build(deps): document error codes
