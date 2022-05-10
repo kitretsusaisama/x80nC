@@ -1,1 +1,1 @@
-005221	2022-05-09T21:29:42	refactor(deps): document error codes
+005222	2022-05-10T12:20:16	fix(api): pin dependency range
