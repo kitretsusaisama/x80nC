@@ -1,1 +1,1 @@
-005227	2022-05-10T12:55:22	feat(core): drop deprecated option alias
+005228	2022-05-10T13:00:56	build(store): split loader from parser
