@@ -1,1 +1,1 @@
-005318	2022-05-11T16:59:14	build(cli): add guard for stale cursor
+005319	2022-05-11T17:13:47	docs(core): replace magic number with constant
