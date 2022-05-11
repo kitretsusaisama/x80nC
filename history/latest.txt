@@ -1,1 +1,1 @@
-005299	2022-05-11T13:33:14	docs(ui): move constants to module
+005300	2022-05-11T13:33:59	fix(config): fix race in init order
