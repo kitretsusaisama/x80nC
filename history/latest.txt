@@ -1,1 +1,1 @@
-005288	2022-05-11T11:56:02	style(store): avoid double close
+005289	2022-05-11T12:15:11	fix(deps): add integration fixture
