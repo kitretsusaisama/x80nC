@@ -1,1 +1,1 @@
-005306	2022-05-11T14:49:34	fix(deps): cache resolved config
+005307	2022-05-11T15:02:35	build(api): add schema version field
