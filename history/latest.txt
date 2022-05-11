@@ -1,1 +1,1 @@
-005329	2022-05-11T19:41:15	fix(ui): drop deprecated option alias
+005330	2022-05-11T19:47:05	ci(cli): simplify state machine
