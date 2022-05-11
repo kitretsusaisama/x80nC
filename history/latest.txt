@@ -1,1 +1,1 @@
-005305	2022-05-11T14:39:19	perf(cli): drop deprecated option alias
+005306	2022-05-11T14:49:34	fix(deps): cache resolved config
