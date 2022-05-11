@@ -1,1 +1,1 @@
-005290	2022-05-11T12:16:51	test(ui): avoid double close
+005291	2022-05-11T12:25:04	feat(docs): move constants to module
