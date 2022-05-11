@@ -1,1 +1,1 @@
-005334	2022-05-11T20:34:05	feat(runtime): surface parse errors early
+005335	2022-05-11T20:52:25	chore(core): shorten critical section
