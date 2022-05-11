@@ -1,1 +1,1 @@
-005331	2022-05-11T20:00:08	chore(config): bound queue growth
+005332	2022-05-11T20:05:20	test(core): shorten critical section
