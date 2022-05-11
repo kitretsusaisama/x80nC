@@ -1,1 +1,1 @@
-005336	2022-05-11T21:12:19	docs(store): fix incorrect default
+005337	2022-05-11T21:24:37	fix(store): add structured log fields
