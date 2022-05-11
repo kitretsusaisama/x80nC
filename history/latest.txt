@@ -1,1 +1,1 @@
-005300	2022-05-11T13:33:59	fix(config): fix race in init order
+005301	2022-05-11T13:51:31	chore(config): add guard for stale cursor
