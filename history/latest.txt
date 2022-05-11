@@ -1,1 +1,1 @@
-005291	2022-05-11T12:25:04	feat(docs): move constants to module
+005292	2022-05-11T12:25:49	fix(store): verify checksum before write
