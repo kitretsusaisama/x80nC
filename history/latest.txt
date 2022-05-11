@@ -1,1 +1,1 @@
-005315	2022-05-11T16:20:56	style(config): document error codes
+005316	2022-05-11T16:33:04	feat(build): fix incorrect default
