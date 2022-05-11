@@ -1,1 +1,1 @@
-005301	2022-05-11T13:51:31	chore(config): add guard for stale cursor
+005302	2022-05-11T14:01:04	chore(docs): add schema version field
