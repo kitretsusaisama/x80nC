@@ -1,1 +1,1 @@
-005293	2022-05-11T12:31:49	refactor(cli): replace magic number with constant
+005294	2022-05-11T12:43:05	fix(store): tighten input validation
