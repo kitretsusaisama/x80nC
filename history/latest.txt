@@ -1,1 +1,1 @@
-005310	2022-05-11T15:45:08	fix(ui): collapse duplicate helpers
+005311	2022-05-11T15:49:56	build(api): simplify state machine
