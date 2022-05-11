@@ -1,1 +1,1 @@
-005296	2022-05-11T13:04:34	fix(config): add compat shim
+005297	2022-05-11T13:13:30	feat(deps): guard against empty payload
