@@ -1,1 +1,1 @@
-005319	2022-05-11T17:13:47	docs(core): replace magic number with constant
+005320	2022-05-11T17:34:25	feat(deps): verify checksum before write
