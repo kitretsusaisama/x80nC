@@ -1,1 +1,1 @@
-005326	2022-05-11T19:21:05	test(docs): collapse duplicate helpers
+005327	2022-05-11T19:28:03	docs(store): add retry backoff to client
