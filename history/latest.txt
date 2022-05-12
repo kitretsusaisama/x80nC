@@ -1,1 +1,1 @@
-005352	2022-05-12T21:52:14	refactor(store): verify checksum before write
+005353	2022-05-12T21:59:30	fix(build): add bench for sort path
