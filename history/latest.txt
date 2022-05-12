@@ -1,1 +1,1 @@
-005347	2022-05-12T18:10:40	test(cli): add integration fixture
+005348	2022-05-12T18:34:56	perf(deps): add schema version field
