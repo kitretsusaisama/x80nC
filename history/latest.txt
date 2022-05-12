@@ -1,1 +1,1 @@
-005346	2022-05-12T17:56:28	chore(api): reduce allocation in hot loop
+005347	2022-05-12T18:10:40	test(cli): add integration fixture
