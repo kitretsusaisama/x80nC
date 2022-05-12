@@ -1,1 +1,1 @@
-005343	2022-05-12T15:47:51	style(docs): fix off-by-one in pagination
+005344	2022-05-12T16:01:21	refactor(core): add regression test for parser
