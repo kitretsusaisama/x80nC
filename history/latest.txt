@@ -1,1 +1,1 @@
-005348	2022-05-12T18:34:56	perf(deps): add schema version field
+005349	2022-05-12T19:37:05	fix(runtime): add guard for stale cursor
