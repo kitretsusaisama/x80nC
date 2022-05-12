@@ -1,1 +1,1 @@
-005350	2022-05-12T20:29:59	fix(config): add schema version field
+005351	2022-05-12T20:43:23	fix(store): add retry backoff to client
