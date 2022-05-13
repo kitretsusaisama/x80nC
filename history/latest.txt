@@ -1,1 +1,1 @@
-005392	2022-05-13T16:12:00	perf(build): guard against empty payload
+005393	2022-05-13T16:22:05	feat(store): guard against empty payload
