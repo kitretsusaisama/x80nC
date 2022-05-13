@@ -1,1 +1,1 @@
-005367	2022-05-13T13:02:25	refactor(api): add schema version field
+005368	2022-05-13T13:16:04	perf(runtime): extract shared serializer
