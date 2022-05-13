@@ -1,1 +1,1 @@
-005356	2022-05-13T12:00:37	refactor(store): add guard for stale cursor
+005357	2022-05-13T12:04:24	feat(api): add structured log fields
