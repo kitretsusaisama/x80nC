@@ -1,1 +1,1 @@
-005374	2022-05-13T14:05:47	perf(config): simplify state machine
+005375	2022-05-13T14:18:46	test(config): fix incorrect default
