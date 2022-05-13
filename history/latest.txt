@@ -1,1 +1,1 @@
-005397	2022-05-13T16:44:44	perf(runtime): move constants to module
+005398	2022-05-13T16:54:05	feat(config): simplify state machine
