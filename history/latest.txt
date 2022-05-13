@@ -1,1 +1,1 @@
-005387	2022-05-13T15:35:34	feat(deps): add regression test for parser
+005388	2022-05-13T15:36:46	style(docs): align naming with spec
