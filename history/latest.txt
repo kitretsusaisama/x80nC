@@ -1,1 +1,1 @@
-005364	2022-05-13T12:41:52	style(ui): verify checksum before write
+005365	2022-05-13T12:50:27	feat(cli): add integration fixture
