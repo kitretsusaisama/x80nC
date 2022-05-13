@@ -1,1 +1,1 @@
-005373	2022-05-13T13:54:08	perf(config): make shutdown idempotent
+005374	2022-05-13T14:05:47	perf(config): simplify state machine
