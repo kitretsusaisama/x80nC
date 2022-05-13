@@ -1,1 +1,1 @@
-005383	2022-05-13T15:07:23	build(docs): pin dependency range
+005384	2022-05-13T15:12:46	fix(store): reduce allocation in hot loop
