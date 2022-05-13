@@ -1,1 +1,1 @@
-005401	2022-05-13T17:07:33	feat(core): document error codes
+005402	2022-05-13T17:20:31	refactor(cli): shorten critical section
