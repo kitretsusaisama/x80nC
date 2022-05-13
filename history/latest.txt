@@ -1,1 +1,1 @@
-005407	2022-05-13T18:00:51	refactor(ui): fix off-by-one in pagination
+005408	2022-05-13T18:10:04	style(config): pin dependency range
