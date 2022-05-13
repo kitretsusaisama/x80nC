@@ -1,1 +1,1 @@
-005363	2022-05-13T12:40:53	style(deps): extract shared serializer
+005364	2022-05-13T12:41:52	style(ui): verify checksum before write
