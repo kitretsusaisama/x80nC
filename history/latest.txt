@@ -1,1 +1,1 @@
-005369	2022-05-13T13:21:03	ci(config): normalise unicode input
+005370	2022-05-13T13:32:15	ci(build): verify checksum before write
