@@ -1,1 +1,1 @@
-005394	2022-05-13T16:30:46	refactor(deps): bound queue growth
+005395	2022-05-13T16:37:02	refactor(config): align naming with spec
