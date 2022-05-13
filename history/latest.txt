@@ -1,1 +1,1 @@
-005366	2022-05-13T12:57:53	ci(store): avoid double close
+005367	2022-05-13T13:02:25	refactor(api): add schema version field
