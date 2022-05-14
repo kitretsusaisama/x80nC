@@ -1,1 +1,1 @@
-005410	2022-05-14T12:28:58	ci(core): avoid double close
+005411	2022-05-14T12:33:01	ci(store): add regression test for parser
