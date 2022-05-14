@@ -1,1 +1,1 @@
-005455	2022-05-14T17:57:00	ci(config): move constants to module
+005456	2022-05-14T18:10:38	perf(docs): reduce allocation in hot loop
