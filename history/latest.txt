@@ -1,1 +1,1 @@
-005437	2022-05-14T15:36:03	build(docs): collapse duplicate helpers
+005438	2022-05-14T15:42:48	perf(api): add schema version field
