@@ -1,1 +1,1 @@
-005439	2022-05-14T15:46:39	test(cli): add guard for stale cursor
+005440	2022-05-14T15:52:40	feat(deps): cache resolved config
