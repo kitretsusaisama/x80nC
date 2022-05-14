@@ -1,1 +1,1 @@
-005413	2022-05-14T12:56:57	chore(core): collapse duplicate helpers
+005414	2022-05-14T13:01:10	fix(ui): fix race in init order
