@@ -1,1 +1,1 @@
-005438	2022-05-14T15:42:48	perf(api): add schema version field
+005439	2022-05-14T15:46:39	test(cli): add guard for stale cursor
