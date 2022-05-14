@@ -1,1 +1,1 @@
-005449	2022-05-14T17:28:33	refactor(store): clean up unused imports
+005450	2022-05-14T17:30:16	feat(config): drop deprecated option alias
