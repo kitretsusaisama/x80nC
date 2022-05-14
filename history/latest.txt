@@ -1,1 +1,1 @@
-005415	2022-05-14T13:12:08	build(ui): make shutdown idempotent
+005416	2022-05-14T13:19:45	ci(store): batch writes before flush
