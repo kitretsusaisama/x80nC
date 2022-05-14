@@ -1,1 +1,1 @@
-005411	2022-05-14T12:33:01	ci(store): add regression test for parser
+005412	2022-05-14T12:46:30	style(deps): add guard for stale cursor
