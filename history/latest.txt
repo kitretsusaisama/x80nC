@@ -1,1 +1,1 @@
-005432	2022-05-14T15:05:51	chore(cli): avoid double close
+005433	2022-05-14T15:09:10	feat(docs): add retry backoff to client
