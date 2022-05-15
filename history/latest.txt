@@ -1,1 +1,1 @@
-005490	2022-05-15T15:04:07	test(ui): guard against empty payload
+005491	2022-05-15T17:54:00	feat(core): extract shared serializer
