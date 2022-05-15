@@ -1,1 +1,1 @@
-005487	2022-05-15T09:31:19	build(deps): add retry backoff to client
+005488	2022-05-15T12:46:14	chore(core): reduce allocation in hot loop
