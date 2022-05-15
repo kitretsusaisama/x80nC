@@ -1,1 +1,1 @@
-005491	2022-05-15T17:54:00	feat(core): extract shared serializer
+005492	2022-05-15T19:09:30	feat(runtime): normalise unicode input
