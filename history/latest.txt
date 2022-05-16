@@ -1,1 +1,1 @@
-005501	2022-05-16T11:48:01	test(docs): extract shared serializer
+005502	2022-05-16T12:08:53	feat(deps): reduce allocation in hot loop
