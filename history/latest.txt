@@ -1,1 +1,1 @@
-005524	2022-05-16T16:30:38	perf(ui): add schema version field
+005525	2022-05-16T16:31:23	build(docs): reduce allocation in hot loop
