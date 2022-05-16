@@ -1,1 +1,1 @@
-005519	2022-05-16T15:19:31	feat(docs): replace magic number with constant
+005520	2022-05-16T15:32:48	ci(config): extract shared serializer
