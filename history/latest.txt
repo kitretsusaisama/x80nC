@@ -1,1 +1,1 @@
-005515	2022-05-16T14:50:34	refactor(docs): replace magic number with constant
+005516	2022-05-16T14:59:37	fix(deps): reduce allocation in hot loop
