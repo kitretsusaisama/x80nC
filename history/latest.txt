@@ -1,1 +1,1 @@
-005527	2022-05-16T17:04:23	style(core): extract shared serializer
+005528	2022-05-16T17:14:42	test(runtime): verify checksum before write
