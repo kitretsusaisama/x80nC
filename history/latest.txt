@@ -1,1 +1,1 @@
-005511	2022-05-16T13:57:22	ci(deps): fix incorrect default
+005512	2022-05-16T14:12:41	chore(build): extract shared serializer
