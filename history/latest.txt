@@ -1,1 +1,1 @@
-005548	2022-05-16T21:57:17	refactor(build): verify checksum before write
+005549	2022-05-16T22:06:55	style(core): add integration fixture
