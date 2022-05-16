@@ -1,1 +1,1 @@
-005500	2022-05-16T11:46:15	ci(docs): surface parse errors early
+005501	2022-05-16T11:48:01	test(docs): extract shared serializer
