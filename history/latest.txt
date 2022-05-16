@@ -1,1 +1,1 @@
-005496	2022-05-16T11:14:54	perf(deps): normalise unicode input
+005497	2022-05-16T11:19:58	test(build): split loader from parser
