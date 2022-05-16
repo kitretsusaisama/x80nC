@@ -1,1 +1,1 @@
-005520	2022-05-16T15:32:48	ci(config): extract shared serializer
+005521	2022-05-16T15:45:52	style(runtime): document migration steps
