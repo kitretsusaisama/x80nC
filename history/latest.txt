@@ -1,1 +1,1 @@
-005516	2022-05-16T14:59:37	fix(deps): reduce allocation in hot loop
+005517	2022-05-16T15:04:18	ci(cli): normalise unicode input
