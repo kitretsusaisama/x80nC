@@ -1,1 +1,1 @@
-005510	2022-05-16T13:47:39	refactor(api): drop deprecated option alias
+005511	2022-05-16T13:57:22	ci(deps): fix incorrect default
