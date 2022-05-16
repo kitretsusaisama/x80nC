@@ -1,1 +1,1 @@
-005493	2022-05-16T10:31:34	build(core): align naming with spec
+005494	2022-05-16T10:40:54	ci(build): add schema version field
