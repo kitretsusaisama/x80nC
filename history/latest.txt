@@ -1,1 +1,1 @@
-005534	2022-05-16T18:26:49	chore(deps): add retry backoff to client
+005535	2022-05-16T18:41:33	feat(store): simplify state machine
