@@ -1,1 +1,1 @@
-005499	2022-05-16T11:45:30	perf(config): add timeout to outbound call
+005500	2022-05-16T11:46:15	ci(docs): surface parse errors early
