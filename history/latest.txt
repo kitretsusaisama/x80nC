@@ -1,1 +1,1 @@
-005530	2022-05-16T17:34:08	refactor(config): cache resolved config
+005531	2022-05-16T17:39:05	build(cli): add guard for stale cursor
