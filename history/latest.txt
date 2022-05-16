@@ -1,1 +1,1 @@
-005508	2022-05-16T13:39:07	ci(cli): add bench for sort path
+005509	2022-05-16T13:45:59	fix(runtime): reduce allocation in hot loop
