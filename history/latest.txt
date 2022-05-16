@@ -1,1 +1,1 @@
-005509	2022-05-16T13:45:59	fix(runtime): reduce allocation in hot loop
+005510	2022-05-16T13:47:39	refactor(api): drop deprecated option alias
