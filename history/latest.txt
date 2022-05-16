@@ -1,1 +1,1 @@
-005529	2022-05-16T17:33:23	test(docs): add regression test for parser
+005530	2022-05-16T17:34:08	refactor(config): cache resolved config
