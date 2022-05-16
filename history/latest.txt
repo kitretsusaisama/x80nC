@@ -1,1 +1,1 @@
-005533	2022-05-16T18:12:54	ci(store): make shutdown idempotent
+005534	2022-05-16T18:26:49	chore(deps): add retry backoff to client
