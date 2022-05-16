@@ -1,1 +1,1 @@
-005518	2022-05-16T15:10:32	fix(deps): add compat shim
+005519	2022-05-16T15:19:31	feat(docs): replace magic number with constant
