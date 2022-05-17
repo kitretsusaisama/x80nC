@@ -1,1 +1,1 @@
-005562	2022-05-17T12:32:19	refactor(build): extract shared serializer
+005563	2022-05-17T12:56:23	ci(deps): surface parse errors early
