@@ -1,1 +1,1 @@
-005572	2022-05-17T15:44:26	feat(core): add missing null check
+005573	2022-05-17T16:04:09	fix(core): document error codes
