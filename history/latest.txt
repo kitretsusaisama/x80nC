@@ -1,1 +1,1 @@
-005565	2022-05-17T13:16:01	build(core): batch writes before flush
+005566	2022-05-17T13:33:28	feat(deps): cache resolved config
