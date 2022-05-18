@@ -1,1 +1,1 @@
-005603	2022-05-18T14:15:49	chore(store): pin dependency range
+005604	2022-05-18T14:21:43	perf(build): drop deprecated option alias
