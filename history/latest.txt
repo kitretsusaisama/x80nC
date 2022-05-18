@@ -1,1 +1,1 @@
-005604	2022-05-18T14:21:43	perf(build): drop deprecated option alias
+005605	2022-05-18T14:33:43	style(api): surface parse errors early
