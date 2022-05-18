@@ -1,1 +1,1 @@
-005596	2022-05-18T13:31:45	style(ui): add compat shim
+005597	2022-05-18T13:46:23	fix(store): bound queue growth
