@@ -1,1 +1,1 @@
-005638	2022-05-18T19:44:51	perf(store): harden path normalisation
+005639	2022-05-18T19:48:08	refactor(core): reduce allocation in hot loop
