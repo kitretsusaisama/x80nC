@@ -1,1 +1,1 @@
-005598	2022-05-18T13:52:19	chore(build): add missing null check
+005599	2022-05-18T13:55:01	docs(store): surface parse errors early
