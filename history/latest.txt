@@ -1,1 +1,1 @@
-005614	2022-05-18T15:50:47	feat(runtime): add guard for stale cursor
+005615	2022-05-18T15:58:44	feat(runtime): drop deprecated option alias
