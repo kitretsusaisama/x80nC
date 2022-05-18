@@ -1,1 +1,1 @@
-005629	2022-05-18T18:23:02	ci(deps): add integration fixture
+005630	2022-05-18T18:37:32	feat(store): shorten critical section
