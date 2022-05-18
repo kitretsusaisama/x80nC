@@ -1,1 +1,1 @@
-005620	2022-05-18T16:32:32	fix(core): cache resolved config
+005621	2022-05-18T16:40:59	test(api): add structured log fields
