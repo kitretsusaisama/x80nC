@@ -1,1 +1,1 @@
-005607	2022-05-18T14:59:44	ci(core): add structured log fields
+005608	2022-05-18T15:02:47	build(docs): add regression test for parser
