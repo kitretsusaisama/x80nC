@@ -1,1 +1,1 @@
-005630	2022-05-18T18:37:32	feat(store): shorten critical section
+005631	2022-05-18T18:39:28	build(build): guard against empty payload
