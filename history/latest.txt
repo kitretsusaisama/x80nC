@@ -1,1 +1,1 @@
-005587	2022-05-18T11:37:28	docs(build): avoid double close
+005588	2022-05-18T11:50:06	ci(core): cache resolved config
