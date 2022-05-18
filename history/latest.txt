@@ -1,1 +1,1 @@
-005618	2022-05-18T16:15:48	build(runtime): document error codes
+005619	2022-05-18T16:29:58	refactor(cli): add compat shim
