@@ -1,1 +1,1 @@
-005628	2022-05-18T18:07:13	test(deps): add schema version field
+005629	2022-05-18T18:23:02	ci(deps): add integration fixture
