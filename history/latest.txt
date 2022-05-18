@@ -1,1 +1,1 @@
-005619	2022-05-18T16:29:58	refactor(cli): add compat shim
+005620	2022-05-18T16:32:32	fix(core): cache resolved config
