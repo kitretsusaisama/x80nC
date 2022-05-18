@@ -1,1 +1,1 @@
-005631	2022-05-18T18:39:28	build(build): guard against empty payload
+005632	2022-05-18T18:46:28	chore(cli): simplify state machine
