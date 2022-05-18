@@ -1,1 +1,1 @@
-005615	2022-05-18T15:58:44	feat(runtime): drop deprecated option alias
+005616	2022-05-18T16:04:34	style(docs): simplify state machine
