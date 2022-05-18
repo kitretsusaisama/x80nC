@@ -1,1 +1,1 @@
-005599	2022-05-18T13:55:01	docs(store): surface parse errors early
+005600	2022-05-18T13:57:59	fix(docs): cache resolved config
