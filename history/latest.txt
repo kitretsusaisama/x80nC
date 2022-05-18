@@ -1,1 +1,1 @@
-005613	2022-05-18T15:49:16	style(core): add regression test for parser
+005614	2022-05-18T15:50:47	feat(runtime): add guard for stale cursor
