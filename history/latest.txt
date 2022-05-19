@@ -1,1 +1,1 @@
-005649	2022-05-19T15:03:48	refactor(core): batch writes before flush
+005650	2022-05-19T15:46:39	refactor(docs): add retry backoff to client
