@@ -1,1 +1,1 @@
-005654	2022-05-19T17:58:06	style(runtime): make shutdown idempotent
+005655	2022-05-19T18:38:57	feat(ui): add integration fixture
