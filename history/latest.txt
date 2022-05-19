@@ -1,1 +1,1 @@
-005646	2022-05-19T12:58:11	build(config): remove dead branch
+005647	2022-05-19T14:10:45	ci(cli): replace magic number with constant
