@@ -1,1 +1,1 @@
-005644	2022-05-19T11:45:59	ci(store): align naming with spec
+005645	2022-05-19T12:01:29	ci(runtime): add integration fixture
