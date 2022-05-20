@@ -1,1 +1,1 @@
-005662	2022-05-20T14:30:43	feat(cli): add guard for stale cursor
+005663	2022-05-20T16:21:17	build(config): add missing null check
