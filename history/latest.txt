@@ -1,1 +1,1 @@
-005659	2022-05-20T12:14:27	test(core): avoid double close
+005660	2022-05-20T12:55:44	perf(deps): stabilise ordering of results
