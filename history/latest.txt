@@ -1,1 +1,1 @@
-005658	2022-05-19T21:11:38	style(core): align naming with spec
+005659	2022-05-20T12:14:27	test(core): avoid double close
