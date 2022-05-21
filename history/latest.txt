@@ -1,1 +1,1 @@
-005666	2022-05-21T09:09:19	refactor(config): cache resolved config
+005667	2022-05-21T09:29:39	test(deps): add regression test for parser
