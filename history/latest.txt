@@ -1,1 +1,1 @@
-005677	2022-05-21T12:40:54	test(cli): add guard for stale cursor
+005678	2022-05-21T12:52:15	test(deps): add compat shim
