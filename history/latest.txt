@@ -1,1 +1,1 @@
-005676	2022-05-21T12:33:23	fix(deps): extract shared serializer
+005677	2022-05-21T12:40:54	test(cli): add guard for stale cursor
