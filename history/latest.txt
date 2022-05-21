@@ -1,1 +1,1 @@
-005671	2022-05-21T10:40:00	refactor(build): add compat shim
+005672	2022-05-21T10:49:51	style(build): pin dependency range
