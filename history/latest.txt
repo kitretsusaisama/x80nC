@@ -1,1 +1,1 @@
-005686	2022-05-21T15:53:06	chore(config): collapse duplicate helpers
+005687	2022-05-21T16:25:07	chore(runtime): drop deprecated option alias
