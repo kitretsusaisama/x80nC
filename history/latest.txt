@@ -1,1 +1,1 @@
-005665	2022-05-21T09:08:34	feat(runtime): stabilise ordering of results
+005666	2022-05-21T09:09:19	refactor(config): cache resolved config
