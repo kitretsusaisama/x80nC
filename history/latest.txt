@@ -1,1 +1,1 @@
-005679	2022-05-21T12:57:52	build(ui): cache resolved config
+005680	2022-05-21T13:35:04	feat(docs): verify checksum before write
