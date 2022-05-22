@@ -1,1 +1,1 @@
-005702	2022-05-22T14:10:41	feat(docs): surface parse errors early
+005703	2022-05-22T14:20:45	feat(ui): extract shared serializer
