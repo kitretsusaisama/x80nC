@@ -1,1 +1,1 @@
-005701	2022-05-22T13:25:05	test(core): add guard for stale cursor
+005702	2022-05-22T14:10:41	feat(docs): surface parse errors early
