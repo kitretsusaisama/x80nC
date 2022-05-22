@@ -1,1 +1,1 @@
-005693	2022-05-21T18:40:57	test(runtime): add schema version field
+005694	2022-05-22T09:19:59	test(store): pin dependency range
