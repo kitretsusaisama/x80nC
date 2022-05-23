@@ -1,1 +1,1 @@
-005726	2022-05-23T16:46:31	build(core): document migration steps
+005727	2022-05-23T17:05:14	build(core): add structured log fields
