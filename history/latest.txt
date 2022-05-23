@@ -1,1 +1,1 @@
-005715	2022-05-23T13:10:59	fix(ui): surface parse errors early
+005716	2022-05-23T13:14:56	ci(api): fix race in init order
