@@ -1,1 +1,1 @@
-005709	2022-05-23T10:42:36	docs(deps): add compat shim
+005710	2022-05-23T10:50:06	feat(core): document error codes
