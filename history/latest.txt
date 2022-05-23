@@ -1,1 +1,1 @@
-005719	2022-05-23T14:23:18	style(docs): stabilise ordering of results
+005720	2022-05-23T14:40:21	build(store): move constants to module
