@@ -1,1 +1,1 @@
-005720	2022-05-23T14:40:21	build(store): move constants to module
+005721	2022-05-23T14:43:24	perf(config): cache resolved config
