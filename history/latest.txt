@@ -1,1 +1,1 @@
-005710	2022-05-23T10:50:06	feat(core): document error codes
+005711	2022-05-23T11:13:25	build(store): batch writes before flush
