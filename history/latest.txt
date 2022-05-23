@@ -1,1 +1,1 @@
-005716	2022-05-23T13:14:56	ci(api): fix race in init order
+005717	2022-05-23T13:32:07	ci(store): document error codes
