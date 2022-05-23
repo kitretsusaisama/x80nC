@@ -1,1 +1,1 @@
-005724	2022-05-23T15:59:56	fix(config): bound queue growth
+005725	2022-05-23T16:42:32	perf(core): replace magic number with constant
