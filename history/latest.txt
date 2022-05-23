@@ -1,1 +1,1 @@
-005732	2022-05-23T19:20:30	docs(api): tighten input validation
+005733	2022-05-23T19:28:51	refactor(config): align naming with spec
