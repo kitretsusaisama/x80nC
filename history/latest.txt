@@ -1,1 +1,1 @@
-005728	2022-05-23T17:36:20	fix(ui): simplify state machine
+005729	2022-05-23T17:58:58	docs(store): make shutdown idempotent

@@ -1,0 +1,3 @@
+2022-05-23T17:58:58 docs(store)
+docs(store): make shutdown idempotent
+synthetic commit 5729/60000
