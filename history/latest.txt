@@ -1,1 +1,1 @@
-005727	2022-05-23T17:05:14	build(core): add structured log fields
+005728	2022-05-23T17:36:20	fix(ui): simplify state machine
