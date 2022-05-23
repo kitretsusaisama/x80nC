@@ -1,1 +1,1 @@
-005707	2022-05-22T17:43:25	ci(cli): fix race in init order
+005708	2022-05-23T10:11:19	fix(runtime): extract shared serializer
