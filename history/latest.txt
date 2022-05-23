@@ -1,1 +1,1 @@
-005708	2022-05-23T10:11:19	fix(runtime): extract shared serializer
+005709	2022-05-23T10:42:36	docs(deps): add compat shim
