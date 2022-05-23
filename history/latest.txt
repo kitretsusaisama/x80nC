@@ -1,1 +1,1 @@
-005711	2022-05-23T11:13:25	build(store): batch writes before flush
+005712	2022-05-23T11:47:23	fix(cli): stabilise ordering of results
