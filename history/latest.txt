@@ -1,1 +1,1 @@
-005722	2022-05-23T15:00:29	fix(ui): normalise unicode input
+005723	2022-05-23T15:27:21	build(ui): replace magic number with constant
