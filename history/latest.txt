@@ -1,1 +1,1 @@
-005723	2022-05-23T15:27:21	build(ui): replace magic number with constant
+005724	2022-05-23T15:59:56	fix(config): bound queue growth
