@@ -1,1 +1,1 @@
-005725	2022-05-23T16:42:32	perf(core): replace magic number with constant
+005726	2022-05-23T16:46:31	build(core): document migration steps
