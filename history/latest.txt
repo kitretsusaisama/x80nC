@@ -1,1 +1,1 @@
-005739	2022-05-24T16:14:43	feat(runtime): add bench for sort path
+005740	2022-05-24T19:19:58	refactor(config): replace magic number with constant
