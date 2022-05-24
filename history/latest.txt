@@ -1,1 +1,1 @@
-005740	2022-05-24T19:19:58	refactor(config): replace magic number with constant
+005741	2022-05-24T21:11:04	build(config): surface parse errors early
