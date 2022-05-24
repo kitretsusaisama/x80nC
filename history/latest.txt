@@ -1,1 +1,1 @@
-005737	2022-05-24T15:14:40	perf(core): avoid double close
+005738	2022-05-24T15:29:56	fix(config): add structured log fields
