@@ -1,1 +1,1 @@
-005736	2022-05-24T12:06:01	chore(store): batch writes before flush
+005737	2022-05-24T15:14:40	perf(core): avoid double close
