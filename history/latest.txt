@@ -1,1 +1,1 @@
-005760	2022-05-25T19:54:18	docs(core): fix incorrect default
+005761	2022-05-25T20:30:57	refactor(cli): batch writes before flush
