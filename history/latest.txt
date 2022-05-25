@@ -1,1 +1,1 @@
-005754	2022-05-25T16:39:02	refactor(core): drop deprecated option alias
+005755	2022-05-25T17:03:08	feat(runtime): drop deprecated option alias
