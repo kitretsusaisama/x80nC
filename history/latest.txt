@@ -1,1 +1,1 @@
-005761	2022-05-25T20:30:57	refactor(cli): batch writes before flush
+005762	2022-05-25T20:58:34	test(ui): add compat shim
