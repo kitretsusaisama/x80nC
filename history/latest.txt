@@ -1,1 +1,1 @@
-005742	2022-05-25T11:08:40	build(store): harden path normalisation
+005743	2022-05-25T11:54:35	refactor(runtime): add schema version field
