@@ -1,1 +1,1 @@
-005741	2022-05-24T21:11:04	build(config): surface parse errors early
+005742	2022-05-25T11:08:40	build(store): harden path normalisation
