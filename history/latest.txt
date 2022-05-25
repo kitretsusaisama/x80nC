@@ -1,1 +1,1 @@
-005753	2022-05-25T16:09:19	style(cli): cache resolved config
+005754	2022-05-25T16:39:02	refactor(core): drop deprecated option alias
