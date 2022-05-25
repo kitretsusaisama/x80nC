@@ -1,1 +1,1 @@
-005752	2022-05-25T15:28:28	ci(api): add schema version field
+005753	2022-05-25T16:09:19	style(cli): cache resolved config
