@@ -1,1 +1,1 @@
-005755	2022-05-25T17:03:08	feat(runtime): drop deprecated option alias
+005756	2022-05-25T17:24:55	build(core): shorten critical section
