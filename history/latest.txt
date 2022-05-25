@@ -1,1 +1,1 @@
-005747	2022-05-25T13:28:26	feat(deps): make shutdown idempotent
+005748	2022-05-25T13:50:04	ci(api): surface parse errors early
