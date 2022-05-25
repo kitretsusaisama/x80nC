@@ -1,1 +1,1 @@
-005756	2022-05-25T17:24:55	build(core): shorten critical section
+005757	2022-05-25T17:53:58	build(store): pin dependency range
