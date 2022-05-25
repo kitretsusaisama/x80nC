@@ -1,1 +1,1 @@
-005751	2022-05-25T14:59:51	style(ui): avoid double close
+005752	2022-05-25T15:28:28	ci(api): add schema version field
