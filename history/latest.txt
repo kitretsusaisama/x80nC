@@ -1,1 +1,1 @@
-005773	2022-05-26T18:47:36	build(config): add missing null check
+005774	2022-05-26T19:44:32	feat(core): collapse duplicate helpers
