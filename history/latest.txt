@@ -1,1 +1,1 @@
-005770	2022-05-26T16:46:38	style(store): simplify state machine
+005771	2022-05-26T17:52:44	feat(build): add compat shim
