@@ -1,1 +1,1 @@
-005764	2022-05-25T21:37:56	refactor(store): document error codes
+005765	2022-05-26T13:19:55	perf(build): reduce allocation in hot loop
