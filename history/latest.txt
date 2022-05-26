@@ -1,1 +1,1 @@
-005769	2022-05-26T15:35:42	ci(cli): guard against empty payload
+005770	2022-05-26T16:46:38	style(store): simplify state machine
