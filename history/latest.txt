@@ -1,1 +1,1 @@
-005774	2022-05-26T19:44:32	feat(core): collapse duplicate helpers
+005775	2022-05-26T20:05:32	feat(cli): simplify state machine
