@@ -1,1 +1,1 @@
-005772	2022-05-26T18:05:28	perf(core): add regression test for parser
+005773	2022-05-26T18:47:36	build(config): add missing null check
