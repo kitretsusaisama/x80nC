@@ -1,1 +1,1 @@
-005777	2022-05-27T10:03:38	build(runtime): add integration fixture
+005778	2022-05-27T10:31:19	feat(cli): extract shared serializer
