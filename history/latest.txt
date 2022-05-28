@@ -1,1 +1,1 @@
-005847	2022-05-28T17:52:23	test(cli): harden path normalisation
+005848	2022-05-28T17:54:58	feat(runtime): surface parse errors early
