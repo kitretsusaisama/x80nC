@@ -1,1 +1,1 @@
-005836	2022-05-28T16:22:20	chore(api): simplify state machine
+005837	2022-05-28T16:37:47	docs(cli): replace magic number with constant
