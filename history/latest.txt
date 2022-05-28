@@ -1,1 +1,1 @@
-005815	2022-05-28T13:03:47	style(core): make shutdown idempotent
+005816	2022-05-28T13:16:23	feat(runtime): pin dependency range
