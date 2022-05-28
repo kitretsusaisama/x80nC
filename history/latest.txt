@@ -1,1 +1,1 @@
-005807	2022-05-28T11:35:37	test(docs): shorten critical section
+005808	2022-05-28T11:44:51	test(cli): fix off-by-one in pagination
