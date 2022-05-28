@@ -1,1 +1,1 @@
-005843	2022-05-28T17:05:25	chore(deps): add schema version field
+005844	2022-05-28T17:15:33	style(cli): simplify state machine
