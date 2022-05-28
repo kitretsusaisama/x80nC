@@ -1,1 +1,1 @@
-005812	2022-05-28T12:31:58	style(core): add missing null check
+005813	2022-05-28T12:46:37	fix(config): batch writes before flush
