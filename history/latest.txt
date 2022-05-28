@@ -1,1 +1,1 @@
-005811	2022-05-28T12:17:34	build(runtime): add compat shim
+005812	2022-05-28T12:31:58	style(core): add missing null check
