@@ -1,1 +1,1 @@
-005838	2022-05-28T16:39:29	style(ui): harden path normalisation
+005839	2022-05-28T16:42:06	chore(config): extract shared serializer
