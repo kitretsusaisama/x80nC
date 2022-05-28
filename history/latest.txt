@@ -1,1 +1,1 @@
-005810	2022-05-28T12:09:13	perf(deps): cache resolved config
+005811	2022-05-28T12:17:34	build(runtime): add compat shim
