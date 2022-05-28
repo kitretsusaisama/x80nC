@@ -1,1 +1,1 @@
-005803	2022-05-28T11:01:58	docs(core): verify checksum before write
+005804	2022-05-28T11:13:31	fix(deps): add compat shim
