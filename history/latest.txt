@@ -1,1 +1,1 @@
-005816	2022-05-28T13:16:23	feat(runtime): pin dependency range
+005817	2022-05-28T13:31:21	perf(core): bound queue growth
