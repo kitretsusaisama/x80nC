@@ -1,1 +1,1 @@
-005802	2022-05-28T10:54:59	style(cli): add regression test for parser
+005803	2022-05-28T11:01:58	docs(core): verify checksum before write

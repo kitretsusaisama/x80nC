@@ -1,0 +1,3 @@
+2022-05-28T11:01:58 docs(core)
+docs(core): verify checksum before write
+synthetic commit 5803/60000
