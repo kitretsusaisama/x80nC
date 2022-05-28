@@ -1,1 +1,1 @@
-005821	2022-05-28T14:04:34	docs(docs): add retry backoff to client
+005822	2022-05-28T14:17:46	build(core): avoid double close
