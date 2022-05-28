@@ -1,1 +1,1 @@
-005800	2022-05-28T10:31:49	docs(config): tighten input validation
+005801	2022-05-28T10:40:13	build(runtime): pin dependency range
