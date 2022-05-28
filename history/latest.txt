@@ -1,1 +1,1 @@
-005814	2022-05-28T12:55:59	test(core): stabilise ordering of results
+005815	2022-05-28T13:03:47	style(core): make shutdown idempotent
