@@ -1,1 +1,1 @@
-005834	2022-05-28T16:12:05	perf(core): add guard for stale cursor
+005835	2022-05-28T16:16:45	test(build): document error codes
