@@ -1,1 +1,1 @@
-005833	2022-05-28T16:08:29	build(cli): add integration fixture
+005834	2022-05-28T16:12:05	perf(core): add guard for stale cursor
