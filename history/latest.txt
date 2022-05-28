@@ -1,1 +1,1 @@
-005804	2022-05-28T11:13:31	fix(deps): add compat shim
+005805	2022-05-28T11:23:18	perf(build): batch writes before flush
