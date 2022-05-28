@@ -1,1 +1,1 @@
-005845	2022-05-28T17:26:01	test(ui): reduce allocation in hot loop
+005846	2022-05-28T17:36:15	perf(cli): fix race in init order
