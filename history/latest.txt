@@ -1,1 +1,1 @@
-005790	2022-05-27T17:53:59	build(deps): stabilise ordering of results
+005791	2022-05-28T09:02:47	perf(cli): cache resolved config
