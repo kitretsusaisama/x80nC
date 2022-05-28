@@ -1,1 +1,1 @@
-005813	2022-05-28T12:46:37	fix(config): batch writes before flush
+005814	2022-05-28T12:55:59	test(core): stabilise ordering of results
