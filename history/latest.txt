@@ -1,1 +1,1 @@
-005827	2022-05-28T15:07:57	fix(core): batch writes before flush
+005828	2022-05-28T15:15:05	fix(docs): batch writes before flush
