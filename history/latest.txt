@@ -1,1 +1,1 @@
-005820	2022-05-28T13:57:07	feat(config): document migration steps
+005821	2022-05-28T14:04:34	docs(docs): add retry backoff to client
