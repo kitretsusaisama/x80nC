@@ -1,1 +1,1 @@
-005853	2022-05-29T13:47:29	chore(deps): add regression test for parser
+005854	2022-05-29T16:01:36	build(core): add retry backoff to client
