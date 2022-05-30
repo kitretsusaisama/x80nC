@@ -1,1 +1,1 @@
-005864	2022-05-30T17:39:25	style(cli): shorten critical section
+005865	2022-05-30T18:29:56	test(deps): normalise unicode input
