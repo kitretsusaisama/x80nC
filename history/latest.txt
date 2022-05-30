@@ -1,1 +1,1 @@
-005861	2022-05-30T16:22:01	fix(ui): add structured log fields
+005862	2022-05-30T17:22:10	feat(deps): add schema version field
