@@ -1,1 +1,1 @@
-005859	2022-05-30T15:15:23	chore(docs): fix off-by-one in pagination
+005860	2022-05-30T15:20:29	refactor(runtime): cache resolved config
