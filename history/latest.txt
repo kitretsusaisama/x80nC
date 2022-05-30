@@ -1,1 +1,1 @@
-005862	2022-05-30T17:22:10	feat(deps): add schema version field
+005863	2022-05-30T17:37:31	perf(build): add missing null check
