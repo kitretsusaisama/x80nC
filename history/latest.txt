@@ -1,1 +1,1 @@
-005863	2022-05-30T17:37:31	perf(build): add missing null check
+005864	2022-05-30T17:39:25	style(cli): shorten critical section
