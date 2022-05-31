@@ -1,1 +1,1 @@
-005868	2022-05-30T20:52:40	build(docs): add guard for stale cursor
+005869	2022-05-31T12:42:06	fix(store): cache resolved config
