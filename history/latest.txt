@@ -1,1 +1,1 @@
-005879	2022-06-01T15:12:05	build(ui): fix off-by-one in pagination
+005880	2022-06-01T16:32:26	refactor(docs): guard against empty payload
