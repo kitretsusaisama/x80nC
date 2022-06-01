@@ -1,1 +1,1 @@
-005880	2022-06-01T16:32:26	refactor(docs): guard against empty payload
+005881	2022-06-01T17:22:35	chore(core): make shutdown idempotent
