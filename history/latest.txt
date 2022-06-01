@@ -1,1 +1,1 @@
-005884	2022-06-01T20:08:28	build(runtime): tighten input validation
+005885	2022-06-01T20:57:08	ci(build): drop deprecated option alias
