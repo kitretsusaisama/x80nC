@@ -1,1 +1,1 @@
-005876	2022-06-01T11:47:50	build(store): simplify state machine
+005877	2022-06-01T13:07:11	feat(deps): split loader from parser
