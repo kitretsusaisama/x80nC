@@ -1,1 +1,1 @@
-005890	2022-06-02T11:48:35	docs(ui): document error codes
+005891	2022-06-02T11:52:42	refactor(build): move constants to module
