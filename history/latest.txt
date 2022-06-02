@@ -1,1 +1,1 @@
-005891	2022-06-02T11:52:42	refactor(build): move constants to module
+005892	2022-06-02T12:20:17	feat(config): replace magic number with constant
