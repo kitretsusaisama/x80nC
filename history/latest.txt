@@ -1,1 +1,1 @@
-005906	2022-06-02T16:25:19	style(docs): pin dependency range
+005907	2022-06-02T16:34:35	build(build): make shutdown idempotent
