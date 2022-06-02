@@ -1,1 +1,1 @@
-005908	2022-06-02T16:49:34	ci(deps): remove dead branch
+005909	2022-06-02T17:00:34	docs(store): guard against empty payload
