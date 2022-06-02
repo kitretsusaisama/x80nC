@@ -1,1 +1,1 @@
-005904	2022-06-02T16:03:50	fix(ui): add timeout to outbound call
+005905	2022-06-02T16:05:50	feat(docs): drop deprecated option alias
