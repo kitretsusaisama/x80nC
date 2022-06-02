@@ -1,1 +1,1 @@
-005911	2022-06-02T17:22:35	feat(config): collapse duplicate helpers
+005912	2022-06-02T17:24:01	ci(build): pin dependency range
