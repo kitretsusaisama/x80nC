@@ -1,1 +1,1 @@
-005909	2022-06-02T17:00:34	docs(store): guard against empty payload
+005910	2022-06-02T17:12:29	docs(docs): bound queue growth
