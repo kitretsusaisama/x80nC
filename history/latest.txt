@@ -1,1 +1,1 @@
-005885	2022-06-01T20:57:08	ci(build): drop deprecated option alias
+005886	2022-06-02T11:05:43	feat(core): fix off-by-one in pagination
