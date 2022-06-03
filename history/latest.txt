@@ -1,1 +1,1 @@
-005920	2022-06-03T10:30:17	docs(config): surface parse errors early
+005921	2022-06-03T10:59:54	fix(api): document migration steps
