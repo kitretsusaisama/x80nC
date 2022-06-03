@@ -1,1 +1,1 @@
-005927	2022-06-03T15:33:02	perf(build): align naming with spec
+005928	2022-06-03T16:40:35	style(store): batch writes before flush
