@@ -1,1 +1,1 @@
-005921	2022-06-03T10:59:54	fix(api): document migration steps
+005922	2022-06-03T11:10:23	test(api): add compat shim
