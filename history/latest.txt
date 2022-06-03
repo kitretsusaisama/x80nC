@@ -1,1 +1,1 @@
-005919	2022-06-03T09:09:27	build(api): shorten critical section
+005920	2022-06-03T10:30:17	docs(config): surface parse errors early
