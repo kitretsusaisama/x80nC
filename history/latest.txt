@@ -1,1 +1,1 @@
-005918	2022-06-02T18:52:39	chore(cli): add bench for sort path
+005919	2022-06-03T09:09:27	build(api): shorten critical section
