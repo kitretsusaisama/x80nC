@@ -1,1 +1,1 @@
-005929	2022-06-03T18:05:19	fix(store): fix race in init order
+005930	2022-06-03T19:35:14	build(build): reduce allocation in hot loop
