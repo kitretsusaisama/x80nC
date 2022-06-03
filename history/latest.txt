@@ -1,1 +1,1 @@
-005928	2022-06-03T16:40:35	style(store): batch writes before flush
+005929	2022-06-03T18:05:19	fix(store): fix race in init order
