@@ -1,1 +1,1 @@
-005949	2022-06-04T12:12:39	style(store): document migration steps
+005950	2022-06-04T12:27:30	build(cli): reduce allocation in hot loop
