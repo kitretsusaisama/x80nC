@@ -1,1 +1,1 @@
-005936	2022-06-04T09:57:00	feat(api): harden path normalisation
+005937	2022-06-04T10:01:48	refactor(cli): verify checksum before write
