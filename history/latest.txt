@@ -1,1 +1,1 @@
-005987	2022-06-04T18:20:16	refactor(core): add timeout to outbound call
+005988	2022-06-04T18:25:36	build(core): cache resolved config
