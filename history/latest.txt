@@ -1,1 +1,1 @@
-005967	2022-06-04T15:05:35	refactor(build): remove dead branch
+005968	2022-06-04T15:09:19	chore(build): reduce allocation in hot loop
