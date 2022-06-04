@@ -1,1 +1,1 @@
-005969	2022-06-04T15:12:27	docs(api): add timeout to outbound call
+005970	2022-06-04T15:16:21	feat(runtime): reduce allocation in hot loop
