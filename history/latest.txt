@@ -1,1 +1,1 @@
-005962	2022-06-04T14:10:59	chore(deps): fix off-by-one in pagination
+005963	2022-06-04T14:19:35	perf(docs): add structured log fields
