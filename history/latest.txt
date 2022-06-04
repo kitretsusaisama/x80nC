@@ -1,1 +1,1 @@
-005948	2022-06-04T12:05:28	test(cli): add retry backoff to client
+005949	2022-06-04T12:12:39	style(store): document migration steps
