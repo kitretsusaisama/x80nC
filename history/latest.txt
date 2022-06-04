@@ -1,1 +1,1 @@
-005942	2022-06-04T10:42:18	refactor(deps): verify checksum before write
+005943	2022-06-04T10:57:29	docs(core): simplify state machine
