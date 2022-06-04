@@ -1,1 +1,1 @@
-005943	2022-06-04T10:57:29	docs(core): simplify state machine
+005944	2022-06-04T11:14:56	refactor(cli): guard against empty payload
