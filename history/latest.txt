@@ -1,1 +1,1 @@
-005992	2022-06-04T18:55:58	feat(store): add retry backoff to client
+005993	2022-06-04T19:06:39	feat(docs): stabilise ordering of results
