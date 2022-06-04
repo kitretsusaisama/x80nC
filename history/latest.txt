@@ -1,1 +1,1 @@
-005990	2022-06-04T18:38:03	refactor(config): add guard for stale cursor
+005991	2022-06-04T18:40:50	docs(config): fix off-by-one in pagination
