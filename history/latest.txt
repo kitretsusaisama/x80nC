@@ -1,1 +1,1 @@
-005991	2022-06-04T18:40:50	docs(config): fix off-by-one in pagination
+005992	2022-06-04T18:55:58	feat(store): add retry backoff to client
