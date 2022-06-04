@@ -1,1 +1,1 @@
-005946	2022-06-04T11:40:43	chore(deps): shorten critical section
+005947	2022-06-04T11:53:09	fix(ui): cache resolved config
