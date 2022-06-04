@@ -1,1 +1,1 @@
-005970	2022-06-04T15:16:21	feat(runtime): reduce allocation in hot loop
+005971	2022-06-04T15:25:02	chore(deps): reduce allocation in hot loop
