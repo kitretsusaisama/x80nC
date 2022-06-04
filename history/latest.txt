@@ -1,1 +1,1 @@
-005971	2022-06-04T15:25:02	chore(deps): reduce allocation in hot loop
+005972	2022-06-04T15:43:19	test(build): avoid double close
