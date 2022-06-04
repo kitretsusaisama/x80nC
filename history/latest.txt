@@ -1,1 +1,1 @@
-005964	2022-06-04T14:36:09	style(core): tighten input validation
+005965	2022-06-04T14:41:50	feat(config): add compat shim
