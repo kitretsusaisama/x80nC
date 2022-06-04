@@ -1,1 +1,1 @@
-005974	2022-06-04T16:08:14	perf(docs): pin dependency range
+005975	2022-06-04T16:25:41	feat(runtime): add guard for stale cursor
