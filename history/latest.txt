@@ -1,1 +1,1 @@
-005973	2022-06-04T15:52:19	chore(config): clean up unused imports
+005974	2022-06-04T16:08:14	perf(docs): pin dependency range
