@@ -1,1 +1,1 @@
-005953	2022-06-04T12:56:04	refactor(core): collapse duplicate helpers
+005954	2022-06-04T12:59:56	build(core): tighten input validation
