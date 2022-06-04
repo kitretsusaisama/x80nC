@@ -1,1 +1,1 @@
-005963	2022-06-04T14:19:35	perf(docs): add structured log fields
+005964	2022-06-04T14:36:09	style(core): tighten input validation
