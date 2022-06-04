@@ -1,1 +1,1 @@
-005977	2022-06-04T16:46:26	fix(api): add integration fixture
+005978	2022-06-04T17:02:23	perf(docs): make shutdown idempotent
