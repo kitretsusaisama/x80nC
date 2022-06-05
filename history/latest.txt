@@ -1,1 +1,1 @@
-006026	2022-06-05T15:05:17	ci(ui): pin dependency range
+006027	2022-06-05T15:13:58	ci(store): extract shared serializer
