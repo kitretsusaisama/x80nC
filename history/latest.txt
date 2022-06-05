@@ -1,1 +1,1 @@
-006053	2022-06-05T18:58:29	fix(core): add guard for stale cursor
+006054	2022-06-05T19:05:17	perf(deps): simplify state machine
