@@ -1,1 +1,1 @@
-006011	2022-06-05T12:48:28	test(docs): document migration steps
+006012	2022-06-05T12:58:29	feat(deps): fix race in init order
