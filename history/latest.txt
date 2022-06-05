@@ -1,1 +1,1 @@
-006010	2022-06-05T12:44:08	ci(api): avoid double close
+006011	2022-06-05T12:48:28	test(docs): document migration steps
