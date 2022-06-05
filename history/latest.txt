@@ -1,1 +1,1 @@
-005993	2022-06-04T19:06:39	feat(docs): stabilise ordering of results
+005994	2022-06-05T10:09:39	fix(store): add regression test for parser
