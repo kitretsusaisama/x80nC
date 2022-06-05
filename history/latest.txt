@@ -1,1 +1,1 @@
-006019	2022-06-05T14:14:46	feat(api): replace magic number with constant
+006020	2022-06-05T14:20:35	build(build): surface parse errors early
