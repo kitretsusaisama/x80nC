@@ -1,1 +1,1 @@
-006027	2022-06-05T15:13:58	ci(store): extract shared serializer
+006028	2022-06-05T15:23:22	feat(api): collapse duplicate helpers
