@@ -1,1 +1,1 @@
-006037	2022-06-05T16:46:52	chore(store): move constants to module
+006038	2022-06-05T16:52:47	docs(config): add retry backoff to client
