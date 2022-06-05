@@ -1,1 +1,1 @@
-006059	2022-06-05T19:52:40	build(cli): move constants to module
+006060	2022-06-05T20:05:37	feat(docs): make shutdown idempotent
