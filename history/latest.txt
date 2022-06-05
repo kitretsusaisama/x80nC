@@ -1,1 +1,1 @@
-006046	2022-06-05T17:39:09	docs(build): add missing null check
+006047	2022-06-05T17:48:39	feat(deps): batch writes before flush
