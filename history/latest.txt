@@ -1,1 +1,1 @@
-006008	2022-06-05T12:33:15	chore(ui): batch writes before flush
+006009	2022-06-05T12:40:01	ci(core): add regression test for parser
