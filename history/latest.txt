@@ -1,1 +1,1 @@
-006021	2022-06-05T14:24:53	test(store): surface parse errors early
+006022	2022-06-05T14:36:42	docs(store): replace magic number with constant
