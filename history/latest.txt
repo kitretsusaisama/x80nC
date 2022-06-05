@@ -1,1 +1,1 @@
-006007	2022-06-05T12:29:37	test(ui): fix off-by-one in pagination
+006008	2022-06-05T12:33:15	chore(ui): batch writes before flush
