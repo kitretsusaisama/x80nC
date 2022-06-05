@@ -1,1 +1,1 @@
-006022	2022-06-05T14:36:42	docs(store): replace magic number with constant
+006023	2022-06-05T14:38:14	build(ui): stabilise ordering of results
