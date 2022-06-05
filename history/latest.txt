@@ -1,1 +1,1 @@
-006029	2022-06-05T15:27:36	test(ui): document error codes
+006030	2022-06-05T15:36:16	test(build): surface parse errors early
