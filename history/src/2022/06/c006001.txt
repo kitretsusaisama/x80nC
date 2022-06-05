@@ -1,0 +1,3 @@
+2022-06-05T11:25:54 perf(core)
+perf(core): guard against empty payload
+synthetic commit 6001/60000
