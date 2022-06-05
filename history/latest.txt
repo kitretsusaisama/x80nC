@@ -1,1 +1,1 @@
-006054	2022-06-05T19:05:17	perf(deps): simplify state machine
+006055	2022-06-05T19:20:15	docs(api): tighten input validation
