@@ -1,1 +1,1 @@
-006002	2022-06-05T11:27:28	feat(core): replace magic number with constant
+006003	2022-06-05T11:31:21	fix(core): add missing null check
