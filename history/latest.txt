@@ -1,1 +1,1 @@
-005998	2022-06-05T10:58:39	fix(ui): add structured log fields
+005999	2022-06-05T11:08:43	fix(core): make shutdown idempotent
