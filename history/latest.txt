@@ -1,1 +1,1 @@
-006043	2022-06-05T17:15:14	style(ui): reduce allocation in hot loop
+006044	2022-06-05T17:21:36	style(config): reduce allocation in hot loop
