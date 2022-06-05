@@ -1,1 +1,1 @@
-006052	2022-06-05T18:41:21	refactor(build): surface parse errors early
+006053	2022-06-05T18:58:29	fix(core): add guard for stale cursor
