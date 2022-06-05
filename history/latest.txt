@@ -1,1 +1,1 @@
-006001	2022-06-05T11:25:54	perf(core): guard against empty payload
+006002	2022-06-05T11:27:28	feat(core): replace magic number with constant
