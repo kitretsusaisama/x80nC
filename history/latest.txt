@@ -1,1 +1,1 @@
-006044	2022-06-05T17:21:36	style(config): reduce allocation in hot loop
+006045	2022-06-05T17:23:46	style(docs): document migration steps
