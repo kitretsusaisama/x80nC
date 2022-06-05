@@ -1,1 +1,1 @@
-006030	2022-06-05T15:36:16	test(build): surface parse errors early
+006031	2022-06-05T15:48:03	ci(ui): extract shared serializer
