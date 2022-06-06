@@ -1,1 +1,1 @@
-006073	2022-06-06T15:08:25	feat(build): add schema version field
+006074	2022-06-06T15:15:53	build(store): tighten input validation
