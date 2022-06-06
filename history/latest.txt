@@ -1,1 +1,1 @@
-006083	2022-06-06T18:00:43	refactor(api): guard against empty payload
+006084	2022-06-06T18:07:50	docs(docs): shorten critical section
