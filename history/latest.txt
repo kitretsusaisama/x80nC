@@ -1,1 +1,1 @@
-006061	2022-06-06T10:44:13	build(ui): add regression test for parser
+006062	2022-06-06T11:07:16	perf(store): extract shared serializer
