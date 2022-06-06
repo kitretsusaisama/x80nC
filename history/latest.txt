@@ -1,1 +1,1 @@
-006064	2022-06-06T11:40:56	refactor(cli): remove dead branch
+006065	2022-06-06T11:53:24	fix(cli): add compat shim
