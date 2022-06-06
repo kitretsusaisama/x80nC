@@ -1,1 +1,1 @@
-006062	2022-06-06T11:07:16	perf(store): extract shared serializer
+006063	2022-06-06T11:36:16	ci(deps): guard against empty payload
