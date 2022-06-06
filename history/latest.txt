@@ -1,1 +1,1 @@
-006085	2022-06-06T18:38:33	fix(store): add schema version field
+006086	2022-06-06T19:12:34	chore(build): pin dependency range
