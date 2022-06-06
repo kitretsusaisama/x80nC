@@ -1,1 +1,1 @@
-006074	2022-06-06T15:15:53	build(store): tighten input validation
+006075	2022-06-06T15:44:54	refactor(config): shorten critical section
