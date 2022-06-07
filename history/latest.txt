@@ -1,1 +1,1 @@
-006091	2022-06-07T12:05:48	docs(runtime): fix race in init order
+006092	2022-06-07T13:33:07	build(docs): drop deprecated option alias
