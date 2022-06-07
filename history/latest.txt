@@ -1,1 +1,1 @@
-006094	2022-06-07T17:53:53	style(runtime): cache resolved config
+006095	2022-06-07T18:46:41	build(store): reduce allocation in hot loop
