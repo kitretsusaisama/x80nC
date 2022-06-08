@@ -1,1 +1,1 @@
-006098	2022-06-08T12:43:19	fix(runtime): add bench for sort path
+006099	2022-06-08T12:48:48	fix(cli): simplify state machine
