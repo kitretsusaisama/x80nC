@@ -1,1 +1,1 @@
-006123	2022-06-08T16:11:06	test(store): simplify state machine
+006124	2022-06-08T16:26:08	fix(api): batch writes before flush
