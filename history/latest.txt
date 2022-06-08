@@ -1,1 +1,1 @@
-006100	2022-06-08T13:00:48	style(docs): normalise unicode input
+006101	2022-06-08T13:02:20	perf(cli): add integration fixture
