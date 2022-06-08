@@ -1,1 +1,1 @@
-006106	2022-06-08T13:37:23	fix(api): move constants to module
+006107	2022-06-08T13:46:04	feat(deps): document migration steps
