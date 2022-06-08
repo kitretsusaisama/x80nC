@@ -1,1 +1,1 @@
-006133	2022-06-08T17:55:25	chore(docs): reduce allocation in hot loop
+006134	2022-06-08T18:05:31	chore(core): split loader from parser
