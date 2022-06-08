@@ -1,1 +1,1 @@
-006099	2022-06-08T12:48:48	fix(cli): simplify state machine
+006100	2022-06-08T13:00:48	style(docs): normalise unicode input
