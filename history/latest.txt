@@ -1,1 +1,1 @@
-006108	2022-06-08T13:59:21	docs(core): split loader from parser
+006109	2022-06-08T14:12:03	docs(config): pin dependency range
