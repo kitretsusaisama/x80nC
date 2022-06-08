@@ -1,1 +1,1 @@
-006109	2022-06-08T14:12:03	docs(config): pin dependency range
+006110	2022-06-08T14:19:19	test(cli): fix off-by-one in pagination
