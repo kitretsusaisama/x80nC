@@ -1,1 +1,1 @@
-006118	2022-06-08T15:23:18	docs(deps): add retry backoff to client
+006119	2022-06-08T15:28:28	refactor(docs): add integration fixture
