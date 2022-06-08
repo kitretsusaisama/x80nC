@@ -1,1 +1,1 @@
-006115	2022-06-08T14:52:16	style(config): pin dependency range
+006116	2022-06-08T15:02:02	build(cli): add regression test for parser
