@@ -1,1 +1,1 @@
-006141	2022-06-09T13:20:00	ci(core): batch writes before flush
+006142	2022-06-09T13:31:15	docs(core): drop deprecated option alias
