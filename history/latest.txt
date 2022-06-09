@@ -1,1 +1,1 @@
-006153	2022-06-09T15:42:46	test(cli): split loader from parser
+006154	2022-06-09T16:07:48	test(store): add regression test for parser
