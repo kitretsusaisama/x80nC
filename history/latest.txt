@@ -1,1 +1,1 @@
-006142	2022-06-09T13:31:15	docs(core): drop deprecated option alias
+006143	2022-06-09T13:42:28	refactor(docs): split loader from parser
