@@ -1,1 +1,1 @@
-006157	2022-06-09T16:50:31	chore(runtime): align naming with spec
+006158	2022-06-09T16:58:43	build(config): add structured log fields
