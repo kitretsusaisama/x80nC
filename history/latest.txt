@@ -1,1 +1,1 @@
-006134	2022-06-08T18:05:31	chore(core): split loader from parser
+006135	2022-06-09T11:55:15	perf(core): surface parse errors early
