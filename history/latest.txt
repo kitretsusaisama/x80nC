@@ -1,1 +1,1 @@
-006161	2022-06-09T17:40:34	refactor(cli): verify checksum before write
+006162	2022-06-09T18:01:08	refactor(build): tighten input validation
