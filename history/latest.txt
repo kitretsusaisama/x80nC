@@ -1,1 +1,1 @@
-006156	2022-06-09T16:38:59	build(config): remove dead branch
+006157	2022-06-09T16:50:31	chore(runtime): align naming with spec
