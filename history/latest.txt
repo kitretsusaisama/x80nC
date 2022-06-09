@@ -1,1 +1,1 @@
-006148	2022-06-09T14:43:40	ci(core): make shutdown idempotent
+006149	2022-06-09T14:57:21	build(config): surface parse errors early
