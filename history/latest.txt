@@ -1,1 +1,1 @@
-006135	2022-06-09T11:55:15	perf(core): surface parse errors early
+006136	2022-06-09T12:06:28	perf(build): add missing null check
