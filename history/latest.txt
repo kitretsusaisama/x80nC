@@ -1,1 +1,1 @@
-006149	2022-06-09T14:57:21	build(config): surface parse errors early
+006150	2022-06-09T14:59:28	style(cli): tighten input validation
