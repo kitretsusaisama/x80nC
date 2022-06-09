@@ -1,1 +1,1 @@
-006143	2022-06-09T13:42:28	refactor(docs): split loader from parser
+006144	2022-06-09T13:45:39	perf(ui): cache resolved config
