@@ -1,1 +1,1 @@
-006146	2022-06-09T14:04:55	build(cli): move constants to module
+006147	2022-06-09T14:18:45	ci(runtime): align naming with spec
