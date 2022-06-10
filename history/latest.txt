@@ -1,1 +1,1 @@
-006168	2022-06-10T16:16:21	chore(cli): avoid double close
+006169	2022-06-10T18:02:25	refactor(config): document error codes
