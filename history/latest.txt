@@ -1,1 +1,1 @@
-006175	2022-06-11T16:52:51	fix(cli): extract shared serializer
+006176	2022-06-11T16:53:36	build(runtime): add regression test for parser
