@@ -1,1 +1,1 @@
-006174	2022-06-11T14:35:35	refactor(api): fix off-by-one in pagination
+006175	2022-06-11T16:52:51	fix(cli): extract shared serializer
