@@ -1,1 +1,1 @@
-006184	2022-06-12T21:49:56	style(deps): document migration steps
+006185	2022-06-12T22:52:43	refactor(store): shorten critical section
