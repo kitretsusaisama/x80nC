@@ -1,1 +1,1 @@
-006187	2022-06-13T12:49:47	build(core): remove dead branch
+006188	2022-06-13T13:13:54	build(deps): pin dependency range
