@@ -1,1 +1,1 @@
-006185	2022-06-12T22:52:43	refactor(store): shorten critical section
+006186	2022-06-13T12:15:38	perf(deps): add regression test for parser
