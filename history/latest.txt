@@ -1,1 +1,1 @@
-006191	2022-06-13T15:01:14	test(core): document migration steps
+006192	2022-06-13T15:35:13	perf(store): add compat shim
