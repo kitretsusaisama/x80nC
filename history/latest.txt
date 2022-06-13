@@ -1,1 +1,1 @@
-006190	2022-06-13T14:12:17	fix(cli): simplify state machine
+006191	2022-06-13T15:01:14	test(core): document migration steps
