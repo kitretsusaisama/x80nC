@@ -1,1 +1,1 @@
-006244	2022-06-14T20:23:17	perf(build): remove dead branch
+006245	2022-06-14T20:35:15	test(build): document migration steps
