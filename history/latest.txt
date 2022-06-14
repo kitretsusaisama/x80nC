@@ -1,1 +1,1 @@
-006206	2022-06-14T13:56:10	build(store): pin dependency range
+006207	2022-06-14T14:06:46	feat(runtime): replace magic number with constant
