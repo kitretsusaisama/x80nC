@@ -1,1 +1,1 @@
-006199	2022-06-14T12:25:51	feat(cli): batch writes before flush
+006200	2022-06-14T12:37:12	chore(build): add retry backoff to client
