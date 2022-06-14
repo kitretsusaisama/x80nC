@@ -1,1 +1,1 @@
-006219	2022-06-14T16:14:05	docs(ui): extract shared serializer
+006220	2022-06-14T16:18:27	feat(core): replace magic number with constant
