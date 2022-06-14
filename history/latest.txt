@@ -1,1 +1,1 @@
-006202	2022-06-14T13:01:04	feat(runtime): split loader from parser
+006203	2022-06-14T13:02:04	perf(store): cache resolved config
