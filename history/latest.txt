@@ -1,1 +1,1 @@
-006203	2022-06-14T13:02:04	perf(store): cache resolved config
+006204	2022-06-14T13:15:34	feat(build): tighten input validation
