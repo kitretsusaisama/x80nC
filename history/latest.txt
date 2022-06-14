@@ -1,1 +1,1 @@
-006217	2022-06-14T15:52:09	refactor(api): shorten critical section
+006218	2022-06-14T16:07:08	ci(ui): add guard for stale cursor
