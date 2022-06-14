@@ -1,1 +1,1 @@
-006240	2022-06-14T19:46:48	ci(core): remove dead branch
+006241	2022-06-14T19:49:11	style(core): fix off-by-one in pagination
