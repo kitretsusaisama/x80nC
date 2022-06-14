@@ -1,1 +1,1 @@
-006197	2022-06-13T17:40:55	feat(store): add missing null check
+006198	2022-06-14T12:13:11	fix(cli): add compat shim
