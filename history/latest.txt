@@ -1,1 +1,1 @@
-006255	2022-06-14T22:15:40	docs(store): surface parse errors early
+006256	2022-06-14T22:27:04	fix(build): simplify state machine
