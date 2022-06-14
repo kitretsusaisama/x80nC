@@ -1,1 +1,1 @@
-006209	2022-06-14T14:20:50	docs(store): add compat shim
+006210	2022-06-14T14:33:24	style(ui): fix off-by-one in pagination
