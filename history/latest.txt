@@ -1,1 +1,1 @@
-006205	2022-06-14T13:35:45	ci(deps): harden path normalisation
+006206	2022-06-14T13:56:10	build(store): pin dependency range
