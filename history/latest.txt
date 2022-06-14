@@ -1,1 +1,1 @@
-006234	2022-06-14T18:39:03	refactor(build): reduce allocation in hot loop
+006235	2022-06-14T18:53:52	build(build): pin dependency range
