@@ -1,1 +1,1 @@
-006254	2022-06-14T21:55:48	style(store): add compat shim
+006255	2022-06-14T22:15:40	docs(store): surface parse errors early
