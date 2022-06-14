@@ -1,1 +1,1 @@
-006208	2022-06-14T14:18:18	fix(docs): add structured log fields
+006209	2022-06-14T14:20:50	docs(store): add compat shim
