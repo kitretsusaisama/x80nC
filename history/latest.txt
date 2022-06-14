@@ -1,1 +1,1 @@
-006250	2022-06-14T21:19:17	perf(core): add timeout to outbound call
+006251	2022-06-14T21:33:41	perf(cli): simplify state machine
