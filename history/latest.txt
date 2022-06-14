@@ -1,1 +1,1 @@
-006198	2022-06-14T12:13:11	fix(cli): add compat shim
+006199	2022-06-14T12:25:51	feat(cli): batch writes before flush
