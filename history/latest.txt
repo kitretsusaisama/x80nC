@@ -1,1 +1,1 @@
-006253	2022-06-14T21:52:50	perf(core): verify checksum before write
+006254	2022-06-14T21:55:48	style(store): add compat shim
