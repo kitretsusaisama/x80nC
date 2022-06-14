@@ -1,1 +1,1 @@
-006237	2022-06-14T19:12:03	fix(api): bound queue growth
+006238	2022-06-14T19:29:09	style(api): add guard for stale cursor

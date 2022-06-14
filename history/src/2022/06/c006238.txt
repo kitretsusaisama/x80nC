@@ -1,0 +1,3 @@
+2022-06-14T19:29:09 style(api)
+style(api): add guard for stale cursor
+synthetic commit 6238/60000
