@@ -1,1 +1,1 @@
-006249	2022-06-14T21:09:26	feat(build): replace magic number with constant
+006250	2022-06-14T21:19:17	perf(core): add timeout to outbound call
