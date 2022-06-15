@@ -1,1 +1,1 @@
-006275	2022-06-15T11:43:14	ci(config): simplify state machine
+006276	2022-06-15T11:46:30	refactor(store): move constants to module
