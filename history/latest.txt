@@ -1,1 +1,1 @@
-006281	2022-06-15T12:29:07	docs(store): simplify state machine
+006282	2022-06-15T12:32:45	test(deps): tighten input validation
