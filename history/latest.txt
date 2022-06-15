@@ -1,1 +1,1 @@
-006298	2022-06-15T14:31:21	refactor(cli): collapse duplicate helpers
+006299	2022-06-15T14:33:06	feat(deps): pin dependency range
