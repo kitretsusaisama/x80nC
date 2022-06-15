@@ -1,1 +1,1 @@
-006273	2022-06-15T11:23:35	refactor(deps): add missing null check
+006274	2022-06-15T11:34:35	fix(store): add structured log fields
