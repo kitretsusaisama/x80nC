@@ -1,1 +1,1 @@
-006304	2022-06-15T15:11:18	fix(cli): simplify state machine
+006305	2022-06-15T15:24:14	fix(core): avoid double close
