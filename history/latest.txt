@@ -1,1 +1,1 @@
-006288	2022-06-15T13:16:42	refactor(ui): avoid double close
+006289	2022-06-15T13:18:58	feat(store): add missing null check
