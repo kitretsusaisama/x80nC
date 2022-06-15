@@ -1,1 +1,1 @@
-006285	2022-06-15T12:57:34	ci(docs): fix incorrect default
+006286	2022-06-15T13:02:29	style(deps): reduce allocation in hot loop
