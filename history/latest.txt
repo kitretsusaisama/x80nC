@@ -1,1 +1,1 @@
-006294	2022-06-15T13:48:15	test(deps): cache resolved config
+006295	2022-06-15T13:59:07	ci(build): surface parse errors early
