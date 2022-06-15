@@ -1,1 +1,1 @@
-006301	2022-06-15T14:50:40	docs(deps): pin dependency range
+006302	2022-06-15T14:58:27	perf(runtime): extract shared serializer
