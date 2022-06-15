@@ -1,1 +1,1 @@
-006267	2022-06-15T10:32:07	build(build): normalise unicode input
+006268	2022-06-15T10:46:46	ci(build): verify checksum before write
