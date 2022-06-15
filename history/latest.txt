@@ -1,1 +1,1 @@
-006286	2022-06-15T13:02:29	style(deps): reduce allocation in hot loop
+006287	2022-06-15T13:09:43	perf(api): drop deprecated option alias
