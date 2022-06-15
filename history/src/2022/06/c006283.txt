@@ -1,0 +1,3 @@
+2022-06-15T12:35:28 fix(config)
+fix(config): guard against empty payload
+synthetic commit 6283/60000
