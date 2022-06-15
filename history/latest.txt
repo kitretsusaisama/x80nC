@@ -1,1 +1,1 @@
-006268	2022-06-15T10:46:46	ci(build): verify checksum before write
+006269	2022-06-15T10:52:03	refactor(ui): drop deprecated option alias
