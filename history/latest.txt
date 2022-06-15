@@ -1,1 +1,1 @@
-006270	2022-06-15T10:56:58	chore(api): document migration steps
+006271	2022-06-15T11:09:25	ci(cli): make shutdown idempotent
