@@ -1,1 +1,1 @@
-006303	2022-06-15T15:05:00	build(core): add retry backoff to client
+006304	2022-06-15T15:11:18	fix(cli): simplify state machine
