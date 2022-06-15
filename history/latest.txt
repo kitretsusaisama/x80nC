@@ -1,1 +1,1 @@
-006295	2022-06-15T13:59:07	ci(build): surface parse errors early
+006296	2022-06-15T14:12:32	docs(docs): make shutdown idempotent
