@@ -1,1 +1,1 @@
-006279	2022-06-15T12:09:53	build(api): remove dead branch
+006280	2022-06-15T12:20:24	chore(cli): simplify state machine
