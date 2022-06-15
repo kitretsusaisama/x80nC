@@ -1,1 +1,1 @@
-006283	2022-06-15T12:35:28	fix(config): guard against empty payload
+006284	2022-06-15T12:49:30	feat(api): simplify state machine
