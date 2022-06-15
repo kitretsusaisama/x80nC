@@ -1,1 +1,1 @@
-006259	2022-06-15T09:20:58	feat(deps): move constants to module
+006260	2022-06-15T09:33:00	fix(deps): bound queue growth
