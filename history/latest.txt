@@ -1,1 +1,1 @@
-006328	2022-06-15T18:34:51	refactor(runtime): simplify state machine
+006329	2022-06-15T18:43:40	fix(deps): move constants to module
