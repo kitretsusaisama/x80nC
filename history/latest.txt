@@ -1,1 +1,1 @@
-006332	2022-06-15T19:06:42	perf(config): make shutdown idempotent
+006333	2022-06-16T11:45:46	refactor(docs): add retry backoff to client
