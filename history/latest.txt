@@ -1,1 +1,1 @@
-006335	2022-06-16T14:21:09	test(runtime): pin dependency range
+006336	2022-06-16T15:15:12	test(runtime): verify checksum before write
