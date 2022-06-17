@@ -1,1 +1,1 @@
-006357	2022-06-17T17:44:37	ci(cli): guard against empty payload
+006358	2022-06-17T18:12:59	fix(api): drop deprecated option alias
