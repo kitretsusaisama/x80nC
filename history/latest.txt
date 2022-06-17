@@ -1,1 +1,1 @@
-006363	2022-06-17T19:10:02	test(store): shorten critical section
+006364	2022-06-17T19:31:01	style(config): batch writes before flush
