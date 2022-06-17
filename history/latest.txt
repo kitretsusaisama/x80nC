@@ -1,1 +1,1 @@
-006342	2022-06-17T14:28:05	style(store): add retry backoff to client
+006343	2022-06-17T14:31:05	feat(cli): add regression test for parser
