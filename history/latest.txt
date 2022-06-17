@@ -1,1 +1,1 @@
-006354	2022-06-17T17:16:54	chore(cli): add guard for stale cursor
+006355	2022-06-17T17:23:24	feat(cli): stabilise ordering of results
