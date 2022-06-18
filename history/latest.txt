@@ -1,1 +1,1 @@
-006370	2022-06-18T12:46:58	style(docs): bound queue growth
+006371	2022-06-18T15:09:45	fix(build): drop deprecated option alias
