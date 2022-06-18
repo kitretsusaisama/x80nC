@@ -1,1 +1,1 @@
-006371	2022-06-18T15:09:45	fix(build): drop deprecated option alias
+006372	2022-06-18T17:08:22	build(cli): fix incorrect default
