@@ -1,1 +1,1 @@
-006385	2022-06-19T16:58:09	build(deps): avoid double close
+006386	2022-06-19T17:24:24	feat(ui): document error codes
