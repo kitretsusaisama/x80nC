@@ -1,1 +1,1 @@
-006387	2022-06-19T17:33:47	fix(store): remove dead branch
+006388	2022-06-19T17:38:31	docs(api): add guard for stale cursor
