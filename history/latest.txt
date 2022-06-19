@@ -1,1 +1,1 @@
-006388	2022-06-19T17:38:31	docs(api): add guard for stale cursor
+006389	2022-06-19T17:54:54	style(build): reduce allocation in hot loop
