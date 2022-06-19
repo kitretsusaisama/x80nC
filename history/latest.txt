@@ -1,1 +1,1 @@
-006377	2022-06-19T11:38:39	chore(deps): extract shared serializer
+006378	2022-06-19T11:58:41	refactor(core): surface parse errors early
