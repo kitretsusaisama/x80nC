@@ -1,1 +1,1 @@
-006393	2022-06-20T13:05:58	docs(core): add bench for sort path
+006394	2022-06-20T13:50:06	ci(cli): fix race in init order
