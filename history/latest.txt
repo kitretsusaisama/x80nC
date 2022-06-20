@@ -1,1 +1,1 @@
-006391	2022-06-19T18:52:27	feat(build): batch writes before flush
+006392	2022-06-20T11:50:25	test(core): make shutdown idempotent
