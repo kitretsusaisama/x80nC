@@ -1,1 +1,1 @@
-006394	2022-06-20T13:50:06	ci(cli): fix race in init order
+006395	2022-06-20T16:38:24	docs(core): surface parse errors early
