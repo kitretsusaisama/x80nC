@@ -1,1 +1,1 @@
-006446	2022-06-21T15:45:21	feat(build): shorten critical section
+006447	2022-06-21T15:50:50	perf(store): tighten input validation
