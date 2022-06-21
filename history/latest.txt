@@ -1,1 +1,1 @@
-006457	2022-06-21T16:26:29	feat(store): clean up unused imports
+006458	2022-06-21T16:32:36	docs(store): pin dependency range
