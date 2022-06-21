@@ -1,1 +1,1 @@
-006447	2022-06-21T15:50:50	perf(store): tighten input validation
+006448	2022-06-21T15:53:19	fix(runtime): verify checksum before write
