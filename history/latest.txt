@@ -1,1 +1,1 @@
-006467	2022-06-21T17:07:33	fix(api): bound queue growth
+006468	2022-06-21T17:12:48	feat(api): add schema version field
