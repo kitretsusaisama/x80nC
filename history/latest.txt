@@ -1,1 +1,1 @@
-006459	2022-06-21T16:37:43	refactor(store): replace magic number with constant
+006460	2022-06-21T16:42:11	chore(runtime): surface parse errors early
