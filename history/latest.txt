@@ -1,1 +1,1 @@
-006468	2022-06-21T17:12:48	feat(api): add schema version field
+006469	2022-06-21T17:16:36	ci(api): verify checksum before write
