@@ -1,1 +1,1 @@
-006417	2022-06-21T13:47:16	refactor(ui): add compat shim
+006418	2022-06-21T13:50:15	perf(store): avoid double close
