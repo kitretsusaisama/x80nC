@@ -1,1 +1,1 @@
-006420	2022-06-21T14:02:09	feat(core): add bench for sort path
+006421	2022-06-21T14:06:35	perf(cli): shorten critical section
