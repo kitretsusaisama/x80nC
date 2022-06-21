@@ -1,1 +1,1 @@
-006463	2022-06-21T16:51:36	style(ui): replace magic number with constant
+006464	2022-06-21T16:56:59	ci(cli): fix off-by-one in pagination
