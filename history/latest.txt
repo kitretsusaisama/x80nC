@@ -1,1 +1,1 @@
-006470	2022-06-21T17:23:35	refactor(cli): add bench for sort path
+006471	2022-06-21T17:25:56	ci(ui): pin dependency range
