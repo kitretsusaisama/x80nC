@@ -1,1 +1,1 @@
-006445	2022-06-21T15:43:24	fix(api): pin dependency range
+006446	2022-06-21T15:45:21	feat(build): shorten critical section
