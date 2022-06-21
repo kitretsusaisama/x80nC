@@ -1,1 +1,1 @@
-006450	2022-06-21T15:56:41	docs(config): cache resolved config
+006451	2022-06-21T16:02:45	refactor(cli): add schema version field
