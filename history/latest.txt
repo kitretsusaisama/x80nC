@@ -1,1 +1,1 @@
-006398	2022-06-21T12:40:49	perf(core): clean up unused imports
+006399	2022-06-21T12:45:43	feat(ui): extract shared serializer
