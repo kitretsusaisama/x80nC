@@ -1,1 +1,1 @@
-006404	2022-06-21T13:00:07	docs(ui): cache resolved config
+006405	2022-06-21T13:05:58	fix(runtime): guard against empty payload

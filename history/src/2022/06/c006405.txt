@@ -1,0 +1,3 @@
+2022-06-21T13:05:58 fix(runtime)
+fix(runtime): guard against empty payload
+synthetic commit 6405/60000
