@@ -1,1 +1,1 @@
-006448	2022-06-21T15:53:19	fix(runtime): verify checksum before write
+006449	2022-06-21T15:54:16	build(api): drop deprecated option alias
