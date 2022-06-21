@@ -1,1 +1,1 @@
-006429	2022-06-21T14:42:28	perf(api): document migration steps
+006430	2022-06-21T14:47:23	chore(build): tighten input validation
