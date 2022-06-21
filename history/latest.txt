@@ -1,1 +1,1 @@
-006421	2022-06-21T14:06:35	perf(cli): shorten critical section
+006422	2022-06-21T14:11:30	perf(api): replace magic number with constant
