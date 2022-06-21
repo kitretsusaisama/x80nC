@@ -1,1 +1,1 @@
-006443	2022-06-21T15:30:10	build(api): drop deprecated option alias
+006444	2022-06-21T15:36:21	perf(core): move constants to module
