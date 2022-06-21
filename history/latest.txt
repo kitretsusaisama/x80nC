@@ -1,1 +1,1 @@
-006461	2022-06-21T16:45:23	build(cli): simplify state machine
+006462	2022-06-21T16:50:19	docs(api): batch writes before flush
