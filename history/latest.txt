@@ -1,1 +1,1 @@
-006410	2022-06-21T13:23:14	perf(cli): fix race in init order
+006411	2022-06-21T13:29:43	build(deps): surface parse errors early
