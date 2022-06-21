@@ -1,1 +1,1 @@
-006431	2022-06-21T14:49:26	build(runtime): avoid double close
+006432	2022-06-21T14:51:12	build(store): tighten input validation
