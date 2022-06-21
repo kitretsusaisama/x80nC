@@ -1,1 +1,1 @@
-006449	2022-06-21T15:54:16	build(api): drop deprecated option alias
+006450	2022-06-21T15:56:41	docs(config): cache resolved config
