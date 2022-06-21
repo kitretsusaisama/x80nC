@@ -1,1 +1,1 @@
-006466	2022-06-21T17:06:09	fix(store): align naming with spec
+006467	2022-06-21T17:07:33	fix(api): bound queue growth
