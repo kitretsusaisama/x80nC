@@ -1,1 +1,1 @@
-006424	2022-06-21T14:23:19	ci(store): surface parse errors early
+006425	2022-06-21T14:24:38	perf(deps): bound queue growth
