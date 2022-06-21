@@ -1,1 +1,1 @@
-006409	2022-06-21T13:17:15	style(config): add structured log fields
+006410	2022-06-21T13:23:14	perf(cli): fix race in init order
