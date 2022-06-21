@@ -1,1 +1,1 @@
-006422	2022-06-21T14:11:30	perf(api): replace magic number with constant
+006423	2022-06-21T14:17:05	chore(docs): add guard for stale cursor
