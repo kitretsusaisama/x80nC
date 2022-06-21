@@ -1,1 +1,1 @@
-006439	2022-06-21T15:17:02	docs(cli): align naming with spec
+006440	2022-06-21T15:22:57	fix(cli): move constants to module

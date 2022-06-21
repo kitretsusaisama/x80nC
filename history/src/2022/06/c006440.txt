@@ -1,0 +1,3 @@
+2022-06-21T15:22:57 fix(cli)
+fix(cli): move constants to module
+synthetic commit 6440/60000
