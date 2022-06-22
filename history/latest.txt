@@ -1,1 +1,1 @@
-006494	2022-06-22T15:23:39	chore(ui): split loader from parser
+006495	2022-06-22T15:28:52	refactor(config): collapse duplicate helpers
