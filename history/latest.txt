@@ -1,1 +1,1 @@
-006477	2022-06-22T10:37:54	docs(runtime): verify checksum before write
+006478	2022-06-22T10:50:55	docs(ui): add guard for stale cursor
