@@ -1,1 +1,1 @@
-006496	2022-06-22T15:50:27	fix(store): collapse duplicate helpers
+006497	2022-06-22T16:15:20	docs(api): add missing null check
