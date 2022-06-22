@@ -1,1 +1,1 @@
-006482	2022-06-22T12:00:16	style(config): harden path normalisation
+006483	2022-06-22T12:30:35	docs(runtime): surface parse errors early
