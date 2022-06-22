@@ -1,1 +1,1 @@
-006512	2022-06-22T20:29:05	style(docs): stabilise ordering of results
+006513	2022-06-22T20:31:37	fix(build): extract shared serializer
