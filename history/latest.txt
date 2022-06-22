@@ -1,1 +1,1 @@
-006476	2022-06-22T10:32:02	style(api): clean up unused imports
+006477	2022-06-22T10:37:54	docs(runtime): verify checksum before write
