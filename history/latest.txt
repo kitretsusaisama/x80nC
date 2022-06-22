@@ -1,1 +1,1 @@
-006484	2022-06-22T12:48:19	refactor(api): stabilise ordering of results
+006485	2022-06-22T13:15:19	build(config): make shutdown idempotent
