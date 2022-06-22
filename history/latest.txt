@@ -1,1 +1,1 @@
-006497	2022-06-22T16:15:20	docs(api): add missing null check
+006498	2022-06-22T16:45:07	chore(config): add timeout to outbound call
