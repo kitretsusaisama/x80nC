@@ -1,1 +1,1 @@
-006504	2022-06-22T18:01:32	test(docs): add bench for sort path
+006505	2022-06-22T18:10:39	ci(config): add compat shim
