@@ -1,1 +1,1 @@
-006507	2022-06-22T18:51:19	build(ui): add retry backoff to client
+006508	2022-06-22T19:21:35	test(ui): document error codes
