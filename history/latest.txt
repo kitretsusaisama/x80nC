@@ -1,1 +1,1 @@
-006481	2022-06-22T11:35:12	build(store): avoid double close
+006482	2022-06-22T12:00:16	style(config): harden path normalisation
