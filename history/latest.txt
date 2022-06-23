@@ -1,1 +1,1 @@
-006570	2022-06-23T15:04:04	chore(config): fix incorrect default
+006571	2022-06-23T15:13:26	refactor(ui): add schema version field
