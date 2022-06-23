@@ -1,1 +1,1 @@
-006522	2022-06-23T09:58:39	test(core): normalise unicode input
+006523	2022-06-23T10:08:34	feat(core): add compat shim
