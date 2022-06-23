@@ -1,1 +1,1 @@
-006585	2022-06-23T16:37:07	refactor(ui): avoid double close
+006586	2022-06-23T16:42:52	build(cli): add guard for stale cursor
