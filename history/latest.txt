@@ -1,1 +1,1 @@
-006544	2022-06-23T12:15:40	ci(docs): pin dependency range
+006545	2022-06-23T12:26:59	build(docs): replace magic number with constant
