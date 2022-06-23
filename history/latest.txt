@@ -1,1 +1,1 @@
-006566	2022-06-23T14:33:24	feat(config): add schema version field
+006567	2022-06-23T14:42:14	feat(build): add regression test for parser
