@@ -1,1 +1,1 @@
-006575	2022-06-23T15:36:19	chore(ui): fix off-by-one in pagination
+006576	2022-06-23T15:41:36	docs(deps): reduce allocation in hot loop
