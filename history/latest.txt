@@ -1,1 +1,1 @@
-006519	2022-06-23T09:31:19	perf(ui): harden path normalisation
+006520	2022-06-23T09:41:50	fix(store): reduce allocation in hot loop
