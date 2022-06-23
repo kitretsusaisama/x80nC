@@ -1,1 +1,1 @@
-006577	2022-06-23T15:43:27	chore(core): fix race in init order
+006578	2022-06-23T15:50:23	ci(config): avoid double close
