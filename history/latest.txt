@@ -1,1 +1,1 @@
-006588	2022-06-23T16:52:45	fix(cli): align naming with spec
+006589	2022-06-23T17:03:56	test(config): simplify state machine
