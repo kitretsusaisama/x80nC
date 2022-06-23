@@ -1,1 +1,1 @@
-006546	2022-06-23T12:37:53	chore(deps): reduce allocation in hot loop
+006547	2022-06-23T12:45:18	docs(api): bound queue growth
