@@ -1,1 +1,1 @@
-006582	2022-06-23T16:20:55	perf(store): align naming with spec
+006583	2022-06-23T16:27:47	fix(ui): simplify state machine
