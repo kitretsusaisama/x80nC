@@ -1,1 +1,1 @@
-006572	2022-06-23T15:16:52	chore(ui): add retry backoff to client
+006573	2022-06-23T15:28:42	ci(build): simplify state machine
