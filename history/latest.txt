@@ -1,1 +1,1 @@
-006524	2022-06-23T10:09:25	style(docs): batch writes before flush
+006525	2022-06-23T10:20:24	test(config): fix race in init order
