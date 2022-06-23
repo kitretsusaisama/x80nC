@@ -1,1 +1,1 @@
-006547	2022-06-23T12:45:18	docs(api): bound queue growth
+006548	2022-06-23T12:54:23	test(api): avoid double close
