@@ -1,1 +1,1 @@
-006527	2022-06-23T10:30:37	chore(build): batch writes before flush
+006528	2022-06-23T10:34:00	fix(config): verify checksum before write
