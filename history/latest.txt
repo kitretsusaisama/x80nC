@@ -1,1 +1,1 @@
-006565	2022-06-23T14:27:20	perf(core): align naming with spec
+006566	2022-06-23T14:33:24	feat(config): add schema version field
