@@ -1,1 +1,1 @@
-006576	2022-06-23T15:41:36	docs(deps): reduce allocation in hot loop
+006577	2022-06-23T15:43:27	chore(core): fix race in init order
