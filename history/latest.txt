@@ -1,1 +1,1 @@
-006545	2022-06-23T12:26:59	build(docs): replace magic number with constant
+006546	2022-06-23T12:37:53	chore(deps): reduce allocation in hot loop
