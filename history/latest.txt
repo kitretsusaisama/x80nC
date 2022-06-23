@@ -1,1 +1,1 @@
-006553	2022-06-23T13:24:56	refactor(cli): document error codes
+006554	2022-06-23T13:31:01	ci(cli): add integration fixture
