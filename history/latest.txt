@@ -1,1 +1,1 @@
-006563	2022-06-23T14:17:10	style(store): add bench for sort path
+006564	2022-06-23T14:25:18	refactor(build): verify checksum before write
