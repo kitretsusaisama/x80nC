@@ -1,1 +1,1 @@
-006578	2022-06-23T15:50:23	ci(config): avoid double close
+006579	2022-06-23T16:01:21	ci(store): guard against empty payload
