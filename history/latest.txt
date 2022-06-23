@@ -1,1 +1,1 @@
-006593	2022-06-23T17:33:54	perf(ui): add missing null check
+006594	2022-06-23T17:38:33	build(cli): replace magic number with constant
