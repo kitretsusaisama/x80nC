@@ -1,1 +1,1 @@
-006571	2022-06-23T15:13:26	refactor(ui): add schema version field
+006572	2022-06-23T15:16:52	chore(ui): add retry backoff to client
