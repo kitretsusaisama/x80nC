@@ -1,1 +1,1 @@
-006586	2022-06-23T16:42:52	build(cli): add guard for stale cursor
+006587	2022-06-23T16:46:56	test(runtime): batch writes before flush
