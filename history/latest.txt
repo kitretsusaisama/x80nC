@@ -1,1 +1,1 @@
-006584	2022-06-23T16:29:26	chore(ui): align naming with spec
+006585	2022-06-23T16:37:07	refactor(ui): avoid double close
