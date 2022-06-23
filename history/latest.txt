@@ -1,1 +1,1 @@
-006552	2022-06-23T13:13:38	docs(cli): fix incorrect default
+006553	2022-06-23T13:24:56	refactor(cli): document error codes
