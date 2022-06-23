@@ -1,1 +1,1 @@
-006564	2022-06-23T14:25:18	refactor(build): verify checksum before write
+006565	2022-06-23T14:27:20	perf(core): align naming with spec
