@@ -1,1 +1,1 @@
-006523	2022-06-23T10:08:34	feat(core): add compat shim
+006524	2022-06-23T10:09:25	style(docs): batch writes before flush
