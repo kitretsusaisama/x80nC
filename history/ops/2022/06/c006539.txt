@@ -1,0 +1,3 @@
+2022-06-23T11:45:35 ci(api)
+ci(api): add guard for stale cursor
+synthetic commit 6539/60000
