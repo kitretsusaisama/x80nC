@@ -1,1 +1,1 @@
-006536	2022-06-23T11:24:41	ci(ui): fix off-by-one in pagination
+006537	2022-06-23T11:31:53	style(api): add integration fixture
