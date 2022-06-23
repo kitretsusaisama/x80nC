@@ -1,1 +1,1 @@
-006587	2022-06-23T16:46:56	test(runtime): batch writes before flush
+006588	2022-06-23T16:52:45	fix(cli): align naming with spec
