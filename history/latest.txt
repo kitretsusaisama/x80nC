@@ -1,1 +1,1 @@
-006595	2022-06-24T10:28:01	refactor(deps): verify checksum before write
+006596	2022-06-24T13:21:57	docs(config): fix race in init order
