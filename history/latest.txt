@@ -1,1 +1,1 @@
-006599	2022-06-24T19:37:04	build(docs): cache resolved config
+006600	2022-06-24T22:10:17	style(deps): avoid double close
