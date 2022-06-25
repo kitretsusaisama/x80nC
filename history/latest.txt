@@ -1,1 +1,1 @@
-006606	2022-06-25T12:40:41	style(cli): extract shared serializer
+006607	2022-06-25T13:25:28	docs(config): tighten input validation
