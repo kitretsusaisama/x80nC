@@ -1,1 +1,1 @@
-006622	2022-06-25T20:26:27	docs(docs): fix incorrect default
+006623	2022-06-25T21:06:37	docs(store): add schema version field
