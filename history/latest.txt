@@ -1,1 +1,1 @@
-006600	2022-06-24T22:10:17	style(deps): avoid double close
+006601	2022-06-25T10:03:11	refactor(cli): add schema version field
