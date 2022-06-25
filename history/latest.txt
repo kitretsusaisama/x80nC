@@ -1,1 +1,1 @@
-006605	2022-06-25T12:35:22	feat(core): make shutdown idempotent
+006606	2022-06-25T12:40:41	style(cli): extract shared serializer
