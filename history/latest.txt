@@ -1,1 +1,1 @@
-006613	2022-06-25T16:06:32	docs(config): collapse duplicate helpers
+006614	2022-06-25T16:56:43	refactor(docs): add guard for stale cursor
