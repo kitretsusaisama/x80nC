@@ -1,1 +1,1 @@
-006614	2022-06-25T16:56:43	refactor(docs): add guard for stale cursor
+006615	2022-06-25T17:03:47	docs(runtime): add integration fixture
