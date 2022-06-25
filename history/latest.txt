@@ -1,1 +1,1 @@
-006610	2022-06-25T15:14:52	perf(config): fix incorrect default
+006611	2022-06-25T15:42:20	ci(ui): add regression test for parser
