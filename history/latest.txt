@@ -1,1 +1,1 @@
-006618	2022-06-25T18:48:09	feat(deps): align naming with spec
+006619	2022-06-25T19:04:17	build(api): fix incorrect default
