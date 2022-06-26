@@ -1,1 +1,1 @@
-006625	2022-06-26T11:29:05	build(build): add schema version field
+006626	2022-06-26T13:16:31	perf(docs): surface parse errors early
