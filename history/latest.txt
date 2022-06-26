@@ -1,1 +1,1 @@
-006626	2022-06-26T13:16:31	perf(docs): surface parse errors early
+006627	2022-06-26T13:56:33	chore(deps): add retry backoff to client
