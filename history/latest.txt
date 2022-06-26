@@ -1,1 +1,1 @@
-006624	2022-06-25T21:53:19	refactor(store): bound queue growth
+006625	2022-06-26T11:29:05	build(build): add schema version field
