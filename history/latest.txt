@@ -1,1 +1,1 @@
-006645	2022-06-27T16:40:46	fix(deps): stabilise ordering of results
+006646	2022-06-27T17:05:33	ci(store): cache resolved config
