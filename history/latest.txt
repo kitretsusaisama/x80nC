@@ -1,1 +1,1 @@
-006632	2022-06-27T12:28:58	feat(runtime): add schema version field
+006633	2022-06-27T12:31:36	refactor(deps): add compat shim
