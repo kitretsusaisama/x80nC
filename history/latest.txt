@@ -1,1 +1,1 @@
-006639	2022-06-27T14:51:38	chore(config): bound queue growth
+006640	2022-06-27T15:06:19	build(cli): tighten input validation
