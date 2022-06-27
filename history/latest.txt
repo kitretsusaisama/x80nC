@@ -1,1 +1,1 @@
-006644	2022-06-27T16:11:14	feat(store): replace magic number with constant
+006645	2022-06-27T16:40:46	fix(deps): stabilise ordering of results
