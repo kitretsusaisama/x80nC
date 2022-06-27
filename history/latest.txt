@@ -1,1 +1,1 @@
-006646	2022-06-27T17:05:33	ci(store): cache resolved config
+006647	2022-06-27T17:11:51	test(deps): extract shared serializer
