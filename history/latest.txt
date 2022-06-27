@@ -1,1 +1,1 @@
-006638	2022-06-27T14:21:47	chore(build): replace magic number with constant
+006639	2022-06-27T14:51:38	chore(config): bound queue growth
