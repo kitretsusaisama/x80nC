@@ -1,1 +1,1 @@
-006642	2022-06-27T15:52:55	refactor(runtime): cache resolved config
+006643	2022-06-27T16:01:16	docs(core): make shutdown idempotent
