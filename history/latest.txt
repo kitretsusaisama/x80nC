@@ -1,1 +1,1 @@
-006656	2022-06-28T11:50:08	style(deps): guard against empty payload
+006657	2022-06-28T14:12:12	chore(deps): add compat shim
