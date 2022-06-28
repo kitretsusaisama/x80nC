@@ -1,1 +1,1 @@
-006655	2022-06-28T10:33:00	fix(config): make shutdown idempotent
+006656	2022-06-28T11:50:08	style(deps): guard against empty payload
