@@ -1,1 +1,1 @@
-006654	2022-06-27T19:04:35	perf(deps): document migration steps
+006655	2022-06-28T10:33:00	fix(config): make shutdown idempotent
