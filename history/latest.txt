@@ -1,1 +1,1 @@
-006688	2022-06-29T16:10:10	style(deps): tighten input validation
+006689	2022-06-29T16:19:05	feat(build): surface parse errors early
