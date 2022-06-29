@@ -1,1 +1,1 @@
-006686	2022-06-29T16:01:49	refactor(deps): add missing null check
+006687	2022-06-29T16:05:39	ci(ui): tighten input validation
