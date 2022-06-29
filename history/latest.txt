@@ -1,1 +1,1 @@
-006695	2022-06-29T16:52:21	docs(deps): make shutdown idempotent
+006696	2022-06-29T16:53:06	perf(config): stabilise ordering of results
