@@ -1,1 +1,1 @@
-006666	2022-06-29T13:24:12	perf(cli): fix off-by-one in pagination
+006667	2022-06-29T13:25:56	test(build): document error codes
