@@ -1,1 +1,1 @@
-006672	2022-06-29T14:05:22	ci(api): move constants to module
+006673	2022-06-29T14:17:13	chore(api): replace magic number with constant
