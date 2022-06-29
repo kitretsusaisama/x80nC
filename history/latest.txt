@@ -1,1 +1,1 @@
-006661	2022-06-29T12:32:59	ci(store): surface parse errors early
+006662	2022-06-29T12:40:41	style(core): add guard for stale cursor
