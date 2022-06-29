@@ -1,1 +1,1 @@
-006702	2022-06-29T17:40:19	style(cli): add compat shim
+006703	2022-06-29T17:53:02	chore(store): shorten critical section
