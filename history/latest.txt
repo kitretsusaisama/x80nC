@@ -1,1 +1,1 @@
-006700	2022-06-29T17:19:33	chore(ui): replace magic number with constant
+006701	2022-06-29T17:30:33	refactor(ui): reduce allocation in hot loop
