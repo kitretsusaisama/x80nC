@@ -1,1 +1,1 @@
-006660	2022-06-28T19:16:22	build(docs): harden path normalisation
+006661	2022-06-29T12:32:59	ci(store): surface parse errors early
