@@ -1,1 +1,1 @@
-006709	2022-06-29T18:40:04	test(cli): verify checksum before write
+006710	2022-06-29T18:40:49	build(cli): add retry backoff to client
