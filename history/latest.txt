@@ -1,1 +1,1 @@
-006705	2022-06-29T18:09:35	feat(docs): replace magic number with constant
+006706	2022-06-29T18:18:18	build(runtime): add bench for sort path
