@@ -1,1 +1,1 @@
-006663	2022-06-29T12:52:58	ci(build): add integration fixture
+006664	2022-06-29T13:05:42	build(config): add guard for stale cursor
