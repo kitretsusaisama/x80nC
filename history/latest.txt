@@ -1,1 +1,1 @@
-006662	2022-06-29T12:40:41	style(core): add guard for stale cursor
+006663	2022-06-29T12:52:58	ci(build): add integration fixture
