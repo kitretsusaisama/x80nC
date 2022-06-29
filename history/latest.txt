@@ -1,1 +1,1 @@
-006708	2022-06-29T18:31:44	style(build): collapse duplicate helpers
+006709	2022-06-29T18:40:04	test(cli): verify checksum before write
