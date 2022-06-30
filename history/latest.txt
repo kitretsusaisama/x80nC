@@ -1,1 +1,1 @@
-006715	2022-06-29T19:25:41	build(api): add missing null check
+006716	2022-06-30T12:28:33	fix(config): add schema version field
