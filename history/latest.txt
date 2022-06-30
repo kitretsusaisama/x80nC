@@ -1,1 +1,1 @@
-006720	2022-06-30T19:56:04	test(api): add compat shim
+006721	2022-06-30T20:23:37	perf(deps): move constants to module
