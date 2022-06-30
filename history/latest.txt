@@ -1,1 +1,1 @@
-006716	2022-06-30T12:28:33	fix(config): add schema version field
+006717	2022-06-30T14:38:14	ci(cli): batch writes before flush
