@@ -1,1 +1,1 @@
-006724	2022-07-01T13:39:17	refactor(build): document migration steps
+006725	2022-07-01T14:01:28	test(build): move constants to module
