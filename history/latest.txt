@@ -1,1 +1,1 @@
-006731	2022-07-01T15:49:53	refactor(cli): stabilise ordering of results
+006732	2022-07-01T16:06:11	style(cli): make shutdown idempotent
