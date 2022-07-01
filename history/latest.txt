@@ -1,1 +1,1 @@
-006737	2022-07-01T18:17:18	perf(cli): document migration steps
+006738	2022-07-01T18:21:01	test(cli): shorten critical section
