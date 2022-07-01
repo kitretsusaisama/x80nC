@@ -1,1 +1,1 @@
-006742	2022-07-01T19:19:41	build(deps): guard against empty payload
+006743	2022-07-01T20:00:44	fix(store): simplify state machine
