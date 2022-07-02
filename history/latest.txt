@@ -1,1 +1,1 @@
-006745	2022-07-02T12:20:55	style(runtime): cache resolved config
+006746	2022-07-02T12:44:02	build(core): add missing null check
