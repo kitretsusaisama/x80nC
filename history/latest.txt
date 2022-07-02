@@ -1,1 +1,1 @@
-006754	2022-07-02T17:24:42	docs(ui): batch writes before flush
+006755	2022-07-02T17:49:52	ci(core): pin dependency range
