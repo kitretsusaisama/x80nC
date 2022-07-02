@@ -1,1 +1,1 @@
-006743	2022-07-01T20:00:44	fix(store): simplify state machine
+006744	2022-07-02T11:14:41	fix(ui): add regression test for parser
