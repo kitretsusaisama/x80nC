@@ -1,1 +1,1 @@
-006746	2022-07-02T12:44:02	build(core): add missing null check
+006747	2022-07-02T13:40:08	feat(core): add retry backoff to client
