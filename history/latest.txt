@@ -1,1 +1,1 @@
-006749	2022-07-02T14:44:22	fix(runtime): add integration fixture
+006750	2022-07-02T15:36:15	style(build): add guard for stale cursor
