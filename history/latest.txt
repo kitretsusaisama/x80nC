@@ -1,1 +1,1 @@
-006755	2022-07-02T17:49:52	ci(core): pin dependency range
+006756	2022-07-02T18:33:57	chore(ui): add missing null check
