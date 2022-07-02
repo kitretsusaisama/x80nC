@@ -1,1 +1,1 @@
-006747	2022-07-02T13:40:08	feat(core): add retry backoff to client
+006748	2022-07-02T14:14:35	docs(core): shorten critical section
