@@ -1,1 +1,1 @@
-006744	2022-07-02T11:14:41	fix(ui): add regression test for parser
+006745	2022-07-02T12:20:55	style(runtime): cache resolved config
