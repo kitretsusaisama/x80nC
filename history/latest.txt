@@ -1,1 +1,1 @@
-006787	2022-07-03T21:03:47	ci(store): make shutdown idempotent
+006788	2022-07-03T21:28:48	test(config): make shutdown idempotent
