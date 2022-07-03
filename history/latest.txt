@@ -1,1 +1,1 @@
-006783	2022-07-03T19:40:07	ci(config): verify checksum before write
+006784	2022-07-03T19:56:48	refactor(store): align naming with spec
