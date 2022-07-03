@@ -1,1 +1,1 @@
-006775	2022-07-03T17:23:31	refactor(store): stabilise ordering of results
+006776	2022-07-03T17:32:14	fix(docs): fix race in init order
