@@ -1,1 +1,1 @@
-006769	2022-07-03T14:52:43	ci(deps): document error codes
+006770	2022-07-03T15:22:17	docs(deps): move constants to module
