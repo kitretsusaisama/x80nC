@@ -1,1 +1,1 @@
-006788	2022-07-03T21:28:48	test(config): make shutdown idempotent
+006789	2022-07-03T21:45:44	fix(config): add regression test for parser
