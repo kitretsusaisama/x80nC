@@ -1,1 +1,1 @@
-006786	2022-07-03T20:46:33	perf(cli): fix off-by-one in pagination
+006787	2022-07-03T21:03:47	ci(store): make shutdown idempotent
