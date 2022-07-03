@@ -1,1 +1,1 @@
-006772	2022-07-03T16:32:26	docs(deps): add integration fixture
+006773	2022-07-03T16:38:06	docs(store): add timeout to outbound call
