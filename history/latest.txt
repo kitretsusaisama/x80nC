@@ -1,1 +1,1 @@
-006764	2022-07-03T13:18:51	build(runtime): harden path normalisation
+006765	2022-07-03T13:51:08	perf(api): shorten critical section
