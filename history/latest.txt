@@ -1,1 +1,1 @@
-006756	2022-07-02T18:33:57	chore(ui): add missing null check
+006757	2022-07-03T11:44:36	ci(store): verify checksum before write
