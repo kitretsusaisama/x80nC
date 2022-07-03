@@ -1,1 +1,1 @@
-006773	2022-07-03T16:38:06	docs(store): add timeout to outbound call
+006774	2022-07-03T17:04:40	fix(runtime): add structured log fields
