@@ -1,1 +1,1 @@
-006795	2022-07-04T16:24:48	perf(deps): surface parse errors early
+006796	2022-07-04T19:08:27	refactor(cli): extract shared serializer
