@@ -1,1 +1,1 @@
-006791	2022-07-04T10:02:08	perf(store): fix incorrect default
+006792	2022-07-04T11:31:59	chore(deps): drop deprecated option alias
