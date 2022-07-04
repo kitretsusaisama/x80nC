@@ -1,1 +1,1 @@
-006794	2022-07-04T14:38:07	build(ui): add regression test for parser
+006795	2022-07-04T16:24:48	perf(deps): surface parse errors early
