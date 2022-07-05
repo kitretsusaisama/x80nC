@@ -1,1 +1,1 @@
-006830	2022-07-05T14:50:56	chore(core): bound queue growth
+006831	2022-07-05T14:59:35	chore(cli): fix race in init order
