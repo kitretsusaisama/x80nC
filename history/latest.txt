@@ -1,1 +1,1 @@
-006823	2022-07-05T13:55:24	docs(config): add guard for stale cursor
+006824	2022-07-05T14:02:40	build(deps): fix race in init order
