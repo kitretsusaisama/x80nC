@@ -1,1 +1,1 @@
-006817	2022-07-05T13:15:31	docs(core): verify checksum before write
+006818	2022-07-05T13:21:07	docs(core): replace magic number with constant
