@@ -1,1 +1,1 @@
-006863	2022-07-05T18:25:17	perf(config): remove dead branch
+006864	2022-07-05T18:31:18	docs(store): batch writes before flush
