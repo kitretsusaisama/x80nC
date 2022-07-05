@@ -1,1 +1,1 @@
-006851	2022-07-05T16:50:10	test(cli): add guard for stale cursor
+006852	2022-07-05T16:52:45	build(ui): normalise unicode input
