@@ -1,1 +1,1 @@
-006839	2022-07-05T15:51:24	refactor(deps): tighten input validation
+006840	2022-07-05T15:56:37	chore(runtime): pin dependency range
