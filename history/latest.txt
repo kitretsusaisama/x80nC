@@ -1,1 +1,1 @@
-006852	2022-07-05T16:52:45	build(ui): normalise unicode input
+006853	2022-07-05T16:59:18	build(config): add schema version field
