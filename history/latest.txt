@@ -1,1 +1,1 @@
-006828	2022-07-05T14:36:24	ci(build): add regression test for parser
+006829	2022-07-05T14:48:02	chore(build): move constants to module
