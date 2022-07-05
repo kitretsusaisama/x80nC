@@ -1,1 +1,1 @@
-006797	2022-07-05T11:22:29	test(config): guard against empty payload
+006798	2022-07-05T11:29:17	feat(docs): add compat shim
