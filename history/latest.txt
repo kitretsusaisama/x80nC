@@ -1,1 +1,1 @@
-006835	2022-07-05T15:28:13	build(config): tighten input validation
+006836	2022-07-05T15:29:32	feat(cli): move constants to module
