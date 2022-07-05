@@ -1,1 +1,1 @@
-006850	2022-07-05T16:48:34	test(core): add retry backoff to client
+006851	2022-07-05T16:50:10	test(cli): add guard for stale cursor
