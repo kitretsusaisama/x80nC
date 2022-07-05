@@ -1,1 +1,1 @@
-006847	2022-07-05T16:35:49	fix(runtime): add compat shim
+006848	2022-07-05T16:41:48	refactor(store): batch writes before flush

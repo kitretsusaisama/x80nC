@@ -1,0 +1,3 @@
+2022-07-05T16:41:48 refactor(store)
+refactor(store): batch writes before flush
+synthetic commit 6848/60000
