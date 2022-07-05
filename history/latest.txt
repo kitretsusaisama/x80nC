@@ -1,1 +1,1 @@
-006827	2022-07-05T14:25:49	fix(api): document migration steps
+006828	2022-07-05T14:36:24	ci(build): add regression test for parser
