@@ -1,1 +1,1 @@
-006837	2022-07-05T15:32:44	refactor(store): add guard for stale cursor
+006838	2022-07-05T15:39:14	perf(build): pin dependency range
