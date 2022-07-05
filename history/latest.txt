@@ -1,1 +1,1 @@
-006815	2022-07-05T13:01:36	chore(config): verify checksum before write
+006816	2022-07-05T13:13:16	ci(cli): verify checksum before write
