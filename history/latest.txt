@@ -1,1 +1,1 @@
-006842	2022-07-05T16:03:31	fix(ui): fix off-by-one in pagination
+006843	2022-07-05T16:10:12	fix(ui): replace magic number with constant
