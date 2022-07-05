@@ -1,1 +1,1 @@
-006858	2022-07-05T17:43:50	fix(runtime): batch writes before flush
+006859	2022-07-05T17:55:12	test(runtime): simplify state machine
