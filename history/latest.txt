@@ -1,1 +1,1 @@
-006813	2022-07-05T12:46:05	docs(store): align naming with spec
+006814	2022-07-05T12:55:37	fix(docs): batch writes before flush
