@@ -1,1 +1,1 @@
-006854	2022-07-05T17:10:03	fix(api): fix off-by-one in pagination
+006855	2022-07-05T17:17:25	chore(config): move constants to module
