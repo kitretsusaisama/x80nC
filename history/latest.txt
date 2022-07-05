@@ -1,1 +1,1 @@
-006870	2022-07-05T19:14:09	chore(build): bound queue growth
+006871	2022-07-05T19:15:31	docs(cli): add schema version field
