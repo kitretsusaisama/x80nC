@@ -1,1 +1,1 @@
-006832	2022-07-05T15:07:55	refactor(docs): split loader from parser
+006833	2022-07-05T15:09:56	docs(runtime): reduce allocation in hot loop
