@@ -1,1 +1,1 @@
-006859	2022-07-05T17:55:12	test(runtime): simplify state machine
+006860	2022-07-05T17:59:20	refactor(build): pin dependency range
