@@ -1,1 +1,1 @@
-006855	2022-07-05T17:17:25	chore(config): move constants to module
+006856	2022-07-05T17:25:46	chore(docs): add retry backoff to client
