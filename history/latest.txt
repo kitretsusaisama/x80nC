@@ -1,1 +1,1 @@
-006821	2022-07-05T13:36:53	refactor(core): add compat shim
+006822	2022-07-05T13:43:19	refactor(deps): guard against empty payload
