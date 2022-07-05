@@ -1,1 +1,1 @@
-006836	2022-07-05T15:29:32	feat(cli): move constants to module
+006837	2022-07-05T15:32:44	refactor(store): add guard for stale cursor
