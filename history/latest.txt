@@ -1,1 +1,1 @@
-006824	2022-07-05T14:02:40	build(deps): fix race in init order
+006825	2022-07-05T14:14:21	build(store): replace magic number with constant
