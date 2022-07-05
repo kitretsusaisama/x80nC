@@ -1,1 +1,1 @@
-006843	2022-07-05T16:10:12	fix(ui): replace magic number with constant
+006844	2022-07-05T16:15:29	chore(cli): verify checksum before write
