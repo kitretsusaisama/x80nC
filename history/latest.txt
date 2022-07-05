@@ -1,1 +1,1 @@
-006825	2022-07-05T14:14:21	build(store): replace magic number with constant
+006826	2022-07-05T14:20:33	docs(docs): add bench for sort path
