@@ -1,1 +1,1 @@
-006838	2022-07-05T15:39:14	perf(build): pin dependency range
+006839	2022-07-05T15:51:24	refactor(deps): tighten input validation
