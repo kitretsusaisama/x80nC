@@ -1,1 +1,1 @@
-006808	2022-07-05T12:29:59	perf(cli): add missing null check
+006809	2022-07-05T12:33:43	docs(build): shorten critical section
