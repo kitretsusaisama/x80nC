@@ -1,1 +1,1 @@
-006846	2022-07-05T16:27:27	fix(store): verify checksum before write
+006847	2022-07-05T16:35:49	fix(runtime): add compat shim
