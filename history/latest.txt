@@ -1,1 +1,1 @@
-006907	2022-07-06T13:56:29	chore(ui): shorten critical section
+006908	2022-07-06T14:02:21	docs(runtime): avoid double close
