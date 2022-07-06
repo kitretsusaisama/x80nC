@@ -1,1 +1,1 @@
-006924	2022-07-06T15:52:12	ci(docs): split loader from parser
+006925	2022-07-06T15:57:13	ci(api): batch writes before flush
