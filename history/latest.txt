@@ -1,1 +1,1 @@
-006935	2022-07-06T17:12:38	refactor(core): remove dead branch
+006936	2022-07-06T17:15:28	feat(core): add structured log fields
