@@ -1,1 +1,1 @@
-006939	2022-07-06T17:47:05	fix(core): add retry backoff to client
+006940	2022-07-06T17:52:49	fix(api): add schema version field
