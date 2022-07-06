@@ -1,1 +1,1 @@
-006930	2022-07-06T16:32:01	docs(docs): clean up unused imports
+006931	2022-07-06T16:41:09	ci(store): add guard for stale cursor
