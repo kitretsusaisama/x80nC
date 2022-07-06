@@ -1,1 +1,1 @@
-006898	2022-07-06T13:04:25	style(core): add bench for sort path
+006899	2022-07-06T13:12:49	fix(runtime): surface parse errors early
