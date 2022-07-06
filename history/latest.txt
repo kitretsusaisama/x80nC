@@ -1,1 +1,1 @@
-006914	2022-07-06T14:49:59	build(core): avoid double close
+006915	2022-07-06T15:00:27	test(ui): avoid double close
