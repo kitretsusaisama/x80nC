@@ -1,1 +1,1 @@
-006933	2022-07-06T16:55:07	refactor(cli): add guard for stale cursor
+006934	2022-07-06T16:59:29	docs(config): simplify state machine
