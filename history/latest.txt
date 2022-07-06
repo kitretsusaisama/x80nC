@@ -1,1 +1,1 @@
-006901	2022-07-06T13:21:54	style(config): drop deprecated option alias
+006902	2022-07-06T13:25:19	style(build): fix incorrect default
