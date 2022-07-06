@@ -1,1 +1,1 @@
-006876	2022-07-06T10:31:13	ci(store): shorten critical section
+006877	2022-07-06T10:42:11	chore(deps): add guard for stale cursor
