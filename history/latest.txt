@@ -1,1 +1,1 @@
-006940	2022-07-06T17:52:49	fix(api): add schema version field
+006941	2022-07-06T18:03:05	build(store): add regression test for parser
