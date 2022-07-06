@@ -1,1 +1,1 @@
-006905	2022-07-06T13:41:40	perf(store): batch writes before flush
+006906	2022-07-06T13:55:18	build(docs): add retry backoff to client
