@@ -1,1 +1,1 @@
-006893	2022-07-06T12:29:16	docs(store): align naming with spec
+006894	2022-07-06T12:37:51	test(core): reduce allocation in hot loop
