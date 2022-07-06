@@ -1,1 +1,1 @@
-006904	2022-07-06T13:32:22	perf(api): add structured log fields
+006905	2022-07-06T13:41:40	perf(store): batch writes before flush
