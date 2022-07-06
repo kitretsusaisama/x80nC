@@ -1,1 +1,1 @@
-006900	2022-07-06T13:16:57	build(config): add timeout to outbound call
+006901	2022-07-06T13:21:54	style(config): drop deprecated option alias
