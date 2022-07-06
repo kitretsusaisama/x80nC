@@ -1,1 +1,1 @@
-006938	2022-07-06T17:38:35	docs(docs): document migration steps
+006939	2022-07-06T17:47:05	fix(core): add retry backoff to client
