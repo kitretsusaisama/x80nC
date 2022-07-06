@@ -1,1 +1,1 @@
-006915	2022-07-06T15:00:27	test(ui): avoid double close
+006916	2022-07-06T15:08:11	build(runtime): verify checksum before write
