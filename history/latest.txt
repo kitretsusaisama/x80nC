@@ -1,1 +1,1 @@
-006941	2022-07-06T18:03:05	build(store): add regression test for parser
+006942	2022-07-06T18:08:00	feat(cli): add schema version field
