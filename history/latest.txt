@@ -1,1 +1,1 @@
-006920	2022-07-06T15:21:19	perf(core): guard against empty payload
+006921	2022-07-06T15:23:03	fix(docs): document error codes
