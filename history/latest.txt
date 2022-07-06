@@ -1,1 +1,1 @@
-006883	2022-07-06T11:05:12	build(build): fix incorrect default
+006884	2022-07-06T11:10:42	build(api): move constants to module
