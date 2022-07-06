@@ -1,1 +1,1 @@
-006878	2022-07-06T10:44:04	test(core): align naming with spec
+006879	2022-07-06T10:50:21	refactor(api): collapse duplicate helpers
