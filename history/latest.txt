@@ -1,1 +1,1 @@
-006918	2022-07-06T15:11:28	refactor(core): make shutdown idempotent
+006919	2022-07-06T15:14:47	chore(cli): bound queue growth
