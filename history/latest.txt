@@ -1,1 +1,1 @@
-006873	2022-07-06T10:05:00	docs(deps): verify checksum before write
+006874	2022-07-06T10:17:16	perf(core): cache resolved config
