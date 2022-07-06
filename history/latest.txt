@@ -1,1 +1,1 @@
-006937	2022-07-06T17:25:14	perf(store): make shutdown idempotent
+006938	2022-07-06T17:38:35	docs(docs): document migration steps
