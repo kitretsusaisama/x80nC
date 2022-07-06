@@ -1,1 +1,1 @@
-006919	2022-07-06T15:14:47	chore(cli): bound queue growth
+006920	2022-07-06T15:21:19	perf(core): guard against empty payload
