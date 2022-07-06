@@ -1,1 +1,1 @@
-006872	2022-07-06T09:52:48	style(core): collapse duplicate helpers
+006873	2022-07-06T10:05:00	docs(deps): verify checksum before write
