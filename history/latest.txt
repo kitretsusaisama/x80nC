@@ -1,1 +1,1 @@
-006880	2022-07-06T10:51:46	style(cli): drop deprecated option alias
+006881	2022-07-06T10:55:54	docs(docs): avoid double close
