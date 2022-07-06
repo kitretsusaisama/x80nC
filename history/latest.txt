@@ -1,1 +1,1 @@
-006913	2022-07-06T14:39:30	perf(api): pin dependency range
+006914	2022-07-06T14:49:59	build(core): avoid double close
