@@ -1,0 +1,3 @@
+2022-07-06T14:24:20 perf(api)
+perf(api): batch writes before flush
+synthetic commit 6910/60000

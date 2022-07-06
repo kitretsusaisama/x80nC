@@ -1,1 +1,1 @@
-006909	2022-07-06T14:11:27	perf(store): harden path normalisation
+006910	2022-07-06T14:24:20	perf(api): batch writes before flush
