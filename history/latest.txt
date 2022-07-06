@@ -1,1 +1,1 @@
-006932	2022-07-06T16:45:26	style(core): fix off-by-one in pagination
+006933	2022-07-06T16:55:07	refactor(cli): add guard for stale cursor
