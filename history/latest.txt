@@ -1,1 +1,1 @@
-006934	2022-07-06T16:59:29	docs(config): simplify state machine
+006935	2022-07-06T17:12:38	refactor(core): remove dead branch
