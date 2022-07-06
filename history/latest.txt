@@ -1,1 +1,1 @@
-006912	2022-07-06T14:33:59	build(core): add retry backoff to client
+006913	2022-07-06T14:39:30	perf(api): pin dependency range
