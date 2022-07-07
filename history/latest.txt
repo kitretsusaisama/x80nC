@@ -1,1 +1,1 @@
-006944	2022-07-07T11:17:39	ci(api): add missing null check
+006945	2022-07-07T13:12:33	docs(store): stabilise ordering of results
