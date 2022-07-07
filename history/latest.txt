@@ -1,1 +1,1 @@
-006946	2022-07-07T16:24:29	chore(core): drop deprecated option alias
+006947	2022-07-07T16:46:00	chore(api): batch writes before flush
