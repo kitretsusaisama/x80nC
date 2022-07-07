@@ -1,1 +1,1 @@
-006947	2022-07-07T16:46:00	chore(api): batch writes before flush
+006948	2022-07-07T18:07:15	ci(docs): extract shared serializer
