@@ -1,1 +1,1 @@
-006943	2022-07-06T18:16:17	feat(core): shorten critical section
+006944	2022-07-07T11:17:39	ci(api): add missing null check
