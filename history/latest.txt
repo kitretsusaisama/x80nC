@@ -1,1 +1,1 @@
-006945	2022-07-07T13:12:33	docs(store): stabilise ordering of results
+006946	2022-07-07T16:24:29	chore(core): drop deprecated option alias
