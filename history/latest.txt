@@ -1,1 +1,1 @@
-006967	2022-07-08T14:38:04	docs(runtime): bound queue growth
+006968	2022-07-08T15:07:46	build(core): extract shared serializer
