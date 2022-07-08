@@ -1,1 +1,1 @@
-006965	2022-07-08T13:45:43	refactor(store): stabilise ordering of results
+006966	2022-07-08T14:09:25	ci(runtime): cache resolved config
