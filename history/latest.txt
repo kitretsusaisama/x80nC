@@ -1,1 +1,1 @@
-006980	2022-07-08T17:54:57	build(store): clean up unused imports
+006981	2022-07-08T18:24:55	refactor(core): simplify state machine
