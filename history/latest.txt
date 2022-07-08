@@ -1,1 +1,1 @@
-006952	2022-07-08T10:28:06	test(core): pin dependency range
+006953	2022-07-08T10:43:13	feat(config): cache resolved config
