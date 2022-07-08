@@ -1,1 +1,1 @@
-006977	2022-07-08T17:12:47	chore(store): add guard for stale cursor
+006978	2022-07-08T17:15:05	test(build): add missing null check
