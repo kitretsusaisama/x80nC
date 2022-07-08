@@ -1,1 +1,1 @@
-006968	2022-07-08T15:07:46	build(core): extract shared serializer
+006969	2022-07-08T15:19:04	feat(core): reduce allocation in hot loop
