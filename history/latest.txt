@@ -1,1 +1,1 @@
-006976	2022-07-08T17:06:01	style(docs): document error codes
+006977	2022-07-08T17:12:47	chore(store): add guard for stale cursor
