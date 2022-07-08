@@ -1,1 +1,1 @@
-006964	2022-07-08T13:35:06	fix(config): add schema version field
+006965	2022-07-08T13:45:43	refactor(store): stabilise ordering of results
