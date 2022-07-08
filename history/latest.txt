@@ -1,1 +1,1 @@
-006982	2022-07-08T18:32:34	build(api): clean up unused imports
+006983	2022-07-08T18:42:26	feat(config): add guard for stale cursor
