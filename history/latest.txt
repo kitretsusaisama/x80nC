@@ -1,1 +1,1 @@
-006950	2022-07-08T09:54:04	ci(config): add retry backoff to client
+006951	2022-07-08T10:09:46	build(build): add regression test for parser
