@@ -1,1 +1,1 @@
-006955	2022-07-08T11:20:19	refactor(build): replace magic number with constant
+006956	2022-07-08T11:22:35	test(config): replace magic number with constant
