@@ -1,1 +1,1 @@
-007001	2022-07-09T12:59:36	style(store): avoid double close
+007002	2022-07-09T13:29:32	fix(config): document migration steps
