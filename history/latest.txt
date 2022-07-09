@@ -1,1 +1,1 @@
-006989	2022-07-09T10:28:09	feat(cli): extract shared serializer
+006990	2022-07-09T10:30:32	perf(cli): fix incorrect default
