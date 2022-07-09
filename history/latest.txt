@@ -1,1 +1,1 @@
-007014	2022-07-09T16:55:56	docs(core): simplify state machine
+007015	2022-07-09T17:11:01	ci(cli): replace magic number with constant
