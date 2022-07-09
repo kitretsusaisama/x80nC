@@ -1,1 +1,1 @@
-007011	2022-07-09T15:48:06	chore(store): add timeout to outbound call
+007012	2022-07-09T16:10:51	test(store): reduce allocation in hot loop
