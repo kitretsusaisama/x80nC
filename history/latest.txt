@@ -1,1 +1,1 @@
-007000	2022-07-09T12:38:39	test(docs): document error codes
+007001	2022-07-09T12:59:36	style(store): avoid double close
