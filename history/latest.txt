@@ -1,1 +1,1 @@
-006990	2022-07-09T10:30:32	perf(cli): fix incorrect default
+006991	2022-07-09T10:38:51	perf(core): add regression test for parser
