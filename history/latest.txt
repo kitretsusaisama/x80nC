@@ -1,1 +1,1 @@
-007024	2022-07-09T19:36:57	style(store): shorten critical section
+007025	2022-07-09T19:54:25	style(runtime): cache resolved config
