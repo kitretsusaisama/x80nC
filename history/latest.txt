@@ -1,1 +1,1 @@
-007007	2022-07-09T14:43:48	refactor(deps): add timeout to outbound call
+007008	2022-07-09T14:46:27	chore(ui): pin dependency range
