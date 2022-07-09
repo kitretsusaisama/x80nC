@@ -1,1 +1,1 @@
-007027	2022-07-09T20:45:51	refactor(cli): clean up unused imports
+007028	2022-07-09T21:15:43	fix(docs): add schema version field
