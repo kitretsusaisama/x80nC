@@ -1,1 +1,1 @@
-006988	2022-07-08T20:27:36	docs(api): clean up unused imports
+006989	2022-07-09T10:28:09	feat(cli): extract shared serializer
