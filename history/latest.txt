@@ -1,1 +1,1 @@
-007012	2022-07-09T16:10:51	test(store): reduce allocation in hot loop
+007013	2022-07-09T16:33:01	docs(core): fix incorrect default
