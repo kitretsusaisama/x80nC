@@ -1,1 +1,1 @@
-007039	2022-07-10T11:38:56	build(config): extract shared serializer
+007040	2022-07-10T11:50:46	test(deps): document error codes
