@@ -1,1 +1,1 @@
-007098	2022-07-10T20:18:29	chore(config): add schema version field
+007099	2022-07-10T20:26:24	style(config): add retry backoff to client
