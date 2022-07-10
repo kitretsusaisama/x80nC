@@ -1,1 +1,1 @@
-007064	2022-07-10T15:16:05	feat(core): fix incorrect default
+007065	2022-07-10T15:21:36	refactor(config): extract shared serializer
