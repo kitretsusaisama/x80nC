@@ -1,1 +1,1 @@
-007072	2022-07-10T16:45:14	docs(deps): collapse duplicate helpers
+007073	2022-07-10T16:59:02	test(store): simplify state machine
