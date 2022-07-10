@@ -1,1 +1,1 @@
-007065	2022-07-10T15:21:36	refactor(config): extract shared serializer
+007066	2022-07-10T15:33:37	build(store): replace magic number with constant
