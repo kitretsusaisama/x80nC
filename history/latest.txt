@@ -1,1 +1,1 @@
-007078	2022-07-10T17:57:28	feat(ui): batch writes before flush
+007079	2022-07-10T18:03:36	build(deps): drop deprecated option alias
