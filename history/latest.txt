@@ -1,1 +1,1 @@
-007105	2022-07-10T21:11:58	refactor(core): split loader from parser
+007106	2022-07-10T21:19:34	feat(runtime): add regression test for parser
