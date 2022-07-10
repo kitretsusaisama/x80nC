@@ -1,1 +1,1 @@
-007038	2022-07-10T11:26:09	test(api): clean up unused imports
+007039	2022-07-10T11:38:56	build(config): extract shared serializer
