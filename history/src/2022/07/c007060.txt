@@ -1,0 +1,3 @@
+2022-07-10T14:41:27 refactor(cli)
+refactor(cli): fix race in init order
+synthetic commit 7060/60000

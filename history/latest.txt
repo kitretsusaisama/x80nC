@@ -1,1 +1,1 @@
-007059	2022-07-10T14:29:54	docs(core): add schema version field
+007060	2022-07-10T14:41:27	refactor(cli): fix race in init order
