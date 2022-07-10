@@ -1,1 +1,1 @@
-007062	2022-07-10T14:54:20	fix(runtime): replace magic number with constant
+007063	2022-07-10T15:04:25	refactor(config): document migration steps
