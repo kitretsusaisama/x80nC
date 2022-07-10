@@ -1,1 +1,1 @@
-007046	2022-07-10T12:54:18	perf(config): split loader from parser
+007047	2022-07-10T12:55:03	feat(core): add structured log fields
