@@ -1,1 +1,1 @@
-007066	2022-07-10T15:33:37	build(store): replace magic number with constant
+007067	2022-07-10T15:38:21	docs(store): document error codes
