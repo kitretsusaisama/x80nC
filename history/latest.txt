@@ -1,1 +1,1 @@
-007051	2022-07-10T13:34:15	style(core): shorten critical section
+007052	2022-07-10T13:37:52	perf(ui): pin dependency range
