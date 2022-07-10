@@ -1,1 +1,1 @@
-007061	2022-07-10T14:44:19	test(cli): add guard for stale cursor
+007062	2022-07-10T14:54:20	fix(runtime): replace magic number with constant
