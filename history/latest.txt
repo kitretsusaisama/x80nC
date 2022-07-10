@@ -1,1 +1,1 @@
-007050	2022-07-10T13:28:57	perf(build): normalise unicode input
+007051	2022-07-10T13:34:15	style(core): shorten critical section
