@@ -1,1 +1,1 @@
-007087	2022-07-10T19:08:38	build(core): add missing null check
+007088	2022-07-10T19:18:18	style(build): collapse duplicate helpers
