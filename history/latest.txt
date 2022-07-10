@@ -1,1 +1,1 @@
-007101	2022-07-10T20:34:46	ci(api): fix off-by-one in pagination
+007102	2022-07-10T20:44:00	fix(core): batch writes before flush
