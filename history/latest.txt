@@ -1,1 +1,1 @@
-007096	2022-07-10T19:57:47	fix(build): avoid double close
+007097	2022-07-10T20:08:00	ci(ui): add regression test for parser
