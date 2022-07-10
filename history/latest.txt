@@ -1,1 +1,1 @@
-007047	2022-07-10T12:55:03	feat(core): add structured log fields
+007048	2022-07-10T13:10:02	refactor(ui): avoid double close

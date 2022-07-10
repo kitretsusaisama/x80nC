@@ -1,0 +1,3 @@
+2022-07-10T13:10:02 refactor(ui)
+refactor(ui): avoid double close
+synthetic commit 7048/60000
