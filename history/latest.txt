@@ -1,1 +1,1 @@
-007048	2022-07-10T13:10:02	refactor(ui): avoid double close
+007049	2022-07-10T13:15:33	ci(config): add schema version field
