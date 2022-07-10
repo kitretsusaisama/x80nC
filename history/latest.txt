@@ -1,1 +1,1 @@
-007069	2022-07-10T16:07:36	docs(store): reduce allocation in hot loop
+007070	2022-07-10T16:23:33	style(runtime): shorten critical section
