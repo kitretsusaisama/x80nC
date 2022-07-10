@@ -1,1 +1,1 @@
-007092	2022-07-10T19:38:08	chore(api): fix off-by-one in pagination
+007093	2022-07-10T19:40:52	test(core): add structured log fields
