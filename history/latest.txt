@@ -1,1 +1,1 @@
-007060	2022-07-10T14:41:27	refactor(cli): fix race in init order
+007061	2022-07-10T14:44:19	test(cli): add guard for stale cursor
