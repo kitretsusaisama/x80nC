@@ -1,0 +1,3 @@
+2022-07-10T18:43:41 fix(cli)
+fix(cli): make shutdown idempotent
+synthetic commit 7084/60000
