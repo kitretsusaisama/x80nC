@@ -1,1 +1,1 @@
-007042	2022-07-10T12:16:37	test(store): add guard for stale cursor
+007043	2022-07-10T12:23:55	style(build): pin dependency range
