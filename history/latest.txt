@@ -1,1 +1,1 @@
-007102	2022-07-10T20:44:00	fix(core): batch writes before flush
+007103	2022-07-10T20:57:11	style(deps): surface parse errors early
