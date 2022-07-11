@@ -1,1 +1,1 @@
-007122	2022-07-11T14:11:21	fix(docs): guard against empty payload
+007123	2022-07-11T14:27:56	docs(ui): verify checksum before write
