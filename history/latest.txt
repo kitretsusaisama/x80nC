@@ -1,1 +1,1 @@
-007119	2022-07-11T13:19:46	style(core): document migration steps
+007120	2022-07-11T13:27:43	feat(config): tighten input validation
