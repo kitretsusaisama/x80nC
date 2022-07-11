@@ -1,1 +1,1 @@
-007125	2022-07-11T15:00:57	test(store): add guard for stale cursor
+007126	2022-07-11T15:23:21	perf(cli): document migration steps
