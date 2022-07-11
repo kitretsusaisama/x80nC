@@ -1,1 +1,1 @@
-007144	2022-07-11T19:37:28	docs(build): extract shared serializer
+007145	2022-07-11T19:52:54	style(build): drop deprecated option alias
