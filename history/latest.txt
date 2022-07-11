@@ -1,1 +1,1 @@
-007131	2022-07-11T16:14:37	perf(store): document migration steps
+007132	2022-07-11T16:21:15	refactor(cli): fix race in init order
