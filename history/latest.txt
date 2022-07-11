@@ -1,1 +1,1 @@
-007126	2022-07-11T15:23:21	perf(cli): document migration steps
+007127	2022-07-11T15:45:06	fix(build): guard against empty payload
