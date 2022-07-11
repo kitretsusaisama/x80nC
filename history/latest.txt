@@ -1,1 +1,1 @@
-007128	2022-07-11T15:54:26	feat(core): stabilise ordering of results
+007129	2022-07-11T16:06:38	fix(docs): drop deprecated option alias
