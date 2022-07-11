@@ -1,1 +1,1 @@
-007143	2022-07-11T19:12:55	feat(store): add bench for sort path
+007144	2022-07-11T19:37:28	docs(build): extract shared serializer
