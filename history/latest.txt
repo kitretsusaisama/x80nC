@@ -1,1 +1,1 @@
-007137	2022-07-11T17:54:30	perf(store): fix incorrect default
+007138	2022-07-11T18:04:53	perf(config): fix off-by-one in pagination
