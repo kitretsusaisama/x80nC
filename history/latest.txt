@@ -1,1 +1,1 @@
-007117	2022-07-11T12:54:14	perf(ui): add regression test for parser
+007118	2022-07-11T13:16:12	style(ui): collapse duplicate helpers
