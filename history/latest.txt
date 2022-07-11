@@ -1,1 +1,1 @@
-007110	2022-07-11T11:12:27	refactor(build): verify checksum before write
+007111	2022-07-11T11:23:52	fix(ui): add compat shim
