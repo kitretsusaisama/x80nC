@@ -1,1 +1,1 @@
-007124	2022-07-11T14:55:56	refactor(build): fix incorrect default
+007125	2022-07-11T15:00:57	test(store): add guard for stale cursor
