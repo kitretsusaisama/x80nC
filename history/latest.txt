@@ -1,1 +1,1 @@
-007150	2022-07-12T10:47:14	fix(cli): split loader from parser
+007151	2022-07-12T11:23:13	refactor(api): reduce allocation in hot loop
