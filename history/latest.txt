@@ -1,1 +1,1 @@
-007172	2022-07-12T20:24:09	chore(store): verify checksum before write
+007173	2022-07-12T20:47:41	feat(build): add structured log fields
