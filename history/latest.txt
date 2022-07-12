@@ -1,1 +1,1 @@
-007170	2022-07-12T19:59:14	build(build): tighten input validation
+007171	2022-07-12T20:12:15	fix(core): move constants to module
