@@ -1,1 +1,1 @@
-007167	2022-07-12T19:18:19	fix(deps): batch writes before flush
+007168	2022-07-12T19:26:59	perf(api): add guard for stale cursor
