@@ -1,1 +1,1 @@
-007160	2022-07-12T15:48:55	style(store): add retry backoff to client
+007161	2022-07-12T16:35:08	ci(deps): align naming with spec
