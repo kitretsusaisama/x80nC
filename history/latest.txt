@@ -1,1 +1,1 @@
-007162	2022-07-12T17:09:37	refactor(core): split loader from parser
+007163	2022-07-12T17:43:51	fix(core): add structured log fields
