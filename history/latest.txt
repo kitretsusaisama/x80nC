@@ -1,1 +1,1 @@
-007163	2022-07-12T17:43:51	fix(core): add structured log fields
+007164	2022-07-12T17:51:43	build(config): cache resolved config
