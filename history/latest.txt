@@ -1,1 +1,1 @@
-007183	2022-07-13T12:19:30	chore(cli): add schema version field
+007184	2022-07-13T12:32:01	chore(ui): cache resolved config
