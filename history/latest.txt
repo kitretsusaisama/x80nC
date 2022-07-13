@@ -1,1 +1,1 @@
-007200	2022-07-13T17:47:09	style(store): move constants to module
+007201	2022-07-13T18:08:23	build(core): add regression test for parser
