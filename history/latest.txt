@@ -1,1 +1,1 @@
-007185	2022-07-13T13:01:20	refactor(core): add regression test for parser
+007186	2022-07-13T13:31:27	perf(docs): align naming with spec
