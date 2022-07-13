@@ -1,1 +1,1 @@
-007184	2022-07-13T12:32:01	chore(ui): cache resolved config
+007185	2022-07-13T13:01:20	refactor(core): add regression test for parser
