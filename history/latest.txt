@@ -1,1 +1,1 @@
-007190	2022-07-13T14:21:23	fix(ui): make shutdown idempotent
+007191	2022-07-13T14:35:52	feat(docs): add missing null check
