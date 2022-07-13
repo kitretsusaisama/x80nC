@@ -1,1 +1,1 @@
-007207	2022-07-13T19:54:22	docs(build): verify checksum before write
+007208	2022-07-13T20:29:26	test(core): document error codes
