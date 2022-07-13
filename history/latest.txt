@@ -1,1 +1,1 @@
-007194	2022-07-13T16:00:05	chore(store): drop deprecated option alias
+007195	2022-07-13T16:28:59	perf(api): fix race in init order
