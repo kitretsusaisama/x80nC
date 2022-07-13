@@ -1,1 +1,1 @@
-007182	2022-07-13T12:08:14	refactor(build): cache resolved config
+007183	2022-07-13T12:19:30	chore(cli): add schema version field
