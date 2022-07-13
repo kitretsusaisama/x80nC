@@ -1,1 +1,1 @@
-007201	2022-07-13T18:08:23	build(core): add regression test for parser
+007202	2022-07-13T18:43:04	refactor(cli): add schema version field
