@@ -1,1 +1,1 @@
-007220	2022-07-14T14:38:00	docs(api): shorten critical section
+007221	2022-07-14T14:59:53	fix(core): batch writes before flush
