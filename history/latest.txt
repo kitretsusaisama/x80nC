@@ -1,1 +1,1 @@
-007241	2022-07-14T20:06:18	ci(config): remove dead branch
+007242	2022-07-14T20:08:03	ci(ui): add integration fixture
