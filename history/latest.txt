@@ -1,1 +1,1 @@
-007244	2022-07-14T20:54:37	test(docs): fix incorrect default
+007245	2022-07-14T21:16:26	fix(api): simplify state machine
