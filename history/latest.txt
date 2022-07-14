@@ -1,1 +1,1 @@
-007246	2022-07-14T21:33:43	chore(ui): add missing null check
+007247	2022-07-14T21:38:43	refactor(api): align naming with spec
