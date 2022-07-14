@@ -1,1 +1,1 @@
-007214	2022-07-14T13:03:28	refactor(ui): align naming with spec
+007215	2022-07-14T13:06:10	feat(deps): extract shared serializer

@@ -1,0 +1,3 @@
+2022-07-14T13:06:10 feat(deps)
+feat(deps): extract shared serializer
+synthetic commit 7215/60000
