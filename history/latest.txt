@@ -1,1 +1,1 @@
-007221	2022-07-14T14:59:53	fix(core): batch writes before flush
+007222	2022-07-14T15:04:05	chore(cli): align naming with spec
