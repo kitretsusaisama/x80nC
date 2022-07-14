@@ -1,1 +1,1 @@
-007212	2022-07-14T12:43:43	test(config): align naming with spec
+007213	2022-07-14T13:00:26	chore(config): fix off-by-one in pagination
