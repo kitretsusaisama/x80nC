@@ -1,1 +1,1 @@
-007245	2022-07-14T21:16:26	fix(api): simplify state machine
+007246	2022-07-14T21:33:43	chore(ui): add missing null check
