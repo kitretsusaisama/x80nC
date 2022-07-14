@@ -1,1 +1,1 @@
-007213	2022-07-14T13:00:26	chore(config): fix off-by-one in pagination
+007214	2022-07-14T13:03:28	refactor(ui): align naming with spec
