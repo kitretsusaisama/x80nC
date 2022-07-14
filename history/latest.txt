@@ -1,1 +1,1 @@
-007211	2022-07-14T12:39:34	build(core): add structured log fields
+007212	2022-07-14T12:43:43	test(config): align naming with spec
