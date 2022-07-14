@@ -1,1 +1,1 @@
-007225	2022-07-14T16:00:42	perf(api): cache resolved config
+007226	2022-07-14T16:20:55	chore(deps): verify checksum before write
