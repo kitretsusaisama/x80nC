@@ -1,1 +1,1 @@
-007264	2022-07-15T13:10:07	refactor(build): reduce allocation in hot loop
+007265	2022-07-15T13:23:10	chore(ui): align naming with spec
