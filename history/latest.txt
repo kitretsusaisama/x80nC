@@ -1,1 +1,1 @@
-007270	2022-07-15T14:09:28	ci(config): pin dependency range
+007271	2022-07-15T14:30:20	style(build): add regression test for parser
