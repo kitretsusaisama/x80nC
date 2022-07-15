@@ -1,1 +1,1 @@
-007288	2022-07-15T17:33:53	feat(api): guard against empty payload
+007289	2022-07-15T17:50:31	fix(docs): pin dependency range
