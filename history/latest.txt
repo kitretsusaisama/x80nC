@@ -1,1 +1,1 @@
-007280	2022-07-15T15:48:23	refactor(config): align naming with spec
+007281	2022-07-15T15:55:08	ci(runtime): guard against empty payload
