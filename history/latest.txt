@@ -1,1 +1,1 @@
-007266	2022-07-15T13:26:03	build(cli): add structured log fields
+007267	2022-07-15T13:37:58	docs(cli): add regression test for parser
