@@ -1,1 +1,1 @@
-007269	2022-07-15T14:00:29	perf(docs): move constants to module
+007270	2022-07-15T14:09:28	ci(config): pin dependency range
