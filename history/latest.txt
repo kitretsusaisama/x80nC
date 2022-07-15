@@ -1,1 +1,1 @@
-007257	2022-07-15T11:57:26	chore(api): add regression test for parser
+007258	2022-07-15T12:01:55	ci(config): add regression test for parser
