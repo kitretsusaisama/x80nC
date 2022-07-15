@@ -1,1 +1,1 @@
-007262	2022-07-15T12:45:45	ci(core): guard against empty payload
+007263	2022-07-15T12:49:58	refactor(core): add integration fixture
