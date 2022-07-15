@@ -1,1 +1,1 @@
-007263	2022-07-15T12:49:58	refactor(core): add integration fixture
+007264	2022-07-15T13:10:07	refactor(build): reduce allocation in hot loop
