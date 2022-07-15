@@ -1,1 +1,1 @@
-007283	2022-07-15T16:34:46	style(config): document migration steps
+007284	2022-07-15T16:44:22	style(deps): guard against empty payload
