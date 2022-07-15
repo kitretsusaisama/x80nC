@@ -1,1 +1,1 @@
-007249	2022-07-15T10:20:36	test(core): surface parse errors early
+007250	2022-07-15T10:30:29	chore(runtime): add schema version field
