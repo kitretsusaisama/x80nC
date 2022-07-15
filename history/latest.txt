@@ -1,1 +1,1 @@
-007265	2022-07-15T13:23:10	chore(ui): align naming with spec
+007266	2022-07-15T13:26:03	build(cli): add structured log fields
