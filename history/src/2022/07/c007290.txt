@@ -1,0 +1,3 @@
+2022-07-16T12:33:25 fix(core)
+fix(core): extract shared serializer
+synthetic commit 7290/60000
