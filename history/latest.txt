@@ -1,1 +1,1 @@
-007290	2022-07-16T12:33:25	fix(core): extract shared serializer
+007291	2022-07-16T12:51:15	chore(deps): add retry backoff to client
