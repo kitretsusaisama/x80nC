@@ -1,1 +1,1 @@
-007293	2022-07-16T13:34:50	refactor(core): simplify state machine
+007294	2022-07-16T14:16:24	refactor(runtime): add missing null check
