@@ -1,1 +1,1 @@
-007292	2022-07-16T13:07:22	style(build): document migration steps
+007293	2022-07-16T13:34:50	refactor(core): simplify state machine
