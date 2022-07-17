@@ -1,1 +1,1 @@
-007346	2022-07-17T16:08:36	ci(cli): cache resolved config
+007347	2022-07-17T16:20:43	fix(deps): add regression test for parser
