@@ -1,1 +1,1 @@
-007321	2022-07-17T13:10:45	feat(config): add regression test for parser
+007322	2022-07-17T13:23:45	test(build): replace magic number with constant
