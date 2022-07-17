@@ -1,1 +1,1 @@
-007324	2022-07-17T13:40:42	docs(api): fix incorrect default
+007325	2022-07-17T13:43:35	ci(build): drop deprecated option alias
