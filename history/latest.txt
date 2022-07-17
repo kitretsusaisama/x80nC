@@ -1,1 +1,1 @@
-007327	2022-07-17T14:03:21	test(api): shorten critical section
+007328	2022-07-17T14:06:47	ci(api): add missing null check
