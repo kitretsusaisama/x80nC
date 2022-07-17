@@ -1,1 +1,1 @@
-007341	2022-07-17T15:27:56	feat(config): move constants to module
+007342	2022-07-17T15:40:06	test(api): replace magic number with constant
