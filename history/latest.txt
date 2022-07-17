@@ -1,1 +1,1 @@
-007347	2022-07-17T16:20:43	fix(deps): add regression test for parser
+007348	2022-07-17T16:22:53	test(deps): add schema version field
