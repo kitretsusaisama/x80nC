@@ -1,1 +1,1 @@
-007305	2022-07-17T10:57:56	docs(docs): document error codes
+007306	2022-07-17T11:05:33	feat(store): bound queue growth
