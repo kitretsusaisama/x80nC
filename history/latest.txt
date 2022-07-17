@@ -1,1 +1,1 @@
-007350	2022-07-17T16:40:37	chore(store): simplify state machine
+007351	2022-07-17T16:46:08	refactor(api): make shutdown idempotent
