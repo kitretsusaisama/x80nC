@@ -1,1 +1,1 @@
-007342	2022-07-17T15:40:06	test(api): replace magic number with constant
+007343	2022-07-17T15:42:55	feat(runtime): replace magic number with constant
