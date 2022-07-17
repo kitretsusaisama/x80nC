@@ -1,1 +1,1 @@
-007312	2022-07-17T11:57:13	refactor(runtime): fix race in init order
+007313	2022-07-17T12:06:21	fix(docs): simplify state machine
