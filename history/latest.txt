@@ -1,1 +1,1 @@
-007349	2022-07-17T16:28:29	style(core): avoid double close
+007350	2022-07-17T16:40:37	chore(store): simplify state machine
