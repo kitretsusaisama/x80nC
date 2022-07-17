@@ -1,1 +1,1 @@
-007348	2022-07-17T16:22:53	test(deps): add schema version field
+007349	2022-07-17T16:28:29	style(core): avoid double close
