@@ -1,1 +1,1 @@
-007377	2022-07-17T20:06:22	build(store): fix off-by-one in pagination
+007378	2022-07-17T20:15:24	chore(core): add schema version field
