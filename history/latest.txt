@@ -1,1 +1,1 @@
-007372	2022-07-17T19:22:18	chore(docs): add schema version field
+007373	2022-07-17T19:34:45	perf(ui): fix incorrect default
