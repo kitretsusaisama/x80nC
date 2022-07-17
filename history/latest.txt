@@ -1,1 +1,1 @@
-007367	2022-07-17T18:51:40	fix(runtime): tighten input validation
+007368	2022-07-17T18:57:36	chore(core): drop deprecated option alias
