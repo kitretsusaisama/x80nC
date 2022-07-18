@@ -1,1 +1,1 @@
-007396	2022-07-18T17:56:28	perf(store): surface parse errors early
+007397	2022-07-18T18:26:31	build(deps): avoid double close
