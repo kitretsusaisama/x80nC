@@ -1,1 +1,1 @@
-007401	2022-07-18T19:50:26	chore(config): fix race in init order
+007402	2022-07-18T20:18:19	build(runtime): add schema version field
