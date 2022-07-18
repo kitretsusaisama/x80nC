@@ -1,1 +1,1 @@
-007386	2022-07-18T15:42:41	fix(ui): fix off-by-one in pagination
+007387	2022-07-18T15:50:41	test(store): move constants to module
