@@ -1,1 +1,1 @@
-007384	2022-07-18T14:47:16	docs(deps): add guard for stale cursor
+007385	2022-07-18T15:09:43	feat(api): batch writes before flush
