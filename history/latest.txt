@@ -1,1 +1,1 @@
-007382	2022-07-18T13:57:24	docs(core): normalise unicode input
+007383	2022-07-18T14:21:41	perf(build): avoid double close
