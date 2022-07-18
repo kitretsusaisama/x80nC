@@ -1,1 +1,1 @@
-007383	2022-07-18T14:21:41	perf(build): avoid double close
+007384	2022-07-18T14:47:16	docs(deps): add guard for stale cursor
