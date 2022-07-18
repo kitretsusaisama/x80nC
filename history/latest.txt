@@ -1,1 +1,1 @@
-007402	2022-07-18T20:18:19	build(runtime): add schema version field
+007403	2022-07-18T20:37:59	perf(store): surface parse errors early
