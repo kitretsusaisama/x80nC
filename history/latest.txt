@@ -1,1 +1,1 @@
-007464	2022-07-19T15:38:14	build(store): move constants to module
+007465	2022-07-19T15:44:55	style(ui): drop deprecated option alias
