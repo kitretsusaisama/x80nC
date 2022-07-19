@@ -1,1 +1,1 @@
-007450	2022-07-19T13:42:23	feat(ui): add structured log fields
+007451	2022-07-19T13:50:27	ci(ui): split loader from parser
