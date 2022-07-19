@@ -1,1 +1,1 @@
-007404	2022-07-18T20:42:46	docs(cli): stabilise ordering of results
+007405	2022-07-19T09:22:13	refactor(docs): pin dependency range
