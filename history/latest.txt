@@ -1,1 +1,1 @@
-007439	2022-07-19T12:44:52	refactor(ui): add missing null check
+007440	2022-07-19T12:56:44	fix(api): stabilise ordering of results
