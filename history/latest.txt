@@ -1,1 +1,1 @@
-007459	2022-07-19T15:06:10	build(store): document error codes
+007460	2022-07-19T15:12:36	perf(store): verify checksum before write
