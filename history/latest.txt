@@ -1,1 +1,1 @@
-007406	2022-07-19T09:24:06	refactor(docs): add integration fixture
+007407	2022-07-19T09:30:13	refactor(store): drop deprecated option alias
