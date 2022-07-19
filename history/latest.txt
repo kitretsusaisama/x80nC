@@ -1,1 +1,1 @@
-007456	2022-07-19T14:42:33	refactor(cli): drop deprecated option alias
+007457	2022-07-19T14:48:40	feat(cli): make shutdown idempotent
