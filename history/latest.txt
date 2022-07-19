@@ -1,1 +1,1 @@
-007458	2022-07-19T14:56:03	chore(runtime): verify checksum before write
+007459	2022-07-19T15:06:10	build(store): document error codes
