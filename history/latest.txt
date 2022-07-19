@@ -1,1 +1,1 @@
-007409	2022-07-19T09:38:55	fix(ui): fix off-by-one in pagination
+007410	2022-07-19T09:49:55	docs(ui): add integration fixture
