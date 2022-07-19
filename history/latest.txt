@@ -1,1 +1,1 @@
-007407	2022-07-19T09:30:13	refactor(store): drop deprecated option alias
+007408	2022-07-19T09:32:30	perf(build): guard against empty payload
