@@ -1,1 +1,1 @@
-007474	2022-07-19T16:45:11	docs(cli): add integration fixture
+007475	2022-07-19T16:52:20	ci(api): add compat shim
