@@ -1,1 +1,1 @@
-007415	2022-07-19T10:26:41	style(api): pin dependency range
+007416	2022-07-19T10:29:13	ci(build): simplify state machine
