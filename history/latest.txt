@@ -1,1 +1,1 @@
-007449	2022-07-19T13:40:14	refactor(cli): collapse duplicate helpers
+007450	2022-07-19T13:42:23	feat(ui): add structured log fields
