@@ -1,1 +1,1 @@
-007465	2022-07-19T15:44:55	style(ui): drop deprecated option alias
+007466	2022-07-19T15:52:56	refactor(core): bound queue growth
