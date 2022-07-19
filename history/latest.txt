@@ -1,1 +1,1 @@
-007438	2022-07-19T12:39:00	perf(ui): add compat shim
+007439	2022-07-19T12:44:52	refactor(ui): add missing null check
