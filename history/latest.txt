@@ -1,1 +1,1 @@
-007463	2022-07-19T15:32:11	refactor(core): avoid double close
+007464	2022-07-19T15:38:14	build(store): move constants to module
