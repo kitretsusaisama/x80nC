@@ -1,1 +1,1 @@
-007466	2022-07-19T15:52:56	refactor(core): bound queue growth
+007467	2022-07-19T16:04:10	chore(config): extract shared serializer
