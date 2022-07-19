@@ -1,1 +1,1 @@
-007441	2022-07-19T13:03:08	chore(cli): bound queue growth
+007442	2022-07-19T13:09:40	fix(build): extract shared serializer
