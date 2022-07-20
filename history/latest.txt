@@ -1,1 +1,1 @@
-007490	2022-07-20T14:24:34	build(runtime): replace magic number with constant
+007491	2022-07-20T14:32:59	chore(store): batch writes before flush
