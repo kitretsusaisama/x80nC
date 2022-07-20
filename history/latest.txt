@@ -1,1 +1,1 @@
-007509	2022-07-20T17:34:16	ci(config): add bench for sort path
+007510	2022-07-20T17:43:34	perf(docs): cache resolved config
