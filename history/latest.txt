@@ -1,1 +1,1 @@
-007521	2022-07-20T20:05:53	refactor(core): add timeout to outbound call
+007522	2022-07-20T20:08:18	style(runtime): add compat shim
