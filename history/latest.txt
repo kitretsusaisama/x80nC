@@ -1,1 +1,1 @@
-007503	2022-07-20T16:28:00	ci(api): replace magic number with constant
+007504	2022-07-20T16:43:39	fix(ui): cache resolved config
