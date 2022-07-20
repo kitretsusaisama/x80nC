@@ -1,1 +1,1 @@
-007483	2022-07-20T12:53:55	fix(api): add regression test for parser
+007484	2022-07-20T12:58:16	ci(api): add timeout to outbound call
