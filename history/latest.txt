@@ -1,1 +1,1 @@
-007491	2022-07-20T14:32:59	chore(store): batch writes before flush
+007492	2022-07-20T14:40:58	refactor(config): document migration steps
