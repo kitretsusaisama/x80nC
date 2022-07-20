@@ -1,1 +1,1 @@
-007516	2022-07-20T18:55:14	perf(api): drop deprecated option alias
+007517	2022-07-20T19:13:45	feat(ui): shorten critical section
