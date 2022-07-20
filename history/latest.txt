@@ -1,1 +1,1 @@
-007519	2022-07-20T19:39:51	style(ui): add compat shim
+007520	2022-07-20T20:01:10	feat(docs): drop deprecated option alias
