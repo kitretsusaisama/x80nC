@@ -1,1 +1,1 @@
-007493	2022-07-20T14:44:57	test(deps): replace magic number with constant
+007494	2022-07-20T14:54:48	fix(core): surface parse errors early
