@@ -1,1 +1,1 @@
-007492	2022-07-20T14:40:58	refactor(config): document migration steps
+007493	2022-07-20T14:44:57	test(deps): replace magic number with constant
