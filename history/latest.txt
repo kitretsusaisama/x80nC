@@ -1,1 +1,1 @@
-007520	2022-07-20T20:01:10	feat(docs): drop deprecated option alias
+007521	2022-07-20T20:05:53	refactor(core): add timeout to outbound call
