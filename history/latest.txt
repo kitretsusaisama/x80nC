@@ -1,1 +1,1 @@
-007523	2022-07-20T20:29:55	perf(api): add guard for stale cursor
+007524	2022-07-20T20:32:46	build(core): add schema version field
