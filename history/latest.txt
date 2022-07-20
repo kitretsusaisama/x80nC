@@ -1,1 +1,1 @@
-007515	2022-07-20T18:53:52	feat(runtime): collapse duplicate helpers
+007516	2022-07-20T18:55:14	perf(api): drop deprecated option alias
