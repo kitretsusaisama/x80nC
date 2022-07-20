@@ -1,1 +1,1 @@
-007499	2022-07-20T15:47:59	ci(store): fix incorrect default
+007500	2022-07-20T16:00:18	style(cli): add compat shim
