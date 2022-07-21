@@ -1,1 +1,1 @@
-007571	2022-07-21T18:33:04	build(ui): add compat shim
+007572	2022-07-21T18:44:11	refactor(config): add integration fixture
