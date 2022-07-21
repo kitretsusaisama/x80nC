@@ -1,1 +1,1 @@
-007545	2022-07-21T14:28:56	style(core): extract shared serializer
+007546	2022-07-21T14:47:02	perf(store): fix off-by-one in pagination
