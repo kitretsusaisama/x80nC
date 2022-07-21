@@ -1,1 +1,1 @@
-007568	2022-07-21T17:59:27	style(core): add schema version field
+007569	2022-07-21T18:10:03	feat(deps): shorten critical section
