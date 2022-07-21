@@ -1,1 +1,1 @@
-007544	2022-07-21T14:27:03	docs(store): pin dependency range
+007545	2022-07-21T14:28:56	style(core): extract shared serializer
