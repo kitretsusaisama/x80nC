@@ -1,1 +1,1 @@
-007566	2022-07-21T17:43:32	ci(api): drop deprecated option alias
+007567	2022-07-21T17:54:45	feat(deps): add missing null check
