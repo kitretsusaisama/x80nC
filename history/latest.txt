@@ -1,1 +1,1 @@
-007565	2022-07-21T17:38:48	ci(build): cache resolved config
+007566	2022-07-21T17:43:32	ci(api): drop deprecated option alias
