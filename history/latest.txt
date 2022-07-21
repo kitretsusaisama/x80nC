@@ -1,1 +1,1 @@
-007525	2022-07-21T10:53:07	style(runtime): document error codes
+007526	2022-07-21T10:55:54	build(core): make shutdown idempotent
