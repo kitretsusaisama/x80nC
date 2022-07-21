@@ -1,1 +1,1 @@
-007558	2022-07-21T16:46:44	fix(build): make shutdown idempotent
+007559	2022-07-21T16:59:19	chore(deps): document error codes
