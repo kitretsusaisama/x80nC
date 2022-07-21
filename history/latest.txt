@@ -1,1 +1,1 @@
-007529	2022-07-21T11:34:01	ci(docs): fix incorrect default
+007530	2022-07-21T11:36:31	chore(store): add structured log fields
