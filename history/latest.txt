@@ -1,1 +1,1 @@
-007534	2022-07-21T12:29:23	ci(cli): add missing null check
+007535	2022-07-21T12:36:42	docs(runtime): align naming with spec
