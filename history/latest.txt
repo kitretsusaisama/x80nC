@@ -1,1 +1,1 @@
-007536	2022-07-21T12:38:05	perf(deps): simplify state machine
+007537	2022-07-21T12:41:04	style(cli): fix off-by-one in pagination
