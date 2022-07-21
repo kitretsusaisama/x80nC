@@ -1,1 +1,1 @@
-007567	2022-07-21T17:54:45	feat(deps): add missing null check
+007568	2022-07-21T17:59:27	style(core): add schema version field
