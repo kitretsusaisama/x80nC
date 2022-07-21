@@ -1,1 +1,1 @@
-007535	2022-07-21T12:36:42	docs(runtime): align naming with spec
+007536	2022-07-21T12:38:05	perf(deps): simplify state machine
