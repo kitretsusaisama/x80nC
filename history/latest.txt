@@ -1,1 +1,1 @@
-007577	2022-07-21T19:43:06	refactor(runtime): avoid double close
+007578	2022-07-21T20:01:33	perf(build): simplify state machine
