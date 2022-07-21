@@ -1,1 +1,1 @@
-007574	2022-07-21T19:08:21	perf(ui): add retry backoff to client
+007575	2022-07-21T19:23:20	feat(config): fix race in init order
