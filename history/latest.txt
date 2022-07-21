@@ -1,1 +1,1 @@
-007557	2022-07-21T16:42:42	ci(store): document migration steps
+007558	2022-07-21T16:46:44	fix(build): make shutdown idempotent
