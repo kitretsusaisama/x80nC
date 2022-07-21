@@ -1,1 +1,1 @@
-007533	2022-07-21T12:17:38	perf(api): cache resolved config
+007534	2022-07-21T12:29:23	ci(cli): add missing null check
