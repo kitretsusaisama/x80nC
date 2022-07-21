@@ -1,1 +1,1 @@
-007560	2022-07-21T17:06:44	feat(core): add retry backoff to client
+007561	2022-07-21T17:09:38	style(docs): add structured log fields
