@@ -1,1 +1,1 @@
-007601	2022-07-22T14:16:41	refactor(build): fix incorrect default
+007602	2022-07-22T14:28:27	build(store): add schema version field
