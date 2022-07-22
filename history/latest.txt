@@ -1,1 +1,1 @@
-007592	2022-07-22T12:54:47	perf(cli): stabilise ordering of results
+007593	2022-07-22T13:08:10	fix(ui): cache resolved config
