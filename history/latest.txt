@@ -1,1 +1,1 @@
-007603	2022-07-22T14:43:38	perf(docs): fix race in init order
+007604	2022-07-22T14:58:23	perf(core): make shutdown idempotent
