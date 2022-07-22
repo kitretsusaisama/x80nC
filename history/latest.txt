@@ -1,1 +1,1 @@
-007583	2022-07-22T11:35:51	refactor(cli): reduce allocation in hot loop
+007584	2022-07-22T11:48:25	perf(docs): surface parse errors early
