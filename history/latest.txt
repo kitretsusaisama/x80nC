@@ -1,1 +1,1 @@
-007602	2022-07-22T14:28:27	build(store): add schema version field
+007603	2022-07-22T14:43:38	perf(docs): fix race in init order
