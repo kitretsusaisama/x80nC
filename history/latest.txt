@@ -1,1 +1,1 @@
-007597	2022-07-22T13:40:13	ci(runtime): fix race in init order
+007598	2022-07-22T13:40:58	fix(ui): replace magic number with constant
