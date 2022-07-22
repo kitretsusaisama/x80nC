@@ -1,1 +1,1 @@
-007580	2022-07-21T20:17:32	fix(docs): harden path normalisation
+007581	2022-07-22T11:28:25	perf(config): batch writes before flush
