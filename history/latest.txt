@@ -1,1 +1,1 @@
-007596	2022-07-22T13:38:57	refactor(core): drop deprecated option alias
+007597	2022-07-22T13:40:13	ci(runtime): fix race in init order
