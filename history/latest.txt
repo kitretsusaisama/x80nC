@@ -1,1 +1,1 @@
-007590	2022-07-22T12:35:36	style(api): make shutdown idempotent
+007591	2022-07-22T12:41:03	perf(docs): guard against empty payload
