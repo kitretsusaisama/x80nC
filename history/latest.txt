@@ -1,1 +1,1 @@
-007622	2022-07-22T17:21:18	style(core): bound queue growth
+007623	2022-07-22T17:34:17	style(store): fix incorrect default
