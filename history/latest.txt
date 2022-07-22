@@ -1,1 +1,1 @@
-007627	2022-07-22T18:10:32	test(core): add regression test for parser
+007628	2022-07-22T18:19:44	test(cli): verify checksum before write
