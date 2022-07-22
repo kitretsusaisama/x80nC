@@ -1,0 +1,3 @@
+2022-07-22T12:35:36 style(api)
+style(api): make shutdown idempotent
+synthetic commit 7590/60000
