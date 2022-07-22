@@ -1,1 +1,1 @@
-007584	2022-07-22T11:48:25	perf(docs): surface parse errors early
+007585	2022-07-22T11:52:44	ci(config): fix incorrect default
