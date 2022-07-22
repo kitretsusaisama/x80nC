@@ -1,1 +1,1 @@
-007585	2022-07-22T11:52:44	ci(config): fix incorrect default
+007586	2022-07-22T11:56:15	chore(config): add timeout to outbound call
