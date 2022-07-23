@@ -1,1 +1,1 @@
-007637	2022-07-23T16:28:40	perf(docs): document error codes
+007638	2022-07-23T17:27:47	feat(core): add schema version field
