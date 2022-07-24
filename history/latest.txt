@@ -1,1 +1,1 @@
-007644	2022-07-24T09:56:35	perf(core): reduce allocation in hot loop
+007645	2022-07-24T10:23:25	ci(docs): surface parse errors early
