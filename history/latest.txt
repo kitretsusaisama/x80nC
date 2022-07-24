@@ -1,1 +1,1 @@
-007676	2022-07-24T17:15:04	fix(ui): make shutdown idempotent
+007677	2022-07-24T17:28:23	chore(runtime): add structured log fields
