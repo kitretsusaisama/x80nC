@@ -1,1 +1,1 @@
-007659	2022-07-24T13:29:41	build(ui): add schema version field
+007660	2022-07-24T13:49:38	feat(config): cache resolved config
