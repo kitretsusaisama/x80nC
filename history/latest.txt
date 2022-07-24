@@ -1,1 +1,1 @@
-007643	2022-07-24T09:50:54	build(config): document error codes
+007644	2022-07-24T09:56:35	perf(core): reduce allocation in hot loop
