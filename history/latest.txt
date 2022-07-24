@@ -1,1 +1,1 @@
-007667	2022-07-24T15:14:17	fix(deps): make shutdown idempotent
+007668	2022-07-24T15:26:50	style(api): batch writes before flush
