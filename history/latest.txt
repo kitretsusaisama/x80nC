@@ -1,1 +1,1 @@
-007658	2022-07-24T13:19:30	docs(cli): extract shared serializer
+007659	2022-07-24T13:29:41	build(ui): add schema version field
