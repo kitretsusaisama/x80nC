@@ -1,1 +1,1 @@
-007665	2022-07-24T14:41:31	docs(cli): surface parse errors early
+007666	2022-07-24T14:56:46	test(config): avoid double close
