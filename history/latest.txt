@@ -1,1 +1,1 @@
-007651	2022-07-24T12:06:02	perf(core): stabilise ordering of results
+007652	2022-07-24T12:19:12	perf(runtime): split loader from parser
