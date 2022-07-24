@@ -1,1 +1,1 @@
-007647	2022-07-24T11:05:42	test(core): tighten input validation
+007648	2022-07-24T11:18:02	docs(core): add schema version field
