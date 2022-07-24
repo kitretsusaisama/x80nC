@@ -1,1 +1,1 @@
-007657	2022-07-24T13:13:14	fix(deps): fix incorrect default
+007658	2022-07-24T13:19:30	docs(cli): extract shared serializer
