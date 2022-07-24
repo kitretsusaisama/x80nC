@@ -1,1 +1,1 @@
-007669	2022-07-24T15:34:36	ci(api): normalise unicode input
+007670	2022-07-24T15:51:07	perf(core): extract shared serializer
