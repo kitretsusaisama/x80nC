@@ -1,1 +1,1 @@
-007705	2022-07-25T20:52:18	style(build): harden path normalisation
+007706	2022-07-25T21:13:36	feat(config): guard against empty payload
