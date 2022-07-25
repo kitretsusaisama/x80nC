@@ -1,1 +1,1 @@
-007678	2022-07-24T17:37:07	build(cli): add bench for sort path
+007679	2022-07-25T12:25:22	test(config): verify checksum before write
