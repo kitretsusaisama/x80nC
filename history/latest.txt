@@ -1,1 +1,1 @@
-007689	2022-07-25T15:40:11	docs(cli): document error codes
+007690	2022-07-25T15:49:39	docs(docs): add regression test for parser
