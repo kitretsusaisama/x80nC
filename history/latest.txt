@@ -1,1 +1,1 @@
-007683	2022-07-25T13:14:29	feat(runtime): extract shared serializer
+007684	2022-07-25T13:52:58	style(build): surface parse errors early
