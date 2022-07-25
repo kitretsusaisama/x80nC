@@ -1,1 +1,1 @@
-007686	2022-07-25T14:32:45	build(config): tighten input validation
+007687	2022-07-25T14:58:40	test(runtime): pin dependency range
