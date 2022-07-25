@@ -1,1 +1,1 @@
-007687	2022-07-25T14:58:40	test(runtime): pin dependency range
+007688	2022-07-25T15:23:04	fix(config): drop deprecated option alias
