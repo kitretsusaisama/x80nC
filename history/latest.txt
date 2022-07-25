@@ -1,1 +1,1 @@
-007679	2022-07-25T12:25:22	test(config): verify checksum before write
+007680	2022-07-25T12:54:54	build(deps): add missing null check
