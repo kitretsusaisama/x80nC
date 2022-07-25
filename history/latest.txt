@@ -1,1 +1,1 @@
-007702	2022-07-25T19:40:45	refactor(config): add structured log fields
+007703	2022-07-25T19:48:46	perf(docs): document migration steps
