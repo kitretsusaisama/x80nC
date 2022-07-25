@@ -1,1 +1,1 @@
-007703	2022-07-25T19:48:46	perf(docs): document migration steps
+007704	2022-07-25T20:29:33	build(store): reduce allocation in hot loop
