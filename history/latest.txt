@@ -1,1 +1,1 @@
-007688	2022-07-25T15:23:04	fix(config): drop deprecated option alias
+007689	2022-07-25T15:40:11	docs(cli): document error codes
