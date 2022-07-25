@@ -1,1 +1,1 @@
-007695	2022-07-25T17:26:05	docs(config): add structured log fields
+007696	2022-07-25T18:00:00	refactor(store): pin dependency range
