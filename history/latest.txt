@@ -1,1 +1,1 @@
-007685	2022-07-25T14:07:10	style(deps): extract shared serializer
+007686	2022-07-25T14:32:45	build(config): tighten input validation
