@@ -1,1 +1,1 @@
-007717	2022-07-26T21:32:10	fix(core): add structured log fields
+007718	2022-07-26T21:46:11	perf(deps): add regression test for parser
