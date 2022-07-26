@@ -1,1 +1,1 @@
-007709	2022-07-26T13:49:14	chore(store): move constants to module
+007710	2022-07-26T15:11:12	style(build): add structured log fields
