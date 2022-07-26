@@ -1,1 +1,1 @@
-007716	2022-07-26T20:33:08	chore(core): add bench for sort path
+007717	2022-07-26T21:32:10	fix(core): add structured log fields
