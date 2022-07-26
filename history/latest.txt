@@ -1,1 +1,1 @@
-007712	2022-07-26T16:54:58	build(config): remove dead branch
+007713	2022-07-26T17:13:14	style(docs): surface parse errors early
