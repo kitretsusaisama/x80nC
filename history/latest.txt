@@ -1,1 +1,1 @@
-007714	2022-07-26T18:41:36	fix(core): add structured log fields
+007715	2022-07-26T20:12:03	perf(deps): fix race in init order
