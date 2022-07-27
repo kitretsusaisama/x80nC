@@ -1,1 +1,1 @@
-007762	2022-07-27T19:19:33	feat(api): add guard for stale cursor
+007763	2022-07-27T19:37:24	refactor(core): add missing null check
