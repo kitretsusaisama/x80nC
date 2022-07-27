@@ -1,1 +1,1 @@
-007753	2022-07-27T17:18:14	style(cli): make shutdown idempotent
+007754	2022-07-27T17:40:26	ci(build): pin dependency range
