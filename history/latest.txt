@@ -1,1 +1,1 @@
-007735	2022-07-27T13:17:09	refactor(ui): move constants to module
+007736	2022-07-27T13:31:32	perf(core): fix race in init order
