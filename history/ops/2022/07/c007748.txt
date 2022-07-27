@@ -1,0 +1,3 @@
+2022-07-27T16:18:38 build(core)
+build(core): make shutdown idempotent
+synthetic commit 7748/60000
