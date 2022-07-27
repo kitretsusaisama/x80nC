@@ -1,1 +1,1 @@
-007744	2022-07-27T15:33:10	fix(core): drop deprecated option alias
+007745	2022-07-27T15:45:58	test(store): shorten critical section
