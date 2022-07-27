@@ -1,1 +1,1 @@
-007728	2022-07-27T11:51:08	chore(docs): bound queue growth
+007729	2022-07-27T11:54:29	style(store): reduce allocation in hot loop
