@@ -1,1 +1,1 @@
-007738	2022-07-27T13:53:55	chore(docs): fix race in init order
+007739	2022-07-27T14:05:24	chore(store): document migration steps
