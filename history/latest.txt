@@ -1,1 +1,1 @@
-007767	2022-07-27T20:22:33	build(docs): harden path normalisation
+007768	2022-07-27T20:27:54	refactor(api): simplify state machine
