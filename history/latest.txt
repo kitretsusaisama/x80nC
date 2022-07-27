@@ -1,1 +1,1 @@
-007730	2022-07-27T12:06:17	docs(ui): harden path normalisation
+007731	2022-07-27T12:08:17	style(cli): add guard for stale cursor
