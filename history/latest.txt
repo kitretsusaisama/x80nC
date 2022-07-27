@@ -1,1 +1,1 @@
-007743	2022-07-27T15:23:30	refactor(core): document migration steps
+007744	2022-07-27T15:33:10	fix(core): drop deprecated option alias
