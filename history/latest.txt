@@ -1,1 +1,1 @@
-007745	2022-07-27T15:45:58	test(store): shorten critical section
+007746	2022-07-27T16:06:07	feat(runtime): make shutdown idempotent
