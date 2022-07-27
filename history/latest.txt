@@ -1,1 +1,1 @@
-007752	2022-07-27T17:16:01	build(core): verify checksum before write
+007753	2022-07-27T17:18:14	style(cli): make shutdown idempotent
