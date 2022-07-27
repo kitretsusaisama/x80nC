@@ -1,1 +1,1 @@
-007751	2022-07-27T17:03:01	feat(deps): align naming with spec
+007752	2022-07-27T17:16:01	build(core): verify checksum before write
