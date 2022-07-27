@@ -1,0 +1,3 @@
+2022-07-27T19:19:33 feat(api)
+feat(api): add guard for stale cursor
+synthetic commit 7762/60000

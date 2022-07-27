@@ -1,1 +1,1 @@
-007761	2022-07-27T19:14:56	fix(store): fix race in init order
+007762	2022-07-27T19:19:33	feat(api): add guard for stale cursor
