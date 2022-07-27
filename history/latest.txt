@@ -1,1 +1,1 @@
-007759	2022-07-27T18:57:30	feat(deps): fix incorrect default
+007760	2022-07-27T19:05:32	style(ui): verify checksum before write
