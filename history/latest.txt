@@ -1,1 +1,1 @@
-007748	2022-07-27T16:18:38	build(core): make shutdown idempotent
+007749	2022-07-27T16:41:43	chore(deps): fix incorrect default
