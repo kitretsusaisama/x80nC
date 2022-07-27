@@ -1,1 +1,1 @@
-007740	2022-07-27T14:27:57	chore(store): add guard for stale cursor
+007741	2022-07-27T14:51:36	ci(cli): batch writes before flush
