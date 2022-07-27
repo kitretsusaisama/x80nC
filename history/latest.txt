@@ -1,1 +1,1 @@
-007736	2022-07-27T13:31:32	perf(core): fix race in init order
+007737	2022-07-27T13:53:10	ci(docs): guard against empty payload
