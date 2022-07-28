@@ -1,1 +1,1 @@
-007792	2022-07-28T19:13:02	docs(config): remove dead branch
+007793	2022-07-28T19:17:13	build(store): guard against empty payload
