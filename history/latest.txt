@@ -1,1 +1,1 @@
-007780	2022-07-28T14:11:30	fix(cli): tighten input validation
+007781	2022-07-28T14:39:39	perf(ui): add compat shim
