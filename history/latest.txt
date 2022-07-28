@@ -1,1 +1,1 @@
-007786	2022-07-28T16:42:19	feat(config): cache resolved config
+007787	2022-07-28T17:10:03	docs(deps): make shutdown idempotent
