@@ -1,1 +1,1 @@
-007796	2022-07-28T20:38:19	refactor(config): add missing null check
+007797	2022-07-28T20:42:46	chore(deps): document error codes
