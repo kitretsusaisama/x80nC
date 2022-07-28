@@ -1,1 +1,1 @@
-007773	2022-07-28T12:06:20	build(docs): remove dead branch
+007774	2022-07-28T12:12:22	chore(build): guard against empty payload
