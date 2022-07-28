@@ -1,1 +1,1 @@
-007779	2022-07-28T13:49:15	feat(docs): cache resolved config
+007780	2022-07-28T14:11:30	fix(cli): tighten input validation
