@@ -1,1 +1,1 @@
-007801	2022-07-29T13:59:36	build(runtime): guard against empty payload
+007802	2022-07-29T14:23:39	style(config): tighten input validation
