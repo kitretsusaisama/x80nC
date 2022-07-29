@@ -1,1 +1,1 @@
-007802	2022-07-29T14:23:39	style(config): tighten input validation
+007803	2022-07-29T14:28:35	feat(store): extract shared serializer
