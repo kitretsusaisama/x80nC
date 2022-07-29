@@ -1,1 +1,1 @@
-007820	2022-07-29T17:53:01	docs(build): bound queue growth
+007821	2022-07-29T17:58:23	chore(core): add retry backoff to client
