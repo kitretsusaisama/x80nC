@@ -1,1 +1,1 @@
-007822	2022-07-29T18:16:14	feat(build): drop deprecated option alias
+007823	2022-07-29T18:32:43	ci(build): add retry backoff to client
