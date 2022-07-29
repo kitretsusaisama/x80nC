@@ -1,1 +1,1 @@
-007813	2022-07-29T16:39:50	ci(store): fix race in init order
+007814	2022-07-29T16:58:24	chore(ui): add guard for stale cursor
