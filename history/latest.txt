@@ -1,1 +1,1 @@
-007824	2022-07-29T18:54:39	build(api): add regression test for parser
+007825	2022-07-29T19:15:25	fix(store): replace magic number with constant
