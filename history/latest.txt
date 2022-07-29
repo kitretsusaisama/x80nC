@@ -1,1 +1,1 @@
-007814	2022-07-29T16:58:24	chore(ui): add guard for stale cursor
+007815	2022-07-29T17:07:45	build(cli): simplify state machine
