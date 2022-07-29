@@ -1,1 +1,1 @@
-007804	2022-07-29T14:46:03	chore(api): align naming with spec
+007805	2022-07-29T14:58:10	build(deps): surface parse errors early
