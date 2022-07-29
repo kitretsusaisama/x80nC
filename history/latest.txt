@@ -1,1 +1,1 @@
-007807	2022-07-29T15:39:49	build(config): make shutdown idempotent
+007808	2022-07-29T15:44:04	feat(ui): extract shared serializer
