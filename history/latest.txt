@@ -1,1 +1,1 @@
-007821	2022-07-29T17:58:23	chore(core): add retry backoff to client
+007822	2022-07-29T18:16:14	feat(build): drop deprecated option alias
