@@ -1,1 +1,1 @@
-007806	2022-07-29T15:16:35	test(ui): guard against empty payload
+007807	2022-07-29T15:39:49	build(config): make shutdown idempotent
