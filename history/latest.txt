@@ -1,1 +1,1 @@
-007803	2022-07-29T14:28:35	feat(store): extract shared serializer
+007804	2022-07-29T14:46:03	chore(api): align naming with spec
