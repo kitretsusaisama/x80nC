@@ -1,1 +1,1 @@
-007808	2022-07-29T15:44:04	feat(ui): extract shared serializer
+007809	2022-07-29T15:50:40	style(runtime): collapse duplicate helpers
