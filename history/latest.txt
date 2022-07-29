@@ -1,1 +1,1 @@
-007809	2022-07-29T15:50:40	style(runtime): collapse duplicate helpers
+007810	2022-07-29T15:55:50	chore(cli): add missing null check
