@@ -1,1 +1,1 @@
-007812	2022-07-29T16:23:28	style(docs): align naming with spec
+007813	2022-07-29T16:39:50	ci(store): fix race in init order
