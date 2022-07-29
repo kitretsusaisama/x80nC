@@ -1,1 +1,1 @@
-007810	2022-07-29T15:55:50	chore(cli): add missing null check
+007811	2022-07-29T16:05:38	fix(ui): cache resolved config
