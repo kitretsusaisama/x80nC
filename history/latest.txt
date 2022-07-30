@@ -1,1 +1,1 @@
-007888	2022-07-30T18:27:31	test(deps): document error codes
+007889	2022-07-30T18:34:12	ci(deps): add guard for stale cursor
