@@ -1,1 +1,1 @@
-007870	2022-07-30T16:39:01	fix(cli): extract shared serializer
+007871	2022-07-30T16:46:17	perf(runtime): pin dependency range
