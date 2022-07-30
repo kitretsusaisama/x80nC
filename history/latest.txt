@@ -1,1 +1,1 @@
-007841	2022-07-30T13:47:05	perf(config): drop deprecated option alias
+007842	2022-07-30T13:49:47	build(core): fix race in init order
