@@ -1,1 +1,1 @@
-007847	2022-07-30T14:11:47	test(runtime): verify checksum before write
+007848	2022-07-30T14:18:56	perf(cli): make shutdown idempotent
