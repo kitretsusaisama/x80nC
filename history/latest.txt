@@ -1,1 +1,1 @@
-007869	2022-07-30T16:30:40	fix(store): remove dead branch
+007870	2022-07-30T16:39:01	fix(cli): extract shared serializer
