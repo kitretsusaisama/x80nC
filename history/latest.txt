@@ -1,1 +1,1 @@
-007871	2022-07-30T16:46:17	perf(runtime): pin dependency range
+007872	2022-07-30T16:51:32	build(core): add missing null check
