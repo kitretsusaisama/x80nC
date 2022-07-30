@@ -1,1 +1,1 @@
-007880	2022-07-30T17:38:55	ci(api): add missing null check
+007881	2022-07-30T17:43:15	feat(docs): reduce allocation in hot loop
