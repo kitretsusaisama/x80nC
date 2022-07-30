@@ -1,1 +1,1 @@
-007872	2022-07-30T16:51:32	build(core): add missing null check
+007873	2022-07-30T16:55:07	ci(build): shorten critical section
