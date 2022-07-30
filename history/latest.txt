@@ -1,1 +1,1 @@
-007849	2022-07-30T14:21:40	feat(api): verify checksum before write
+007850	2022-07-30T14:31:27	perf(runtime): surface parse errors early
