@@ -1,1 +1,1 @@
-007848	2022-07-30T14:18:56	perf(cli): make shutdown idempotent
+007849	2022-07-30T14:21:40	feat(api): verify checksum before write
