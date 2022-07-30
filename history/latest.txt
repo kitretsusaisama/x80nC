@@ -1,1 +1,1 @@
-007862	2022-07-30T15:39:54	ci(core): reduce allocation in hot loop
+007863	2022-07-30T15:48:18	perf(deps): verify checksum before write
