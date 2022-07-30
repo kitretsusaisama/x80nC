@@ -1,1 +1,1 @@
-007844	2022-07-30T13:59:18	refactor(config): stabilise ordering of results
+007845	2022-07-30T14:06:10	style(store): add integration fixture
