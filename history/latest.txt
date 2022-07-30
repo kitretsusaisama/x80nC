@@ -1,1 +1,1 @@
-007878	2022-07-30T17:21:13	feat(config): fix race in init order
+007879	2022-07-30T17:28:22	perf(config): fix incorrect default
