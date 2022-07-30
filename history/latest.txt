@@ -1,1 +1,1 @@
-007853	2022-07-30T14:45:25	build(deps): add missing null check
+007854	2022-07-30T14:51:55	fix(cli): fix race in init order
