@@ -1,1 +1,1 @@
-007865	2022-07-30T15:57:36	fix(build): fix race in init order
+007866	2022-07-30T16:07:02	fix(cli): extract shared serializer
