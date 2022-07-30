@@ -1,1 +1,1 @@
-007892	2022-07-30T18:50:02	build(core): add retry backoff to client
+007893	2022-07-30T18:54:22	build(deps): drop deprecated option alias
