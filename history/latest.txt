@@ -1,1 +1,1 @@
-007856	2022-07-30T15:06:54	test(ui): add compat shim
+007857	2022-07-30T15:09:01	feat(deps): add structured log fields
