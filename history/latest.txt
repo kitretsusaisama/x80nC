@@ -1,1 +1,1 @@
-007886	2022-07-30T18:19:02	style(config): add retry backoff to client
+007887	2022-07-30T18:24:42	docs(build): align naming with spec
