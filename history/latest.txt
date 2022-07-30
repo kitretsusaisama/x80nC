@@ -1,1 +1,1 @@
-007893	2022-07-30T18:54:22	build(deps): drop deprecated option alias
+007894	2022-07-30T18:59:48	docs(build): batch writes before flush
