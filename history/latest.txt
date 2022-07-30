@@ -1,1 +1,1 @@
-007840	2022-07-30T13:38:42	build(config): simplify state machine
+007841	2022-07-30T13:47:05	perf(config): drop deprecated option alias
