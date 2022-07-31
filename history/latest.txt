@@ -1,1 +1,1 @@
-007897	2022-07-31T15:12:04	docs(docs): add guard for stale cursor
+007898	2022-07-31T15:27:34	fix(store): add guard for stale cursor
