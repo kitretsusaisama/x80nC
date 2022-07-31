@@ -1,1 +1,1 @@
-007898	2022-07-31T15:27:34	fix(store): add guard for stale cursor
+007899	2022-07-31T17:27:19	test(store): add compat shim
