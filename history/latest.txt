@@ -1,1 +1,1 @@
-007895	2022-07-31T09:55:37	test(cli): fix off-by-one in pagination
+007896	2022-07-31T12:35:32	style(cli): add missing null check
