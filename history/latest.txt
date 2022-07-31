@@ -1,1 +1,1 @@
-007896	2022-07-31T12:35:32	style(cli): add missing null check
+007897	2022-07-31T15:12:04	docs(docs): add guard for stale cursor
