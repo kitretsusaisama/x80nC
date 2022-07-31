@@ -1,1 +1,1 @@
-007899	2022-07-31T17:27:19	test(store): add compat shim
+007900	2022-07-31T20:58:39	ci(store): add missing null check
