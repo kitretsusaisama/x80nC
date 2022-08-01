@@ -1,1 +1,1 @@
-007906	2022-08-01T13:02:33	feat(build): bound queue growth
+007907	2022-08-01T13:08:55	build(store): shorten critical section
