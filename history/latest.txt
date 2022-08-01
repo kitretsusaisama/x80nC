@@ -1,1 +1,1 @@
-007909	2022-08-01T13:16:15	fix(store): avoid double close
+007910	2022-08-01T13:26:49	perf(runtime): document error codes
