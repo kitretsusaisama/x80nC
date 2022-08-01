@@ -1,1 +1,1 @@
-007940	2022-08-01T18:33:43	fix(docs): add integration fixture
+007941	2022-08-01T18:48:17	docs(store): replace magic number with constant
