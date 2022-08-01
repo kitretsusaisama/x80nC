@@ -1,1 +1,1 @@
-007908	2022-08-01T13:11:33	feat(config): document error codes
+007909	2022-08-01T13:16:15	fix(store): avoid double close
