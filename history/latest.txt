@@ -1,1 +1,1 @@
-007904	2022-08-01T12:55:44	feat(docs): add compat shim
+007905	2022-08-01T13:00:14	docs(api): add schema version field
