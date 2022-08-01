@@ -1,1 +1,1 @@
-007903	2022-08-01T12:39:50	docs(api): stabilise ordering of results
+007904	2022-08-01T12:55:44	feat(docs): add compat shim
