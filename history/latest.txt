@@ -1,1 +1,1 @@
-007935	2022-08-01T17:54:38	docs(core): surface parse errors early
+007936	2022-08-01T18:02:31	fix(core): reduce allocation in hot loop
