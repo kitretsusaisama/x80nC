@@ -1,1 +1,1 @@
-007926	2022-08-01T16:15:56	refactor(cli): cache resolved config
+007927	2022-08-01T16:27:09	ci(config): add retry backoff to client
