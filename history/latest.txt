@@ -1,1 +1,1 @@
-007945	2022-08-01T19:34:58	ci(core): fix incorrect default
+007946	2022-08-01T19:42:55	refactor(ui): move constants to module
