@@ -1,1 +1,1 @@
-007966	2022-08-02T10:59:54	refactor(core): add compat shim
+007967	2022-08-02T12:22:35	perf(config): harden path normalisation
