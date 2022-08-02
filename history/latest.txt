@@ -1,1 +1,1 @@
-007974	2022-08-02T17:50:38	build(store): drop deprecated option alias
+007975	2022-08-02T18:39:35	chore(deps): replace magic number with constant
