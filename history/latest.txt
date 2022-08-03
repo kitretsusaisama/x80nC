@@ -1,1 +1,1 @@
-007990	2022-08-03T16:46:48	docs(build): pin dependency range
+007991	2022-08-03T17:48:32	test(build): add missing null check
