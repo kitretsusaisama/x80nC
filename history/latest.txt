@@ -1,1 +1,1 @@
-007977	2022-08-02T20:51:11	docs(docs): add regression test for parser
+007978	2022-08-03T09:26:19	build(deps): shorten critical section
