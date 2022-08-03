@@ -1,1 +1,1 @@
-007985	2022-08-03T13:21:02	build(runtime): document error codes
+007986	2022-08-03T14:18:03	chore(deps): reduce allocation in hot loop
