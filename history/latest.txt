@@ -1,1 +1,1 @@
-007981	2022-08-03T10:54:07	chore(docs): move constants to module
+007982	2022-08-03T11:57:41	docs(config): split loader from parser
