@@ -1,1 +1,1 @@
-007998	2022-08-03T20:46:37	feat(store): simplify state machine
+007999	2022-08-03T21:09:18	refactor(ui): document error codes
