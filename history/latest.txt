@@ -1,1 +1,1 @@
-007982	2022-08-03T11:57:41	docs(config): split loader from parser
+007983	2022-08-03T12:32:16	perf(docs): cache resolved config
