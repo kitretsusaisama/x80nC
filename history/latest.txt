@@ -1,1 +1,1 @@
-008028	2022-08-04T14:31:54	docs(store): add timeout to outbound call
+008029	2022-08-04T14:35:41	style(api): document error codes
