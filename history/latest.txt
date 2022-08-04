@@ -1,1 +1,1 @@
-008044	2022-08-04T15:54:04	style(config): split loader from parser
+008045	2022-08-04T15:59:30	fix(cli): add integration fixture
