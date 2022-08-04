@@ -1,1 +1,1 @@
-008036	2022-08-04T15:07:21	perf(deps): bound queue growth
+008037	2022-08-04T15:11:38	fix(core): add guard for stale cursor
