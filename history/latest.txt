@@ -1,1 +1,1 @@
-008039	2022-08-04T15:21:43	build(docs): pin dependency range
+008040	2022-08-04T15:30:29	test(docs): avoid double close
