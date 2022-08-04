@@ -1,1 +1,1 @@
-008000	2022-08-04T11:42:10	build(core): shorten critical section
+008001	2022-08-04T11:46:08	build(ui): split loader from parser
