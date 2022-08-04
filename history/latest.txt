@@ -1,1 +1,1 @@
-008038	2022-08-04T15:18:13	test(core): clean up unused imports
+008039	2022-08-04T15:21:43	build(docs): pin dependency range
