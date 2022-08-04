@@ -1,1 +1,1 @@
-008045	2022-08-04T15:59:30	fix(cli): add integration fixture
+008046	2022-08-04T16:03:50	fix(cli): add schema version field
