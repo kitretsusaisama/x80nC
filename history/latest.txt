@@ -1,1 +1,1 @@
-008016	2022-08-04T13:28:35	refactor(config): clean up unused imports
+008017	2022-08-04T13:37:43	docs(core): add guard for stale cursor
