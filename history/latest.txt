@@ -1,1 +1,1 @@
-008017	2022-08-04T13:37:43	docs(core): add guard for stale cursor
+008018	2022-08-04T13:42:54	fix(api): shorten critical section
