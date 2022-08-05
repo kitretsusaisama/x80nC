@@ -1,1 +1,1 @@
-008073	2022-08-05T11:44:46	style(build): reduce allocation in hot loop
+008074	2022-08-05T11:49:03	test(store): make shutdown idempotent
