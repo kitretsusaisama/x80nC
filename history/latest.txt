@@ -1,1 +1,1 @@
-008084	2022-08-05T14:39:36	chore(config): verify checksum before write
+008085	2022-08-05T15:06:06	style(runtime): drop deprecated option alias
