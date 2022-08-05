@@ -1,1 +1,1 @@
-008091	2022-08-05T16:53:57	docs(cli): add compat shim
+008092	2022-08-05T17:14:28	perf(api): align naming with spec
