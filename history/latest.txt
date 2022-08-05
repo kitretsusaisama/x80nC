@@ -1,1 +1,1 @@
-008088	2022-08-05T15:55:03	ci(cli): add regression test for parser
+008089	2022-08-05T16:10:37	perf(build): guard against empty payload
