@@ -1,1 +1,1 @@
-008072	2022-08-05T11:36:41	refactor(cli): guard against empty payload
+008073	2022-08-05T11:44:46	style(build): reduce allocation in hot loop
