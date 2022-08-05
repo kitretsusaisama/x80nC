@@ -1,1 +1,1 @@
-008068	2022-08-05T10:24:03	refactor(core): cache resolved config
+008069	2022-08-05T10:34:35	fix(runtime): simplify state machine
