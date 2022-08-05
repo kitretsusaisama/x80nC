@@ -1,1 +1,1 @@
-008075	2022-08-05T11:57:16	refactor(store): add structured log fields
+008076	2022-08-05T12:03:31	docs(store): fix incorrect default
