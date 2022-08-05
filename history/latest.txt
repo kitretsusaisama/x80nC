@@ -1,1 +1,1 @@
-008101	2022-08-05T19:04:56	feat(docs): add retry backoff to client
+008102	2022-08-05T19:17:50	feat(cli): align naming with spec
