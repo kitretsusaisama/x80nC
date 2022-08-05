@@ -1,1 +1,1 @@
-008063	2022-08-05T09:15:28	chore(store): document migration steps
+008064	2022-08-05T09:19:07	chore(core): add schema version field
