@@ -1,1 +1,1 @@
-008100	2022-08-05T18:51:41	chore(ui): reduce allocation in hot loop
+008101	2022-08-05T19:04:56	feat(docs): add retry backoff to client
