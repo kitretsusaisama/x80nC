@@ -1,1 +1,1 @@
-008081	2022-08-05T13:44:51	docs(config): add integration fixture
+008082	2022-08-05T13:54:45	fix(runtime): align naming with spec
