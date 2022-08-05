@@ -1,1 +1,1 @@
-008077	2022-08-05T12:25:16	ci(docs): cache resolved config
+008078	2022-08-05T12:43:10	refactor(cli): replace magic number with constant
