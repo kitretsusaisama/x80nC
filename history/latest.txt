@@ -1,1 +1,1 @@
-008078	2022-08-05T12:43:10	refactor(cli): replace magic number with constant
+008079	2022-08-05T12:50:46	build(build): add missing null check
