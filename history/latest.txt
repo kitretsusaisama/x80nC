@@ -1,1 +1,1 @@
-008074	2022-08-05T11:49:03	test(store): make shutdown idempotent
+008075	2022-08-05T11:57:16	refactor(store): add structured log fields
