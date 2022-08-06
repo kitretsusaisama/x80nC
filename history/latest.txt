@@ -1,1 +1,1 @@
-008106	2022-08-06T11:58:33	perf(runtime): add compat shim
+008107	2022-08-06T12:10:30	chore(cli): surface parse errors early
