@@ -1,1 +1,1 @@
-008105	2022-08-06T11:33:51	chore(store): drop deprecated option alias
+008106	2022-08-06T11:58:33	perf(runtime): add compat shim
