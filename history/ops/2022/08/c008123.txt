@@ -1,0 +1,3 @@
+2022-08-06T16:02:25 chore(ui)
+chore(ui): reduce allocation in hot loop
+synthetic commit 8123/60000
