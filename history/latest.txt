@@ -1,1 +1,1 @@
-008103	2022-08-06T11:12:52	perf(docs): fix incorrect default
+008104	2022-08-06T11:21:50	chore(core): normalise unicode input
