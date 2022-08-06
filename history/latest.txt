@@ -1,1 +1,1 @@
-008115	2022-08-06T13:59:57	fix(api): add compat shim
+008116	2022-08-06T14:29:39	refactor(runtime): make shutdown idempotent
