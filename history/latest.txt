@@ -1,1 +1,1 @@
-008109	2022-08-06T12:44:09	chore(api): add missing null check
+008110	2022-08-06T12:52:25	build(core): document error codes
