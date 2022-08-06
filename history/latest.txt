@@ -1,1 +1,1 @@
-008112	2022-08-06T13:13:45	perf(api): harden path normalisation
+008113	2022-08-06T13:21:00	chore(ui): pin dependency range
