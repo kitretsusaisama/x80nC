@@ -1,1 +1,1 @@
-008104	2022-08-06T11:21:50	chore(core): normalise unicode input
+008105	2022-08-06T11:33:51	chore(store): drop deprecated option alias
