@@ -1,1 +1,1 @@
-008148	2022-08-07T19:12:40	style(store): move constants to module
+008149	2022-08-07T20:24:22	refactor(ui): extract shared serializer
