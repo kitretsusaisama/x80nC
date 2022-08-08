@@ -1,1 +1,1 @@
-008170	2022-08-08T16:36:33	fix(core): add timeout to outbound call
+008171	2022-08-08T16:55:25	chore(docs): batch writes before flush
