@@ -1,1 +1,1 @@
-008152	2022-08-07T21:57:21	feat(config): add integration fixture
+008153	2022-08-08T11:03:52	refactor(build): replace magic number with constant
