@@ -1,1 +1,1 @@
-008171	2022-08-08T16:55:25	chore(docs): batch writes before flush
+008172	2022-08-08T17:37:47	refactor(cli): add retry backoff to client
