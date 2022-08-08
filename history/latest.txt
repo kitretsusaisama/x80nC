@@ -1,1 +1,1 @@
-008165	2022-08-08T15:02:01	refactor(build): replace magic number with constant
+008166	2022-08-08T15:06:32	refactor(docs): split loader from parser
