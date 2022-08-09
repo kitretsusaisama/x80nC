@@ -1,1 +1,1 @@
-008185	2022-08-09T12:01:44	ci(store): align naming with spec
+008186	2022-08-09T12:27:19	ci(core): add schema version field
