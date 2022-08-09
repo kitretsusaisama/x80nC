@@ -1,1 +1,1 @@
-008184	2022-08-09T11:41:16	build(api): drop deprecated option alias
+008185	2022-08-09T12:01:44	ci(store): align naming with spec
