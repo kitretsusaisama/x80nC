@@ -1,1 +1,1 @@
-008204	2022-08-09T16:31:49	docs(deps): surface parse errors early
+008205	2022-08-09T16:47:37	style(ui): pin dependency range
