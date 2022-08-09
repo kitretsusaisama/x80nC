@@ -1,1 +1,1 @@
-008182	2022-08-09T10:51:49	fix(api): add regression test for parser
+008183	2022-08-09T11:17:08	chore(docs): add guard for stale cursor
