@@ -1,1 +1,1 @@
-008200	2022-08-09T15:39:19	build(core): clean up unused imports
+008201	2022-08-09T15:44:09	fix(cli): cache resolved config
