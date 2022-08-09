@@ -1,1 +1,1 @@
-008177	2022-08-09T09:31:43	docs(docs): add guard for stale cursor
+008178	2022-08-09T09:58:28	test(docs): batch writes before flush
