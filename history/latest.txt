@@ -1,1 +1,1 @@
-008215	2022-08-09T19:25:44	test(core): document error codes
+008216	2022-08-10T12:59:20	perf(cli): extract shared serializer
