@@ -1,1 +1,1 @@
-008227	2022-08-10T19:30:03	ci(api): normalise unicode input
+008228	2022-08-10T20:14:32	build(config): drop deprecated option alias
