@@ -1,1 +1,1 @@
-008249	2022-08-11T14:00:03	style(core): fix race in init order
+008250	2022-08-11T14:03:14	chore(deps): surface parse errors early
