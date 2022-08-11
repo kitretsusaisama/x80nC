@@ -1,1 +1,1 @@
-008259	2022-08-11T15:40:06	ci(deps): document error codes
+008260	2022-08-11T15:47:19	style(cli): add missing null check
