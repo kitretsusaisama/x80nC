@@ -1,1 +1,1 @@
-008266	2022-08-11T16:32:16	docs(build): add missing null check
+008267	2022-08-11T16:35:19	ci(cli): add compat shim
