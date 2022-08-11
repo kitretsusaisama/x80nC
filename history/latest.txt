@@ -1,1 +1,1 @@
-008232	2022-08-11T11:33:12	build(api): replace magic number with constant
+008233	2022-08-11T11:40:01	build(docs): add retry backoff to client
