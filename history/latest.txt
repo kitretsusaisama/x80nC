@@ -1,1 +1,1 @@
-008255	2022-08-11T14:51:23	ci(cli): fix off-by-one in pagination
+008256	2022-08-11T14:53:48	feat(docs): add schema version field
