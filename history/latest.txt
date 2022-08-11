@@ -1,1 +1,1 @@
-008261	2022-08-11T15:51:32	refactor(api): reduce allocation in hot loop
+008262	2022-08-11T15:55:33	fix(build): pin dependency range
