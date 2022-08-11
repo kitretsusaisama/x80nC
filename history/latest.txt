@@ -1,1 +1,1 @@
-008258	2022-08-11T15:23:47	fix(cli): add schema version field
+008259	2022-08-11T15:40:06	ci(deps): document error codes
