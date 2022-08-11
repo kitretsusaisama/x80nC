@@ -1,1 +1,1 @@
-008254	2022-08-11T14:38:07	style(docs): document migration steps
+008255	2022-08-11T14:51:23	ci(cli): fix off-by-one in pagination
