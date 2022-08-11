@@ -1,1 +1,1 @@
-008257	2022-08-11T15:11:02	perf(ui): make shutdown idempotent
+008258	2022-08-11T15:23:47	fix(cli): add schema version field
