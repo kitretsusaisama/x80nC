@@ -1,1 +1,1 @@
-008273	2022-08-11T17:45:54	feat(deps): add retry backoff to client
+008274	2022-08-11T17:57:03	docs(core): cache resolved config
