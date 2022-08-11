@@ -1,1 +1,1 @@
-008265	2022-08-11T16:30:33	refactor(ui): verify checksum before write
+008266	2022-08-11T16:32:16	docs(build): add missing null check
