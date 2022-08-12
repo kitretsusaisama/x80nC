@@ -1,1 +1,1 @@
-008279	2022-08-11T18:42:39	chore(docs): batch writes before flush
+008280	2022-08-12T12:45:39	chore(deps): extract shared serializer
