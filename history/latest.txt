@@ -1,1 +1,1 @@
-008281	2022-08-12T14:07:33	docs(deps): make shutdown idempotent
+008282	2022-08-12T15:21:35	feat(deps): extract shared serializer
