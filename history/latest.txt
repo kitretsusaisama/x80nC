@@ -1,1 +1,1 @@
-008297	2022-08-13T14:25:55	style(docs): drop deprecated option alias
+008298	2022-08-13T14:26:40	fix(core): fix incorrect default
