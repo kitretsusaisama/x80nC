@@ -1,1 +1,1 @@
-008295	2022-08-13T14:14:32	perf(config): shorten critical section
+008296	2022-08-13T14:15:33	test(build): extract shared serializer
