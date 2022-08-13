@@ -1,1 +1,1 @@
-008311	2022-08-13T16:54:57	docs(ui): simplify state machine
+008312	2022-08-13T17:01:30	test(store): add regression test for parser
