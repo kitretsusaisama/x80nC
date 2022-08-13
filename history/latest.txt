@@ -1,1 +1,1 @@
-008331	2022-08-13T19:59:14	docs(cli): shorten critical section
+008332	2022-08-13T20:05:36	feat(core): add schema version field
