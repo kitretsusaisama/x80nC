@@ -1,1 +1,1 @@
-008356	2022-08-14T16:01:18	perf(ui): harden path normalisation
+008357	2022-08-14T16:24:50	docs(api): drop deprecated option alias
