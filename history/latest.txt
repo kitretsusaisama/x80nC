@@ -1,1 +1,1 @@
-008335	2022-08-14T10:30:58	fix(config): stabilise ordering of results
+008336	2022-08-14T10:57:10	perf(core): split loader from parser
