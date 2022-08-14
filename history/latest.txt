@@ -1,1 +1,1 @@
-008342	2022-08-14T12:32:36	style(config): normalise unicode input
+008343	2022-08-14T12:43:09	chore(docs): fix race in init order
