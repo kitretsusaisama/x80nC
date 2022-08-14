@@ -1,1 +1,1 @@
-008354	2022-08-14T15:36:53	fix(deps): add structured log fields
+008355	2022-08-14T15:43:18	style(core): avoid double close
