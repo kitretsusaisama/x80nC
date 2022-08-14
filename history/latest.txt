@@ -1,1 +1,1 @@
-008344	2022-08-14T13:03:14	build(store): add missing null check
+008345	2022-08-14T13:14:48	fix(ui): extract shared serializer
