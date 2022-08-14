@@ -1,1 +1,1 @@
-008339	2022-08-14T11:46:31	build(api): split loader from parser
+008340	2022-08-14T12:04:20	fix(core): simplify state machine
