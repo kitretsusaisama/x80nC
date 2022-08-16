@@ -1,1 +1,1 @@
-008386	2022-08-15T20:24:17	perf(docs): fix incorrect default
+008387	2022-08-16T12:53:28	perf(core): surface parse errors early
