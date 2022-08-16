@@ -1,1 +1,1 @@
-008391	2022-08-16T17:26:12	chore(core): simplify state machine
+008392	2022-08-16T19:20:58	refactor(config): shorten critical section
