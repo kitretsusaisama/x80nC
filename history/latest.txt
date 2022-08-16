@@ -1,1 +1,1 @@
-008387	2022-08-16T12:53:28	perf(core): surface parse errors early
+008388	2022-08-16T13:31:51	chore(runtime): normalise unicode input
