@@ -1,1 +1,1 @@
-008437	2022-08-17T16:36:53	ci(core): add guard for stale cursor
+008438	2022-08-17T16:40:35	feat(cli): remove dead branch
