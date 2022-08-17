@@ -1,1 +1,1 @@
-008392	2022-08-16T19:20:58	refactor(config): shorten critical section
+008393	2022-08-17T11:30:10	refactor(deps): stabilise ordering of results
