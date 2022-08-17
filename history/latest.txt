@@ -1,1 +1,1 @@
-008403	2022-08-17T12:57:05	chore(build): shorten critical section
+008404	2022-08-17T13:04:48	perf(api): reduce allocation in hot loop
