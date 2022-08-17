@@ -1,1 +1,1 @@
-008405	2022-08-17T13:16:06	perf(build): extract shared serializer
+008406	2022-08-17T13:18:34	chore(deps): split loader from parser
