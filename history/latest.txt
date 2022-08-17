@@ -1,1 +1,1 @@
-008440	2022-08-17T17:01:49	feat(core): remove dead branch
+008441	2022-08-17T17:14:44	refactor(config): add guard for stale cursor
