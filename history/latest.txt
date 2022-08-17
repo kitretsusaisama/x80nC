@@ -1,1 +1,1 @@
-008407	2022-08-17T13:20:22	ci(deps): clean up unused imports
+008408	2022-08-17T13:22:32	build(cli): extract shared serializer
