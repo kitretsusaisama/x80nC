@@ -1,1 +1,1 @@
-008425	2022-08-17T15:20:32	refactor(core): align naming with spec
+008426	2022-08-17T15:28:05	test(api): add structured log fields
