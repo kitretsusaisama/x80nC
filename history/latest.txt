@@ -1,1 +1,1 @@
-008416	2022-08-17T14:16:58	build(config): extract shared serializer
+008417	2022-08-17T14:22:58	style(config): document error codes
