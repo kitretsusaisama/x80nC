@@ -1,1 +1,1 @@
-008417	2022-08-17T14:22:58	style(config): document error codes
+008418	2022-08-17T14:30:12	fix(core): add structured log fields
