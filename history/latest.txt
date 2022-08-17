@@ -1,1 +1,1 @@
-008420	2022-08-17T14:47:08	build(core): extract shared serializer
+008421	2022-08-17T15:00:01	style(store): tighten input validation
