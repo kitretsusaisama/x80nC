@@ -1,1 +1,1 @@
-008434	2022-08-17T16:19:50	perf(docs): add timeout to outbound call
+008435	2022-08-17T16:20:49	build(core): surface parse errors early
