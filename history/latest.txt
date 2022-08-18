@@ -1,1 +1,1 @@
-008463	2022-08-18T17:28:48	build(store): add regression test for parser
+008464	2022-08-18T18:11:04	ci(ui): reduce allocation in hot loop
