@@ -1,1 +1,1 @@
-008462	2022-08-18T16:42:17	ci(cli): harden path normalisation
+008463	2022-08-18T17:28:48	build(store): add regression test for parser
