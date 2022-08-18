@@ -1,1 +1,1 @@
-008455	2022-08-18T14:23:29	feat(store): clean up unused imports
+008456	2022-08-18T14:44:52	docs(cli): document error codes
