@@ -1,1 +1,1 @@
-008474	2022-08-19T12:03:41	feat(docs): remove dead branch
+008475	2022-08-19T12:36:03	feat(config): move constants to module
