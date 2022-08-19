@@ -1,1 +1,1 @@
-008492	2022-08-19T19:06:53	perf(store): make shutdown idempotent
+008493	2022-08-19T19:13:05	perf(api): add retry backoff to client
