@@ -1,1 +1,1 @@
-008504	2022-08-19T22:27:40	docs(docs): add regression test for parser
+008505	2022-08-19T22:40:28	style(runtime): cache resolved config
