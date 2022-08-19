@@ -1,1 +1,1 @@
-008486	2022-08-19T16:40:42	test(build): document migration steps
+008487	2022-08-19T17:06:00	ci(config): make shutdown idempotent
