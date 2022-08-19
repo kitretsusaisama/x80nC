@@ -1,1 +1,1 @@
-008498	2022-08-19T20:52:50	refactor(store): document migration steps
+008499	2022-08-19T21:25:12	build(deps): extract shared serializer
