@@ -1,1 +1,1 @@
-008501	2022-08-19T21:51:49	chore(deps): drop deprecated option alias
+008502	2022-08-19T21:59:17	docs(deps): make shutdown idempotent
