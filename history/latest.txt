@@ -1,1 +1,1 @@
-008480	2022-08-19T13:56:34	docs(build): bound queue growth
+008481	2022-08-19T14:12:56	build(store): tighten input validation
