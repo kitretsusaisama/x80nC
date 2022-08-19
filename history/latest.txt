@@ -1,1 +1,1 @@
-008500	2022-08-19T21:35:16	ci(api): bound queue growth
+008501	2022-08-19T21:51:49	chore(deps): drop deprecated option alias
