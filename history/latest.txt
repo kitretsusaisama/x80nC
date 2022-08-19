@@ -1,1 +1,1 @@
-008475	2022-08-19T12:36:03	feat(config): move constants to module
+008476	2022-08-19T13:03:12	fix(docs): drop deprecated option alias
