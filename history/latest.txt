@@ -1,1 +1,1 @@
-008476	2022-08-19T13:03:12	fix(docs): drop deprecated option alias
+008477	2022-08-19T13:08:33	chore(store): replace magic number with constant
