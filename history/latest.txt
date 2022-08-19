@@ -1,1 +1,1 @@
-008477	2022-08-19T13:08:33	chore(store): replace magic number with constant
+008478	2022-08-19T13:37:43	refactor(api): tighten input validation
