@@ -1,1 +1,1 @@
-008497	2022-08-19T20:35:24	test(runtime): shorten critical section
+008498	2022-08-19T20:52:50	refactor(store): document migration steps
