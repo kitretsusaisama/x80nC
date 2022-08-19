@@ -1,1 +1,1 @@
-008483	2022-08-19T15:11:45	ci(core): extract shared serializer
+008484	2022-08-19T15:41:39	build(build): replace magic number with constant
