@@ -1,1 +1,1 @@
-008509	2022-08-20T14:05:39	style(config): document error codes
+008510	2022-08-20T15:25:35	refactor(deps): surface parse errors early
