@@ -1,1 +1,1 @@
-008505	2022-08-19T22:40:28	style(runtime): cache resolved config
+008506	2022-08-20T11:08:50	ci(core): drop deprecated option alias
