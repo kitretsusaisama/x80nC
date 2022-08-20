@@ -1,1 +1,1 @@
-008513	2022-08-20T18:19:17	feat(api): add structured log fields
+008514	2022-08-20T19:40:18	build(store): pin dependency range
