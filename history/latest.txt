@@ -1,1 +1,1 @@
-008508	2022-08-20T12:45:51	fix(store): add schema version field
+008509	2022-08-20T14:05:39	style(config): document error codes
