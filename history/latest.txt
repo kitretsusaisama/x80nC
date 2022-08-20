@@ -1,1 +1,1 @@
-008506	2022-08-20T11:08:50	ci(core): drop deprecated option alias
+008507	2022-08-20T11:25:36	refactor(cli): extract shared serializer
