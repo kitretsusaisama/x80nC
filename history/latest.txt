@@ -1,1 +1,1 @@
-008583	2022-08-21T19:05:11	chore(core): align naming with spec
+008584	2022-08-21T19:17:13	style(store): add compat shim
