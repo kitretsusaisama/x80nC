@@ -1,0 +1,3 @@
+2022-08-21T17:19:25 perf(config)
+perf(config): extract shared serializer
+synthetic commit 8570/60000
