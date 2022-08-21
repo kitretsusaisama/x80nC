@@ -1,1 +1,1 @@
-008551	2022-08-21T14:58:52	chore(build): fix off-by-one in pagination
+008552	2022-08-21T15:02:22	chore(cli): extract shared serializer
