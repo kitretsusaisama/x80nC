@@ -1,1 +1,1 @@
-008565	2022-08-21T16:32:08	ci(api): add compat shim
+008566	2022-08-21T16:42:12	fix(ui): add integration fixture
