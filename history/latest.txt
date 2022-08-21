@@ -1,1 +1,1 @@
-008533	2022-08-21T12:48:05	test(ui): make shutdown idempotent
+008534	2022-08-21T12:49:05	ci(runtime): extract shared serializer
