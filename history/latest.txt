@@ -1,1 +1,1 @@
-008563	2022-08-21T16:17:26	perf(store): align naming with spec
+008564	2022-08-21T16:28:38	refactor(store): collapse duplicate helpers
