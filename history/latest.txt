@@ -1,1 +1,1 @@
-008595	2022-08-21T20:47:57	fix(runtime): tighten input validation
+008596	2022-08-21T20:56:50	ci(api): batch writes before flush
