@@ -1,1 +1,1 @@
-008518	2022-08-21T11:03:05	style(core): align naming with spec
+008519	2022-08-21T11:11:39	docs(build): reduce allocation in hot loop
