@@ -1,1 +1,1 @@
-008592	2022-08-21T20:18:18	docs(api): fix incorrect default
+008593	2022-08-21T20:28:11	feat(store): reduce allocation in hot loop
