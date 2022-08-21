@@ -1,1 +1,1 @@
-008547	2022-08-21T14:28:53	test(deps): add guard for stale cursor
+008548	2022-08-21T14:31:08	build(config): stabilise ordering of results
