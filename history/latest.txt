@@ -1,1 +1,1 @@
-008582	2022-08-21T18:57:51	perf(config): add structured log fields
+008583	2022-08-21T19:05:11	chore(core): align naming with spec
