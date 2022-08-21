@@ -1,1 +1,1 @@
-008521	2022-08-21T11:20:23	test(store): move constants to module
+008522	2022-08-21T11:21:55	ci(cli): tighten input validation
