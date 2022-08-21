@@ -1,1 +1,1 @@
-008535	2022-08-21T12:54:30	perf(store): extract shared serializer
+008536	2022-08-21T12:56:59	ci(deps): extract shared serializer
