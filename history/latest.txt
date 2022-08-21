@@ -1,1 +1,1 @@
-008586	2022-08-21T19:36:15	ci(docs): replace magic number with constant
+008587	2022-08-21T19:37:58	feat(build): remove dead branch
