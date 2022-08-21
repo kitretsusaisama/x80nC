@@ -1,1 +1,1 @@
-008517	2022-08-21T10:53:40	feat(config): add structured log fields
+008518	2022-08-21T11:03:05	style(core): align naming with spec
