@@ -1,1 +1,1 @@
-008577	2022-08-21T18:18:55	feat(config): add regression test for parser
+008578	2022-08-21T18:31:38	chore(runtime): surface parse errors early
