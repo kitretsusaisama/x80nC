@@ -1,1 +1,1 @@
-008519	2022-08-21T11:11:39	docs(build): reduce allocation in hot loop
+008520	2022-08-21T11:19:10	perf(core): verify checksum before write
