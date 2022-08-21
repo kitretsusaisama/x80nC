@@ -1,1 +1,1 @@
-008528	2022-08-21T12:17:07	feat(build): surface parse errors early
+008529	2022-08-21T12:22:50	ci(api): add compat shim
