@@ -1,1 +1,1 @@
-008585	2022-08-21T19:28:14	fix(store): split loader from parser
+008586	2022-08-21T19:36:15	ci(docs): replace magic number with constant
