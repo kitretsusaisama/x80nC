@@ -1,1 +1,1 @@
-008525	2022-08-21T11:47:51	feat(ui): document migration steps
+008526	2022-08-21T11:52:19	chore(runtime): move constants to module
