@@ -1,1 +1,1 @@
-008570	2022-08-21T17:19:25	perf(config): extract shared serializer
+008571	2022-08-21T17:29:41	docs(core): move constants to module
