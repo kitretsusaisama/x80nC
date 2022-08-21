@@ -1,1 +1,1 @@
-008589	2022-08-21T19:55:54	docs(core): shorten critical section
+008590	2022-08-21T20:01:35	test(api): add missing null check
