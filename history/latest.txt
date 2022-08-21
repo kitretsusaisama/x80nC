@@ -1,1 +1,1 @@
-008527	2022-08-21T12:05:36	style(api): tighten input validation
+008528	2022-08-21T12:17:07	feat(build): surface parse errors early
