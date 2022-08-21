@@ -1,1 +1,1 @@
-008529	2022-08-21T12:22:50	ci(api): add compat shim
+008530	2022-08-21T12:25:50	chore(ui): normalise unicode input
