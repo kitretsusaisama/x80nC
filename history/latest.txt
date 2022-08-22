@@ -1,1 +1,1 @@
-008629	2022-08-22T17:13:48	ci(ui): verify checksum before write
+008630	2022-08-22T17:34:26	ci(config): shorten critical section
