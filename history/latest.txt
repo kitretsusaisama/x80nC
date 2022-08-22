@@ -1,1 +1,1 @@
-008622	2022-08-22T16:14:56	feat(config): simplify state machine
+008623	2022-08-22T16:24:41	refactor(store): fix incorrect default
