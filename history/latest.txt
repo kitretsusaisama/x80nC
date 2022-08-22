@@ -1,1 +1,1 @@
-008602	2022-08-22T12:09:06	feat(deps): document migration steps
+008603	2022-08-22T12:15:24	perf(cli): align naming with spec
