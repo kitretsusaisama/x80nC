@@ -1,1 +1,1 @@
-008615	2022-08-22T14:24:29	ci(core): align naming with spec
+008616	2022-08-22T14:44:23	style(api): add missing null check
