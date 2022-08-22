@@ -1,1 +1,1 @@
-008631	2022-08-22T17:54:54	style(deps): document migration steps
+008632	2022-08-22T18:07:40	docs(build): extract shared serializer
