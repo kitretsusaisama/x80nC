@@ -1,0 +1,3 @@
+2022-08-22T18:48:44 perf(deps)
+perf(deps): reduce allocation in hot loop
+synthetic commit 8636/60000
