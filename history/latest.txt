@@ -1,1 +1,1 @@
-008647	2022-08-22T21:32:07	ci(build): document error codes
+008648	2022-08-23T12:07:26	fix(runtime): surface parse errors early
