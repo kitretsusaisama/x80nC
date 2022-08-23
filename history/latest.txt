@@ -1,1 +1,1 @@
-008656	2022-08-23T14:25:45	ci(deps): pin dependency range
+008657	2022-08-23T14:26:46	perf(runtime): replace magic number with constant
