@@ -1,1 +1,1 @@
-008652	2022-08-23T13:20:47	feat(deps): simplify state machine
+008653	2022-08-23T13:34:17	refactor(config): extract shared serializer
