@@ -1,1 +1,1 @@
-008663	2022-08-23T16:36:13	refactor(ui): extract shared serializer
+008664	2022-08-23T16:48:06	test(api): reduce allocation in hot loop
