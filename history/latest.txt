@@ -1,1 +1,1 @@
-008658	2022-08-23T14:50:05	style(store): document error codes
+008659	2022-08-23T15:18:00	refactor(core): verify checksum before write
