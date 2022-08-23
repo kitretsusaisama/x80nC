@@ -1,1 +1,1 @@
-008655	2022-08-23T14:12:39	test(core): remove dead branch
+008656	2022-08-23T14:25:45	ci(deps): pin dependency range
