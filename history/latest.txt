@@ -1,1 +1,1 @@
-008662	2022-08-23T16:24:24	test(ui): fix incorrect default
+008663	2022-08-23T16:36:13	refactor(ui): extract shared serializer
