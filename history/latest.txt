@@ -1,1 +1,1 @@
-008653	2022-08-23T13:34:17	refactor(config): extract shared serializer
+008654	2022-08-23T13:53:38	ci(runtime): reduce allocation in hot loop

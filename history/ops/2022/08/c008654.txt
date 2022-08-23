@@ -1,0 +1,3 @@
+2022-08-23T13:53:38 ci(runtime)
+ci(runtime): reduce allocation in hot loop
+synthetic commit 8654/60000
