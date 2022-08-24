@@ -1,1 +1,1 @@
-008720	2022-08-24T18:12:36	ci(deps): verify checksum before write
+008721	2022-08-24T18:17:01	refactor(store): stabilise ordering of results
