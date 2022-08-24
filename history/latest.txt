@@ -1,1 +1,1 @@
-008706	2022-08-24T15:40:14	fix(runtime): add schema version field
+008707	2022-08-24T15:55:29	chore(build): normalise unicode input
