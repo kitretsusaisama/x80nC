@@ -1,1 +1,1 @@
-008723	2022-08-24T18:26:50	test(runtime): simplify state machine
+008724	2022-08-24T18:44:54	refactor(build): surface parse errors early
