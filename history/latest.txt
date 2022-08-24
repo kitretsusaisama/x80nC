@@ -1,1 +1,1 @@
-008684	2022-08-24T11:35:31	style(config): tighten input validation
+008685	2022-08-24T11:56:12	fix(deps): replace magic number with constant
