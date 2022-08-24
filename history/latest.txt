@@ -1,1 +1,1 @@
-008702	2022-08-24T15:10:31	feat(cli): add guard for stale cursor
+008703	2022-08-24T15:12:07	feat(docs): add structured log fields
