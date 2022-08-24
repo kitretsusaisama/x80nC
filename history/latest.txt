@@ -1,1 +1,1 @@
-008701	2022-08-24T14:59:05	fix(store): document migration steps
+008702	2022-08-24T15:10:31	feat(cli): add guard for stale cursor
