@@ -1,1 +1,1 @@
-008712	2022-08-24T16:43:00	refactor(api): add missing null check
+008713	2022-08-24T16:48:33	docs(api): align naming with spec
