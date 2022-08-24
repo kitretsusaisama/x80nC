@@ -1,1 +1,1 @@
-008709	2022-08-24T16:14:30	style(core): add timeout to outbound call
+008710	2022-08-24T16:23:43	docs(build): add compat shim
