@@ -1,1 +1,1 @@
-008703	2022-08-24T15:12:07	feat(docs): add structured log fields
+008704	2022-08-24T15:16:26	perf(store): batch writes before flush
