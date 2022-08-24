@@ -1,1 +1,1 @@
-008716	2022-08-24T17:33:40	test(build): add structured log fields
+008717	2022-08-24T17:36:13	perf(core): align naming with spec
