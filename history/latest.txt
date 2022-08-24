@@ -1,1 +1,1 @@
-008692	2022-08-24T13:18:20	ci(config): simplify state machine
+008693	2022-08-24T13:37:04	fix(config): reduce allocation in hot loop
