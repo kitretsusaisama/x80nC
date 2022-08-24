@@ -1,1 +1,1 @@
-008719	2022-08-24T17:57:50	docs(build): add compat shim
+008720	2022-08-24T18:12:36	ci(deps): verify checksum before write
