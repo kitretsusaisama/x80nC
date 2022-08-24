@@ -1,1 +1,1 @@
-008694	2022-08-24T13:56:55	style(api): remove dead branch
+008695	2022-08-24T14:02:09	ci(ui): add schema version field
