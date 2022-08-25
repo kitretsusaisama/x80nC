@@ -1,1 +1,1 @@
-008729	2022-08-25T11:26:32	chore(deps): verify checksum before write
+008730	2022-08-25T11:52:26	ci(cli): verify checksum before write
