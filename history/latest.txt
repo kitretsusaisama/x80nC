@@ -1,1 +1,1 @@
-008738	2022-08-25T13:43:12	docs(ui): align naming with spec
+008739	2022-08-25T13:49:16	fix(build): fix off-by-one in pagination
