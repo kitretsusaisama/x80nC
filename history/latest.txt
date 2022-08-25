@@ -1,1 +1,1 @@
-008754	2022-08-25T17:16:02	feat(cli): surface parse errors early
+008755	2022-08-25T17:36:16	ci(core): harden path normalisation
