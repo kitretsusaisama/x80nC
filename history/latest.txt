@@ -1,1 +1,1 @@
-008730	2022-08-25T11:52:26	ci(cli): verify checksum before write
+008731	2022-08-25T12:17:40	test(store): cache resolved config
