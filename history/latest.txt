@@ -1,1 +1,1 @@
-008744	2022-08-25T14:42:46	test(deps): reduce allocation in hot loop
+008745	2022-08-25T15:00:37	fix(store): cache resolved config
