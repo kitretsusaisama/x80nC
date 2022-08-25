@@ -1,1 +1,1 @@
-008728	2022-08-24T19:23:47	style(config): remove dead branch
+008729	2022-08-25T11:26:32	chore(deps): verify checksum before write
