@@ -1,1 +1,1 @@
-008753	2022-08-25T17:13:38	feat(build): shorten critical section
+008754	2022-08-25T17:16:02	feat(cli): surface parse errors early
