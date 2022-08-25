@@ -1,1 +1,1 @@
-008742	2022-08-25T14:06:55	docs(docs): add missing null check
+008743	2022-08-25T14:22:51	feat(runtime): add structured log fields
