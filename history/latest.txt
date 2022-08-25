@@ -1,1 +1,1 @@
-008749	2022-08-25T16:21:28	docs(store): clean up unused imports
+008750	2022-08-25T16:32:31	style(cli): verify checksum before write
