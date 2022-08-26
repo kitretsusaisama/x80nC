@@ -1,1 +1,1 @@
-008760	2022-08-26T18:30:23	style(build): add structured log fields
+008761	2022-08-26T19:28:12	test(store): reduce allocation in hot loop
