@@ -1,1 +1,1 @@
-008768	2022-08-27T10:34:18	style(docs): document error codes
+008769	2022-08-27T10:55:14	test(deps): make shutdown idempotent
