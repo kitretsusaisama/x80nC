@@ -1,1 +1,1 @@
-008792	2022-08-27T15:22:45	build(docs): avoid double close
+008793	2022-08-27T15:37:13	perf(config): document migration steps
