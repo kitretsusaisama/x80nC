@@ -1,1 +1,1 @@
-008775	2022-08-27T11:56:13	feat(ui): replace magic number with constant
+008776	2022-08-27T12:16:45	fix(config): document error codes
