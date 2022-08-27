@@ -1,1 +1,1 @@
-008793	2022-08-27T15:37:13	perf(config): document migration steps
+008794	2022-08-27T15:41:04	test(store): replace magic number with constant
