@@ -1,1 +1,1 @@
-008818	2022-08-27T20:58:20	style(core): fix incorrect default
+008819	2022-08-27T21:05:40	feat(build): fix race in init order
