@@ -1,1 +1,1 @@
-008807	2022-08-27T18:56:13	style(config): reduce allocation in hot loop
+008808	2022-08-27T19:12:22	chore(store): reduce allocation in hot loop
