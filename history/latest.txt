@@ -1,1 +1,1 @@
-008808	2022-08-27T19:12:22	chore(store): reduce allocation in hot loop
+008809	2022-08-27T19:31:08	feat(runtime): simplify state machine
