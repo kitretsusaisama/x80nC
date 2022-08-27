@@ -1,1 +1,1 @@
-008803	2022-08-27T18:03:46	test(cli): drop deprecated option alias
+008804	2022-08-27T18:26:53	ci(deps): add compat shim
