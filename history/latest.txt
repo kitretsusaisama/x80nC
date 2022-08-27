@@ -1,1 +1,1 @@
-008777	2022-08-27T12:19:13	docs(deps): extract shared serializer
+008778	2022-08-27T12:36:02	feat(cli): add guard for stale cursor
