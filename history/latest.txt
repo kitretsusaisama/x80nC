@@ -1,1 +1,1 @@
-008794	2022-08-27T15:41:04	test(store): replace magic number with constant
+008795	2022-08-27T15:54:28	perf(ui): collapse duplicate helpers
