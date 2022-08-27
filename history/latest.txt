@@ -1,1 +1,1 @@
-008825	2022-08-27T22:19:07	build(cli): drop deprecated option alias
+008826	2022-08-27T22:26:51	refactor(build): extract shared serializer
