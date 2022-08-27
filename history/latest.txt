@@ -1,1 +1,1 @@
-008781	2022-08-27T13:25:01	refactor(build): guard against empty payload
+008782	2022-08-27T13:30:15	refactor(runtime): add guard for stale cursor
