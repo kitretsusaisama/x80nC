@@ -1,1 +1,1 @@
-008785	2022-08-27T14:01:37	build(docs): add structured log fields
+008786	2022-08-27T14:16:11	test(store): shorten critical section
