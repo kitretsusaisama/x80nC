@@ -1,1 +1,1 @@
-008771	2022-08-27T11:15:26	docs(store): surface parse errors early
+008772	2022-08-27T11:20:35	docs(config): add retry backoff to client
