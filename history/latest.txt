@@ -1,1 +1,1 @@
-008810	2022-08-27T19:32:32	ci(core): reduce allocation in hot loop
+008811	2022-08-27T19:33:53	refactor(docs): reduce allocation in hot loop
