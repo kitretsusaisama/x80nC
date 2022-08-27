@@ -1,1 +1,1 @@
-008778	2022-08-27T12:36:02	feat(cli): add guard for stale cursor
+008779	2022-08-27T12:40:38	fix(deps): fix race in init order
