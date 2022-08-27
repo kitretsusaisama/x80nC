@@ -1,1 +1,1 @@
-008817	2022-08-27T20:53:40	fix(cli): remove dead branch
+008818	2022-08-27T20:58:20	style(core): fix incorrect default
