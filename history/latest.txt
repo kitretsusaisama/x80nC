@@ -1,1 +1,1 @@
-008791	2022-08-27T15:09:57	test(cli): avoid double close
+008792	2022-08-27T15:22:45	build(docs): avoid double close
