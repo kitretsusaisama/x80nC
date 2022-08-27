@@ -1,1 +1,1 @@
-008811	2022-08-27T19:33:53	refactor(docs): reduce allocation in hot loop
+008812	2022-08-27T19:35:45	build(runtime): move constants to module
