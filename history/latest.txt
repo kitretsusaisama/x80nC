@@ -1,1 +1,1 @@
-008809	2022-08-27T19:31:08	feat(runtime): simplify state machine
+008810	2022-08-27T19:32:32	ci(core): reduce allocation in hot loop
