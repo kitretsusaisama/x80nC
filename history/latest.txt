@@ -1,1 +1,1 @@
-008767	2022-08-27T10:30:01	build(deps): move constants to module
+008768	2022-08-27T10:34:18	style(docs): document error codes
