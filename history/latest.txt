@@ -1,1 +1,1 @@
-008855	2022-08-28T15:16:37	test(runtime): avoid double close
+008856	2022-08-28T15:22:23	docs(store): make shutdown idempotent
