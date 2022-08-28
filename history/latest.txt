@@ -1,1 +1,1 @@
-008851	2022-08-28T14:26:43	style(docs): make shutdown idempotent
+008852	2022-08-28T14:30:16	docs(api): replace magic number with constant
