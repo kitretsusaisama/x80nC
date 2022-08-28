@@ -1,1 +1,1 @@
-008826	2022-08-27T22:26:51	refactor(build): extract shared serializer
+008827	2022-08-28T09:37:46	perf(cli): document migration steps
