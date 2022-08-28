@@ -1,1 +1,1 @@
-008827	2022-08-28T09:37:46	perf(cli): document migration steps
+008828	2022-08-28T09:57:10	fix(store): add guard for stale cursor
