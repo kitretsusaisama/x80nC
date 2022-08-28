@@ -1,1 +1,1 @@
-008838	2022-08-28T11:26:26	ci(core): move constants to module
+008839	2022-08-28T11:41:56	build(deps): simplify state machine
