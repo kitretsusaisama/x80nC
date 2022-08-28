@@ -1,1 +1,1 @@
-008828	2022-08-28T09:57:10	fix(store): add guard for stale cursor
+008829	2022-08-28T09:58:51	build(docs): document error codes
