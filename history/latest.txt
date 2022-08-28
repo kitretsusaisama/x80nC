@@ -1,1 +1,1 @@
-008865	2022-08-28T17:20:59	chore(cli): fix off-by-one in pagination
+008866	2022-08-28T17:26:46	refactor(docs): add regression test for parser
