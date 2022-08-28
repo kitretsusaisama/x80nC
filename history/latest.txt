@@ -1,1 +1,1 @@
-008866	2022-08-28T17:26:46	refactor(docs): add regression test for parser
+008867	2022-08-28T17:37:57	docs(ui): surface parse errors early
