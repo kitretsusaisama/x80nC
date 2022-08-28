@@ -1,1 +1,1 @@
-008837	2022-08-28T11:17:57	fix(build): fix off-by-one in pagination
+008838	2022-08-28T11:26:26	ci(core): move constants to module
