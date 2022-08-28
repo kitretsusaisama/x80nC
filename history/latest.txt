@@ -1,1 +1,1 @@
-008845	2022-08-28T12:55:23	ci(api): add missing null check
+008846	2022-08-28T13:14:40	style(ui): surface parse errors early
