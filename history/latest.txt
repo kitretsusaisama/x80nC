@@ -1,1 +1,1 @@
-008858	2022-08-28T15:55:23	perf(store): add structured log fields
+008859	2022-08-28T15:57:31	refactor(api): document error codes
