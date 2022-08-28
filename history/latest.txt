@@ -1,1 +1,1 @@
-008864	2022-08-28T17:08:07	test(store): add compat shim
+008865	2022-08-28T17:20:59	chore(cli): fix off-by-one in pagination
