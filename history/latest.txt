@@ -1,1 +1,1 @@
-008927	2022-08-29T17:21:45	docs(api): verify checksum before write
+008928	2022-08-29T17:22:30	style(runtime): add retry backoff to client
