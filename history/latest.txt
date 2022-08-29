@@ -1,1 +1,1 @@
-008926	2022-08-29T17:14:53	test(cli): reduce allocation in hot loop
+008927	2022-08-29T17:21:45	docs(api): verify checksum before write
