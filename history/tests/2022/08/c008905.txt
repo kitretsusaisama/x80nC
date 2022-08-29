@@ -1,0 +1,3 @@
+2022-08-29T13:45:15 test(core)
+test(core): move constants to module
+synthetic commit 8905/60000

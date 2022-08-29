@@ -1,1 +1,1 @@
-008904	2022-08-29T13:35:12	ci(ui): add guard for stale cursor
+008905	2022-08-29T13:45:15	test(core): move constants to module
