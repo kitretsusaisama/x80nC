@@ -1,1 +1,1 @@
-008913	2022-08-29T15:18:23	test(docs): batch writes before flush
+008914	2022-08-29T15:20:00	perf(core): guard against empty payload
