@@ -1,1 +1,1 @@
-008888	2022-08-29T11:18:16	refactor(cli): add schema version field
+008889	2022-08-29T11:28:03	chore(config): add retry backoff to client
