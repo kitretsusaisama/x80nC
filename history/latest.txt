@@ -1,1 +1,1 @@
-008877	2022-08-29T09:58:49	refactor(docs): add compat shim
+008878	2022-08-29T10:11:36	feat(api): cache resolved config
