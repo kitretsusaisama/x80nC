@@ -1,1 +1,1 @@
-008880	2022-08-29T10:31:27	fix(core): align naming with spec
+008881	2022-08-29T10:34:37	ci(api): batch writes before flush
