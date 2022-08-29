@@ -1,1 +1,1 @@
-008916	2022-08-29T15:40:23	test(store): cache resolved config
+008917	2022-08-29T15:49:09	build(docs): reduce allocation in hot loop
