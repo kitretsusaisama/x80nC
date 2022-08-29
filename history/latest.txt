@@ -1,1 +1,1 @@
-008886	2022-08-29T11:10:13	style(core): normalise unicode input
+008887	2022-08-29T11:13:24	feat(core): surface parse errors early
