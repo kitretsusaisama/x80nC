@@ -1,1 +1,1 @@
-008900	2022-08-29T13:17:27	perf(build): fix off-by-one in pagination
+008901	2022-08-29T13:18:35	fix(api): cache resolved config
