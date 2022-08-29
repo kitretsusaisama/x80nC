@@ -1,1 +1,1 @@
-008902	2022-08-29T13:31:15	chore(api): verify checksum before write
+008903	2022-08-29T13:33:37	feat(api): guard against empty payload
