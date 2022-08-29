@@ -1,1 +1,1 @@
-008890	2022-08-29T11:41:56	test(config): replace magic number with constant
+008891	2022-08-29T11:47:32	perf(api): extract shared serializer
