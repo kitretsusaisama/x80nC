@@ -1,1 +1,1 @@
-008887	2022-08-29T11:13:24	feat(core): surface parse errors early
+008888	2022-08-29T11:18:16	refactor(cli): add schema version field
