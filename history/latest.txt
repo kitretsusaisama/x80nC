@@ -1,1 +1,1 @@
-008896	2022-08-29T12:31:57	perf(cli): add bench for sort path
+008897	2022-08-29T12:40:50	build(cli): extract shared serializer
