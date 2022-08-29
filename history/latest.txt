@@ -1,1 +1,1 @@
-008920	2022-08-29T16:21:20	style(core): make shutdown idempotent
+008921	2022-08-29T16:34:26	fix(cli): pin dependency range
