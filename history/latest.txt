@@ -1,1 +1,1 @@
-008897	2022-08-29T12:40:50	build(cli): extract shared serializer
+008898	2022-08-29T12:47:40	ci(core): tighten input validation
