@@ -1,1 +1,1 @@
-008891	2022-08-29T11:47:32	perf(api): extract shared serializer
+008892	2022-08-29T11:53:26	chore(build): add schema version field
