@@ -1,1 +1,1 @@
-008929	2022-08-29T17:25:35	chore(api): stabilise ordering of results
+008930	2022-08-29T17:33:51	feat(store): pin dependency range
