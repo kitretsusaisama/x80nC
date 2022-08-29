@@ -1,1 +1,1 @@
-008918	2022-08-29T16:00:20	fix(core): add regression test for parser
+008919	2022-08-29T16:15:09	feat(ui): replace magic number with constant
