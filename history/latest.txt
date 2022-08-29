@@ -1,1 +1,1 @@
-008925	2022-08-29T17:14:08	build(api): document error codes
+008926	2022-08-29T17:14:53	test(cli): reduce allocation in hot loop
