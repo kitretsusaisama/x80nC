@@ -1,1 +1,1 @@
-008876	2022-08-29T09:47:05	refactor(cli): add retry backoff to client
+008877	2022-08-29T09:58:49	refactor(docs): add compat shim
