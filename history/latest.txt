@@ -1,1 +1,1 @@
-008954	2022-08-30T17:35:12	feat(runtime): split loader from parser
+008955	2022-08-30T17:45:50	feat(store): add regression test for parser
