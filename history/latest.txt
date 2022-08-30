@@ -1,1 +1,1 @@
-008937	2022-08-30T12:54:41	chore(config): avoid double close
+008938	2022-08-30T13:13:49	perf(cli): drop deprecated option alias
