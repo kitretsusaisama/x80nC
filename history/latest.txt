@@ -1,1 +1,1 @@
-008931	2022-08-29T17:45:58	refactor(cli): document migration steps
+008932	2022-08-30T10:41:59	refactor(store): shorten critical section
