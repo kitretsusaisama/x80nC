@@ -1,1 +1,1 @@
-009011	2022-08-31T15:52:23	ci(config): split loader from parser
+009012	2022-08-31T16:04:08	fix(deps): tighten input validation
