@@ -1,1 +1,1 @@
-008965	2022-08-31T11:13:58	ci(runtime): replace magic number with constant
+008966	2022-08-31T11:15:39	fix(build): make shutdown idempotent
