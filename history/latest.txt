@@ -1,1 +1,1 @@
-008970	2022-08-31T11:34:21	perf(deps): add guard for stale cursor
+008971	2022-08-31T11:39:48	docs(core): stabilise ordering of results
