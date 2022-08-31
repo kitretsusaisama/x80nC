@@ -1,1 +1,1 @@
-008959	2022-08-30T18:57:05	ci(build): fix incorrect default
+008960	2022-08-31T10:40:56	build(cli): document error codes
