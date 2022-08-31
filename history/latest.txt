@@ -1,1 +1,1 @@
-009008	2022-08-31T15:46:42	docs(deps): remove dead branch
+009009	2022-08-31T15:49:06	chore(api): add guard for stale cursor
