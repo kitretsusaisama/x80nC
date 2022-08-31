@@ -1,1 +1,1 @@
-008979	2022-08-31T12:29:57	build(api): replace magic number with constant
+008980	2022-08-31T12:39:56	feat(store): verify checksum before write
