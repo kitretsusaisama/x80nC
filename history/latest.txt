@@ -1,1 +1,1 @@
-008994	2022-08-31T13:54:50	chore(runtime): clean up unused imports
+008995	2022-08-31T14:01:07	feat(docs): add guard for stale cursor
