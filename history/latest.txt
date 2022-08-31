@@ -1,1 +1,1 @@
-008991	2022-08-31T13:40:20	refactor(runtime): cache resolved config
+008992	2022-08-31T13:45:12	build(store): tighten input validation
