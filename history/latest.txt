@@ -1,1 +1,1 @@
-008996	2022-08-31T14:05:01	build(ui): stabilise ordering of results
+008997	2022-08-31T14:13:15	feat(core): replace magic number with constant
