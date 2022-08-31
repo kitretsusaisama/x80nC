@@ -1,1 +1,1 @@
-008966	2022-08-31T11:15:39	fix(build): make shutdown idempotent
+008967	2022-08-31T11:23:16	perf(runtime): add structured log fields
