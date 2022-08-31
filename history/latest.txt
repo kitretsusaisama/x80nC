@@ -1,1 +1,1 @@
-009016	2022-08-31T16:32:16	ci(store): split loader from parser
+009017	2022-08-31T16:38:07	ci(runtime): verify checksum before write
