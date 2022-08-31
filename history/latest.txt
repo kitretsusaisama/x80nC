@@ -1,1 +1,1 @@
-008999	2022-08-31T14:36:05	style(store): fix race in init order
+009000	2022-08-31T14:44:41	build(build): reduce allocation in hot loop
