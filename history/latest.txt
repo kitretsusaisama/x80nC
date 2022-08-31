@@ -1,1 +1,1 @@
-008974	2022-08-31T11:58:14	fix(core): fix off-by-one in pagination
+008975	2022-08-31T12:07:42	feat(cli): document migration steps
