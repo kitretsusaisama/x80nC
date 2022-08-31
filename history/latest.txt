@@ -1,1 +1,1 @@
-008995	2022-08-31T14:01:07	feat(docs): add guard for stale cursor
+008996	2022-08-31T14:05:01	build(ui): stabilise ordering of results
