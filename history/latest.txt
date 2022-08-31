@@ -1,1 +1,1 @@
-008961	2022-08-31T10:52:04	fix(runtime): add compat shim
+008962	2022-08-31T10:55:49	build(ui): batch writes before flush
