@@ -1,1 +1,1 @@
-008990	2022-08-31T13:31:55	docs(deps): avoid double close
+008991	2022-08-31T13:40:20	refactor(runtime): cache resolved config
