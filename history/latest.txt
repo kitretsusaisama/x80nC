@@ -1,1 +1,1 @@
-008978	2022-08-31T12:24:32	test(api): cache resolved config
+008979	2022-08-31T12:29:57	build(api): replace magic number with constant
