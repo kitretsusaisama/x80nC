@@ -1,1 +1,1 @@
-009047	2022-09-01T16:16:44	style(store): split loader from parser
+009048	2022-09-01T16:51:12	chore(build): extract shared serializer
