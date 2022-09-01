@@ -1,1 +1,1 @@
-009051	2022-09-01T17:53:27	build(store): split loader from parser
+009052	2022-09-01T18:15:54	fix(runtime): add compat shim
