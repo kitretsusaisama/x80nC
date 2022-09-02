@@ -1,1 +1,1 @@
-009087	2022-09-02T14:40:01	perf(build): guard against empty payload
+009088	2022-09-02T14:46:58	refactor(core): add compat shim
