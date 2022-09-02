@@ -1,1 +1,1 @@
-009098	2022-09-02T15:59:09	docs(ui): stabilise ordering of results
+009099	2022-09-02T15:59:54	style(store): avoid double close
