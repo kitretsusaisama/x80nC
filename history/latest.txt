@@ -1,1 +1,1 @@
-009099	2022-09-02T15:59:54	style(store): avoid double close
+009100	2022-09-02T16:04:12	feat(api): guard against empty payload
