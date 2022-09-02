@@ -1,1 +1,1 @@
-009115	2022-09-02T17:28:48	fix(store): add schema version field
+009116	2022-09-02T17:37:51	chore(ui): simplify state machine
