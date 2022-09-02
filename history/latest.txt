@@ -1,1 +1,1 @@
-009086	2022-09-02T14:34:04	ci(core): add bench for sort path
+009087	2022-09-02T14:40:01	perf(build): guard against empty payload
