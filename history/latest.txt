@@ -1,1 +1,1 @@
-009101	2022-09-02T16:13:19	feat(deps): move constants to module
+009102	2022-09-02T16:17:25	perf(build): add regression test for parser
