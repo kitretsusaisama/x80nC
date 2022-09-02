@@ -1,0 +1,3 @@
+2022-09-02T16:30:23 style(cli)
+style(cli): make shutdown idempotent
+synthetic commit 9105/60000
