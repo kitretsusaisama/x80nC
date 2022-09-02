@@ -1,1 +1,1 @@
-009068	2022-09-02T13:11:55	ci(cli): replace magic number with constant
+009069	2022-09-02T13:12:40	fix(core): extract shared serializer
