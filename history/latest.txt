@@ -1,1 +1,1 @@
-009105	2022-09-02T16:30:23	style(cli): make shutdown idempotent
+009106	2022-09-02T16:32:59	docs(docs): shorten critical section
