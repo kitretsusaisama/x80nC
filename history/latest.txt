@@ -1,1 +1,1 @@
-009117	2022-09-02T17:41:02	chore(build): reduce allocation in hot loop
+009118	2022-09-02T17:49:22	style(store): simplify state machine
