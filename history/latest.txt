@@ -1,1 +1,1 @@
-009059	2022-09-02T12:22:28	docs(core): shorten critical section
+009060	2022-09-02T12:29:06	style(build): fix off-by-one in pagination
