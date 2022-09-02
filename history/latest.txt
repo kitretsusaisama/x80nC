@@ -1,1 +1,1 @@
-009080	2022-09-02T14:02:45	test(deps): reduce allocation in hot loop
+009081	2022-09-02T14:10:59	ci(ui): extract shared serializer
