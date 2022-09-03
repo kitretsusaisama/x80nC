@@ -1,1 +1,1 @@
-009161	2022-09-03T19:43:32	ci(store): align naming with spec
+009162	2022-09-03T19:57:27	docs(store): avoid double close
