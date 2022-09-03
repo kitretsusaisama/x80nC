@@ -1,1 +1,1 @@
-009148	2022-09-03T17:26:50	build(core): cache resolved config
+009149	2022-09-03T17:37:47	refactor(build): extract shared serializer
