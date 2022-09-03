@@ -1,1 +1,1 @@
-009122	2022-09-03T13:44:03	style(api): drop deprecated option alias
+009123	2022-09-03T13:46:17	ci(build): replace magic number with constant
