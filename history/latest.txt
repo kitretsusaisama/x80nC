@@ -1,1 +1,1 @@
-009138	2022-09-03T15:42:25	fix(store): guard against empty payload
+009139	2022-09-03T15:51:43	build(deps): tighten input validation
