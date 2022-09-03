@@ -1,1 +1,1 @@
-009144	2022-09-03T16:45:27	fix(config): move constants to module
+009145	2022-09-03T16:57:33	style(api): add integration fixture
