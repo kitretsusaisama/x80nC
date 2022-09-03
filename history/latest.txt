@@ -1,1 +1,1 @@
-009135	2022-09-03T15:31:52	perf(docs): cache resolved config
+009136	2022-09-03T15:33:21	chore(docs): split loader from parser
