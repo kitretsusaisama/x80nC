@@ -1,1 +1,1 @@
-009123	2022-09-03T13:46:17	ci(build): replace magic number with constant
+009124	2022-09-03T13:47:26	test(deps): surface parse errors early
