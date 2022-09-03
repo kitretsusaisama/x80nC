@@ -1,1 +1,1 @@
-009155	2022-09-03T18:46:25	chore(core): bound queue growth
+009156	2022-09-03T18:51:10	style(build): surface parse errors early
