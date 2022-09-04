@@ -1,1 +1,1 @@
-009178	2022-09-04T17:25:25	fix(core): split loader from parser
+009179	2022-09-04T17:26:10	fix(core): shorten critical section
