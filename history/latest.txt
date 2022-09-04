@@ -1,1 +1,1 @@
-009182	2022-09-04T19:05:03	build(api): fix incorrect default
+009183	2022-09-04T19:18:34	perf(core): drop deprecated option alias
