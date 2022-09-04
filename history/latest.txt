@@ -1,1 +1,1 @@
-009176	2022-09-04T17:16:53	perf(build): add schema version field
+009177	2022-09-04T17:17:38	style(runtime): add compat shim
