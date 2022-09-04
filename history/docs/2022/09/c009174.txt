@@ -1,0 +1,3 @@
+2022-09-04T16:22:34 docs(store)
+docs(store): batch writes before flush
+synthetic commit 9174/60000
