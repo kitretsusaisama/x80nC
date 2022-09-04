@@ -1,0 +1,3 @@
+2022-09-04T14:11:45 feat(build)
+feat(build): add guard for stale cursor
+synthetic commit 9171/60000
