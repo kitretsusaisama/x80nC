@@ -1,1 +1,1 @@
-009212	2022-09-05T17:52:30	style(config): add guard for stale cursor
+009213	2022-09-05T17:54:56	style(ui): document error codes
