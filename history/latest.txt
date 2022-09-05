@@ -1,1 +1,1 @@
-009213	2022-09-05T17:54:56	style(ui): document error codes
+009214	2022-09-05T18:09:47	feat(core): extract shared serializer
