@@ -1,1 +1,1 @@
-009203	2022-09-05T15:12:38	feat(deps): add schema version field
+009204	2022-09-05T15:41:01	chore(deps): verify checksum before write
