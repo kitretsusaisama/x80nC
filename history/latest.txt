@@ -1,1 +1,1 @@
-009196	2022-09-05T12:52:11	perf(ui): collapse duplicate helpers
+009197	2022-09-05T13:12:56	chore(ui): replace magic number with constant
