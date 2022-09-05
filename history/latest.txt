@@ -1,1 +1,1 @@
-009189	2022-09-05T10:43:57	build(cli): add schema version field
+009190	2022-09-05T11:13:10	ci(api): align naming with spec
