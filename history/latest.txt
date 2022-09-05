@@ -1,1 +1,1 @@
-009202	2022-09-05T14:54:41	feat(config): fix off-by-one in pagination
+009203	2022-09-05T15:12:38	feat(deps): add schema version field
