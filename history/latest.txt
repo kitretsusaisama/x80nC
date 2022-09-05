@@ -1,1 +1,1 @@
-009192	2022-09-05T11:55:02	build(core): simplify state machine
+009193	2022-09-05T12:07:26	style(store): reduce allocation in hot loop
