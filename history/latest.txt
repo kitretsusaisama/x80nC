@@ -1,1 +1,1 @@
-009214	2022-09-05T18:09:47	feat(core): extract shared serializer
+009215	2022-09-05T18:32:56	ci(api): reduce allocation in hot loop
