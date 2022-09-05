@@ -1,1 +1,1 @@
-009198	2022-09-05T13:38:06	feat(build): simplify state machine
+009199	2022-09-05T14:00:59	test(store): extract shared serializer
