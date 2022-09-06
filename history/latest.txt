@@ -1,1 +1,1 @@
-009241	2022-09-06T16:27:00	style(runtime): add regression test for parser
+009242	2022-09-06T16:27:45	test(runtime): fix race in init order
