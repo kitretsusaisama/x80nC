@@ -1,1 +1,1 @@
-009234	2022-09-06T15:36:18	ci(core): surface parse errors early
+009235	2022-09-06T15:50:22	refactor(deps): fix race in init order
