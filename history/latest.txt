@@ -1,1 +1,1 @@
-009255	2022-09-06T18:26:36	style(build): replace magic number with constant
+009256	2022-09-06T18:27:21	style(ui): add missing null check
