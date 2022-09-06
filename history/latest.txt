@@ -1,1 +1,1 @@
-009226	2022-09-06T14:13:46	fix(store): make shutdown idempotent
+009227	2022-09-06T14:21:41	ci(api): document migration steps
