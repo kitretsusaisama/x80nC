@@ -1,1 +1,1 @@
-009238	2022-09-06T16:03:26	fix(runtime): pin dependency range
+009239	2022-09-06T16:10:08	chore(build): add schema version field
