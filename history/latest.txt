@@ -1,1 +1,1 @@
-009263	2022-09-06T19:31:27	chore(cli): clean up unused imports
+009264	2022-09-06T19:46:19	perf(api): extract shared serializer
