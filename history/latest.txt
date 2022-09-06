@@ -1,1 +1,1 @@
-009260	2022-09-06T18:59:53	build(build): drop deprecated option alias
+009261	2022-09-06T19:10:13	docs(config): verify checksum before write
