@@ -1,1 +1,1 @@
-009259	2022-09-06T18:58:01	chore(docs): guard against empty payload
+009260	2022-09-06T18:59:53	build(build): drop deprecated option alias
