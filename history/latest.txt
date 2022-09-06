@@ -1,1 +1,1 @@
-009233	2022-09-06T15:22:09	feat(deps): verify checksum before write
+009234	2022-09-06T15:36:18	ci(core): surface parse errors early
