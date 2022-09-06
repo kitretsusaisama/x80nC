@@ -1,1 +1,1 @@
-009243	2022-09-06T16:29:51	chore(store): reduce allocation in hot loop
+009244	2022-09-06T16:43:33	build(build): add integration fixture
