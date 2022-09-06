@@ -1,1 +1,1 @@
-009256	2022-09-06T18:27:21	style(ui): add missing null check
+009257	2022-09-06T18:38:41	ci(store): add regression test for parser
