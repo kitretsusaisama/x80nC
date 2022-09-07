@@ -1,1 +1,1 @@
-009266	2022-09-07T12:33:07	fix(api): add compat shim
+009267	2022-09-07T12:38:47	perf(build): shorten critical section
