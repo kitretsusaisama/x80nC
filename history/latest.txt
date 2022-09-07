@@ -1,1 +1,1 @@
-009278	2022-09-07T21:45:02	feat(core): stabilise ordering of results
+009279	2022-09-07T22:11:38	test(cli): verify checksum before write
