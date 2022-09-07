@@ -1,1 +1,1 @@
-009272	2022-09-07T15:48:45	build(config): align naming with spec
+009273	2022-09-07T17:04:32	refactor(ui): pin dependency range
