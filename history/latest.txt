@@ -1,1 +1,1 @@
-009280	2022-09-08T12:24:57	chore(core): stabilise ordering of results
+009281	2022-09-08T14:46:19	fix(api): verify checksum before write
