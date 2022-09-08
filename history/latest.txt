@@ -1,1 +1,1 @@
-009282	2022-09-08T17:45:57	refactor(config): document migration steps
+009283	2022-09-08T19:37:19	test(store): verify checksum before write
