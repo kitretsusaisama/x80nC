@@ -1,1 +1,1 @@
-009313	2022-09-09T20:32:49	refactor(runtime): make shutdown idempotent
+009314	2022-09-09T20:37:46	refactor(store): extract shared serializer
