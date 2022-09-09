@@ -1,1 +1,1 @@
-009301	2022-09-09T17:15:13	style(ui): extract shared serializer
+009302	2022-09-09T17:32:15	fix(build): add missing null check
