@@ -1,1 +1,1 @@
-009289	2022-09-09T14:19:35	perf(api): add bench for sort path
+009290	2022-09-09T14:25:08	style(config): drop deprecated option alias
