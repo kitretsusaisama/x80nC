@@ -1,1 +1,1 @@
-009290	2022-09-09T14:25:08	style(config): drop deprecated option alias
+009291	2022-09-09T14:41:02	build(ui): extract shared serializer
