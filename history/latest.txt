@@ -1,1 +1,1 @@
-009314	2022-09-09T20:37:46	refactor(store): extract shared serializer
+009315	2022-09-09T21:07:59	feat(config): surface parse errors early
