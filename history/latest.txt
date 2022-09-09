@@ -1,1 +1,1 @@
-009302	2022-09-09T17:32:15	fix(build): add missing null check
+009303	2022-09-09T18:01:15	ci(api): drop deprecated option alias
