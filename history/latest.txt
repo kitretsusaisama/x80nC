@@ -1,1 +1,1 @@
-009295	2022-09-09T16:03:04	test(build): shorten critical section
+009296	2022-09-09T16:10:51	perf(build): move constants to module
