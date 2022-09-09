@@ -1,1 +1,1 @@
-009293	2022-09-09T15:19:01	refactor(deps): document error codes
+009294	2022-09-09T15:32:12	fix(docs): tighten input validation
