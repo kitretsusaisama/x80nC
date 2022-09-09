@@ -1,1 +1,1 @@
-009287	2022-09-09T13:32:51	perf(store): add timeout to outbound call
+009288	2022-09-09T13:53:44	ci(deps): add retry backoff to client
