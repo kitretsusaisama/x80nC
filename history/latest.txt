@@ -1,1 +1,1 @@
-009306	2022-09-09T18:23:31	perf(docs): add integration fixture
+009307	2022-09-09T18:38:28	fix(api): cache resolved config

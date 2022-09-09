@@ -1,0 +1,3 @@
+2022-09-09T18:38:28 fix(api)
+fix(api): cache resolved config
+synthetic commit 9307/60000
