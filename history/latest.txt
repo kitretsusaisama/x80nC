@@ -1,1 +1,1 @@
-009371	2022-09-10T16:21:24	build(config): stabilise ordering of results
+009372	2022-09-10T16:27:48	fix(runtime): simplify state machine
