@@ -1,1 +1,1 @@
-009387	2022-09-10T17:56:42	test(build): stabilise ordering of results
+009388	2022-09-10T17:59:57	style(core): extract shared serializer
