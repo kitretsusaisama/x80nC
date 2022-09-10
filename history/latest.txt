@@ -1,1 +1,1 @@
-009328	2022-09-10T12:41:11	refactor(ui): add regression test for parser
+009329	2022-09-10T12:43:01	refactor(config): document migration steps
