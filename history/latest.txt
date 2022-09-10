@@ -1,1 +1,1 @@
-009388	2022-09-10T17:59:57	style(core): extract shared serializer
+009389	2022-09-10T18:02:41	fix(deps): document migration steps
