@@ -1,1 +1,1 @@
-009321	2022-09-10T12:07:00	style(build): cache resolved config
+009322	2022-09-10T12:13:53	build(deps): move constants to module
