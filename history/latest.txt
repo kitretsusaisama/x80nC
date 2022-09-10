@@ -1,1 +1,1 @@
-009350	2022-09-10T14:37:28	build(config): drop deprecated option alias
+009351	2022-09-10T14:40:54	docs(build): move constants to module
