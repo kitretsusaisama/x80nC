@@ -1,1 +1,1 @@
-009336	2022-09-10T13:29:08	ci(build): tighten input validation
+009337	2022-09-10T13:36:14	build(store): replace magic number with constant
