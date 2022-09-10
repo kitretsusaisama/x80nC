@@ -1,1 +1,1 @@
-009340	2022-09-10T13:46:49	feat(cli): add structured log fields
+009341	2022-09-10T13:51:16	test(core): drop deprecated option alias
