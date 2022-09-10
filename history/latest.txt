@@ -1,1 +1,1 @@
-009343	2022-09-10T14:08:13	build(docs): extract shared serializer
+009344	2022-09-10T14:12:42	fix(cli): normalise unicode input
