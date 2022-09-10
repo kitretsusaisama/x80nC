@@ -1,1 +1,1 @@
-009342	2022-09-10T13:59:57	fix(core): harden path normalisation
+009343	2022-09-10T14:08:13	build(docs): extract shared serializer
