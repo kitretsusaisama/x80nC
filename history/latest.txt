@@ -1,1 +1,1 @@
-009373	2022-09-10T16:33:08	ci(ui): move constants to module
+009374	2022-09-10T16:42:03	refactor(api): document error codes
