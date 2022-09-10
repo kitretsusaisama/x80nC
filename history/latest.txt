@@ -1,1 +1,1 @@
-009324	2022-09-10T12:20:56	build(runtime): reduce allocation in hot loop
+009325	2022-09-10T12:30:36	fix(config): add missing null check
