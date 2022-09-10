@@ -1,1 +1,1 @@
-009346	2022-09-10T14:21:42	feat(build): batch writes before flush
+009347	2022-09-10T14:23:27	refactor(config): pin dependency range
