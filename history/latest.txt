@@ -1,1 +1,1 @@
-009381	2022-09-10T17:21:01	build(docs): drop deprecated option alias
+009382	2022-09-10T17:26:53	feat(core): verify checksum before write
