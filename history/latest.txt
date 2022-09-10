@@ -1,1 +1,1 @@
-009378	2022-09-10T17:05:06	feat(docs): pin dependency range
+009379	2022-09-10T17:12:49	refactor(docs): make shutdown idempotent
