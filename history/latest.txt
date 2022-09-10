@@ -1,1 +1,1 @@
-009331	2022-09-10T12:53:30	feat(api): simplify state machine
+009332	2022-09-10T13:00:44	style(core): extract shared serializer
