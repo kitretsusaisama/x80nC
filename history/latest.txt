@@ -1,1 +1,1 @@
-009347	2022-09-10T14:23:27	refactor(config): pin dependency range
+009348	2022-09-10T14:25:45	test(config): guard against empty payload
