@@ -1,1 +1,1 @@
-009337	2022-09-10T13:36:14	build(store): replace magic number with constant
+009338	2022-09-10T13:37:40	docs(store): fix race in init order
