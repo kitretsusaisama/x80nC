@@ -1,1 +1,1 @@
-009327	2022-09-10T12:37:51	style(cli): add regression test for parser
+009328	2022-09-10T12:41:11	refactor(ui): add regression test for parser
