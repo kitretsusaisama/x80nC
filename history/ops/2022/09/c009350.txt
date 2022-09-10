@@ -1,0 +1,3 @@
+2022-09-10T14:37:28 build(config)
+build(config): drop deprecated option alias
+synthetic commit 9350/60000

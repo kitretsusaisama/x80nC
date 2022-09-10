@@ -1,1 +1,1 @@
-009349	2022-09-10T14:32:43	build(config): add bench for sort path
+009350	2022-09-10T14:37:28	build(config): drop deprecated option alias
