@@ -1,1 +1,1 @@
-009334	2022-09-10T13:16:01	ci(config): normalise unicode input
+009335	2022-09-10T13:23:50	fix(core): replace magic number with constant
