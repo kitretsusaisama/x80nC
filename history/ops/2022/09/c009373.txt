@@ -1,0 +1,3 @@
+2022-09-10T16:33:08 ci(ui)
+ci(ui): move constants to module
+synthetic commit 9373/60000
