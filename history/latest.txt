@@ -1,1 +1,1 @@
-009330	2022-09-10T12:44:56	chore(ui): split loader from parser
+009331	2022-09-10T12:53:30	feat(api): simplify state machine
