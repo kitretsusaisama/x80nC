@@ -1,1 +1,1 @@
-009392	2022-09-10T18:09:45	test(deps): avoid double close
+009393	2022-09-10T18:12:06	ci(docs): add structured log fields
