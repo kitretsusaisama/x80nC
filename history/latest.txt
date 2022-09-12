@@ -1,1 +1,1 @@
-009406	2022-09-12T09:12:06	test(docs): cache resolved config
+009407	2022-09-12T09:19:14	style(config): add regression test for parser
