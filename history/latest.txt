@@ -1,1 +1,1 @@
-009451	2022-09-12T16:55:46	docs(docs): surface parse errors early
+009452	2022-09-12T17:01:35	fix(cli): extract shared serializer
