@@ -1,1 +1,1 @@
-009407	2022-09-12T09:19:14	style(config): add regression test for parser
+009408	2022-09-12T09:37:51	perf(cli): fix race in init order
