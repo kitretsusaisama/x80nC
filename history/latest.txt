@@ -1,1 +1,1 @@
-009405	2022-09-12T09:02:04	build(config): add guard for stale cursor
+009406	2022-09-12T09:12:06	test(docs): cache resolved config
