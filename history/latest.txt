@@ -1,1 +1,1 @@
-009445	2022-09-12T16:14:20	fix(build): add guard for stale cursor
+009446	2022-09-12T16:18:05	perf(deps): split loader from parser
