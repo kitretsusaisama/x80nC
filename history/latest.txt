@@ -1,1 +1,1 @@
-009428	2022-09-12T13:10:32	perf(deps): split loader from parser
+009429	2022-09-12T13:13:33	chore(ui): add guard for stale cursor
