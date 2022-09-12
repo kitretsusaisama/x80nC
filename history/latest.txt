@@ -1,1 +1,1 @@
-009456	2022-09-12T17:36:33	test(docs): normalise unicode input
+009457	2022-09-12T17:46:39	perf(config): tighten input validation
