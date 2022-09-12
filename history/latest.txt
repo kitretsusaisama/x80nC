@@ -1,1 +1,1 @@
-009442	2022-09-12T15:37:54	style(build): reduce allocation in hot loop
+009443	2022-09-12T15:49:33	feat(docs): guard against empty payload
