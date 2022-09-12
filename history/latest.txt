@@ -1,1 +1,1 @@
-009446	2022-09-12T16:18:05	perf(deps): split loader from parser
+009447	2022-09-12T16:26:15	build(build): add integration fixture
