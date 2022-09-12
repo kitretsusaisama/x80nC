@@ -1,1 +1,1 @@
-009409	2022-09-12T09:42:57	ci(config): reduce allocation in hot loop
+009410	2022-09-12T09:47:47	ci(build): cache resolved config
