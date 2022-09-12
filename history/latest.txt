@@ -1,1 +1,1 @@
-009425	2022-09-12T12:46:08	fix(config): clean up unused imports
+009426	2022-09-12T12:53:43	test(docs): surface parse errors early
