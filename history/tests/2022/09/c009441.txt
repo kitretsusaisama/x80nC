@@ -1,0 +1,3 @@
+2022-09-12T15:27:28 test(core)
+test(core): verify checksum before write
+synthetic commit 9441/60000

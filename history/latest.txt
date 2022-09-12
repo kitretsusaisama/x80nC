@@ -1,1 +1,1 @@
-009440	2022-09-12T15:22:47	chore(cli): document error codes
+009441	2022-09-12T15:27:28	test(core): verify checksum before write
