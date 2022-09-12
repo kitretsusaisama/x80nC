@@ -1,1 +1,1 @@
-009438	2022-09-12T15:08:04	perf(cli): cache resolved config
+009439	2022-09-12T15:14:14	chore(build): add bench for sort path
