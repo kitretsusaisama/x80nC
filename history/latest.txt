@@ -1,1 +1,1 @@
-009495	2022-09-13T19:06:29	refactor(deps): make shutdown idempotent
+009496	2022-09-13T19:34:45	docs(store): cache resolved config
