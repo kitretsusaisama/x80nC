@@ -1,1 +1,1 @@
-009494	2022-09-13T18:38:25	test(cli): add guard for stale cursor
+009495	2022-09-13T19:06:29	refactor(deps): make shutdown idempotent
