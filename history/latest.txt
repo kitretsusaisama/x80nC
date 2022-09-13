@@ -1,1 +1,1 @@
-009474	2022-09-13T13:28:54	feat(docs): fix race in init order
+009475	2022-09-13T13:39:30	perf(build): drop deprecated option alias
