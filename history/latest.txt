@@ -1,1 +1,1 @@
-009486	2022-09-13T16:46:09	style(api): document error codes
+009487	2022-09-13T17:13:28	chore(cli): reduce allocation in hot loop
