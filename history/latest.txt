@@ -1,1 +1,1 @@
-009498	2022-09-13T20:06:51	test(api): align naming with spec
+009499	2022-09-13T20:08:47	refactor(cli): surface parse errors early
