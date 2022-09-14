@@ -1,1 +1,1 @@
-009503	2022-09-14T10:23:07	refactor(ui): add retry backoff to client
+009504	2022-09-14T13:04:13	fix(store): document migration steps
