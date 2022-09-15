@@ -1,1 +1,1 @@
-009518	2022-09-15T15:35:10	docs(ui): add guard for stale cursor
+009519	2022-09-15T15:45:22	build(cli): reduce allocation in hot loop
