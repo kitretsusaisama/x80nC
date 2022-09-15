@@ -1,1 +1,1 @@
-009515	2022-09-15T14:44:00	feat(config): replace magic number with constant
+009516	2022-09-15T14:47:36	chore(runtime): pin dependency range
