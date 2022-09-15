@@ -1,1 +1,1 @@
-009517	2022-09-15T14:49:25	ci(cli): normalise unicode input
+009518	2022-09-15T15:35:10	docs(ui): add guard for stale cursor
