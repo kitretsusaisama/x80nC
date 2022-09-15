@@ -1,1 +1,1 @@
-009511	2022-09-15T12:13:18	build(store): align naming with spec
+009512	2022-09-15T12:36:27	ci(api): verify checksum before write
