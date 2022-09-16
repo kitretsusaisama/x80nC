@@ -1,1 +1,1 @@
-009533	2022-09-16T20:12:39	test(core): surface parse errors early
+009534	2022-09-16T22:52:18	chore(build): harden path normalisation
