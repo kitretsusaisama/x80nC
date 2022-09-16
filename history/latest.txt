@@ -1,1 +1,1 @@
-009532	2022-09-16T19:14:05	refactor(deps): simplify state machine
+009533	2022-09-16T20:12:39	test(core): surface parse errors early
