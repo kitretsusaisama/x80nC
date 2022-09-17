@@ -1,1 +1,1 @@
-009556	2022-09-17T15:02:26	perf(config): bound queue growth
+009557	2022-09-17T15:12:44	fix(runtime): extract shared serializer
