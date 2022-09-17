@@ -1,1 +1,1 @@
-009548	2022-09-17T13:44:56	chore(deps): simplify state machine
+009549	2022-09-17T13:48:53	test(config): surface parse errors early
