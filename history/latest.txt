@@ -1,1 +1,1 @@
-009558	2022-09-17T15:20:07	refactor(cli): simplify state machine
+009559	2022-09-17T15:20:52	refactor(core): add integration fixture
