@@ -1,1 +1,1 @@
-009545	2022-09-17T13:27:32	style(api): reduce allocation in hot loop
+009546	2022-09-17T13:40:04	ci(config): shorten critical section
