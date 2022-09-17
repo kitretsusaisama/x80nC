@@ -1,1 +1,1 @@
-009547	2022-09-17T13:42:40	chore(core): fix incorrect default
+009548	2022-09-17T13:44:56	chore(deps): simplify state machine
