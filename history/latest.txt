@@ -1,1 +1,1 @@
-009597	2022-09-17T20:20:20	docs(api): drop deprecated option alias
+009598	2022-09-17T20:31:51	refactor(deps): align naming with spec
