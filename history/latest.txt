@@ -1,1 +1,1 @@
-009578	2022-09-17T17:48:18	feat(config): document migration steps
+009579	2022-09-17T17:55:30	build(ui): add regression test for parser
