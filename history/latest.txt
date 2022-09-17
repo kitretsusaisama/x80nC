@@ -1,1 +1,1 @@
-009543	2022-09-17T13:19:26	fix(cli): reduce allocation in hot loop
+009544	2022-09-17T13:21:40	refactor(build): tighten input validation
