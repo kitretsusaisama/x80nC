@@ -1,1 +1,1 @@
-009570	2022-09-17T16:56:31	test(deps): replace magic number with constant
+009571	2022-09-17T16:59:35	fix(config): replace magic number with constant
