@@ -1,1 +1,1 @@
-009571	2022-09-17T16:59:35	fix(config): replace magic number with constant
+009572	2022-09-17T17:13:14	feat(docs): cache resolved config
