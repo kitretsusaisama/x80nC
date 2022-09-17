@@ -1,1 +1,1 @@
-009577	2022-09-17T17:34:50	test(deps): batch writes before flush
+009578	2022-09-17T17:48:18	feat(config): document migration steps
