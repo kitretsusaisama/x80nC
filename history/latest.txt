@@ -1,1 +1,1 @@
-009591	2022-09-17T19:27:48	fix(docs): guard against empty payload
+009592	2022-09-17T19:36:10	ci(api): add missing null check
