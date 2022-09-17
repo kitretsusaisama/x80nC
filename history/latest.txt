@@ -1,1 +1,1 @@
-009563	2022-09-17T15:50:14	chore(api): surface parse errors early
+009564	2022-09-17T15:58:51	fix(build): add integration fixture
