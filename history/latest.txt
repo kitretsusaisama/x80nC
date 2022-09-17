@@ -1,1 +1,1 @@
-009584	2022-09-17T18:41:35	chore(ui): surface parse errors early
+009585	2022-09-17T18:53:09	perf(deps): add schema version field
