@@ -1,1 +1,1 @@
-009583	2022-09-17T18:27:42	ci(cli): fix race in init order
+009584	2022-09-17T18:41:35	chore(ui): surface parse errors early
