@@ -1,1 +1,1 @@
-009562	2022-09-17T15:43:58	feat(config): stabilise ordering of results
+009563	2022-09-17T15:50:14	chore(api): surface parse errors early
