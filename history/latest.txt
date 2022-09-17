@@ -1,1 +1,1 @@
-009589	2022-09-17T19:19:55	build(deps): tighten input validation
+009590	2022-09-17T19:26:41	build(cli): add schema version field
