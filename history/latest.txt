@@ -1,1 +1,1 @@
-009561	2022-09-17T15:38:03	style(runtime): cache resolved config
+009562	2022-09-17T15:43:58	feat(config): stabilise ordering of results
