@@ -1,1 +1,1 @@
-009594	2022-09-17T19:48:54	docs(core): split loader from parser
+009595	2022-09-17T20:02:34	chore(config): verify checksum before write
