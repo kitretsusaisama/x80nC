@@ -1,1 +1,1 @@
-009572	2022-09-17T17:13:14	feat(docs): cache resolved config
+009573	2022-09-17T17:15:03	ci(build): reduce allocation in hot loop
