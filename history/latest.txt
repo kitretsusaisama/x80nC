@@ -1,1 +1,1 @@
-009567	2022-09-17T16:32:02	fix(store): add timeout to outbound call
+009568	2022-09-17T16:42:56	chore(core): add integration fixture
