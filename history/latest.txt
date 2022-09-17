@@ -1,1 +1,1 @@
-009596	2022-09-17T20:17:02	refactor(core): remove dead branch
+009597	2022-09-17T20:20:20	docs(api): drop deprecated option alias
