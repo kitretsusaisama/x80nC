@@ -1,1 +1,1 @@
-009557	2022-09-17T15:12:44	fix(runtime): extract shared serializer
+009558	2022-09-17T15:20:07	refactor(cli): simplify state machine
