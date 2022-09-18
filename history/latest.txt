@@ -1,1 +1,1 @@
-009599	2022-09-17T20:39:45	test(store): replace magic number with constant
+009600	2022-09-18T09:30:12	perf(core): tighten input validation
