@@ -1,1 +1,1 @@
-009612	2022-09-18T14:58:07	fix(api): harden path normalisation
+009613	2022-09-18T15:46:51	style(api): drop deprecated option alias
