@@ -1,1 +1,1 @@
-009606	2022-09-18T12:17:10	style(core): fix off-by-one in pagination
+009607	2022-09-18T12:29:38	feat(ui): replace magic number with constant
