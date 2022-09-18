@@ -1,1 +1,1 @@
-009601	2022-09-18T10:19:34	docs(cli): add schema version field
+009602	2022-09-18T10:36:26	perf(config): move constants to module
