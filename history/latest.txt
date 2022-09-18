@@ -1,1 +1,1 @@
-009605	2022-09-18T11:45:44	fix(ui): normalise unicode input
+009606	2022-09-18T12:17:10	style(core): fix off-by-one in pagination
