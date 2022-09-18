@@ -1,1 +1,1 @@
-009618	2022-09-18T17:49:28	feat(cli): document error codes
+009619	2022-09-18T18:28:12	feat(config): fix race in init order
