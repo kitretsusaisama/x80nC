@@ -1,1 +1,1 @@
-009613	2022-09-18T15:46:51	style(api): drop deprecated option alias
+009614	2022-09-18T16:17:41	style(ui): surface parse errors early
