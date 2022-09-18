@@ -1,1 +1,1 @@
-009628	2022-09-18T22:06:41	refactor(docs): verify checksum before write
+009629	2022-09-18T22:57:33	feat(ui): surface parse errors early
