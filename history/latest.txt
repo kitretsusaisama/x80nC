@@ -1,1 +1,1 @@
-009604	2022-09-18T11:17:04	perf(config): reduce allocation in hot loop
+009605	2022-09-18T11:45:44	fix(ui): normalise unicode input
