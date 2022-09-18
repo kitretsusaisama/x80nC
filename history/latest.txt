@@ -1,1 +1,1 @@
-009619	2022-09-18T18:28:12	feat(config): fix race in init order
+009620	2022-09-18T19:05:01	build(ui): add schema version field
