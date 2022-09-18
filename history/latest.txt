@@ -1,1 +1,1 @@
-009614	2022-09-18T16:17:41	style(ui): surface parse errors early
+009615	2022-09-18T17:05:14	docs(cli): add retry backoff to client
