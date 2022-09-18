@@ -1,1 +1,1 @@
-009607	2022-09-18T12:29:38	feat(ui): replace magic number with constant
+009608	2022-09-18T12:33:29	ci(store): document migration steps
