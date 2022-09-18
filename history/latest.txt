@@ -1,1 +1,1 @@
-009625	2022-09-18T20:37:44	test(ui): fix off-by-one in pagination
+009626	2022-09-18T20:49:44	style(cli): cache resolved config
