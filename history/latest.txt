@@ -1,1 +1,1 @@
-009600	2022-09-18T09:30:12	perf(core): tighten input validation
+009601	2022-09-18T10:19:34	docs(cli): add schema version field
