@@ -1,1 +1,1 @@
-009615	2022-09-18T17:05:14	docs(cli): add retry backoff to client
+009616	2022-09-18T17:12:23	docs(config): add retry backoff to client
