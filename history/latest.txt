@@ -1,1 +1,1 @@
-009642	2022-09-19T14:52:36	style(api): reduce allocation in hot loop
+009643	2022-09-19T14:58:52	docs(config): guard against empty payload
