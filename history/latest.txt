@@ -1,1 +1,1 @@
-009644	2022-09-19T15:03:03	chore(store): make shutdown idempotent
+009645	2022-09-19T15:14:43	build(core): add structured log fields
