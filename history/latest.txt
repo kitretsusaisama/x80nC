@@ -1,1 +1,1 @@
-009641	2022-09-19T14:45:30	ci(ui): avoid double close
+009642	2022-09-19T14:52:36	style(api): reduce allocation in hot loop
