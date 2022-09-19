@@ -1,1 +1,1 @@
-009653	2022-09-19T16:24:14	docs(config): reduce allocation in hot loop
+009654	2022-09-19T16:27:00	chore(core): document error codes
