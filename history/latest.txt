@@ -1,1 +1,1 @@
-009643	2022-09-19T14:58:52	docs(config): guard against empty payload
+009644	2022-09-19T15:03:03	chore(store): make shutdown idempotent
