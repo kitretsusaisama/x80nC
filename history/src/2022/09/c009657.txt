@@ -1,0 +1,3 @@
+2022-09-19T17:10:09 refactor(config)
+refactor(config): move constants to module
+synthetic commit 9657/60000
