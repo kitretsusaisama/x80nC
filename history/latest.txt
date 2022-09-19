@@ -1,1 +1,1 @@
-009663	2022-09-19T17:59:18	docs(config): guard against empty payload
+009664	2022-09-19T18:10:30	refactor(store): extract shared serializer
