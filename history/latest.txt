@@ -1,1 +1,1 @@
-009651	2022-09-19T15:58:54	chore(build): add structured log fields
+009652	2022-09-19T16:07:56	perf(cli): reduce allocation in hot loop
