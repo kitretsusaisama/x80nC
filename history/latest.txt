@@ -1,1 +1,1 @@
-009694	2022-09-20T18:26:08	build(ui): add integration fixture
+009695	2022-09-20T18:30:50	build(ui): drop deprecated option alias
