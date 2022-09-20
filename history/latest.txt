@@ -1,1 +1,1 @@
-009690	2022-09-20T17:37:51	fix(config): document error codes
+009691	2022-09-20T17:51:21	test(cli): extract shared serializer
