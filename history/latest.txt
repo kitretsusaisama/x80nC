@@ -1,1 +1,1 @@
-009667	2022-09-20T13:40:52	docs(core): harden path normalisation
+009668	2022-09-20T13:47:24	ci(deps): add guard for stale cursor
