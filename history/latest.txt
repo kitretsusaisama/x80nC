@@ -1,1 +1,1 @@
-009665	2022-09-20T13:15:19	feat(store): split loader from parser
+009666	2022-09-20T13:22:53	ci(store): align naming with spec
