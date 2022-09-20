@@ -1,1 +1,1 @@
-009676	2022-09-20T15:03:22	ci(runtime): align naming with spec
+009677	2022-09-20T15:09:52	test(docs): extract shared serializer
