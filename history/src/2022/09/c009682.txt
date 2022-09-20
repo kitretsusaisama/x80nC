@@ -1,0 +1,3 @@
+2022-09-20T16:09:14 perf(runtime)
+perf(runtime): extract shared serializer
+synthetic commit 9682/60000
