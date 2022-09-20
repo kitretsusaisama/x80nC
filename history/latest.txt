@@ -1,1 +1,1 @@
-009664	2022-09-19T18:10:30	refactor(store): extract shared serializer
+009665	2022-09-20T13:15:19	feat(store): split loader from parser
