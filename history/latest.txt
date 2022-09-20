@@ -1,1 +1,1 @@
-009675	2022-09-20T15:00:09	docs(config): make shutdown idempotent
+009676	2022-09-20T15:03:22	ci(runtime): align naming with spec
