@@ -1,1 +1,1 @@
-009686	2022-09-20T16:44:32	perf(api): add compat shim
+009687	2022-09-20T16:52:36	chore(ui): fix race in init order
