@@ -1,1 +1,1 @@
-009682	2022-09-20T16:09:14	perf(runtime): extract shared serializer
+009683	2022-09-20T16:12:57	style(cli): reduce allocation in hot loop
