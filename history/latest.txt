@@ -1,1 +1,1 @@
-009683	2022-09-20T16:12:57	style(cli): reduce allocation in hot loop
+009684	2022-09-20T16:19:56	refactor(runtime): cache resolved config
