@@ -1,1 +1,1 @@
-009706	2022-09-21T15:40:13	fix(config): reduce allocation in hot loop
+009707	2022-09-21T16:14:17	perf(cli): fix off-by-one in pagination
