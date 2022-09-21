@@ -1,1 +1,1 @@
-009709	2022-09-21T17:05:30	fix(docs): add retry backoff to client
+009710	2022-09-21T17:40:39	docs(cli): drop deprecated option alias
