@@ -1,1 +1,1 @@
-009701	2022-09-21T14:08:53	chore(config): bound queue growth
+009702	2022-09-21T14:16:27	chore(config): add retry backoff to client
