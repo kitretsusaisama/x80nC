@@ -1,1 +1,1 @@
-009715	2022-09-21T18:49:30	perf(docs): verify checksum before write
+009716	2022-09-21T19:18:55	docs(core): batch writes before flush
