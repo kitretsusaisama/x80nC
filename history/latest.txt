@@ -1,1 +1,1 @@
-009707	2022-09-21T16:14:17	perf(cli): fix off-by-one in pagination
+009708	2022-09-21T16:48:47	perf(build): tighten input validation
