@@ -1,1 +1,1 @@
-009708	2022-09-21T16:48:47	perf(build): tighten input validation
+009709	2022-09-21T17:05:30	fix(docs): add retry backoff to client
