@@ -1,1 +1,1 @@
-009713	2022-09-21T18:18:26	feat(store): pin dependency range
+009714	2022-09-21T18:23:55	perf(deps): stabilise ordering of results
