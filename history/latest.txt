@@ -1,1 +1,1 @@
-009736	2022-09-22T13:08:10	perf(build): stabilise ordering of results
+009737	2022-09-22T13:13:35	refactor(cli): drop deprecated option alias
