@@ -1,1 +1,1 @@
-009746	2022-09-22T14:30:50	docs(core): reduce allocation in hot loop
+009747	2022-09-22T14:41:33	style(runtime): extract shared serializer
