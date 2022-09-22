@@ -1,1 +1,1 @@
-009771	2022-09-22T18:16:03	docs(build): verify checksum before write
+009772	2022-09-22T18:32:44	docs(api): fix race in init order
