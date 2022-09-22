@@ -1,1 +1,1 @@
-009772	2022-09-22T18:32:44	docs(api): fix race in init order
+009773	2022-09-22T18:36:20	docs(cli): shorten critical section
