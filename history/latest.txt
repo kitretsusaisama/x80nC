@@ -1,1 +1,1 @@
-009747	2022-09-22T14:41:33	style(runtime): extract shared serializer
+009748	2022-09-22T14:46:46	chore(config): collapse duplicate helpers
