@@ -1,1 +1,1 @@
-009780	2022-09-22T19:48:25	test(store): extract shared serializer
+009781	2022-09-22T19:52:59	feat(ui): guard against empty payload
