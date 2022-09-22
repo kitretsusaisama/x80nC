@@ -1,1 +1,1 @@
-009725	2022-09-22T11:28:39	style(runtime): cache resolved config
+009726	2022-09-22T11:31:22	chore(ui): extract shared serializer
