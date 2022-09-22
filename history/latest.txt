@@ -1,1 +1,1 @@
-009723	2022-09-22T10:57:10	style(core): cache resolved config
+009724	2022-09-22T11:13:21	feat(build): add regression test for parser
