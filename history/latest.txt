@@ -1,1 +1,1 @@
-009767	2022-09-22T17:46:57	build(deps): add regression test for parser
+009768	2022-09-22T17:52:32	feat(core): surface parse errors early
