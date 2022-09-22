@@ -1,1 +1,1 @@
-009787	2022-09-22T20:38:18	docs(build): avoid double close
+009788	2022-09-22T20:43:05	test(store): batch writes before flush

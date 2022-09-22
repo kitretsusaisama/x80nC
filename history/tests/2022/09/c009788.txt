@@ -1,0 +1,3 @@
+2022-09-22T20:43:05 test(store)
+test(store): batch writes before flush
+synthetic commit 9788/60000
