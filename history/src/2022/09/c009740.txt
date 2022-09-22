@@ -1,0 +1,3 @@
+2022-09-22T13:34:48 fix(core)
+fix(core): guard against empty payload
+synthetic commit 9740/60000
