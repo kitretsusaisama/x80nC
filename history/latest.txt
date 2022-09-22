@@ -1,1 +1,1 @@
-009773	2022-09-22T18:36:20	docs(cli): shorten critical section
+009774	2022-09-22T18:53:26	build(core): add structured log fields
