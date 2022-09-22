@@ -1,1 +1,1 @@
-009741	2022-09-22T13:36:06	ci(deps): replace magic number with constant
+009742	2022-09-22T13:47:34	feat(deps): move constants to module
