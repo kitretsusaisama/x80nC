@@ -1,1 +1,1 @@
-009721	2022-09-21T20:18:37	feat(ui): split loader from parser
+009722	2022-09-22T10:48:31	chore(build): surface parse errors early
