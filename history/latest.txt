@@ -1,1 +1,1 @@
-009795	2022-09-23T11:34:16	perf(ui): add missing null check
+009796	2022-09-23T11:36:27	feat(store): replace magic number with constant
