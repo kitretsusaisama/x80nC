@@ -1,1 +1,1 @@
-009812	2022-09-23T14:30:38	chore(core): document error codes
+009813	2022-09-23T14:36:53	refactor(deps): bound queue growth
