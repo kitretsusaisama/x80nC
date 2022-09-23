@@ -1,1 +1,1 @@
-009838	2022-09-23T19:26:30	docs(config): normalise unicode input
+009839	2022-09-23T19:48:28	style(cli): drop deprecated option alias
