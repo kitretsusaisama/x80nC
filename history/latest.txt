@@ -1,1 +1,1 @@
-009835	2022-09-23T18:53:29	ci(config): add regression test for parser
+009836	2022-09-23T18:59:23	docs(core): add compat shim
