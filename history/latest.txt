@@ -1,1 +1,1 @@
-009793	2022-09-23T11:04:24	build(config): normalise unicode input
+009794	2022-09-23T11:20:58	fix(cli): add guard for stale cursor
