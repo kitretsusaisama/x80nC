@@ -1,1 +1,1 @@
-009831	2022-09-23T18:19:36	build(build): batch writes before flush
+009832	2022-09-23T18:34:14	feat(config): add schema version field
