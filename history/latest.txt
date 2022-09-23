@@ -1,1 +1,1 @@
-009827	2022-09-23T17:37:44	docs(config): collapse duplicate helpers
+009828	2022-09-23T17:58:43	fix(ui): surface parse errors early
