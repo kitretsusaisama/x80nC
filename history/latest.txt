@@ -1,1 +1,1 @@
-009834	2022-09-23T18:50:34	perf(api): cache resolved config
+009835	2022-09-23T18:53:29	ci(config): add regression test for parser
