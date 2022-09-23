@@ -1,1 +1,1 @@
-009814	2022-09-23T14:41:06	build(store): normalise unicode input
+009815	2022-09-23T15:00:30	feat(build): batch writes before flush
