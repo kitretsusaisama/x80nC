@@ -1,1 +1,1 @@
-009791	2022-09-23T10:51:07	chore(deps): add bench for sort path
+009792	2022-09-23T11:00:42	fix(core): add integration fixture
