@@ -1,1 +1,1 @@
-009794	2022-09-23T11:20:58	fix(cli): add guard for stale cursor
+009795	2022-09-23T11:34:16	perf(ui): add missing null check
