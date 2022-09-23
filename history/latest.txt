@@ -1,1 +1,1 @@
-009821	2022-09-23T16:14:39	chore(store): cache resolved config
+009822	2022-09-23T16:16:01	style(build): make shutdown idempotent
