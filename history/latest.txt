@@ -1,1 +1,1 @@
-009839	2022-09-23T19:48:28	style(cli): drop deprecated option alias
+009840	2022-09-23T20:02:20	build(config): drop deprecated option alias
