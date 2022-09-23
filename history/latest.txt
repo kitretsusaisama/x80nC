@@ -1,1 +1,1 @@
-009817	2022-09-23T15:22:38	style(ui): avoid double close
+009818	2022-09-23T15:26:03	fix(api): simplify state machine
