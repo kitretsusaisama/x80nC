@@ -1,1 +1,1 @@
-009807	2022-09-23T13:41:47	chore(api): fix off-by-one in pagination
+009808	2022-09-23T13:45:08	docs(deps): replace magic number with constant
