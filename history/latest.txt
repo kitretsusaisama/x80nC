@@ -1,1 +1,1 @@
-009796	2022-09-23T11:36:27	feat(store): replace magic number with constant
+009797	2022-09-23T11:51:46	docs(cli): stabilise ordering of results
