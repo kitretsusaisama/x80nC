@@ -1,1 +1,1 @@
-009840	2022-09-23T20:02:20	build(config): drop deprecated option alias
+009841	2022-09-23T20:10:00	refactor(docs): make shutdown idempotent
