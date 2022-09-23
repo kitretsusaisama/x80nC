@@ -1,1 +1,1 @@
-009801	2022-09-23T12:50:05	test(api): replace magic number with constant
+009802	2022-09-23T13:00:06	docs(core): guard against empty payload
