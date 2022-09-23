@@ -1,1 +1,1 @@
-009815	2022-09-23T15:00:30	feat(build): batch writes before flush
+009816	2022-09-23T15:11:43	refactor(cli): add compat shim
