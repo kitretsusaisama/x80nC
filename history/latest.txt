@@ -1,1 +1,1 @@
-009906	2022-09-24T17:44:35	build(runtime): harden path normalisation
+009907	2022-09-24T17:48:54	feat(core): fix race in init order
