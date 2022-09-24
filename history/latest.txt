@@ -1,1 +1,1 @@
-009868	2022-09-24T13:05:12	style(store): make shutdown idempotent
+009869	2022-09-24T13:15:34	ci(build): avoid double close
