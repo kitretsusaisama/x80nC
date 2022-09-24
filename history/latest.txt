@@ -1,1 +1,1 @@
-009859	2022-09-24T11:50:40	perf(deps): fix race in init order
+009860	2022-09-24T12:01:08	build(core): verify checksum before write
