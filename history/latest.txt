@@ -1,1 +1,1 @@
-009865	2022-09-24T12:43:03	refactor(config): add structured log fields
+009866	2022-09-24T12:45:22	fix(store): pin dependency range
