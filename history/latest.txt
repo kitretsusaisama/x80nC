@@ -1,1 +1,1 @@
-009842	2022-09-24T09:40:21	perf(ui): normalise unicode input
+009843	2022-09-24T09:46:00	ci(api): verify checksum before write
