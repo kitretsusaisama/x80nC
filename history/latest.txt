@@ -1,1 +1,1 @@
-009843	2022-09-24T09:46:00	ci(api): verify checksum before write
+009844	2022-09-24T09:58:32	docs(runtime): document error codes
