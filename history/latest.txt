@@ -1,1 +1,1 @@
-009898	2022-09-24T16:52:50	perf(config): fix incorrect default
+009899	2022-09-24T16:57:31	style(core): cache resolved config
