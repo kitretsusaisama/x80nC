@@ -1,1 +1,1 @@
-009881	2022-09-24T14:41:00	refactor(docs): add regression test for parser
+009882	2022-09-24T14:51:31	fix(cli): bound queue growth
