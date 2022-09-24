@@ -1,1 +1,1 @@
-009851	2022-09-24T10:59:32	fix(runtime): document error codes
+009852	2022-09-24T11:10:26	chore(api): make shutdown idempotent
