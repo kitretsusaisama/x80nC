@@ -1,1 +1,1 @@
-009849	2022-09-24T10:38:18	fix(deps): fix race in init order
+009850	2022-09-24T10:50:12	refactor(core): add missing null check
