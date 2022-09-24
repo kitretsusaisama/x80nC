@@ -1,1 +1,1 @@
-009870	2022-09-24T13:20:26	feat(ui): collapse duplicate helpers
+009871	2022-09-24T13:23:02	build(store): add structured log fields
