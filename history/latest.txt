@@ -1,1 +1,1 @@
-009880	2022-09-24T14:29:01	ci(core): document error codes
+009881	2022-09-24T14:41:00	refactor(docs): add regression test for parser
