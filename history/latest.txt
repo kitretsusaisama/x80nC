@@ -1,1 +1,1 @@
-009867	2022-09-24T12:58:41	fix(cli): stabilise ordering of results
+009868	2022-09-24T13:05:12	style(store): make shutdown idempotent
