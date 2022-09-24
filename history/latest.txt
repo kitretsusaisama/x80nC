@@ -1,1 +1,1 @@
-009889	2022-09-24T15:37:33	build(cli): add compat shim
+009890	2022-09-24T15:49:17	perf(cli): batch writes before flush
