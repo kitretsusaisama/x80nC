@@ -1,1 +1,1 @@
-009882	2022-09-24T14:51:31	fix(cli): bound queue growth
+009883	2022-09-24T14:58:45	chore(deps): add missing null check
