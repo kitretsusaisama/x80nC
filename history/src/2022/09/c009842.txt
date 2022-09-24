@@ -1,0 +1,3 @@
+2022-09-24T09:40:21 perf(ui)
+perf(ui): normalise unicode input
+synthetic commit 9842/60000
