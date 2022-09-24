@@ -1,1 +1,1 @@
-009874	2022-09-24T13:38:58	perf(api): batch writes before flush
+009875	2022-09-24T13:50:25	refactor(docs): add missing null check
