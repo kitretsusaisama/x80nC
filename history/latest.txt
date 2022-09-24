@@ -1,1 +1,1 @@
-009854	2022-09-24T11:22:54	feat(cli): document error codes
+009855	2022-09-24T11:24:33	chore(build): reduce allocation in hot loop
