@@ -1,1 +1,1 @@
-009860	2022-09-24T12:01:08	build(core): verify checksum before write
+009861	2022-09-24T12:07:12	style(runtime): tighten input validation
