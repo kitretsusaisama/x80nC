@@ -1,1 +1,1 @@
-009916	2022-09-25T15:41:29	refactor(build): replace magic number with constant
+009917	2022-09-25T17:41:49	style(store): add retry backoff to client
