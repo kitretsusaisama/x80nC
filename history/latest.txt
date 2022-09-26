@@ -1,1 +1,1 @@
-009919	2022-09-26T12:40:54	refactor(build): add integration fixture
+009920	2022-09-26T13:21:08	fix(core): move constants to module
