@@ -1,1 +1,1 @@
-009929	2022-09-26T19:29:03	build(store): collapse duplicate helpers
+009930	2022-09-26T20:29:26	docs(deps): verify checksum before write
