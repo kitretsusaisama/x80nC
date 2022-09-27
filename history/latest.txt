@@ -1,1 +1,1 @@
-009937	2022-09-27T14:41:40	style(config): simplify state machine
+009938	2022-09-27T15:09:33	style(cli): add regression test for parser
