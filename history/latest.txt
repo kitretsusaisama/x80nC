@@ -1,1 +1,1 @@
-009941	2022-09-27T16:13:38	feat(ui): add integration fixture
+009942	2022-09-27T16:31:16	chore(ui): make shutdown idempotent
