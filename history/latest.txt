@@ -1,1 +1,1 @@
-009946	2022-09-27T17:56:18	fix(store): cache resolved config
+009947	2022-09-27T18:24:41	chore(ui): simplify state machine
