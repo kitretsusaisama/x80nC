@@ -1,1 +1,1 @@
-009936	2022-09-27T14:27:43	fix(api): add regression test for parser
+009937	2022-09-27T14:41:40	style(config): simplify state machine
