@@ -1,1 +1,1 @@
-009947	2022-09-27T18:24:41	chore(ui): simplify state machine
+009948	2022-09-27T19:06:38	style(store): drop deprecated option alias
