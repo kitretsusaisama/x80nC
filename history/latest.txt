@@ -1,1 +1,1 @@
-009971	2022-09-28T16:01:57	fix(build): add retry backoff to client
+009972	2022-09-28T16:11:22	fix(docs): reduce allocation in hot loop
