@@ -1,1 +1,1 @@
-009965	2022-09-28T13:59:29	perf(store): fix race in init order
+009966	2022-09-28T14:15:28	fix(core): extract shared serializer
