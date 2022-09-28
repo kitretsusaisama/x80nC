@@ -1,1 +1,1 @@
-009960	2022-09-28T12:02:51	fix(docs): replace magic number with constant
+009961	2022-09-28T12:26:18	chore(cli): add guard for stale cursor
