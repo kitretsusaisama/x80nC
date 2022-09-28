@@ -1,1 +1,1 @@
-009961	2022-09-28T12:26:18	chore(cli): add guard for stale cursor
+009962	2022-09-28T12:46:02	feat(config): fix off-by-one in pagination
