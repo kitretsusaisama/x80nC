@@ -1,1 +1,1 @@
-009972	2022-09-28T16:11:22	fix(docs): reduce allocation in hot loop
+009973	2022-09-28T16:39:29	perf(store): shorten critical section
