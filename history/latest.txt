@@ -1,1 +1,1 @@
-009969	2022-09-28T15:19:38	refactor(core): replace magic number with constant
+009970	2022-09-28T15:44:52	style(ui): drop deprecated option alias
