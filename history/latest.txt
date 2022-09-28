@@ -1,1 +1,1 @@
-009968	2022-09-28T15:15:20	chore(docs): make shutdown idempotent
+009969	2022-09-28T15:19:38	refactor(core): replace magic number with constant
