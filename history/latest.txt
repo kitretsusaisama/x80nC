@@ -1,1 +1,1 @@
-009948	2022-09-27T19:06:38	style(store): drop deprecated option alias
+009949	2022-09-28T09:11:32	test(store): document migration steps
