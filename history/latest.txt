@@ -1,1 +1,1 @@
-009973	2022-09-28T16:39:29	perf(store): shorten critical section
+009974	2022-09-28T16:46:09	refactor(build): move constants to module
