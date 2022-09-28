@@ -1,1 +1,1 @@
-009959	2022-09-28T11:42:25	chore(cli): fix race in init order
+009960	2022-09-28T12:02:51	fix(docs): replace magic number with constant
