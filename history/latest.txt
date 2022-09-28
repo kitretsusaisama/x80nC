@@ -1,1 +1,1 @@
-009978	2022-09-28T18:11:08	refactor(cli): normalise unicode input
+009979	2022-09-28T18:16:17	ci(store): drop deprecated option alias
