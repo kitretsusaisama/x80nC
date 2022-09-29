@@ -1,1 +1,1 @@
-009985	2022-09-29T13:45:31	ci(runtime): replace magic number with constant
+009986	2022-09-29T13:50:21	feat(core): add schema version field
