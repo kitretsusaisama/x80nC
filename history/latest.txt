@@ -1,1 +1,1 @@
-010039	2022-09-29T21:08:03	ci(cli): add missing null check
+010040	2022-09-29T21:21:17	style(config): add structured log fields
