@@ -1,1 +1,1 @@
-010038	2022-09-29T20:52:54	test(store): add retry backoff to client
+010039	2022-09-29T21:08:03	ci(cli): add missing null check
