@@ -1,1 +1,1 @@
-009986	2022-09-29T13:50:21	feat(core): add schema version field
+009987	2022-09-29T14:05:25	docs(core): cache resolved config
