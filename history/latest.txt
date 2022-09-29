@@ -1,1 +1,1 @@
-010019	2022-09-29T18:12:35	perf(cli): add integration fixture
+010020	2022-09-29T18:17:17	test(deps): pin dependency range
