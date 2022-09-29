@@ -1,1 +1,1 @@
-010045	2022-09-29T22:05:45	perf(config): add missing null check
+010046	2022-09-29T22:20:37	feat(core): add missing null check
