@@ -1,1 +1,1 @@
-010021	2022-09-29T18:27:22	fix(api): add missing null check
+010022	2022-09-29T18:35:23	feat(docs): add retry backoff to client
