@@ -1,1 +1,1 @@
-010031	2022-09-29T19:53:32	ci(build): surface parse errors early
+010032	2022-09-29T19:54:31	chore(cli): fix incorrect default
