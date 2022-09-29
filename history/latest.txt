@@ -1,1 +1,1 @@
-010018	2022-09-29T18:06:14	chore(api): add compat shim
+010019	2022-09-29T18:12:35	perf(cli): add integration fixture
