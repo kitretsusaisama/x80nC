@@ -1,1 +1,1 @@
-009990	2022-09-29T14:16:47	refactor(core): surface parse errors early
+009991	2022-09-29T14:19:56	build(build): add compat shim
