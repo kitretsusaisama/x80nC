@@ -1,1 +1,1 @@
-010040	2022-09-29T21:21:17	style(config): add structured log fields
+010041	2022-09-29T21:32:31	fix(deps): stabilise ordering of results
