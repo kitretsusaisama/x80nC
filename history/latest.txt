@@ -1,1 +1,1 @@
-010032	2022-09-29T19:54:31	chore(cli): fix incorrect default
+010033	2022-09-29T20:09:10	refactor(core): simplify state machine
