@@ -1,1 +1,1 @@
-010014	2022-09-29T17:35:02	refactor(core): extract shared serializer
+010015	2022-09-29T17:50:18	chore(api): avoid double close
