@@ -1,1 +1,1 @@
-009988	2022-09-29T14:07:57	style(deps): batch writes before flush
+009989	2022-09-29T14:12:15	docs(store): fix off-by-one in pagination
