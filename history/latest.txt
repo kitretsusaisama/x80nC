@@ -1,1 +1,1 @@
-009982	2022-09-29T13:19:49	docs(config): move constants to module
+009983	2022-09-29T13:25:51	chore(cli): move constants to module
