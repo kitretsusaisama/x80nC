@@ -1,1 +1,1 @@
-010013	2022-09-29T17:34:00	style(ui): harden path normalisation
+010014	2022-09-29T17:35:02	refactor(core): extract shared serializer
