@@ -1,1 +1,1 @@
-010000	2022-09-29T15:37:39	fix(build): make shutdown idempotent
+010001	2022-09-29T15:42:59	fix(cli): fix off-by-one in pagination
