@@ -1,1 +1,1 @@
-010010	2022-09-29T17:14:02	test(core): avoid double close
+010011	2022-09-29T17:23:22	fix(core): document migration steps
