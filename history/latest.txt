@@ -1,1 +1,1 @@
-009999	2022-09-29T15:22:18	docs(docs): add missing null check
+010000	2022-09-29T15:37:39	fix(build): make shutdown idempotent
