@@ -1,1 +1,1 @@
-009991	2022-09-29T14:19:56	build(build): add compat shim
+009992	2022-09-29T14:33:00	ci(deps): fix race in init order
