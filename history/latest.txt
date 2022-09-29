@@ -1,1 +1,1 @@
-010001	2022-09-29T15:42:59	fix(cli): fix off-by-one in pagination
+010002	2022-09-29T15:57:54	ci(core): fix race in init order
