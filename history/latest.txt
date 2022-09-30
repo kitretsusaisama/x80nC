@@ -1,1 +1,1 @@
-010050	2022-09-30T17:57:50	ci(api): shorten critical section
+010051	2022-09-30T18:03:06	fix(api): make shutdown idempotent
