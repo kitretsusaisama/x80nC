@@ -1,1 +1,1 @@
-010059	2022-10-01T14:43:45	style(docs): tighten input validation
+010060	2022-10-01T14:49:24	chore(build): add compat shim
