@@ -1,1 +1,1 @@
-010066	2022-10-01T16:41:22	style(docs): normalise unicode input
+010067	2022-10-01T17:05:51	test(config): tighten input validation
