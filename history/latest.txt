@@ -1,1 +1,1 @@
-010080	2022-10-01T19:59:43	style(core): bound queue growth
+010081	2022-10-01T20:00:45	feat(api): simplify state machine
