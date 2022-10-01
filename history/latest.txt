@@ -1,1 +1,1 @@
-010074	2022-10-01T18:38:07	ci(store): add guard for stale cursor
+010075	2022-10-01T18:48:24	fix(cli): simplify state machine
