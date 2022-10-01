@@ -1,1 +1,1 @@
-010060	2022-10-01T14:49:24	chore(build): add compat shim
+010061	2022-10-01T15:09:14	fix(runtime): add integration fixture
