@@ -1,1 +1,1 @@
-010062	2022-10-01T15:23:27	perf(core): add timeout to outbound call
+010063	2022-10-01T15:39:16	refactor(ui): avoid double close
