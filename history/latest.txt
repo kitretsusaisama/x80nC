@@ -1,1 +1,1 @@
-010086	2022-10-01T21:02:13	perf(build): add schema version field
+010087	2022-10-01T21:05:46	build(api): reduce allocation in hot loop
