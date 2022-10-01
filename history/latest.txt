@@ -1,1 +1,1 @@
-010073	2022-10-01T18:27:34	style(docs): make shutdown idempotent
+010074	2022-10-01T18:38:07	ci(store): add guard for stale cursor
