@@ -1,1 +1,1 @@
-010072	2022-10-01T18:26:28	ci(runtime): add retry backoff to client
+010073	2022-10-01T18:27:34	style(docs): make shutdown idempotent
