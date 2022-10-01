@@ -1,1 +1,1 @@
-010079	2022-10-01T19:55:40	build(core): harden path normalisation
+010080	2022-10-01T19:59:43	style(core): bound queue growth
