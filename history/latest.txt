@@ -1,1 +1,1 @@
-010160	2022-10-02T19:46:44	style(core): add guard for stale cursor
+010161	2022-10-02T19:51:33	build(build): pin dependency range
