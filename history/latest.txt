@@ -1,1 +1,1 @@
-010164	2022-10-02T20:22:13	docs(deps): add regression test for parser
+010165	2022-10-02T20:31:07	test(config): align naming with spec
