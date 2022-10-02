@@ -1,1 +1,1 @@
-010169	2022-10-02T21:02:26	style(ui): move constants to module
+010170	2022-10-02T21:12:59	refactor(build): pin dependency range
