@@ -1,1 +1,1 @@
-010101	2022-10-02T10:10:20	build(ui): make shutdown idempotent
+010102	2022-10-02T10:22:16	feat(deps): move constants to module
