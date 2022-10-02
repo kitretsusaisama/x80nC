@@ -1,1 +1,1 @@
-010149	2022-10-02T18:05:30	feat(api): normalise unicode input
+010150	2022-10-02T18:08:43	build(runtime): surface parse errors early
