@@ -1,1 +1,1 @@
-010097	2022-10-02T09:35:51	test(deps): document error codes
+010098	2022-10-02T09:40:47	docs(config): surface parse errors early
