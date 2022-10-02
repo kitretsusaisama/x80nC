@@ -1,1 +1,1 @@
-010115	2022-10-02T12:59:13	style(config): verify checksum before write
+010116	2022-10-02T13:01:43	build(core): pin dependency range
