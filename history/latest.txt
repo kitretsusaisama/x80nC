@@ -1,1 +1,1 @@
-010131	2022-10-02T15:07:00	perf(core): stabilise ordering of results
+010132	2022-10-02T15:18:08	perf(ui): surface parse errors early
