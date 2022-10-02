@@ -1,1 +1,1 @@
-010108	2022-10-02T11:48:46	test(cli): split loader from parser
+010109	2022-10-02T12:03:07	fix(api): add structured log fields
