@@ -1,1 +1,1 @@
-010165	2022-10-02T20:31:07	test(config): align naming with spec
+010166	2022-10-02T20:35:57	perf(cli): pin dependency range
