@@ -1,1 +1,1 @@
-010122	2022-10-02T13:45:40	perf(ui): cache resolved config
+010123	2022-10-02T13:54:53	ci(docs): add retry backoff to client
