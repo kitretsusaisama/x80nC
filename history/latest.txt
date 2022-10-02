@@ -1,1 +1,1 @@
-010168	2022-10-02T20:56:42	perf(ui): pin dependency range
+010169	2022-10-02T21:02:26	style(ui): move constants to module
