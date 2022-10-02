@@ -1,1 +1,1 @@
-010129	2022-10-02T14:42:13	build(deps): replace magic number with constant
+010130	2022-10-02T14:59:41	ci(build): drop deprecated option alias
