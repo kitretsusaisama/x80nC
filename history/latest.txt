@@ -1,1 +1,1 @@
-010152	2022-10-02T18:17:06	perf(docs): drop deprecated option alias
+010153	2022-10-02T18:18:40	chore(config): reduce allocation in hot loop
