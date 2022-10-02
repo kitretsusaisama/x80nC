@@ -1,1 +1,1 @@
-010150	2022-10-02T18:08:43	build(runtime): surface parse errors early
+010151	2022-10-02T18:10:27	build(deps): add integration fixture
