@@ -1,1 +1,1 @@
-010100	2022-10-02T09:58:42	docs(store): pin dependency range
+010101	2022-10-02T10:10:20	build(ui): make shutdown idempotent
