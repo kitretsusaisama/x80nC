@@ -1,1 +1,1 @@
-010130	2022-10-02T14:59:41	ci(build): drop deprecated option alias
+010131	2022-10-02T15:07:00	perf(core): stabilise ordering of results
