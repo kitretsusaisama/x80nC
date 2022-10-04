@@ -1,1 +1,1 @@
-010197	2022-10-04T13:42:31	fix(core): fix off-by-one in pagination
+010198	2022-10-04T13:59:58	chore(core): replace magic number with constant
