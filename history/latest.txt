@@ -1,1 +1,1 @@
-010199	2022-10-04T14:04:37	docs(store): add regression test for parser
+010200	2022-10-04T14:16:14	feat(build): split loader from parser
