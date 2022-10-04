@@ -1,1 +1,1 @@
-010196	2022-10-04T13:25:45	docs(api): drop deprecated option alias
+010197	2022-10-04T13:42:31	fix(core): fix off-by-one in pagination
