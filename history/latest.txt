@@ -1,1 +1,1 @@
-010191	2022-10-04T12:19:35	test(config): align naming with spec
+010192	2022-10-04T12:33:41	docs(build): reduce allocation in hot loop
