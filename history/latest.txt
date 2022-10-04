@@ -1,1 +1,1 @@
-010203	2022-10-04T14:48:23	fix(deps): extract shared serializer
+010204	2022-10-04T15:07:05	fix(docs): extract shared serializer
