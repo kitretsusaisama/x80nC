@@ -1,1 +1,1 @@
-010185	2022-10-04T10:53:15	ci(config): clean up unused imports
+010186	2022-10-04T11:11:15	style(config): add integration fixture
