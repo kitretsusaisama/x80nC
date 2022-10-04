@@ -1,1 +1,1 @@
-010211	2022-10-04T16:30:43	chore(api): normalise unicode input
+010212	2022-10-04T16:31:28	refactor(runtime): surface parse errors early
