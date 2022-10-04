@@ -1,1 +1,1 @@
-010228	2022-10-04T19:11:33	test(store): replace magic number with constant
+010229	2022-10-04T19:31:52	feat(api): shorten critical section
