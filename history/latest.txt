@@ -1,1 +1,1 @@
-010241	2022-10-05T11:50:02	ci(deps): extract shared serializer
+010242	2022-10-05T12:00:24	fix(core): add compat shim
