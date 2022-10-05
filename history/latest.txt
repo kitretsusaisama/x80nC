@@ -1,1 +1,1 @@
-010264	2022-10-05T15:34:18	docs(config): collapse duplicate helpers
+010265	2022-10-05T15:39:27	fix(ui): extract shared serializer
