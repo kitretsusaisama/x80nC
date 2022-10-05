@@ -1,1 +1,1 @@
-010274	2022-10-05T16:44:06	docs(runtime): pin dependency range
+010275	2022-10-05T16:49:04	test(ui): add guard for stale cursor
