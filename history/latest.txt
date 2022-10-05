@@ -1,1 +1,1 @@
-010257	2022-10-05T14:15:57	docs(api): simplify state machine
+010258	2022-10-05T14:29:42	refactor(store): avoid double close
