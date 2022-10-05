@@ -1,1 +1,1 @@
-010270	2022-10-05T16:22:01	style(ui): batch writes before flush
+010271	2022-10-05T16:25:20	docs(cli): fix off-by-one in pagination
