@@ -1,1 +1,1 @@
-010259	2022-10-05T14:46:32	docs(config): bound queue growth
+010260	2022-10-05T14:51:52	fix(core): bound queue growth
