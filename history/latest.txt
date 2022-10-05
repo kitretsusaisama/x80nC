@@ -1,1 +1,1 @@
-010260	2022-10-05T14:51:52	fix(core): bound queue growth
+010261	2022-10-05T14:56:21	refactor(docs): add schema version field
