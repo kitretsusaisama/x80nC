@@ -1,1 +1,1 @@
-010232	2022-10-05T10:34:21	feat(api): replace magic number with constant
+010233	2022-10-05T10:46:54	docs(api): collapse duplicate helpers
