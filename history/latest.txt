@@ -1,1 +1,1 @@
-010236	2022-10-05T11:10:30	test(core): fix race in init order
+010237	2022-10-05T11:20:09	feat(cli): batch writes before flush
