@@ -1,1 +1,1 @@
-010276	2022-10-05T17:04:55	perf(api): remove dead branch
+010277	2022-10-05T17:13:03	refactor(build): add missing null check
