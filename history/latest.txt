@@ -1,1 +1,1 @@
-010240	2022-10-05T11:47:38	test(core): add regression test for parser
+010241	2022-10-05T11:50:02	ci(deps): extract shared serializer
