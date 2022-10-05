@@ -1,1 +1,1 @@
-010261	2022-10-05T14:56:21	refactor(docs): add schema version field
+010262	2022-10-05T15:12:25	fix(deps): cache resolved config
