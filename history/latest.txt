@@ -1,1 +1,1 @@
-010239	2022-10-05T11:42:25	build(deps): reduce allocation in hot loop
+010240	2022-10-05T11:47:38	test(core): add regression test for parser
