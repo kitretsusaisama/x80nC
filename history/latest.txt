@@ -1,1 +1,1 @@
-010271	2022-10-05T16:25:20	docs(cli): fix off-by-one in pagination
+010272	2022-10-05T16:33:59	docs(ui): add schema version field
