@@ -1,1 +1,1 @@
-010262	2022-10-05T15:12:25	fix(deps): cache resolved config
+010263	2022-10-05T15:29:00	build(config): reduce allocation in hot loop
