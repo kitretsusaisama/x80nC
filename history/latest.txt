@@ -1,1 +1,1 @@
-010263	2022-10-05T15:29:00	build(config): reduce allocation in hot loop
+010264	2022-10-05T15:34:18	docs(config): collapse duplicate helpers
