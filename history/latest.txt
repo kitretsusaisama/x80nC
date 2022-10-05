@@ -1,1 +1,1 @@
-010251	2022-10-05T13:24:51	docs(store): guard against empty payload
+010252	2022-10-05T13:27:52	chore(runtime): shorten critical section
