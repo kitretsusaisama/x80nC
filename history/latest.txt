@@ -1,1 +1,1 @@
-010249	2022-10-05T13:11:20	build(store): simplify state machine
+010250	2022-10-05T13:17:10	test(docs): move constants to module
