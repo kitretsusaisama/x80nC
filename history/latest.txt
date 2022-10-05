@@ -1,1 +1,1 @@
-010258	2022-10-05T14:29:42	refactor(store): avoid double close
+010259	2022-10-05T14:46:32	docs(config): bound queue growth
