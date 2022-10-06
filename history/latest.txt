@@ -1,1 +1,1 @@
-010281	2022-10-06T14:29:22	feat(ui): add structured log fields
+010282	2022-10-06T16:27:08	test(cli): add integration fixture
