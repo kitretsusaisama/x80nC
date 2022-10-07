@@ -1,1 +1,1 @@
-010329	2022-10-07T15:06:54	build(core): add compat shim
+010330	2022-10-07T15:16:12	refactor(docs): guard against empty payload
