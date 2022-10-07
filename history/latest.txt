@@ -1,1 +1,1 @@
-010313	2022-10-07T13:17:24	refactor(build): drop deprecated option alias
+010314	2022-10-07T13:20:24	perf(cli): add compat shim
