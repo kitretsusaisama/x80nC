@@ -1,1 +1,1 @@
-010312	2022-10-07T13:11:33	fix(core): tighten input validation
+010313	2022-10-07T13:17:24	refactor(build): drop deprecated option alias
