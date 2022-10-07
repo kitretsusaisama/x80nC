@@ -1,1 +1,1 @@
-010300	2022-10-07T11:31:20	docs(core): bound queue growth
+010301	2022-10-07T11:45:50	docs(config): extract shared serializer
