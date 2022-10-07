@@ -1,1 +1,1 @@
-010345	2022-10-07T17:43:41	ci(api): move constants to module
+010346	2022-10-07T17:45:30	style(core): drop deprecated option alias
