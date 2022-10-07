@@ -1,1 +1,1 @@
-010287	2022-10-07T09:55:51	build(store): reduce allocation in hot loop
+010288	2022-10-07T09:59:47	chore(api): add schema version field
