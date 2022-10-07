@@ -1,1 +1,1 @@
-010325	2022-10-07T14:51:48	feat(store): harden path normalisation
+010326	2022-10-07T14:56:26	docs(docs): drop deprecated option alias
