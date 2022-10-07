@@ -1,1 +1,1 @@
-010339	2022-10-07T16:55:33	feat(build): add schema version field
+010340	2022-10-07T17:00:24	chore(deps): surface parse errors early
