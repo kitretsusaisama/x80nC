@@ -1,1 +1,1 @@
-010351	2022-10-07T18:17:58	test(core): extract shared serializer
+010352	2022-10-07T18:23:57	docs(store): surface parse errors early
