@@ -1,1 +1,1 @@
-010315	2022-10-07T13:34:27	style(store): reduce allocation in hot loop
+010316	2022-10-07T13:42:26	perf(cli): pin dependency range
