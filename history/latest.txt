@@ -1,1 +1,1 @@
-010331	2022-10-07T15:31:11	ci(config): document migration steps
+010332	2022-10-07T15:39:57	ci(core): add structured log fields
