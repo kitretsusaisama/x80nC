@@ -1,1 +1,1 @@
-010324	2022-10-07T14:44:15	perf(store): add guard for stale cursor
+010325	2022-10-07T14:51:48	feat(store): harden path normalisation
