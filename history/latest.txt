@@ -1,1 +1,1 @@
-010314	2022-10-07T13:20:24	perf(cli): add compat shim
+010315	2022-10-07T13:34:27	style(store): reduce allocation in hot loop
