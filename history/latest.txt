@@ -1,1 +1,1 @@
-010346	2022-10-07T17:45:30	style(core): drop deprecated option alias
+010347	2022-10-07T17:47:12	test(docs): normalise unicode input
