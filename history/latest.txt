@@ -1,1 +1,1 @@
-010326	2022-10-07T14:56:26	docs(docs): drop deprecated option alias
+010327	2022-10-07T15:00:05	ci(core): fix incorrect default
