@@ -1,1 +1,1 @@
-010289	2022-10-07T10:02:55	style(deps): batch writes before flush
+010290	2022-10-07T10:05:04	feat(docs): add guard for stale cursor
