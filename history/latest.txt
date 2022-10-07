@@ -1,1 +1,1 @@
-010323	2022-10-07T14:41:30	test(core): document migration steps
+010324	2022-10-07T14:44:15	perf(store): add guard for stale cursor
