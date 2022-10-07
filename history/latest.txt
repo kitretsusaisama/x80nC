@@ -1,1 +1,1 @@
-010338	2022-10-07T16:48:05	build(build): add guard for stale cursor
+010339	2022-10-07T16:55:33	feat(build): add schema version field
