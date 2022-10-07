@@ -1,1 +1,1 @@
-010352	2022-10-07T18:23:57	docs(store): surface parse errors early
+010353	2022-10-07T18:26:53	chore(ui): add schema version field
