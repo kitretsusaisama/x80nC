@@ -1,1 +1,1 @@
-010350	2022-10-07T18:09:24	feat(config): guard against empty payload
+010351	2022-10-07T18:17:58	test(core): extract shared serializer
