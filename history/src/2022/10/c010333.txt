@@ -1,0 +1,3 @@
+2022-10-07T15:52:24 style(ui)
+style(ui): replace magic number with constant
+synthetic commit 10333/60000

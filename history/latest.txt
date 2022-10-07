@@ -1,1 +1,1 @@
-010332	2022-10-07T15:39:57	ci(core): add structured log fields
+010333	2022-10-07T15:52:24	style(ui): replace magic number with constant
