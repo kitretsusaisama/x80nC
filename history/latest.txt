@@ -1,1 +1,1 @@
-010290	2022-10-07T10:05:04	feat(docs): add guard for stale cursor
+010291	2022-10-07T10:10:15	style(cli): cache resolved config
