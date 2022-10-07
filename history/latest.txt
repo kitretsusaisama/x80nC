@@ -1,1 +1,1 @@
-010295	2022-10-07T10:48:59	style(deps): bound queue growth
+010296	2022-10-07T10:54:06	feat(api): fix race in init order
