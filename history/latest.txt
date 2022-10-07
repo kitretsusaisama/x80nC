@@ -1,1 +1,1 @@
-010341	2022-10-07T17:04:26	chore(docs): drop deprecated option alias
+010342	2022-10-07T17:07:06	test(store): fix incorrect default
