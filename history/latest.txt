@@ -1,1 +1,1 @@
-010363	2022-10-08T11:45:39	perf(store): document error codes
+010364	2022-10-08T12:03:45	build(cli): make shutdown idempotent
