@@ -1,0 +1,3 @@
+2022-10-08T15:07:36 feat(cli)
+feat(cli): move constants to module
+synthetic commit 10374/60000

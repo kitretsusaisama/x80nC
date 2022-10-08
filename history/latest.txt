@@ -1,1 +1,1 @@
-010373	2022-10-08T14:44:54	test(store): add schema version field
+010374	2022-10-08T15:07:36	feat(cli): move constants to module
