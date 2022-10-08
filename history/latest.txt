@@ -1,1 +1,1 @@
-010356	2022-10-08T09:26:33	build(api): stabilise ordering of results
+010357	2022-10-08T09:32:50	feat(core): avoid double close
