@@ -1,1 +1,1 @@
-010387	2022-10-08T18:14:26	build(cli): add missing null check
+010388	2022-10-08T18:37:12	ci(store): add compat shim
