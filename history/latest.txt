@@ -1,1 +1,1 @@
-010371	2022-10-08T14:09:08	feat(core): add structured log fields
+010372	2022-10-08T14:37:35	test(deps): align naming with spec
