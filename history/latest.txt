@@ -1,1 +1,1 @@
-010377	2022-10-08T15:52:25	docs(store): add regression test for parser
+010378	2022-10-08T15:59:54	style(cli): add regression test for parser
