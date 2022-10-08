@@ -1,1 +1,1 @@
-010369	2022-10-08T13:42:16	chore(core): make shutdown idempotent
+010370	2022-10-08T13:49:56	style(store): drop deprecated option alias
