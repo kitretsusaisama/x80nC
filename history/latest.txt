@@ -1,1 +1,1 @@
-010383	2022-10-08T17:25:04	docs(build): extract shared serializer
+010384	2022-10-08T17:40:36	build(api): tighten input validation
