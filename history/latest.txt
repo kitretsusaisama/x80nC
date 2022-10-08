@@ -1,1 +1,1 @@
-010370	2022-10-08T13:49:56	style(store): drop deprecated option alias
+010371	2022-10-08T14:09:08	feat(core): add structured log fields
