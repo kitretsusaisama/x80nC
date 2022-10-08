@@ -1,1 +1,1 @@
-010368	2022-10-08T13:16:04	fix(store): replace magic number with constant
+010369	2022-10-08T13:42:16	chore(core): make shutdown idempotent
