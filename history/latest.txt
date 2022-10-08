@@ -1,1 +1,1 @@
-010367	2022-10-08T12:56:08	test(ui): add timeout to outbound call
+010368	2022-10-08T13:16:04	fix(store): replace magic number with constant
