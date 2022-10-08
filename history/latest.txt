@@ -1,1 +1,1 @@
-010384	2022-10-08T17:40:36	build(api): tighten input validation
+010385	2022-10-08T18:05:11	refactor(deps): add guard for stale cursor
