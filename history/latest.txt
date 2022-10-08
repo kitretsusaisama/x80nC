@@ -1,1 +1,1 @@
-010357	2022-10-08T09:32:50	feat(core): avoid double close
+010358	2022-10-08T09:43:15	ci(build): tighten input validation
