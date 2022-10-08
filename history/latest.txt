@@ -1,1 +1,1 @@
-010382	2022-10-08T17:20:39	style(store): add integration fixture
+010383	2022-10-08T17:25:04	docs(build): extract shared serializer
