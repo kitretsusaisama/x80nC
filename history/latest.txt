@@ -1,1 +1,1 @@
-010388	2022-10-08T18:37:12	ci(store): add compat shim
+010389	2022-10-08T18:41:56	refactor(ui): cache resolved config
