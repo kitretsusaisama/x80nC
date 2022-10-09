@@ -1,0 +1,3 @@
+2022-10-09T18:49:13 style(core)
+style(core): reduce allocation in hot loop
+synthetic commit 10402/60000
