@@ -1,1 +1,1 @@
-010433	2022-10-10T16:57:12	style(store): cache resolved config
+010434	2022-10-10T17:03:11	style(store): fix race in init order
