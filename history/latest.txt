@@ -1,1 +1,1 @@
-010440	2022-10-10T17:58:18	style(deps): simplify state machine
+010441	2022-10-10T18:05:04	test(cli): drop deprecated option alias
