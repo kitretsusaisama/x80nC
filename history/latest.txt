@@ -1,1 +1,1 @@
-010426	2022-10-10T16:00:22	refactor(docs): replace magic number with constant
+010427	2022-10-10T16:12:37	perf(deps): avoid double close
