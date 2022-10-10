@@ -1,1 +1,1 @@
-010413	2022-10-10T14:09:40	fix(runtime): shorten critical section
+010414	2022-10-10T14:13:28	test(store): simplify state machine
