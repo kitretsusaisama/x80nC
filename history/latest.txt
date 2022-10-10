@@ -1,1 +1,1 @@
-010405	2022-10-10T12:46:03	chore(build): stabilise ordering of results
+010406	2022-10-10T12:55:38	ci(cli): reduce allocation in hot loop
