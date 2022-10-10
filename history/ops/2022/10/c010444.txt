@@ -1,0 +1,3 @@
+2022-10-10T18:32:54 build(core)
+build(core): verify checksum before write
+synthetic commit 10444/60000

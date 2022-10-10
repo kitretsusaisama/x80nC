@@ -1,1 +1,1 @@
-010443	2022-10-10T18:21:42	test(deps): pin dependency range
+010444	2022-10-10T18:32:54	build(core): verify checksum before write
