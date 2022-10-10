@@ -1,1 +1,1 @@
-010414	2022-10-10T14:13:28	test(store): simplify state machine
+010415	2022-10-10T14:22:40	chore(build): reduce allocation in hot loop
