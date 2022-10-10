@@ -1,1 +1,1 @@
-010449	2022-10-10T19:25:16	build(cli): drop deprecated option alias
+010450	2022-10-10T19:33:20	ci(cli): drop deprecated option alias
