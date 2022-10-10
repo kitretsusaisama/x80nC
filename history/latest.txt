@@ -1,1 +1,1 @@
-010432	2022-10-10T16:55:43	perf(build): add retry backoff to client
+010433	2022-10-10T16:57:12	style(store): cache resolved config
