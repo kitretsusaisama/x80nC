@@ -1,1 +1,1 @@
-010422	2022-10-10T15:24:38	test(docs): normalise unicode input
+010423	2022-10-10T15:30:11	fix(build): surface parse errors early
