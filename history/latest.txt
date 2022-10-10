@@ -1,1 +1,1 @@
-010421	2022-10-10T15:18:25	fix(cli): align naming with spec
+010422	2022-10-10T15:24:38	test(docs): normalise unicode input
