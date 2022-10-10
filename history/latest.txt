@@ -1,1 +1,1 @@
-010438	2022-10-10T17:35:55	chore(config): document error codes
+010439	2022-10-10T17:43:03	perf(runtime): move constants to module
