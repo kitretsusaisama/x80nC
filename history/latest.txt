@@ -1,1 +1,1 @@
-010446	2022-10-10T18:54:06	refactor(cli): stabilise ordering of results
+010447	2022-10-10T19:07:50	ci(config): replace magic number with constant
