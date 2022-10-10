@@ -1,1 +1,1 @@
-010423	2022-10-10T15:30:11	fix(build): surface parse errors early
+010424	2022-10-10T15:41:50	perf(store): shorten critical section
