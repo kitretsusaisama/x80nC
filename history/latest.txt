@@ -1,1 +1,1 @@
-010431	2022-10-10T16:50:04	style(build): add guard for stale cursor
+010432	2022-10-10T16:55:43	perf(build): add retry backoff to client
