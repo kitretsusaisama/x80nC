@@ -1,1 +1,1 @@
-010420	2022-10-10T15:15:45	feat(store): replace magic number with constant
+010421	2022-10-10T15:18:25	fix(cli): align naming with spec
