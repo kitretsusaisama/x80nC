@@ -1,1 +1,1 @@
-010408	2022-10-10T13:21:29	docs(api): move constants to module
+010409	2022-10-10T13:22:17	fix(core): reduce allocation in hot loop
