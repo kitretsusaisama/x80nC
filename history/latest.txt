@@ -1,1 +1,1 @@
-010409	2022-10-10T13:22:17	fix(core): reduce allocation in hot loop
+010410	2022-10-10T13:37:54	feat(config): document migration steps
