@@ -1,1 +1,1 @@
-010415	2022-10-10T14:22:40	chore(build): reduce allocation in hot loop
+010416	2022-10-10T14:33:38	feat(api): batch writes before flush
