@@ -1,1 +1,1 @@
-010493	2022-10-12T18:03:40	docs(cli): add compat shim
+010494	2022-10-12T18:08:46	fix(build): document migration steps
