@@ -1,1 +1,1 @@
-010466	2022-10-12T13:10:47	feat(build): cache resolved config
+010467	2022-10-12T13:24:43	build(docs): surface parse errors early
