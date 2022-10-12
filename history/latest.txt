@@ -1,1 +1,1 @@
-010460	2022-10-12T12:23:24	chore(docs): split loader from parser
+010461	2022-10-12T12:29:00	perf(runtime): reduce allocation in hot loop
