@@ -1,1 +1,1 @@
-010464	2022-10-12T12:46:39	style(core): surface parse errors early
+010465	2022-10-12T13:03:46	fix(deps): move constants to module
