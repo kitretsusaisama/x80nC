@@ -1,1 +1,1 @@
-010515	2022-10-13T14:46:26	ci(cli): collapse duplicate helpers
+010516	2022-10-13T15:52:06	docs(runtime): surface parse errors early
