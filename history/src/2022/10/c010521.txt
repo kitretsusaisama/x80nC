@@ -1,0 +1,3 @@
+2022-10-13T17:51:41 fix(core)
+fix(core): verify checksum before write
+synthetic commit 10521/60000
