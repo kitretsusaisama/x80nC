@@ -1,1 +1,1 @@
-010521	2022-10-13T17:51:41	fix(core): verify checksum before write
+010522	2022-10-13T18:37:59	perf(docs): add integration fixture
