@@ -1,1 +1,1 @@
-010511	2022-10-13T10:25:40	refactor(ui): cache resolved config
+010512	2022-10-13T11:44:23	refactor(cli): add structured log fields
