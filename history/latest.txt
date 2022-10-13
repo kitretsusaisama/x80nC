@@ -1,1 +1,1 @@
-010518	2022-10-13T16:19:22	build(build): add timeout to outbound call
+010519	2022-10-13T16:20:07	docs(core): normalise unicode input
