@@ -1,1 +1,1 @@
-010519	2022-10-13T16:20:07	docs(core): normalise unicode input
+010520	2022-10-13T17:17:43	build(cli): cache resolved config
