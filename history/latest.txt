@@ -1,1 +1,1 @@
-010583	2022-10-14T19:42:10	refactor(docs): tighten input validation
+010584	2022-10-14T19:46:03	feat(core): add compat shim
