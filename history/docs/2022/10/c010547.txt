@@ -1,0 +1,3 @@
+2022-10-14T15:01:15 docs(runtime)
+docs(runtime): make shutdown idempotent
+synthetic commit 10547/60000

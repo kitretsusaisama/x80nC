@@ -1,1 +1,1 @@
-010546	2022-10-14T14:47:58	feat(cli): batch writes before flush
+010547	2022-10-14T15:01:15	docs(runtime): make shutdown idempotent
