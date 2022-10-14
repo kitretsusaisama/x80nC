@@ -1,1 +1,1 @@
-010529	2022-10-14T12:41:05	fix(cli): add integration fixture
+010530	2022-10-14T12:53:57	fix(config): add timeout to outbound call
