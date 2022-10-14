@@ -1,1 +1,1 @@
-010525	2022-10-14T12:26:15	perf(docs): normalise unicode input
+010526	2022-10-14T12:27:25	style(docs): move constants to module
