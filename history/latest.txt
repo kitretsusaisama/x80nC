@@ -1,1 +1,1 @@
-010538	2022-10-14T13:40:38	build(api): collapse duplicate helpers
+010539	2022-10-14T13:45:09	fix(store): guard against empty payload
