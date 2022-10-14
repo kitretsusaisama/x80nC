@@ -1,1 +1,1 @@
-010535	2022-10-14T13:27:06	docs(ui): add integration fixture
+010536	2022-10-14T13:32:24	feat(deps): add retry backoff to client
