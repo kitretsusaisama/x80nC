@@ -1,1 +1,1 @@
-010527	2022-10-14T12:30:32	test(api): harden path normalisation
+010528	2022-10-14T12:31:56	ci(store): drop deprecated option alias
