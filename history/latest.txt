@@ -1,1 +1,1 @@
-010582	2022-10-14T19:33:17	style(core): add schema version field
+010583	2022-10-14T19:42:10	refactor(docs): tighten input validation
