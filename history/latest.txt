@@ -1,1 +1,1 @@
-010545	2022-10-14T14:42:18	style(core): document migration steps
+010546	2022-10-14T14:47:58	feat(cli): batch writes before flush
