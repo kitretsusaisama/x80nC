@@ -1,1 +1,1 @@
-010568	2022-10-14T17:47:44	style(api): simplify state machine
+010569	2022-10-14T17:59:54	style(deps): extract shared serializer
