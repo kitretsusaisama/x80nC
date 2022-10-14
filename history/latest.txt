@@ -1,1 +1,1 @@
-010574	2022-10-14T18:39:55	fix(config): harden path normalisation
+010575	2022-10-14T18:48:37	fix(store): replace magic number with constant
