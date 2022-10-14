@@ -1,0 +1,3 @@
+2022-10-14T15:35:19 feat(ui)
+feat(ui): surface parse errors early
+synthetic commit 10553/60000

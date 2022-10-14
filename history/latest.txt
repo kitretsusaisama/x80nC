@@ -1,1 +1,1 @@
-010552	2022-10-14T15:27:42	chore(core): collapse duplicate helpers
+010553	2022-10-14T15:35:19	feat(ui): surface parse errors early
