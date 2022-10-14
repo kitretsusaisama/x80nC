@@ -1,1 +1,1 @@
-010579	2022-10-14T19:21:41	test(api): add timeout to outbound call
+010580	2022-10-14T19:25:03	perf(core): batch writes before flush
