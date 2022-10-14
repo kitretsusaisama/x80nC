@@ -1,1 +1,1 @@
-010555	2022-10-14T15:50:09	test(build): surface parse errors early
+010556	2022-10-14T16:02:46	perf(cli): pin dependency range
