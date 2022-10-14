@@ -1,1 +1,1 @@
-010580	2022-10-14T19:25:03	perf(core): batch writes before flush
+010581	2022-10-14T19:26:53	chore(deps): fix off-by-one in pagination
