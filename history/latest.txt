@@ -1,1 +1,1 @@
-010585	2022-10-14T19:49:23	docs(ui): add retry backoff to client
+010586	2022-10-15T10:30:18	build(cli): cache resolved config
