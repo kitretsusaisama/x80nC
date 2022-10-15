@@ -1,1 +1,1 @@
-010603	2022-10-15T15:05:51	build(store): extract shared serializer
+010604	2022-10-15T15:20:55	feat(store): fix incorrect default
