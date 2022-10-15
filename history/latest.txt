@@ -1,1 +1,1 @@
-010588	2022-10-15T10:53:13	feat(docs): drop deprecated option alias
+010589	2022-10-15T11:00:10	chore(ui): move constants to module
