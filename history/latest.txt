@@ -1,1 +1,1 @@
-010598	2022-10-15T14:12:03	feat(api): move constants to module
+010599	2022-10-15T14:22:54	build(api): add retry backoff to client
