@@ -1,1 +1,1 @@
-010612	2022-10-15T16:47:19	test(core): add schema version field
+010613	2022-10-15T16:51:26	ci(core): add structured log fields
