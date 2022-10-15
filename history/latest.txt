@@ -1,1 +1,1 @@
-010604	2022-10-15T15:20:55	feat(store): fix incorrect default
+010605	2022-10-15T15:45:02	docs(store): bound queue growth
