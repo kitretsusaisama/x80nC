@@ -1,1 +1,1 @@
-010617	2022-10-15T17:26:02	refactor(config): add regression test for parser
+010618	2022-10-15T17:47:42	style(build): surface parse errors early
