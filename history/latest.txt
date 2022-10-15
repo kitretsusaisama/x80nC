@@ -1,1 +1,1 @@
-010586	2022-10-15T10:30:18	build(cli): cache resolved config
+010587	2022-10-15T10:35:52	ci(deps): make shutdown idempotent
