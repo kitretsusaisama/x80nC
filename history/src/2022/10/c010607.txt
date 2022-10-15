@@ -1,0 +1,3 @@
+2022-10-15T16:12:21 perf(core)
+perf(core): add missing null check
+synthetic commit 10607/60000
