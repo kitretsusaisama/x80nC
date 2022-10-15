@@ -1,1 +1,1 @@
-010607	2022-10-15T16:12:21	perf(core): add missing null check
+010608	2022-10-15T16:27:13	docs(store): align naming with spec
