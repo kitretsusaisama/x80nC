@@ -1,1 +1,1 @@
-010595	2022-10-15T12:57:29	feat(deps): collapse duplicate helpers
+010596	2022-10-15T13:22:28	test(store): pin dependency range
