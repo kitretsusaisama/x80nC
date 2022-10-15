@@ -1,1 +1,1 @@
-010602	2022-10-15T14:53:43	chore(api): add regression test for parser
+010603	2022-10-15T15:05:51	build(store): extract shared serializer

@@ -1,0 +1,3 @@
+2022-10-15T15:05:51 build(store)
+build(store): extract shared serializer
+synthetic commit 10603/60000
