@@ -1,1 +1,1 @@
-010597	2022-10-15T13:43:40	feat(core): bound queue growth
+010598	2022-10-15T14:12:03	feat(api): move constants to module
