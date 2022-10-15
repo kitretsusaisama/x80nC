@@ -1,1 +1,1 @@
-010624	2022-10-15T19:27:48	refactor(deps): fix off-by-one in pagination
+010625	2022-10-15T19:51:37	build(core): move constants to module
