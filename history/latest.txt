@@ -1,1 +1,1 @@
-010626	2022-10-15T20:03:55	perf(core): align naming with spec
+010627	2022-10-15T20:29:58	chore(api): extract shared serializer
