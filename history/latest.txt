@@ -1,1 +1,1 @@
-010621	2022-10-15T18:22:36	perf(core): add schema version field
+010622	2022-10-15T18:35:28	chore(config): cache resolved config
