@@ -1,1 +1,1 @@
-010596	2022-10-15T13:22:28	test(store): pin dependency range
+010597	2022-10-15T13:43:40	feat(core): bound queue growth
