@@ -1,1 +1,1 @@
-010620	2022-10-15T18:18:17	fix(docs): batch writes before flush
+010621	2022-10-15T18:22:36	perf(core): add schema version field
