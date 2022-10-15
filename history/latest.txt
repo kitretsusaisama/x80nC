@@ -1,1 +1,1 @@
-010619	2022-10-15T18:03:16	docs(docs): stabilise ordering of results
+010620	2022-10-15T18:18:17	fix(docs): batch writes before flush
