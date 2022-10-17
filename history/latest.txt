@@ -1,1 +1,1 @@
-010637	2022-10-17T13:56:48	build(config): reduce allocation in hot loop
+010638	2022-10-17T14:09:41	refactor(config): cache resolved config
