@@ -1,1 +1,1 @@
-010653	2022-10-17T18:47:58	feat(docs): add regression test for parser
+010654	2022-10-17T18:56:14	refactor(config): batch writes before flush
