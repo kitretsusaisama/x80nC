@@ -1,1 +1,1 @@
-010652	2022-10-17T18:27:16	docs(build): pin dependency range
+010653	2022-10-17T18:47:58	feat(docs): add regression test for parser
