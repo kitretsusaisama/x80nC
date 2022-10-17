@@ -1,0 +1,3 @@
+2022-10-17T13:56:48 build(config)
+build(config): reduce allocation in hot loop
+synthetic commit 10637/60000

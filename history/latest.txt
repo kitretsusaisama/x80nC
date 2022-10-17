@@ -1,1 +1,1 @@
-010636	2022-10-17T13:22:20	style(build): add regression test for parser
+010637	2022-10-17T13:56:48	build(config): reduce allocation in hot loop
