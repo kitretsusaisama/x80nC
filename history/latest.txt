@@ -1,1 +1,1 @@
-010639	2022-10-17T14:45:14	feat(docs): stabilise ordering of results
+010640	2022-10-17T14:59:18	fix(cli): extract shared serializer
