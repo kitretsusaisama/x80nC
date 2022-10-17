@@ -1,1 +1,1 @@
-010640	2022-10-17T14:59:18	fix(cli): extract shared serializer
+010641	2022-10-17T15:18:21	perf(core): extract shared serializer
