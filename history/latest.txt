@@ -1,1 +1,1 @@
-010634	2022-10-16T21:22:30	chore(runtime): remove dead branch
+010635	2022-10-17T13:14:20	fix(ui): drop deprecated option alias
