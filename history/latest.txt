@@ -1,1 +1,1 @@
-010649	2022-10-17T17:43:46	feat(api): add compat shim
+010650	2022-10-17T17:58:30	docs(cli): add guard for stale cursor
