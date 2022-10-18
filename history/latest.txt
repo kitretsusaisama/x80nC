@@ -1,1 +1,1 @@
-010660	2022-10-18T12:18:38	build(api): align naming with spec
+010661	2022-10-18T12:24:13	docs(cli): verify checksum before write
