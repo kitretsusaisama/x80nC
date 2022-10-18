@@ -1,1 +1,1 @@
-010682	2022-10-18T18:25:32	style(store): add compat shim
+010683	2022-10-18T18:27:42	test(core): drop deprecated option alias
