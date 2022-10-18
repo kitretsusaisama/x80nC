@@ -1,1 +1,1 @@
-010661	2022-10-18T12:24:13	docs(cli): verify checksum before write
+010662	2022-10-18T12:53:18	feat(runtime): add missing null check
