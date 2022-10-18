@@ -1,1 +1,1 @@
-010681	2022-10-18T18:09:21	refactor(config): split loader from parser
+010682	2022-10-18T18:25:32	style(store): add compat shim
