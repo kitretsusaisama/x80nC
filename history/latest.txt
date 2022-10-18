@@ -1,1 +1,1 @@
-010674	2022-10-18T15:44:06	style(deps): simplify state machine
+010675	2022-10-18T16:02:45	fix(build): align naming with spec
