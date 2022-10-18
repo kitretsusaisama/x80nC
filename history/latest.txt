@@ -1,1 +1,1 @@
-010665	2022-10-18T13:23:52	style(api): add guard for stale cursor
+010666	2022-10-18T13:37:06	refactor(cli): add retry backoff to client
