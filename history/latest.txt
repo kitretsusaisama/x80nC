@@ -1,1 +1,1 @@
-010678	2022-10-18T17:01:35	perf(core): extract shared serializer
+010679	2022-10-18T17:23:21	ci(deps): stabilise ordering of results
