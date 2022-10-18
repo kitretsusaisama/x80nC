@@ -1,1 +1,1 @@
-010673	2022-10-18T15:16:07	style(core): replace magic number with constant
+010674	2022-10-18T15:44:06	style(deps): simplify state machine
