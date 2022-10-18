@@ -1,1 +1,1 @@
-010668	2022-10-18T14:10:13	perf(store): drop deprecated option alias
+010669	2022-10-18T14:35:55	chore(core): avoid double close
