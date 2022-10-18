@@ -1,1 +1,1 @@
-010676	2022-10-18T16:19:19	refactor(ui): document error codes
+010677	2022-10-18T16:41:22	ci(build): normalise unicode input
