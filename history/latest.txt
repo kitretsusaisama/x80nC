@@ -1,1 +1,1 @@
-010659	2022-10-18T11:51:23	style(store): extract shared serializer
+010660	2022-10-18T12:18:38	build(api): align naming with spec
