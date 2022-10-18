@@ -1,1 +1,1 @@
-010667	2022-10-18T14:05:20	test(store): cache resolved config
+010668	2022-10-18T14:10:13	perf(store): drop deprecated option alias
