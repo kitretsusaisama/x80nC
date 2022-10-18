@@ -1,1 +1,1 @@
-010672	2022-10-18T15:10:29	chore(core): add retry backoff to client
+010673	2022-10-18T15:16:07	style(core): replace magic number with constant

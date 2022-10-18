@@ -1,0 +1,3 @@
+2022-10-18T15:16:07 style(core)
+style(core): replace magic number with constant
+synthetic commit 10673/60000
