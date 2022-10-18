@@ -1,1 +1,1 @@
-010683	2022-10-18T18:27:42	test(core): drop deprecated option alias
+010684	2022-10-18T18:28:27	build(docs): avoid double close
