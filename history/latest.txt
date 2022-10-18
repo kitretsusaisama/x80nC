@@ -1,1 +1,1 @@
-010666	2022-10-18T13:37:06	refactor(cli): add retry backoff to client
+010667	2022-10-18T14:05:20	test(store): cache resolved config
