@@ -1,1 +1,1 @@
-010684	2022-10-18T18:28:27	build(docs): avoid double close
+010685	2022-10-18T18:33:34	build(api): fix race in init order
