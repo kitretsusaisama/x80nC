@@ -1,1 +1,1 @@
-010657	2022-10-18T11:18:32	docs(store): stabilise ordering of results
+010658	2022-10-18T11:44:23	chore(config): fix off-by-one in pagination
