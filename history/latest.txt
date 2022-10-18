@@ -1,1 +1,1 @@
-010658	2022-10-18T11:44:23	chore(config): fix off-by-one in pagination
+010659	2022-10-18T11:51:23	style(store): extract shared serializer

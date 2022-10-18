@@ -1,0 +1,3 @@
+2022-10-18T11:51:23 style(store)
+style(store): extract shared serializer
+synthetic commit 10659/60000
