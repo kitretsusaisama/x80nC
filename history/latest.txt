@@ -1,1 +1,1 @@
-010763	2022-10-19T20:34:01	ci(api): split loader from parser
+010764	2022-10-19T20:35:47	docs(deps): simplify state machine
