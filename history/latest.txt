@@ -1,1 +1,1 @@
-010764	2022-10-19T20:35:47	docs(deps): simplify state machine
+010765	2022-10-19T20:39:34	build(config): fix incorrect default
