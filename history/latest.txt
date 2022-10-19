@@ -1,1 +1,1 @@
-010747	2022-10-19T18:50:14	ci(docs): surface parse errors early
+010748	2022-10-19T18:52:13	fix(ui): pin dependency range
