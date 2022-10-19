@@ -1,1 +1,1 @@
-010734	2022-10-19T16:32:37	docs(api): normalise unicode input
+010735	2022-10-19T16:41:10	ci(docs): add compat shim
