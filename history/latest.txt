@@ -1,1 +1,1 @@
-010751	2022-10-19T19:14:26	build(deps): avoid double close
+010752	2022-10-19T19:23:20	fix(build): shorten critical section
