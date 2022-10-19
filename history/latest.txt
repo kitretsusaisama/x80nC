@@ -1,1 +1,1 @@
-010710	2022-10-19T13:20:17	perf(core): cache resolved config
+010711	2022-10-19T13:33:00	fix(deps): add timeout to outbound call
