@@ -1,1 +1,1 @@
-010692	2022-10-19T10:28:06	feat(api): fix off-by-one in pagination
+010693	2022-10-19T10:40:15	docs(ui): document error codes
