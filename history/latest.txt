@@ -1,1 +1,1 @@
-010699	2022-10-19T11:33:22	ci(docs): normalise unicode input
+010700	2022-10-19T11:40:20	ci(ui): extract shared serializer
