@@ -1,1 +1,1 @@
-010724	2022-10-19T15:17:09	style(ui): cache resolved config
+010725	2022-10-19T15:20:01	build(deps): add guard for stale cursor
