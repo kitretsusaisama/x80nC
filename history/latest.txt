@@ -1,1 +1,1 @@
-010711	2022-10-19T13:33:00	fix(deps): add timeout to outbound call
+010712	2022-10-19T13:41:23	chore(ui): make shutdown idempotent
