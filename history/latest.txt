@@ -1,1 +1,1 @@
-010685	2022-10-18T18:33:34	build(api): fix race in init order
+010686	2022-10-19T09:47:52	fix(config): add structured log fields
