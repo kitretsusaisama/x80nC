@@ -1,1 +1,1 @@
-010750	2022-10-19T19:06:51	perf(cli): add structured log fields
+010751	2022-10-19T19:14:26	build(deps): avoid double close
