@@ -1,1 +1,1 @@
-010757	2022-10-19T19:52:21	docs(config): reduce allocation in hot loop
+010758	2022-10-19T19:57:44	feat(core): batch writes before flush
