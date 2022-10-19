@@ -1,1 +1,1 @@
-010722	2022-10-19T15:00:26	refactor(core): tighten input validation
+010723	2022-10-19T15:12:55	fix(config): surface parse errors early
