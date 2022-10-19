@@ -1,1 +1,1 @@
-010723	2022-10-19T15:12:55	fix(config): surface parse errors early
+010724	2022-10-19T15:17:09	style(ui): cache resolved config
