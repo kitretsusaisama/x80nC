@@ -1,1 +1,1 @@
-010744	2022-10-19T18:18:50	chore(deps): add guard for stale cursor
+010745	2022-10-19T18:26:37	feat(runtime): reduce allocation in hot loop
