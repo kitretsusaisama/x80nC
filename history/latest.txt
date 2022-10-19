@@ -1,1 +1,1 @@
-010756	2022-10-19T19:45:03	refactor(build): add bench for sort path
+010757	2022-10-19T19:52:21	docs(config): reduce allocation in hot loop
