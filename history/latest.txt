@@ -1,1 +1,1 @@
-010707	2022-10-19T12:52:38	style(build): add regression test for parser
+010708	2022-10-19T13:03:23	test(api): cache resolved config
