@@ -1,1 +1,1 @@
-010731	2022-10-19T16:09:37	perf(runtime): add regression test for parser
+010732	2022-10-19T16:17:09	style(config): add integration fixture
