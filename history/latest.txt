@@ -1,1 +1,1 @@
-010737	2022-10-19T17:06:54	docs(core): fix race in init order
+010738	2022-10-19T17:10:50	build(deps): tighten input validation
