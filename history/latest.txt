@@ -1,1 +1,1 @@
-010720	2022-10-19T14:39:46	build(config): stabilise ordering of results
+010721	2022-10-19T14:51:51	perf(runtime): move constants to module
