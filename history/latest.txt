@@ -1,1 +1,1 @@
-010709	2022-10-19T13:06:15	chore(runtime): shorten critical section
+010710	2022-10-19T13:20:17	perf(core): cache resolved config
