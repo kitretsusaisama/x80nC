@@ -1,1 +1,1 @@
-010825	2022-10-20T17:57:45	refactor(docs): fix race in init order
+010826	2022-10-20T18:09:11	feat(cli): reduce allocation in hot loop
