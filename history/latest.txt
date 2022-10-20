@@ -1,1 +1,1 @@
-010817	2022-10-20T16:50:52	feat(config): add integration fixture
+010818	2022-10-20T16:53:33	fix(core): move constants to module
