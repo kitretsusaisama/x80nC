@@ -1,1 +1,1 @@
-010776	2022-10-20T10:00:51	ci(api): replace magic number with constant
+010777	2022-10-20T10:18:07	docs(build): add missing null check
