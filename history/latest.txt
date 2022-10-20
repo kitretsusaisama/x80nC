@@ -1,1 +1,1 @@
-010816	2022-10-20T16:48:32	fix(deps): simplify state machine
+010817	2022-10-20T16:50:52	feat(config): add integration fixture
