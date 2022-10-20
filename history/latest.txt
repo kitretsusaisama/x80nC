@@ -1,1 +1,1 @@
-010801	2022-10-20T14:25:04	test(docs): replace magic number with constant
+010802	2022-10-20T14:36:54	fix(core): bound queue growth
