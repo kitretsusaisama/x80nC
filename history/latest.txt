@@ -1,1 +1,1 @@
-010789	2022-10-20T12:10:14	style(docs): add missing null check
+010790	2022-10-20T12:14:02	style(build): drop deprecated option alias
