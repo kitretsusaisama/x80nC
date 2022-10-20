@@ -1,1 +1,1 @@
-010800	2022-10-20T14:16:32	build(docs): document migration steps
+010801	2022-10-20T14:25:04	test(docs): replace magic number with constant

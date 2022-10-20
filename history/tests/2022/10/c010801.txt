@@ -1,0 +1,3 @@
+2022-10-20T14:25:04 test(docs)
+test(docs): replace magic number with constant
+synthetic commit 10801/60000
