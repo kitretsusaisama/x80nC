@@ -1,1 +1,1 @@
-010812	2022-10-20T16:01:20	build(api): replace magic number with constant
+010813	2022-10-20T16:10:39	ci(ui): drop deprecated option alias
