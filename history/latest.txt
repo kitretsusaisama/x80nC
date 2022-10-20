@@ -1,1 +1,1 @@
-010781	2022-10-20T11:08:35	feat(ui): surface parse errors early
+010782	2022-10-20T11:18:24	fix(store): pin dependency range
