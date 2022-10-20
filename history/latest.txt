@@ -1,1 +1,1 @@
-010803	2022-10-20T14:40:43	docs(api): add guard for stale cursor
+010804	2022-10-20T14:51:20	refactor(docs): guard against empty payload
