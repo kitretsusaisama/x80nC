@@ -1,1 +1,1 @@
-010772	2022-10-20T09:37:01	chore(store): add regression test for parser
+010773	2022-10-20T09:38:54	style(config): tighten input validation
