@@ -1,1 +1,1 @@
-010788	2022-10-20T12:06:47	perf(docs): fix race in init order
+010789	2022-10-20T12:10:14	style(docs): add missing null check
