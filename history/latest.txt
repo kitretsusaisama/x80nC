@@ -1,1 +1,1 @@
-010824	2022-10-20T17:40:56	test(cli): align naming with spec
+010825	2022-10-20T17:57:45	refactor(docs): fix race in init order
