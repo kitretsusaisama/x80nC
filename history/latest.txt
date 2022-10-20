@@ -1,1 +1,1 @@
-010793	2022-10-20T12:58:48	build(deps): shorten critical section
+010794	2022-10-20T13:08:13	refactor(build): align naming with spec
