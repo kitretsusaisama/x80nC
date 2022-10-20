@@ -1,1 +1,1 @@
-010826	2022-10-20T18:09:11	feat(cli): reduce allocation in hot loop
+010827	2022-10-20T18:12:25	feat(core): document migration steps
