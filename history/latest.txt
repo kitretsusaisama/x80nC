@@ -1,1 +1,1 @@
-010802	2022-10-20T14:36:54	fix(core): bound queue growth
+010803	2022-10-20T14:40:43	docs(api): add guard for stale cursor
