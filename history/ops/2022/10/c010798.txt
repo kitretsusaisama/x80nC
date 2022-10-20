@@ -1,0 +1,3 @@
+2022-10-20T13:50:48 chore(cli)
+chore(cli): fix race in init order
+synthetic commit 10798/60000
