@@ -1,1 +1,1 @@
-010823	2022-10-20T17:32:58	chore(store): surface parse errors early
+010824	2022-10-20T17:40:56	test(cli): align naming with spec
