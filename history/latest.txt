@@ -1,1 +1,1 @@
-010777	2022-10-20T10:18:07	docs(build): add missing null check
+010778	2022-10-20T10:33:08	build(ui): fix race in init order
