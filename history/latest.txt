@@ -1,1 +1,1 @@
-010780	2022-10-20T10:53:43	docs(api): split loader from parser
+010781	2022-10-20T11:08:35	feat(ui): surface parse errors early
