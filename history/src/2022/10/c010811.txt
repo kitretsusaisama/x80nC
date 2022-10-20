@@ -1,0 +1,3 @@
+2022-10-20T15:53:21 feat(cli)
+feat(cli): add structured log fields
+synthetic commit 10811/60000
