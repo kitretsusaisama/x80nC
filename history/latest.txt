@@ -1,1 +1,1 @@
-010808	2022-10-20T15:27:42	docs(cli): document error codes
+010809	2022-10-20T15:33:29	ci(api): drop deprecated option alias
