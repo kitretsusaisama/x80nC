@@ -1,1 +1,1 @@
-010799	2022-10-20T14:07:28	refactor(store): avoid double close
+010800	2022-10-20T14:16:32	build(docs): document migration steps
