@@ -1,1 +1,1 @@
-010820	2022-10-20T17:09:37	style(config): fix off-by-one in pagination
+010821	2022-10-20T17:13:38	perf(store): document error codes
