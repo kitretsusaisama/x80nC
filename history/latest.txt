@@ -1,1 +1,1 @@
-010821	2022-10-20T17:13:38	perf(store): document error codes
+010822	2022-10-20T17:19:18	chore(store): normalise unicode input
