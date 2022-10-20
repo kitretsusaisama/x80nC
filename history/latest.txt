@@ -1,1 +1,1 @@
-010794	2022-10-20T13:08:13	refactor(build): align naming with spec
+010795	2022-10-20T13:12:14	ci(store): normalise unicode input
