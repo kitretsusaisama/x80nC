@@ -1,1 +1,1 @@
-010822	2022-10-20T17:19:18	chore(store): normalise unicode input
+010823	2022-10-20T17:32:58	chore(store): surface parse errors early
