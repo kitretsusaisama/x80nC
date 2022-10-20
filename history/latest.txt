@@ -1,1 +1,1 @@
-010778	2022-10-20T10:33:08	build(ui): fix race in init order
+010779	2022-10-20T10:41:55	perf(build): tighten input validation
