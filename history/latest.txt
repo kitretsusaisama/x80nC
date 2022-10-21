@@ -1,1 +1,1 @@
-010837	2022-10-21T09:53:48	refactor(docs): split loader from parser
+010838	2022-10-21T13:40:51	perf(store): align naming with spec
