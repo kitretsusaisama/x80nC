@@ -1,1 +1,1 @@
-010840	2022-10-21T16:03:58	docs(runtime): surface parse errors early
+010841	2022-10-21T19:33:24	build(config): add compat shim
