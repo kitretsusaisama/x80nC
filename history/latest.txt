@@ -1,1 +1,1 @@
-010860	2022-10-22T14:43:42	refactor(api): reduce allocation in hot loop
+010861	2022-10-22T14:50:46	chore(config): simplify state machine
