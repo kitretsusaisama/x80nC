@@ -1,1 +1,1 @@
-010856	2022-10-22T14:10:31	perf(build): add structured log fields
+010857	2022-10-22T14:17:40	chore(build): add retry backoff to client
