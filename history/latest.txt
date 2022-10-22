@@ -1,1 +1,1 @@
-010862	2022-10-22T15:03:04	style(cli): move constants to module
+010863	2022-10-22T15:19:28	ci(config): add integration fixture
