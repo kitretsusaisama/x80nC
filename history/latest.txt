@@ -1,1 +1,1 @@
-010846	2022-10-22T12:28:53	fix(ui): document migration steps
+010847	2022-10-22T12:44:43	perf(config): reduce allocation in hot loop
