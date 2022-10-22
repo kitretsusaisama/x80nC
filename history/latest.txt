@@ -1,1 +1,1 @@
-010890	2022-10-22T20:15:44	docs(build): drop deprecated option alias
+010891	2022-10-22T20:21:12	style(runtime): reduce allocation in hot loop
