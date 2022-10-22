@@ -1,1 +1,1 @@
-010863	2022-10-22T15:19:28	ci(config): add integration fixture
+010864	2022-10-22T15:30:38	chore(api): add missing null check
