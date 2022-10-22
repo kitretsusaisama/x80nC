@@ -1,1 +1,1 @@
-010879	2022-10-22T17:55:22	feat(docs): normalise unicode input
+010880	2022-10-22T18:06:39	build(cli): add compat shim
