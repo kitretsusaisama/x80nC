@@ -1,1 +1,1 @@
-010847	2022-10-22T12:44:43	perf(config): reduce allocation in hot loop
+010848	2022-10-22T13:02:33	docs(api): add retry backoff to client
