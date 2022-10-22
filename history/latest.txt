@@ -1,1 +1,1 @@
-010903	2022-10-22T22:09:42	test(docs): fix incorrect default
+010904	2022-10-22T22:26:09	test(core): add guard for stale cursor
