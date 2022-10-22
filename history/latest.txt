@@ -1,1 +1,1 @@
-010877	2022-10-22T17:35:44	feat(store): add bench for sort path
+010878	2022-10-22T17:52:42	docs(runtime): cache resolved config
