@@ -1,1 +1,1 @@
-010859	2022-10-22T14:36:48	build(deps): pin dependency range
+010860	2022-10-22T14:43:42	refactor(api): reduce allocation in hot loop
