@@ -1,1 +1,1 @@
-010867	2022-10-22T15:50:19	test(ui): reduce allocation in hot loop
+010868	2022-10-22T15:57:35	style(docs): make shutdown idempotent
