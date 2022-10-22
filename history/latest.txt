@@ -1,1 +1,1 @@
-010857	2022-10-22T14:17:40	chore(build): add retry backoff to client
+010858	2022-10-22T14:30:34	build(config): fix race in init order
