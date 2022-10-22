@@ -1,1 +1,1 @@
-010896	2022-10-22T21:06:34	feat(config): bound queue growth
+010897	2022-10-22T21:19:12	docs(store): add compat shim
