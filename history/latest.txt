@@ -1,1 +1,1 @@
-010893	2022-10-22T20:40:35	docs(store): verify checksum before write
+010894	2022-10-22T20:52:08	refactor(api): drop deprecated option alias
