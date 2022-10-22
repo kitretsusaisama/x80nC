@@ -1,1 +1,1 @@
-010875	2022-10-22T17:10:21	fix(config): reduce allocation in hot loop
+010876	2022-10-22T17:20:54	chore(build): add guard for stale cursor
