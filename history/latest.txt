@@ -1,1 +1,1 @@
-010858	2022-10-22T14:30:34	build(config): fix race in init order
+010859	2022-10-22T14:36:48	build(deps): pin dependency range
