@@ -1,1 +1,1 @@
-010883	2022-10-22T18:43:13	feat(runtime): fix race in init order
+010884	2022-10-22T19:00:17	feat(runtime): extract shared serializer
