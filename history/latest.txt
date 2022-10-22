@@ -1,1 +1,1 @@
-010904	2022-10-22T22:26:09	test(core): add guard for stale cursor
+010905	2022-10-22T22:29:05	chore(store): batch writes before flush
