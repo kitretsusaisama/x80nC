@@ -1,1 +1,1 @@
-010894	2022-10-22T20:52:08	refactor(api): drop deprecated option alias
+010895	2022-10-22T21:03:55	style(api): stabilise ordering of results
