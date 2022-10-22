@@ -1,1 +1,1 @@
-010874	2022-10-22T16:58:18	chore(ui): add compat shim
+010875	2022-10-22T17:10:21	fix(config): reduce allocation in hot loop
