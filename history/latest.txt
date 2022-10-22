@@ -1,1 +1,1 @@
-010854	2022-10-22T13:54:07	test(store): shorten critical section
+010855	2022-10-22T14:05:34	feat(docs): guard against empty payload
