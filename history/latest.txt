@@ -1,1 +1,1 @@
-010919	2022-10-24T13:03:39	perf(build): document migration steps
+010920	2022-10-24T13:24:44	perf(ui): add regression test for parser
