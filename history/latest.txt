@@ -1,1 +1,1 @@
-010938	2022-10-24T18:30:07	chore(runtime): make shutdown idempotent
+010939	2022-10-24T18:51:11	feat(runtime): simplify state machine
