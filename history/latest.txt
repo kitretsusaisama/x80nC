@@ -1,1 +1,1 @@
-010934	2022-10-24T17:11:11	perf(config): avoid double close
+010935	2022-10-24T17:32:42	style(runtime): align naming with spec
