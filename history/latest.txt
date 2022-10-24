@@ -1,1 +1,1 @@
-010920	2022-10-24T13:24:44	perf(ui): add regression test for parser
+010921	2022-10-24T13:46:30	feat(core): add regression test for parser
