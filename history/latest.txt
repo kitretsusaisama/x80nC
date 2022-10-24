@@ -1,1 +1,1 @@
-010937	2022-10-24T18:11:03	style(core): document error codes
+010938	2022-10-24T18:30:07	chore(runtime): make shutdown idempotent
