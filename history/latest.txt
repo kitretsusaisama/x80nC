@@ -1,1 +1,1 @@
-010946	2022-10-24T21:10:52	chore(build): stabilise ordering of results
+010947	2022-10-24T21:14:10	feat(docs): avoid double close
