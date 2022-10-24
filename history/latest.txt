@@ -1,1 +1,1 @@
-010936	2022-10-24T18:04:00	refactor(cli): make shutdown idempotent
+010937	2022-10-24T18:11:03	style(core): document error codes
