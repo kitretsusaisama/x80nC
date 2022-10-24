@@ -1,1 +1,1 @@
-010926	2022-10-24T15:16:25	fix(api): extract shared serializer
+010927	2022-10-24T15:28:16	ci(build): add missing null check
