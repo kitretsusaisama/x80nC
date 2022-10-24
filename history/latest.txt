@@ -1,1 +1,1 @@
-010943	2022-10-24T19:58:17	test(docs): replace magic number with constant
+010944	2022-10-24T20:24:51	feat(config): drop deprecated option alias
