@@ -1,1 +1,1 @@
-010927	2022-10-24T15:28:16	ci(build): add missing null check
+010928	2022-10-24T15:39:07	fix(docs): cache resolved config
