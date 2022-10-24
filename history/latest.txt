@@ -1,1 +1,1 @@
-010944	2022-10-24T20:24:51	feat(config): drop deprecated option alias
+010945	2022-10-24T20:41:07	build(ui): replace magic number with constant
