@@ -1,0 +1,3 @@
+2022-10-24T15:16:25 fix(api)
+fix(api): extract shared serializer
+synthetic commit 10926/60000
