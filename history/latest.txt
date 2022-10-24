@@ -1,1 +1,1 @@
-010941	2022-10-24T19:18:29	feat(docs): batch writes before flush
+010942	2022-10-24T19:31:00	style(core): collapse duplicate helpers
