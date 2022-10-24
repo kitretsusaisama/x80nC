@@ -1,1 +1,1 @@
-010951	2022-10-24T21:57:44	build(config): align naming with spec
+010952	2022-10-24T22:01:57	docs(docs): replace magic number with constant
