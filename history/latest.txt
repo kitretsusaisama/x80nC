@@ -1,1 +1,1 @@
-010947	2022-10-24T21:14:10	feat(docs): avoid double close
+010948	2022-10-24T21:19:57	fix(store): add schema version field
