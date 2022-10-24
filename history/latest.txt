@@ -1,1 +1,1 @@
-010929	2022-10-24T16:02:19	feat(runtime): add compat shim
+010930	2022-10-24T16:04:28	chore(build): tighten input validation
