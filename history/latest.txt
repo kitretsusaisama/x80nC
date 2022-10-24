@@ -1,1 +1,1 @@
-010952	2022-10-24T22:01:57	docs(docs): replace magic number with constant
+010953	2022-10-24T22:14:32	docs(store): fix incorrect default
