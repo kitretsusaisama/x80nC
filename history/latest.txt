@@ -1,1 +1,1 @@
-010961	2022-10-25T13:33:46	style(docs): add missing null check
+010962	2022-10-25T13:55:22	chore(cli): batch writes before flush
