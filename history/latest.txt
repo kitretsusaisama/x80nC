@@ -1,1 +1,1 @@
-010968	2022-10-25T15:04:25	fix(config): fix off-by-one in pagination
+010969	2022-10-25T15:24:10	fix(cli): shorten critical section
