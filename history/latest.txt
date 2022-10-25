@@ -1,1 +1,1 @@
-010960	2022-10-25T13:25:19	feat(build): shorten critical section
+010961	2022-10-25T13:33:46	style(docs): add missing null check
