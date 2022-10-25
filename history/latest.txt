@@ -1,1 +1,1 @@
-010970	2022-10-25T15:37:01	test(api): fix incorrect default
+010971	2022-10-25T15:52:39	test(cli): cache resolved config
