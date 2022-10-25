@@ -1,0 +1,3 @@
+2022-10-25T19:25:38 fix(build)
+fix(build): verify checksum before write
+synthetic commit 10989/60000
