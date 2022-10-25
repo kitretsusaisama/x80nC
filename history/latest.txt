@@ -1,1 +1,1 @@
-010978	2022-10-25T17:23:20	docs(cli): drop deprecated option alias
+010979	2022-10-25T17:43:34	docs(config): simplify state machine
