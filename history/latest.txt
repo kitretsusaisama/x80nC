@@ -1,1 +1,1 @@
-010966	2022-10-25T14:50:18	chore(config): align naming with spec
+010967	2022-10-25T14:56:31	chore(docs): batch writes before flush
