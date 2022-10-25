@@ -1,1 +1,1 @@
-010987	2022-10-25T19:13:52	fix(core): fix off-by-one in pagination
+010988	2022-10-25T19:18:25	perf(ui): split loader from parser
