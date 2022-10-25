@@ -1,1 +1,1 @@
-010983	2022-10-25T18:47:19	perf(deps): document error codes
+010984	2022-10-25T18:54:03	feat(core): add regression test for parser
