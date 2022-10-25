@@ -1,1 +1,1 @@
-010977	2022-10-25T17:08:08	docs(runtime): simplify state machine
+010978	2022-10-25T17:23:20	docs(cli): drop deprecated option alias
