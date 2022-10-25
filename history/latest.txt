@@ -1,1 +1,1 @@
-010981	2022-10-25T18:25:17	perf(cli): batch writes before flush
+010982	2022-10-25T18:41:13	ci(docs): fix incorrect default
