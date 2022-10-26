@@ -1,1 +1,1 @@
-010990	2022-10-26T09:51:14	chore(config): make shutdown idempotent
+010991	2022-10-26T10:02:32	test(store): document error codes
