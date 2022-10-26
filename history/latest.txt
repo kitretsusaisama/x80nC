@@ -1,1 +1,1 @@
-011040	2022-10-26T16:57:38	style(api): shorten critical section
+011041	2022-10-26T17:11:23	refactor(cli): add integration fixture
