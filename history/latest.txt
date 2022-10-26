@@ -1,1 +1,1 @@
-011007	2022-10-26T12:38:50	feat(config): add schema version field
+011008	2022-10-26T12:43:08	fix(core): fix incorrect default
