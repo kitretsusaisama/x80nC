@@ -1,1 +1,1 @@
-010999	2022-10-26T11:29:04	ci(cli): add integration fixture
+011000	2022-10-26T11:35:21	fix(store): surface parse errors early
