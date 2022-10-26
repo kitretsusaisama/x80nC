@@ -1,1 +1,1 @@
-011013	2022-10-26T13:21:33	perf(api): tighten input validation
+011014	2022-10-26T13:23:58	style(ui): surface parse errors early
