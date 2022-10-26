@@ -1,1 +1,1 @@
-011033	2022-10-26T16:08:20	chore(cli): surface parse errors early
+011034	2022-10-26T16:15:04	perf(api): bound queue growth
