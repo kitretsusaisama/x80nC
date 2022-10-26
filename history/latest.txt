@@ -1,1 +1,1 @@
-011000	2022-10-26T11:35:21	fix(store): surface parse errors early
+011001	2022-10-26T11:48:08	docs(config): tighten input validation
