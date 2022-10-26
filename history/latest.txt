@@ -1,1 +1,1 @@
-011009	2022-10-26T12:55:40	ci(build): add compat shim
+011010	2022-10-26T13:01:52	refactor(runtime): add integration fixture
