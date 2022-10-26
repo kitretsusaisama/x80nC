@@ -1,1 +1,1 @@
-010995	2022-10-26T10:55:22	chore(api): remove dead branch
+010996	2022-10-26T11:00:34	style(docs): make shutdown idempotent
