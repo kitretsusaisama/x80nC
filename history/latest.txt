@@ -1,1 +1,1 @@
-011043	2022-10-26T17:22:51	chore(cli): add regression test for parser
+011044	2022-10-26T17:35:15	test(config): drop deprecated option alias
