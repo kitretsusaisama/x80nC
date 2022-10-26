@@ -1,1 +1,1 @@
-011006	2022-10-26T12:36:42	perf(store): document migration steps
+011007	2022-10-26T12:38:50	feat(config): add schema version field
