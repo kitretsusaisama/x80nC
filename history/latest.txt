@@ -1,1 +1,1 @@
-011017	2022-10-26T13:52:36	build(runtime): pin dependency range
+011018	2022-10-26T14:06:37	feat(deps): add guard for stale cursor

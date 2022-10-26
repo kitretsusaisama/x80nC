@@ -1,0 +1,3 @@
+2022-10-26T14:06:37 feat(deps)
+feat(deps): add guard for stale cursor
+synthetic commit 11018/60000
