@@ -1,1 +1,1 @@
-010998	2022-10-26T11:22:17	chore(runtime): drop deprecated option alias
+010999	2022-10-26T11:29:04	ci(cli): add integration fixture
