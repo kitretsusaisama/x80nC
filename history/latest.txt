@@ -1,1 +1,1 @@
-011020	2022-10-26T14:30:58	build(api): tighten input validation
+011021	2022-10-26T14:38:31	feat(api): pin dependency range
