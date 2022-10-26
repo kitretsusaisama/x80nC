@@ -1,1 +1,1 @@
-010989	2022-10-25T19:25:38	fix(build): verify checksum before write
+010990	2022-10-26T09:51:14	chore(config): make shutdown idempotent
