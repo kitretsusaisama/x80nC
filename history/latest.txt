@@ -1,1 +1,1 @@
-011061	2022-10-28T14:50:10	refactor(ui): split loader from parser
+011062	2022-10-28T15:05:41	ci(ui): drop deprecated option alias
