@@ -1,1 +1,1 @@
-011063	2022-10-28T15:20:36	fix(ui): extract shared serializer
+011064	2022-10-28T15:38:37	ci(config): add schema version field
