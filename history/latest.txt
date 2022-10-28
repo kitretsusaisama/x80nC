@@ -1,1 +1,1 @@
-011062	2022-10-28T15:05:41	ci(ui): drop deprecated option alias
+011063	2022-10-28T15:20:36	fix(ui): extract shared serializer
