@@ -1,0 +1,3 @@
+2022-10-28T13:57:32 perf(cli)
+perf(cli): add structured log fields
+synthetic commit 11057/60000
