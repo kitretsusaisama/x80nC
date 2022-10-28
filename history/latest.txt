@@ -1,1 +1,1 @@
-011050	2022-10-27T17:42:23	ci(runtime): tighten input validation
+011051	2022-10-28T13:00:04	fix(runtime): add guard for stale cursor
