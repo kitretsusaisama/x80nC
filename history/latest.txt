@@ -1,1 +1,1 @@
-011074	2022-10-28T17:21:18	feat(core): move constants to module
+011075	2022-10-28T17:22:17	fix(api): drop deprecated option alias
