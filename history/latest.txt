@@ -1,1 +1,1 @@
-011076	2022-10-28T17:27:57	chore(docs): add guard for stale cursor
+011077	2022-10-28T17:33:13	perf(core): document migration steps
