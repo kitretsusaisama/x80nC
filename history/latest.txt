@@ -1,1 +1,1 @@
-011073	2022-10-28T17:10:37	refactor(config): document error codes
+011074	2022-10-28T17:21:18	feat(core): move constants to module
