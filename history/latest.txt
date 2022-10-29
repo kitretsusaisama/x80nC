@@ -1,1 +1,1 @@
-011082	2022-10-29T11:34:42	test(runtime): cache resolved config
+011083	2022-10-29T12:35:15	chore(config): add schema version field
