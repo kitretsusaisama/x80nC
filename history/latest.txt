@@ -1,1 +1,1 @@
-011081	2022-10-28T18:11:16	test(store): shorten critical section
+011082	2022-10-29T11:34:42	test(runtime): cache resolved config
