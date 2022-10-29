@@ -1,1 +1,1 @@
-011086	2022-10-29T20:10:27	ci(deps): add missing null check
+011087	2022-10-29T20:51:57	chore(api): document error codes
