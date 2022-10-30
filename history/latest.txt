@@ -1,1 +1,1 @@
-011095	2022-10-30T11:31:27	chore(config): add regression test for parser
+011096	2022-10-30T11:37:17	refactor(api): add integration fixture
