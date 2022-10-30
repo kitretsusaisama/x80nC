@@ -1,1 +1,1 @@
-011101	2022-10-30T12:21:37	style(cli): add compat shim
+011102	2022-10-30T12:30:55	chore(store): move constants to module
