@@ -1,1 +1,1 @@
-011151	2022-10-30T19:23:08	test(config): shorten critical section
+011152	2022-10-30T19:28:20	test(core): stabilise ordering of results
