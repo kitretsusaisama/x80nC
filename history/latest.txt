@@ -1,1 +1,1 @@
-011089	2022-10-30T10:40:09	build(ui): add integration fixture
+011090	2022-10-30T10:45:26	chore(store): add compat shim
