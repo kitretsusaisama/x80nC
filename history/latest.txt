@@ -1,1 +1,1 @@
-011110	2022-10-30T13:37:23	style(build): split loader from parser
+011111	2022-10-30T13:43:24	ci(cli): add regression test for parser
