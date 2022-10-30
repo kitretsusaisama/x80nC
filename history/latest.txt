@@ -1,1 +1,1 @@
-011139	2022-10-30T17:40:30	feat(deps): pin dependency range
+011140	2022-10-30T17:48:02	build(config): add integration fixture
