@@ -1,1 +1,1 @@
-011112	2022-10-30T13:55:08	build(ui): add retry backoff to client
+011113	2022-10-30T14:00:59	ci(ui): extract shared serializer
