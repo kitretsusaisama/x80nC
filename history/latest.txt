@@ -1,1 +1,1 @@
-011100	2022-10-30T12:16:16	chore(ui): tighten input validation
+011101	2022-10-30T12:21:37	style(cli): add compat shim
