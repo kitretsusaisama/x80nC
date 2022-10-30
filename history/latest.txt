@@ -1,1 +1,1 @@
-011152	2022-10-30T19:28:20	test(core): stabilise ordering of results
+011153	2022-10-30T19:41:49	fix(api): guard against empty payload
