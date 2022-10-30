@@ -1,1 +1,1 @@
-011114	2022-10-30T14:08:15	refactor(store): add guard for stale cursor
+011115	2022-10-30T14:14:34	fix(store): stabilise ordering of results
