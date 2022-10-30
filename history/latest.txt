@@ -1,1 +1,1 @@
-011087	2022-10-29T20:51:57	chore(api): document error codes
+011088	2022-10-30T10:37:59	feat(api): extract shared serializer
