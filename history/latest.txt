@@ -1,1 +1,1 @@
-011122	2022-10-30T15:02:59	refactor(api): guard against empty payload
+011123	2022-10-30T15:06:47	refactor(docs): reduce allocation in hot loop
