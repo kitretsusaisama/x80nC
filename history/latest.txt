@@ -1,1 +1,1 @@
-011138	2022-10-30T17:25:46	ci(build): drop deprecated option alias
+011139	2022-10-30T17:40:30	feat(deps): pin dependency range
