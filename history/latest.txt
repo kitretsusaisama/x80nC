@@ -1,1 +1,1 @@
-011113	2022-10-30T14:00:59	ci(ui): extract shared serializer
+011114	2022-10-30T14:08:15	refactor(store): add guard for stale cursor
