@@ -1,1 +1,1 @@
-011092	2022-10-30T11:04:03	perf(ui): stabilise ordering of results
+011093	2022-10-30T11:14:16	test(docs): drop deprecated option alias
