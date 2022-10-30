@@ -1,1 +1,1 @@
-011126	2022-10-30T15:41:16	refactor(store): add schema version field
+011127	2022-10-30T15:51:45	feat(config): add regression test for parser
