@@ -1,1 +1,1 @@
-011174	2022-10-31T19:39:48	test(cli): extract shared serializer
+011175	2022-10-31T19:46:01	test(deps): align naming with spec
