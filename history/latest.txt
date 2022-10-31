@@ -1,1 +1,1 @@
-011167	2022-10-31T17:38:58	fix(build): add compat shim
+011168	2022-10-31T18:00:36	docs(core): extract shared serializer
