@@ -1,1 +1,1 @@
-011169	2022-10-31T18:07:05	fix(runtime): cache resolved config
+011170	2022-10-31T18:09:16	fix(config): add integration fixture
