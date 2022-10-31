@@ -1,1 +1,1 @@
-011160	2022-10-31T15:16:38	docs(cli): add retry backoff to client
+011161	2022-10-31T15:27:11	style(core): drop deprecated option alias
