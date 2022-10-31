@@ -1,1 +1,1 @@
-011179	2022-10-31T21:01:56	ci(api): add timeout to outbound call
+011180	2022-10-31T21:37:10	fix(api): document error codes
