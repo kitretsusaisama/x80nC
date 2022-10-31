@@ -1,1 +1,1 @@
-011168	2022-10-31T18:00:36	docs(core): extract shared serializer
+011169	2022-10-31T18:07:05	fix(runtime): cache resolved config
