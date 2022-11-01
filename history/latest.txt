@@ -1,1 +1,1 @@
-011212	2022-11-01T18:12:37	chore(ui): add schema version field
+011213	2022-11-01T18:26:32	ci(ui): fix race in init order
