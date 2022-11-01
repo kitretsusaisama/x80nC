@@ -1,1 +1,1 @@
-011205	2022-11-01T16:58:39	ci(build): extract shared serializer
+011206	2022-11-01T17:17:04	feat(api): batch writes before flush
