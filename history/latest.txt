@@ -1,1 +1,1 @@
-011198	2022-11-01T15:43:43	refactor(config): add guard for stale cursor
+011199	2022-11-01T15:47:31	ci(config): add integration fixture
