@@ -1,1 +1,1 @@
-011217	2022-11-01T19:05:42	ci(runtime): verify checksum before write
+011218	2022-11-01T19:14:42	build(build): move constants to module
