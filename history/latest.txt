@@ -1,1 +1,1 @@
-011204	2022-11-01T16:38:53	test(deps): harden path normalisation
+011205	2022-11-01T16:58:39	ci(build): extract shared serializer
