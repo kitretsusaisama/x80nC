@@ -1,1 +1,1 @@
-011201	2022-11-01T16:06:13	chore(build): extract shared serializer
+011202	2022-11-01T16:16:59	ci(core): shorten critical section
