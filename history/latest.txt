@@ -1,1 +1,1 @@
-011196	2022-11-01T15:14:28	chore(cli): bound queue growth
+011197	2022-11-01T15:35:50	chore(docs): reduce allocation in hot loop
