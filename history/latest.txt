@@ -1,1 +1,1 @@
-011200	2022-11-01T15:58:02	chore(runtime): drop deprecated option alias
+011201	2022-11-01T16:06:13	chore(build): extract shared serializer
