@@ -1,1 +1,1 @@
-011185	2022-11-01T12:55:45	test(docs): move constants to module
+011186	2022-11-01T13:02:07	ci(store): add compat shim
