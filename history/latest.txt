@@ -1,1 +1,1 @@
-011236	2022-11-02T13:23:44	fix(ui): add schema version field
+011237	2022-11-02T13:31:39	perf(build): add regression test for parser
