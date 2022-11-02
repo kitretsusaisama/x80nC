@@ -1,1 +1,1 @@
-011234	2022-11-02T13:12:42	style(deps): verify checksum before write
+011235	2022-11-02T13:18:19	test(cli): surface parse errors early
