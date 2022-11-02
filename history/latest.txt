@@ -1,1 +1,1 @@
-011226	2022-11-02T12:20:55	fix(core): fix incorrect default
+011227	2022-11-02T12:23:11	chore(deps): drop deprecated option alias
