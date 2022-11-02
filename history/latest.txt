@@ -1,1 +1,1 @@
-011229	2022-11-02T12:43:14	style(build): replace magic number with constant
+011230	2022-11-02T12:44:40	fix(config): drop deprecated option alias
