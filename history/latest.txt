@@ -1,1 +1,1 @@
-011259	2022-11-02T16:01:51	docs(deps): add guard for stale cursor
+011260	2022-11-02T16:04:18	refactor(api): shorten critical section
