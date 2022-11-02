@@ -1,1 +1,1 @@
-011253	2022-11-02T15:29:36	chore(deps): add compat shim
+011254	2022-11-02T15:33:02	build(runtime): document error codes
