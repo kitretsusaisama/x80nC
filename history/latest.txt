@@ -1,1 +1,1 @@
-011242	2022-11-02T14:03:36	fix(cli): make shutdown idempotent
+011243	2022-11-02T14:10:52	docs(api): add schema version field
