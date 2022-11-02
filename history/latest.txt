@@ -1,1 +1,1 @@
-011268	2022-11-02T17:16:06	chore(api): stabilise ordering of results
+011269	2022-11-02T17:25:31	feat(cli): shorten critical section
