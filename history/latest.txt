@@ -1,1 +1,1 @@
-011265	2022-11-02T16:53:42	perf(runtime): document error codes
+011266	2022-11-02T17:03:16	refactor(core): guard against empty payload
