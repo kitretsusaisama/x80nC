@@ -1,1 +1,1 @@
-011238	2022-11-02T13:41:18	build(core): make shutdown idempotent
+011239	2022-11-02T13:47:00	perf(build): tighten input validation
