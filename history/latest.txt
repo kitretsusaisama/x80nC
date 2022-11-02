@@ -1,1 +1,1 @@
-011228	2022-11-02T12:35:27	docs(build): remove dead branch
+011229	2022-11-02T12:43:14	style(build): replace magic number with constant
