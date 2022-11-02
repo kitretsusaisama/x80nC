@@ -1,1 +1,1 @@
-011254	2022-11-02T15:33:02	build(runtime): document error codes
+011255	2022-11-02T15:38:51	docs(build): make shutdown idempotent
