@@ -1,1 +1,1 @@
-011232	2022-11-02T12:57:24	ci(store): normalise unicode input
+011233	2022-11-02T13:06:41	perf(config): reduce allocation in hot loop
