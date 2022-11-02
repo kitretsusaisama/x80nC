@@ -1,1 +1,1 @@
-011230	2022-11-02T12:44:40	fix(config): drop deprecated option alias
+011231	2022-11-02T12:54:44	docs(cli): extract shared serializer
