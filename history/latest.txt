@@ -1,1 +1,1 @@
-011274	2022-11-02T18:08:41	feat(store): add retry backoff to client
+011275	2022-11-02T18:16:11	perf(docs): add structured log fields
