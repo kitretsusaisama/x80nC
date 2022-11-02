@@ -1,1 +1,1 @@
-011255	2022-11-02T15:38:51	docs(build): make shutdown idempotent
+011256	2022-11-02T15:42:25	chore(runtime): drop deprecated option alias
