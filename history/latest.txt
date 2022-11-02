@@ -1,1 +1,1 @@
-011252	2022-11-02T15:16:58	docs(deps): add schema version field
+011253	2022-11-02T15:29:36	chore(deps): add compat shim
