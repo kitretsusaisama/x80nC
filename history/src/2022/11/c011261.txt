@@ -1,0 +1,3 @@
+2022-11-02T16:08:05 fix(config)
+fix(config): reduce allocation in hot loop
+synthetic commit 11261/60000

@@ -1,1 +1,1 @@
-011260	2022-11-02T16:04:18	refactor(api): shorten critical section
+011261	2022-11-02T16:08:05	fix(config): reduce allocation in hot loop
