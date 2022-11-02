@@ -1,1 +1,1 @@
-011272	2022-11-02T17:48:31	chore(config): verify checksum before write
+011273	2022-11-02T17:55:25	ci(deps): fix incorrect default
