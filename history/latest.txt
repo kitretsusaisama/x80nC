@@ -1,1 +1,1 @@
-011250	2022-11-02T14:51:05	test(docs): avoid double close
+011251	2022-11-02T15:05:13	build(ui): avoid double close
