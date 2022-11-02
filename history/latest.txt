@@ -1,1 +1,1 @@
-011224	2022-11-02T12:07:13	docs(config): normalise unicode input
+011225	2022-11-02T12:09:34	chore(build): surface parse errors early
