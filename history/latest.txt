@@ -1,1 +1,1 @@
-011222	2022-11-02T11:53:34	fix(docs): shorten critical section
+011223	2022-11-02T11:57:48	refactor(store): guard against empty payload
