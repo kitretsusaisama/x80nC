@@ -1,1 +1,1 @@
-011225	2022-11-02T12:09:34	chore(build): surface parse errors early
+011226	2022-11-02T12:20:55	fix(core): fix incorrect default
