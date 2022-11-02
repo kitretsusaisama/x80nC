@@ -1,1 +1,1 @@
-011235	2022-11-02T13:18:19	test(cli): surface parse errors early
+011236	2022-11-02T13:23:44	fix(ui): add schema version field
