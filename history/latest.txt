@@ -1,1 +1,1 @@
-011271	2022-11-02T17:43:48	feat(config): align naming with spec
+011272	2022-11-02T17:48:31	chore(config): verify checksum before write
