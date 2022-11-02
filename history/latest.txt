@@ -1,1 +1,1 @@
-011270	2022-11-02T17:30:32	refactor(build): guard against empty payload
+011271	2022-11-02T17:43:48	feat(config): align naming with spec
