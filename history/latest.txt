@@ -1,1 +1,1 @@
-011280	2022-11-03T12:10:39	style(config): document error codes
+011281	2022-11-03T13:28:34	test(api): add guard for stale cursor
