@@ -1,1 +1,1 @@
-011284	2022-11-03T17:28:53	refactor(build): cache resolved config
+011285	2022-11-03T19:17:34	ci(docs): surface parse errors early
