@@ -1,0 +1,3 @@
+2022-11-03T15:24:16 fix(config)
+fix(config): add schema version field
+synthetic commit 11283/60000
