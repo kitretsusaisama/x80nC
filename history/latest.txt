@@ -1,1 +1,1 @@
-011283	2022-11-03T15:24:16	fix(config): add schema version field
+011284	2022-11-03T17:28:53	refactor(build): cache resolved config
