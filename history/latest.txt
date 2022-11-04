@@ -1,1 +1,1 @@
-011286	2022-11-04T09:29:00	ci(deps): replace magic number with constant
+011287	2022-11-04T10:55:54	build(store): collapse duplicate helpers
