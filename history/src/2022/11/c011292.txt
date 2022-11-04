@@ -1,0 +1,3 @@
+2022-11-04T13:50:51 refactor(store)
+refactor(store): add guard for stale cursor
+synthetic commit 11292/60000

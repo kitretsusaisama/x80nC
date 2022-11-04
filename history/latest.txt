@@ -1,1 +1,1 @@
-011291	2022-11-04T13:03:10	refactor(api): simplify state machine
+011292	2022-11-04T13:50:51	refactor(store): add guard for stale cursor
