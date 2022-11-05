@@ -1,1 +1,1 @@
-011301	2022-11-05T14:49:07	chore(store): verify checksum before write
+011302	2022-11-05T16:05:05	style(cli): split loader from parser
