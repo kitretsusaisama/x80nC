@@ -1,1 +1,1 @@
-011298	2022-11-04T18:29:47	build(store): fix race in init order
+011299	2022-11-05T11:16:20	chore(store): move constants to module
