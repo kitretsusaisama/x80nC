@@ -1,1 +1,1 @@
-011309	2022-11-06T14:07:58	refactor(deps): reduce allocation in hot loop
+011310	2022-11-06T14:29:50	perf(deps): surface parse errors early

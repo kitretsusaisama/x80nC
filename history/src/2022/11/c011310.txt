@@ -1,0 +1,3 @@
+2022-11-06T14:29:50 perf(deps)
+perf(deps): surface parse errors early
+synthetic commit 11310/60000
