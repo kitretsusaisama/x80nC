@@ -1,1 +1,1 @@
-011310	2022-11-06T14:29:50	perf(deps): surface parse errors early
+011311	2022-11-06T14:46:41	ci(deps): avoid double close
