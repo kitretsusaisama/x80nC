@@ -1,1 +1,1 @@
-011327	2022-11-06T19:00:26	fix(store): collapse duplicate helpers
+011328	2022-11-06T19:21:19	refactor(store): tighten input validation
