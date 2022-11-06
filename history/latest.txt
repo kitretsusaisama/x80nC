@@ -1,1 +1,1 @@
-011332	2022-11-06T20:23:35	ci(cli): avoid double close
+011333	2022-11-06T20:39:06	feat(store): extract shared serializer
