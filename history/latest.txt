@@ -1,1 +1,1 @@
-011333	2022-11-06T20:39:06	feat(store): extract shared serializer
+011334	2022-11-06T20:59:54	build(api): reduce allocation in hot loop
