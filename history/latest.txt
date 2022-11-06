@@ -1,1 +1,1 @@
-011323	2022-11-06T17:49:46	refactor(ui): replace magic number with constant
+011324	2022-11-06T17:52:22	refactor(runtime): add missing null check
