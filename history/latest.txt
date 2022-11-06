@@ -1,1 +1,1 @@
-011329	2022-11-06T19:48:07	ci(cli): harden path normalisation
+011330	2022-11-06T19:52:00	feat(core): add structured log fields
