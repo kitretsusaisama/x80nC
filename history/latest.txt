@@ -1,1 +1,1 @@
-011334	2022-11-06T20:59:54	build(api): reduce allocation in hot loop
+011335	2022-11-06T21:07:23	style(build): verify checksum before write
