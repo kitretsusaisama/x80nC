@@ -1,1 +1,1 @@
-011324	2022-11-06T17:52:22	refactor(runtime): add missing null check
+011325	2022-11-06T18:12:01	refactor(core): verify checksum before write
