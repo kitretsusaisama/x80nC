@@ -1,1 +1,1 @@
-011339	2022-11-07T13:52:20	ci(store): add timeout to outbound call
+011340	2022-11-07T18:04:30	refactor(build): pin dependency range
