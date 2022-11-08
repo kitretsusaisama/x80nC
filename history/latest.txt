@@ -1,1 +1,1 @@
-011349	2022-11-08T10:40:10	perf(store): add retry backoff to client
+011350	2022-11-08T10:46:41	feat(api): reduce allocation in hot loop
