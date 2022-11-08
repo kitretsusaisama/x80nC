@@ -1,1 +1,1 @@
-011379	2022-11-08T16:53:32	build(runtime): pin dependency range
+011380	2022-11-08T17:04:02	chore(config): surface parse errors early
