@@ -1,1 +1,1 @@
-011347	2022-11-08T10:26:15	docs(store): verify checksum before write
+011348	2022-11-08T10:31:38	refactor(build): move constants to module
