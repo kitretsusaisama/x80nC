@@ -1,1 +1,1 @@
-011346	2022-11-08T10:21:12	perf(build): add bench for sort path
+011347	2022-11-08T10:26:15	docs(store): verify checksum before write
