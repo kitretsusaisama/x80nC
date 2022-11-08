@@ -1,1 +1,1 @@
-011364	2022-11-08T13:50:01	fix(build): pin dependency range
+011365	2022-11-08T14:08:48	fix(config): verify checksum before write
