@@ -1,1 +1,1 @@
-011354	2022-11-08T11:31:59	chore(cli): move constants to module
+011355	2022-11-08T11:51:22	chore(store): document error codes
