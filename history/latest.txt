@@ -1,1 +1,1 @@
-011375	2022-11-08T16:06:17	chore(api): simplify state machine
+011376	2022-11-08T16:24:56	feat(store): fix incorrect default
