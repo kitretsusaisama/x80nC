@@ -1,1 +1,1 @@
-011372	2022-11-08T15:40:10	ci(api): document migration steps
+011373	2022-11-08T15:42:26	ci(deps): add structured log fields
