@@ -1,1 +1,1 @@
-011403	2022-11-08T20:39:20	build(runtime): shorten critical section
+011404	2022-11-08T20:58:07	style(config): add compat shim
