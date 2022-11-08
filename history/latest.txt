@@ -1,1 +1,1 @@
-011394	2022-11-08T19:08:05	test(cli): tighten input validation
+011395	2022-11-08T19:14:43	fix(deps): simplify state machine
