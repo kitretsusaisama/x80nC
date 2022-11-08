@@ -1,1 +1,1 @@
-011400	2022-11-08T20:25:57	test(config): normalise unicode input
+011401	2022-11-08T20:34:00	style(core): simplify state machine
