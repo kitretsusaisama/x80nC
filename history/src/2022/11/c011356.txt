@@ -1,0 +1,3 @@
+2022-11-08T12:05:33 refactor(store)
+refactor(store): make shutdown idempotent
+synthetic commit 11356/60000

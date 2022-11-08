@@ -1,1 +1,1 @@
-011355	2022-11-08T11:51:22	chore(store): document error codes
+011356	2022-11-08T12:05:33	refactor(store): make shutdown idempotent
