@@ -1,1 +1,1 @@
-011362	2022-11-08T13:15:36	fix(api): make shutdown idempotent
+011363	2022-11-08T13:30:45	perf(ui): surface parse errors early
