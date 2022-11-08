@@ -1,1 +1,1 @@
-011409	2022-11-08T21:40:18	refactor(config): make shutdown idempotent
+011410	2022-11-08T21:58:42	docs(deps): add guard for stale cursor
