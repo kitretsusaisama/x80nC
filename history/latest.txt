@@ -1,1 +1,1 @@
-011401	2022-11-08T20:34:00	style(core): simplify state machine
+011402	2022-11-08T20:36:21	chore(core): fix incorrect default
