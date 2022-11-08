@@ -1,1 +1,1 @@
-011393	2022-11-08T19:01:36	test(config): verify checksum before write
+011394	2022-11-08T19:08:05	test(cli): tighten input validation
