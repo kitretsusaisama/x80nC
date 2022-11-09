@@ -1,1 +1,1 @@
-011412	2022-11-08T22:27:43	fix(store): add guard for stale cursor
+011413	2022-11-09T09:47:17	fix(config): drop deprecated option alias
