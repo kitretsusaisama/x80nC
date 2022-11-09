@@ -1,1 +1,1 @@
-011413	2022-11-09T09:47:17	fix(config): drop deprecated option alias
+011414	2022-11-09T12:29:35	refactor(runtime): document migration steps
