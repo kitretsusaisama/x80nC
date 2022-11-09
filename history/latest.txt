@@ -1,1 +1,1 @@
-011417	2022-11-09T19:06:24	chore(ui): collapse duplicate helpers
+011418	2022-11-09T21:55:53	ci(cli): surface parse errors early
