@@ -1,1 +1,1 @@
-011437	2022-11-10T14:06:59	docs(core): split loader from parser
+011438	2022-11-10T14:17:02	fix(deps): bound queue growth
