@@ -1,1 +1,1 @@
-011443	2022-11-10T15:45:24	chore(config): add schema version field
+011444	2022-11-10T15:56:01	ci(ui): add guard for stale cursor
