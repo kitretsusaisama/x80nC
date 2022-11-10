@@ -1,1 +1,1 @@
-011455	2022-11-10T19:09:01	fix(api): tighten input validation
+011456	2022-11-10T19:15:05	ci(deps): add guard for stale cursor
