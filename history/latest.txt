@@ -1,1 +1,1 @@
-011459	2022-11-10T20:02:08	style(runtime): add regression test for parser
+011460	2022-11-10T20:04:52	feat(core): add structured log fields
