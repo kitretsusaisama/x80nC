@@ -1,1 +1,1 @@
-011442	2022-11-10T15:31:46	perf(build): align naming with spec
+011443	2022-11-10T15:45:24	chore(config): add schema version field
