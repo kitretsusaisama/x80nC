@@ -1,1 +1,1 @@
-011425	2022-11-10T11:17:24	test(config): add regression test for parser
+011426	2022-11-10T11:34:15	test(api): extract shared serializer
