@@ -1,1 +1,1 @@
-011446	2022-11-10T16:36:35	build(cli): add regression test for parser
+011447	2022-11-10T16:57:37	style(cli): document error codes
