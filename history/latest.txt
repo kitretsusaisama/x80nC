@@ -1,1 +1,1 @@
-011426	2022-11-10T11:34:15	test(api): extract shared serializer
+011427	2022-11-10T12:05:15	feat(docs): add retry backoff to client
