@@ -1,1 +1,1 @@
-011452	2022-11-10T18:16:06	test(build): fix incorrect default
+011453	2022-11-10T18:35:21	refactor(config): shorten critical section
