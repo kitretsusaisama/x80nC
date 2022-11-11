@@ -1,1 +1,1 @@
-011493	2022-11-11T16:28:31	feat(core): replace magic number with constant
+011494	2022-11-11T16:46:58	docs(store): collapse duplicate helpers
