@@ -1,1 +1,1 @@
-011501	2022-11-11T18:05:33	chore(config): document migration steps
+011502	2022-11-11T18:12:49	chore(deps): add retry backoff to client
