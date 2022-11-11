@@ -1,1 +1,1 @@
-011467	2022-11-11T10:38:38	test(store): replace magic number with constant
+011468	2022-11-11T10:49:48	test(store): batch writes before flush
