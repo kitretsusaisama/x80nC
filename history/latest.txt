@@ -1,1 +1,1 @@
-011483	2022-11-11T14:41:58	feat(api): fix race in init order
+011484	2022-11-11T14:55:51	chore(api): simplify state machine
