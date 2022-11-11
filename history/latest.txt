@@ -1,1 +1,1 @@
-011469	2022-11-11T11:11:45	fix(runtime): stabilise ordering of results
+011470	2022-11-11T11:21:07	chore(api): add guard for stale cursor

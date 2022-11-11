@@ -1,0 +1,3 @@
+2022-11-11T11:21:07 chore(api)
+chore(api): add guard for stale cursor
+synthetic commit 11470/60000
