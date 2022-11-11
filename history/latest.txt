@@ -1,1 +1,1 @@
-011478	2022-11-11T13:52:33	refactor(api): normalise unicode input
+011479	2022-11-11T14:16:09	ci(docs): make shutdown idempotent
