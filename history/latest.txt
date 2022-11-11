@@ -1,1 +1,1 @@
-011474	2022-11-11T12:44:40	chore(config): normalise unicode input
+011475	2022-11-11T13:05:29	perf(docs): tighten input validation
