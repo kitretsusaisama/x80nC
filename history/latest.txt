@@ -1,1 +1,1 @@
-011504	2022-11-11T18:29:43	refactor(build): document error codes
+011505	2022-11-11T18:38:36	docs(store): replace magic number with constant
