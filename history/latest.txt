@@ -1,1 +1,1 @@
-011497	2022-11-11T17:24:41	fix(store): add compat shim
+011498	2022-11-11T17:26:49	fix(build): tighten input validation
