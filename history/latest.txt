@@ -1,1 +1,1 @@
-011488	2022-11-11T15:42:43	fix(core): remove dead branch
+011489	2022-11-11T15:58:04	fix(config): simplify state machine
