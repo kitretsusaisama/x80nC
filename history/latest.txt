@@ -1,1 +1,1 @@
-011466	2022-11-11T10:16:25	test(core): avoid double close
+011467	2022-11-11T10:38:38	test(store): replace magic number with constant
