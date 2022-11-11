@@ -1,1 +1,1 @@
-011502	2022-11-11T18:12:49	chore(deps): add retry backoff to client
+011503	2022-11-11T18:18:39	refactor(config): add integration fixture
