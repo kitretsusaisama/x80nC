@@ -1,1 +1,1 @@
-011582	2022-11-12T19:15:51	style(runtime): add missing null check
+011583	2022-11-12T19:18:17	ci(core): simplify state machine
