@@ -1,1 +1,1 @@
-011515	2022-11-12T10:28:28	chore(runtime): simplify state machine
+011516	2022-11-12T10:32:13	fix(ui): verify checksum before write
