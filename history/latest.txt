@@ -1,1 +1,1 @@
-011575	2022-11-12T18:12:32	style(core): document error codes
+011576	2022-11-12T18:24:57	style(runtime): add missing null check
