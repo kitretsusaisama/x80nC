@@ -1,1 +1,1 @@
-011552	2022-11-12T15:14:50	ci(docs): move constants to module
+011553	2022-11-12T15:17:11	test(config): move constants to module
