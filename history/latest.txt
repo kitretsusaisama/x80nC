@@ -1,1 +1,1 @@
-011511	2022-11-12T09:58:18	test(api): reduce allocation in hot loop
+011512	2022-11-12T10:07:12	style(cli): surface parse errors early
