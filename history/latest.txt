@@ -1,1 +1,1 @@
-011542	2022-11-12T13:38:33	refactor(cli): stabilise ordering of results
+011543	2022-11-12T13:46:03	style(runtime): move constants to module
