@@ -1,0 +1,3 @@
+2022-11-12T15:29:26 perf(runtime)
+perf(runtime): drop deprecated option alias
+synthetic commit 11555/60000

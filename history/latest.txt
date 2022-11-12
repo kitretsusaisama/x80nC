@@ -1,1 +1,1 @@
-011554	2022-11-12T15:25:09	chore(docs): batch writes before flush
+011555	2022-11-12T15:29:26	perf(runtime): drop deprecated option alias
