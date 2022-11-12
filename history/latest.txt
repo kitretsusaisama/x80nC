@@ -1,1 +1,1 @@
-011514	2022-11-12T10:18:21	build(store): document error codes
+011515	2022-11-12T10:28:28	chore(runtime): simplify state machine
