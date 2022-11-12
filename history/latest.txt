@@ -1,1 +1,1 @@
-011530	2022-11-12T12:02:15	ci(build): fix incorrect default
+011531	2022-11-12T12:07:56	style(docs): add structured log fields
