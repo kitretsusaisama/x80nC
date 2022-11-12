@@ -1,1 +1,1 @@
-011587	2022-11-12T19:43:46	chore(deps): add guard for stale cursor
+011588	2022-11-12T19:50:01	refactor(api): fix off-by-one in pagination
