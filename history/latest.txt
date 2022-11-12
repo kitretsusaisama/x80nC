@@ -1,1 +1,1 @@
-011526	2022-11-12T11:32:09	style(core): batch writes before flush
+011527	2022-11-12T11:40:19	test(cli): pin dependency range
