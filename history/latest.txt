@@ -1,1 +1,1 @@
-011581	2022-11-12T19:12:35	perf(store): guard against empty payload
+011582	2022-11-12T19:15:51	style(runtime): add missing null check
