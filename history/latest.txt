@@ -1,1 +1,1 @@
-011559	2022-11-12T16:03:26	chore(docs): add bench for sort path
+011560	2022-11-12T16:05:10	perf(build): pin dependency range
