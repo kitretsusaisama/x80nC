@@ -1,1 +1,1 @@
-011534	2022-11-12T12:26:14	style(deps): make shutdown idempotent
+011535	2022-11-12T12:35:32	test(build): extract shared serializer
