@@ -1,0 +1,3 @@
+2022-11-12T15:54:29 ci(cli)
+ci(cli): make shutdown idempotent
+synthetic commit 11558/60000
