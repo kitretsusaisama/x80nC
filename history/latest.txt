@@ -1,1 +1,1 @@
-011513	2022-11-12T10:13:49	perf(build): guard against empty payload
+011514	2022-11-12T10:18:21	build(store): document error codes
