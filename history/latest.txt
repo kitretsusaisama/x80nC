@@ -1,1 +1,1 @@
-011563	2022-11-12T16:34:57	ci(ui): align naming with spec
+011564	2022-11-12T16:49:30	ci(deps): fix incorrect default
