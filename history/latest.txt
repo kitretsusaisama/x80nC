@@ -1,1 +1,1 @@
-011531	2022-11-12T12:07:56	style(docs): add structured log fields
+011532	2022-11-12T12:13:21	ci(api): reduce allocation in hot loop
