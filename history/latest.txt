@@ -1,1 +1,1 @@
-011529	2022-11-12T11:52:50	docs(cli): replace magic number with constant
+011530	2022-11-12T12:02:15	ci(build): fix incorrect default
