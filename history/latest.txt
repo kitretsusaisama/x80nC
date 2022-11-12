@@ -1,1 +1,1 @@
-011545	2022-11-12T14:00:04	feat(core): reduce allocation in hot loop
+011546	2022-11-12T14:10:05	fix(cli): move constants to module
