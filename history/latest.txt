@@ -1,1 +1,1 @@
-011538	2022-11-12T13:10:03	docs(core): replace magic number with constant
+011539	2022-11-12T13:25:15	docs(cli): add retry backoff to client
