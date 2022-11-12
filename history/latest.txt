@@ -1,1 +1,1 @@
-011539	2022-11-12T13:25:15	docs(cli): add retry backoff to client
+011540	2022-11-12T13:27:39	style(cli): shorten critical section
