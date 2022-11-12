@@ -1,1 +1,1 @@
-011586	2022-11-12T19:33:05	build(deps): move constants to module
+011587	2022-11-12T19:43:46	chore(deps): add guard for stale cursor
