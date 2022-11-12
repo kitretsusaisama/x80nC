@@ -1,1 +1,1 @@
-011569	2022-11-12T17:28:13	refactor(ui): add retry backoff to client
+011570	2022-11-12T17:31:44	perf(store): simplify state machine
