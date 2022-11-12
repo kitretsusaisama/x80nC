@@ -1,1 +1,1 @@
-011571	2022-11-12T17:39:46	perf(deps): tighten input validation
+011572	2022-11-12T17:50:47	ci(core): cache resolved config
