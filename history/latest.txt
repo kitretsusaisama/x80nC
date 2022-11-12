@@ -1,1 +1,1 @@
-011535	2022-11-12T12:35:32	test(build): extract shared serializer
+011536	2022-11-12T12:45:12	fix(core): surface parse errors early
