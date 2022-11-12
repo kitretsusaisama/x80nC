@@ -1,1 +1,1 @@
-011525	2022-11-12T11:30:40	perf(cli): add retry backoff to client
+011526	2022-11-12T11:32:09	style(core): batch writes before flush
