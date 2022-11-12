@@ -1,1 +1,1 @@
-011566	2022-11-12T17:09:47	feat(store): add regression test for parser
+011567	2022-11-12T17:14:13	fix(cli): drop deprecated option alias
