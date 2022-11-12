@@ -1,1 +1,1 @@
-011507	2022-11-11T18:57:49	fix(deps): add guard for stale cursor
+011508	2022-11-12T09:22:10	refactor(deps): align naming with spec
