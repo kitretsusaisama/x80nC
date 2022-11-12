@@ -1,1 +1,1 @@
-011532	2022-11-12T12:13:21	ci(api): reduce allocation in hot loop
+011533	2022-11-12T12:15:15	fix(cli): tighten input validation
