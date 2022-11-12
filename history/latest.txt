@@ -1,1 +1,1 @@
-011523	2022-11-12T11:23:20	refactor(cli): normalise unicode input
+011524	2022-11-12T11:27:59	ci(core): align naming with spec
