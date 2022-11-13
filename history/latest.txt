@@ -1,1 +1,1 @@
-011590	2022-11-13T13:15:27	build(runtime): reduce allocation in hot loop
+011591	2022-11-13T13:25:10	style(cli): surface parse errors early
