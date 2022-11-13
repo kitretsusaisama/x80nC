@@ -1,1 +1,1 @@
-011596	2022-11-13T18:04:22	perf(cli): pin dependency range
+011597	2022-11-13T18:53:23	perf(config): add guard for stale cursor
