@@ -1,1 +1,1 @@
-011589	2022-11-13T12:16:43	chore(api): cache resolved config
+011590	2022-11-13T13:15:27	build(runtime): reduce allocation in hot loop
