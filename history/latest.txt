@@ -1,1 +1,1 @@
-011599	2022-11-13T20:04:20	style(store): cache resolved config
+011600	2022-11-13T20:58:44	feat(core): add structured log fields
