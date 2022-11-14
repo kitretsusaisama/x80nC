@@ -1,1 +1,1 @@
-011602	2022-11-13T22:26:32	test(ui): add structured log fields
+011603	2022-11-14T12:45:35	fix(cli): normalise unicode input
