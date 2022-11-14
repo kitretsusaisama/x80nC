@@ -1,1 +1,1 @@
-011631	2022-11-14T19:02:38	style(docs): add guard for stale cursor
+011632	2022-11-14T19:03:23	docs(core): remove dead branch
