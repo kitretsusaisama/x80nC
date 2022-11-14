@@ -1,1 +1,1 @@
-011606	2022-11-14T13:30:24	feat(cli): reduce allocation in hot loop
+011607	2022-11-14T13:32:28	feat(core): fix incorrect default
