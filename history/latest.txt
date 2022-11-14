@@ -1,1 +1,1 @@
-011635	2022-11-14T20:05:00	perf(config): pin dependency range
+011636	2022-11-14T20:12:25	docs(deps): add guard for stale cursor
