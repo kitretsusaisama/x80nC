@@ -1,1 +1,1 @@
-011618	2022-11-14T15:43:25	build(core): verify checksum before write
+011619	2022-11-14T16:01:28	refactor(config): tighten input validation
