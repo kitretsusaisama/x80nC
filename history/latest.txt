@@ -1,1 +1,1 @@
-011603	2022-11-14T12:45:35	fix(cli): normalise unicode input
+011604	2022-11-14T12:59:41	ci(config): shorten critical section
