@@ -1,1 +1,1 @@
-011608	2022-11-14T13:55:50	style(store): fix incorrect default
+011609	2022-11-14T13:56:35	docs(docs): extract shared serializer
