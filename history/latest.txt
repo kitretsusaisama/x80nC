@@ -1,1 +1,1 @@
-011626	2022-11-14T17:29:37	style(cli): document error codes
+011627	2022-11-14T17:51:12	docs(cli): fix off-by-one in pagination
