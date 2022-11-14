@@ -1,1 +1,1 @@
-011633	2022-11-14T19:27:21	build(deps): tighten input validation
+011634	2022-11-14T19:48:16	chore(store): drop deprecated option alias
