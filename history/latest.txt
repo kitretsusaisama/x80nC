@@ -1,1 +1,1 @@
-011617	2022-11-14T15:36:39	style(api): split loader from parser
+011618	2022-11-14T15:43:25	build(core): verify checksum before write
