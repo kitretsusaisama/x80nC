@@ -1,1 +1,1 @@
-011634	2022-11-14T19:48:16	chore(store): drop deprecated option alias
+011635	2022-11-14T20:05:00	perf(config): pin dependency range
