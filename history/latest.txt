@@ -1,1 +1,1 @@
-011612	2022-11-14T14:52:52	refactor(deps): bound queue growth
+011613	2022-11-14T14:55:50	fix(core): add integration fixture
