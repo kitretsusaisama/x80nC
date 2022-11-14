@@ -1,1 +1,1 @@
-011620	2022-11-14T16:25:06	docs(ui): fix race in init order
+011621	2022-11-14T16:36:17	chore(ui): add retry backoff to client
