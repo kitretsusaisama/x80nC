@@ -1,1 +1,1 @@
-011605	2022-11-14T13:05:40	ci(deps): make shutdown idempotent
+011606	2022-11-14T13:30:24	feat(cli): reduce allocation in hot loop
