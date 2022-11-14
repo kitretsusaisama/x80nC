@@ -1,1 +1,1 @@
-011637	2022-11-14T20:32:40	build(build): surface parse errors early
+011638	2022-11-14T20:54:21	perf(runtime): shorten critical section
