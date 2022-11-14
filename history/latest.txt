@@ -1,1 +1,1 @@
-011630	2022-11-14T18:42:05	feat(api): fix incorrect default
+011631	2022-11-14T19:02:38	style(docs): add guard for stale cursor
