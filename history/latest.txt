@@ -1,1 +1,1 @@
-011646	2022-11-15T16:57:39	docs(deps): add structured log fields
+011647	2022-11-15T17:49:08	docs(config): fix incorrect default
