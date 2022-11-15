@@ -1,1 +1,1 @@
-011647	2022-11-15T17:49:08	docs(config): fix incorrect default
+011648	2022-11-15T18:12:54	feat(ui): extract shared serializer

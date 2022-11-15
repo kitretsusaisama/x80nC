@@ -1,0 +1,3 @@
+2022-11-15T18:12:54 feat(ui)
+feat(ui): extract shared serializer
+synthetic commit 11648/60000
