@@ -1,1 +1,1 @@
-011644	2022-11-15T15:13:01	build(api): split loader from parser
+011645	2022-11-15T16:09:11	chore(core): move constants to module
