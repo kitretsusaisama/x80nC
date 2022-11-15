@@ -1,1 +1,1 @@
-011651	2022-11-15T19:18:54	test(docs): pin dependency range
+011652	2022-11-15T19:30:23	fix(runtime): align naming with spec
