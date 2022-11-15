@@ -1,1 +1,1 @@
-011655	2022-11-15T21:35:20	fix(api): avoid double close
+011656	2022-11-15T22:12:08	fix(cli): extract shared serializer
