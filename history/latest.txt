@@ -1,1 +1,1 @@
-011641	2022-11-15T13:17:02	test(docs): align naming with spec
+011642	2022-11-15T13:38:55	feat(ui): add missing null check
