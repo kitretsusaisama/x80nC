@@ -1,1 +1,1 @@
-011645	2022-11-15T16:09:11	chore(core): move constants to module
+011646	2022-11-15T16:57:39	docs(deps): add structured log fields
