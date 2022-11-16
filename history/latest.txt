@@ -1,1 +1,1 @@
-011665	2022-11-16T14:17:24	refactor(core): bound queue growth
+011666	2022-11-16T14:34:25	test(core): reduce allocation in hot loop

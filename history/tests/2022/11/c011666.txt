@@ -1,0 +1,3 @@
+2022-11-16T14:34:25 test(core)
+test(core): reduce allocation in hot loop
+synthetic commit 11666/60000
