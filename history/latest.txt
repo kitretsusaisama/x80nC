@@ -1,1 +1,1 @@
-011657	2022-11-15T22:22:12	perf(docs): document error codes
+011658	2022-11-16T12:41:38	test(cli): add retry backoff to client
