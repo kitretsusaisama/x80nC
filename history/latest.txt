@@ -1,1 +1,1 @@
-011668	2022-11-16T15:01:59	build(api): normalise unicode input
+011669	2022-11-16T15:11:32	test(build): shorten critical section
