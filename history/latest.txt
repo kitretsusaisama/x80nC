@@ -1,1 +1,1 @@
-011678	2022-11-16T17:34:30	build(core): shorten critical section
+011679	2022-11-16T17:38:03	perf(store): fix incorrect default
