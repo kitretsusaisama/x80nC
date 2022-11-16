@@ -1,1 +1,1 @@
-011674	2022-11-16T16:21:56	perf(ui): replace magic number with constant
+011675	2022-11-16T16:36:46	feat(docs): fix race in init order
