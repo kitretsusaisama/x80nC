@@ -1,1 +1,1 @@
-011672	2022-11-16T15:58:19	chore(store): clean up unused imports
+011673	2022-11-16T15:59:04	perf(build): add guard for stale cursor
