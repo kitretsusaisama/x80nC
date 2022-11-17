@@ -1,1 +1,1 @@
-011686	2022-11-17T09:36:38	feat(config): move constants to module
+011687	2022-11-17T09:43:07	perf(deps): fix race in init order
