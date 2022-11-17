@@ -1,1 +1,1 @@
-011700	2022-11-17T11:52:58	feat(build): fix incorrect default
+011701	2022-11-17T12:00:43	ci(store): split loader from parser
