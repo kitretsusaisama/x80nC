@@ -1,1 +1,1 @@
-011720	2022-11-17T15:12:46	build(deps): collapse duplicate helpers
+011721	2022-11-17T15:22:00	style(api): simplify state machine
