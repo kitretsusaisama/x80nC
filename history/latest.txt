@@ -1,1 +1,1 @@
-011717	2022-11-17T14:32:54	test(store): move constants to module
+011718	2022-11-17T14:44:10	fix(api): batch writes before flush
