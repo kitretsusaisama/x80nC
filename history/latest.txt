@@ -1,1 +1,1 @@
-011709	2022-11-17T13:26:47	chore(store): fix race in init order
+011710	2022-11-17T13:40:38	chore(build): extract shared serializer
