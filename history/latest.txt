@@ -1,1 +1,1 @@
-011731	2022-11-17T17:21:05	test(docs): document migration steps
+011732	2022-11-17T17:21:50	perf(core): normalise unicode input
