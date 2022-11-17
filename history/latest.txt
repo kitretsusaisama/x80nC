@@ -1,1 +1,1 @@
-011725	2022-11-17T16:14:21	fix(api): document migration steps
+011726	2022-11-17T16:32:06	perf(build): simplify state machine
