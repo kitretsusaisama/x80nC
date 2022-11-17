@@ -1,1 +1,1 @@
-011703	2022-11-17T12:21:47	test(core): collapse duplicate helpers
+011704	2022-11-17T12:37:03	style(store): shorten critical section
