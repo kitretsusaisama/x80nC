@@ -1,1 +1,1 @@
-011732	2022-11-17T17:21:50	perf(core): normalise unicode input
+011733	2022-11-17T17:26:55	perf(deps): drop deprecated option alias
