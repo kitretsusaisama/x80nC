@@ -1,1 +1,1 @@
-011729	2022-11-17T17:12:32	fix(docs): guard against empty payload
+011730	2022-11-17T17:16:59	fix(docs): cache resolved config
