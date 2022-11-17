@@ -1,1 +1,1 @@
-011704	2022-11-17T12:37:03	style(store): shorten critical section
+011705	2022-11-17T12:46:44	build(docs): move constants to module
