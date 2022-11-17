@@ -1,1 +1,1 @@
-011695	2022-11-17T10:47:12	chore(store): shorten critical section
+011696	2022-11-17T10:52:49	feat(build): add guard for stale cursor
