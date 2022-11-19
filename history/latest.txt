@@ -1,1 +1,1 @@
-011803	2022-11-19T22:06:56	style(docs): avoid double close
+011804	2022-11-19T22:12:48	chore(store): add guard for stale cursor
