@@ -1,1 +1,1 @@
-011783	2022-11-19T19:20:47	build(config): simplify state machine
+011784	2022-11-19T19:27:46	perf(store): document migration steps
