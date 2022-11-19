@@ -1,1 +1,1 @@
-011758	2022-11-19T15:31:15	chore(runtime): add compat shim
+011759	2022-11-19T15:40:48	fix(runtime): cache resolved config
