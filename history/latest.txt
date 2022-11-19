@@ -1,1 +1,1 @@
-011749	2022-11-19T14:19:51	chore(core): cache resolved config
+011750	2022-11-19T14:29:04	perf(store): shorten critical section
