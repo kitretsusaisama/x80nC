@@ -1,1 +1,1 @@
-011777	2022-11-19T18:31:57	docs(build): align naming with spec
+011778	2022-11-19T18:37:47	perf(cli): add guard for stale cursor
