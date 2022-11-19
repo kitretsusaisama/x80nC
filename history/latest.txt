@@ -1,1 +1,1 @@
-011773	2022-11-19T17:57:16	chore(cli): document error codes
+011774	2022-11-19T18:13:26	perf(deps): add guard for stale cursor
