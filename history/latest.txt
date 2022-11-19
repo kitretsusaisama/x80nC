@@ -1,1 +1,1 @@
-011795	2022-11-19T20:57:26	build(runtime): add schema version field
+011796	2022-11-19T21:02:49	feat(deps): verify checksum before write
