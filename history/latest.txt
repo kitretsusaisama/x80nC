@@ -1,1 +1,1 @@
-011786	2022-11-19T19:42:05	docs(cli): guard against empty payload
+011787	2022-11-19T19:53:59	docs(deps): reduce allocation in hot loop
