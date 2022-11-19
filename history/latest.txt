@@ -1,1 +1,1 @@
-011778	2022-11-19T18:37:47	perf(cli): add guard for stale cursor
+011779	2022-11-19T18:49:49	refactor(deps): add regression test for parser
