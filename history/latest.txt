@@ -1,1 +1,1 @@
-011775	2022-11-19T18:18:17	ci(core): replace magic number with constant
+011776	2022-11-19T18:29:30	style(runtime): add integration fixture
