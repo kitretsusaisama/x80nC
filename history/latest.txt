@@ -1,1 +1,1 @@
-011747	2022-11-19T14:12:46	refactor(runtime): replace magic number with constant
+011748	2022-11-19T14:15:18	fix(deps): tighten input validation
