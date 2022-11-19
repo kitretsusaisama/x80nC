@@ -1,1 +1,1 @@
-011782	2022-11-19T19:18:09	fix(core): move constants to module
+011783	2022-11-19T19:20:47	build(config): simplify state machine
