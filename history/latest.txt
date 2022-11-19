@@ -1,1 +1,1 @@
-011771	2022-11-19T17:34:46	style(build): normalise unicode input
+011772	2022-11-19T17:40:39	perf(core): bound queue growth
