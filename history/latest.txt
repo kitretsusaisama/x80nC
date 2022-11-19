@@ -1,1 +1,1 @@
-011788	2022-11-19T20:06:43	fix(cli): harden path normalisation
+011789	2022-11-19T20:19:01	style(store): stabilise ordering of results
