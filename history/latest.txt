@@ -1,1 +1,1 @@
-011792	2022-11-19T20:30:03	test(api): add missing null check
+011793	2022-11-19T20:36:17	chore(config): add guard for stale cursor
