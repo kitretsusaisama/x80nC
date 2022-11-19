@@ -1,1 +1,1 @@
-011802	2022-11-19T22:02:16	fix(build): document migration steps
+011803	2022-11-19T22:06:56	style(docs): avoid double close
