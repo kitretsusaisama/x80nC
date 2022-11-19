@@ -1,1 +1,1 @@
-011779	2022-11-19T18:49:49	refactor(deps): add regression test for parser
+011780	2022-11-19T18:54:01	fix(api): batch writes before flush
