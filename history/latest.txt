@@ -1,1 +1,1 @@
-011742	2022-11-19T13:32:05	test(docs): remove dead branch
+011743	2022-11-19T13:35:18	fix(core): verify checksum before write
