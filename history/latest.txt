@@ -1,1 +1,1 @@
-011744	2022-11-19T13:39:09	build(cli): reduce allocation in hot loop
+011745	2022-11-19T13:53:05	style(store): align naming with spec
