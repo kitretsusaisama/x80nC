@@ -1,1 +1,1 @@
-011790	2022-11-19T20:20:59	build(config): bound queue growth
+011791	2022-11-19T20:26:42	refactor(build): fix race in init order
