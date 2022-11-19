@@ -1,1 +1,1 @@
-011748	2022-11-19T14:15:18	fix(deps): tighten input validation
+011749	2022-11-19T14:19:51	chore(core): cache resolved config
