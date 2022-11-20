@@ -1,1 +1,1 @@
-011806	2022-11-19T22:36:16	fix(cli): fix off-by-one in pagination
+011807	2022-11-20T11:47:46	perf(docs): add retry backoff to client
