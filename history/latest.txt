@@ -1,1 +1,1 @@
-011811	2022-11-20T19:34:12	chore(runtime): document migration steps
+011812	2022-11-20T20:32:01	test(docs): add structured log fields
