@@ -1,1 +1,1 @@
-011872	2022-11-21T17:53:05	perf(runtime): collapse duplicate helpers
+011873	2022-11-21T17:57:54	docs(runtime): add guard for stale cursor
