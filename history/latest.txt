@@ -1,1 +1,1 @@
-011858	2022-11-21T16:28:59	fix(docs): harden path normalisation
+011859	2022-11-21T16:37:09	perf(api): batch writes before flush
