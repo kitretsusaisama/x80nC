@@ -1,1 +1,1 @@
-011829	2022-11-21T13:20:06	ci(runtime): add schema version field
+011830	2022-11-21T13:30:52	perf(cli): surface parse errors early
