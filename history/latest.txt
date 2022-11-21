@@ -1,1 +1,1 @@
-011840	2022-11-21T14:26:29	test(config): fix race in init order
+011841	2022-11-21T14:32:08	style(store): add structured log fields
