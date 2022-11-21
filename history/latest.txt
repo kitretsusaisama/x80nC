@@ -1,1 +1,1 @@
-011838	2022-11-21T14:15:32	chore(api): verify checksum before write
+011839	2022-11-21T14:19:47	chore(ui): avoid double close
