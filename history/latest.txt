@@ -1,1 +1,1 @@
-011875	2022-11-21T18:05:10	docs(deps): move constants to module
+011876	2022-11-21T18:15:24	ci(docs): add compat shim
