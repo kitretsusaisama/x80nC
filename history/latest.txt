@@ -1,1 +1,1 @@
-011833	2022-11-21T14:00:29	style(store): add retry backoff to client
+011834	2022-11-21T14:01:23	chore(docs): avoid double close
