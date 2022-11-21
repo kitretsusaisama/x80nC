@@ -1,1 +1,1 @@
-011830	2022-11-21T13:30:52	perf(cli): surface parse errors early
+011831	2022-11-21T13:40:48	ci(ui): avoid double close
