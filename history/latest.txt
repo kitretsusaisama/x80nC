@@ -1,1 +1,1 @@
-011824	2022-11-21T12:44:33	feat(deps): replace magic number with constant
+011825	2022-11-21T12:52:18	docs(core): cache resolved config
