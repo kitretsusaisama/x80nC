@@ -1,1 +1,1 @@
-011831	2022-11-21T13:40:48	ci(ui): avoid double close
+011832	2022-11-21T13:51:01	refactor(config): normalise unicode input
