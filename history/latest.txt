@@ -1,1 +1,1 @@
-011821	2022-11-21T12:31:58	fix(config): fix race in init order
+011822	2022-11-21T12:33:33	refactor(core): bound queue growth
