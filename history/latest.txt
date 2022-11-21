@@ -1,1 +1,1 @@
-011844	2022-11-21T14:59:48	chore(store): replace magic number with constant
+011845	2022-11-21T15:03:03	build(core): verify checksum before write
