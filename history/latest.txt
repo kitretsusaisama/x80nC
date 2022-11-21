@@ -1,1 +1,1 @@
-011837	2022-11-21T14:10:23	style(docs): collapse duplicate helpers
+011838	2022-11-21T14:15:32	chore(api): verify checksum before write
