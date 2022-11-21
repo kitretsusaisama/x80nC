@@ -1,1 +1,1 @@
-011813	2022-11-21T11:42:18	chore(core): add structured log fields
+011814	2022-11-21T11:52:12	test(api): align naming with spec
