@@ -1,1 +1,1 @@
-011859	2022-11-21T16:37:09	perf(api): batch writes before flush
+011860	2022-11-21T16:38:08	refactor(core): add integration fixture
