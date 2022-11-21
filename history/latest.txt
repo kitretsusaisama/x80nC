@@ -1,1 +1,1 @@
-011820	2022-11-21T12:31:10	style(cli): surface parse errors early
+011821	2022-11-21T12:31:58	fix(config): fix race in init order
