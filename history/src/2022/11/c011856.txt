@@ -1,0 +1,3 @@
+2022-11-21T16:22:52 feat(deps)
+feat(deps): surface parse errors early
+synthetic commit 11856/60000
