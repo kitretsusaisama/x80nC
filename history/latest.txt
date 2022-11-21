@@ -1,1 +1,1 @@
-011845	2022-11-21T15:03:03	build(core): verify checksum before write
+011846	2022-11-21T15:09:37	ci(build): avoid double close
