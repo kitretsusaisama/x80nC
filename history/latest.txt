@@ -1,1 +1,1 @@
-011851	2022-11-21T15:41:56	feat(cli): bound queue growth
+011852	2022-11-21T15:49:16	refactor(cli): extract shared serializer
