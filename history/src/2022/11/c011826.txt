@@ -1,0 +1,3 @@
+2022-11-21T12:56:05 perf(api)
+perf(api): add guard for stale cursor
+synthetic commit 11826/60000

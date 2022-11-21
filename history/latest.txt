@@ -1,1 +1,1 @@
-011825	2022-11-21T12:52:18	docs(core): cache resolved config
+011826	2022-11-21T12:56:05	perf(api): add guard for stale cursor
