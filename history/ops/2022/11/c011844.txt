@@ -1,0 +1,3 @@
+2022-11-21T14:59:48 chore(store)
+chore(store): replace magic number with constant
+synthetic commit 11844/60000
