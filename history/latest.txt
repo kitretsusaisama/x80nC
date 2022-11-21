@@ -1,1 +1,1 @@
-011839	2022-11-21T14:19:47	chore(ui): avoid double close
+011840	2022-11-21T14:26:29	test(config): fix race in init order
