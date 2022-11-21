@@ -1,1 +1,1 @@
-011818	2022-11-21T12:23:19	refactor(config): remove dead branch
+011819	2022-11-21T12:30:14	perf(docs): extract shared serializer
