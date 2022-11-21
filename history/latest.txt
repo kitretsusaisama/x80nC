@@ -1,1 +1,1 @@
-011834	2022-11-21T14:01:23	chore(docs): avoid double close
+011835	2022-11-21T14:03:13	fix(build): batch writes before flush
