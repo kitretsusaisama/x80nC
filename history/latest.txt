@@ -1,1 +1,1 @@
-011889	2022-11-22T13:33:47	build(config): pin dependency range
+011890	2022-11-22T13:43:26	ci(api): fix race in init order
