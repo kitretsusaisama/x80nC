@@ -1,1 +1,1 @@
-011893	2022-11-22T14:18:02	fix(build): split loader from parser
+011894	2022-11-22T14:18:47	chore(cli): add schema version field
