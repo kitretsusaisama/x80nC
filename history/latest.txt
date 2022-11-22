@@ -1,1 +1,1 @@
-011880	2022-11-22T11:23:21	ci(cli): add retry backoff to client
+011881	2022-11-22T11:42:09	refactor(cli): make shutdown idempotent
