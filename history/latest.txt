@@ -1,1 +1,1 @@
-011900	2022-11-22T15:24:58	test(ui): replace magic number with constant
+011901	2022-11-22T15:42:49	build(build): drop deprecated option alias
