@@ -1,1 +1,1 @@
-011896	2022-11-22T14:38:43	chore(config): add retry backoff to client
+011897	2022-11-22T14:39:28	docs(runtime): stabilise ordering of results
