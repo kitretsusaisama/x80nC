@@ -1,1 +1,1 @@
-011910	2022-11-22T16:55:25	test(core): add schema version field
+011911	2022-11-22T17:00:01	ci(api): surface parse errors early
