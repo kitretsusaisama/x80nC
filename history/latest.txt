@@ -1,1 +1,1 @@
-011907	2022-11-22T16:30:14	refactor(build): shorten critical section
+011908	2022-11-22T16:37:13	perf(core): fix off-by-one in pagination
