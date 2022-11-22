@@ -1,1 +1,1 @@
-011914	2022-11-22T17:55:04	docs(docs): cache resolved config
+011915	2022-11-22T18:03:58	style(docs): make shutdown idempotent
