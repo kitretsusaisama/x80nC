@@ -1,1 +1,1 @@
-011901	2022-11-22T15:42:49	build(build): drop deprecated option alias
+011902	2022-11-22T15:57:47	test(core): tighten input validation
