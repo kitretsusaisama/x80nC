@@ -1,1 +1,1 @@
-011929	2022-11-23T14:52:29	perf(docs): pin dependency range
+011930	2022-11-23T15:43:09	fix(api): add regression test for parser
