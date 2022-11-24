@@ -1,1 +1,1 @@
-011978	2022-11-24T18:35:22	ci(cli): batch writes before flush
+011979	2022-11-24T18:49:44	fix(runtime): drop deprecated option alias
