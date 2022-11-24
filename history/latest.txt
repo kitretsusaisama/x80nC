@@ -1,1 +1,1 @@
-011946	2022-11-24T14:11:27	fix(cli): drop deprecated option alias
+011947	2022-11-24T14:18:39	feat(ui): verify checksum before write
