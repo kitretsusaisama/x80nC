@@ -1,1 +1,1 @@
-011941	2022-11-24T13:33:40	ci(config): drop deprecated option alias
+011942	2022-11-24T13:46:47	docs(core): add guard for stale cursor
