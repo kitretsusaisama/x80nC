@@ -1,1 +1,1 @@
-011942	2022-11-24T13:46:47	docs(core): add guard for stale cursor
+011943	2022-11-24T13:55:43	style(ui): replace magic number with constant
