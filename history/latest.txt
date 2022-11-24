@@ -1,1 +1,1 @@
-011933	2022-11-24T12:11:00	perf(config): avoid double close
+011934	2022-11-24T12:20:52	docs(store): tighten input validation
