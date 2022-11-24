@@ -1,1 +1,1 @@
-011945	2022-11-24T14:05:11	ci(ui): add missing null check
+011946	2022-11-24T14:11:27	fix(cli): drop deprecated option alias
