@@ -1,1 +1,1 @@
-011969	2022-11-24T17:16:35	feat(store): batch writes before flush
+011970	2022-11-24T17:17:47	test(config): drop deprecated option alias
