@@ -1,1 +1,1 @@
-011947	2022-11-24T14:18:39	feat(ui): verify checksum before write
+011948	2022-11-24T14:35:47	fix(runtime): add missing null check
