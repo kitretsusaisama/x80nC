@@ -1,1 +1,1 @@
-011966	2022-11-24T16:44:03	fix(ui): harden path normalisation
+011967	2022-11-24T16:50:18	perf(ui): move constants to module
