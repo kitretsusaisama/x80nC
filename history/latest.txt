@@ -1,1 +1,1 @@
-011934	2022-11-24T12:20:52	docs(store): tighten input validation
+011935	2022-11-24T12:23:40	feat(ui): guard against empty payload
