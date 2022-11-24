@@ -1,1 +1,1 @@
-011953	2022-11-24T15:16:14	perf(runtime): drop deprecated option alias
+011954	2022-11-24T15:21:04	ci(build): shorten critical section
