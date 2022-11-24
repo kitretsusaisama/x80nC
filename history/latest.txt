@@ -1,1 +1,1 @@
-011976	2022-11-24T18:02:44	test(docs): normalise unicode input
+011977	2022-11-24T18:18:48	fix(cli): add structured log fields
