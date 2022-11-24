@@ -1,1 +1,1 @@
-011952	2022-11-24T15:00:43	build(docs): remove dead branch
+011953	2022-11-24T15:16:14	perf(runtime): drop deprecated option alias
