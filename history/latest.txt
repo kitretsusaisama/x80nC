@@ -1,1 +1,1 @@
-011957	2022-11-24T15:48:55	test(core): normalise unicode input
+011958	2022-11-24T15:51:14	build(core): simplify state machine
