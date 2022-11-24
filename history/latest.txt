@@ -1,1 +1,1 @@
-011985	2022-11-24T19:47:14	fix(cli): clean up unused imports
+011986	2022-11-24T19:55:19	test(core): simplify state machine
