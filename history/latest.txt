@@ -1,1 +1,1 @@
-011970	2022-11-24T17:17:47	test(config): drop deprecated option alias
+011971	2022-11-24T17:34:54	ci(store): verify checksum before write
