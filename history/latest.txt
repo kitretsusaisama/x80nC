@@ -1,1 +1,1 @@
-011956	2022-11-24T15:34:19	style(config): add missing null check
+011957	2022-11-24T15:48:55	test(core): normalise unicode input
