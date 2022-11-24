@@ -1,1 +1,1 @@
-011940	2022-11-24T13:29:32	feat(docs): pin dependency range
+011941	2022-11-24T13:33:40	ci(config): drop deprecated option alias
