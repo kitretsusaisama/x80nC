@@ -1,1 +1,1 @@
-011980	2022-11-24T18:54:30	build(ui): add regression test for parser
+011981	2022-11-24T19:05:04	chore(docs): replace magic number with constant
