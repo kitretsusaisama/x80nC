@@ -1,1 +1,1 @@
-011988	2022-11-24T20:27:48	docs(core): document migration steps
+011989	2022-11-24T20:42:04	fix(core): drop deprecated option alias
