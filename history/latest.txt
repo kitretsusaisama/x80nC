@@ -1,1 +1,1 @@
-011967	2022-11-24T16:50:18	perf(ui): move constants to module
+011968	2022-11-24T17:01:18	fix(store): surface parse errors early
