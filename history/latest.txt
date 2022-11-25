@@ -1,1 +1,1 @@
-012008	2022-11-25T14:01:16	perf(docs): batch writes before flush
+012009	2022-11-25T14:30:23	refactor(cli): surface parse errors early
