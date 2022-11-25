@@ -1,1 +1,1 @@
-012016	2022-11-25T16:49:05	docs(config): add guard for stale cursor
+012017	2022-11-25T17:22:43	style(store): fix off-by-one in pagination
