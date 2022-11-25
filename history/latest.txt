@@ -1,1 +1,1 @@
-011994	2022-11-25T10:27:20	docs(store): add missing null check
+011995	2022-11-25T10:28:59	refactor(runtime): reduce allocation in hot loop
