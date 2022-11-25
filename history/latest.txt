@@ -1,1 +1,1 @@
-012004	2022-11-25T13:01:34	feat(docs): split loader from parser
+012005	2022-11-25T13:07:52	docs(config): add schema version field
