@@ -1,1 +1,1 @@
-012022	2022-11-25T18:52:10	refactor(core): make shutdown idempotent
+012023	2022-11-25T19:20:16	build(cli): batch writes before flush
