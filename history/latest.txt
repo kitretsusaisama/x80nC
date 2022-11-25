@@ -1,1 +1,1 @@
-012015	2022-11-25T16:35:51	docs(docs): simplify state machine
+012016	2022-11-25T16:49:05	docs(config): add guard for stale cursor
