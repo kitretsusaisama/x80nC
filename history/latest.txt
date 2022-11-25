@@ -1,1 +1,1 @@
-012009	2022-11-25T14:30:23	refactor(cli): surface parse errors early
+012010	2022-11-25T15:04:11	fix(store): move constants to module
