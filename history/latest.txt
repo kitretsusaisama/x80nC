@@ -1,1 +1,1 @@
-012005	2022-11-25T13:07:52	docs(config): add schema version field
+012006	2022-11-25T13:33:35	docs(ui): reduce allocation in hot loop
