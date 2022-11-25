@@ -1,1 +1,1 @@
-012019	2022-11-25T17:50:52	perf(store): batch writes before flush
+012020	2022-11-25T18:12:31	perf(config): verify checksum before write
