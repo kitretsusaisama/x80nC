@@ -1,1 +1,1 @@
-012007	2022-11-25T13:50:56	chore(core): shorten critical section
+012008	2022-11-25T14:01:16	perf(docs): batch writes before flush
