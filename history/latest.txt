@@ -1,1 +1,1 @@
-012002	2022-11-25T12:38:01	ci(docs): fix race in init order
+012003	2022-11-25T12:45:18	chore(docs): document migration steps
