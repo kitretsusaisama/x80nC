@@ -1,1 +1,1 @@
-012044	2022-11-26T15:21:16	fix(api): add integration fixture
+012045	2022-11-26T15:24:13	test(api): surface parse errors early
