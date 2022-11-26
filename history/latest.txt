@@ -1,1 +1,1 @@
-012027	2022-11-26T12:07:44	perf(runtime): add schema version field
+012028	2022-11-26T12:18:57	docs(config): align naming with spec
