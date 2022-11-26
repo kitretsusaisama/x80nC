@@ -1,1 +1,1 @@
-012058	2022-11-26T18:20:32	refactor(docs): add structured log fields
+012059	2022-11-26T18:41:03	ci(cli): make shutdown idempotent
