@@ -1,1 +1,1 @@
-012029	2022-11-26T12:23:53	ci(api): move constants to module
+012030	2022-11-26T12:27:05	fix(config): document error codes
