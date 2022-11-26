@@ -1,1 +1,1 @@
-012028	2022-11-26T12:18:57	docs(config): align naming with spec
+012029	2022-11-26T12:23:53	ci(api): move constants to module
