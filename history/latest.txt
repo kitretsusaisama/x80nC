@@ -1,1 +1,1 @@
-012038	2022-11-26T14:21:00	refactor(api): add regression test for parser
+012039	2022-11-26T14:30:24	perf(build): add retry backoff to client
