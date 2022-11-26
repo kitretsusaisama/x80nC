@@ -1,1 +1,1 @@
-012041	2022-11-26T15:01:33	feat(core): document migration steps
+012042	2022-11-26T15:16:52	fix(runtime): simplify state machine
