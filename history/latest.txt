@@ -1,1 +1,1 @@
-012042	2022-11-26T15:16:52	fix(runtime): simplify state machine
+012043	2022-11-26T15:19:21	fix(cli): normalise unicode input
