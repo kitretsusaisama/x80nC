@@ -1,1 +1,1 @@
-012040	2022-11-26T14:44:56	perf(docs): add regression test for parser
+012041	2022-11-26T15:01:33	feat(core): document migration steps
