@@ -1,1 +1,1 @@
-012059	2022-11-26T18:41:03	ci(cli): make shutdown idempotent
+012060	2022-11-26T18:48:21	perf(ui): add schema version field

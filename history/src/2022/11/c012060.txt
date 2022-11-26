@@ -1,0 +1,3 @@
+2022-11-26T18:48:21 perf(ui)
+perf(ui): add schema version field
+synthetic commit 12060/60000
