@@ -1,1 +1,1 @@
-012049	2022-11-26T16:05:03	ci(store): reduce allocation in hot loop
+012050	2022-11-26T16:28:02	ci(config): batch writes before flush
