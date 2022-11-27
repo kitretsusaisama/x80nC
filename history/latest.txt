@@ -1,1 +1,1 @@
-012063	2022-11-27T13:44:37	fix(cli): extract shared serializer
+012064	2022-11-27T15:45:40	ci(build): simplify state machine
