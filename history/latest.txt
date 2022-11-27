@@ -1,1 +1,1 @@
-012062	2022-11-27T13:43:52	build(config): clean up unused imports
+012063	2022-11-27T13:44:37	fix(cli): extract shared serializer
