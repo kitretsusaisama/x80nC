@@ -1,1 +1,1 @@
-012114	2022-11-28T19:59:37	perf(config): reduce allocation in hot loop
+012115	2022-11-28T20:05:21	docs(cli): verify checksum before write
