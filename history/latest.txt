@@ -1,1 +1,1 @@
-012119	2022-11-28T20:45:27	fix(api): add integration fixture
+012120	2022-11-28T21:00:38	chore(api): add schema version field
