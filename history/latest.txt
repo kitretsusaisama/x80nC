@@ -1,1 +1,1 @@
-012084	2022-11-28T14:26:34	style(runtime): add schema version field
+012085	2022-11-28T14:37:27	chore(build): extract shared serializer
