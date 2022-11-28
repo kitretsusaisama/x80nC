@@ -1,1 +1,1 @@
-012078	2022-11-28T13:09:56	build(api): extract shared serializer
+012079	2022-11-28T13:26:01	chore(deps): document migration steps
