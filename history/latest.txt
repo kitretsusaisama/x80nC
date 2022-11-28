@@ -1,1 +1,1 @@
-012085	2022-11-28T14:37:27	chore(build): extract shared serializer
+012086	2022-11-28T14:47:37	ci(config): simplify state machine
