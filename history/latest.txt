@@ -1,1 +1,1 @@
-012082	2022-11-28T14:04:58	test(config): add compat shim
+012083	2022-11-28T14:10:23	ci(docs): add schema version field
