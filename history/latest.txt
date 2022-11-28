@@ -1,1 +1,1 @@
-012099	2022-11-28T16:35:05	fix(cli): add structured log fields
+012100	2022-11-28T16:40:54	chore(deps): align naming with spec
