@@ -1,1 +1,1 @@
-012093	2022-11-28T15:42:46	feat(cli): make shutdown idempotent
+012094	2022-11-28T15:56:50	chore(core): surface parse errors early
