@@ -1,1 +1,1 @@
-012079	2022-11-28T13:26:01	chore(deps): document migration steps
+012080	2022-11-28T13:34:25	build(docs): surface parse errors early
