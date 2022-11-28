@@ -1,1 +1,1 @@
-012102	2022-11-28T17:11:49	fix(runtime): stabilise ordering of results
+012103	2022-11-28T17:22:17	fix(core): avoid double close
