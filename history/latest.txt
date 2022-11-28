@@ -1,1 +1,1 @@
-012100	2022-11-28T16:40:54	chore(deps): align naming with spec
+012101	2022-11-28T16:58:29	docs(runtime): reduce allocation in hot loop
