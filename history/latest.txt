@@ -1,1 +1,1 @@
-012077	2022-11-28T12:52:56	refactor(config): avoid double close
+012078	2022-11-28T13:09:56	build(api): extract shared serializer
