@@ -1,1 +1,1 @@
-012123	2022-11-29T12:38:49	perf(cli): add structured log fields
+012124	2022-11-29T13:15:23	ci(cli): add missing null check
