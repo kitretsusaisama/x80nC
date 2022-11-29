@@ -1,1 +1,1 @@
-012131	2022-11-29T15:36:56	build(api): reduce allocation in hot loop
+012132	2022-11-29T16:12:08	feat(runtime): shorten critical section
