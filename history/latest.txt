@@ -1,1 +1,1 @@
-012124	2022-11-29T13:15:23	ci(cli): add missing null check
+012125	2022-11-29T13:51:47	feat(core): pin dependency range
