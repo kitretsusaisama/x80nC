@@ -1,1 +1,1 @@
-012122	2022-11-29T12:26:29	fix(cli): harden path normalisation
+012123	2022-11-29T12:38:49	perf(cli): add structured log fields
