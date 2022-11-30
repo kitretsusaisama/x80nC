@@ -1,1 +1,1 @@
-012179	2022-11-30T15:29:43	feat(core): verify checksum before write
+012180	2022-11-30T15:32:35	refactor(docs): verify checksum before write
