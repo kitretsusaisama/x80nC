@@ -1,1 +1,1 @@
-012144	2022-11-30T11:26:25	docs(ui): add retry backoff to client
+012145	2022-11-30T11:33:51	ci(core): simplify state machine
