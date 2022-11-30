@@ -1,1 +1,1 @@
-012151	2022-11-30T12:13:17	docs(cli): stabilise ordering of results
+012152	2022-11-30T12:17:37	ci(api): shorten critical section
