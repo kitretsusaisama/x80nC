@@ -1,1 +1,1 @@
-012195	2022-11-30T17:17:24	ci(deps): add guard for stale cursor
+012196	2022-11-30T17:21:44	chore(api): add schema version field
