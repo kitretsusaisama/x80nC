@@ -1,1 +1,1 @@
-012156	2022-11-30T12:45:28	ci(config): fix off-by-one in pagination
+012157	2022-11-30T12:54:39	style(store): add guard for stale cursor
