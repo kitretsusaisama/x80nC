@@ -1,1 +1,1 @@
-012196	2022-11-30T17:21:44	chore(api): add schema version field
+012197	2022-11-30T17:27:07	style(build): add missing null check
