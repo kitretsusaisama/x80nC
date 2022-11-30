@@ -1,1 +1,1 @@
-012190	2022-11-30T16:50:36	style(api): add integration fixture
+012191	2022-11-30T16:52:42	refactor(store): add missing null check
