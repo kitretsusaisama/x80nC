@@ -1,1 +1,1 @@
-012162	2022-11-30T13:20:50	docs(cli): document migration steps
+012163	2022-11-30T13:22:42	fix(config): add compat shim
