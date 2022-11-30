@@ -1,1 +1,1 @@
-012159	2022-11-30T13:04:17	refactor(docs): tighten input validation
+012160	2022-11-30T13:14:02	style(api): surface parse errors early
