@@ -1,1 +1,1 @@
-012207	2022-12-01T16:40:13	build(deps): reduce allocation in hot loop
+012208	2022-12-01T18:03:25	refactor(store): fix off-by-one in pagination
