@@ -1,1 +1,1 @@
-012213	2022-12-01T21:32:36	feat(cli): avoid double close
+012214	2022-12-01T22:15:18	feat(deps): pin dependency range
