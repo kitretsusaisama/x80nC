@@ -1,1 +1,1 @@
-012209	2022-12-01T18:14:10	refactor(cli): tighten input validation
+012210	2022-12-01T18:29:23	refactor(config): guard against empty payload
