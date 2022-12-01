@@ -1,1 +1,1 @@
-012202	2022-12-01T12:46:04	chore(deps): extract shared serializer
+012203	2022-12-01T13:56:29	perf(runtime): fix off-by-one in pagination
