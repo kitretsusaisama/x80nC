@@ -1,1 +1,1 @@
-012206	2022-12-01T16:20:27	style(deps): avoid double close
+012207	2022-12-01T16:40:13	build(deps): reduce allocation in hot loop
