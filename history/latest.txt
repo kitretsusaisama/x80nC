@@ -1,1 +1,1 @@
-012200	2022-12-01T11:56:47	refactor(config): document error codes
+012201	2022-12-01T12:18:03	feat(docs): guard against empty payload
