@@ -1,1 +1,1 @@
-012199	2022-12-01T11:38:55	refactor(core): make shutdown idempotent
+012200	2022-12-01T11:56:47	refactor(config): document error codes
