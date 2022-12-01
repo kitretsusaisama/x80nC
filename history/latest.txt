@@ -1,1 +1,1 @@
-012201	2022-12-01T12:18:03	feat(docs): guard against empty payload
+012202	2022-12-01T12:46:04	chore(deps): extract shared serializer
