@@ -1,1 +1,1 @@
-012220	2022-12-02T13:49:35	ci(build): add compat shim
+012221	2022-12-02T13:59:58	style(store): reduce allocation in hot loop
