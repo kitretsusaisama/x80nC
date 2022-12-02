@@ -1,1 +1,1 @@
-012222	2022-12-02T14:11:01	test(ui): shorten critical section
+012223	2022-12-02T14:14:30	style(config): reduce allocation in hot loop
