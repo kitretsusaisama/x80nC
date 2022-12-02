@@ -1,1 +1,1 @@
-012253	2022-12-02T17:53:19	docs(core): collapse duplicate helpers
+012254	2022-12-02T18:01:59	perf(build): normalise unicode input
