@@ -1,0 +1,3 @@
+2022-12-02T16:29:10 style(config)
+style(config): make shutdown idempotent
+synthetic commit 12242/60000
