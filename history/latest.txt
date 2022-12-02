@@ -1,1 +1,1 @@
-012219	2022-12-02T13:41:01	style(ui): replace magic number with constant
+012220	2022-12-02T13:49:35	ci(build): add compat shim
