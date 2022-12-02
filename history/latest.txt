@@ -1,1 +1,1 @@
-012223	2022-12-02T14:14:30	style(config): reduce allocation in hot loop
+012224	2022-12-02T14:22:40	refactor(deps): tighten input validation
