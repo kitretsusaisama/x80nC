@@ -1,1 +1,1 @@
-012227	2022-12-02T14:36:27	build(build): add integration fixture
+012228	2022-12-02T14:49:36	docs(build): reduce allocation in hot loop
