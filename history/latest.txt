@@ -1,1 +1,1 @@
-012239	2022-12-02T16:01:57	build(docs): normalise unicode input
+012240	2022-12-02T16:14:11	ci(api): tighten input validation
