@@ -1,1 +1,1 @@
-012243	2022-12-02T16:31:19	refactor(api): add bench for sort path
+012244	2022-12-02T16:42:10	chore(cli): drop deprecated option alias
