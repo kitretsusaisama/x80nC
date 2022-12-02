@@ -1,1 +1,1 @@
-012226	2022-12-02T14:27:45	test(build): fix race in init order
+012227	2022-12-02T14:36:27	build(build): add integration fixture
