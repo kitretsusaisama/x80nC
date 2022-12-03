@@ -1,1 +1,1 @@
-012281	2022-12-03T13:46:37	test(store): add missing null check
+012282	2022-12-03T14:02:18	build(cli): simplify state machine
