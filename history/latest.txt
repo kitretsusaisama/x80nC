@@ -1,1 +1,1 @@
-012263	2022-12-03T10:23:12	feat(store): pin dependency range
+012264	2022-12-03T10:25:26	refactor(deps): add compat shim
