@@ -1,1 +1,1 @@
-012261	2022-12-03T10:04:45	fix(store): add regression test for parser
+012262	2022-12-03T10:08:20	perf(config): extract shared serializer
