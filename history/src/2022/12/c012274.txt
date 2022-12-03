@@ -1,0 +1,3 @@
+2022-12-03T12:43:18 perf(build)
+perf(build): extract shared serializer
+synthetic commit 12274/60000

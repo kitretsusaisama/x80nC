@@ -1,1 +1,1 @@
-012273	2022-12-03T12:22:35	docs(store): extract shared serializer
+012274	2022-12-03T12:43:18	perf(build): extract shared serializer
