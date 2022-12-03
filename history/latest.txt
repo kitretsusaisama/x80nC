@@ -1,1 +1,1 @@
-012271	2022-12-03T12:00:27	perf(store): document migration steps
+012272	2022-12-03T12:07:33	style(build): extract shared serializer
