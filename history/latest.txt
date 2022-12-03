@@ -1,1 +1,1 @@
-012260	2022-12-03T09:52:09	docs(api): add missing null check
+012261	2022-12-03T10:04:45	fix(store): add regression test for parser
