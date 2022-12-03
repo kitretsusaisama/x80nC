@@ -1,1 +1,1 @@
-012296	2022-12-03T16:59:37	ci(config): simplify state machine
+012297	2022-12-03T17:03:55	fix(docs): drop deprecated option alias
