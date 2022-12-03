@@ -1,1 +1,1 @@
-012269	2022-12-03T11:21:24	test(deps): add missing null check
+012270	2022-12-03T11:40:17	fix(ui): add integration fixture
