@@ -1,1 +1,1 @@
-012262	2022-12-03T10:08:20	perf(config): extract shared serializer
+012263	2022-12-03T10:23:12	feat(store): pin dependency range
