@@ -1,1 +1,1 @@
-012259	2022-12-03T09:30:12	style(store): document migration steps
+012260	2022-12-03T09:52:09	docs(api): add missing null check
