@@ -1,1 +1,1 @@
-012264	2022-12-03T10:25:26	refactor(deps): add compat shim
+012265	2022-12-03T10:45:40	feat(build): split loader from parser
