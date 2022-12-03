@@ -1,1 +1,1 @@
-012266	2022-12-03T10:52:37	feat(docs): stabilise ordering of results
+012267	2022-12-03T11:00:48	ci(ui): move constants to module
