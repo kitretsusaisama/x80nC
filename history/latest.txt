@@ -1,1 +1,1 @@
-012274	2022-12-03T12:43:18	perf(build): extract shared serializer
+012275	2022-12-03T12:50:26	fix(store): normalise unicode input
