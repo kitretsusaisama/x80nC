@@ -1,1 +1,1 @@
-012310	2022-12-04T15:50:06	refactor(build): replace magic number with constant
+012311	2022-12-04T15:58:03	ci(core): document migration steps
