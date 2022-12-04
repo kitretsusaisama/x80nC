@@ -1,1 +1,1 @@
-012314	2022-12-04T17:51:23	refactor(cli): surface parse errors early
+012315	2022-12-04T18:49:16	perf(docs): pin dependency range
