@@ -1,1 +1,1 @@
-012303	2022-12-04T11:39:26	feat(cli): simplify state machine
+012304	2022-12-04T12:22:14	test(ui): make shutdown idempotent
