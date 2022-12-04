@@ -1,0 +1,3 @@
+2022-12-04T13:58:03 fix(runtime)
+fix(runtime): cache resolved config
+synthetic commit 12306/60000
