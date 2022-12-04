@@ -1,1 +1,1 @@
-012307	2022-12-04T14:17:51	docs(ui): make shutdown idempotent
+012308	2022-12-04T14:33:33	ci(config): cache resolved config
