@@ -1,1 +1,1 @@
-012304	2022-12-04T12:22:14	test(ui): make shutdown idempotent
+012305	2022-12-04T12:58:11	style(config): replace magic number with constant
