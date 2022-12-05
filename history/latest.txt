@@ -1,1 +1,1 @@
-012351	2022-12-05T14:54:50	docs(build): add structured log fields
+012352	2022-12-05T15:02:01	feat(store): drop deprecated option alias
