@@ -1,1 +1,1 @@
-012345	2022-12-05T14:04:39	feat(ui): make shutdown idempotent
+012346	2022-12-05T14:12:35	refactor(build): add missing null check
