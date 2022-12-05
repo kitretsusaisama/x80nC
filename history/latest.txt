@@ -1,1 +1,1 @@
-012368	2022-12-05T16:40:07	docs(cli): harden path normalisation
+012369	2022-12-05T16:48:02	perf(config): simplify state machine
