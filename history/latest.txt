@@ -1,1 +1,1 @@
-012371	2022-12-05T17:00:22	refactor(config): cache resolved config
+012372	2022-12-05T17:05:23	refactor(core): simplify state machine
