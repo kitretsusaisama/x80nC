@@ -1,1 +1,1 @@
-012330	2022-12-05T12:46:09	test(core): fix race in init order
+012331	2022-12-05T12:56:29	perf(config): replace magic number with constant
