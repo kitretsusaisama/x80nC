@@ -1,1 +1,1 @@
-012317	2022-12-04T20:09:15	fix(ui): fix incorrect default
+012318	2022-12-05T11:37:43	chore(docs): make shutdown idempotent
