@@ -1,1 +1,1 @@
-012319	2022-12-05T11:46:48	build(docs): fix race in init order
+012320	2022-12-05T11:51:03	fix(ui): simplify state machine
