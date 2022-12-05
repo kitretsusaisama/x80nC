@@ -1,1 +1,1 @@
-012318	2022-12-05T11:37:43	chore(docs): make shutdown idempotent
+012319	2022-12-05T11:46:48	build(docs): fix race in init order
