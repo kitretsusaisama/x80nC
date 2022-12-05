@@ -1,1 +1,1 @@
-012373	2022-12-05T17:14:37	chore(api): guard against empty payload
+012374	2022-12-05T17:20:25	build(docs): surface parse errors early
