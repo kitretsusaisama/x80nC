@@ -1,1 +1,1 @@
-012337	2022-12-05T13:21:01	chore(deps): add structured log fields
+012338	2022-12-05T13:26:20	chore(ui): fix incorrect default
