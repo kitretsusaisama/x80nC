@@ -1,1 +1,1 @@
-012320	2022-12-05T11:51:03	fix(ui): simplify state machine
+012321	2022-12-05T11:53:56	chore(core): shorten critical section
