@@ -1,1 +1,1 @@
-012331	2022-12-05T12:56:29	perf(config): replace magic number with constant
+012332	2022-12-05T12:57:44	feat(store): fix off-by-one in pagination
