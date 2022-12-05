@@ -1,1 +1,1 @@
-012338	2022-12-05T13:26:20	chore(ui): fix incorrect default
+012339	2022-12-05T13:29:00	perf(build): simplify state machine
