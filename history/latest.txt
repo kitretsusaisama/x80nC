@@ -1,1 +1,1 @@
-012372	2022-12-05T17:05:23	refactor(core): simplify state machine
+012373	2022-12-05T17:14:37	chore(api): guard against empty payload
