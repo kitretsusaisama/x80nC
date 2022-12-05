@@ -1,1 +1,1 @@
-012354	2022-12-05T15:15:54	chore(docs): avoid double close
+012355	2022-12-05T15:24:36	test(api): extract shared serializer
