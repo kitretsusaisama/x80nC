@@ -1,1 +1,1 @@
-012329	2022-12-05T12:43:34	fix(build): replace magic number with constant
+012330	2022-12-05T12:46:09	test(core): fix race in init order
