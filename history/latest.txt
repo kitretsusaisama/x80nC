@@ -1,1 +1,1 @@
-012362	2022-12-05T16:07:35	perf(docs): reduce allocation in hot loop
+012363	2022-12-05T16:12:32	perf(ui): align naming with spec
