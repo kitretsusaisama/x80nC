@@ -1,1 +1,1 @@
-012340	2022-12-05T13:35:15	ci(core): cache resolved config
+012341	2022-12-05T13:42:01	build(store): fix incorrect default
