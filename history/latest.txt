@@ -1,1 +1,1 @@
-012322	2022-12-05T12:00:07	style(api): extract shared serializer
+012323	2022-12-05T12:09:37	perf(config): reduce allocation in hot loop
