@@ -1,1 +1,1 @@
-012344	2022-12-05T13:58:20	build(docs): add retry backoff to client
+012345	2022-12-05T14:04:39	feat(ui): make shutdown idempotent
