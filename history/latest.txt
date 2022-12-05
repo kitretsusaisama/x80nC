@@ -1,1 +1,1 @@
-012370	2022-12-05T16:54:39	refactor(store): document error codes
+012371	2022-12-05T17:00:22	refactor(config): cache resolved config
