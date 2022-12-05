@@ -1,1 +1,1 @@
-012332	2022-12-05T12:57:44	feat(store): fix off-by-one in pagination
+012333	2022-12-05T13:05:40	test(deps): pin dependency range
