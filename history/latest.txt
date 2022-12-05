@@ -1,1 +1,1 @@
-012369	2022-12-05T16:48:02	perf(config): simplify state machine
+012370	2022-12-05T16:54:39	refactor(store): document error codes
