@@ -1,1 +1,1 @@
-012378	2022-12-05T17:54:30	refactor(deps): add structured log fields
+012379	2022-12-06T09:35:05	feat(deps): avoid double close
