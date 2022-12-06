@@ -1,1 +1,1 @@
-012381	2022-12-06T12:45:14	refactor(config): fix off-by-one in pagination
+012382	2022-12-06T13:48:14	fix(core): add compat shim
