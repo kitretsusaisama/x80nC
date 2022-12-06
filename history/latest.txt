@@ -1,1 +1,1 @@
-012382	2022-12-06T13:48:14	fix(core): add compat shim
+012383	2022-12-06T15:15:03	perf(docs): tighten input validation
