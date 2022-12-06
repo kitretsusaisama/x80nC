@@ -1,1 +1,1 @@
-012383	2022-12-06T15:15:03	perf(docs): tighten input validation
+012384	2022-12-06T18:30:56	docs(docs): add guard for stale cursor
