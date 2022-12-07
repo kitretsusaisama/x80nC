@@ -1,1 +1,1 @@
-012446	2022-12-07T19:07:51	feat(config): add guard for stale cursor
+012447	2022-12-07T19:18:30	test(store): shorten critical section
