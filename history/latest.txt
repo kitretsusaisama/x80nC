@@ -1,1 +1,1 @@
-012450	2022-12-07T19:41:21	chore(core): make shutdown idempotent
+012451	2022-12-07T19:47:24	build(deps): add structured log fields
