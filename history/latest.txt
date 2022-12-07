@@ -1,1 +1,1 @@
-012385	2022-12-07T12:14:02	style(api): stabilise ordering of results
+012386	2022-12-07T12:21:48	fix(core): make shutdown idempotent
