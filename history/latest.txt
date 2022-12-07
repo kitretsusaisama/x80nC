@@ -1,1 +1,1 @@
-012420	2022-12-07T16:11:54	chore(ui): add compat shim
+012421	2022-12-07T16:12:39	feat(ui): surface parse errors early
