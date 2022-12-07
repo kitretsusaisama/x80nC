@@ -1,1 +1,1 @@
-012386	2022-12-07T12:21:48	fix(core): make shutdown idempotent
+012387	2022-12-07T12:22:59	perf(deps): move constants to module
