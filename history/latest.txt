@@ -1,1 +1,1 @@
-012430	2022-12-07T17:11:53	style(docs): split loader from parser
+012431	2022-12-07T17:17:19	refactor(docs): replace magic number with constant
