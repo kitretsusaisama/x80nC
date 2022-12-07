@@ -1,1 +1,1 @@
-012447	2022-12-07T19:18:30	test(store): shorten critical section
+012448	2022-12-07T19:30:45	ci(docs): fix off-by-one in pagination
