@@ -1,1 +1,1 @@
-012421	2022-12-07T16:12:39	feat(ui): surface parse errors early
+012422	2022-12-07T16:24:45	perf(cli): pin dependency range
