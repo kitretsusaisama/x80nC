@@ -1,1 +1,1 @@
-012401	2022-12-07T14:04:50	refactor(deps): tighten input validation
+012402	2022-12-07T14:06:18	docs(build): surface parse errors early
