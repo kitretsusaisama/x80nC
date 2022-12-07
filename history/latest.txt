@@ -1,1 +1,1 @@
-012456	2022-12-07T20:14:56	style(store): pin dependency range
+012457	2022-12-07T20:22:50	fix(config): batch writes before flush
