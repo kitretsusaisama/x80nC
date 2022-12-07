@@ -1,1 +1,1 @@
-012403	2022-12-07T14:16:44	ci(core): add structured log fields
+012404	2022-12-07T14:24:48	chore(deps): fix incorrect default
