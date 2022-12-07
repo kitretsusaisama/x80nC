@@ -1,1 +1,1 @@
-012458	2022-12-07T20:29:09	chore(runtime): make shutdown idempotent
+012459	2022-12-07T20:39:51	test(config): make shutdown idempotent
