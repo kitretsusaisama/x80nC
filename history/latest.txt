@@ -1,1 +1,1 @@
-012414	2022-12-07T15:12:55	feat(build): avoid double close
+012415	2022-12-07T15:23:48	build(core): guard against empty payload
