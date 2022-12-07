@@ -1,1 +1,1 @@
-012384	2022-12-06T18:30:56	docs(docs): add guard for stale cursor
+012385	2022-12-07T12:14:02	style(api): stabilise ordering of results
