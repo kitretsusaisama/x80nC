@@ -1,1 +1,1 @@
-012457	2022-12-07T20:22:50	fix(config): batch writes before flush
+012458	2022-12-07T20:29:09	chore(runtime): make shutdown idempotent
