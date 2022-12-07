@@ -1,1 +1,1 @@
-012396	2022-12-07T13:29:17	perf(core): simplify state machine
+012397	2022-12-07T13:32:26	chore(cli): pin dependency range
