@@ -1,1 +1,1 @@
-012395	2022-12-07T13:17:53	feat(config): add integration fixture
+012396	2022-12-07T13:29:17	perf(core): simplify state machine
