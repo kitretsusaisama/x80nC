@@ -1,1 +1,1 @@
-012398	2022-12-07T13:38:25	perf(cli): tighten input validation
+012399	2022-12-07T13:50:57	build(store): verify checksum before write

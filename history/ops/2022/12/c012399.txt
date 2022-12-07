@@ -1,0 +1,3 @@
+2022-12-07T13:50:57 build(store)
+build(store): verify checksum before write
+synthetic commit 12399/60000
