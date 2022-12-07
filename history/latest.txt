@@ -1,1 +1,1 @@
-012422	2022-12-07T16:24:45	perf(cli): pin dependency range
+012423	2022-12-07T16:28:19	style(api): add missing null check
