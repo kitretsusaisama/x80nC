@@ -1,1 +1,1 @@
-012426	2022-12-07T16:48:01	fix(store): bound queue growth
+012427	2022-12-07T16:57:45	perf(runtime): verify checksum before write
