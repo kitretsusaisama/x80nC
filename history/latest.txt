@@ -1,1 +1,1 @@
-012399	2022-12-07T13:50:57	build(store): verify checksum before write
+012400	2022-12-07T14:01:13	test(deps): pin dependency range
