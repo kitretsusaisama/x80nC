@@ -1,1 +1,1 @@
-012402	2022-12-07T14:06:18	docs(build): surface parse errors early
+012403	2022-12-07T14:16:44	ci(core): add structured log fields
