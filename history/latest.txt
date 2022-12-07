@@ -1,1 +1,1 @@
-012412	2022-12-07T14:57:44	test(deps): move constants to module
+012413	2022-12-07T15:07:18	ci(cli): fix race in init order
