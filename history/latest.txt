@@ -1,1 +1,1 @@
-012455	2022-12-07T20:08:45	refactor(store): collapse duplicate helpers
+012456	2022-12-07T20:14:56	style(store): pin dependency range
