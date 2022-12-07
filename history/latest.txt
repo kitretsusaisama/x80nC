@@ -1,1 +1,1 @@
-012445	2022-12-07T19:04:14	test(runtime): collapse duplicate helpers
+012446	2022-12-07T19:07:51	feat(config): add guard for stale cursor
