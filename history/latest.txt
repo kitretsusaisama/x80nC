@@ -1,1 +1,1 @@
-012417	2022-12-07T15:37:03	docs(config): drop deprecated option alias
+012418	2022-12-07T15:48:30	test(cli): make shutdown idempotent
