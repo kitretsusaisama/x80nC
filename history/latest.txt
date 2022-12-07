@@ -1,1 +1,1 @@
-012400	2022-12-07T14:01:13	test(deps): pin dependency range
+012401	2022-12-07T14:04:50	refactor(deps): tighten input validation
