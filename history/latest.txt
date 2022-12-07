@@ -1,1 +1,1 @@
-012448	2022-12-07T19:30:45	ci(docs): fix off-by-one in pagination
+012449	2022-12-07T19:32:27	build(docs): add compat shim
