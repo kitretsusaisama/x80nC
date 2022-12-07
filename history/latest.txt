@@ -1,1 +1,1 @@
-012409	2022-12-07T14:44:18	feat(cli): normalise unicode input
+012410	2022-12-07T14:48:47	test(api): add compat shim
