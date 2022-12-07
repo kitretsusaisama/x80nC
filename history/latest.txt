@@ -1,1 +1,1 @@
-012453	2022-12-07T19:58:48	feat(store): remove dead branch
+012454	2022-12-07T20:00:44	fix(api): cache resolved config
