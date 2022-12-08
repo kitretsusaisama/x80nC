@@ -1,1 +1,1 @@
-012459	2022-12-07T20:39:51	test(config): make shutdown idempotent
+012460	2022-12-08T13:14:17	ci(build): batch writes before flush
