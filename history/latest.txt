@@ -1,1 +1,1 @@
-012461	2022-12-08T14:55:08	ci(build): batch writes before flush
+012462	2022-12-08T15:10:49	build(deps): drop deprecated option alias
