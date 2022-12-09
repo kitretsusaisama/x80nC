@@ -1,1 +1,1 @@
-012481	2022-12-09T19:16:56	style(store): verify checksum before write
+012482	2022-12-09T19:31:19	refactor(api): avoid double close
