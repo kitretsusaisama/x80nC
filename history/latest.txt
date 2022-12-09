@@ -1,1 +1,1 @@
-012478	2022-12-09T17:47:20	test(docs): drop deprecated option alias
+012479	2022-12-09T18:27:00	refactor(deps): fix incorrect default
