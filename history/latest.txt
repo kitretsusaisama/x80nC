@@ -1,1 +1,1 @@
-012468	2022-12-09T13:51:43	build(runtime): reduce allocation in hot loop
+012469	2022-12-09T14:12:39	feat(build): simplify state machine
