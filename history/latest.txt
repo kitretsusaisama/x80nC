@@ -1,1 +1,1 @@
-012497	2022-12-10T14:09:36	feat(runtime): collapse duplicate helpers
+012498	2022-12-10T14:16:52	refactor(build): add integration fixture
