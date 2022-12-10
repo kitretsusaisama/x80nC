@@ -1,1 +1,1 @@
-012521	2022-12-10T17:53:37	build(store): clean up unused imports
+012522	2022-12-10T18:12:26	ci(docs): align naming with spec
