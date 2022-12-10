@@ -1,1 +1,1 @@
-012485	2022-12-10T11:48:29	docs(core): normalise unicode input
+012486	2022-12-10T12:03:41	chore(store): add regression test for parser
