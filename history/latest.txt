@@ -1,1 +1,1 @@
-012484	2022-12-10T11:35:14	chore(api): drop deprecated option alias
+012485	2022-12-10T11:48:29	docs(core): normalise unicode input
