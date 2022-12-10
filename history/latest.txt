@@ -1,1 +1,1 @@
-012501	2022-12-10T14:53:39	fix(ui): add schema version field
+012502	2022-12-10T14:59:37	chore(ui): add compat shim
