@@ -1,0 +1,3 @@
+2022-12-10T17:30:27 feat(ui)
+feat(ui): add missing null check
+synthetic commit 12518/60000

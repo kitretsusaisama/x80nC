@@ -1,1 +1,1 @@
-012517	2022-12-10T17:25:45	build(docs): align naming with spec
+012518	2022-12-10T17:30:27	feat(ui): add missing null check
