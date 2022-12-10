@@ -1,1 +1,1 @@
-012492	2022-12-10T13:16:45	refactor(store): verify checksum before write
+012493	2022-12-10T13:28:26	docs(config): pin dependency range
