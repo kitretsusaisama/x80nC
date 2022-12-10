@@ -1,1 +1,1 @@
-012491	2022-12-10T13:13:25	fix(ui): harden path normalisation
+012492	2022-12-10T13:16:45	refactor(store): verify checksum before write
