@@ -1,1 +1,1 @@
-012495	2022-12-10T13:51:25	build(build): surface parse errors early
+012496	2022-12-10T13:55:50	test(runtime): pin dependency range
