@@ -1,1 +1,1 @@
-012522	2022-12-10T18:12:26	ci(docs): align naming with spec
+012523	2022-12-10T18:24:28	chore(build): guard against empty payload
