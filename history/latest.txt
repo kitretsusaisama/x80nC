@@ -1,1 +1,1 @@
-012483	2022-12-09T19:38:07	perf(api): harden path normalisation
+012484	2022-12-10T11:35:14	chore(api): drop deprecated option alias
