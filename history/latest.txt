@@ -1,1 +1,1 @@
-012519	2022-12-10T17:49:23	feat(api): fix off-by-one in pagination
+012520	2022-12-10T17:52:32	refactor(config): add missing null check
