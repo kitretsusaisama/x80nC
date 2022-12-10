@@ -1,1 +1,1 @@
-012512	2022-12-10T16:27:52	build(build): stabilise ordering of results
+012513	2022-12-10T16:43:58	style(ui): batch writes before flush
