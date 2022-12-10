@@ -1,1 +1,1 @@
-012500	2022-12-10T14:36:44	ci(cli): pin dependency range
+012501	2022-12-10T14:53:39	fix(ui): add schema version field
