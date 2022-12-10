@@ -1,1 +1,1 @@
-012502	2022-12-10T14:59:37	chore(ui): add compat shim
+012503	2022-12-10T15:08:44	perf(core): fix off-by-one in pagination
