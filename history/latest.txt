@@ -1,1 +1,1 @@
-012514	2022-12-10T17:00:05	ci(config): verify checksum before write
+012515	2022-12-10T17:14:10	chore(deps): drop deprecated option alias
