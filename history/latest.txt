@@ -1,1 +1,1 @@
-012515	2022-12-10T17:14:10	chore(deps): drop deprecated option alias
+012516	2022-12-10T17:16:41	refactor(runtime): document error codes
