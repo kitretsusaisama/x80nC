@@ -1,1 +1,1 @@
-012576	2022-12-11T19:15:32	style(build): replace magic number with constant
+012577	2022-12-11T19:16:17	docs(deps): add schema version field
