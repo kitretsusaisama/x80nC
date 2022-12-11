@@ -1,1 +1,1 @@
-012532	2022-12-11T12:05:09	chore(cli): tighten input validation
+012533	2022-12-11T12:19:46	refactor(core): simplify state machine
