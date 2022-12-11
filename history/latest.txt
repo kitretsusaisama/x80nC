@@ -1,1 +1,1 @@
-012575	2022-12-11T18:59:28	fix(config): shorten critical section
+012576	2022-12-11T19:15:32	style(build): replace magic number with constant
