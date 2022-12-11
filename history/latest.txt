@@ -1,1 +1,1 @@
-012539	2022-12-11T12:39:41	perf(build): batch writes before flush
+012540	2022-12-11T12:45:00	perf(deps): normalise unicode input
