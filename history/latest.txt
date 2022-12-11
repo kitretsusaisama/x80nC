@@ -1,1 +1,1 @@
-012550	2022-12-11T14:37:38	perf(build): surface parse errors early
+012551	2022-12-11T14:40:37	ci(build): add compat shim
