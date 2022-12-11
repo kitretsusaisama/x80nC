@@ -1,1 +1,1 @@
-012529	2022-12-11T11:31:37	chore(runtime): add regression test for parser
+012530	2022-12-11T11:49:02	feat(runtime): shorten critical section
