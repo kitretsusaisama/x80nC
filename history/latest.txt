@@ -1,1 +1,1 @@
-012530	2022-12-11T11:49:02	feat(runtime): shorten critical section
+012531	2022-12-11T12:03:39	feat(deps): batch writes before flush
