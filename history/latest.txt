@@ -1,1 +1,1 @@
-012564	2022-12-11T16:39:02	docs(cli): verify checksum before write
+012565	2022-12-11T16:56:36	feat(build): pin dependency range
