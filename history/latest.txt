@@ -1,1 +1,1 @@
-012546	2022-12-11T13:45:52	chore(ui): drop deprecated option alias
+012547	2022-12-11T13:47:23	ci(api): batch writes before flush
