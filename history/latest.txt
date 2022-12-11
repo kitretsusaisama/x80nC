@@ -1,1 +1,1 @@
-012528	2022-12-10T19:36:00	feat(store): pin dependency range
+012529	2022-12-11T11:31:37	chore(runtime): add regression test for parser
