@@ -1,1 +1,1 @@
-012545	2022-12-11T13:40:18	fix(build): add timeout to outbound call
+012546	2022-12-11T13:45:52	chore(ui): drop deprecated option alias
