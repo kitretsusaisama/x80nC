@@ -1,1 +1,1 @@
-012555	2022-12-11T15:34:43	style(cli): avoid double close
+012556	2022-12-11T15:39:19	fix(store): drop deprecated option alias
