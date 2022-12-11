@@ -1,1 +1,1 @@
-012542	2022-12-11T13:05:55	perf(ui): surface parse errors early
+012543	2022-12-11T13:15:29	feat(ui): make shutdown idempotent
