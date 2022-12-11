@@ -1,1 +1,1 @@
-012565	2022-12-11T16:56:36	feat(build): pin dependency range
+012566	2022-12-11T17:13:22	test(ui): tighten input validation
