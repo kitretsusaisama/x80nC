@@ -1,1 +1,1 @@
-012541	2022-12-11T13:01:13	refactor(build): add missing null check
+012542	2022-12-11T13:05:55	perf(ui): surface parse errors early
