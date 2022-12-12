@@ -1,0 +1,3 @@
+2022-12-12T21:00:03 build(api)
+build(api): reduce allocation in hot loop
+synthetic commit 12643/60000
