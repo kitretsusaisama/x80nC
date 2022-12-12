@@ -1,1 +1,1 @@
-012585	2022-12-12T13:11:07	perf(store): reduce allocation in hot loop
+012586	2022-12-12T13:24:21	perf(deps): pin dependency range
