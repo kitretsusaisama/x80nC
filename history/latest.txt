@@ -1,1 +1,1 @@
-012646	2022-12-12T21:09:01	build(core): batch writes before flush
+012647	2022-12-12T21:18:03	docs(build): align naming with spec
