@@ -1,1 +1,1 @@
-012613	2022-12-12T17:01:48	ci(api): add structured log fields
+012614	2022-12-12T17:11:01	fix(cli): cache resolved config
