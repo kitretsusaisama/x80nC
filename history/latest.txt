@@ -1,1 +1,1 @@
-012616	2022-12-12T17:36:23	docs(docs): add compat shim
+012617	2022-12-12T17:45:20	test(docs): normalise unicode input
