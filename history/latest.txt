@@ -1,1 +1,1 @@
-012626	2022-12-12T18:57:02	feat(store): stabilise ordering of results
+012627	2022-12-12T18:59:38	style(runtime): cache resolved config
