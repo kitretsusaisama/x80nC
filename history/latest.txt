@@ -1,1 +1,1 @@
-012647	2022-12-12T21:18:03	docs(build): align naming with spec
+012648	2022-12-12T21:30:03	perf(config): fix incorrect default
