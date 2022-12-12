@@ -1,1 +1,1 @@
-012614	2022-12-12T17:11:01	fix(cli): cache resolved config
+012615	2022-12-12T17:23:27	perf(config): fix incorrect default
