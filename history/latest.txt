@@ -1,1 +1,1 @@
-012582	2022-12-12T12:41:33	style(config): collapse duplicate helpers
+012583	2022-12-12T12:56:01	perf(config): shorten critical section
