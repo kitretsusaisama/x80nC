@@ -1,1 +1,1 @@
-012603	2022-12-12T15:53:44	fix(api): guard against empty payload
+012604	2022-12-12T16:02:16	docs(core): guard against empty payload
