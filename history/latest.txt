@@ -1,1 +1,1 @@
-012598	2022-12-12T15:07:18	build(core): add schema version field
+012599	2022-12-12T15:12:39	docs(docs): avoid double close
