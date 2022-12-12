@@ -1,1 +1,1 @@
-012607	2022-12-12T16:21:01	test(core): avoid double close
+012608	2022-12-12T16:30:58	feat(runtime): tighten input validation
