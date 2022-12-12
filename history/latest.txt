@@ -1,1 +1,1 @@
-012631	2022-12-12T19:27:45	perf(api): batch writes before flush
+012632	2022-12-12T19:36:31	refactor(cli): fix race in init order
