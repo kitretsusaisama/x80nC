@@ -1,1 +1,1 @@
-012632	2022-12-12T19:36:31	refactor(cli): fix race in init order
+012633	2022-12-12T19:40:15	refactor(build): guard against empty payload
