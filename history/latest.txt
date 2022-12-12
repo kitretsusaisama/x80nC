@@ -1,1 +1,1 @@
-012648	2022-12-12T21:30:03	perf(config): fix incorrect default
+012649	2022-12-12T21:36:17	fix(cli): remove dead branch
