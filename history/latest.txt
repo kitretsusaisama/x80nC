@@ -1,1 +1,1 @@
-012640	2022-12-12T20:23:56	build(deps): make shutdown idempotent
+012641	2022-12-12T20:36:20	build(store): surface parse errors early
