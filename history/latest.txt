@@ -1,1 +1,1 @@
-012579	2022-12-12T12:29:14	style(store): reduce allocation in hot loop
+012580	2022-12-12T12:35:44	feat(config): pin dependency range
