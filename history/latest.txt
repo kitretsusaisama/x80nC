@@ -1,1 +1,1 @@
-012624	2022-12-12T18:42:38	chore(build): shorten critical section
+012625	2022-12-12T18:51:03	refactor(docs): surface parse errors early
