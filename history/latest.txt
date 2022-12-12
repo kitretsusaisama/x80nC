@@ -1,1 +1,1 @@
-012618	2022-12-12T17:50:19	build(deps): align naming with spec
+012619	2022-12-12T17:59:29	style(cli): add structured log fields
