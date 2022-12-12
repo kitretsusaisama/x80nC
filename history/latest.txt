@@ -1,1 +1,1 @@
-012594	2022-12-12T14:33:04	fix(build): bound queue growth
+012595	2022-12-12T14:44:51	docs(store): replace magic number with constant
