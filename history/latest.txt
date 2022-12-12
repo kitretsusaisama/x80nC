@@ -1,1 +1,1 @@
-012597	2022-12-12T15:04:16	refactor(docs): batch writes before flush
+012598	2022-12-12T15:07:18	build(core): add schema version field
