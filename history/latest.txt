@@ -1,1 +1,1 @@
-012649	2022-12-12T21:36:17	fix(cli): remove dead branch
+012650	2022-12-12T21:40:08	build(deps): add schema version field
