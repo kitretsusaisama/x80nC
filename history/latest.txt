@@ -1,1 +1,1 @@
-012623	2022-12-12T18:33:38	build(docs): add regression test for parser
+012624	2022-12-12T18:42:38	chore(build): shorten critical section
