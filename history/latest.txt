@@ -1,1 +1,1 @@
-012611	2022-12-12T16:47:36	chore(core): avoid double close
+012612	2022-12-12T16:59:39	test(cli): add structured log fields
