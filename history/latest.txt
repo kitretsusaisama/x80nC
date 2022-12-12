@@ -1,1 +1,1 @@
-012610	2022-12-12T16:40:54	docs(cli): cache resolved config
+012611	2022-12-12T16:47:36	chore(core): avoid double close
