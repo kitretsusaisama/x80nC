@@ -1,1 +1,1 @@
-012682	2022-12-13T18:28:58	fix(config): add bench for sort path
+012683	2022-12-13T18:43:27	perf(config): replace magic number with constant
