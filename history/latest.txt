@@ -1,1 +1,1 @@
-012660	2022-12-13T14:16:14	style(core): drop deprecated option alias
+012661	2022-12-13T14:20:12	style(config): fix off-by-one in pagination
