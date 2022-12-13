@@ -1,1 +1,1 @@
-012667	2022-12-13T15:18:48	feat(docs): replace magic number with constant
+012668	2022-12-13T15:25:27	refactor(docs): add missing null check
