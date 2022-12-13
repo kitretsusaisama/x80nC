@@ -1,1 +1,1 @@
-012677	2022-12-13T17:34:17	docs(config): add timeout to outbound call
+012678	2022-12-13T17:46:39	chore(docs): add retry backoff to client
