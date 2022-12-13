@@ -1,1 +1,1 @@
-012666	2022-12-13T15:07:16	perf(core): pin dependency range
+012667	2022-12-13T15:18:48	feat(docs): replace magic number with constant

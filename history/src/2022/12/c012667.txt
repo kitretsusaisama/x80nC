@@ -1,0 +1,3 @@
+2022-12-13T15:18:48 feat(docs)
+feat(docs): replace magic number with constant
+synthetic commit 12667/60000
