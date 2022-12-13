@@ -1,1 +1,1 @@
-012662	2022-12-13T14:33:45	test(store): fix off-by-one in pagination
+012663	2022-12-13T14:43:34	perf(config): add guard for stale cursor
