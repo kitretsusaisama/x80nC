@@ -1,1 +1,1 @@
-012659	2022-12-13T14:12:12	test(runtime): add retry backoff to client
+012660	2022-12-13T14:16:14	style(core): drop deprecated option alias
