@@ -1,1 +1,1 @@
-012652	2022-12-13T13:08:47	perf(store): extract shared serializer
+012653	2022-12-13T13:15:17	build(config): add retry backoff to client
