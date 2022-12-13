@@ -1,1 +1,1 @@
-012651	2022-12-12T21:47:52	style(core): add schema version field
+012652	2022-12-13T13:08:47	perf(store): extract shared serializer
