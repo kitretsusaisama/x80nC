@@ -1,1 +1,1 @@
-012670	2022-12-13T15:57:17	perf(api): add guard for stale cursor
+012671	2022-12-13T16:09:53	test(docs): extract shared serializer
