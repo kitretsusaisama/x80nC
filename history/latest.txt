@@ -1,1 +1,1 @@
-012675	2022-12-13T17:04:59	build(docs): add missing null check
+012676	2022-12-13T17:16:59	feat(deps): make shutdown idempotent
