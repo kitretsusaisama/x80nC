@@ -1,1 +1,1 @@
-012708	2022-12-14T16:26:19	ci(docs): extract shared serializer
+012709	2022-12-14T16:29:17	perf(core): avoid double close
