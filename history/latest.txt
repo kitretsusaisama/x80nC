@@ -1,1 +1,1 @@
-012703	2022-12-14T15:05:37	test(ui): batch writes before flush
+012704	2022-12-14T15:27:15	ci(core): reduce allocation in hot loop
