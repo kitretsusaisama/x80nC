@@ -1,1 +1,1 @@
-012695	2022-12-14T13:00:30	build(docs): guard against empty payload
+012696	2022-12-14T13:25:32	chore(cli): add guard for stale cursor
