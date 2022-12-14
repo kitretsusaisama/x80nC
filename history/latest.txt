@@ -1,1 +1,1 @@
-012709	2022-12-14T16:29:17	perf(core): avoid double close
+012710	2022-12-14T16:36:14	ci(cli): add schema version field
