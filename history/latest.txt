@@ -1,1 +1,1 @@
-012698	2022-12-14T14:04:26	build(core): move constants to module
+012699	2022-12-14T14:16:27	test(api): cache resolved config
