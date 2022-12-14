@@ -1,1 +1,1 @@
-012690	2022-12-14T11:11:37	style(config): normalise unicode input
+012691	2022-12-14T11:30:19	perf(runtime): batch writes before flush
