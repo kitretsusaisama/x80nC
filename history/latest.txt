@@ -1,1 +1,1 @@
-012699	2022-12-14T14:16:27	test(api): cache resolved config
+012700	2022-12-14T14:24:27	feat(api): guard against empty payload
