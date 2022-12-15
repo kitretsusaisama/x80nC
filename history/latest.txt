@@ -1,1 +1,1 @@
-012712	2022-12-14T17:32:29	chore(cli): remove dead branch
+012713	2022-12-15T12:12:05	style(core): batch writes before flush
