@@ -1,1 +1,1 @@
-012715	2022-12-15T15:11:47	ci(docs): pin dependency range
+012716	2022-12-15T19:07:15	build(store): guard against empty payload
