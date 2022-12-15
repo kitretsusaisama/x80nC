@@ -1,1 +1,1 @@
-012716	2022-12-15T19:07:15	build(store): guard against empty payload
+012717	2022-12-15T20:10:06	chore(build): move constants to module
