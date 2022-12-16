@@ -1,1 +1,1 @@
-012722	2022-12-16T11:30:17	docs(core): add regression test for parser
+012723	2022-12-16T11:52:56	chore(runtime): align naming with spec
