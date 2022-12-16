@@ -1,1 +1,1 @@
-012733	2022-12-16T14:00:04	perf(config): clean up unused imports
+012734	2022-12-16T14:02:46	build(store): extract shared serializer
