@@ -1,1 +1,1 @@
-012751	2022-12-16T17:27:36	build(deps): add structured log fields
+012752	2022-12-16T17:45:58	ci(store): add regression test for parser
