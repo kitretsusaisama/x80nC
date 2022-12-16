@@ -1,1 +1,1 @@
-012719	2022-12-16T10:50:36	chore(ui): add integration fixture
+012720	2022-12-16T11:01:27	refactor(build): surface parse errors early
