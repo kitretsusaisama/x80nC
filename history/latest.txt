@@ -1,1 +1,1 @@
-012737	2022-12-16T14:44:17	build(docs): add missing null check
+012738	2022-12-16T14:50:36	fix(store): add schema version field
