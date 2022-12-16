@@ -1,1 +1,1 @@
-012750	2022-12-16T17:11:08	docs(ui): document migration steps
+012751	2022-12-16T17:27:36	build(deps): add structured log fields
