@@ -1,1 +1,1 @@
-012742	2022-12-16T15:37:35	feat(ui): add regression test for parser
+012743	2022-12-16T15:53:27	docs(api): reduce allocation in hot loop
