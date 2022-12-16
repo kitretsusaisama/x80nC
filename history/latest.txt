@@ -1,1 +1,1 @@
-012724	2022-12-16T12:16:01	test(api): add schema version field
+012725	2022-12-16T12:18:37	ci(ui): add timeout to outbound call
