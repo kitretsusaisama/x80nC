@@ -1,1 +1,1 @@
-012734	2022-12-16T14:02:46	build(store): extract shared serializer
+012735	2022-12-16T14:16:55	ci(store): add timeout to outbound call
