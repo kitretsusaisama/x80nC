@@ -1,1 +1,1 @@
-012725	2022-12-16T12:18:37	ci(ui): add timeout to outbound call
+012726	2022-12-16T12:19:22	refactor(api): add integration fixture
