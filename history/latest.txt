@@ -1,1 +1,1 @@
-012729	2022-12-16T13:06:53	docs(docs): align naming with spec
+012730	2022-12-16T13:24:14	ci(core): surface parse errors early
