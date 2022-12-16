@@ -1,1 +1,1 @@
-012739	2022-12-16T15:03:06	build(runtime): document migration steps
+012740	2022-12-16T15:23:32	fix(cli): fix race in init order
