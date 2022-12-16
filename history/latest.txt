@@ -1,1 +1,1 @@
-012755	2022-12-16T18:30:20	style(docs): add regression test for parser
+012756	2022-12-16T18:36:01	perf(api): extract shared serializer
