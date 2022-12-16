@@ -1,1 +1,1 @@
-012736	2022-12-16T14:21:55	chore(cli): fix off-by-one in pagination
+012737	2022-12-16T14:44:17	build(docs): add missing null check
