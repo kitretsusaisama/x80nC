@@ -1,1 +1,1 @@
-012756	2022-12-16T18:36:01	perf(api): extract shared serializer
+012757	2022-12-16T18:58:18	style(config): move constants to module
