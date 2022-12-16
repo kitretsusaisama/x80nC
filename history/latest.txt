@@ -1,1 +1,1 @@
-012740	2022-12-16T15:23:32	fix(cli): fix race in init order
+012741	2022-12-16T15:30:54	build(build): replace magic number with constant
