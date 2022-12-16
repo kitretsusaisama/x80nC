@@ -1,1 +1,1 @@
-012741	2022-12-16T15:30:54	build(build): replace magic number with constant
+012742	2022-12-16T15:37:35	feat(ui): add regression test for parser
