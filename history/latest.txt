@@ -1,1 +1,1 @@
-012757	2022-12-16T18:58:18	style(config): move constants to module
+012758	2022-12-16T19:12:33	style(core): add schema version field
