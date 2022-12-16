@@ -1,1 +1,1 @@
-012738	2022-12-16T14:50:36	fix(store): add schema version field
+012739	2022-12-16T15:03:06	build(runtime): document migration steps
