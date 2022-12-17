@@ -1,1 +1,1 @@
-012767	2022-12-17T11:06:12	ci(store): pin dependency range
+012768	2022-12-17T12:02:13	fix(deps): bound queue growth
