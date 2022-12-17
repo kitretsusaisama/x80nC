@@ -1,1 +1,1 @@
-012774	2022-12-17T14:32:51	build(api): guard against empty payload
+012775	2022-12-17T14:33:43	ci(ui): add integration fixture
