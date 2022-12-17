@@ -1,1 +1,1 @@
-012773	2022-12-17T13:41:42	perf(api): make shutdown idempotent
+012774	2022-12-17T14:32:51	build(api): guard against empty payload
