@@ -1,0 +1,3 @@
+2022-12-17T13:41:42 perf(api)
+perf(api): make shutdown idempotent
+synthetic commit 12773/60000
