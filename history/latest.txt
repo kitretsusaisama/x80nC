@@ -1,1 +1,1 @@
-012766	2022-12-16T20:51:37	test(cli): fix off-by-one in pagination
+012767	2022-12-17T11:06:12	ci(store): pin dependency range
