@@ -1,1 +1,1 @@
-012777	2022-12-17T16:54:57	test(api): replace magic number with constant
+012778	2022-12-17T17:56:15	docs(api): batch writes before flush
