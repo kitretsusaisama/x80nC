@@ -1,1 +1,1 @@
-012825	2022-12-18T19:37:39	refactor(build): fix incorrect default
+012826	2022-12-18T19:41:11	docs(config): guard against empty payload
