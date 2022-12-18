@@ -1,1 +1,1 @@
-012791	2022-12-18T13:53:38	perf(build): guard against empty payload
+012792	2022-12-18T14:04:38	refactor(api): add missing null check
