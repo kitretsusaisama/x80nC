@@ -1,1 +1,1 @@
-012810	2022-12-18T17:01:49	style(api): make shutdown idempotent
+012811	2022-12-18T17:20:55	docs(store): add compat shim
