@@ -1,1 +1,1 @@
-012796	2022-12-18T14:46:06	feat(ui): simplify state machine
+012797	2022-12-18T14:54:21	style(ui): move constants to module
