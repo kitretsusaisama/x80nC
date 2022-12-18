@@ -1,1 +1,1 @@
-012820	2022-12-18T18:41:06	perf(build): make shutdown idempotent
+012821	2022-12-18T18:59:35	perf(build): drop deprecated option alias
