@@ -1,1 +1,1 @@
-012821	2022-12-18T18:59:35	perf(build): drop deprecated option alias
+012822	2022-12-18T19:13:06	ci(cli): fix incorrect default
