@@ -1,1 +1,1 @@
-012780	2022-12-18T12:07:16	refactor(core): cache resolved config
+012781	2022-12-18T12:10:52	chore(api): replace magic number with constant
