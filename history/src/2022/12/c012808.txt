@@ -1,0 +1,3 @@
+2022-12-18T16:39:44 feat(config)
+feat(config): extract shared serializer
+synthetic commit 12808/60000

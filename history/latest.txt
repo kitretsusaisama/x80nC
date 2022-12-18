@@ -1,1 +1,1 @@
-012807	2022-12-18T16:24:10	build(core): document error codes
+012808	2022-12-18T16:39:44	feat(config): extract shared serializer
