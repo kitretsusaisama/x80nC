@@ -1,1 +1,1 @@
-012797	2022-12-18T14:54:21	style(ui): move constants to module
+012798	2022-12-18T14:56:43	docs(ui): reduce allocation in hot loop
