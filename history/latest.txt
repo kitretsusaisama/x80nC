@@ -1,1 +1,1 @@
-012822	2022-12-18T19:13:06	ci(cli): fix incorrect default
+012823	2022-12-18T19:22:18	test(config): add missing null check
