@@ -1,0 +1,3 @@
+2022-12-18T15:42:40 fix(config)
+fix(config): replace magic number with constant
+synthetic commit 12803/60000
