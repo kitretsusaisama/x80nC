@@ -1,1 +1,1 @@
-012803	2022-12-18T15:42:40	fix(config): replace magic number with constant
+012804	2022-12-18T15:57:19	fix(api): document migration steps
