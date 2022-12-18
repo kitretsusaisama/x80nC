@@ -1,1 +1,1 @@
-012817	2022-12-18T18:22:30	docs(core): pin dependency range
+012818	2022-12-18T18:27:56	feat(cli): fix off-by-one in pagination
