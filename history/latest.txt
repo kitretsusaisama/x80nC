@@ -1,1 +1,1 @@
-012798	2022-12-18T14:56:43	docs(ui): reduce allocation in hot loop
+012799	2022-12-18T15:15:20	refactor(store): add missing null check
