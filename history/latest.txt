@@ -1,1 +1,1 @@
-012805	2022-12-18T16:07:49	perf(cli): cache resolved config
+012806	2022-12-18T16:20:56	test(cli): pin dependency range
