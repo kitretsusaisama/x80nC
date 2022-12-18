@@ -1,1 +1,1 @@
-012808	2022-12-18T16:39:44	feat(config): extract shared serializer
+012809	2022-12-18T16:44:45	feat(config): normalise unicode input
