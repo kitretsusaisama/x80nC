@@ -1,1 +1,1 @@
-012795	2022-12-18T14:37:51	docs(api): guard against empty payload
+012796	2022-12-18T14:46:06	feat(ui): simplify state machine
