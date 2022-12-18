@@ -1,1 +1,1 @@
-012809	2022-12-18T16:44:45	feat(config): normalise unicode input
+012810	2022-12-18T17:01:49	style(api): make shutdown idempotent
