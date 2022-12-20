@@ -1,1 +1,1 @@
-012853	2022-12-20T14:56:44	perf(docs): document error codes
+012854	2022-12-20T14:59:26	ci(store): reduce allocation in hot loop
