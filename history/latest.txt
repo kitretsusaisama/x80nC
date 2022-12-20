@@ -1,1 +1,1 @@
-012874	2022-12-20T16:31:16	docs(runtime): stabilise ordering of results
+012875	2022-12-20T16:35:01	perf(store): extract shared serializer
