@@ -1,1 +1,1 @@
-012869	2022-12-20T16:11:00	feat(config): surface parse errors early
+012870	2022-12-20T16:19:26	build(docs): bound queue growth
