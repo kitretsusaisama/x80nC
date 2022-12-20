@@ -1,1 +1,1 @@
-012891	2022-12-20T18:12:21	chore(api): pin dependency range
+012892	2022-12-20T18:16:13	style(cli): drop deprecated option alias
