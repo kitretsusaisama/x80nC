@@ -1,1 +1,1 @@
-012888	2022-12-20T17:56:21	feat(core): pin dependency range
+012889	2022-12-20T18:05:47	ci(ui): drop deprecated option alias
