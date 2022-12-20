@@ -1,1 +1,1 @@
-012863	2022-12-20T15:48:51	refactor(runtime): add schema version field
+012864	2022-12-20T15:51:30	chore(runtime): tighten input validation
