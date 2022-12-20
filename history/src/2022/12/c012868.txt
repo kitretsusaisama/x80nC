@@ -1,0 +1,3 @@
+2022-12-20T16:07:15 perf(cli)
+perf(cli): replace magic number with constant
+synthetic commit 12868/60000

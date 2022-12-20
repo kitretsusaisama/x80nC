@@ -1,1 +1,1 @@
-012867	2022-12-20T16:00:53	fix(ui): shorten critical section
+012868	2022-12-20T16:07:15	perf(cli): replace magic number with constant
