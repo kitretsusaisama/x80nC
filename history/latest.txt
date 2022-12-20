@@ -1,1 +1,1 @@
-012846	2022-12-20T14:23:02	fix(deps): simplify state machine
+012847	2022-12-20T14:25:29	feat(api): avoid double close
