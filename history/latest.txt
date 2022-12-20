@@ -1,1 +1,1 @@
-012843	2022-12-20T14:02:42	chore(deps): add retry backoff to client
+012844	2022-12-20T14:09:46	perf(docs): simplify state machine
