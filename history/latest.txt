@@ -1,1 +1,1 @@
-012875	2022-12-20T16:35:01	perf(store): extract shared serializer
+012876	2022-12-20T16:42:10	fix(ui): move constants to module
