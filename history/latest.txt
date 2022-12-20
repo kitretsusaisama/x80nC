@@ -1,1 +1,1 @@
-012857	2022-12-20T15:20:59	test(api): add guard for stale cursor
+012858	2022-12-20T15:25:06	test(docs): verify checksum before write
