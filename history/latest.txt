@@ -1,1 +1,1 @@
-012859	2022-12-20T15:33:06	test(ui): fix race in init order
+012860	2022-12-20T15:35:07	ci(cli): fix race in init order
