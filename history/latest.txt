@@ -1,1 +1,1 @@
-012854	2022-12-20T14:59:26	ci(store): reduce allocation in hot loop
+012855	2022-12-20T15:08:17	style(cli): pin dependency range
