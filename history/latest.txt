@@ -1,1 +1,1 @@
-012865	2022-12-20T15:55:03	fix(deps): add bench for sort path
+012866	2022-12-20T15:58:37	ci(config): reduce allocation in hot loop
