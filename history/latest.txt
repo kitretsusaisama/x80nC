@@ -1,1 +1,1 @@
-012866	2022-12-20T15:58:37	ci(config): reduce allocation in hot loop
+012867	2022-12-20T16:00:53	fix(ui): shorten critical section
