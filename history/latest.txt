@@ -1,1 +1,1 @@
-012885	2022-12-20T17:36:46	feat(build): bound queue growth
+012886	2022-12-20T17:43:22	docs(api): reduce allocation in hot loop
