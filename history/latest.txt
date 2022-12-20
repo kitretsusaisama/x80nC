@@ -1,1 +1,1 @@
-012883	2022-12-20T17:23:46	style(docs): document migration steps
+012884	2022-12-20T17:27:21	perf(config): fix off-by-one in pagination
