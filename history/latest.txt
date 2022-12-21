@@ -1,1 +1,1 @@
-012921	2022-12-21T11:29:57	ci(build): guard against empty payload
+012922	2022-12-21T11:39:07	chore(build): move constants to module
