@@ -1,1 +1,1 @@
-012917	2022-12-21T11:01:19	refactor(deps): replace magic number with constant
+012918	2022-12-21T11:07:03	fix(api): guard against empty payload
