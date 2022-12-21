@@ -1,0 +1,3 @@
+2022-12-21T17:37:06 perf(runtime)
+perf(runtime): replace magic number with constant
+synthetic commit 12965/60000

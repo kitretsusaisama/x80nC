@@ -1,1 +1,1 @@
-012964	2022-12-21T17:20:55	build(config): add regression test for parser
+012965	2022-12-21T17:37:06	perf(runtime): replace magic number with constant
