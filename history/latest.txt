@@ -1,1 +1,1 @@
-012965	2022-12-21T17:37:06	perf(runtime): replace magic number with constant
+012966	2022-12-21T17:40:20	perf(api): add compat shim
