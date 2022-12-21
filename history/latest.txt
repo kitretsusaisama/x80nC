@@ -1,1 +1,1 @@
-012938	2022-12-21T13:54:40	chore(store): replace magic number with constant
+012939	2022-12-21T14:04:30	style(api): add structured log fields
