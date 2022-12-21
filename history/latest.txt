@@ -1,1 +1,1 @@
-012951	2022-12-21T15:31:10	chore(config): verify checksum before write
+012952	2022-12-21T15:43:28	test(cli): collapse duplicate helpers
