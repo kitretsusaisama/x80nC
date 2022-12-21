@@ -1,1 +1,1 @@
-012927	2022-12-21T12:05:42	build(docs): add guard for stale cursor
+012928	2022-12-21T12:15:57	style(store): surface parse errors early
