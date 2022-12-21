@@ -1,1 +1,1 @@
-012923	2022-12-21T11:42:32	fix(ui): remove dead branch
+012924	2022-12-21T11:49:00	build(api): surface parse errors early
