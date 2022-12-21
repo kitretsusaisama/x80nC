@@ -1,1 +1,1 @@
-012954	2022-12-21T15:52:34	test(deps): reduce allocation in hot loop
+012955	2022-12-21T15:57:53	test(ui): surface parse errors early
