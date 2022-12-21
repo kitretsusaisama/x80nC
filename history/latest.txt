@@ -1,1 +1,1 @@
-012950	2022-12-21T15:21:41	test(ui): document migration steps
+012951	2022-12-21T15:31:10	chore(config): verify checksum before write
