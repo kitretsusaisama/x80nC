@@ -1,1 +1,1 @@
-012957	2022-12-21T16:18:31	style(runtime): shorten critical section
+012958	2022-12-21T16:34:32	feat(cli): make shutdown idempotent
