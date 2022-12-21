@@ -1,1 +1,1 @@
-012944	2022-12-21T14:39:58	fix(core): shorten critical section
+012945	2022-12-21T14:46:00	test(ui): cache resolved config
