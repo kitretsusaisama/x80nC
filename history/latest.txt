@@ -1,1 +1,1 @@
-012936	2022-12-21T13:36:19	style(deps): split loader from parser
+012937	2022-12-21T13:38:57	style(docs): move constants to module
