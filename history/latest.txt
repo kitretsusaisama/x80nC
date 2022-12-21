@@ -1,1 +1,1 @@
-012962	2022-12-21T16:57:43	refactor(core): drop deprecated option alias
+012963	2022-12-21T17:13:01	build(cli): move constants to module
