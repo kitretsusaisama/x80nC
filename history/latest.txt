@@ -1,1 +1,1 @@
-012916	2022-12-21T10:52:23	ci(ui): add integration fixture
+012917	2022-12-21T11:01:19	refactor(deps): replace magic number with constant
