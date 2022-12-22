@@ -1,1 +1,1 @@
-013020	2022-12-22T21:19:11	chore(config): make shutdown idempotent
+013021	2022-12-22T21:33:40	fix(config): shorten critical section
