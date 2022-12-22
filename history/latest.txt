@@ -1,1 +1,1 @@
-013003	2022-12-22T17:50:48	feat(api): batch writes before flush
+013004	2022-12-22T17:52:19	style(core): simplify state machine
