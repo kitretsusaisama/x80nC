@@ -1,0 +1,3 @@
+2022-12-22T20:24:23 ci(core)
+ci(core): add missing null check
+synthetic commit 13016/60000

@@ -1,1 +1,1 @@
-013015	2022-12-22T20:20:21	perf(store): document error codes
+013016	2022-12-22T20:24:23	ci(core): add missing null check
