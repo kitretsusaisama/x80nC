@@ -1,0 +1,3 @@
+2022-12-22T16:21:34 fix(config)
+fix(config): extract shared serializer
+synthetic commit 12998/60000

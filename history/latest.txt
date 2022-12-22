@@ -1,1 +1,1 @@
-012997	2022-12-22T16:19:18	style(ui): align naming with spec
+012998	2022-12-22T16:21:34	fix(config): extract shared serializer
