@@ -1,1 +1,1 @@
-013021	2022-12-22T21:33:40	fix(config): shorten critical section
+013022	2022-12-22T21:43:00	ci(cli): batch writes before flush
