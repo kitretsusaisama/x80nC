@@ -1,1 +1,1 @@
-013005	2022-12-22T17:54:57	test(config): align naming with spec
+013006	2022-12-22T18:11:36	fix(config): batch writes before flush
