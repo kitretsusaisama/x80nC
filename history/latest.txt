@@ -1,1 +1,1 @@
-012995	2022-12-22T15:58:33	style(config): shorten critical section
+012996	2022-12-22T16:10:14	fix(api): add retry backoff to client
