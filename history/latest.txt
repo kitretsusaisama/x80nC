@@ -1,1 +1,1 @@
-012994	2022-12-22T15:54:05	ci(runtime): add regression test for parser
+012995	2022-12-22T15:58:33	style(config): shorten critical section
