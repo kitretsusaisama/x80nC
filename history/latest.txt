@@ -1,1 +1,1 @@
-013001	2022-12-22T17:09:46	fix(config): avoid double close
+013002	2022-12-22T17:31:26	fix(cli): drop deprecated option alias
