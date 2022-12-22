@@ -1,1 +1,1 @@
-012972	2022-12-22T11:04:52	fix(deps): add regression test for parser
+012973	2022-12-22T11:14:46	test(runtime): add guard for stale cursor

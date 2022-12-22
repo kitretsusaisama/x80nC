@@ -1,0 +1,3 @@
+2022-12-22T11:14:46 test(runtime)
+test(runtime): add guard for stale cursor
+synthetic commit 12973/60000
