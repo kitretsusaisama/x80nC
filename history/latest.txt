@@ -1,1 +1,1 @@
-012966	2022-12-21T17:40:20	perf(api): add compat shim
+012967	2022-12-22T10:03:13	fix(core): verify checksum before write
