@@ -1,1 +1,1 @@
-013008	2022-12-22T18:26:55	ci(ui): simplify state machine
+013009	2022-12-22T18:47:55	perf(store): drop deprecated option alias
