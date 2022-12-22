@@ -1,1 +1,1 @@
-012979	2022-12-22T12:46:39	perf(store): remove dead branch
+012980	2022-12-22T13:01:25	style(ui): make shutdown idempotent
