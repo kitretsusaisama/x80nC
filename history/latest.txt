@@ -1,1 +1,1 @@
-013002	2022-12-22T17:31:26	fix(cli): drop deprecated option alias
+013003	2022-12-22T17:50:48	feat(api): batch writes before flush
