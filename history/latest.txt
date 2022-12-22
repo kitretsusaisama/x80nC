@@ -1,1 +1,1 @@
-012998	2022-12-22T16:21:34	fix(config): extract shared serializer
+012999	2022-12-22T16:26:27	build(docs): move constants to module
