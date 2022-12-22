@@ -1,1 +1,1 @@
-013019	2022-12-22T21:18:26	test(core): align naming with spec
+013020	2022-12-22T21:19:11	chore(config): make shutdown idempotent
