@@ -1,1 +1,1 @@
-012974	2022-12-22T11:29:20	refactor(runtime): remove dead branch
+012975	2022-12-22T11:46:40	build(core): make shutdown idempotent
