@@ -1,1 +1,1 @@
-012992	2022-12-22T15:36:40	feat(build): bound queue growth
+012993	2022-12-22T15:41:26	style(config): add retry backoff to client
