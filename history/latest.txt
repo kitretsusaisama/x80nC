@@ -1,1 +1,1 @@
-013006	2022-12-22T18:11:36	fix(config): batch writes before flush
+013007	2022-12-22T18:18:24	refactor(cli): add missing null check
