@@ -1,1 +1,1 @@
-013000	2022-12-22T16:49:37	chore(ui): split loader from parser
+013001	2022-12-22T17:09:46	fix(config): avoid double close
