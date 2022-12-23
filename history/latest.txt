@@ -1,1 +1,1 @@
-013035	2022-12-23T21:28:45	feat(store): batch writes before flush
+013036	2022-12-23T22:52:06	style(build): add missing null check
