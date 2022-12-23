@@ -1,1 +1,1 @@
-013026	2022-12-23T12:57:03	ci(deps): add retry backoff to client
+013027	2022-12-23T13:19:02	chore(deps): add structured log fields
