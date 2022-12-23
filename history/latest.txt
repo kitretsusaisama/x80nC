@@ -1,1 +1,1 @@
-013034	2022-12-23T19:58:26	docs(config): simplify state machine
+013035	2022-12-23T21:28:45	feat(store): batch writes before flush
