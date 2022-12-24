@@ -1,1 +1,1 @@
-013038	2022-12-24T11:49:55	feat(cli): normalise unicode input
+013039	2022-12-24T14:31:13	chore(build): fix race in init order
