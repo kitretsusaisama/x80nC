@@ -1,1 +1,1 @@
-013042	2022-12-24T20:50:49	chore(core): cache resolved config
+013043	2022-12-25T12:17:18	fix(build): move constants to module
