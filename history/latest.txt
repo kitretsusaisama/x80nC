@@ -1,1 +1,1 @@
-013043	2022-12-25T12:17:18	fix(build): move constants to module
+013044	2022-12-25T13:13:10	chore(config): reduce allocation in hot loop
