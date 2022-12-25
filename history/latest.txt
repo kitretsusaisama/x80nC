@@ -1,1 +1,1 @@
-013046	2022-12-25T14:08:28	refactor(runtime): extract shared serializer
+013047	2022-12-25T14:43:08	feat(docs): add integration fixture
