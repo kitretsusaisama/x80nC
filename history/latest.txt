@@ -1,1 +1,1 @@
-013058	2022-12-26T15:43:48	build(config): split loader from parser
+013059	2022-12-26T17:01:23	fix(build): guard against empty payload
