@@ -1,1 +1,1 @@
-013068	2022-12-27T13:20:05	chore(docs): guard against empty payload
+013069	2022-12-27T13:26:32	fix(cli): surface parse errors early
