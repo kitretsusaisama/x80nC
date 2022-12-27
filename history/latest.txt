@@ -1,1 +1,1 @@
-013122	2022-12-27T18:59:08	style(core): fix race in init order
+013123	2022-12-27T19:07:14	style(docs): extract shared serializer
