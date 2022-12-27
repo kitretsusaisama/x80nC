@@ -1,1 +1,1 @@
-013079	2022-12-27T14:49:47	perf(store): simplify state machine
+013080	2022-12-27T14:56:26	build(core): surface parse errors early
