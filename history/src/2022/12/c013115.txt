@@ -1,0 +1,3 @@
+2022-12-27T18:15:46 perf(docs)
+perf(docs): add regression test for parser
+synthetic commit 13115/60000
