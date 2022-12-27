@@ -1,1 +1,1 @@
-013132	2022-12-27T20:14:38	perf(api): replace magic number with constant
+013133	2022-12-27T20:24:00	feat(deps): add retry backoff to client
