@@ -1,1 +1,1 @@
-013103	2022-12-27T17:05:04	chore(build): shorten critical section
+013104	2022-12-27T17:11:41	docs(runtime): move constants to module
