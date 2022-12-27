@@ -1,1 +1,1 @@
-013101	2022-12-27T16:52:40	feat(deps): align naming with spec
+013102	2022-12-27T16:58:28	chore(config): add timeout to outbound call
