@@ -1,1 +1,1 @@
-013111	2022-12-27T17:48:20	ci(cli): guard against empty payload
+013112	2022-12-27T17:59:50	feat(ui): add integration fixture
