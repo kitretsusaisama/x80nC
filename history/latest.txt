@@ -1,1 +1,1 @@
-013100	2022-12-27T16:49:27	refactor(core): bound queue growth
+013101	2022-12-27T16:52:40	feat(deps): align naming with spec
