@@ -1,1 +1,1 @@
-013074	2022-12-27T14:12:30	build(ui): fix race in init order
+013075	2022-12-27T14:22:23	fix(api): add guard for stale cursor
