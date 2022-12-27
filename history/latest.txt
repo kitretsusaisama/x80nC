@@ -1,1 +1,1 @@
-013060	2022-12-26T19:26:58	style(cli): guard against empty payload
+013061	2022-12-27T12:39:04	ci(config): align naming with spec
