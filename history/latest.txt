@@ -1,1 +1,1 @@
-013069	2022-12-27T13:26:32	fix(cli): surface parse errors early
+013070	2022-12-27T13:38:49	ci(deps): add compat shim
