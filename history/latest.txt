@@ -1,1 +1,1 @@
-013067	2022-12-27T13:12:03	fix(build): verify checksum before write
+013068	2022-12-27T13:20:05	chore(docs): guard against empty payload
