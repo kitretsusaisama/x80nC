@@ -1,1 +1,1 @@
-013089	2022-12-27T15:39:45	build(store): fix incorrect default
+013090	2022-12-27T15:40:53	style(build): add missing null check
