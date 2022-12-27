@@ -1,1 +1,1 @@
-013099	2022-12-27T16:40:51	ci(api): extract shared serializer
+013100	2022-12-27T16:49:27	refactor(core): bound queue growth
