@@ -1,1 +1,1 @@
-013117	2022-12-27T18:24:00	style(build): fix race in init order
+013118	2022-12-27T18:35:11	perf(store): extract shared serializer
