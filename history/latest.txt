@@ -1,1 +1,1 @@
-013098	2022-12-27T16:33:22	test(store): add structured log fields
+013099	2022-12-27T16:40:51	ci(api): extract shared serializer
