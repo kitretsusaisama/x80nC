@@ -1,1 +1,1 @@
-013063	2022-12-27T12:52:43	fix(cli): avoid double close
+013064	2022-12-27T13:00:26	ci(ui): shorten critical section
