@@ -1,1 +1,1 @@
-013138	2022-12-28T11:55:14	build(cli): add schema version field
+013139	2022-12-28T12:06:40	feat(cli): align naming with spec
