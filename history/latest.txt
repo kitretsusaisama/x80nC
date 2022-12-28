@@ -1,1 +1,1 @@
-013160	2022-12-28T14:27:25	fix(config): add bench for sort path
+013161	2022-12-28T14:31:40	feat(build): tighten input validation
