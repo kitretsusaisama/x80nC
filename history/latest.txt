@@ -1,1 +1,1 @@
-013139	2022-12-28T12:06:40	feat(cli): align naming with spec
+013140	2022-12-28T12:08:45	docs(docs): extract shared serializer
