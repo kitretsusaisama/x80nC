@@ -1,1 +1,1 @@
-013163	2022-12-28T14:49:17	feat(api): drop deprecated option alias
+013164	2022-12-28T14:51:10	test(cli): extract shared serializer
