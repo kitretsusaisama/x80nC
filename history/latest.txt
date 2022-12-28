@@ -1,1 +1,1 @@
-013196	2022-12-28T18:15:25	chore(cli): shorten critical section
+013197	2022-12-28T18:21:08	fix(build): add retry backoff to client
