@@ -1,1 +1,1 @@
-013151	2022-12-28T13:29:18	fix(cli): split loader from parser
+013152	2022-12-28T13:30:49	build(api): surface parse errors early

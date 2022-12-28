@@ -1,0 +1,3 @@
+2022-12-28T13:30:49 build(api)
+build(api): surface parse errors early
+synthetic commit 13152/60000
