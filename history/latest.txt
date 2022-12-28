@@ -1,1 +1,1 @@
-013199	2022-12-28T18:41:32	perf(store): simplify state machine
+013200	2022-12-28T18:51:58	perf(core): guard against empty payload
