@@ -1,1 +1,1 @@
-013153	2022-12-28T13:37:00	chore(ui): add guard for stale cursor
+013154	2022-12-28T13:39:14	perf(ui): add retry backoff to client
