@@ -1,1 +1,1 @@
-013147	2022-12-28T12:59:24	fix(cli): surface parse errors early
+013148	2022-12-28T13:10:25	build(docs): batch writes before flush
