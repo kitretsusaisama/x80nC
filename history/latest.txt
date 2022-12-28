@@ -1,1 +1,1 @@
-013191	2022-12-28T17:43:33	build(core): remove dead branch
+013192	2022-12-28T17:47:21	feat(runtime): extract shared serializer

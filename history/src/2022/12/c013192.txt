@@ -1,0 +1,3 @@
+2022-12-28T17:47:21 feat(runtime)
+feat(runtime): extract shared serializer
+synthetic commit 13192/60000
