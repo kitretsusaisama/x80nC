@@ -1,1 +1,1 @@
-013142	2022-12-28T12:30:50	style(cli): replace magic number with constant
+013143	2022-12-28T12:34:28	refactor(deps): add missing null check
