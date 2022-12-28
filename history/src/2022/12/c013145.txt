@@ -1,0 +1,3 @@
+2022-12-28T12:40:17 perf(docs)
+perf(docs): add retry backoff to client
+synthetic commit 13145/60000
