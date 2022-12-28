@@ -1,1 +1,1 @@
-013135	2022-12-27T20:45:02	feat(core): move constants to module
+013136	2022-12-28T11:37:07	test(config): align naming with spec
