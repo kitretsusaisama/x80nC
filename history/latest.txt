@@ -1,1 +1,1 @@
-013198	2022-12-28T18:28:35	perf(core): extract shared serializer
+013199	2022-12-28T18:41:32	perf(store): simplify state machine
