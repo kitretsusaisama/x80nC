@@ -1,1 +1,1 @@
-013146	2022-12-28T12:49:03	style(core): bound queue growth
+013147	2022-12-28T12:59:24	fix(cli): surface parse errors early
