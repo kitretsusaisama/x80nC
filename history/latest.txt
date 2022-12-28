@@ -1,1 +1,1 @@
-013149	2022-12-28T13:18:14	style(ui): bound queue growth
+013150	2022-12-28T13:26:12	chore(store): move constants to module
