@@ -1,1 +1,1 @@
-013162	2022-12-28T14:41:18	feat(store): stabilise ordering of results
+013163	2022-12-28T14:49:17	feat(api): drop deprecated option alias
