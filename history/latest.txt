@@ -1,1 +1,1 @@
-013152	2022-12-28T13:30:49	build(api): surface parse errors early
+013153	2022-12-28T13:37:00	chore(ui): add guard for stale cursor
