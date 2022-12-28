@@ -1,1 +1,1 @@
-013158	2022-12-28T14:09:15	style(deps): simplify state machine
+013159	2022-12-28T14:20:05	docs(config): extract shared serializer
