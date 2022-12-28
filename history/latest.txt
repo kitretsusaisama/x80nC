@@ -1,1 +1,1 @@
-013172	2022-12-28T15:53:35	docs(cli): fix off-by-one in pagination
+013173	2022-12-28T15:56:44	ci(api): reduce allocation in hot loop
