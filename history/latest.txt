@@ -1,1 +1,1 @@
-013175	2022-12-28T16:07:16	test(core): stabilise ordering of results
+013176	2022-12-28T16:14:09	test(cli): simplify state machine
