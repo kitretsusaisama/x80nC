@@ -1,1 +1,1 @@
-013203	2022-12-28T19:16:51	build(cli): avoid double close
+013204	2022-12-28T19:23:45	ci(deps): add retry backoff to client
