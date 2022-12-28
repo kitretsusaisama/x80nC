@@ -1,1 +1,1 @@
-013197	2022-12-28T18:21:08	fix(build): add retry backoff to client
+013198	2022-12-28T18:28:35	perf(core): extract shared serializer
