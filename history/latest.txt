@@ -1,1 +1,1 @@
-013185	2022-12-28T17:08:54	ci(runtime): cache resolved config
+013186	2022-12-28T17:10:15	chore(runtime): simplify state machine
