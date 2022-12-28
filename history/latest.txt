@@ -1,1 +1,1 @@
-013141	2022-12-28T12:19:16	feat(core): replace magic number with constant
+013142	2022-12-28T12:30:50	style(cli): replace magic number with constant
