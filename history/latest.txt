@@ -1,1 +1,1 @@
-013200	2022-12-28T18:51:58	perf(core): guard against empty payload
+013201	2022-12-28T19:00:35	chore(build): move constants to module
