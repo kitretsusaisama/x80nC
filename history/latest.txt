@@ -1,1 +1,1 @@
-013241	2022-12-29T17:51:10	build(api): align naming with spec
+013242	2022-12-29T18:01:32	style(store): add schema version field
