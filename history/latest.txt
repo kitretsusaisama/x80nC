@@ -1,1 +1,1 @@
-013212	2022-12-29T13:49:51	style(runtime): drop deprecated option alias
+013213	2022-12-29T13:58:20	style(store): document migration steps
