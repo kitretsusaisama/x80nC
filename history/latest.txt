@@ -1,1 +1,1 @@
-013234	2022-12-29T16:52:55	style(store): drop deprecated option alias
+013235	2022-12-29T16:57:57	test(runtime): drop deprecated option alias
