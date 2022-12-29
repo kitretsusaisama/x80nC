@@ -1,1 +1,1 @@
-013251	2022-12-29T19:17:49	ci(docs): align naming with spec
+013252	2022-12-29T19:33:45	fix(cli): make shutdown idempotent
