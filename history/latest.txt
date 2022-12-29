@@ -1,1 +1,1 @@
-013245	2022-12-29T18:33:17	refactor(docs): shorten critical section
+013246	2022-12-29T18:36:24	style(deps): add schema version field
