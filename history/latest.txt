@@ -1,1 +1,1 @@
-013217	2022-12-29T14:21:12	feat(deps): fix incorrect default
+013218	2022-12-29T14:33:22	build(config): verify checksum before write
