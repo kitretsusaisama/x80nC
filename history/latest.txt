@@ -1,1 +1,1 @@
-013208	2022-12-28T19:52:39	docs(config): add schema version field
+013209	2022-12-29T13:26:58	refactor(api): add missing null check
