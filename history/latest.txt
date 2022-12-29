@@ -1,1 +1,1 @@
-013220	2022-12-29T14:57:30	chore(store): add integration fixture
+013221	2022-12-29T15:11:41	refactor(docs): batch writes before flush
