@@ -1,1 +1,1 @@
-013248	2022-12-29T18:54:59	fix(api): align naming with spec
+013249	2022-12-29T19:00:35	docs(store): add timeout to outbound call
