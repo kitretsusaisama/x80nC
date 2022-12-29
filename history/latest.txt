@@ -1,1 +1,1 @@
-013222	2022-12-29T15:24:33	fix(docs): simplify state machine
+013223	2022-12-29T15:28:53	refactor(config): split loader from parser
