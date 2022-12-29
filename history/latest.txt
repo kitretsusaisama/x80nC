@@ -1,1 +1,1 @@
-013221	2022-12-29T15:11:41	refactor(docs): batch writes before flush
+013222	2022-12-29T15:24:33	fix(docs): simplify state machine
