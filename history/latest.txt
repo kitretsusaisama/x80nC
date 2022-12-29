@@ -1,1 +1,1 @@
-013233	2022-12-29T16:48:23	fix(api): fix off-by-one in pagination
+013234	2022-12-29T16:52:55	style(store): drop deprecated option alias
