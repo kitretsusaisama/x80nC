@@ -1,1 +1,1 @@
-013210	2022-12-29T13:33:36	chore(ui): fix incorrect default
+013211	2022-12-29T13:38:44	ci(deps): replace magic number with constant
