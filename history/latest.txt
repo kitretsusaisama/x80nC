@@ -1,1 +1,1 @@
-013247	2022-12-29T18:43:02	test(api): move constants to module
+013248	2022-12-29T18:54:59	fix(api): align naming with spec
