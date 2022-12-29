@@ -1,1 +1,1 @@
-013239	2022-12-29T17:31:03	build(cli): drop deprecated option alias
+013240	2022-12-29T17:38:51	fix(deps): drop deprecated option alias
