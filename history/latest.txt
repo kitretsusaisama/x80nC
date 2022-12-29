@@ -1,1 +1,1 @@
-013238	2022-12-29T17:23:49	build(cli): add regression test for parser
+013239	2022-12-29T17:31:03	build(cli): drop deprecated option alias

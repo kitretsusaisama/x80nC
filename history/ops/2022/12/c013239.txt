@@ -1,0 +1,3 @@
+2022-12-29T17:31:03 build(cli)
+build(cli): drop deprecated option alias
+synthetic commit 13239/60000
