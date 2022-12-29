@@ -1,1 +1,1 @@
-013230	2022-12-29T16:27:51	docs(api): guard against empty payload
+013231	2022-12-29T16:34:20	ci(config): document error codes
