@@ -1,1 +1,1 @@
-013252	2022-12-29T19:33:45	fix(cli): make shutdown idempotent
+013253	2022-12-29T19:38:24	docs(ui): add compat shim
