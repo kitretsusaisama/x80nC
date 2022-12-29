@@ -1,1 +1,1 @@
-013240	2022-12-29T17:38:51	fix(deps): drop deprecated option alias
+013241	2022-12-29T17:51:10	build(api): align naming with spec
