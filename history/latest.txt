@@ -1,1 +1,1 @@
-013260	2022-12-30T15:02:15	perf(deps): harden path normalisation
+013261	2022-12-30T15:41:07	test(build): extract shared serializer
