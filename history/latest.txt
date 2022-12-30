@@ -1,1 +1,1 @@
-013264	2022-12-30T19:11:51	docs(api): add guard for stale cursor
+013265	2022-12-30T19:43:10	style(api): fix off-by-one in pagination
