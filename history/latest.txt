@@ -1,1 +1,1 @@
-013292	2022-12-31T19:38:22	docs(ui): batch writes before flush
+013293	2022-12-31T19:48:05	perf(config): align naming with spec
