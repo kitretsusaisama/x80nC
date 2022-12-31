@@ -1,1 +1,1 @@
-013298	2022-12-31T21:51:24	fix(runtime): add bench for sort path
+013299	2022-12-31T22:01:23	style(cli): fix race in init order
