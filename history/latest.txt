@@ -1,1 +1,1 @@
-013296	2022-12-31T20:41:07	perf(runtime): move constants to module
+013297	2022-12-31T21:17:26	style(runtime): add guard for stale cursor
