@@ -1,1 +1,1 @@
-013293	2022-12-31T19:48:05	perf(config): align naming with spec
+013294	2022-12-31T20:24:43	build(config): surface parse errors early
