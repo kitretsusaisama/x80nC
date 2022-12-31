@@ -1,1 +1,1 @@
-013290	2022-12-31T19:06:30	feat(deps): replace magic number with constant
+013291	2022-12-31T19:19:55	perf(deps): pin dependency range
