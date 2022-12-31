@@ -1,1 +1,1 @@
-013280	2022-12-31T15:09:30	fix(store): fix race in init order
+013281	2022-12-31T15:16:43	perf(config): shorten critical section
