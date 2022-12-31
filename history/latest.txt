@@ -1,1 +1,1 @@
-013277	2022-12-31T14:45:32	feat(cli): avoid double close
+013278	2022-12-31T14:57:51	refactor(config): add guard for stale cursor
