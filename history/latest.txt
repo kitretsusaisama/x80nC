@@ -1,1 +1,1 @@
-013274	2022-12-31T13:25:35	test(store): avoid double close
+013275	2022-12-31T13:56:22	build(api): surface parse errors early
