@@ -1,1 +1,1 @@
-013285	2022-12-31T16:53:37	style(runtime): extract shared serializer
+013286	2022-12-31T17:20:46	chore(cli): add structured log fields
