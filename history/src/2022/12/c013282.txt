@@ -1,0 +1,3 @@
+2022-12-31T15:23:31 style(build)
+style(build): move constants to module
+synthetic commit 13282/60000

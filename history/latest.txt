@@ -1,1 +1,1 @@
-013281	2022-12-31T15:16:43	perf(config): shorten critical section
+013282	2022-12-31T15:23:31	style(build): move constants to module
