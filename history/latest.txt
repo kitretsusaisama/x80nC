@@ -1,1 +1,1 @@
-013284	2022-12-31T16:26:49	refactor(deps): clean up unused imports
+013285	2022-12-31T16:53:37	style(runtime): extract shared serializer
