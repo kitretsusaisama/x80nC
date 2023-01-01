@@ -1,1 +1,1 @@
-013305	2023-01-01T19:04:34	feat(ui): drop deprecated option alias
+013306	2023-01-01T19:42:11	refactor(api): drop deprecated option alias
