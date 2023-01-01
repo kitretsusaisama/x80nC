@@ -1,1 +1,1 @@
-013300	2023-01-01T12:20:42	test(docs): stabilise ordering of results
+013301	2023-01-01T13:57:35	fix(core): make shutdown idempotent
