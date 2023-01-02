@@ -1,1 +1,1 @@
-013341	2023-01-02T20:03:18	docs(docs): replace magic number with constant
+013342	2023-01-02T20:19:27	ci(core): add timeout to outbound call
