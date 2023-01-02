@@ -1,1 +1,1 @@
-013327	2023-01-02T16:17:32	refactor(ui): add structured log fields
+013328	2023-01-02T16:25:58	feat(api): align naming with spec
