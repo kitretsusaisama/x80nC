@@ -1,1 +1,1 @@
-013342	2023-01-02T20:19:27	ci(core): add timeout to outbound call
+013343	2023-01-02T20:37:52	feat(config): make shutdown idempotent
