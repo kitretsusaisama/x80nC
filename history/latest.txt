@@ -1,1 +1,1 @@
-013317	2023-01-02T12:35:52	test(ui): add structured log fields
+013318	2023-01-02T12:59:22	refactor(store): surface parse errors early
