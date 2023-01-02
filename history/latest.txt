@@ -1,1 +1,1 @@
-013325	2023-01-02T15:31:20	feat(deps): replace magic number with constant
+013326	2023-01-02T16:06:08	build(api): document error codes
