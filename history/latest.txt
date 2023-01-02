@@ -1,1 +1,1 @@
-013326	2023-01-02T16:06:08	build(api): document error codes
+013327	2023-01-02T16:17:32	refactor(ui): add structured log fields
