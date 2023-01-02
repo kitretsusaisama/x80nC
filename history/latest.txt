@@ -1,1 +1,1 @@
-013330	2023-01-02T16:50:07	feat(deps): avoid double close
+013331	2023-01-02T17:20:26	ci(store): cache resolved config
