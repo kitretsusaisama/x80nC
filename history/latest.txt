@@ -1,1 +1,1 @@
-013340	2023-01-02T19:45:13	style(docs): add compat shim
+013341	2023-01-02T20:03:18	docs(docs): replace magic number with constant
