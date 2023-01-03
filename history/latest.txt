@@ -1,1 +1,1 @@
-013390	2023-01-03T17:16:28	ci(cli): verify checksum before write
+013391	2023-01-03T17:30:57	ci(store): verify checksum before write
