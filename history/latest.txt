@@ -1,1 +1,1 @@
-013356	2023-01-03T12:23:29	chore(build): pin dependency range
+013357	2023-01-03T12:26:21	test(store): add compat shim
