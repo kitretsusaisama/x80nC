@@ -1,1 +1,1 @@
-013391	2023-01-03T17:30:57	ci(store): verify checksum before write
+013392	2023-01-03T17:37:32	fix(ui): tighten input validation
