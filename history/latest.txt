@@ -1,1 +1,1 @@
-013377	2023-01-03T15:19:07	ci(store): extract shared serializer
+013378	2023-01-03T15:35:38	perf(core): add integration fixture
