@@ -1,1 +1,1 @@
-013369	2023-01-03T14:02:13	build(config): collapse duplicate helpers
+013370	2023-01-03T14:12:53	docs(store): surface parse errors early
