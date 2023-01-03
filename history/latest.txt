@@ -1,1 +1,1 @@
-013387	2023-01-03T16:46:21	docs(config): simplify state machine
+013388	2023-01-03T16:47:46	build(store): surface parse errors early
