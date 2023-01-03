@@ -1,1 +1,1 @@
-013380	2023-01-03T15:53:46	feat(build): avoid double close
+013381	2023-01-03T16:02:58	refactor(core): add retry backoff to client
