@@ -1,1 +1,1 @@
-013393	2023-01-03T17:42:15	style(api): add compat shim
+013394	2023-01-03T17:48:29	docs(config): batch writes before flush
