@@ -1,1 +1,1 @@
-013379	2023-01-03T15:45:15	docs(docs): drop deprecated option alias
+013380	2023-01-03T15:53:46	feat(build): avoid double close
