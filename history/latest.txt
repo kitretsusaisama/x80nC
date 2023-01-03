@@ -1,1 +1,1 @@
-013385	2023-01-03T16:26:20	chore(runtime): fix incorrect default
+013386	2023-01-03T16:35:21	style(runtime): batch writes before flush
