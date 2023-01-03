@@ -1,1 +1,1 @@
-013371	2023-01-03T14:19:36	chore(core): drop deprecated option alias
+013372	2023-01-03T14:25:15	fix(runtime): document error codes
