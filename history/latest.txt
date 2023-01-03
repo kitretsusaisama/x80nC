@@ -1,1 +1,1 @@
-013353	2023-01-03T11:48:33	ci(cli): cache resolved config
+013354	2023-01-03T11:57:06	refactor(cli): add regression test for parser
