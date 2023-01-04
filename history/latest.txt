@@ -1,1 +1,1 @@
-013397	2023-01-04T10:14:37	refactor(store): add regression test for parser
+013398	2023-01-04T10:49:05	fix(cli): add guard for stale cursor
