@@ -1,1 +1,1 @@
-013417	2023-01-04T19:45:52	style(api): align naming with spec
+013418	2023-01-04T20:21:00	chore(build): verify checksum before write
