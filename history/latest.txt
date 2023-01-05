@@ -1,1 +1,1 @@
-013426	2023-01-05T18:11:40	docs(store): replace magic number with constant
+013427	2023-01-05T19:10:29	perf(runtime): normalise unicode input
