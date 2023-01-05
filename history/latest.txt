@@ -1,1 +1,1 @@
-013421	2023-01-05T13:39:28	style(cli): replace magic number with constant
+013422	2023-01-05T14:29:31	ci(cli): fix race in init order
