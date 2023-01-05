@@ -1,1 +1,1 @@
-013419	2023-01-05T11:56:22	feat(api): guard against empty payload
+013420	2023-01-05T12:42:11	ci(api): pin dependency range
