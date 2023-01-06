@@ -1,1 +1,1 @@
-013496	2023-01-06T17:51:43	style(deps): add compat shim
+013497	2023-01-06T17:53:44	ci(cli): add regression test for parser
