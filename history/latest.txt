@@ -1,1 +1,1 @@
-013474	2023-01-06T15:27:38	build(docs): add missing null check
+013475	2023-01-06T15:34:13	feat(docs): guard against empty payload
