@@ -1,1 +1,1 @@
-013443	2023-01-06T12:21:50	test(deps): move constants to module
+013444	2023-01-06T12:28:39	fix(core): normalise unicode input
