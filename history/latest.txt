@@ -1,1 +1,1 @@
-013429	2023-01-06T10:27:41	refactor(core): add integration fixture
+013430	2023-01-06T10:37:22	fix(cli): add missing null check

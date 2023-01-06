@@ -1,0 +1,3 @@
+2023-01-06T10:37:22 fix(cli)
+fix(cli): add missing null check
+synthetic commit 13430/60000
