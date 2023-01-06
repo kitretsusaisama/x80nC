@@ -1,1 +1,1 @@
-013479	2023-01-06T15:56:05	perf(deps): add bench for sort path
+013480	2023-01-06T15:58:50	refactor(config): guard against empty payload
