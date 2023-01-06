@@ -1,1 +1,1 @@
-013440	2023-01-06T11:51:59	style(cli): stabilise ordering of results
+013441	2023-01-06T12:01:02	chore(cli): add structured log fields
