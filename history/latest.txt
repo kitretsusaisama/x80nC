@@ -1,1 +1,1 @@
-013446	2023-01-06T12:45:07	perf(core): avoid double close
+013447	2023-01-06T12:55:25	docs(cli): verify checksum before write
