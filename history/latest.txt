@@ -1,1 +1,1 @@
-013450	2023-01-06T13:08:43	docs(ui): add schema version field
+013451	2023-01-06T13:12:42	ci(ui): make shutdown idempotent
