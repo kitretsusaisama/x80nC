@@ -1,1 +1,1 @@
-013459	2023-01-06T13:54:28	test(docs): add compat shim
+013460	2023-01-06T13:58:50	perf(core): guard against empty payload
