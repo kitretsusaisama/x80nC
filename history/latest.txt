@@ -1,1 +1,1 @@
-013445	2023-01-06T12:34:29	feat(deps): drop deprecated option alias
+013446	2023-01-06T12:45:07	perf(core): avoid double close
