@@ -1,1 +1,1 @@
-013444	2023-01-06T12:28:39	fix(core): normalise unicode input
+013445	2023-01-06T12:34:29	feat(deps): drop deprecated option alias
