@@ -1,1 +1,1 @@
-013475	2023-01-06T15:34:13	feat(docs): guard against empty payload
+013476	2023-01-06T15:34:58	style(docs): remove dead branch
