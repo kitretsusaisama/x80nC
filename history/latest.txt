@@ -1,1 +1,1 @@
-013434	2023-01-06T11:07:52	docs(ui): add schema version field
+013435	2023-01-06T11:18:41	refactor(cli): guard against empty payload
