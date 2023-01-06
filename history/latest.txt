@@ -1,1 +1,1 @@
-013492	2023-01-06T17:25:32	feat(build): extract shared serializer
+013493	2023-01-06T17:37:02	test(cli): normalise unicode input
