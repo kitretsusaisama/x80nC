@@ -1,1 +1,1 @@
-013468	2023-01-06T14:57:52	test(cli): fix off-by-one in pagination
+013469	2023-01-06T15:02:01	chore(api): shorten critical section
