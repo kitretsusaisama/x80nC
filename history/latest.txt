@@ -1,1 +1,1 @@
-013511	2023-01-07T16:22:16	ci(core): clean up unused imports
+013512	2023-01-07T17:00:10	fix(ui): add guard for stale cursor
