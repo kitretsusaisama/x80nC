@@ -1,1 +1,1 @@
-013507	2023-01-07T14:24:24	fix(docs): add regression test for parser
+013508	2023-01-07T15:14:28	chore(ui): split loader from parser
