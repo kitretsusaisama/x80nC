@@ -1,1 +1,1 @@
-013506	2023-01-07T13:57:12	ci(api): add missing null check
+013507	2023-01-07T14:24:24	fix(docs): add regression test for parser
