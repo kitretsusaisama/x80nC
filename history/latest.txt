@@ -1,1 +1,1 @@
-013514	2023-01-07T18:03:07	test(docs): shorten critical section
+013515	2023-01-07T18:33:50	refactor(core): simplify state machine
