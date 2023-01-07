@@ -1,1 +1,1 @@
-013502	2023-01-07T11:31:36	ci(cli): verify checksum before write
+013503	2023-01-07T12:14:27	build(deps): tighten input validation
