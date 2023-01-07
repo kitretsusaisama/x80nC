@@ -1,1 +1,1 @@
-013512	2023-01-07T17:00:10	fix(ui): add guard for stale cursor
+013513	2023-01-07T17:52:49	fix(deps): add retry backoff to client
