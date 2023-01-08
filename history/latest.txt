@@ -1,1 +1,1 @@
-013542	2023-01-08T14:47:32	chore(config): move constants to module
+013543	2023-01-08T14:56:05	build(ui): avoid double close
