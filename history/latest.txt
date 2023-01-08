@@ -1,1 +1,1 @@
-013561	2023-01-08T17:29:35	chore(build): document migration steps
+013562	2023-01-08T17:38:54	ci(config): add structured log fields
