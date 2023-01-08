@@ -1,1 +1,1 @@
-013541	2023-01-08T14:35:26	feat(deps): cache resolved config
+013542	2023-01-08T14:47:32	chore(config): move constants to module
