@@ -1,1 +1,1 @@
-013575	2023-01-08T19:39:49	refactor(docs): guard against empty payload
+013576	2023-01-08T19:41:08	style(core): reduce allocation in hot loop
