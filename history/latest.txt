@@ -1,1 +1,1 @@
-013520	2023-01-08T11:23:28	test(build): remove dead branch
+013521	2023-01-08T11:31:47	ci(config): pin dependency range
