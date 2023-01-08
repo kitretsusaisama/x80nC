@@ -1,1 +1,1 @@
-013563	2023-01-08T17:44:50	ci(core): batch writes before flush
+013564	2023-01-08T18:01:50	ci(docs): bound queue growth
