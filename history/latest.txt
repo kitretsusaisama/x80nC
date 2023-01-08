@@ -1,1 +1,1 @@
-013518	2023-01-08T11:11:52	fix(docs): simplify state machine
+013519	2023-01-08T11:14:33	chore(api): make shutdown idempotent
