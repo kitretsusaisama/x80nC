@@ -1,1 +1,1 @@
-013537	2023-01-08T13:53:33	perf(cli): add integration fixture
+013538	2023-01-08T14:02:08	style(deps): add structured log fields
