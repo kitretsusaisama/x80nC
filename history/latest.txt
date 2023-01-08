@@ -1,1 +1,1 @@
-013567	2023-01-08T18:34:39	docs(cli): drop deprecated option alias
+013568	2023-01-08T18:48:01	ci(core): add schema version field
