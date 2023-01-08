@@ -1,1 +1,1 @@
-013576	2023-01-08T19:41:08	style(core): reduce allocation in hot loop
+013577	2023-01-08T19:50:11	refactor(core): verify checksum before write
