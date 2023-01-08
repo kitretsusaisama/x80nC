@@ -1,1 +1,1 @@
-013543	2023-01-08T14:56:05	build(ui): avoid double close
+013544	2023-01-08T15:01:41	style(deps): add guard for stale cursor
