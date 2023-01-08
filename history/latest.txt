@@ -1,1 +1,1 @@
-013580	2023-01-08T20:10:31	build(core): add compat shim
+013581	2023-01-08T20:15:53	fix(config): surface parse errors early
