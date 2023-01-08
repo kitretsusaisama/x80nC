@@ -1,1 +1,1 @@
-013515	2023-01-07T18:33:50	refactor(core): simplify state machine
+013516	2023-01-08T10:58:33	refactor(store): pin dependency range
