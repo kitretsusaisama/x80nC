@@ -1,1 +1,1 @@
-013540	2023-01-08T14:24:34	ci(cli): add guard for stale cursor
+013541	2023-01-08T14:35:26	feat(deps): cache resolved config
