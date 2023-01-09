@@ -1,0 +1,3 @@
+2023-01-09T18:10:48 refactor(core)
+refactor(core): move constants to module
+synthetic commit 13666/60000
