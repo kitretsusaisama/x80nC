@@ -1,1 +1,1 @@
-013607	2023-01-09T11:22:56	refactor(ui): batch writes before flush
+013608	2023-01-09T11:24:05	feat(deps): add regression test for parser
