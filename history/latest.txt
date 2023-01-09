@@ -1,1 +1,1 @@
-013661	2023-01-09T17:30:30	feat(ui): verify checksum before write
+013662	2023-01-09T17:36:26	ci(store): split loader from parser
