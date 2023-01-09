@@ -1,1 +1,1 @@
-013597	2023-01-09T10:14:17	fix(docs): surface parse errors early
+013598	2023-01-09T10:21:53	chore(store): add regression test for parser
