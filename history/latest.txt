@@ -1,1 +1,1 @@
-013637	2023-01-09T14:47:23	perf(deps): avoid double close
+013638	2023-01-09T14:56:43	perf(deps): add missing null check
