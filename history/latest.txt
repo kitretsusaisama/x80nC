@@ -1,1 +1,1 @@
-013650	2023-01-09T16:42:33	ci(docs): add missing null check
+013651	2023-01-09T16:46:46	chore(cli): collapse duplicate helpers
