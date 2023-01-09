@@ -1,1 +1,1 @@
-013619	2023-01-09T12:38:44	refactor(deps): move constants to module
+013620	2023-01-09T12:51:19	build(ui): drop deprecated option alias
