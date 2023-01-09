@@ -1,1 +1,1 @@
-013649	2023-01-09T16:30:06	ci(core): replace magic number with constant
+013650	2023-01-09T16:42:33	ci(docs): add missing null check
