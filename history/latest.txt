@@ -1,1 +1,1 @@
-013653	2023-01-09T16:50:16	docs(build): bound queue growth
+013654	2023-01-09T16:52:02	chore(api): drop deprecated option alias
