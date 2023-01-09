@@ -1,1 +1,1 @@
-013622	2023-01-09T12:58:33	feat(store): collapse duplicate helpers
+013623	2023-01-09T13:05:35	fix(build): simplify state machine
