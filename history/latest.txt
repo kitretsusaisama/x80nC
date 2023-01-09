@@ -1,1 +1,1 @@
-013648	2023-01-09T16:18:40	chore(api): make shutdown idempotent
+013649	2023-01-09T16:30:06	ci(core): replace magic number with constant
