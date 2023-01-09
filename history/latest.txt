@@ -1,1 +1,1 @@
-013615	2023-01-09T12:18:33	docs(ui): fix off-by-one in pagination
+013616	2023-01-09T12:20:13	ci(cli): surface parse errors early
