@@ -1,1 +1,1 @@
-013599	2023-01-09T10:33:31	refactor(config): remove dead branch
+013600	2023-01-09T10:42:21	refactor(store): extract shared serializer
