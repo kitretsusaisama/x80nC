@@ -1,1 +1,1 @@
-013590	2023-01-09T09:29:19	fix(store): reduce allocation in hot loop
+013591	2023-01-09T09:41:07	chore(api): reduce allocation in hot loop
