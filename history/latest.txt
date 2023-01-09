@@ -1,1 +1,1 @@
-013642	2023-01-09T15:30:06	feat(runtime): add missing null check
+013643	2023-01-09T15:39:12	test(runtime): add integration fixture
