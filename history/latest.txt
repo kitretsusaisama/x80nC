@@ -1,1 +1,1 @@
-013616	2023-01-09T12:20:13	ci(cli): surface parse errors early
+013617	2023-01-09T12:25:50	chore(api): document error codes
