@@ -1,1 +1,1 @@
-013636	2023-01-09T14:35:56	style(store): make shutdown idempotent
+013637	2023-01-09T14:47:23	perf(deps): avoid double close
