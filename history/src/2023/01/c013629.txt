@@ -1,0 +1,3 @@
+2023-01-09T13:45:21 perf(ui)
+perf(ui): batch writes before flush
+synthetic commit 13629/60000
