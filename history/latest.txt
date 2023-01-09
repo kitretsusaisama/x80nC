@@ -1,1 +1,1 @@
-013630	2023-01-09T13:47:43	build(store): reduce allocation in hot loop
+013631	2023-01-09T13:58:14	feat(ui): add guard for stale cursor
