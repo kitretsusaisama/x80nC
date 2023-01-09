@@ -1,1 +1,1 @@
-013596	2023-01-09T10:08:27	ci(store): make shutdown idempotent
+013597	2023-01-09T10:14:17	fix(docs): surface parse errors early
