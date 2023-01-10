@@ -1,1 +1,1 @@
-013670	2023-01-10T16:41:04	test(api): add guard for stale cursor
+013671	2023-01-10T17:20:10	style(deps): reduce allocation in hot loop
