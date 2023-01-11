@@ -1,0 +1,3 @@
+2023-01-11T13:56:50 refactor(ui)
+refactor(ui): guard against empty payload
+synthetic commit 13687/60000

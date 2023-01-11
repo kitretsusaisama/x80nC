@@ -1,1 +1,1 @@
-013686	2023-01-11T13:53:14	style(core): add missing null check
+013687	2023-01-11T13:56:50	refactor(ui): guard against empty payload
