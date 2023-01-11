@@ -1,1 +1,1 @@
-013729	2023-01-11T16:16:13	style(deps): extract shared serializer
+013730	2023-01-11T16:20:55	perf(core): tighten input validation
