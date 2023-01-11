@@ -1,1 +1,1 @@
-013731	2023-01-11T16:25:56	refactor(core): normalise unicode input
+013732	2023-01-11T16:28:00	refactor(docs): tighten input validation
