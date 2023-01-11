@@ -1,1 +1,1 @@
-013751	2023-01-11T17:26:42	ci(deps): surface parse errors early
+013752	2023-01-11T17:28:08	fix(build): fix race in init order
