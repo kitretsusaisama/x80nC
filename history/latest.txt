@@ -1,1 +1,1 @@
-013679	2023-01-11T13:28:45	perf(docs): fix race in init order
+013680	2023-01-11T13:33:43	ci(docs): document error codes
