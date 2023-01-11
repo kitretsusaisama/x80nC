@@ -1,1 +1,1 @@
-013683	2023-01-11T13:41:44	build(store): add schema version field
+013684	2023-01-11T13:45:26	refactor(store): add structured log fields
