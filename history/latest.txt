@@ -1,1 +1,1 @@
-013730	2023-01-11T16:20:55	perf(core): tighten input validation
+013731	2023-01-11T16:25:56	refactor(core): normalise unicode input
