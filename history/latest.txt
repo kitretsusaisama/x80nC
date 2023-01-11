@@ -1,1 +1,1 @@
-013685	2023-01-11T13:48:30	ci(core): add schema version field
+013686	2023-01-11T13:53:14	style(core): add missing null check
