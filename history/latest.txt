@@ -1,1 +1,1 @@
-013750	2023-01-11T17:25:44	chore(deps): add retry backoff to client
+013751	2023-01-11T17:26:42	ci(deps): surface parse errors early
