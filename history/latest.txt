@@ -1,1 +1,1 @@
-013707	2023-01-11T15:07:47	refactor(docs): add guard for stale cursor
+013708	2023-01-11T15:11:03	chore(core): extract shared serializer
