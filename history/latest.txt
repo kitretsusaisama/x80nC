@@ -1,1 +1,1 @@
-013743	2023-01-11T17:04:52	ci(docs): align naming with spec
+013744	2023-01-11T17:07:42	refactor(build): drop deprecated option alias
