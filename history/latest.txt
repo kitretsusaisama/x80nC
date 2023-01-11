@@ -1,1 +1,1 @@
-013702	2023-01-11T14:50:23	build(config): add structured log fields
+013703	2023-01-11T14:55:11	test(store): document migration steps
