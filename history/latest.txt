@@ -1,1 +1,1 @@
-013710	2023-01-11T15:16:15	chore(docs): align naming with spec
+013711	2023-01-11T15:21:17	ci(core): surface parse errors early
