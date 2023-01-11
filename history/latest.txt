@@ -1,1 +1,1 @@
-013678	2023-01-11T13:27:30	build(runtime): add schema version field
+013679	2023-01-11T13:28:45	perf(docs): fix race in init order
