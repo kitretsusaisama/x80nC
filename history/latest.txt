@@ -1,1 +1,1 @@
-013717	2023-01-11T15:43:53	ci(cli): bound queue growth
+013718	2023-01-11T15:46:33	fix(store): simplify state machine
