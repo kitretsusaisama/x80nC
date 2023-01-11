@@ -1,1 +1,1 @@
-013728	2023-01-11T16:12:02	ci(store): surface parse errors early
+013729	2023-01-11T16:16:13	style(deps): extract shared serializer
