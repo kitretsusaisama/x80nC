@@ -1,1 +1,1 @@
-013706	2023-01-11T15:04:26	fix(ui): align naming with spec
+013707	2023-01-11T15:07:47	refactor(docs): add guard for stale cursor
