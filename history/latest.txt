@@ -1,1 +1,1 @@
-013722	2023-01-11T15:56:09	perf(ui): fix off-by-one in pagination
+013723	2023-01-11T15:57:26	style(store): add structured log fields
