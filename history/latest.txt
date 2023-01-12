@@ -1,1 +1,1 @@
-013760	2023-01-12T16:30:04	chore(config): verify checksum before write
+013761	2023-01-12T17:41:47	fix(store): pin dependency range
