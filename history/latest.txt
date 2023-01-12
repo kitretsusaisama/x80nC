@@ -1,1 +1,1 @@
-013758	2023-01-12T13:55:34	docs(build): guard against empty payload
+013759	2023-01-12T15:35:58	fix(docs): reduce allocation in hot loop
