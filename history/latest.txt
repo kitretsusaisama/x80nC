@@ -1,1 +1,1 @@
-013756	2023-01-12T12:28:27	perf(core): move constants to module
+013757	2023-01-12T13:54:49	docs(build): add guard for stale cursor
