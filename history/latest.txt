@@ -1,1 +1,1 @@
-013793	2023-01-13T20:36:12	docs(ui): pin dependency range
+013794	2023-01-13T20:40:37	build(docs): add retry backoff to client
