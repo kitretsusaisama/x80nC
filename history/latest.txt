@@ -1,1 +1,1 @@
-013773	2023-01-13T14:22:18	feat(store): align naming with spec
+013774	2023-01-13T14:24:58	perf(core): tighten input validation
