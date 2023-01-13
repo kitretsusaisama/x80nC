@@ -1,1 +1,1 @@
-013779	2023-01-13T15:49:52	test(deps): normalise unicode input
+013780	2023-01-13T16:17:51	refactor(core): surface parse errors early
