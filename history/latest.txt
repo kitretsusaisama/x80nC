@@ -1,1 +1,1 @@
-013761	2023-01-12T17:41:47	fix(store): pin dependency range
+013762	2023-01-13T10:16:12	test(config): make shutdown idempotent
