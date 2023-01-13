@@ -1,1 +1,1 @@
-013785	2023-01-13T17:53:05	perf(core): surface parse errors early
+013786	2023-01-13T18:31:48	fix(ui): fix race in init order
