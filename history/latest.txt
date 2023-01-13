@@ -1,1 +1,1 @@
-013775	2023-01-13T14:49:18	docs(build): pin dependency range
+013776	2023-01-13T14:57:21	build(config): shorten critical section
