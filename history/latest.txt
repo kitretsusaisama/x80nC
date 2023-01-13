@@ -1,1 +1,1 @@
-013776	2023-01-13T14:57:21	build(config): shorten critical section
+013777	2023-01-13T15:18:30	perf(ui): drop deprecated option alias
