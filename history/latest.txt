@@ -1,1 +1,1 @@
-013780	2023-01-13T16:17:51	refactor(core): surface parse errors early
+013781	2023-01-13T16:48:23	perf(ui): verify checksum before write
