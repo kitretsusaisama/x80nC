@@ -1,1 +1,1 @@
-013799	2023-01-14T13:25:55	fix(config): tighten input validation
+013800	2023-01-14T13:54:19	fix(store): reduce allocation in hot loop

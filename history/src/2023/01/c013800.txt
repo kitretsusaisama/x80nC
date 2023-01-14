@@ -1,0 +1,3 @@
+2023-01-14T13:54:19 fix(store)
+fix(store): reduce allocation in hot loop
+synthetic commit 13800/60000
