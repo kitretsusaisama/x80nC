@@ -1,1 +1,1 @@
-013808	2023-01-14T16:13:24	feat(api): cache resolved config
+013809	2023-01-14T16:35:50	build(docs): make shutdown idempotent
