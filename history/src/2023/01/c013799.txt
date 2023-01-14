@@ -1,0 +1,3 @@
+2023-01-14T13:25:55 fix(config)
+fix(config): tighten input validation
+synthetic commit 13799/60000

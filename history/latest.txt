@@ -1,1 +1,1 @@
-013798	2023-01-14T13:10:01	ci(ui): add schema version field
+013799	2023-01-14T13:25:55	fix(config): tighten input validation
