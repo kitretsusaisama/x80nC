@@ -1,1 +1,1 @@
-013809	2023-01-14T16:35:50	build(docs): make shutdown idempotent
+013810	2023-01-14T16:46:41	ci(cli): add schema version field
