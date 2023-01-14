@@ -1,1 +1,1 @@
-013823	2023-01-14T20:50:49	style(core): make shutdown idempotent
+013824	2023-01-14T20:54:14	refactor(cli): fix race in init order
