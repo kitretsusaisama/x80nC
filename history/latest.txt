@@ -1,1 +1,1 @@
-013830	2023-01-15T18:20:45	refactor(deps): drop deprecated option alias
+013831	2023-01-15T18:36:20	chore(api): replace magic number with constant
