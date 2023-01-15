@@ -1,1 +1,1 @@
-013829	2023-01-15T14:29:14	ci(build): avoid double close
+013830	2023-01-15T18:20:45	refactor(deps): drop deprecated option alias
