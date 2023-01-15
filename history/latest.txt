@@ -1,1 +1,1 @@
-013832	2023-01-15T19:28:05	chore(store): add schema version field
+013833	2023-01-15T22:24:32	build(ui): guard against empty payload
