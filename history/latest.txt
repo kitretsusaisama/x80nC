@@ -1,1 +1,1 @@
-013827	2023-01-14T22:05:39	fix(docs): add structured log fields
+013828	2023-01-15T10:12:17	chore(config): make shutdown idempotent
