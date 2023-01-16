@@ -1,1 +1,1 @@
-013856	2023-01-16T13:39:00	feat(deps): fix race in init order
+013857	2023-01-16T13:40:51	feat(api): add guard for stale cursor
