@@ -1,1 +1,1 @@
-013840	2023-01-16T10:52:00	feat(cli): batch writes before flush
+013841	2023-01-16T11:05:27	perf(core): move constants to module
