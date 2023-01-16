@@ -1,1 +1,1 @@
-013857	2023-01-16T13:40:51	feat(api): add guard for stale cursor
+013858	2023-01-16T13:46:00	test(runtime): document error codes
