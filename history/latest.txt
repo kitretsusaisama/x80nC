@@ -1,1 +1,1 @@
-013839	2023-01-16T10:36:28	style(store): add timeout to outbound call
+013840	2023-01-16T10:52:00	feat(cli): batch writes before flush
