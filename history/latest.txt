@@ -1,1 +1,1 @@
-013897	2023-01-16T19:57:19	fix(store): reduce allocation in hot loop
+013898	2023-01-16T20:03:27	fix(ui): add regression test for parser
