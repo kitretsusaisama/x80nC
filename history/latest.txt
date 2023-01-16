@@ -1,1 +1,1 @@
-013887	2023-01-16T18:11:40	fix(build): move constants to module
+013888	2023-01-16T18:21:09	test(runtime): cache resolved config
