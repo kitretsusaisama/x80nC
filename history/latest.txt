@@ -1,1 +1,1 @@
-013896	2023-01-16T19:44:56	docs(config): document migration steps
+013897	2023-01-16T19:57:19	fix(store): reduce allocation in hot loop
