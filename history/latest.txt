@@ -1,1 +1,1 @@
-013867	2023-01-16T15:24:03	chore(config): split loader from parser
+013868	2023-01-16T15:41:07	build(build): tighten input validation
