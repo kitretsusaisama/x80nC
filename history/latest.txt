@@ -1,1 +1,1 @@
-013837	2023-01-16T10:14:33	docs(store): avoid double close
+013838	2023-01-16T10:30:40	chore(config): shorten critical section
