@@ -1,1 +1,1 @@
-013891	2023-01-16T18:57:27	chore(ui): fix incorrect default
+013892	2023-01-16T19:10:31	fix(api): surface parse errors early
