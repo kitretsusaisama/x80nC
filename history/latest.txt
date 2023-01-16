@@ -1,1 +1,1 @@
-013886	2023-01-16T17:56:40	perf(runtime): extract shared serializer
+013887	2023-01-16T18:11:40	fix(build): move constants to module
