@@ -1,1 +1,1 @@
-013902	2023-01-17T11:53:31	build(core): fix race in init order
+013903	2023-01-17T12:24:59	refactor(config): add compat shim
