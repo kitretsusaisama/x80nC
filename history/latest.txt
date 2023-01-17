@@ -1,1 +1,1 @@
-013909	2023-01-17T14:51:13	fix(runtime): normalise unicode input
+013910	2023-01-17T15:32:25	refactor(store): pin dependency range
