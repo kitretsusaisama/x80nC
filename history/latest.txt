@@ -1,1 +1,1 @@
-013912	2023-01-17T16:30:59	fix(store): make shutdown idempotent
+013913	2023-01-17T16:55:40	docs(build): add structured log fields
