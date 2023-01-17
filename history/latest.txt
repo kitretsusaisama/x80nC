@@ -1,1 +1,1 @@
-013911	2023-01-17T15:58:44	docs(cli): shorten critical section
+013912	2023-01-17T16:30:59	fix(store): make shutdown idempotent
