@@ -1,1 +1,1 @@
-013915	2023-01-17T18:20:14	style(cli): add timeout to outbound call
+013916	2023-01-17T18:40:26	chore(api): align naming with spec
