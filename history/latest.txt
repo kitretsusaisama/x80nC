@@ -1,1 +1,1 @@
-013903	2023-01-17T12:24:59	refactor(config): add compat shim
+013904	2023-01-17T12:55:07	perf(ui): simplify state machine
