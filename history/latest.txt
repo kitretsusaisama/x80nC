@@ -1,1 +1,1 @@
-013905	2023-01-17T13:30:18	test(cli): normalise unicode input
+013906	2023-01-17T14:11:02	chore(store): move constants to module
