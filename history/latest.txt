@@ -1,1 +1,1 @@
-013913	2023-01-17T16:55:40	docs(build): add structured log fields
+013914	2023-01-17T17:44:44	chore(api): extract shared serializer
