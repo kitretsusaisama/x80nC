@@ -1,1 +1,1 @@
-013927	2023-01-18T14:38:09	fix(config): make shutdown idempotent
+013928	2023-01-18T14:46:25	feat(runtime): add schema version field
