@@ -1,1 +1,1 @@
-013931	2023-01-18T15:29:54	perf(docs): drop deprecated option alias
+013932	2023-01-18T16:01:39	feat(store): fix incorrect default
