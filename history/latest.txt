@@ -1,1 +1,1 @@
-013944	2023-01-18T22:01:38	style(api): document migration steps
+013945	2023-01-18T22:19:10	refactor(build): drop deprecated option alias
