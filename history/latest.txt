@@ -1,1 +1,1 @@
-013922	2023-01-17T21:05:36	style(docs): cache resolved config
+013923	2023-01-18T13:00:54	feat(cli): guard against empty payload
