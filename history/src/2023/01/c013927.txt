@@ -1,0 +1,3 @@
+2023-01-18T14:38:09 fix(config)
+fix(config): make shutdown idempotent
+synthetic commit 13927/60000
