@@ -1,1 +1,1 @@
-013945	2023-01-18T22:19:10	refactor(build): drop deprecated option alias
+013946	2023-01-19T11:26:40	build(core): add missing null check
