@@ -1,1 +1,1 @@
-013947	2023-01-19T13:11:34	chore(build): surface parse errors early
+013948	2023-01-19T15:07:29	refactor(store): simplify state machine
