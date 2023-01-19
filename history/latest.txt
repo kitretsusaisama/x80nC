@@ -1,1 +1,1 @@
-013946	2023-01-19T11:26:40	build(core): add missing null check
+013947	2023-01-19T13:11:34	chore(build): surface parse errors early
