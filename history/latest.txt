@@ -1,1 +1,1 @@
-013957	2023-01-20T14:51:39	feat(runtime): document migration steps
+013958	2023-01-20T14:58:09	chore(api): add guard for stale cursor
