@@ -1,1 +1,1 @@
-013951	2023-01-19T22:20:51	feat(store): shorten critical section
+013952	2023-01-20T10:31:28	perf(config): add timeout to outbound call
