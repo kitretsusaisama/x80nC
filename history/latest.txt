@@ -1,1 +1,1 @@
-013955	2023-01-20T14:19:32	style(deps): add schema version field
+013956	2023-01-20T14:23:17	docs(cli): batch writes before flush
