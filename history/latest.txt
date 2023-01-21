@@ -1,1 +1,1 @@
-013967	2023-01-21T18:07:47	fix(store): add bench for sort path
+013968	2023-01-21T18:59:03	refactor(config): surface parse errors early
