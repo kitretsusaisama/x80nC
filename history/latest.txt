@@ -1,1 +1,1 @@
-013964	2023-01-21T13:55:02	chore(config): document migration steps
+013965	2023-01-21T16:23:51	perf(ui): drop deprecated option alias
