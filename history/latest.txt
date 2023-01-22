@@ -1,1 +1,1 @@
-013975	2023-01-22T15:48:22	feat(cli): document migration steps
+013976	2023-01-22T15:56:31	refactor(core): add missing null check
