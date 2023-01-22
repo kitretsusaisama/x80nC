@@ -1,1 +1,1 @@
-013978	2023-01-22T18:17:22	chore(core): add regression test for parser
+013979	2023-01-22T19:02:29	feat(ui): add schema version field
