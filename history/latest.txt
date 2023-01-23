@@ -1,1 +1,1 @@
-014006	2023-01-23T13:37:19	fix(docs): remove dead branch
+014007	2023-01-23T13:42:56	refactor(store): batch writes before flush
