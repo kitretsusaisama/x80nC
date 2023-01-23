@@ -1,1 +1,1 @@
-013988	2023-01-23T11:21:28	docs(runtime): add guard for stale cursor
+013989	2023-01-23T11:29:24	perf(docs): tighten input validation
