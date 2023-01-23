@@ -1,1 +1,1 @@
-014017	2023-01-23T14:57:05	ci(cli): add regression test for parser
+014018	2023-01-23T15:00:37	refactor(ui): align naming with spec
