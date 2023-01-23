@@ -1,1 +1,1 @@
-014041	2023-01-23T18:44:27	test(runtime): document error codes
+014042	2023-01-23T18:51:05	feat(core): add compat shim
