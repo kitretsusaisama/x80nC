@@ -1,1 +1,1 @@
-013999	2023-01-23T12:43:47	test(docs): collapse duplicate helpers
+014000	2023-01-23T12:50:23	feat(deps): add structured log fields
