@@ -1,1 +1,1 @@
-013984	2023-01-23T10:39:16	fix(config): add missing null check
+013985	2023-01-23T10:50:13	style(build): add guard for stale cursor
