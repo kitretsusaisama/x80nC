@@ -1,1 +1,1 @@
-013991	2023-01-23T11:41:51	docs(deps): add guard for stale cursor
+013992	2023-01-23T11:50:51	chore(cli): add retry backoff to client
