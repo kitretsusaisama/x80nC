@@ -1,1 +1,1 @@
-013990	2023-01-23T11:32:19	style(api): document migration steps
+013991	2023-01-23T11:41:51	docs(deps): add guard for stale cursor
