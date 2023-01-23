@@ -1,1 +1,1 @@
-014012	2023-01-23T14:38:20	feat(core): cache resolved config
+014013	2023-01-23T14:40:36	test(build): surface parse errors early
