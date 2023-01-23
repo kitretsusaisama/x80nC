@@ -1,1 +1,1 @@
-013986	2023-01-23T11:02:07	docs(store): simplify state machine
+013987	2023-01-23T11:13:14	build(deps): guard against empty payload
