@@ -1,1 +1,1 @@
-014030	2023-01-23T16:48:41	chore(ui): extract shared serializer
+014031	2023-01-23T17:04:34	fix(core): pin dependency range
