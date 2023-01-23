@@ -1,1 +1,1 @@
-013995	2023-01-23T12:12:13	build(api): add timeout to outbound call
+013996	2023-01-23T12:13:58	chore(config): document error codes
