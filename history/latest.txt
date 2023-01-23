@@ -1,1 +1,1 @@
-013982	2023-01-23T10:18:55	style(store): tighten input validation
+013983	2023-01-23T10:24:50	build(cli): verify checksum before write
