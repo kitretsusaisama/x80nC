@@ -1,1 +1,1 @@
-014022	2023-01-23T15:34:45	chore(deps): batch writes before flush
+014023	2023-01-23T15:39:38	perf(api): extract shared serializer
