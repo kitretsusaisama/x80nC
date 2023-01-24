@@ -1,1 +1,1 @@
-014078	2023-01-24T15:56:04	feat(cli): add retry backoff to client
+014079	2023-01-24T16:11:30	fix(docs): replace magic number with constant
