@@ -1,1 +1,1 @@
-014047	2023-01-24T10:35:59	feat(core): align naming with spec
+014048	2023-01-24T10:40:23	style(api): bound queue growth
