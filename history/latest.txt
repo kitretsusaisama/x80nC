@@ -1,1 +1,1 @@
-014113	2023-01-24T21:22:03	refactor(store): align naming with spec
+014114	2023-01-24T21:24:13	perf(build): drop deprecated option alias
