@@ -1,0 +1,3 @@
+2023-01-24T17:32:19 build(cli)
+build(cli): add regression test for parser
+synthetic commit 14086/60000
