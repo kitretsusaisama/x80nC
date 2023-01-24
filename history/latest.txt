@@ -1,1 +1,1 @@
-014119	2023-01-24T22:04:12	ci(build): add structured log fields
+014120	2023-01-24T22:15:08	feat(cli): fix race in init order
