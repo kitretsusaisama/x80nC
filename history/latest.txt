@@ -1,1 +1,1 @@
-014107	2023-01-24T20:37:09	feat(store): replace magic number with constant
+014108	2023-01-24T20:39:39	feat(cli): avoid double close
