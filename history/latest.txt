@@ -1,1 +1,1 @@
-014088	2023-01-24T17:47:50	feat(config): split loader from parser
+014089	2023-01-24T17:50:58	build(store): shorten critical section
