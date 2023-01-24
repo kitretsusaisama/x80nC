@@ -1,1 +1,1 @@
-014068	2023-01-24T14:01:47	perf(runtime): make shutdown idempotent
+014069	2023-01-24T14:12:37	fix(core): drop deprecated option alias
