@@ -1,1 +1,1 @@
-014117	2023-01-24T21:42:27	docs(config): batch writes before flush
+014118	2023-01-24T21:55:07	chore(core): add compat shim
