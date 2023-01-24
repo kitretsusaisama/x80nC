@@ -1,1 +1,1 @@
-014106	2023-01-24T20:28:53	chore(config): split loader from parser
+014107	2023-01-24T20:37:09	feat(store): replace magic number with constant
