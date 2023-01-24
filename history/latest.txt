@@ -1,1 +1,1 @@
-014062	2023-01-24T12:57:23	perf(core): document error codes
+014063	2023-01-24T13:00:29	perf(api): stabilise ordering of results
