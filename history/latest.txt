@@ -1,1 +1,1 @@
-014138	2023-01-25T14:05:42	style(deps): avoid double close
+014139	2023-01-25T14:22:57	test(store): batch writes before flush
