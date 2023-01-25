@@ -1,1 +1,1 @@
-014149	2023-01-25T16:20:32	style(build): add structured log fields
+014150	2023-01-25T16:36:28	feat(build): surface parse errors early
