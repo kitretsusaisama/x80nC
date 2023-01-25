@@ -1,1 +1,1 @@
-014178	2023-01-25T22:11:14	test(store): add structured log fields
+014179	2023-01-25T22:24:47	perf(docs): surface parse errors early
