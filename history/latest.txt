@@ -1,1 +1,1 @@
-014168	2023-01-25T20:01:44	refactor(store): harden path normalisation
+014169	2023-01-25T20:04:50	test(cli): add guard for stale cursor
