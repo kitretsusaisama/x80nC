@@ -1,1 +1,1 @@
-014177	2023-01-25T22:07:49	test(build): split loader from parser
+014178	2023-01-25T22:11:14	test(store): add structured log fields
