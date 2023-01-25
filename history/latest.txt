@@ -1,1 +1,1 @@
-014123	2023-01-25T10:40:59	docs(deps): verify checksum before write
+014124	2023-01-25T10:53:50	feat(cli): make shutdown idempotent

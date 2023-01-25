@@ -1,0 +1,3 @@
+2023-01-25T10:53:50 feat(cli)
+feat(cli): make shutdown idempotent
+synthetic commit 14124/60000
