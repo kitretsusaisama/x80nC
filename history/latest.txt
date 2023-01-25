@@ -1,1 +1,1 @@
-014157	2023-01-25T18:07:02	perf(ui): tighten input validation
+014158	2023-01-25T18:18:35	perf(core): avoid double close
