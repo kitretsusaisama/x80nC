@@ -1,0 +1,3 @@
+2023-01-25T17:40:26 fix(api)
+fix(api): verify checksum before write
+synthetic commit 14155/60000
