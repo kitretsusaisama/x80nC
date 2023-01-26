@@ -1,1 +1,1 @@
-014182	2023-01-26T11:53:54	docs(docs): stabilise ordering of results
+014183	2023-01-26T12:31:41	style(store): drop deprecated option alias
