@@ -1,1 +1,1 @@
-014198	2023-01-26T19:29:11	style(ui): align naming with spec
+014199	2023-01-26T20:02:54	chore(build): replace magic number with constant
