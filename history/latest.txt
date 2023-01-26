@@ -1,1 +1,1 @@
-014183	2023-01-26T12:31:41	style(store): drop deprecated option alias
+014184	2023-01-26T12:54:14	ci(core): extract shared serializer
