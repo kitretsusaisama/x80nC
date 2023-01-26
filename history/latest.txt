@@ -1,1 +1,1 @@
-014195	2023-01-26T18:23:22	build(store): document migration steps
+014196	2023-01-26T19:07:30	fix(ui): add missing null check
