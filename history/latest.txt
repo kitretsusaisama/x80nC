@@ -1,1 +1,1 @@
-014184	2023-01-26T12:54:14	ci(core): extract shared serializer
+014185	2023-01-26T13:19:24	feat(api): drop deprecated option alias
