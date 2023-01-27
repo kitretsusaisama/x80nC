@@ -1,1 +1,1 @@
-014247	2023-01-27T16:17:17	refactor(api): cache resolved config
+014248	2023-01-27T16:26:52	chore(ui): add structured log fields
