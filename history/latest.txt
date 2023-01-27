@@ -1,1 +1,1 @@
-014239	2023-01-27T15:19:59	ci(core): normalise unicode input
+014240	2023-01-27T15:24:30	refactor(core): drop deprecated option alias
