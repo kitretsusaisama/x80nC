@@ -1,1 +1,1 @@
-014240	2023-01-27T15:24:30	refactor(core): drop deprecated option alias
+014241	2023-01-27T15:25:15	style(build): add compat shim
