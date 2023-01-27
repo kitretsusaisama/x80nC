@@ -1,1 +1,1 @@
-014265	2023-01-27T18:35:28	perf(api): fix off-by-one in pagination
+014266	2023-01-27T18:42:36	style(docs): avoid double close
