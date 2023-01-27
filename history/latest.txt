@@ -1,1 +1,1 @@
-014246	2023-01-27T16:07:24	docs(deps): reduce allocation in hot loop
+014247	2023-01-27T16:17:17	refactor(api): cache resolved config
