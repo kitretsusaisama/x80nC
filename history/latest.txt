@@ -1,1 +1,1 @@
-014259	2023-01-27T17:38:08	perf(config): align naming with spec
+014260	2023-01-27T17:51:18	feat(store): batch writes before flush
