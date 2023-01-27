@@ -1,1 +1,1 @@
-014236	2023-01-27T14:41:49	refactor(config): add compat shim
+014237	2023-01-27T14:50:41	perf(build): extract shared serializer
