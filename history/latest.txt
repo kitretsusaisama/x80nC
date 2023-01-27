@@ -1,1 +1,1 @@
-014237	2023-01-27T14:50:41	perf(build): extract shared serializer
+014238	2023-01-27T15:06:17	perf(build): shorten critical section
