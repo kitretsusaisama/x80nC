@@ -1,1 +1,1 @@
-014224	2023-01-27T13:04:11	ci(cli): fix race in init order
+014225	2023-01-27T13:06:59	ci(api): shorten critical section
