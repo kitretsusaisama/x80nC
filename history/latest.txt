@@ -1,1 +1,1 @@
-014204	2023-01-27T10:23:05	build(store): extract shared serializer
+014205	2023-01-27T10:33:30	fix(ui): document migration steps
