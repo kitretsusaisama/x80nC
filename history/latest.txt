@@ -1,1 +1,1 @@
-014203	2023-01-27T10:10:30	style(config): harden path normalisation
+014204	2023-01-27T10:23:05	build(store): extract shared serializer
