@@ -1,1 +1,1 @@
-014218	2023-01-27T12:30:53	style(api): add compat shim
+014219	2023-01-27T12:40:09	feat(deps): tighten input validation
