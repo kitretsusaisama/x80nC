@@ -1,1 +1,1 @@
-014252	2023-01-27T16:49:35	fix(core): add missing null check
+014253	2023-01-27T17:02:42	style(cli): document error codes
