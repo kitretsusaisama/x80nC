@@ -1,1 +1,1 @@
-014227	2023-01-27T13:16:54	build(api): batch writes before flush
+014228	2023-01-27T13:25:59	build(core): add compat shim
