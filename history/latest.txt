@@ -1,1 +1,1 @@
-014251	2023-01-27T16:44:29	chore(docs): fix off-by-one in pagination
+014252	2023-01-27T16:49:35	fix(core): add missing null check
