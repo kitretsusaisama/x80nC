@@ -1,1 +1,1 @@
-014291	2023-01-28T15:16:15	build(ui): make shutdown idempotent
+014292	2023-01-28T15:33:46	chore(deps): surface parse errors early
