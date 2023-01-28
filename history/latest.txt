@@ -1,1 +1,1 @@
-014294	2023-01-28T16:00:57	feat(build): batch writes before flush
+014295	2023-01-28T16:18:59	style(api): replace magic number with constant
