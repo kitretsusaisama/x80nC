@@ -1,1 +1,1 @@
-014287	2023-01-28T14:30:10	docs(cli): add regression test for parser
+014288	2023-01-28T14:49:18	style(deps): simplify state machine
