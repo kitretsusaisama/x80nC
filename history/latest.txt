@@ -1,1 +1,1 @@
-014289	2023-01-28T14:53:41	fix(core): add schema version field
+014290	2023-01-28T15:04:04	chore(deps): drop deprecated option alias
