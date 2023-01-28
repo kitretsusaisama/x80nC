@@ -1,1 +1,1 @@
-014288	2023-01-28T14:49:18	style(deps): simplify state machine
+014289	2023-01-28T14:53:41	fix(core): add schema version field
