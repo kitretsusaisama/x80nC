@@ -1,1 +1,1 @@
-014314	2023-01-29T14:02:23	fix(deps): add retry backoff to client
+014315	2023-01-29T14:04:41	fix(ui): drop deprecated option alias
