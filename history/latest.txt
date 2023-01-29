@@ -1,1 +1,1 @@
-014369	2023-01-29T19:42:09	test(api): surface parse errors early
+014370	2023-01-29T19:44:28	chore(core): add structured log fields
