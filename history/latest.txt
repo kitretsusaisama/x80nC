@@ -1,1 +1,1 @@
-014361	2023-01-29T18:46:57	ci(build): guard against empty payload
+014362	2023-01-29T18:56:06	test(store): simplify state machine
