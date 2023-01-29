@@ -1,1 +1,1 @@
-014339	2023-01-29T16:39:35	feat(deps): add schema version field
+014340	2023-01-29T16:45:47	style(store): add schema version field
