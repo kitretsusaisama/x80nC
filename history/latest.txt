@@ -1,1 +1,1 @@
-014345	2023-01-29T17:14:14	build(runtime): extract shared serializer
+014346	2023-01-29T17:19:24	ci(deps): reduce allocation in hot loop
