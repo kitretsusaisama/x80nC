@@ -1,1 +1,1 @@
-014344	2023-01-29T17:06:38	refactor(ui): fix off-by-one in pagination
+014345	2023-01-29T17:14:14	build(runtime): extract shared serializer
