@@ -1,1 +1,1 @@
-014317	2023-01-29T14:16:18	fix(ui): add compat shim
+014318	2023-01-29T14:25:55	refactor(core): simplify state machine
