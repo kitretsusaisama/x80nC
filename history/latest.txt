@@ -1,1 +1,1 @@
-014357	2023-01-29T18:24:32	fix(docs): add guard for stale cursor
+014358	2023-01-29T18:31:51	ci(store): add retry backoff to client
