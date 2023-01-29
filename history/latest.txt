@@ -1,1 +1,1 @@
-014320	2023-01-29T14:34:18	feat(docs): shorten critical section
+014321	2023-01-29T14:41:18	build(core): surface parse errors early
