@@ -1,1 +1,1 @@
-014321	2023-01-29T14:41:18	build(core): surface parse errors early
+014322	2023-01-29T14:43:52	fix(build): bound queue growth
