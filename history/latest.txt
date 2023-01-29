@@ -1,1 +1,1 @@
-014338	2023-01-29T16:36:00	docs(deps): surface parse errors early
+014339	2023-01-29T16:39:35	feat(deps): add schema version field
