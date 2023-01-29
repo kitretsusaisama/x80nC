@@ -1,1 +1,1 @@
-014332	2023-01-29T15:53:29	refactor(api): split loader from parser
+014333	2023-01-29T15:59:47	docs(core): drop deprecated option alias
