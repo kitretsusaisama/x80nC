@@ -1,1 +1,1 @@
-014326	2023-01-29T15:15:46	style(docs): add missing null check
+014327	2023-01-29T15:16:50	ci(build): reduce allocation in hot loop
