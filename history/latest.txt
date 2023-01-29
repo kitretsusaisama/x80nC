@@ -1,1 +1,1 @@
-014331	2023-01-29T15:48:21	ci(core): verify checksum before write
+014332	2023-01-29T15:53:29	refactor(api): split loader from parser
