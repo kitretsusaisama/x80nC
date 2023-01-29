@@ -1,1 +1,1 @@
-014330	2023-01-29T15:45:51	fix(docs): drop deprecated option alias
+014331	2023-01-29T15:48:21	ci(core): verify checksum before write
