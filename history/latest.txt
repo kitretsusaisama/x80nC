@@ -1,1 +1,1 @@
-014346	2023-01-29T17:19:24	ci(deps): reduce allocation in hot loop
+014347	2023-01-29T17:26:52	feat(docs): extract shared serializer
