@@ -1,1 +1,1 @@
-014327	2023-01-29T15:16:50	ci(build): reduce allocation in hot loop
+014328	2023-01-29T15:27:12	refactor(config): add missing null check
