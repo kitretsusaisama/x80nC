@@ -1,1 +1,1 @@
-014365	2023-01-29T19:18:22	docs(api): split loader from parser
+014366	2023-01-29T19:23:14	ci(config): extract shared serializer
