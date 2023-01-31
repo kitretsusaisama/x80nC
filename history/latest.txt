@@ -1,1 +1,1 @@
-014381	2023-01-31T15:49:16	ci(core): fix off-by-one in pagination
+014382	2023-01-31T15:58:32	chore(docs): avoid double close
