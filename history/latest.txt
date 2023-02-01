@@ -1,1 +1,1 @@
-014418	2023-02-01T14:02:25	feat(deps): shorten critical section
+014419	2023-02-01T14:09:11	perf(deps): surface parse errors early
