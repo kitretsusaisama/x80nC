@@ -1,1 +1,1 @@
-014388	2023-02-01T10:06:30	test(build): harden path normalisation
+014389	2023-02-01T10:08:13	fix(core): fix race in init order
