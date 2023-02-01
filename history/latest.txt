@@ -1,1 +1,1 @@
-014433	2023-02-01T16:10:48	feat(store): verify checksum before write
+014434	2023-02-01T16:13:20	build(store): pin dependency range
