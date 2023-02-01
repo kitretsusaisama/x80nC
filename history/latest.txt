@@ -1,1 +1,1 @@
-014414	2023-02-01T13:37:52	docs(store): shorten critical section
+014415	2023-02-01T13:51:49	fix(runtime): add guard for stale cursor
