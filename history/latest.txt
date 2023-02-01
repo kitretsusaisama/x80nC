@@ -1,1 +1,1 @@
-014428	2023-02-01T15:15:22	test(store): fix incorrect default
+014429	2023-02-01T15:26:19	style(api): batch writes before flush
