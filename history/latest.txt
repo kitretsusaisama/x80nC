@@ -1,1 +1,1 @@
-014402	2023-02-01T12:09:31	test(store): harden path normalisation
+014403	2023-02-01T12:16:23	docs(store): document error codes
