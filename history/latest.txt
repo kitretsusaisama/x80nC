@@ -1,1 +1,1 @@
-014451	2023-02-02T13:38:16	feat(store): add retry backoff to client
+014452	2023-02-02T13:41:25	perf(core): make shutdown idempotent
