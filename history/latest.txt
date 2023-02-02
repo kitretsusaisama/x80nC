@@ -1,1 +1,1 @@
-014464	2023-02-02T14:43:50	perf(deps): add schema version field
+014465	2023-02-02T14:46:34	feat(build): reduce allocation in hot loop
