@@ -1,1 +1,1 @@
-014446	2023-02-02T13:14:29	refactor(docs): add compat shim
+014447	2023-02-02T13:20:51	feat(core): fix incorrect default
