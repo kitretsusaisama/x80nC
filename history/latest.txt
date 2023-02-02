@@ -1,1 +1,1 @@
-014452	2023-02-02T13:41:25	perf(core): make shutdown idempotent
+014453	2023-02-02T13:48:56	style(ui): simplify state machine
