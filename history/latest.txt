@@ -1,1 +1,1 @@
-014490	2023-02-02T16:42:37	docs(runtime): add structured log fields
+014491	2023-02-02T16:46:16	fix(core): add schema version field
