@@ -1,1 +1,1 @@
-014492	2023-02-02T16:54:39	perf(store): add bench for sort path
+014493	2023-02-02T17:03:20	refactor(store): add missing null check
