@@ -1,1 +1,1 @@
-014502	2023-02-02T17:41:13	docs(build): simplify state machine
+014503	2023-02-02T17:42:32	build(docs): reduce allocation in hot loop
