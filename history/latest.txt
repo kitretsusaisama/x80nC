@@ -1,1 +1,1 @@
-014485	2023-02-02T16:20:49	docs(ui): shorten critical section
+014486	2023-02-02T16:28:06	docs(ui): surface parse errors early
