@@ -1,1 +1,1 @@
-014486	2023-02-02T16:28:06	docs(ui): surface parse errors early
+014487	2023-02-02T16:30:15	feat(config): add structured log fields
