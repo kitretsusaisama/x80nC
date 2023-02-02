@@ -1,1 +1,1 @@
-014473	2023-02-02T15:27:07	docs(ui): add integration fixture
+014474	2023-02-02T15:28:50	build(docs): extract shared serializer
