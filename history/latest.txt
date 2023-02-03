@@ -1,1 +1,1 @@
-014511	2023-02-03T15:15:31	feat(config): collapse duplicate helpers
+014512	2023-02-03T16:42:26	perf(cli): align naming with spec
