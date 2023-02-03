@@ -1,1 +1,1 @@
-014509	2023-02-03T11:21:23	fix(store): pin dependency range
+014510	2023-02-03T12:53:26	perf(ui): add regression test for parser
