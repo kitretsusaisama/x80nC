@@ -1,1 +1,1 @@
-014516	2023-02-03T20:37:30	perf(core): make shutdown idempotent
+014517	2023-02-04T11:35:33	style(docs): reduce allocation in hot loop
