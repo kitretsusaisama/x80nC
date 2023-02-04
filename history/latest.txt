@@ -1,1 +1,1 @@
-014534	2023-02-04T16:17:59	refactor(deps): add guard for stale cursor
+014535	2023-02-04T16:34:35	fix(config): add schema version field
