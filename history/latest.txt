@@ -1,1 +1,1 @@
-014537	2023-02-04T17:17:51	build(core): add schema version field
+014538	2023-02-04T17:46:56	perf(config): drop deprecated option alias
