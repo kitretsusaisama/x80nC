@@ -1,1 +1,1 @@
-014529	2023-02-04T15:11:10	build(store): add schema version field
+014530	2023-02-04T15:28:28	style(cli): surface parse errors early
