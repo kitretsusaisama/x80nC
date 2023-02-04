@@ -1,1 +1,1 @@
-014538	2023-02-04T17:46:56	perf(config): drop deprecated option alias
+014539	2023-02-04T18:03:35	test(api): verify checksum before write
