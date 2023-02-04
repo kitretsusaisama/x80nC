@@ -1,1 +1,1 @@
-014545	2023-02-04T19:25:37	chore(cli): add timeout to outbound call
+014546	2023-02-04T19:52:29	feat(docs): extract shared serializer
