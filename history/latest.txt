@@ -1,1 +1,1 @@
-014528	2023-02-04T14:47:31	test(build): add integration fixture
+014529	2023-02-04T15:11:10	build(store): add schema version field
