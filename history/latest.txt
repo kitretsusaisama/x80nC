@@ -1,1 +1,1 @@
-014565	2023-02-05T19:27:58	test(docs): replace magic number with constant
+014566	2023-02-05T19:49:10	feat(store): document migration steps
