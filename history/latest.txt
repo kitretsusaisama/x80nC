@@ -1,1 +1,1 @@
-014548	2023-02-05T11:47:35	refactor(config): add missing null check
+014549	2023-02-05T12:10:54	fix(runtime): surface parse errors early
