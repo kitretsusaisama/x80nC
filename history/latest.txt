@@ -1,1 +1,1 @@
-014560	2023-02-05T16:54:53	chore(config): harden path normalisation
+014561	2023-02-05T17:53:59	feat(cli): reduce allocation in hot loop
