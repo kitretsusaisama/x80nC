@@ -1,1 +1,1 @@
-014553	2023-02-05T14:06:44	docs(store): drop deprecated option alias
+014554	2023-02-05T14:20:31	refactor(api): add compat shim
