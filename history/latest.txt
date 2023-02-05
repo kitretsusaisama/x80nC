@@ -1,1 +1,1 @@
-014562	2023-02-05T18:13:35	docs(core): replace magic number with constant
+014563	2023-02-05T18:33:38	docs(core): make shutdown idempotent
