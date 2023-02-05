@@ -1,1 +1,1 @@
-014561	2023-02-05T17:53:59	feat(cli): reduce allocation in hot loop
+014562	2023-02-05T18:13:35	docs(core): replace magic number with constant
