@@ -1,1 +1,1 @@
-014573	2023-02-06T11:41:33	feat(build): fix incorrect default
+014574	2023-02-06T12:58:51	style(api): add missing null check
