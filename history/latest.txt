@@ -1,1 +1,1 @@
-014583	2023-02-07T09:33:07	refactor(build): tighten input validation
+014584	2023-02-07T09:44:39	test(core): cache resolved config
