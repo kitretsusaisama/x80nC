@@ -1,1 +1,1 @@
-014608	2023-02-07T12:43:34	ci(cli): add schema version field
+014609	2023-02-07T12:48:50	perf(api): align naming with spec
