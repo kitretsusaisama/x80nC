@@ -1,1 +1,1 @@
-014610	2023-02-07T13:05:14	chore(cli): add regression test for parser
+014611	2023-02-07T13:09:43	perf(cli): extract shared serializer
