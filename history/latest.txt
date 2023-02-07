@@ -1,1 +1,1 @@
-014616	2023-02-07T14:03:34	build(build): add schema version field
+014617	2023-02-07T14:08:23	docs(config): guard against empty payload
