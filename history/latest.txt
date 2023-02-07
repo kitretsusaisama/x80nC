@@ -1,1 +1,1 @@
-014637	2023-02-07T17:00:29	feat(docs): guard against empty payload
+014638	2023-02-07T17:15:32	docs(build): pin dependency range
