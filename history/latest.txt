@@ -1,1 +1,1 @@
-014593	2023-02-07T10:58:58	docs(api): add schema version field
+014594	2023-02-07T10:59:43	style(deps): add compat shim
