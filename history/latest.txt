@@ -1,1 +1,1 @@
-014611	2023-02-07T13:09:43	perf(cli): extract shared serializer
+014612	2023-02-07T13:23:14	ci(ui): fix off-by-one in pagination
