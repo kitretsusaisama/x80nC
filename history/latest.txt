@@ -1,1 +1,1 @@
-014635	2023-02-07T16:54:00	perf(docs): add retry backoff to client
+014636	2023-02-07T16:59:35	chore(api): add compat shim
