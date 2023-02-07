@@ -1,1 +1,1 @@
-014603	2023-02-07T11:57:52	style(config): document migration steps
+014604	2023-02-07T12:12:03	feat(runtime): simplify state machine
