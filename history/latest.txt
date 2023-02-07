@@ -1,1 +1,1 @@
-014625	2023-02-07T15:24:59	feat(docs): add structured log fields
+014626	2023-02-07T15:27:17	chore(config): fix incorrect default
