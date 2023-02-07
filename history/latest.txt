@@ -1,1 +1,1 @@
-014654	2023-02-07T19:40:33	fix(build): add missing null check
+014655	2023-02-07T19:52:14	docs(store): shorten critical section
