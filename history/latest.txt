@@ -1,1 +1,1 @@
-014627	2023-02-07T15:39:07	perf(docs): avoid double close
+014628	2023-02-07T15:45:34	refactor(docs): surface parse errors early
