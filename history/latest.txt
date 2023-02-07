@@ -1,1 +1,1 @@
-014594	2023-02-07T10:59:43	style(deps): add compat shim
+014595	2023-02-07T11:00:49	fix(core): document error codes
