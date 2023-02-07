@@ -1,1 +1,1 @@
-014617	2023-02-07T14:08:23	docs(config): guard against empty payload
+014618	2023-02-07T14:17:34	build(ui): tighten input validation
