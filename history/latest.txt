@@ -1,1 +1,1 @@
-014636	2023-02-07T16:59:35	chore(api): add compat shim
+014637	2023-02-07T17:00:29	feat(docs): guard against empty payload
