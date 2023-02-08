@@ -1,1 +1,1 @@
-014678	2023-02-08T19:31:37	test(store): harden path normalisation
+014679	2023-02-08T19:36:17	test(ui): simplify state machine
