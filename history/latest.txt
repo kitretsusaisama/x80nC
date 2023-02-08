@@ -1,1 +1,1 @@
-014686	2023-02-08T21:49:45	perf(ui): pin dependency range
+014687	2023-02-08T22:23:25	ci(core): add regression test for parser
