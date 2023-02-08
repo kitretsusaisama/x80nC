@@ -1,1 +1,1 @@
-014680	2023-02-08T20:09:20	perf(docs): cache resolved config
+014681	2023-02-08T20:20:33	ci(ui): reduce allocation in hot loop
