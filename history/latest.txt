@@ -1,1 +1,1 @@
-014714	2023-02-09T17:41:40	refactor(core): extract shared serializer
+014715	2023-02-09T18:14:19	chore(config): guard against empty payload
