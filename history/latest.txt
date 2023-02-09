@@ -1,1 +1,1 @@
-014719	2023-02-09T18:49:50	chore(core): surface parse errors early
+014720	2023-02-09T19:11:52	style(build): add schema version field
