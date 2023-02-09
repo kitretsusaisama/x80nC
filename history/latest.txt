@@ -1,1 +1,1 @@
-014694	2023-02-09T11:26:13	build(core): replace magic number with constant
+014695	2023-02-09T11:33:52	test(cli): add compat shim
