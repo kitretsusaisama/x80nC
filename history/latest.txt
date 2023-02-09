@@ -1,1 +1,1 @@
-014711	2023-02-09T16:46:40	docs(store): add compat shim
+014712	2023-02-09T17:08:27	test(api): drop deprecated option alias
