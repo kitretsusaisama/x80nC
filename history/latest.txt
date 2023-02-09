@@ -1,1 +1,1 @@
-014710	2023-02-09T16:14:44	fix(cli): shorten critical section
+014711	2023-02-09T16:46:40	docs(store): add compat shim
