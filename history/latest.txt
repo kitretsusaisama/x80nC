@@ -1,1 +1,1 @@
-014713	2023-02-09T17:12:12	chore(core): replace magic number with constant
+014714	2023-02-09T17:41:40	refactor(core): extract shared serializer
