@@ -1,1 +1,1 @@
-014704	2023-02-09T14:28:17	fix(runtime): guard against empty payload
+014705	2023-02-09T14:36:22	fix(cli): add guard for stale cursor
