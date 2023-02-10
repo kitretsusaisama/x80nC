@@ -1,1 +1,1 @@
-014737	2023-02-10T16:35:12	docs(api): shorten critical section
+014738	2023-02-10T17:16:52	style(api): add missing null check
