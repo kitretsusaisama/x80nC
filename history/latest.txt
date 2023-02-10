@@ -1,1 +1,1 @@
-014748	2023-02-10T21:52:45	fix(cli): split loader from parser
+014749	2023-02-10T22:03:59	ci(api): reduce allocation in hot loop
