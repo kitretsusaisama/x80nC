@@ -1,1 +1,1 @@
-014734	2023-02-10T14:40:41	build(config): fix race in init order
+014735	2023-02-10T15:25:40	docs(docs): cache resolved config
