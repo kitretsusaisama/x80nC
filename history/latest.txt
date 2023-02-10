@@ -1,1 +1,1 @@
-014724	2023-02-10T11:36:40	style(config): fix incorrect default
+014725	2023-02-10T12:00:39	perf(config): pin dependency range
