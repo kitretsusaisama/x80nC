@@ -1,1 +1,1 @@
-014741	2023-02-10T19:05:28	perf(api): add bench for sort path
+014742	2023-02-10T19:52:26	docs(cli): surface parse errors early
