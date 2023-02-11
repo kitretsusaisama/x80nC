@@ -1,1 +1,1 @@
-014751	2023-02-11T12:56:12	build(core): guard against empty payload
+014752	2023-02-11T13:08:13	style(build): avoid double close
