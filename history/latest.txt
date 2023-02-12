@@ -1,1 +1,1 @@
-014758	2023-02-12T13:59:40	refactor(cli): drop deprecated option alias
+014759	2023-02-12T14:20:56	feat(ui): add guard for stale cursor
