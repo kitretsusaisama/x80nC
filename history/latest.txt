@@ -1,1 +1,1 @@
-014767	2023-02-12T17:08:08	fix(ui): batch writes before flush
+014768	2023-02-12T17:08:53	ci(deps): add retry backoff to client
