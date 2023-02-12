@@ -1,1 +1,1 @@
-014766	2023-02-12T16:56:14	docs(core): cache resolved config
+014767	2023-02-12T17:08:08	fix(ui): batch writes before flush
