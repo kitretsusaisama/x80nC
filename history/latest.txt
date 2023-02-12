@@ -1,1 +1,1 @@
-014769	2023-02-12T17:13:09	build(docs): make shutdown idempotent
+014770	2023-02-12T17:32:56	test(deps): add retry backoff to client
