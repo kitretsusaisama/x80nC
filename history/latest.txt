@@ -1,1 +1,1 @@
-014759	2023-02-12T14:20:56	feat(ui): add guard for stale cursor
+014760	2023-02-12T14:45:15	refactor(cli): batch writes before flush
