@@ -1,1 +1,1 @@
-014786	2023-02-13T14:03:36	perf(ui): simplify state machine
+014787	2023-02-13T14:11:14	refactor(build): extract shared serializer
