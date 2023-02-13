@@ -1,1 +1,1 @@
-014787	2023-02-13T14:11:14	refactor(build): extract shared serializer
+014788	2023-02-13T14:14:59	test(api): verify checksum before write
