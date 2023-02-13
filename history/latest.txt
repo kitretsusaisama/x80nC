@@ -1,1 +1,1 @@
-014781	2023-02-13T13:03:35	fix(config): add timeout to outbound call
+014782	2023-02-13T13:18:30	perf(cli): align naming with spec
