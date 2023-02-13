@@ -1,1 +1,1 @@
-014784	2023-02-13T13:49:12	build(store): add compat shim
+014785	2023-02-13T13:52:45	docs(config): split loader from parser
