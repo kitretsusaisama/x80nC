@@ -1,1 +1,1 @@
-014825	2023-02-14T13:56:15	style(build): simplify state machine
+014826	2023-02-14T14:15:12	refactor(ui): pin dependency range
