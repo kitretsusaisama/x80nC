@@ -1,1 +1,1 @@
-014853	2023-02-14T21:46:07	docs(core): simplify state machine
+014854	2023-02-14T21:59:06	chore(docs): add regression test for parser
