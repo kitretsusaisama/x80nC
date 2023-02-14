@@ -1,1 +1,1 @@
-014814	2023-02-14T11:16:31	perf(deps): fix incorrect default
+014815	2023-02-14T11:39:28	docs(config): fix race in init order
