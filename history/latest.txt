@@ -1,1 +1,1 @@
-014822	2023-02-14T13:11:46	test(build): fix incorrect default
+014823	2023-02-14T13:35:17	chore(core): extract shared serializer
