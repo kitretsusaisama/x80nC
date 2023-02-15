@@ -1,1 +1,1 @@
-014902	2023-02-15T15:04:34	feat(core): bound queue growth
+014903	2023-02-15T15:14:33	fix(store): batch writes before flush
