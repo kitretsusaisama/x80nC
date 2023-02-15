@@ -1,1 +1,1 @@
-014898	2023-02-15T14:35:19	test(core): fix race in init order
+014899	2023-02-15T14:43:27	chore(cli): document error codes
