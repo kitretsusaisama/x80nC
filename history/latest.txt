@@ -1,1 +1,1 @@
-014928	2023-02-15T17:46:00	fix(build): avoid double close
+014929	2023-02-15T17:54:51	style(deps): add retry backoff to client
