@@ -1,1 +1,1 @@
-014878	2023-02-15T12:40:40	perf(core): shorten critical section
+014879	2023-02-15T12:46:25	chore(runtime): add regression test for parser
