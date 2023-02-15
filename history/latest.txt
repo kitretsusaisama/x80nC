@@ -1,1 +1,1 @@
-014893	2023-02-15T14:11:44	build(config): add guard for stale cursor
+014894	2023-02-15T14:17:14	ci(build): bound queue growth
