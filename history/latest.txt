@@ -1,1 +1,1 @@
-014885	2023-02-15T13:27:49	perf(ui): add guard for stale cursor
+014886	2023-02-15T13:30:41	chore(core): shorten critical section
