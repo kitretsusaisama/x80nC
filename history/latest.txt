@@ -1,1 +1,1 @@
-014903	2023-02-15T15:14:33	fix(store): batch writes before flush
+014904	2023-02-15T15:19:08	style(cli): add integration fixture
