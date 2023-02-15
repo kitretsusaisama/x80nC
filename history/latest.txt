@@ -1,1 +1,1 @@
-014883	2023-02-15T13:17:31	build(build): avoid double close
+014884	2023-02-15T13:24:53	feat(cli): add structured log fields
