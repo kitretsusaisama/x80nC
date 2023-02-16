@@ -1,1 +1,1 @@
-015002	2023-02-16T15:51:57	test(cli): add regression test for parser
+015003	2023-02-16T15:56:41	ci(cli): add compat shim
