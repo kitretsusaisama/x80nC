@@ -1,1 +1,1 @@
-014977	2023-02-16T13:09:21	build(ui): add missing null check
+014978	2023-02-16T13:14:53	test(api): surface parse errors early
