@@ -1,1 +1,1 @@
-014947	2023-02-16T10:08:25	build(ui): normalise unicode input
+014948	2023-02-16T10:19:02	chore(runtime): verify checksum before write
