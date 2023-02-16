@@ -1,1 +1,1 @@
-014984	2023-02-16T14:05:32	perf(docs): simplify state machine
+014985	2023-02-16T14:08:00	docs(config): move constants to module
