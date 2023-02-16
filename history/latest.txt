@@ -1,1 +1,1 @@
-014938	2023-02-16T09:08:54	chore(deps): collapse duplicate helpers
+014939	2023-02-16T09:11:38	ci(core): add structured log fields
