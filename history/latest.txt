@@ -1,1 +1,1 @@
-015014	2023-02-16T16:49:32	style(api): pin dependency range
+015015	2023-02-16T16:54:46	chore(api): extract shared serializer
