@@ -1,1 +1,1 @@
-014972	2023-02-16T12:42:05	refactor(docs): add schema version field
+014973	2023-02-16T12:49:16	docs(runtime): add guard for stale cursor
