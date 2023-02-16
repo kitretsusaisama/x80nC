@@ -1,1 +1,1 @@
-014964	2023-02-16T12:08:58	chore(store): drop deprecated option alias
+014965	2023-02-16T12:11:50	refactor(docs): add missing null check
