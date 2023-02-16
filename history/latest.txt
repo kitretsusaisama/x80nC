@@ -1,1 +1,1 @@
-014976	2023-02-16T13:06:27	docs(config): avoid double close
+014977	2023-02-16T13:09:21	build(ui): add missing null check
