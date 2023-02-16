@@ -1,1 +1,1 @@
-015011	2023-02-16T16:39:37	refactor(store): add schema version field
+015012	2023-02-16T16:40:47	perf(runtime): guard against empty payload
