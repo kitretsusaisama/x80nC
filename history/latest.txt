@@ -1,1 +1,1 @@
-014970	2023-02-16T12:38:30	refactor(deps): add compat shim
+014971	2023-02-16T12:41:20	refactor(ui): surface parse errors early
