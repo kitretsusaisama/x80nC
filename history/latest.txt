@@ -1,1 +1,1 @@
-015091	2023-02-18T17:51:31	feat(store): fix off-by-one in pagination
+015092	2023-02-18T17:57:02	docs(config): normalise unicode input
