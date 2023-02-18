@@ -1,1 +1,1 @@
-015070	2023-02-18T15:22:05	build(core): tighten input validation
+015071	2023-02-18T15:27:14	ci(cli): add guard for stale cursor
