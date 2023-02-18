@@ -1,1 +1,1 @@
-015065	2023-02-18T14:51:43	test(api): move constants to module
+015066	2023-02-18T14:54:27	docs(store): cache resolved config
