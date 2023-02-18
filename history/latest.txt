@@ -1,1 +1,1 @@
-015080	2023-02-18T16:24:41	build(api): align naming with spec
+015081	2023-02-18T16:36:49	ci(build): simplify state machine
