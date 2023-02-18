@@ -1,1 +1,1 @@
-015078	2023-02-18T16:10:32	build(ui): guard against empty payload
+015079	2023-02-18T16:14:51	ci(core): shorten critical section
