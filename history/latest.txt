@@ -1,1 +1,1 @@
-015084	2023-02-18T16:56:38	chore(store): avoid double close
+015085	2023-02-18T17:06:14	docs(deps): make shutdown idempotent
