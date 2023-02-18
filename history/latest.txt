@@ -1,1 +1,1 @@
-015050	2023-02-18T13:05:40	docs(docs): fix race in init order
+015051	2023-02-18T13:08:48	refactor(config): shorten critical section
