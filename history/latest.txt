@@ -1,1 +1,1 @@
-015042	2023-02-18T12:01:59	refactor(store): tighten input validation
+015043	2023-02-18T12:14:43	docs(core): reduce allocation in hot loop
