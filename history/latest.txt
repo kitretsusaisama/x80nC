@@ -1,1 +1,1 @@
-015066	2023-02-18T14:54:27	docs(store): cache resolved config
+015067	2023-02-18T15:00:04	fix(cli): replace magic number with constant
