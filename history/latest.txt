@@ -1,1 +1,1 @@
-015052	2023-02-18T13:20:21	refactor(store): move constants to module
+015053	2023-02-18T13:29:54	docs(api): extract shared serializer
