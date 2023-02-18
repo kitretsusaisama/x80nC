@@ -1,1 +1,1 @@
-015074	2023-02-18T15:47:13	chore(runtime): drop deprecated option alias
+015075	2023-02-18T15:55:48	style(api): add guard for stale cursor
