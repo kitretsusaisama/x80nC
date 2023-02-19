@@ -1,1 +1,1 @@
-015100	2023-02-19T18:28:24	test(config): fix off-by-one in pagination
+015101	2023-02-19T20:33:16	style(core): shorten critical section
