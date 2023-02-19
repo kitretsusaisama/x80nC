@@ -1,1 +1,1 @@
-015095	2023-02-18T18:15:34	refactor(core): cache resolved config
+015096	2023-02-19T11:04:37	refactor(docs): add guard for stale cursor
