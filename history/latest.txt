@@ -1,1 +1,1 @@
-015103	2023-02-20T10:39:29	build(config): verify checksum before write
+015104	2023-02-20T10:40:14	refactor(cli): shorten critical section
