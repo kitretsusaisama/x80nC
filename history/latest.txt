@@ -1,1 +1,1 @@
-015128	2023-02-21T14:36:52	ci(store): document error codes
+015129	2023-02-21T14:48:31	build(config): extract shared serializer
