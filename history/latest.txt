@@ -1,1 +1,1 @@
-015139	2023-02-21T16:56:16	perf(api): split loader from parser
+015140	2023-02-21T17:16:44	fix(core): verify checksum before write
