@@ -1,1 +1,1 @@
-015140	2023-02-21T17:16:44	fix(core): verify checksum before write
+015141	2023-02-21T17:33:28	chore(cli): add structured log fields
