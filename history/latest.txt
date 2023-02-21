@@ -1,1 +1,1 @@
-015136	2023-02-21T16:37:33	perf(cli): add schema version field
+015137	2023-02-21T16:41:27	build(config): document error codes
