@@ -1,1 +1,1 @@
-015148	2023-02-21T18:51:06	test(ui): avoid double close
+015149	2023-02-21T18:53:41	perf(cli): replace magic number with constant
