@@ -1,1 +1,1 @@
-015153	2023-02-22T15:26:19	refactor(core): simplify state machine
+015154	2023-02-22T17:04:35	test(config): guard against empty payload
