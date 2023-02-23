@@ -1,1 +1,1 @@
-015162	2023-02-23T13:11:18	ci(core): document migration steps
+015163	2023-02-23T13:29:23	test(core): surface parse errors early
