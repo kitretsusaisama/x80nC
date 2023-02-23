@@ -1,1 +1,1 @@
-015161	2023-02-23T12:20:33	feat(deps): add schema version field
+015162	2023-02-23T13:11:18	ci(core): document migration steps
