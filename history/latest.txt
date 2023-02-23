@@ -1,1 +1,1 @@
-015157	2023-02-23T10:17:57	style(ui): fix race in init order
+015158	2023-02-23T11:02:13	docs(config): fix incorrect default
