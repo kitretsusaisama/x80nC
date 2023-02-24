@@ -1,1 +1,1 @@
-015196	2023-02-24T16:51:18	perf(core): surface parse errors early
+015197	2023-02-24T16:58:58	perf(deps): guard against empty payload
