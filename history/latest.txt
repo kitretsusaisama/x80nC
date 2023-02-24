@@ -1,1 +1,1 @@
-015200	2023-02-24T18:06:37	perf(config): reduce allocation in hot loop
+015201	2023-02-24T18:34:53	ci(build): add integration fixture
