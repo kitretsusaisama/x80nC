@@ -1,1 +1,1 @@
-015185	2023-02-24T13:07:57	feat(cli): add compat shim
+015186	2023-02-24T13:46:39	test(build): reduce allocation in hot loop
