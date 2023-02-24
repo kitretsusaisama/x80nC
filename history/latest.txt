@@ -1,1 +1,1 @@
-015198	2023-02-24T17:31:36	test(ui): bound queue growth
+015199	2023-02-24T18:02:22	ci(ui): extract shared serializer
