@@ -1,1 +1,1 @@
-015187	2023-02-24T14:20:43	refactor(ui): add guard for stale cursor
+015188	2023-02-24T14:48:32	chore(api): drop deprecated option alias
