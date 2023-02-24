@@ -1,1 +1,1 @@
-015199	2023-02-24T18:02:22	ci(ui): extract shared serializer
+015200	2023-02-24T18:06:37	perf(config): reduce allocation in hot loop
