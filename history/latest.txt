@@ -1,1 +1,1 @@
-015186	2023-02-24T13:46:39	test(build): reduce allocation in hot loop
+015187	2023-02-24T14:20:43	refactor(ui): add guard for stale cursor
