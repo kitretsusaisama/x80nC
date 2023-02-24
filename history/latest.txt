@@ -1,1 +1,1 @@
-015203	2023-02-24T19:38:33	perf(docs): add bench for sort path
+015204	2023-02-24T20:12:10	test(cli): shorten critical section
