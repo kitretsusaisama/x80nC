@@ -1,1 +1,1 @@
-015205	2023-02-24T20:38:13	style(build): document migration steps
+015206	2023-02-24T21:10:50	perf(ui): extract shared serializer
