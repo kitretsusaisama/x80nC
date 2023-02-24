@@ -1,1 +1,1 @@
-015184	2023-02-23T22:26:57	build(docs): guard against empty payload
+015185	2023-02-24T13:07:57	feat(cli): add compat shim
