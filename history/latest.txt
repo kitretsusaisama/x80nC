@@ -1,1 +1,1 @@
-015208	2023-02-24T22:09:07	ci(build): add compat shim
+015209	2023-02-25T10:50:33	style(store): simplify state machine
