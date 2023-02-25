@@ -1,1 +1,1 @@
-015223	2023-02-25T19:25:51	style(ui): surface parse errors early
+015224	2023-02-25T20:20:54	perf(build): add schema version field
