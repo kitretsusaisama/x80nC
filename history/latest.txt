@@ -1,1 +1,1 @@
-015209	2023-02-25T10:50:33	style(store): simplify state machine
+015210	2023-02-25T11:56:32	style(core): add regression test for parser
