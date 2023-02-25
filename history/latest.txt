@@ -1,1 +1,1 @@
-015217	2023-02-25T16:15:28	perf(runtime): guard against empty payload
+015218	2023-02-25T17:27:13	style(runtime): reduce allocation in hot loop
