@@ -1,1 +1,1 @@
-015231	2023-02-26T10:40:20	build(runtime): add regression test for parser
+015232	2023-02-26T11:10:44	docs(store): add compat shim
