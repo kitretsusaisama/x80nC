@@ -1,1 +1,1 @@
-015251	2023-02-26T18:16:16	fix(deps): fix race in init order
+015252	2023-02-26T18:40:20	docs(deps): shorten critical section
