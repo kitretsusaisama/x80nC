@@ -1,1 +1,1 @@
-015246	2023-02-26T16:29:31	docs(cli): split loader from parser
+015247	2023-02-26T17:04:58	test(core): add regression test for parser
