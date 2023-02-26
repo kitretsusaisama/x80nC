@@ -1,1 +1,1 @@
-015243	2023-02-26T14:54:54	ci(docs): add compat shim
+015244	2023-02-26T15:28:28	style(docs): fix race in init order
