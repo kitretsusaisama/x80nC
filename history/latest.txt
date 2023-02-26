@@ -1,1 +1,1 @@
-015238	2023-02-26T13:03:20	style(ui): add retry backoff to client
+015239	2023-02-26T13:25:10	chore(deps): align naming with spec
