@@ -1,1 +1,1 @@
-015253	2023-02-26T19:07:16	chore(core): pin dependency range
+015254	2023-02-26T19:41:56	build(api): surface parse errors early
