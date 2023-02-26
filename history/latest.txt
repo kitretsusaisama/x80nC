@@ -1,1 +1,1 @@
-015240	2023-02-26T13:47:05	feat(deps): reduce allocation in hot loop
+015241	2023-02-26T14:27:04	build(deps): add integration fixture
