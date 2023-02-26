@@ -1,1 +1,1 @@
-015227	2023-02-25T22:26:21	chore(docs): surface parse errors early
+015228	2023-02-26T10:05:21	fix(docs): simplify state machine
