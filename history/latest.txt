@@ -1,1 +1,1 @@
-015234	2023-02-26T11:42:58	build(docs): add compat shim
+015235	2023-02-26T12:16:49	ci(config): verify checksum before write
