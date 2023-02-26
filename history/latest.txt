@@ -1,1 +1,1 @@
-015254	2023-02-26T19:41:56	build(api): surface parse errors early
+015255	2023-02-26T19:59:55	docs(build): add retry backoff to client
