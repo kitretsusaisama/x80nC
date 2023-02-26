@@ -1,1 +1,1 @@
-015247	2023-02-26T17:04:58	test(core): add regression test for parser
+015248	2023-02-26T17:44:15	feat(store): batch writes before flush
