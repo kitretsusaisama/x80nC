@@ -1,1 +1,1 @@
-015255	2023-02-26T19:59:55	docs(build): add retry backoff to client
+015256	2023-02-26T20:17:25	style(config): add integration fixture
