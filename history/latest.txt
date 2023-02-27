@@ -1,1 +1,1 @@
-015274	2023-02-27T13:21:46	feat(core): reduce allocation in hot loop
+015275	2023-02-27T13:28:01	test(config): drop deprecated option alias
