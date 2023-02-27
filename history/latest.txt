@@ -1,1 +1,1 @@
-015266	2023-02-27T11:30:07	test(ui): make shutdown idempotent
+015267	2023-02-27T11:37:52	perf(config): simplify state machine
