@@ -1,1 +1,1 @@
-015295	2023-02-27T17:31:23	chore(deps): move constants to module
+015296	2023-02-27T17:35:52	test(ui): replace magic number with constant
