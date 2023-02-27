@@ -1,1 +1,1 @@
-015260	2023-02-27T10:01:58	style(ui): guard against empty payload
+015261	2023-02-27T10:26:46	perf(cli): align naming with spec
