@@ -1,1 +1,1 @@
-015275	2023-02-27T13:28:01	test(config): drop deprecated option alias
+015276	2023-02-27T13:30:13	style(runtime): verify checksum before write
