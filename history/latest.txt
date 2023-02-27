@@ -1,1 +1,1 @@
-015286	2023-02-27T15:19:08	fix(docs): add missing null check
+015287	2023-02-27T15:21:15	feat(core): add missing null check
