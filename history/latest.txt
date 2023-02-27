@@ -1,1 +1,1 @@
-015288	2023-02-27T15:35:10	test(build): tighten input validation
+015289	2023-02-27T16:00:44	perf(ui): extract shared serializer
