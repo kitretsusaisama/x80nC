@@ -1,1 +1,1 @@
-015313	2023-02-27T21:16:48	style(core): add regression test for parser
+015314	2023-02-27T21:34:04	ci(deps): add structured log fields
