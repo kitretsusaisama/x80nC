@@ -1,1 +1,1 @@
-015267	2023-02-27T11:37:52	perf(config): simplify state machine
+015268	2023-02-27T12:02:47	fix(api): batch writes before flush
