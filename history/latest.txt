@@ -1,1 +1,1 @@
-015279	2023-02-27T14:19:51	docs(core): normalise unicode input
+015280	2023-02-27T14:30:07	perf(build): shorten critical section
