@@ -1,1 +1,1 @@
-015259	2023-02-27T09:51:08	build(ui): align naming with spec
+015260	2023-02-27T10:01:58	style(ui): guard against empty payload
