@@ -1,1 +1,1 @@
-015319	2023-02-28T12:24:34	docs(api): make shutdown idempotent
+015320	2023-02-28T12:29:07	ci(cli): add guard for stale cursor
