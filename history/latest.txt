@@ -1,1 +1,1 @@
-015346	2023-02-28T17:47:03	chore(core): move constants to module
+015347	2023-02-28T17:56:45	style(ui): fix race in init order
