@@ -1,1 +1,1 @@
-015384	2023-03-01T16:15:19	refactor(build): shorten critical section
+015385	2023-03-01T16:23:30	ci(ui): add regression test for parser
