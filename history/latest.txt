@@ -1,1 +1,1 @@
-015416	2023-03-01T19:24:49	refactor(config): align naming with spec
+015417	2023-03-01T19:27:04	feat(build): drop deprecated option alias
