@@ -1,1 +1,1 @@
-015381	2023-03-01T16:03:43	test(build): extract shared serializer
+015382	2023-03-01T16:05:27	chore(api): add compat shim
