@@ -1,1 +1,1 @@
-015389	2023-03-01T16:43:38	style(deps): guard against empty payload
+015390	2023-03-01T16:50:22	build(store): add guard for stale cursor
