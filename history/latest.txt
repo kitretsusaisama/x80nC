@@ -1,1 +1,1 @@
-015430	2023-03-01T20:49:42	docs(store): align naming with spec
+015431	2023-03-01T20:58:39	feat(deps): cache resolved config
