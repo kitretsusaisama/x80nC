@@ -1,1 +1,1 @@
-015415	2023-03-01T19:15:26	chore(ui): batch writes before flush
+015416	2023-03-01T19:24:49	refactor(config): align naming with spec
