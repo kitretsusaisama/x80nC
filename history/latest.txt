@@ -1,1 +1,1 @@
-015405	2023-03-01T18:22:26	test(cli): replace magic number with constant
+015406	2023-03-01T18:30:00	test(docs): simplify state machine
