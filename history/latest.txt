@@ -1,1 +1,1 @@
-015391	2023-03-01T17:01:12	docs(store): align naming with spec
+015392	2023-03-01T17:05:37	refactor(api): batch writes before flush
