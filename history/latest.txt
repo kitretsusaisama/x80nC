@@ -1,1 +1,1 @@
-015356	2023-03-01T13:33:16	test(store): add missing null check
+015357	2023-03-01T13:38:02	refactor(api): drop deprecated option alias
