@@ -1,1 +1,1 @@
-015437	2023-03-01T21:34:09	ci(api): verify checksum before write
+015438	2023-03-01T21:43:28	fix(api): split loader from parser
