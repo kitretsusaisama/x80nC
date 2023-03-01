@@ -1,1 +1,1 @@
-015357	2023-03-01T13:38:02	refactor(api): drop deprecated option alias
+015358	2023-03-01T13:39:39	perf(ui): extract shared serializer
