@@ -1,1 +1,1 @@
-015412	2023-03-01T18:57:29	build(core): move constants to module
+015413	2023-03-01T19:03:00	style(cli): add structured log fields
