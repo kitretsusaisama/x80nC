@@ -1,1 +1,1 @@
-015445	2023-03-02T14:35:01	ci(ui): add bench for sort path
+015446	2023-03-02T14:40:28	style(config): drop deprecated option alias
