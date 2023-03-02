@@ -1,1 +1,1 @@
-015439	2023-03-01T21:49:10	docs(build): align naming with spec
+015440	2023-03-02T11:18:16	fix(store): make shutdown idempotent
