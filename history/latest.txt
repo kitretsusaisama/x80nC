@@ -1,1 +1,1 @@
-015440	2023-03-02T11:18:16	fix(store): make shutdown idempotent
+015441	2023-03-02T11:34:16	docs(docs): reduce allocation in hot loop
