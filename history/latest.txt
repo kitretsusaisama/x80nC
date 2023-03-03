@@ -1,1 +1,1 @@
-015462	2023-03-03T15:10:54	fix(store): move constants to module
+015463	2023-03-03T15:29:33	docs(core): fix off-by-one in pagination

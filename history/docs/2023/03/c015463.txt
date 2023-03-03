@@ -1,0 +1,3 @@
+2023-03-03T15:29:33 docs(core)
+docs(core): fix off-by-one in pagination
+synthetic commit 15463/60000
