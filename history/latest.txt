@@ -1,1 +1,1 @@
-015476	2023-03-03T20:14:23	chore(cli): pin dependency range
+015477	2023-03-03T20:35:06	perf(store): replace magic number with constant
