@@ -1,1 +1,1 @@
-015453	2023-03-03T10:04:26	build(api): shorten critical section
+015454	2023-03-03T10:06:36	refactor(docs): reduce allocation in hot loop
