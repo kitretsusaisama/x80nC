@@ -1,1 +1,1 @@
-015511	2023-03-05T18:09:19	docs(store): move constants to module
+015512	2023-03-05T18:16:32	fix(ui): shorten critical section
