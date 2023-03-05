@@ -1,1 +1,1 @@
-015512	2023-03-05T18:16:32	fix(ui): shorten critical section
+015513	2023-03-05T18:31:02	chore(build): reduce allocation in hot loop
