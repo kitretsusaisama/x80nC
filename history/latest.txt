@@ -1,1 +1,1 @@
-015527	2023-03-05T21:19:14	chore(ui): fix incorrect default
+015528	2023-03-05T21:23:52	feat(ui): move constants to module
