@@ -1,1 +1,1 @@
-015513	2023-03-05T18:31:02	chore(build): reduce allocation in hot loop
+015514	2023-03-05T18:50:22	test(runtime): simplify state machine
