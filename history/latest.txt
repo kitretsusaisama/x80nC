@@ -1,1 +1,1 @@
-015524	2023-03-05T20:41:51	fix(cli): stabilise ordering of results
+015525	2023-03-05T20:57:48	ci(docs): add compat shim
