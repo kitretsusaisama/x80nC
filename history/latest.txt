@@ -1,1 +1,1 @@
-015496	2023-03-05T14:58:06	ci(api): add regression test for parser
+015497	2023-03-05T14:58:51	fix(store): replace magic number with constant
