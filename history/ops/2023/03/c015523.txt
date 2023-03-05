@@ -1,0 +1,3 @@
+2023-03-05T20:35:13 ci(ui)
+ci(ui): add guard for stale cursor
+synthetic commit 15523/60000
