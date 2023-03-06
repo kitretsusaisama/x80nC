@@ -1,1 +1,1 @@
-015593	2023-03-06T19:16:37	fix(ui): move constants to module
+015594	2023-03-06T19:26:24	feat(core): normalise unicode input
