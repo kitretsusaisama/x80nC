@@ -1,1 +1,1 @@
-015546	2023-03-06T14:20:30	fix(docs): add guard for stale cursor
+015547	2023-03-06T14:23:25	chore(config): harden path normalisation
