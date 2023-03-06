@@ -1,1 +1,1 @@
-015569	2023-03-06T16:54:32	docs(docs): add compat shim
+015570	2023-03-06T17:01:29	refactor(docs): split loader from parser
