@@ -1,1 +1,1 @@
-015545	2023-03-06T14:11:05	perf(api): fix incorrect default
+015546	2023-03-06T14:20:30	fix(docs): add guard for stale cursor
