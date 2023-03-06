@@ -1,1 +1,1 @@
-015599	2023-03-06T20:11:22	feat(store): drop deprecated option alias
+015600	2023-03-06T20:20:09	docs(deps): verify checksum before write
