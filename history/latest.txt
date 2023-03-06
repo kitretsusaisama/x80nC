@@ -1,1 +1,1 @@
-015535	2023-03-06T12:57:33	refactor(deps): bound queue growth
+015536	2023-03-06T13:01:00	perf(cli): replace magic number with constant
