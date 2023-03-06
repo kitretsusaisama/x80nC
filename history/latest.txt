@@ -1,1 +1,1 @@
-015556	2023-03-06T15:19:22	build(store): add guard for stale cursor
+015557	2023-03-06T15:24:54	style(docs): make shutdown idempotent
