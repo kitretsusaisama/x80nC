@@ -1,1 +1,1 @@
-015588	2023-03-06T18:54:15	test(cli): replace magic number with constant
+015589	2023-03-06T19:00:28	ci(cli): shorten critical section
