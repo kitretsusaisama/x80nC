@@ -1,1 +1,1 @@
-015574	2023-03-06T17:35:47	perf(build): tighten input validation
+015575	2023-03-06T17:42:48	ci(runtime): replace magic number with constant
