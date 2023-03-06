@@ -1,1 +1,1 @@
-015587	2023-03-06T18:49:06	refactor(api): cache resolved config
+015588	2023-03-06T18:54:15	test(cli): replace magic number with constant
