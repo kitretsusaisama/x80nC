@@ -1,0 +1,3 @@
+2023-03-06T19:02:20 ci(cli)
+ci(cli): make shutdown idempotent
+synthetic commit 15590/60000

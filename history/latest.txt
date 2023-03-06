@@ -1,1 +1,1 @@
-015589	2023-03-06T19:00:28	ci(cli): shorten critical section
+015590	2023-03-06T19:02:20	ci(cli): make shutdown idempotent
