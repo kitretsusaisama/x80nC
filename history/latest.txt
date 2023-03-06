@@ -1,1 +1,1 @@
-015538	2023-03-06T13:20:55	feat(build): guard against empty payload
+015539	2023-03-06T13:26:41	build(cli): tighten input validation
