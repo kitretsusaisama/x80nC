@@ -1,1 +1,1 @@
-015598	2023-03-06T19:59:05	fix(config): add retry backoff to client
+015599	2023-03-06T20:11:22	feat(store): drop deprecated option alias
