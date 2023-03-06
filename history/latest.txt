@@ -1,1 +1,1 @@
-015592	2023-03-06T19:13:16	feat(runtime): pin dependency range
+015593	2023-03-06T19:16:37	fix(ui): move constants to module
