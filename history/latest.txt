@@ -1,1 +1,1 @@
-015583	2023-03-06T18:26:37	fix(api): tighten input validation
+015584	2023-03-06T18:33:58	test(deps): align naming with spec
