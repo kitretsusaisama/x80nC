@@ -1,1 +1,1 @@
-015586	2023-03-06T18:38:51	feat(cli): avoid double close
+015587	2023-03-06T18:49:06	refactor(api): cache resolved config
