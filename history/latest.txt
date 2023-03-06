@@ -1,1 +1,1 @@
-015553	2023-03-06T15:03:03	build(cli): add compat shim
+015554	2023-03-06T15:04:33	chore(deps): make shutdown idempotent
