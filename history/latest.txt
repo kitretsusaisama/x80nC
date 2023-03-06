@@ -1,1 +1,1 @@
-015582	2023-03-06T18:16:00	docs(core): document error codes
+015583	2023-03-06T18:26:37	fix(api): tighten input validation
