@@ -1,1 +1,1 @@
-015551	2023-03-06T14:52:59	fix(runtime): move constants to module
+015552	2023-03-06T14:55:35	refactor(config): simplify state machine
