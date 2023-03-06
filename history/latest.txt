@@ -1,1 +1,1 @@
-015557	2023-03-06T15:24:54	style(docs): make shutdown idempotent
+015558	2023-03-06T15:35:46	feat(store): add schema version field
