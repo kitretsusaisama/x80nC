@@ -1,1 +1,1 @@
-015611	2023-03-07T12:15:43	perf(deps): extract shared serializer
+015612	2023-03-07T12:23:40	style(core): add guard for stale cursor
