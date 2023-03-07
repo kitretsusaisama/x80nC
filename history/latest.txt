@@ -1,1 +1,1 @@
-015617	2023-03-07T13:06:59	feat(build): harden path normalisation
+015618	2023-03-07T13:19:13	perf(config): reduce allocation in hot loop

@@ -1,0 +1,3 @@
+2023-03-07T13:19:13 perf(config)
+perf(config): reduce allocation in hot loop
+synthetic commit 15618/60000
