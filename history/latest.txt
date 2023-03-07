@@ -1,1 +1,1 @@
-015643	2023-03-07T15:59:02	docs(config): harden path normalisation
+015644	2023-03-07T16:02:59	test(config): normalise unicode input
