@@ -1,1 +1,1 @@
-015640	2023-03-07T15:44:11	ci(runtime): add guard for stale cursor
+015641	2023-03-07T15:48:28	style(config): make shutdown idempotent
