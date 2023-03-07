@@ -1,1 +1,1 @@
-015613	2023-03-07T12:31:21	ci(deps): align naming with spec
+015614	2023-03-07T12:42:00	test(build): verify checksum before write
