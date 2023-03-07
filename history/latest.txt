@@ -1,1 +1,1 @@
-015615	2023-03-07T12:55:32	ci(deps): extract shared serializer
+015616	2023-03-07T13:02:22	build(store): add regression test for parser
