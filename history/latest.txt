@@ -1,1 +1,1 @@
-015612	2023-03-07T12:23:40	style(core): add guard for stale cursor
+015613	2023-03-07T12:31:21	ci(deps): align naming with spec
