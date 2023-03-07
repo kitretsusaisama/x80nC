@@ -1,1 +1,1 @@
-015626	2023-03-07T14:31:07	build(deps): cache resolved config
+015627	2023-03-07T14:33:24	style(build): guard against empty payload
