@@ -1,0 +1,3 @@
+2023-03-07T12:15:43 perf(deps)
+perf(deps): extract shared serializer
+synthetic commit 15611/60000

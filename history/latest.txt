@@ -1,1 +1,1 @@
-015610	2023-03-07T12:07:39	perf(config): remove dead branch
+015611	2023-03-07T12:15:43	perf(deps): extract shared serializer
