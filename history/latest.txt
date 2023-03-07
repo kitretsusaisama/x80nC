@@ -1,1 +1,1 @@
-015614	2023-03-07T12:42:00	test(build): verify checksum before write
+015615	2023-03-07T12:55:32	ci(deps): extract shared serializer
