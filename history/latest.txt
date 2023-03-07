@@ -1,1 +1,1 @@
-015642	2023-03-07T15:56:17	fix(config): add compat shim
+015643	2023-03-07T15:59:02	docs(config): harden path normalisation
