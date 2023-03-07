@@ -1,1 +1,1 @@
-015651	2023-03-07T17:04:08	chore(build): batch writes before flush
+015652	2023-03-07T17:16:26	fix(deps): pin dependency range
