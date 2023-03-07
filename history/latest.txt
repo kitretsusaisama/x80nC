@@ -1,1 +1,1 @@
-015656	2023-03-07T17:56:10	chore(runtime): verify checksum before write
+015657	2023-03-07T18:09:22	test(runtime): add guard for stale cursor
