@@ -1,1 +1,1 @@
-015669	2023-03-08T13:54:17	build(build): remove dead branch
+015670	2023-03-08T15:38:39	perf(config): add guard for stale cursor
