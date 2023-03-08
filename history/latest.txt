@@ -1,1 +1,1 @@
-015670	2023-03-08T15:38:39	perf(config): add guard for stale cursor
+015671	2023-03-08T16:22:24	refactor(config): fix incorrect default
