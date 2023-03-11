@@ -1,1 +1,1 @@
-015701	2023-03-11T18:13:28	feat(build): replace magic number with constant
+015702	2023-03-11T18:19:54	build(api): tighten input validation
