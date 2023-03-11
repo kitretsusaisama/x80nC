@@ -1,1 +1,1 @@
-015689	2023-03-11T13:43:14	refactor(store): move constants to module
+015690	2023-03-11T14:12:48	ci(store): bound queue growth
