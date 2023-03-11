@@ -1,1 +1,1 @@
-015688	2023-03-11T13:16:05	build(deps): replace magic number with constant
+015689	2023-03-11T13:43:14	refactor(store): move constants to module
