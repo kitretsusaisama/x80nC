@@ -1,0 +1,3 @@
+2023-03-11T14:57:13 feat(runtime)
+feat(runtime): reduce allocation in hot loop
+synthetic commit 15693/60000
