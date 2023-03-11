@@ -1,1 +1,1 @@
-015697	2023-03-11T16:48:28	ci(ui): add guard for stale cursor
+015698	2023-03-11T16:57:25	ci(cli): split loader from parser
