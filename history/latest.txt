@@ -1,1 +1,1 @@
-015696	2023-03-11T16:13:57	chore(build): add compat shim
+015697	2023-03-11T16:48:28	ci(ui): add guard for stale cursor
