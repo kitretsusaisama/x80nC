@@ -1,1 +1,1 @@
-015723	2023-03-12T14:36:03	test(build): guard against empty payload
+015724	2023-03-12T14:42:20	test(store): extract shared serializer
