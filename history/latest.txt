@@ -1,1 +1,1 @@
-015711	2023-03-12T13:31:27	style(deps): align naming with spec
+015712	2023-03-12T13:35:43	ci(deps): extract shared serializer
