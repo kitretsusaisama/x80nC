@@ -1,0 +1,3 @@
+2023-03-12T13:48:08 perf(docs)
+perf(docs): add guard for stale cursor
+synthetic commit 15714/60000

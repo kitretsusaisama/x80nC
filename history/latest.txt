@@ -1,1 +1,1 @@
-015713	2023-03-12T13:41:12	docs(deps): align naming with spec
+015714	2023-03-12T13:48:08	perf(docs): add guard for stale cursor
