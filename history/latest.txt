@@ -1,1 +1,1 @@
-015736	2023-03-12T15:39:49	build(api): normalise unicode input
+015737	2023-03-12T15:41:28	docs(runtime): batch writes before flush
