@@ -1,1 +1,1 @@
-015757	2023-03-12T17:12:38	docs(ui): replace magic number with constant
+015758	2023-03-12T17:14:25	chore(cli): make shutdown idempotent
