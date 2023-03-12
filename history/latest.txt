@@ -1,1 +1,1 @@
-015776	2023-03-12T18:30:46	ci(core): add missing null check
+015777	2023-03-12T18:33:43	docs(store): document migration steps
