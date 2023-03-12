@@ -1,1 +1,1 @@
-015766	2023-03-12T17:50:19	refactor(runtime): reduce allocation in hot loop
+015767	2023-03-12T17:53:52	feat(runtime): add missing null check
