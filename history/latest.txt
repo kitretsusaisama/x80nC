@@ -1,1 +1,1 @@
-015728	2023-03-12T14:54:46	fix(docs): cache resolved config
+015729	2023-03-12T15:01:59	feat(config): extract shared serializer
