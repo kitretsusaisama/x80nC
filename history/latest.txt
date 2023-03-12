@@ -1,1 +1,1 @@
-015734	2023-03-12T15:31:38	feat(cli): remove dead branch
+015735	2023-03-12T15:33:00	feat(runtime): replace magic number with constant

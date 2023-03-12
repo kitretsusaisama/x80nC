@@ -1,0 +1,3 @@
+2023-03-12T15:33:00 feat(runtime)
+feat(runtime): replace magic number with constant
+synthetic commit 15735/60000
