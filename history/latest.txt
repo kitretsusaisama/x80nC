@@ -1,1 +1,1 @@
-015772	2023-03-12T18:16:16	docs(config): cache resolved config
+015773	2023-03-12T18:20:07	chore(docs): fix race in init order
