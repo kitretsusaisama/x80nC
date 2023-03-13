@@ -1,0 +1,3 @@
+2023-03-13T18:19:33 fix(ui)
+fix(ui): replace magic number with constant
+synthetic commit 15810/60000
