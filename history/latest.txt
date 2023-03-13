@@ -1,1 +1,1 @@
-015789	2023-03-13T13:16:00	ci(api): collapse duplicate helpers
+015790	2023-03-13T13:18:22	chore(core): drop deprecated option alias
