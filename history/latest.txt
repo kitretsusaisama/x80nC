@@ -1,1 +1,1 @@
-015800	2023-03-13T16:02:29	chore(build): add schema version field
+015801	2023-03-13T16:08:20	test(config): extract shared serializer
