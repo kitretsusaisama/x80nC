@@ -1,1 +1,1 @@
-015788	2023-03-13T12:57:24	chore(api): add missing null check
+015789	2023-03-13T13:16:00	ci(api): collapse duplicate helpers
