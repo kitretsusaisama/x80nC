@@ -1,1 +1,1 @@
-015799	2023-03-13T15:55:29	chore(config): surface parse errors early
+015800	2023-03-13T16:02:29	chore(build): add schema version field
