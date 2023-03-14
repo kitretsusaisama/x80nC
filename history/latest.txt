@@ -1,1 +1,1 @@
-015829	2023-03-14T13:25:00	docs(deps): collapse duplicate helpers
+015830	2023-03-14T13:32:46	style(ui): drop deprecated option alias
