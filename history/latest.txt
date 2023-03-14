@@ -1,1 +1,1 @@
-015847	2023-03-14T16:39:21	feat(core): reduce allocation in hot loop
+015848	2023-03-14T16:42:12	style(docs): reduce allocation in hot loop
