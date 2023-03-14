@@ -1,1 +1,1 @@
-015860	2023-03-14T19:21:59	perf(runtime): document error codes
+015861	2023-03-14T19:30:48	refactor(api): shorten critical section
