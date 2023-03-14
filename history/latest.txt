@@ -1,1 +1,1 @@
-015831	2023-03-14T13:45:00	fix(core): surface parse errors early
+015832	2023-03-14T13:47:34	perf(cli): add compat shim
