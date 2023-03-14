@@ -1,1 +1,1 @@
-015830	2023-03-14T13:32:46	style(ui): drop deprecated option alias
+015831	2023-03-14T13:45:00	fix(core): surface parse errors early
