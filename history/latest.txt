@@ -1,1 +1,1 @@
-015845	2023-03-14T16:21:50	ci(core): normalise unicode input
+015846	2023-03-14T16:34:06	style(api): move constants to module
