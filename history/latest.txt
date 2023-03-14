@@ -1,1 +1,1 @@
-015854	2023-03-14T17:58:46	refactor(ui): document migration steps
+015855	2023-03-14T18:17:15	test(docs): guard against empty payload
