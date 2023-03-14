@@ -1,1 +1,1 @@
-015814	2023-03-14T11:01:24	build(store): remove dead branch
+015815	2023-03-14T11:08:13	refactor(api): batch writes before flush
