@@ -1,0 +1,3 @@
+2023-03-14T21:33:08 feat(cli)
+feat(cli): add schema version field
+synthetic commit 15871/60000
