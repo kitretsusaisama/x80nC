@@ -1,0 +1,3 @@
+2023-03-14T17:38:56 build(core)
+build(core): extract shared serializer
+synthetic commit 15853/60000
