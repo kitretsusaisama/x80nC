@@ -1,1 +1,1 @@
-015901	2023-03-15T14:38:40	ci(core): extract shared serializer
+015902	2023-03-15T14:43:58	fix(deps): avoid double close
