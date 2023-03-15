@@ -1,1 +1,1 @@
-015883	2023-03-15T11:21:55	style(build): add guard for stale cursor
+015884	2023-03-15T11:23:38	refactor(api): tighten input validation
