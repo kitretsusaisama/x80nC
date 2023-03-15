@@ -1,1 +1,1 @@
-015911	2023-03-15T15:57:51	fix(runtime): add timeout to outbound call
+015912	2023-03-15T16:06:19	feat(deps): extract shared serializer

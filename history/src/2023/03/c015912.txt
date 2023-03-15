@@ -1,0 +1,3 @@
+2023-03-15T16:06:19 feat(deps)
+feat(deps): extract shared serializer
+synthetic commit 15912/60000
