@@ -1,1 +1,1 @@
-015919	2023-03-15T17:00:45	fix(api): add retry backoff to client
+015920	2023-03-15T17:07:45	refactor(docs): make shutdown idempotent
