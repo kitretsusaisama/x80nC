@@ -1,1 +1,1 @@
-015884	2023-03-15T11:23:38	refactor(api): tighten input validation
+015885	2023-03-15T11:39:36	chore(cli): add guard for stale cursor
