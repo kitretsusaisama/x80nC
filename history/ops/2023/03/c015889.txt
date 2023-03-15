@@ -1,0 +1,3 @@
+2023-03-15T12:06:49 ci(ui)
+ci(ui): move constants to module
+synthetic commit 15889/60000
