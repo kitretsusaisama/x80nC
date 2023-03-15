@@ -1,1 +1,1 @@
-015873	2023-03-15T09:53:34	style(core): simplify state machine
+015874	2023-03-15T09:59:54	feat(api): tighten input validation
