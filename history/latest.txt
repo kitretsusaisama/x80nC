@@ -1,1 +1,1 @@
-015887	2023-03-15T12:02:33	fix(cli): stabilise ordering of results
+015888	2023-03-15T12:05:05	perf(config): bound queue growth
