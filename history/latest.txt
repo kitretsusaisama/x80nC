@@ -1,1 +1,1 @@
-015904	2023-03-15T15:07:12	chore(ui): add retry backoff to client
+015905	2023-03-15T15:10:46	refactor(cli): add regression test for parser
