@@ -1,1 +1,1 @@
-015908	2023-03-15T15:34:50	test(core): move constants to module
+015909	2023-03-15T15:44:55	test(config): extract shared serializer
