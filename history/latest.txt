@@ -1,1 +1,1 @@
-015905	2023-03-15T15:10:46	refactor(cli): add regression test for parser
+015906	2023-03-15T15:21:27	fix(build): move constants to module
