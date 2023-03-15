@@ -1,1 +1,1 @@
-015917	2023-03-15T16:47:52	ci(deps): replace magic number with constant
+015918	2023-03-15T16:50:03	test(api): document error codes
