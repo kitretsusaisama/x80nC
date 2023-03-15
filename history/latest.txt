@@ -1,1 +1,1 @@
-015918	2023-03-15T16:50:03	test(api): document error codes
+015919	2023-03-15T17:00:45	fix(api): add retry backoff to client
