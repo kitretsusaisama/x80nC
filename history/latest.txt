@@ -1,1 +1,1 @@
-015926	2023-03-16T09:42:24	docs(build): guard against empty payload
+015927	2023-03-16T13:04:43	style(store): batch writes before flush
