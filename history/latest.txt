@@ -1,1 +1,1 @@
-015954	2023-03-17T13:58:46	chore(ui): align naming with spec
+015955	2023-03-17T14:06:03	perf(config): add guard for stale cursor
