@@ -1,1 +1,1 @@
-015956	2023-03-17T14:16:58	refactor(cli): collapse duplicate helpers
+015957	2023-03-17T14:36:17	refactor(cli): add integration fixture
