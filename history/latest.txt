@@ -1,1 +1,1 @@
-015950	2023-03-17T13:12:31	refactor(deps): tighten input validation
+015951	2023-03-17T13:24:58	ci(runtime): extract shared serializer
