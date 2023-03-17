@@ -1,1 +1,1 @@
-015969	2023-03-17T16:20:51	build(core): move constants to module
+015970	2023-03-17T16:34:41	feat(deps): fix race in init order
