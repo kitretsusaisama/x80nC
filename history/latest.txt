@@ -1,1 +1,1 @@
-015977	2023-03-17T17:37:58	refactor(build): add compat shim
+015978	2023-03-17T17:38:48	feat(config): add schema version field
