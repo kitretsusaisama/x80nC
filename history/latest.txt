@@ -1,1 +1,1 @@
-015978	2023-03-17T17:38:48	feat(config): add schema version field
+015979	2023-03-17T17:57:30	fix(config): avoid double close
