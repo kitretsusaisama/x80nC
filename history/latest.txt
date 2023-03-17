@@ -1,1 +1,1 @@
-015936	2023-03-17T10:39:31	refactor(docs): drop deprecated option alias
+015937	2023-03-17T10:48:40	style(cli): reduce allocation in hot loop
