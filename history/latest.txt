@@ -1,1 +1,1 @@
-015930	2023-03-16T18:51:36	perf(docs): cache resolved config
+015931	2023-03-17T09:21:18	chore(store): move constants to module
