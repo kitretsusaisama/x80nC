@@ -1,1 +1,1 @@
-015935	2023-03-17T10:24:40	build(build): harden path normalisation
+015936	2023-03-17T10:39:31	refactor(docs): drop deprecated option alias
