@@ -1,1 +1,1 @@
-015971	2023-03-17T16:44:53	ci(docs): fix off-by-one in pagination
+015972	2023-03-17T16:51:06	feat(cli): cache resolved config
