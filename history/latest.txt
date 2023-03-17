@@ -1,1 +1,1 @@
-015933	2023-03-17T09:51:50	style(store): harden path normalisation
+015934	2023-03-17T10:06:40	perf(config): tighten input validation
