@@ -1,1 +1,1 @@
-015952	2023-03-17T13:35:31	fix(cli): guard against empty payload
+015953	2023-03-17T13:50:26	build(config): move constants to module
