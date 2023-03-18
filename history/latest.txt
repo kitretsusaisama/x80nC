@@ -1,1 +1,1 @@
-015982	2023-03-18T11:53:19	style(config): fix off-by-one in pagination
+015983	2023-03-18T12:31:19	feat(cli): reduce allocation in hot loop
