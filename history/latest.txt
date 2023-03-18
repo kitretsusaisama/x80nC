@@ -1,1 +1,1 @@
-015987	2023-03-18T14:36:13	perf(cli): stabilise ordering of results
+015988	2023-03-18T15:04:10	build(api): add missing null check
