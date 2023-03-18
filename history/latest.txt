@@ -1,1 +1,1 @@
-015991	2023-03-18T16:51:59	perf(core): reduce allocation in hot loop
+015992	2023-03-18T17:18:05	perf(ui): add structured log fields
