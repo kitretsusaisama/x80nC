@@ -1,1 +1,1 @@
-015989	2023-03-18T15:08:32	ci(cli): cache resolved config
+015990	2023-03-18T16:01:06	build(cli): fix incorrect default
