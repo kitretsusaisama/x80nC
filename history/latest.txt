@@ -1,1 +1,1 @@
-015985	2023-03-18T13:28:45	build(config): split loader from parser
+015986	2023-03-18T13:57:52	build(store): batch writes before flush
