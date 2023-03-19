@@ -1,1 +1,1 @@
-015997	2023-03-19T11:58:43	test(core): split loader from parser
+015998	2023-03-19T12:10:16	perf(ui): collapse duplicate helpers
