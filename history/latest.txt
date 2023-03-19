@@ -1,1 +1,1 @@
-016004	2023-03-19T14:37:55	build(api): align naming with spec
+016005	2023-03-19T14:58:26	build(core): batch writes before flush
