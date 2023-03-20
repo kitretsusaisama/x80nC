@@ -1,1 +1,1 @@
-016016	2023-03-20T13:33:43	feat(docs): tighten input validation
+016017	2023-03-20T15:35:57	style(store): shorten critical section
