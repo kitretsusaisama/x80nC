@@ -1,1 +1,1 @@
-016048	2023-03-21T17:38:59	docs(api): align naming with spec
+016049	2023-03-21T17:43:15	test(api): drop deprecated option alias
