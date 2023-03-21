@@ -1,1 +1,1 @@
-016072	2023-03-21T22:17:34	perf(store): guard against empty payload
+016073	2023-03-21T22:18:41	ci(docs): add guard for stale cursor
