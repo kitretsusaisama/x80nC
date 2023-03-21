@@ -1,1 +1,1 @@
-016030	2023-03-21T14:40:15	perf(store): normalise unicode input
+016031	2023-03-21T14:46:45	refactor(config): pin dependency range
