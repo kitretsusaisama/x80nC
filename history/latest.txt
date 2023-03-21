@@ -1,1 +1,1 @@
-016071	2023-03-21T22:07:12	fix(config): normalise unicode input
+016072	2023-03-21T22:17:34	perf(store): guard against empty payload
