@@ -1,1 +1,1 @@
-016023	2023-03-21T13:24:43	ci(runtime): make shutdown idempotent
+016024	2023-03-21T13:43:44	docs(core): extract shared serializer
