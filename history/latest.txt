@@ -1,1 +1,1 @@
-016069	2023-03-21T21:42:12	feat(runtime): simplify state machine
+016070	2023-03-21T21:46:51	chore(runtime): shorten critical section
