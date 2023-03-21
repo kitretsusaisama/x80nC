@@ -1,0 +1,3 @@
+2023-03-21T18:26:24 fix(core)
+fix(core): replace magic number with constant
+synthetic commit 16053/60000

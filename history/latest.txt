@@ -1,1 +1,1 @@
-016052	2023-03-21T18:23:00	chore(deps): surface parse errors early
+016053	2023-03-21T18:26:24	fix(core): replace magic number with constant
