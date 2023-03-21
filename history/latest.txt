@@ -1,1 +1,1 @@
-016068	2023-03-21T21:22:11	feat(store): normalise unicode input
+016069	2023-03-21T21:42:12	feat(runtime): simplify state machine
