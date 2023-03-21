@@ -1,1 +1,1 @@
-016058	2023-03-21T19:25:48	docs(docs): drop deprecated option alias
+016059	2023-03-21T19:45:39	feat(ui): cache resolved config
