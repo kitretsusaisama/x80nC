@@ -1,1 +1,1 @@
-016049	2023-03-21T17:43:15	test(api): drop deprecated option alias
+016050	2023-03-21T17:44:25	test(runtime): verify checksum before write
