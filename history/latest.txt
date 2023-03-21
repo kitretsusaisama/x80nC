@@ -1,1 +1,1 @@
-016045	2023-03-21T17:05:32	style(runtime): replace magic number with constant
+016046	2023-03-21T17:12:25	ci(ui): document error codes
