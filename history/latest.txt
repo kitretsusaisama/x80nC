@@ -1,1 +1,1 @@
-016034	2023-03-21T15:11:58	chore(store): bound queue growth
+016035	2023-03-21T15:23:12	docs(core): reduce allocation in hot loop
