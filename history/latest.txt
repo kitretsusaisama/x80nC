@@ -1,1 +1,1 @@
-016084	2023-03-22T13:14:31	style(store): fix off-by-one in pagination
+016085	2023-03-22T13:16:40	feat(docs): document error codes
