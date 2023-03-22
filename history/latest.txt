@@ -1,1 +1,1 @@
-016082	2023-03-22T12:30:56	ci(core): fix race in init order
+016083	2023-03-22T12:32:35	test(config): add guard for stale cursor
