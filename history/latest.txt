@@ -1,1 +1,1 @@
-016090	2023-03-22T16:08:51	fix(runtime): shorten critical section
+016091	2023-03-22T16:47:45	docs(runtime): simplify state machine
