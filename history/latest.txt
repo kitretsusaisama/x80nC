@@ -1,1 +1,1 @@
-016102	2023-03-23T12:39:50	chore(docs): add guard for stale cursor
+016103	2023-03-23T12:46:19	feat(core): document error codes
