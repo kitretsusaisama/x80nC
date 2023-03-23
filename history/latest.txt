@@ -1,1 +1,1 @@
-016120	2023-03-23T14:59:57	fix(cli): document migration steps
+016121	2023-03-23T15:05:21	test(store): batch writes before flush
