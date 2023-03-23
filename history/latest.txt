@@ -1,1 +1,1 @@
-016161	2023-03-23T19:48:15	docs(deps): add structured log fields
+016162	2023-03-23T19:59:45	docs(core): extract shared serializer
