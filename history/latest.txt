@@ -1,1 +1,1 @@
-016101	2023-03-23T12:36:46	build(build): verify checksum before write
+016102	2023-03-23T12:39:50	chore(docs): add guard for stale cursor
