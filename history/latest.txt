@@ -1,1 +1,1 @@
-016105	2023-03-23T13:00:50	build(runtime): add regression test for parser
+016106	2023-03-23T13:11:44	ci(cli): verify checksum before write
