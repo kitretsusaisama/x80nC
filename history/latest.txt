@@ -1,1 +1,1 @@
-016100	2023-03-23T12:31:38	ci(cli): stabilise ordering of results
+016101	2023-03-23T12:36:46	build(build): verify checksum before write
