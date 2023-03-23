@@ -1,0 +1,3 @@
+2023-03-23T17:06:26 fix(build)
+fix(build): drop deprecated option alias
+synthetic commit 16141/60000
