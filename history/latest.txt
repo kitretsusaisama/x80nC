@@ -1,1 +1,1 @@
-016137	2023-03-23T16:50:37	feat(docs): add compat shim
+016138	2023-03-23T16:54:05	perf(config): reduce allocation in hot loop
