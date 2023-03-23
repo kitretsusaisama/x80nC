@@ -1,1 +1,1 @@
-016108	2023-03-23T13:20:39	perf(api): add missing null check
+016109	2023-03-23T13:33:58	fix(cli): surface parse errors early
