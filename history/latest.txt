@@ -1,1 +1,1 @@
-016212	2023-03-25T15:59:07	test(docs): add missing null check
+016213	2023-03-25T16:11:41	test(core): add structured log fields
