@@ -1,1 +1,1 @@
-016214	2023-03-25T16:36:58	fix(config): add compat shim
+016215	2023-03-25T16:55:20	refactor(store): make shutdown idempotent
