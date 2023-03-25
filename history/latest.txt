@@ -1,1 +1,1 @@
-016198	2023-03-25T12:57:42	fix(store): bound queue growth
+016199	2023-03-25T13:04:12	chore(docs): align naming with spec
