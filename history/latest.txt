@@ -1,1 +1,1 @@
-016185	2023-03-25T10:03:03	chore(build): cache resolved config
+016186	2023-03-25T10:18:27	ci(build): extract shared serializer
