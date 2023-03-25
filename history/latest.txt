@@ -1,1 +1,1 @@
-016213	2023-03-25T16:11:41	test(core): add structured log fields
+016214	2023-03-25T16:36:58	fix(config): add compat shim
