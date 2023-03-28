@@ -1,1 +1,1 @@
-016277	2023-03-28T16:07:34	test(docs): fix incorrect default
+016278	2023-03-28T16:13:39	style(build): extract shared serializer
