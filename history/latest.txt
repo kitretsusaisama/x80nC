@@ -1,1 +1,1 @@
-016263	2023-03-28T14:09:32	fix(core): extract shared serializer
+016264	2023-03-28T14:13:09	style(deps): add schema version field
