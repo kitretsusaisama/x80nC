@@ -1,1 +1,1 @@
-016311	2023-03-28T20:42:29	docs(store): cache resolved config
+016312	2023-03-28T20:47:53	fix(build): add schema version field
