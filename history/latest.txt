@@ -1,1 +1,1 @@
-016264	2023-03-28T14:13:09	style(deps): add schema version field
+016265	2023-03-28T14:26:55	chore(store): extract shared serializer
