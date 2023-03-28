@@ -1,1 +1,1 @@
-016261	2023-03-28T13:57:44	refactor(deps): add guard for stale cursor
+016262	2023-03-28T14:00:10	refactor(build): drop deprecated option alias
