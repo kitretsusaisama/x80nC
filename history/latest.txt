@@ -1,1 +1,1 @@
-016278	2023-03-28T16:13:39	style(build): extract shared serializer
+016279	2023-03-28T16:23:02	build(api): guard against empty payload
