@@ -1,1 +1,1 @@
-016301	2023-03-28T19:09:32	style(build): document migration steps
+016302	2023-03-28T19:21:28	feat(config): add compat shim
