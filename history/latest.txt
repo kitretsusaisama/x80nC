@@ -1,1 +1,1 @@
-016293	2023-03-28T18:19:03	feat(core): shorten critical section
+016294	2023-03-28T18:26:18	test(build): batch writes before flush
