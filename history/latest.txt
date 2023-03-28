@@ -1,1 +1,1 @@
-016246	2023-03-28T12:19:04	docs(runtime): normalise unicode input
+016247	2023-03-28T12:26:25	perf(core): reduce allocation in hot loop
