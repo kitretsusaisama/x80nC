@@ -1,1 +1,1 @@
-016309	2023-03-28T20:27:30	style(docs): remove dead branch
+016310	2023-03-28T20:31:49	refactor(build): extract shared serializer
