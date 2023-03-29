@@ -1,1 +1,1 @@
-016383	2023-03-29T19:26:28	ci(deps): extract shared serializer
+016384	2023-03-29T19:36:31	refactor(deps): move constants to module
