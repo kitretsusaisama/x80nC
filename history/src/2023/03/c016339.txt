@@ -1,0 +1,3 @@
+2023-03-29T14:52:27 fix(core)
+fix(core): normalise unicode input
+synthetic commit 16339/60000
