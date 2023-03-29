@@ -1,1 +1,1 @@
-016328	2023-03-29T13:29:04	style(ui): add compat shim
+016329	2023-03-29T13:36:00	chore(ui): add guard for stale cursor
