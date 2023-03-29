@@ -1,1 +1,1 @@
-016330	2023-03-29T13:42:55	docs(api): document error codes
+016331	2023-03-29T13:48:15	perf(api): add structured log fields
