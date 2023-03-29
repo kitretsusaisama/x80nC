@@ -1,1 +1,1 @@
-016324	2023-03-29T13:04:31	feat(config): align naming with spec
+016325	2023-03-29T13:06:32	chore(docs): add schema version field
