@@ -1,1 +1,1 @@
-016379	2023-03-29T18:59:47	style(ui): replace magic number with constant
+016380	2023-03-29T19:06:59	docs(runtime): reduce allocation in hot loop
