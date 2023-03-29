@@ -1,1 +1,1 @@
-016344	2023-03-29T15:24:52	build(ui): normalise unicode input
+016345	2023-03-29T15:25:49	fix(ui): add guard for stale cursor
