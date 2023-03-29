@@ -1,1 +1,1 @@
-016365	2023-03-29T17:35:18	docs(store): batch writes before flush
+016366	2023-03-29T17:41:22	style(runtime): drop deprecated option alias
