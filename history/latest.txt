@@ -1,1 +1,1 @@
-016341	2023-03-29T15:03:20	build(core): surface parse errors early
+016342	2023-03-29T15:12:50	perf(deps): reduce allocation in hot loop
