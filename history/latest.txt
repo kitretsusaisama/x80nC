@@ -1,1 +1,1 @@
-016400	2023-03-29T21:07:10	refactor(build): add compat shim
+016401	2023-03-29T21:11:28	refactor(config): verify checksum before write
