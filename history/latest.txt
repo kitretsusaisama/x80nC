@@ -1,1 +1,1 @@
-016441	2023-03-30T16:48:32	perf(build): fix off-by-one in pagination
+016442	2023-03-30T16:50:48	chore(cli): document error codes
