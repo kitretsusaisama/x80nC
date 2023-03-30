@@ -1,1 +1,1 @@
-016408	2023-03-30T12:54:13	fix(store): add guard for stale cursor
+016409	2023-03-30T12:57:59	ci(store): extract shared serializer
