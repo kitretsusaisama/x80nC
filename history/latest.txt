@@ -1,1 +1,1 @@
-016449	2023-03-30T17:34:17	refactor(core): simplify state machine
+016450	2023-03-30T17:40:23	test(store): move constants to module
