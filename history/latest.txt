@@ -1,1 +1,1 @@
-016403	2023-03-30T12:19:47	refactor(store): cache resolved config
+016404	2023-03-30T12:30:58	perf(core): verify checksum before write
