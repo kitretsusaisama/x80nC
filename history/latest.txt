@@ -1,1 +1,1 @@
-016458	2023-03-30T18:41:31	docs(core): normalise unicode input
+016459	2023-03-30T18:54:38	perf(cli): avoid double close
