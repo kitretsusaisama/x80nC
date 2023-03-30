@@ -1,1 +1,1 @@
-016402	2023-03-30T12:15:51	refactor(deps): avoid double close
+016403	2023-03-30T12:19:47	refactor(store): cache resolved config
