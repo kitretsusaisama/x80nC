@@ -1,1 +1,1 @@
-016417	2023-03-30T14:18:35	ci(store): pin dependency range
+016418	2023-03-30T14:20:24	build(cli): add structured log fields
