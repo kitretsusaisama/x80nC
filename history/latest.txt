@@ -1,1 +1,1 @@
-016407	2023-03-30T12:48:25	refactor(config): collapse duplicate helpers
+016408	2023-03-30T12:54:13	fix(store): add guard for stale cursor
