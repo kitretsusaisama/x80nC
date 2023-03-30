@@ -1,1 +1,1 @@
-016415	2023-03-30T13:53:08	ci(cli): collapse duplicate helpers
+016416	2023-03-30T14:05:59	style(api): add missing null check
