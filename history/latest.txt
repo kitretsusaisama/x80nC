@@ -1,1 +1,1 @@
-016425	2023-03-30T14:50:10	build(deps): add integration fixture
+016426	2023-03-30T14:54:50	style(runtime): move constants to module
