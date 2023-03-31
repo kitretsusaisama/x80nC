@@ -1,1 +1,1 @@
-016469	2023-03-31T10:45:02	feat(api): batch writes before flush
+016470	2023-03-31T10:52:37	docs(core): add integration fixture
