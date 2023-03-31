@@ -1,1 +1,1 @@
-016480	2023-03-31T12:36:14	docs(store): add retry backoff to client
+016481	2023-03-31T12:38:10	docs(runtime): verify checksum before write
