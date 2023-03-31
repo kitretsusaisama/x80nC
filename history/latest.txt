@@ -1,1 +1,1 @@
-016492	2023-03-31T14:23:32	perf(cli): surface parse errors early
+016493	2023-03-31T14:38:18	fix(docs): simplify state machine
