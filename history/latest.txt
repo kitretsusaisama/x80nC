@@ -1,1 +1,1 @@
-016506	2023-03-31T16:42:01	refactor(docs): align naming with spec
+016507	2023-03-31T16:48:22	refactor(build): simplify state machine
