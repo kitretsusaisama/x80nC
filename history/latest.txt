@@ -1,1 +1,1 @@
-016510	2023-03-31T17:04:21	style(cli): add regression test for parser
+016511	2023-03-31T17:13:42	build(config): align naming with spec
