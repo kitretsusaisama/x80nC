@@ -1,1 +1,1 @@
-016467	2023-03-31T10:17:11	fix(docs): move constants to module
+016468	2023-03-31T10:30:56	docs(ui): drop deprecated option alias
