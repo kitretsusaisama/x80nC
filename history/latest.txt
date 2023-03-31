@@ -1,1 +1,1 @@
-016485	2023-03-31T13:03:18	fix(config): fix incorrect default
+016486	2023-03-31T13:05:57	fix(docs): add structured log fields
