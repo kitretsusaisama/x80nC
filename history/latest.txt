@@ -1,1 +1,1 @@
-016468	2023-03-31T10:30:56	docs(ui): drop deprecated option alias
+016469	2023-03-31T10:45:02	feat(api): batch writes before flush
