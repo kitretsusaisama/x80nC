@@ -1,1 +1,1 @@
-016502	2023-03-31T16:11:06	style(cli): collapse duplicate helpers
+016503	2023-03-31T16:22:59	style(core): surface parse errors early
