@@ -1,1 +1,1 @@
-016520	2023-03-31T18:23:48	docs(store): batch writes before flush
+016521	2023-03-31T18:37:36	fix(config): simplify state machine
