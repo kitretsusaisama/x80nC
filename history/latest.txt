@@ -1,1 +1,1 @@
-016491	2023-03-31T14:12:14	style(core): document error codes
+016492	2023-03-31T14:23:32	perf(cli): surface parse errors early
