@@ -1,1 +1,1 @@
-016503	2023-03-31T16:22:59	style(core): surface parse errors early
+016504	2023-03-31T16:32:00	style(build): simplify state machine
