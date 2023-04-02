@@ -1,1 +1,1 @@
-016529	2023-04-01T18:28:22	build(config): simplify state machine
+016530	2023-04-02T10:24:01	chore(config): drop deprecated option alias
