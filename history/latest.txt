@@ -1,1 +1,1 @@
-016542	2023-04-02T15:22:27	style(docs): split loader from parser
+016543	2023-04-02T15:55:20	fix(store): cache resolved config
