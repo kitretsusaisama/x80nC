@@ -1,1 +1,1 @@
-016533	2023-04-02T12:18:33	refactor(core): split loader from parser
+016534	2023-04-02T12:43:56	feat(core): verify checksum before write
