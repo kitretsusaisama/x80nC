@@ -1,1 +1,1 @@
-016546	2023-04-02T17:04:47	style(cli): move constants to module
+016547	2023-04-02T17:47:11	perf(cli): bound queue growth
