@@ -1,1 +1,1 @@
-016534	2023-04-02T12:43:56	feat(core): verify checksum before write
+016535	2023-04-02T13:15:27	feat(runtime): guard against empty payload
