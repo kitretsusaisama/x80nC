@@ -1,1 +1,1 @@
-016530	2023-04-02T10:24:01	chore(config): drop deprecated option alias
+016531	2023-04-02T11:12:47	style(store): move constants to module
