@@ -1,1 +1,1 @@
-016569	2023-04-04T12:34:17	style(cli): add schema version field
+016570	2023-04-04T12:41:11	style(deps): avoid double close
