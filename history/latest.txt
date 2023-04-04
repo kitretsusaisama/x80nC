@@ -1,1 +1,1 @@
-016573	2023-04-04T14:27:52	style(ui): add guard for stale cursor
+016574	2023-04-04T14:50:47	fix(config): fix race in init order
