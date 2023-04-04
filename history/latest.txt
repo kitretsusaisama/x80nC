@@ -1,1 +1,1 @@
-016576	2023-04-04T15:44:05	docs(config): extract shared serializer
+016577	2023-04-04T15:58:15	feat(cli): guard against empty payload
