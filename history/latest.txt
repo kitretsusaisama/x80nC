@@ -1,1 +1,1 @@
-016578	2023-04-04T16:45:54	ci(store): add regression test for parser
+016579	2023-04-04T17:03:03	refactor(core): replace magic number with constant
