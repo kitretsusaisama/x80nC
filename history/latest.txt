@@ -1,1 +1,1 @@
-016582	2023-04-04T18:28:01	perf(api): cache resolved config
+016583	2023-04-04T18:59:12	fix(docs): verify checksum before write
