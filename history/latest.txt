@@ -1,1 +1,1 @@
-016566	2023-04-04T11:41:51	docs(build): add schema version field
+016567	2023-04-04T12:00:07	ci(runtime): surface parse errors early
