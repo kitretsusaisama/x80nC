@@ -1,1 +1,1 @@
-016591	2023-04-04T22:42:24	ci(ui): collapse duplicate helpers
+016592	2023-04-05T10:53:20	feat(core): verify checksum before write
