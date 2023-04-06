@@ -1,1 +1,1 @@
-016623	2023-04-06T15:43:13	build(config): verify checksum before write
+016624	2023-04-06T15:49:12	style(ui): surface parse errors early
