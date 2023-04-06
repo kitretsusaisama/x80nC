@@ -1,1 +1,1 @@
-016621	2023-04-06T15:31:10	chore(runtime): add guard for stale cursor
+016622	2023-04-06T15:38:18	build(config): surface parse errors early
