@@ -1,1 +1,1 @@
-016610	2023-04-06T14:21:12	fix(core): tighten input validation
+016611	2023-04-06T14:31:25	build(cli): align naming with spec
