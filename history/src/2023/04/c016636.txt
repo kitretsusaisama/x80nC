@@ -1,0 +1,3 @@
+2023-04-06T17:00:20 refactor(cli)
+refactor(cli): reduce allocation in hot loop
+synthetic commit 16636/60000

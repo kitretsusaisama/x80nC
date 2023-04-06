@@ -1,1 +1,1 @@
-016635	2023-04-06T16:56:16	perf(ui): surface parse errors early
+016636	2023-04-06T17:00:20	refactor(cli): reduce allocation in hot loop
