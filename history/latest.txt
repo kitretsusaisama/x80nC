@@ -1,1 +1,1 @@
-016632	2023-04-06T16:36:20	perf(cli): fix off-by-one in pagination
+016633	2023-04-06T16:43:53	fix(build): shorten critical section
