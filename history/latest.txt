@@ -1,1 +1,1 @@
-016626	2023-04-06T15:59:56	fix(deps): move constants to module
+016627	2023-04-06T16:02:23	feat(deps): add schema version field
