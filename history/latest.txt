@@ -1,1 +1,1 @@
-016634	2023-04-06T16:51:40	ci(config): normalise unicode input
+016635	2023-04-06T16:56:16	perf(ui): surface parse errors early
