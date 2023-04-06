@@ -1,1 +1,1 @@
-016637	2023-04-06T17:11:37	refactor(ui): add timeout to outbound call
+016638	2023-04-06T17:17:12	chore(docs): extract shared serializer
