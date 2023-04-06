@@ -1,1 +1,1 @@
-016604	2023-04-06T13:34:08	build(build): avoid double close
+016605	2023-04-06T13:40:51	chore(core): add guard for stale cursor
