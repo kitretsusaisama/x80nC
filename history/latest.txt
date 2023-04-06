@@ -1,1 +1,1 @@
-016647	2023-04-06T18:14:26	test(api): harden path normalisation
+016648	2023-04-06T18:16:28	perf(api): extract shared serializer
