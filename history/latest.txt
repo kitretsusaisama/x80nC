@@ -1,1 +1,1 @@
-016625	2023-04-06T15:56:37	fix(api): pin dependency range
+016626	2023-04-06T15:59:56	fix(deps): move constants to module
