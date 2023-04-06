@@ -1,1 +1,1 @@
-016605	2023-04-06T13:40:51	chore(core): add guard for stale cursor
+016606	2023-04-06T13:52:27	test(core): document error codes
