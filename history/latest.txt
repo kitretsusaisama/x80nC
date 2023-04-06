@@ -1,1 +1,1 @@
-016624	2023-04-06T15:49:12	style(ui): surface parse errors early
+016625	2023-04-06T15:56:37	fix(api): pin dependency range
