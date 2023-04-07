@@ -1,1 +1,1 @@
-016671	2023-04-07T17:39:43	feat(store): fix incorrect default
+016672	2023-04-07T18:29:12	docs(api): batch writes before flush
