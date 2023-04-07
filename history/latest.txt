@@ -1,1 +1,1 @@
-016674	2023-04-07T19:24:23	fix(core): fix incorrect default
+016675	2023-04-07T19:29:03	fix(config): verify checksum before write
