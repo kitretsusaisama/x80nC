@@ -1,1 +1,1 @@
-016675	2023-04-07T19:29:03	fix(config): verify checksum before write
+016676	2023-04-08T12:07:33	fix(core): document error codes
