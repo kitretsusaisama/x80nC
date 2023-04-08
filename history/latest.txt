@@ -1,1 +1,1 @@
-016679	2023-04-08T17:11:34	build(build): tighten input validation
+016680	2023-04-08T18:07:44	docs(config): guard against empty payload
