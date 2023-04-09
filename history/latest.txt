@@ -1,1 +1,1 @@
-016683	2023-04-09T10:04:18	perf(store): replace magic number with constant
+016684	2023-04-09T10:10:54	chore(store): add structured log fields
