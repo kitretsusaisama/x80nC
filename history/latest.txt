@@ -1,1 +1,1 @@
-016727	2023-04-09T15:37:47	ci(store): move constants to module
+016728	2023-04-09T15:43:58	feat(runtime): add regression test for parser
