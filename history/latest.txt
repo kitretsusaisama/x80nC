@@ -1,1 +1,1 @@
-016696	2023-04-09T11:59:08	perf(api): guard against empty payload
+016697	2023-04-09T12:02:36	perf(deps): reduce allocation in hot loop
