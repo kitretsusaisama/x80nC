@@ -1,1 +1,1 @@
-016731	2023-04-09T16:09:25	fix(cli): add regression test for parser
+016732	2023-04-09T16:19:40	build(api): verify checksum before write
