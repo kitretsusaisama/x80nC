@@ -1,1 +1,1 @@
-016721	2023-04-09T14:36:57	ci(cli): add timeout to outbound call
+016722	2023-04-09T14:52:39	style(core): reduce allocation in hot loop
