@@ -1,1 +1,1 @@
-016740	2023-04-09T17:49:27	perf(store): tighten input validation
+016741	2023-04-09T17:59:44	perf(cli): reduce allocation in hot loop

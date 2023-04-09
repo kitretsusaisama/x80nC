@@ -1,0 +1,3 @@
+2023-04-09T17:59:44 perf(cli)
+perf(cli): reduce allocation in hot loop
+synthetic commit 16741/60000
