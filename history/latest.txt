@@ -1,1 +1,1 @@
-016694	2023-04-09T11:43:07	test(runtime): tighten input validation
+016695	2023-04-09T11:51:21	fix(api): add guard for stale cursor
