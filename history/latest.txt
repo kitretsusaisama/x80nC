@@ -1,1 +1,1 @@
-016714	2023-04-09T13:50:06	build(api): align naming with spec
+016715	2023-04-09T13:51:48	fix(core): add structured log fields
