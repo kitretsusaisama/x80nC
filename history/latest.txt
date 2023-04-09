@@ -1,1 +1,1 @@
-016713	2023-04-09T13:37:25	style(runtime): batch writes before flush
+016714	2023-04-09T13:50:06	build(api): align naming with spec
