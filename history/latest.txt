@@ -1,1 +1,1 @@
-016704	2023-04-09T12:34:59	ci(ui): add structured log fields
+016705	2023-04-09T12:41:33	chore(config): extract shared serializer
