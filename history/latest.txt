@@ -1,1 +1,1 @@
-016718	2023-04-09T14:17:14	feat(build): replace magic number with constant
+016719	2023-04-09T14:18:08	feat(api): verify checksum before write
