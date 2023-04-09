@@ -1,1 +1,1 @@
-016739	2023-04-09T17:39:31	docs(store): pin dependency range
+016740	2023-04-09T17:49:27	perf(store): tighten input validation
