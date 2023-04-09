@@ -1,1 +1,1 @@
-016741	2023-04-09T17:59:44	perf(cli): reduce allocation in hot loop
+016742	2023-04-09T18:07:56	build(store): add compat shim
