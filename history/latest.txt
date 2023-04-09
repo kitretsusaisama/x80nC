@@ -1,1 +1,1 @@
-016732	2023-04-09T16:19:40	build(api): verify checksum before write
+016733	2023-04-09T16:35:26	chore(store): add schema version field
