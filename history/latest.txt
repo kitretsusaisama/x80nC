@@ -1,1 +1,1 @@
-016724	2023-04-09T15:09:56	docs(store): fix race in init order
+016725	2023-04-09T15:15:49	test(store): make shutdown idempotent
