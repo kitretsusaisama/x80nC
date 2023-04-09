@@ -1,1 +1,1 @@
-016695	2023-04-09T11:51:21	fix(api): add guard for stale cursor
+016696	2023-04-09T11:59:08	perf(api): guard against empty payload
