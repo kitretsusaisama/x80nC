@@ -1,1 +1,1 @@
-016711	2023-04-09T13:25:46	docs(build): avoid double close
+016712	2023-04-09T13:33:58	chore(docs): add schema version field
