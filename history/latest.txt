@@ -1,1 +1,1 @@
-016767	2023-04-11T16:13:20	style(build): drop deprecated option alias
+016768	2023-04-11T16:40:43	refactor(config): add structured log fields
