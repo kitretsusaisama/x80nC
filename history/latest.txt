@@ -1,1 +1,1 @@
-016772	2023-04-11T18:01:57	fix(build): shorten critical section
+016773	2023-04-11T18:16:40	feat(docs): add schema version field
