@@ -1,1 +1,1 @@
-016778	2023-04-11T19:54:08	chore(config): add bench for sort path
+016779	2023-04-11T20:24:00	perf(cli): add guard for stale cursor
