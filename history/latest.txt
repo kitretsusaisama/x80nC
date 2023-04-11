@@ -1,1 +1,1 @@
-016754	2023-04-10T19:01:11	refactor(core): verify checksum before write
+016755	2023-04-11T13:23:13	ci(cli): add regression test for parser
