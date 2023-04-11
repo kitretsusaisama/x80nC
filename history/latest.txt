@@ -1,1 +1,1 @@
-016760	2023-04-11T14:53:38	perf(store): add schema version field
+016761	2023-04-11T14:58:44	build(store): add compat shim
