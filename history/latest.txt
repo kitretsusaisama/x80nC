@@ -1,1 +1,1 @@
-016755	2023-04-11T13:23:13	ci(cli): add regression test for parser
+016756	2023-04-11T13:33:55	refactor(runtime): shorten critical section
