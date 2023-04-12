@@ -1,1 +1,1 @@
-016813	2023-04-12T15:44:59	docs(runtime): add missing null check
+016814	2023-04-12T15:51:54	chore(deps): reduce allocation in hot loop
