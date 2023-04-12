@@ -1,1 +1,1 @@
-016819	2023-04-12T17:01:35	chore(runtime): cache resolved config
+016820	2023-04-12T17:24:35	perf(docs): drop deprecated option alias
