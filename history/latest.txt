@@ -1,1 +1,1 @@
-016837	2023-04-12T21:58:56	refactor(config): fix incorrect default
+016838	2023-04-12T22:19:46	build(cli): verify checksum before write
