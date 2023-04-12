@@ -1,1 +1,1 @@
-016835	2023-04-12T21:25:59	feat(build): add missing null check
+016836	2023-04-12T21:30:36	build(runtime): simplify state machine
