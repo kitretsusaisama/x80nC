@@ -1,1 +1,1 @@
-016830	2023-04-12T20:18:31	fix(ui): verify checksum before write
+016831	2023-04-12T20:35:59	feat(config): fix incorrect default
