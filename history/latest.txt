@@ -1,1 +1,1 @@
-016823	2023-04-12T18:29:29	style(build): drop deprecated option alias
+016824	2023-04-12T18:53:16	fix(store): shorten critical section
