@@ -1,1 +1,1 @@
-016822	2023-04-12T18:01:28	test(core): document migration steps
+016823	2023-04-12T18:29:29	style(build): drop deprecated option alias
