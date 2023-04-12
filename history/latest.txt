@@ -1,1 +1,1 @@
-016832	2023-04-12T20:43:53	ci(ui): document migration steps
+016833	2023-04-12T21:00:49	chore(runtime): add guard for stale cursor
