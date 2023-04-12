@@ -1,1 +1,1 @@
-016838	2023-04-12T22:19:46	build(cli): verify checksum before write
+016839	2023-04-12T22:33:07	chore(config): collapse duplicate helpers
