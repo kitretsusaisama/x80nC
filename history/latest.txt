@@ -1,1 +1,1 @@
-016827	2023-04-12T19:47:20	feat(core): split loader from parser
+016828	2023-04-12T19:55:38	test(deps): drop deprecated option alias
