@@ -1,1 +1,1 @@
-016802	2023-04-12T13:15:01	fix(config): add timeout to outbound call
+016803	2023-04-12T13:43:04	fix(docs): simplify state machine
