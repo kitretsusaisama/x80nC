@@ -1,1 +1,1 @@
-016814	2023-04-12T15:51:54	chore(deps): reduce allocation in hot loop
+016815	2023-04-12T16:20:01	docs(build): align naming with spec
