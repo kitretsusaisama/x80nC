@@ -1,1 +1,1 @@
-016843	2023-04-13T14:19:51	feat(cli): reduce allocation in hot loop
+016844	2023-04-13T16:23:42	chore(api): pin dependency range
