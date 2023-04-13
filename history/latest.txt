@@ -1,1 +1,1 @@
-016841	2023-04-13T12:29:57	ci(config): add compat shim
+016842	2023-04-13T13:52:08	perf(core): add structured log fields
