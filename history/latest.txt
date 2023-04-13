@@ -1,1 +1,1 @@
-016844	2023-04-13T16:23:42	chore(api): pin dependency range
+016845	2023-04-13T18:22:42	ci(config): extract shared serializer
