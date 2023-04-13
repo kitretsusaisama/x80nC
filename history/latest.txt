@@ -1,1 +1,1 @@
-016842	2023-04-13T13:52:08	perf(core): add structured log fields
+016843	2023-04-13T14:19:51	feat(cli): reduce allocation in hot loop
