@@ -1,1 +1,1 @@
-016839	2023-04-12T22:33:07	chore(config): collapse duplicate helpers
+016840	2023-04-13T10:37:39	fix(build): simplify state machine
