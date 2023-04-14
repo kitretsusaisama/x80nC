@@ -1,1 +1,1 @@
-016869	2023-04-14T14:56:21	docs(deps): add missing null check
+016870	2023-04-14T15:06:40	docs(config): tighten input validation
