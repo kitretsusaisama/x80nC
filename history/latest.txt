@@ -1,1 +1,1 @@
-016849	2023-04-14T12:33:56	ci(store): fix race in init order
+016850	2023-04-14T12:43:38	chore(config): move constants to module
