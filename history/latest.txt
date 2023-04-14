@@ -1,1 +1,1 @@
-016905	2023-04-14T18:12:36	build(api): add schema version field
+016906	2023-04-14T18:17:41	ci(deps): fix incorrect default
