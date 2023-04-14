@@ -1,1 +1,1 @@
-016847	2023-04-14T12:25:47	ci(docs): clean up unused imports
+016848	2023-04-14T12:28:19	test(store): drop deprecated option alias
