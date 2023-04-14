@@ -1,1 +1,1 @@
-016878	2023-04-14T15:50:13	style(docs): reduce allocation in hot loop
+016879	2023-04-14T15:57:25	feat(store): reduce allocation in hot loop
