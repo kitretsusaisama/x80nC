@@ -1,1 +1,1 @@
-016886	2023-04-14T16:33:49	docs(core): add missing null check
+016887	2023-04-14T16:36:54	chore(build): add compat shim
