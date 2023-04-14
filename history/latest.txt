@@ -1,1 +1,1 @@
-016898	2023-04-14T17:28:47	feat(store): stabilise ordering of results
+016899	2023-04-14T17:30:29	refactor(store): batch writes before flush
