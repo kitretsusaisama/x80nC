@@ -1,1 +1,1 @@
-016879	2023-04-14T15:57:25	feat(store): reduce allocation in hot loop
+016880	2023-04-14T16:01:36	perf(core): align naming with spec
