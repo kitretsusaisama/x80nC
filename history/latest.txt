@@ -1,1 +1,1 @@
-016861	2023-04-14T13:51:54	ci(runtime): replace magic number with constant
+016862	2023-04-14T14:00:39	chore(docs): document error codes
