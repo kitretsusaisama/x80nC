@@ -1,1 +1,1 @@
-016854	2023-04-14T13:06:56	build(build): align naming with spec
+016855	2023-04-14T13:15:51	build(core): drop deprecated option alias
