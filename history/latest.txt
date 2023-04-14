@@ -1,1 +1,1 @@
-016855	2023-04-14T13:15:51	build(core): drop deprecated option alias
+016856	2023-04-14T13:20:15	fix(core): add structured log fields
