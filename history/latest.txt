@@ -1,1 +1,1 @@
-016882	2023-04-14T16:13:27	build(ui): add regression test for parser
+016883	2023-04-14T16:19:21	ci(build): extract shared serializer
