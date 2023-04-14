@@ -1,1 +1,1 @@
-016863	2023-04-14T14:06:29	docs(config): avoid double close
+016864	2023-04-14T14:13:13	fix(core): tighten input validation
