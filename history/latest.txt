@@ -1,1 +1,1 @@
-016914	2023-04-14T19:16:35	style(api): move constants to module
+016915	2023-04-14T19:17:38	style(build): replace magic number with constant
