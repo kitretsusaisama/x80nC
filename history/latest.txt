@@ -1,1 +1,1 @@
-016930	2023-04-15T12:43:58	chore(core): fix incorrect default
+016931	2023-04-15T12:53:12	build(cli): pin dependency range
