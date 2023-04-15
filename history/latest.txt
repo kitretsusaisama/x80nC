@@ -1,1 +1,1 @@
-016967	2023-04-15T18:54:54	feat(runtime): add guard for stale cursor
+016968	2023-04-15T19:12:02	feat(core): avoid double close
