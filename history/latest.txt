@@ -1,1 +1,1 @@
-016959	2023-04-15T17:32:55	fix(core): pin dependency range
+016960	2023-04-15T17:47:26	chore(cli): add schema version field
