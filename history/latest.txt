@@ -1,1 +1,1 @@
-016985	2023-04-15T22:00:28	style(cli): add timeout to outbound call
+016986	2023-04-15T22:02:50	refactor(cli): extract shared serializer
