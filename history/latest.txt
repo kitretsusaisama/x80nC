@@ -1,1 +1,1 @@
-016977	2023-04-15T20:56:16	refactor(config): cache resolved config
+016978	2023-04-15T21:00:06	ci(core): reduce allocation in hot loop
