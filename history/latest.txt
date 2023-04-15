@@ -1,1 +1,1 @@
-016935	2023-04-15T13:49:36	perf(ui): fix race in init order
+016936	2023-04-15T13:51:39	feat(core): pin dependency range
