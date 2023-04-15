@@ -1,1 +1,1 @@
-016943	2023-04-15T15:04:22	fix(store): add missing null check
+016944	2023-04-15T15:16:07	docs(config): align naming with spec
