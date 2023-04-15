@@ -1,1 +1,1 @@
-016970	2023-04-15T19:26:41	test(docs): verify checksum before write
+016971	2023-04-15T19:43:13	test(runtime): tighten input validation
