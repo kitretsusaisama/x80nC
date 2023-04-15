@@ -1,1 +1,1 @@
-016978	2023-04-15T21:00:06	ci(core): reduce allocation in hot loop
+016979	2023-04-15T21:02:02	ci(config): simplify state machine
