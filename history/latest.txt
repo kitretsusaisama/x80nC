@@ -1,1 +1,1 @@
-016965	2023-04-15T18:36:53	refactor(core): add timeout to outbound call
+016966	2023-04-15T18:53:41	perf(docs): drop deprecated option alias
