@@ -1,1 +1,1 @@
-016923	2023-04-15T11:12:38	perf(runtime): pin dependency range
+016924	2023-04-15T11:20:30	feat(runtime): simplify state machine
