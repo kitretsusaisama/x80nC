@@ -1,1 +1,1 @@
-016974	2023-04-15T20:25:21	fix(deps): pin dependency range
+016975	2023-04-15T20:41:07	perf(core): add structured log fields
