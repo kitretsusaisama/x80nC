@@ -1,1 +1,1 @@
-016958	2023-04-15T17:29:55	style(runtime): fix incorrect default
+016959	2023-04-15T17:32:55	fix(core): pin dependency range
