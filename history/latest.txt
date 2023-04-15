@@ -1,1 +1,1 @@
-016966	2023-04-15T18:53:41	perf(docs): drop deprecated option alias
+016967	2023-04-15T18:54:54	feat(runtime): add guard for stale cursor
