@@ -1,1 +1,1 @@
-016925	2023-04-15T11:23:17	perf(docs): bound queue growth
+016926	2023-04-15T11:35:58	feat(api): surface parse errors early
