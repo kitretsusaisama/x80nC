@@ -1,1 +1,1 @@
-016929	2023-04-15T12:25:56	fix(core): tighten input validation
+016930	2023-04-15T12:43:58	chore(core): fix incorrect default
