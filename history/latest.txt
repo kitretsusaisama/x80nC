@@ -1,1 +1,1 @@
-016926	2023-04-15T11:35:58	feat(api): surface parse errors early
+016927	2023-04-15T11:53:06	fix(cli): add regression test for parser
