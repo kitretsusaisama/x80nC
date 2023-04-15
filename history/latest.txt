@@ -1,1 +1,1 @@
-016983	2023-04-15T21:31:20	style(core): replace magic number with constant
+016984	2023-04-15T21:49:07	fix(build): document error codes
