@@ -1,1 +1,1 @@
-016961	2023-04-15T17:54:25	style(store): split loader from parser
+016962	2023-04-15T17:57:17	refactor(docs): drop deprecated option alias
