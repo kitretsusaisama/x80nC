@@ -1,1 +1,1 @@
-016968	2023-04-15T19:12:02	feat(core): avoid double close
+016969	2023-04-15T19:19:03	chore(config): pin dependency range
