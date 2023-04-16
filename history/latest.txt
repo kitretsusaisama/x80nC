@@ -1,1 +1,1 @@
-016991	2023-04-16T14:58:22	style(config): add integration fixture
+016992	2023-04-16T15:36:24	refactor(deps): extract shared serializer
