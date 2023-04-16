@@ -1,1 +1,1 @@
-016990	2023-04-16T13:47:16	feat(runtime): verify checksum before write
+016991	2023-04-16T14:58:22	style(config): add integration fixture
