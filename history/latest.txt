@@ -1,1 +1,1 @@
-016989	2023-04-16T12:06:34	chore(ui): add compat shim
+016990	2023-04-16T13:47:16	feat(runtime): verify checksum before write
