@@ -1,1 +1,1 @@
-016992	2023-04-16T15:36:24	refactor(deps): extract shared serializer
+016993	2023-04-16T16:28:46	perf(build): replace magic number with constant
