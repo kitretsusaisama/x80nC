@@ -1,1 +1,1 @@
-017039	2023-04-17T18:08:06	build(cli): avoid double close
+017040	2023-04-17T18:11:54	test(deps): pin dependency range
