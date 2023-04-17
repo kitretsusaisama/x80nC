@@ -1,1 +1,1 @@
-017033	2023-04-17T17:17:20	refactor(config): reduce allocation in hot loop
+017034	2023-04-17T17:31:32	style(core): align naming with spec
