@@ -1,1 +1,1 @@
-017048	2023-04-17T19:21:31	ci(docs): verify checksum before write
+017049	2023-04-17T19:41:23	fix(core): verify checksum before write
