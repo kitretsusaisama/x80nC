@@ -1,1 +1,1 @@
-017021	2023-04-17T15:08:31	perf(config): add missing null check
+017022	2023-04-17T15:16:37	perf(store): tighten input validation
