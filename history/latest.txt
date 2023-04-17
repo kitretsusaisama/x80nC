@@ -1,1 +1,1 @@
-017041	2023-04-17T18:19:11	ci(deps): pin dependency range
+017042	2023-04-17T18:26:48	feat(docs): surface parse errors early
