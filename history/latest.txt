@@ -1,1 +1,1 @@
-017018	2023-04-17T14:47:34	fix(build): document error codes
+017019	2023-04-17T14:50:46	style(store): bound queue growth
