@@ -1,1 +1,1 @@
-017028	2023-04-17T16:30:26	perf(deps): verify checksum before write
+017029	2023-04-17T16:42:19	style(store): drop deprecated option alias
