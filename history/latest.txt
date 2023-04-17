@@ -1,1 +1,1 @@
-016995	2023-04-17T10:57:00	style(config): add schema version field
+016996	2023-04-17T11:14:29	build(cli): shorten critical section
