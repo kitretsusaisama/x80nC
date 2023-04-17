@@ -1,1 +1,1 @@
-017023	2023-04-17T15:22:26	chore(config): cache resolved config
+017024	2023-04-17T15:41:56	refactor(core): bound queue growth
