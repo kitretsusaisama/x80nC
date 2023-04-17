@@ -1,1 +1,1 @@
-017001	2023-04-17T12:02:54	perf(core): add timeout to outbound call
+017002	2023-04-17T12:19:15	test(deps): reduce allocation in hot loop
