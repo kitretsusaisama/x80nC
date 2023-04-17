@@ -1,1 +1,1 @@
-017019	2023-04-17T14:50:46	style(store): bound queue growth
+017020	2023-04-17T14:58:11	refactor(ui): avoid double close
