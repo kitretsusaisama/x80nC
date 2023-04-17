@@ -1,1 +1,1 @@
-017020	2023-04-17T14:58:11	refactor(ui): avoid double close
+017021	2023-04-17T15:08:31	perf(config): add missing null check
