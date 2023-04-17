@@ -1,1 +1,1 @@
-017035	2023-04-17T17:35:23	test(deps): pin dependency range
+017036	2023-04-17T17:51:32	build(cli): replace magic number with constant
