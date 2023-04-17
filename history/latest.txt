@@ -1,1 +1,1 @@
-016994	2023-04-16T17:51:48	style(build): avoid double close
+016995	2023-04-17T10:57:00	style(config): add schema version field
