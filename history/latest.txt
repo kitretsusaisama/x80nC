@@ -1,1 +1,1 @@
-017047	2023-04-17T19:09:18	ci(build): add integration fixture
+017048	2023-04-17T19:21:31	ci(docs): verify checksum before write
