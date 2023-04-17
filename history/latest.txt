@@ -1,1 +1,1 @@
-017036	2023-04-17T17:51:32	build(cli): replace magic number with constant
+017037	2023-04-17T18:00:30	refactor(runtime): cache resolved config
