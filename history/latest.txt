@@ -1,1 +1,1 @@
-017070	2023-04-18T11:50:26	ci(deps): document error codes
+017071	2023-04-18T11:58:20	refactor(config): tighten input validation
