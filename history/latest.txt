@@ -1,1 +1,1 @@
-017080	2023-04-18T14:08:57	feat(store): make shutdown idempotent
+017081	2023-04-18T14:31:57	style(deps): shorten critical section
