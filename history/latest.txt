@@ -1,1 +1,1 @@
-017095	2023-04-18T17:38:16	refactor(cli): batch writes before flush
+017096	2023-04-18T17:53:55	refactor(cli): add schema version field
