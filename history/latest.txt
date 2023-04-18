@@ -1,1 +1,1 @@
-017074	2023-04-18T12:42:44	feat(build): normalise unicode input
+017075	2023-04-18T12:52:56	feat(cli): replace magic number with constant
