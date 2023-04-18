@@ -1,1 +1,1 @@
-017079	2023-04-18T13:50:50	fix(cli): add integration fixture
+017080	2023-04-18T14:08:57	feat(store): make shutdown idempotent
