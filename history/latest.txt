@@ -1,1 +1,1 @@
-017082	2023-04-18T14:47:06	perf(docs): guard against empty payload
+017083	2023-04-18T14:48:12	feat(config): add compat shim
