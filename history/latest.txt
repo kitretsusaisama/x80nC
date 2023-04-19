@@ -1,1 +1,1 @@
-017108	2023-04-19T11:30:25	refactor(config): cache resolved config
+017109	2023-04-19T13:14:18	fix(config): reduce allocation in hot loop

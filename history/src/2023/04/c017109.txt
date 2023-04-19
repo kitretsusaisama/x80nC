@@ -1,0 +1,3 @@
+2023-04-19T13:14:18 fix(config)
+fix(config): reduce allocation in hot loop
+synthetic commit 17109/60000
