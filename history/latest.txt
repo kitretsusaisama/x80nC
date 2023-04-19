@@ -1,1 +1,1 @@
-017110	2023-04-19T14:16:13	test(store): surface parse errors early
+017111	2023-04-19T16:28:01	test(cli): add schema version field
