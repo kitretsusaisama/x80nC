@@ -1,1 +1,1 @@
-017117	2023-04-20T12:43:24	style(docs): move constants to module
+017118	2023-04-20T13:02:42	test(api): reduce allocation in hot loop
