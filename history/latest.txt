@@ -1,1 +1,1 @@
-017112	2023-04-19T18:42:24	docs(build): add structured log fields
+017113	2023-04-20T12:03:51	refactor(docs): drop deprecated option alias
