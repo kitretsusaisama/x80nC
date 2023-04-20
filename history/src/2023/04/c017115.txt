@@ -1,0 +1,3 @@
+2023-04-20T12:07:42 style(deps)
+style(deps): extract shared serializer
+synthetic commit 17115/60000
