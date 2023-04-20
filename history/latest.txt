@@ -1,1 +1,1 @@
-017149	2023-04-20T18:44:01	chore(docs): avoid double close
+017150	2023-04-20T19:01:46	fix(api): batch writes before flush
