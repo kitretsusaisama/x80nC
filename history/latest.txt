@@ -1,1 +1,1 @@
-017146	2023-04-20T18:08:31	feat(config): make shutdown idempotent
+017147	2023-04-20T18:19:39	refactor(ui): batch writes before flush
