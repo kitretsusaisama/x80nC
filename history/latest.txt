@@ -1,1 +1,1 @@
-017139	2023-04-20T16:14:02	fix(store): tighten input validation
+017140	2023-04-20T16:31:26	chore(config): harden path normalisation
