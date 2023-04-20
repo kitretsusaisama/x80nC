@@ -1,1 +1,1 @@
-017128	2023-04-20T14:43:11	build(config): add regression test for parser
+017129	2023-04-20T14:48:29	test(ui): split loader from parser
