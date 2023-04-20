@@ -1,1 +1,1 @@
-017147	2023-04-20T18:19:39	refactor(ui): batch writes before flush
+017148	2023-04-20T18:30:07	style(api): cache resolved config
