@@ -1,1 +1,1 @@
-017144	2023-04-20T17:43:34	feat(cli): add regression test for parser
+017145	2023-04-20T17:54:53	build(store): move constants to module
