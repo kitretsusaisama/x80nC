@@ -1,1 +1,1 @@
-017140	2023-04-20T16:31:26	chore(config): harden path normalisation
+017141	2023-04-20T16:48:56	fix(cli): fix race in init order
