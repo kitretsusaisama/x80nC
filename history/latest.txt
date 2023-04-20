@@ -1,1 +1,1 @@
-017115	2023-04-20T12:07:42	style(deps): extract shared serializer
+017116	2023-04-20T12:26:32	ci(core): simplify state machine
