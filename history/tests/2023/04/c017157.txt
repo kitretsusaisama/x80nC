@@ -1,0 +1,3 @@
+2023-04-20T20:35:01 test(cli)
+test(cli): batch writes before flush
+synthetic commit 17157/60000
