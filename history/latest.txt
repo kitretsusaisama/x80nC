@@ -1,1 +1,1 @@
-017116	2023-04-20T12:26:32	ci(core): simplify state machine
+017117	2023-04-20T12:43:24	style(docs): move constants to module
