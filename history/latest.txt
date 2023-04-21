@@ -1,1 +1,1 @@
-017202	2023-04-21T19:01:26	style(deps): shorten critical section
+017203	2023-04-21T19:15:08	fix(deps): align naming with spec
