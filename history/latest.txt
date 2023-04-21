@@ -1,1 +1,1 @@
-017176	2023-04-21T12:00:13	ci(ui): drop deprecated option alias
+017177	2023-04-21T12:08:15	feat(ui): add schema version field
