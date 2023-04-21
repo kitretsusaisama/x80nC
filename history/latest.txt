@@ -1,1 +1,1 @@
-017181	2023-04-21T12:57:42	perf(cli): add bench for sort path
+017182	2023-04-21T13:20:51	fix(cli): align naming with spec
