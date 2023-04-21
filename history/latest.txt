@@ -1,1 +1,1 @@
-017191	2023-04-21T15:47:56	docs(runtime): move constants to module
+017192	2023-04-21T16:09:07	refactor(ui): add missing null check
