@@ -1,1 +1,1 @@
-017163	2023-04-21T09:50:35	perf(runtime): fix incorrect default
+017164	2023-04-21T10:15:41	test(store): drop deprecated option alias
