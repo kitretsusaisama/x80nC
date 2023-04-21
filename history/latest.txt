@@ -1,1 +1,1 @@
-017173	2023-04-21T11:40:49	perf(cli): guard against empty payload
+017174	2023-04-21T11:43:34	ci(ui): verify checksum before write
