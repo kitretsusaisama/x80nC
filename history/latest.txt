@@ -1,1 +1,1 @@
-017185	2023-04-21T14:02:29	chore(build): add schema version field
+017186	2023-04-21T14:24:38	build(cli): guard against empty payload
