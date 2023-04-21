@@ -1,1 +1,1 @@
-017184	2023-04-21T13:48:02	refactor(ui): fix incorrect default
+017185	2023-04-21T14:02:29	chore(build): add schema version field
