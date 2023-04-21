@@ -1,1 +1,1 @@
-017164	2023-04-21T10:15:41	test(store): drop deprecated option alias
+017165	2023-04-21T10:16:26	fix(build): reduce allocation in hot loop
