@@ -1,1 +1,1 @@
-017210	2023-04-22T13:59:31	feat(docs): verify checksum before write
+017211	2023-04-22T14:14:08	style(ui): add retry backoff to client
