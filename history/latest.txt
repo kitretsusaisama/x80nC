@@ -1,1 +1,1 @@
-017215	2023-04-22T16:06:43	refactor(docs): make shutdown idempotent
+017216	2023-04-22T16:11:08	style(core): fix incorrect default
