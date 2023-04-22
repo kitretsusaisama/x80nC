@@ -1,1 +1,1 @@
-017232	2023-04-22T20:13:05	refactor(deps): reduce allocation in hot loop
+017233	2023-04-22T20:17:36	ci(api): add guard for stale cursor
