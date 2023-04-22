@@ -1,1 +1,1 @@
-017204	2023-04-22T12:36:43	chore(deps): guard against empty payload
+017205	2023-04-22T12:39:23	feat(cli): tighten input validation
