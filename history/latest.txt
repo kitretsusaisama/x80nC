@@ -1,1 +1,1 @@
-017229	2023-04-22T19:44:29	refactor(config): align naming with spec
+017230	2023-04-22T19:53:02	docs(config): make shutdown idempotent
