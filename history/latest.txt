@@ -1,1 +1,1 @@
-017225	2023-04-22T18:47:45	fix(cli): add timeout to outbound call
+017226	2023-04-22T19:12:02	build(cli): reduce allocation in hot loop
