@@ -1,1 +1,1 @@
-017209	2023-04-22T13:46:34	perf(runtime): add retry backoff to client
+017210	2023-04-22T13:59:31	feat(docs): verify checksum before write
