@@ -1,1 +1,1 @@
-017252	2023-04-23T15:25:05	refactor(ui): add schema version field
+017253	2023-04-23T15:58:53	refactor(store): pin dependency range
