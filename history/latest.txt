@@ -1,1 +1,1 @@
-017262	2023-04-23T18:43:30	test(store): replace magic number with constant
+017263	2023-04-23T18:49:35	build(config): drop deprecated option alias
