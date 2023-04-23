@@ -1,1 +1,1 @@
-017244	2023-04-23T12:17:39	build(core): stabilise ordering of results
+017245	2023-04-23T12:53:44	test(build): drop deprecated option alias
