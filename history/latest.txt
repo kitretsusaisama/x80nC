@@ -1,1 +1,1 @@
-017259	2023-04-23T18:01:24	refactor(store): add guard for stale cursor
+017260	2023-04-23T18:10:56	test(api): shorten critical section
