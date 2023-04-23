@@ -1,1 +1,1 @@
-017253	2023-04-23T15:58:53	refactor(store): pin dependency range
+017254	2023-04-23T16:05:13	style(deps): add regression test for parser
