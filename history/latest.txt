@@ -1,1 +1,1 @@
-017239	2023-04-23T11:03:23	test(docs): align naming with spec
+017240	2023-04-23T11:09:49	feat(docs): make shutdown idempotent
