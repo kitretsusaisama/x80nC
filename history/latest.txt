@@ -1,1 +1,1 @@
-017265	2023-04-23T20:03:36	build(config): add guard for stale cursor
+017266	2023-04-23T20:29:43	perf(config): shorten critical section
