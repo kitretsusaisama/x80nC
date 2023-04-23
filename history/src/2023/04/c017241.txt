@@ -1,0 +1,3 @@
+2023-04-23T11:27:55 fix(api)
+fix(api): surface parse errors early
+synthetic commit 17241/60000
