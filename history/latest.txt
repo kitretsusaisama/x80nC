@@ -1,1 +1,1 @@
-017241	2023-04-23T11:27:55	fix(api): surface parse errors early
+017242	2023-04-23T11:32:48	fix(store): document error codes
