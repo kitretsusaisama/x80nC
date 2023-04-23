@@ -1,1 +1,1 @@
-017263	2023-04-23T18:49:35	build(config): drop deprecated option alias
+017264	2023-04-23T19:27:23	docs(ui): add regression test for parser
