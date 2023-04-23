@@ -1,1 +1,1 @@
-017257	2023-04-23T17:09:50	perf(build): tighten input validation
+017258	2023-04-23T17:41:43	fix(core): move constants to module
