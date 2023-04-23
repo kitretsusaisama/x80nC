@@ -1,1 +1,1 @@
-017264	2023-04-23T19:27:23	docs(ui): add regression test for parser
+017265	2023-04-23T20:03:36	build(config): add guard for stale cursor
