@@ -1,1 +1,1 @@
-017248	2023-04-23T13:47:09	style(api): collapse duplicate helpers
+017249	2023-04-23T14:10:07	build(core): extract shared serializer
