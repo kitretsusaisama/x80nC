@@ -1,1 +1,1 @@
-017254	2023-04-23T16:05:13	style(deps): add regression test for parser
+017255	2023-04-23T16:05:58	chore(core): extract shared serializer
