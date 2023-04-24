@@ -1,1 +1,1 @@
-017297	2023-04-24T16:49:59	feat(config): surface parse errors early
+017298	2023-04-24T17:05:24	chore(runtime): move constants to module
