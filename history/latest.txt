@@ -1,1 +1,1 @@
-017294	2023-04-24T16:27:06	perf(cli): batch writes before flush
+017295	2023-04-24T16:39:47	style(cli): add structured log fields
