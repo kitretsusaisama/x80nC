@@ -1,1 +1,1 @@
-017333	2023-04-24T22:27:36	docs(cli): extract shared serializer
+017334	2023-04-24T22:38:07	docs(core): add structured log fields
