@@ -1,1 +1,1 @@
-017273	2023-04-24T13:37:21	fix(build): tighten input validation
+017274	2023-04-24T13:42:00	ci(docs): verify checksum before write
