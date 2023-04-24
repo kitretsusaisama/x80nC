@@ -1,1 +1,1 @@
-017324	2023-04-24T21:25:26	style(docs): add guard for stale cursor
+017325	2023-04-24T21:35:23	feat(cli): reduce allocation in hot loop
