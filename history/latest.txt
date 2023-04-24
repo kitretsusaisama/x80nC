@@ -1,1 +1,1 @@
-017304	2023-04-24T18:07:19	chore(api): batch writes before flush
+017305	2023-04-24T18:13:49	ci(ui): align naming with spec
