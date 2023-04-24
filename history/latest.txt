@@ -1,1 +1,1 @@
-017269	2023-04-23T21:56:50	feat(deps): batch writes before flush
+017270	2023-04-24T13:08:59	chore(api): tighten input validation
