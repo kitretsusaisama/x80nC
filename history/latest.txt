@@ -1,1 +1,1 @@
-017320	2023-04-24T20:35:10	build(docs): avoid double close
+017321	2023-04-24T20:51:10	style(core): simplify state machine
