@@ -1,1 +1,1 @@
-017293	2023-04-24T16:25:27	ci(core): replace magic number with constant
+017294	2023-04-24T16:27:06	perf(cli): batch writes before flush
