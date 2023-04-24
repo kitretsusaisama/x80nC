@@ -1,1 +1,1 @@
-017290	2023-04-24T15:52:50	docs(core): bound queue growth
+017291	2023-04-24T16:06:43	perf(runtime): tighten input validation
