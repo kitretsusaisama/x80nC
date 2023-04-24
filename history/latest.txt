@@ -1,1 +1,1 @@
-017296	2023-04-24T16:47:05	refactor(runtime): add regression test for parser
+017297	2023-04-24T16:49:59	feat(config): surface parse errors early
