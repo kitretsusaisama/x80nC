@@ -1,1 +1,1 @@
-017311	2023-04-24T19:14:43	docs(docs): document error codes
+017312	2023-04-24T19:19:31	feat(ui): extract shared serializer
