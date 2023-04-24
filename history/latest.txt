@@ -1,1 +1,1 @@
-017308	2023-04-24T18:45:07	style(api): make shutdown idempotent
+017309	2023-04-24T18:59:13	feat(api): add compat shim
