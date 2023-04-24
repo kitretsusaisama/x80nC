@@ -1,1 +1,1 @@
-017289	2023-04-24T15:35:54	perf(ui): add guard for stale cursor
+017290	2023-04-24T15:52:50	docs(core): bound queue growth
