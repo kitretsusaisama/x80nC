@@ -1,1 +1,1 @@
-017342	2023-04-25T15:44:43	docs(runtime): verify checksum before write
+017343	2023-04-25T16:03:09	style(core): shorten critical section
