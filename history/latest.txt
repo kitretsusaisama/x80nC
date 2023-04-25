@@ -1,1 +1,1 @@
-017347	2023-04-25T19:47:44	refactor(deps): harden path normalisation
+017348	2023-04-25T20:38:05	perf(build): surface parse errors early
