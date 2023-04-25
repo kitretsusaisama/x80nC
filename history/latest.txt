@@ -1,1 +1,1 @@
-017344	2023-04-25T17:26:59	test(build): add bench for sort path
+017345	2023-04-25T18:20:51	chore(cli): extract shared serializer
