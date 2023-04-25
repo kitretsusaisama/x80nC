@@ -1,1 +1,1 @@
-017338	2023-04-25T12:58:08	ci(store): make shutdown idempotent
+017339	2023-04-25T13:13:25	feat(runtime): shorten critical section
