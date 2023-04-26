@@ -1,1 +1,1 @@
-017356	2023-04-26T11:18:49	build(ui): tighten input validation
+017357	2023-04-26T11:32:16	perf(core): pin dependency range
