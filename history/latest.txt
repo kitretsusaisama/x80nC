@@ -1,1 +1,1 @@
-017348	2023-04-25T20:38:05	perf(build): surface parse errors early
+017349	2023-04-26T10:16:36	feat(ui): reduce allocation in hot loop
