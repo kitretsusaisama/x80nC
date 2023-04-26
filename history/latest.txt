@@ -1,1 +1,1 @@
-017383	2023-04-26T16:25:00	refactor(runtime): pin dependency range
+017384	2023-04-26T16:34:25	ci(store): simplify state machine
