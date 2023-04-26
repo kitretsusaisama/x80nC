@@ -1,1 +1,1 @@
-017350	2023-04-26T10:27:03	chore(cli): simplify state machine
+017351	2023-04-26T10:34:59	refactor(store): add regression test for parser
