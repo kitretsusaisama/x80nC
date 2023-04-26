@@ -1,1 +1,1 @@
-017377	2023-04-26T15:16:27	style(cli): add schema version field
+017378	2023-04-26T15:19:58	test(api): document migration steps
