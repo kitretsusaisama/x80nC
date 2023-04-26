@@ -1,1 +1,1 @@
-017363	2023-04-26T12:41:48	build(docs): pin dependency range
+017364	2023-04-26T12:45:06	fix(api): add guard for stale cursor
