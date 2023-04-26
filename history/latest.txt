@@ -1,1 +1,1 @@
-017354	2023-04-26T10:55:57	chore(ui): drop deprecated option alias
+017355	2023-04-26T11:01:09	test(config): fix incorrect default
