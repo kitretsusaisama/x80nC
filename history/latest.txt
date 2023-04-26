@@ -1,1 +1,1 @@
-017362	2023-04-26T12:33:19	fix(ui): add timeout to outbound call
+017363	2023-04-26T12:41:48	build(docs): pin dependency range
