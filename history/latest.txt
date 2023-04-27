@@ -1,1 +1,1 @@
-017407	2023-04-27T15:55:37	test(cli): add schema version field
+017408	2023-04-27T16:21:35	test(core): add regression test for parser
