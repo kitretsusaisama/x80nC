@@ -1,1 +1,1 @@
-017399	2023-04-27T12:57:13	ci(config): harden path normalisation
+017400	2023-04-27T13:16:14	ci(docs): add compat shim
