@@ -1,1 +1,1 @@
-017394	2023-04-27T11:31:01	chore(config): add retry backoff to client
+017395	2023-04-27T11:51:51	docs(core): add retry backoff to client
