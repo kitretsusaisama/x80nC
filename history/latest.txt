@@ -1,1 +1,1 @@
-017406	2023-04-27T15:34:52	style(ui): harden path normalisation
+017407	2023-04-27T15:55:37	test(cli): add schema version field
