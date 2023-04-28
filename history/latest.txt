@@ -1,1 +1,1 @@
-017415	2023-04-28T09:39:08	feat(store): pin dependency range
+017416	2023-04-28T10:03:33	perf(ui): add schema version field
