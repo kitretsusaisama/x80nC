@@ -1,1 +1,1 @@
-017414	2023-04-28T09:22:30	test(config): batch writes before flush
+017415	2023-04-28T09:39:08	feat(store): pin dependency range
