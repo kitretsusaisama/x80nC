@@ -1,1 +1,1 @@
-017426	2023-04-28T12:14:25	test(cli): add schema version field
+017427	2023-04-28T12:33:34	refactor(config): surface parse errors early
