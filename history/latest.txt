@@ -1,1 +1,1 @@
-017439	2023-04-28T15:17:35	docs(store): avoid double close
+017440	2023-04-28T15:33:23	ci(api): replace magic number with constant
