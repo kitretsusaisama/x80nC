@@ -1,1 +1,1 @@
-017427	2023-04-28T12:33:34	refactor(config): surface parse errors early
+017428	2023-04-28T12:46:00	fix(config): fix off-by-one in pagination
