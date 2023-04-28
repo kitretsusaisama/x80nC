@@ -1,1 +1,1 @@
-017431	2023-04-28T13:40:59	refactor(store): reduce allocation in hot loop
+017432	2023-04-28T13:48:43	feat(build): batch writes before flush
