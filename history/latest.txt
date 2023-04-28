@@ -1,1 +1,1 @@
-017449	2023-04-28T17:41:10	refactor(deps): cache resolved config
+017450	2023-04-28T17:42:17	feat(runtime): reduce allocation in hot loop
