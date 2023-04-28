@@ -1,1 +1,1 @@
-017457	2023-04-28T19:51:30	chore(cli): avoid double close
+017458	2023-04-28T20:09:21	docs(runtime): verify checksum before write
