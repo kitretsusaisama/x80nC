@@ -1,1 +1,1 @@
-017447	2023-04-28T17:16:54	style(config): shorten critical section
+017448	2023-04-28T17:29:03	perf(runtime): shorten critical section
