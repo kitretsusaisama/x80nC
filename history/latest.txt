@@ -1,1 +1,1 @@
-017460	2023-04-28T20:23:54	fix(config): align naming with spec
+017461	2023-04-28T20:45:32	build(cli): cache resolved config
