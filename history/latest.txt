@@ -1,1 +1,1 @@
-017432	2023-04-28T13:48:43	feat(build): batch writes before flush
+017433	2023-04-28T14:09:17	build(core): extract shared serializer
