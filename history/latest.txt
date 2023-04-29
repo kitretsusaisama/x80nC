@@ -1,1 +1,1 @@
-017464	2023-04-29T12:05:23	feat(config): add guard for stale cursor
+017465	2023-04-29T14:31:59	test(cli): make shutdown idempotent

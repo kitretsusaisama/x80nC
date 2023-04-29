@@ -1,0 +1,3 @@
+2023-04-29T14:31:59 test(cli)
+test(cli): make shutdown idempotent
+synthetic commit 17465/60000
