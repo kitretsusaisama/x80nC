@@ -1,1 +1,1 @@
-017466	2023-04-29T16:38:12	perf(api): batch writes before flush
+017467	2023-04-29T18:19:01	docs(cli): shorten critical section
