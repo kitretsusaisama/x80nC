@@ -1,1 +1,1 @@
-017465	2023-04-29T14:31:59	test(cli): make shutdown idempotent
+017466	2023-04-29T16:38:12	perf(api): batch writes before flush
