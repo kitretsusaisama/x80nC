@@ -1,1 +1,1 @@
-017510	2023-04-30T19:41:17	build(config): harden path normalisation
+017511	2023-04-30T19:57:39	perf(config): fix race in init order
