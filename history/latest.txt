@@ -1,1 +1,1 @@
-017477	2023-04-30T12:47:04	test(api): cache resolved config
+017478	2023-04-30T12:48:53	perf(build): replace magic number with constant
