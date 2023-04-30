@@ -1,1 +1,1 @@
-017504	2023-04-30T18:08:57	docs(store): bound queue growth
+017505	2023-04-30T18:29:43	perf(api): avoid double close
