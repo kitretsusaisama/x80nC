@@ -1,1 +1,1 @@
-017495	2023-04-30T15:59:56	ci(runtime): add missing null check
+017496	2023-04-30T16:20:20	chore(cli): fix race in init order
