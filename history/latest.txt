@@ -1,1 +1,1 @@
-017472	2023-04-30T12:07:50	build(docs): bound queue growth
+017473	2023-04-30T12:16:46	refactor(deps): fix incorrect default
