@@ -1,1 +1,1 @@
-017511	2023-04-30T19:57:39	perf(config): fix race in init order
+017512	2023-04-30T20:12:56	ci(docs): surface parse errors early
