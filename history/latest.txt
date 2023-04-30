@@ -1,1 +1,1 @@
-017512	2023-04-30T20:12:56	ci(docs): surface parse errors early
+017513	2023-04-30T20:21:12	test(config): extract shared serializer
