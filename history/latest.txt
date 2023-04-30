@@ -1,1 +1,1 @@
-017481	2023-04-30T13:29:50	ci(store): add structured log fields
+017482	2023-04-30T13:37:57	style(config): add guard for stale cursor
