@@ -1,1 +1,1 @@
-017515	2023-05-01T13:05:37	style(docs): verify checksum before write
+017516	2023-05-01T13:51:32	fix(deps): drop deprecated option alias
