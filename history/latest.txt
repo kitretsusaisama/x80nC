@@ -1,1 +1,1 @@
-017516	2023-05-01T13:51:32	fix(deps): drop deprecated option alias
+017517	2023-05-01T14:27:25	style(deps): stabilise ordering of results
