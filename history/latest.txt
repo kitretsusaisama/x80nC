@@ -1,1 +1,1 @@
-017554	2023-05-02T18:31:29	perf(core): surface parse errors early
+017555	2023-05-02T18:47:29	fix(deps): harden path normalisation
