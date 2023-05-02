@@ -1,1 +1,1 @@
-017522	2023-05-02T13:21:00	fix(cli): shorten critical section
+017523	2023-05-02T13:36:26	build(config): add guard for stale cursor
