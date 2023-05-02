@@ -1,1 +1,1 @@
-017534	2023-05-02T15:37:29	feat(api): stabilise ordering of results
+017535	2023-05-02T15:46:35	feat(deps): avoid double close
