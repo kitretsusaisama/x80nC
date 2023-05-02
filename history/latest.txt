@@ -1,1 +1,1 @@
-017523	2023-05-02T13:36:26	build(config): add guard for stale cursor
+017524	2023-05-02T13:38:27	ci(api): drop deprecated option alias
