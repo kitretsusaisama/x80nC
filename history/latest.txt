@@ -1,1 +1,1 @@
-017540	2023-05-02T16:32:34	feat(deps): make shutdown idempotent
+017541	2023-05-02T16:52:34	build(docs): verify checksum before write
