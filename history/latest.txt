@@ -1,1 +1,1 @@
-017520	2023-05-02T12:48:05	docs(api): add schema version field
+017521	2023-05-02T13:00:09	test(core): add guard for stale cursor
