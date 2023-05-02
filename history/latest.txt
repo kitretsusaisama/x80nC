@@ -1,1 +1,1 @@
-017541	2023-05-02T16:52:34	build(docs): verify checksum before write
+017542	2023-05-02T17:02:31	style(ui): surface parse errors early
