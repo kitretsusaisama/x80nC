@@ -1,1 +1,1 @@
-017553	2023-05-02T18:26:07	docs(config): add retry backoff to client
+017554	2023-05-02T18:31:29	perf(core): surface parse errors early
