@@ -1,1 +1,1 @@
-017521	2023-05-02T13:00:09	test(core): add guard for stale cursor
+017522	2023-05-02T13:21:00	fix(cli): shorten critical section
