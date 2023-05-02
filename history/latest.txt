@@ -1,1 +1,1 @@
-017546	2023-05-02T17:36:58	feat(config): document migration steps
+017547	2023-05-02T17:39:24	docs(cli): reduce allocation in hot loop
