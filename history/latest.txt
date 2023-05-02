@@ -1,1 +1,1 @@
-017525	2023-05-02T13:46:23	style(deps): stabilise ordering of results
+017526	2023-05-02T14:03:28	perf(runtime): batch writes before flush
