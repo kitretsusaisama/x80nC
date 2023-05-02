@@ -1,1 +1,1 @@
-017555	2023-05-02T18:47:29	fix(deps): harden path normalisation
+017556	2023-05-02T19:03:43	perf(api): reduce allocation in hot loop
