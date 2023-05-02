@@ -1,1 +1,1 @@
-017535	2023-05-02T15:46:35	feat(deps): avoid double close
+017536	2023-05-02T15:56:20	style(docs): make shutdown idempotent
