@@ -1,1 +1,1 @@
-017580	2023-05-03T15:39:56	ci(build): add timeout to outbound call
+017581	2023-05-03T15:42:15	style(cli): add guard for stale cursor

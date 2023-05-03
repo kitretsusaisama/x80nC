@@ -1,0 +1,3 @@
+2023-05-03T15:42:15 style(cli)
+style(cli): add guard for stale cursor
+synthetic commit 17581/60000
