@@ -1,1 +1,1 @@
-017584	2023-05-03T15:58:36	docs(core): surface parse errors early
+017585	2023-05-03T16:00:20	style(cli): fix off-by-one in pagination
