@@ -1,1 +1,1 @@
-017588	2023-05-03T16:29:55	docs(config): add bench for sort path
+017589	2023-05-03T16:35:30	refactor(build): pin dependency range
