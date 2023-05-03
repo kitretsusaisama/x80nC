@@ -1,1 +1,1 @@
-017578	2023-05-03T15:36:25	build(cli): add guard for stale cursor
+017579	2023-05-03T15:38:05	fix(core): add regression test for parser
