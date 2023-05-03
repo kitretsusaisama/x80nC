@@ -1,1 +1,1 @@
-017617	2023-05-03T20:05:37	style(deps): verify checksum before write
+017618	2023-05-03T20:12:48	test(config): guard against empty payload
