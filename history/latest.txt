@@ -1,1 +1,1 @@
-017622	2023-05-03T20:37:43	ci(api): cache resolved config
+017623	2023-05-03T20:40:52	style(deps): add schema version field
