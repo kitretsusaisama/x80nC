@@ -1,1 +1,1 @@
-017559	2023-05-03T12:56:44	ci(config): reduce allocation in hot loop
+017560	2023-05-03T13:04:59	build(core): reduce allocation in hot loop
