@@ -1,1 +1,1 @@
-017598	2023-05-03T17:32:51	build(store): add retry backoff to client
+017599	2023-05-03T17:35:49	feat(store): surface parse errors early
