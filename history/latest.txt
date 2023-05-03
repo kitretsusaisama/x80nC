@@ -1,1 +1,1 @@
-017558	2023-05-02T19:21:11	ci(api): cache resolved config
+017559	2023-05-03T12:56:44	ci(config): reduce allocation in hot loop
