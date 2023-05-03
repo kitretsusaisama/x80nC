@@ -1,1 +1,1 @@
-017635	2023-05-03T22:27:20	test(store): extract shared serializer
+017636	2023-05-03T22:32:43	refactor(build): align naming with spec
