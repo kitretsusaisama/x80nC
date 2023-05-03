@@ -1,1 +1,1 @@
-017590	2023-05-03T16:37:03	chore(deps): clean up unused imports
+017591	2023-05-03T16:45:16	chore(store): batch writes before flush
