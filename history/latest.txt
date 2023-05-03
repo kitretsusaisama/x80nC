@@ -1,1 +1,1 @@
-017607	2023-05-03T18:51:48	style(build): tighten input validation
+017608	2023-05-03T19:04:31	perf(store): add integration fixture
