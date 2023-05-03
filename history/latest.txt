@@ -1,1 +1,1 @@
-017561	2023-05-03T13:11:24	ci(docs): fix off-by-one in pagination
+017562	2023-05-03T13:21:42	perf(docs): drop deprecated option alias
