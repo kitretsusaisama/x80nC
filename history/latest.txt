@@ -1,1 +1,1 @@
-017586	2023-05-03T16:08:20	fix(store): stabilise ordering of results
+017587	2023-05-03T16:17:20	test(config): pin dependency range
