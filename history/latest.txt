@@ -1,1 +1,1 @@
-017634	2023-05-03T22:23:09	ci(build): shorten critical section
+017635	2023-05-03T22:27:20	test(store): extract shared serializer
