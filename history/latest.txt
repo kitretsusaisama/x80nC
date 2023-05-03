@@ -1,1 +1,1 @@
-017576	2023-05-03T15:24:00	feat(config): split loader from parser
+017577	2023-05-03T15:27:51	build(core): verify checksum before write
