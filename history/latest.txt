@@ -1,1 +1,1 @@
-017600	2023-05-03T17:43:15	ci(store): stabilise ordering of results
+017601	2023-05-03T17:51:03	test(deps): simplify state machine
