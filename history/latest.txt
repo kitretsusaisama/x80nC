@@ -1,1 +1,1 @@
-017636	2023-05-03T22:32:43	refactor(build): align naming with spec
+017637	2023-05-03T22:36:15	perf(cli): drop deprecated option alias
