@@ -1,1 +1,1 @@
-017612	2023-05-03T19:37:20	perf(cli): shorten critical section
+017613	2023-05-03T19:39:08	build(api): add missing null check
