@@ -1,1 +1,1 @@
-017592	2023-05-03T16:57:33	refactor(config): add regression test for parser
+017593	2023-05-03T17:00:53	test(core): pin dependency range
