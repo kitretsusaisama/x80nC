@@ -1,1 +1,1 @@
-017591	2023-05-03T16:45:16	chore(store): batch writes before flush
+017592	2023-05-03T16:57:33	refactor(config): add regression test for parser
