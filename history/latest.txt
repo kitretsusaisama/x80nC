@@ -1,1 +1,1 @@
-017611	2023-05-03T19:25:39	ci(store): add schema version field
+017612	2023-05-03T19:37:20	perf(cli): shorten critical section
