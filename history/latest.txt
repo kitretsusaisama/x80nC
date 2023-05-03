@@ -1,1 +1,1 @@
-017637	2023-05-03T22:36:15	perf(cli): drop deprecated option alias
+017638	2023-05-03T22:42:33	ci(cli): pin dependency range
