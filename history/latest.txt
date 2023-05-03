@@ -1,1 +1,1 @@
-017573	2023-05-03T15:00:33	chore(docs): drop deprecated option alias
+017574	2023-05-03T15:10:09	perf(core): replace magic number with constant
