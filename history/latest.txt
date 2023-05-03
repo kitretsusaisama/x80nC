@@ -1,1 +1,1 @@
-017574	2023-05-03T15:10:09	perf(core): replace magic number with constant
+017575	2023-05-03T15:21:57	test(docs): document error codes
