@@ -1,1 +1,1 @@
-017641	2023-05-04T10:08:11	feat(api): stabilise ordering of results
+017642	2023-05-04T10:33:54	fix(config): surface parse errors early
