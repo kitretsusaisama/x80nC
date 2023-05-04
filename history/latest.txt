@@ -1,1 +1,1 @@
-017649	2023-05-04T12:38:36	docs(runtime): reduce allocation in hot loop
+017650	2023-05-04T12:55:48	feat(cli): cache resolved config
