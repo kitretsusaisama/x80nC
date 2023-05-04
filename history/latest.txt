@@ -1,1 +1,1 @@
-017656	2023-05-04T15:15:05	build(runtime): pin dependency range
+017657	2023-05-04T15:15:50	perf(docs): replace magic number with constant
