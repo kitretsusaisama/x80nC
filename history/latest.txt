@@ -1,1 +1,1 @@
-017646	2023-05-04T11:54:49	docs(cli): add integration fixture
+017647	2023-05-04T11:58:17	test(docs): add schema version field
