@@ -1,1 +1,1 @@
-017638	2023-05-03T22:42:33	ci(cli): pin dependency range
+017639	2023-05-04T09:11:59	feat(runtime): simplify state machine
