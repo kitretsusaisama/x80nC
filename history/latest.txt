@@ -1,1 +1,1 @@
-017648	2023-05-04T12:14:32	fix(store): move constants to module
+017649	2023-05-04T12:38:36	docs(runtime): reduce allocation in hot loop
