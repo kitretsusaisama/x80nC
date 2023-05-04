@@ -1,1 +1,1 @@
-017647	2023-05-04T11:58:17	test(docs): add schema version field
+017648	2023-05-04T12:14:32	fix(store): move constants to module
