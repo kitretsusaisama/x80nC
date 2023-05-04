@@ -1,1 +1,1 @@
-017657	2023-05-04T15:15:50	perf(docs): replace magic number with constant
+017658	2023-05-04T15:35:33	build(ui): add guard for stale cursor

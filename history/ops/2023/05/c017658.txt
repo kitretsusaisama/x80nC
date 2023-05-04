@@ -1,0 +1,3 @@
+2023-05-04T15:35:33 build(ui)
+build(ui): add guard for stale cursor
+synthetic commit 17658/60000
