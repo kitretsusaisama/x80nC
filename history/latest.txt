@@ -1,1 +1,1 @@
-017654	2023-05-04T14:42:36	fix(ui): add missing null check
+017655	2023-05-04T14:52:02	refactor(store): drop deprecated option alias
