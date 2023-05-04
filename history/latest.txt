@@ -1,1 +1,1 @@
-017655	2023-05-04T14:52:02	refactor(store): drop deprecated option alias
+017656	2023-05-04T15:15:05	build(runtime): pin dependency range
