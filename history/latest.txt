@@ -1,1 +1,1 @@
-017662	2023-05-04T17:30:59	fix(api): add integration fixture
+017663	2023-05-04T18:11:35	docs(core): verify checksum before write
