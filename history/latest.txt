@@ -1,1 +1,1 @@
-017645	2023-05-04T11:29:40	docs(store): verify checksum before write
+017646	2023-05-04T11:54:49	docs(cli): add integration fixture
