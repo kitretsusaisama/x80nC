@@ -1,1 +1,1 @@
-017674	2023-05-05T19:30:49	perf(runtime): surface parse errors early
+017675	2023-05-05T21:13:28	build(core): tighten input validation
