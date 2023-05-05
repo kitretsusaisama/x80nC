@@ -1,1 +1,1 @@
-017673	2023-05-05T19:02:10	docs(deps): move constants to module
+017674	2023-05-05T19:30:49	perf(runtime): surface parse errors early
