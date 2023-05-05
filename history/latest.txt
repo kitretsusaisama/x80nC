@@ -1,1 +1,1 @@
-017668	2023-05-05T12:01:05	perf(api): move constants to module
+017669	2023-05-05T13:01:59	style(store): document migration steps
