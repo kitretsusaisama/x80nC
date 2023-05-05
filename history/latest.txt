@@ -1,1 +1,1 @@
-017667	2023-05-05T09:57:19	test(deps): surface parse errors early
+017668	2023-05-05T12:01:05	perf(api): move constants to module
