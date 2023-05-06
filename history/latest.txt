@@ -1,1 +1,1 @@
-017677	2023-05-06T13:16:47	build(runtime): verify checksum before write
+017678	2023-05-06T13:25:10	fix(docs): add compat shim
