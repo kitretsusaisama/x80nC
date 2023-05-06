@@ -1,1 +1,1 @@
-017679	2023-05-06T13:28:10	build(api): add regression test for parser
+017680	2023-05-06T13:36:19	test(api): add integration fixture
