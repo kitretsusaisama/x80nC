@@ -1,1 +1,1 @@
-017716	2023-05-06T16:38:35	docs(deps): bound queue growth
+017717	2023-05-06T16:46:03	refactor(api): cache resolved config
