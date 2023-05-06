@@ -1,1 +1,1 @@
-017731	2023-05-06T17:43:49	style(ui): guard against empty payload
+017732	2023-05-06T17:50:14	test(ui): document error codes
