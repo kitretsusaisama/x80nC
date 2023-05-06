@@ -1,1 +1,1 @@
-017719	2023-05-06T16:55:13	refactor(deps): reduce allocation in hot loop
+017720	2023-05-06T16:58:05	fix(store): batch writes before flush
