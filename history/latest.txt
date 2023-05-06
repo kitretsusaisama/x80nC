@@ -1,1 +1,1 @@
-017688	2023-05-06T14:19:00	refactor(ui): add guard for stale cursor
+017689	2023-05-06T14:21:56	fix(ui): document migration steps
