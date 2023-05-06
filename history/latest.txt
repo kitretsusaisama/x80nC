@@ -1,1 +1,1 @@
-017680	2023-05-06T13:36:19	test(api): add integration fixture
+017681	2023-05-06T13:39:56	ci(cli): add structured log fields
