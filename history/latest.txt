@@ -1,1 +1,1 @@
-017704	2023-05-06T15:25:44	feat(core): add integration fixture
+017705	2023-05-06T15:35:06	fix(runtime): shorten critical section
