@@ -1,1 +1,1 @@
-017728	2023-05-06T17:33:25	style(store): replace magic number with constant
+017729	2023-05-06T17:37:03	feat(api): add integration fixture
