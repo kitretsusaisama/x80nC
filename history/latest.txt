@@ -1,1 +1,1 @@
-017705	2023-05-06T15:35:06	fix(runtime): shorten critical section
+017706	2023-05-06T15:44:30	feat(core): align naming with spec
