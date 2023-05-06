@@ -1,1 +1,1 @@
-017687	2023-05-06T14:14:16	test(config): cache resolved config
+017688	2023-05-06T14:19:00	refactor(ui): add guard for stale cursor
