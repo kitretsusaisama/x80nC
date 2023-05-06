@@ -1,1 +1,1 @@
-017712	2023-05-06T16:10:04	ci(api): add regression test for parser
+017713	2023-05-06T16:18:04	perf(core): align naming with spec
