@@ -1,1 +1,1 @@
-017695	2023-05-06T14:46:41	ci(runtime): harden path normalisation
+017696	2023-05-06T14:51:54	fix(config): batch writes before flush
