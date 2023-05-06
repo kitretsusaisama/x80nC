@@ -1,1 +1,1 @@
-017715	2023-05-06T16:29:21	fix(ui): fix race in init order
+017716	2023-05-06T16:38:35	docs(deps): bound queue growth
