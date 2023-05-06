@@ -1,1 +1,1 @@
-017718	2023-05-06T16:50:59	fix(ui): bound queue growth
+017719	2023-05-06T16:55:13	refactor(deps): reduce allocation in hot loop
