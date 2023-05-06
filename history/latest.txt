@@ -1,1 +1,1 @@
-017721	2023-05-06T17:00:06	refactor(config): make shutdown idempotent
+017722	2023-05-06T17:04:11	docs(store): avoid double close
