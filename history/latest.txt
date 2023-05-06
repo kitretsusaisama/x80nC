@@ -1,1 +1,1 @@
-017689	2023-05-06T14:21:56	fix(ui): document migration steps
+017690	2023-05-06T14:23:23	refactor(docs): replace magic number with constant
