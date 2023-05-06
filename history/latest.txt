@@ -1,1 +1,1 @@
-017686	2023-05-06T14:08:19	build(ui): add bench for sort path
+017687	2023-05-06T14:14:16	test(config): cache resolved config
