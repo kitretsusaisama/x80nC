@@ -1,1 +1,1 @@
-017727	2023-05-06T17:32:35	build(config): stabilise ordering of results
+017728	2023-05-06T17:33:25	style(store): replace magic number with constant
