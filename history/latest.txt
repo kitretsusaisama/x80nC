@@ -1,1 +1,1 @@
-017698	2023-05-06T15:02:10	feat(docs): extract shared serializer
+017699	2023-05-06T15:04:12	chore(runtime): collapse duplicate helpers
