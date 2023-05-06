@@ -1,1 +1,1 @@
-017722	2023-05-06T17:04:11	docs(store): avoid double close
+017723	2023-05-06T17:09:05	chore(cli): verify checksum before write
