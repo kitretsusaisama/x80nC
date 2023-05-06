@@ -1,1 +1,1 @@
-017724	2023-05-06T17:13:00	build(runtime): batch writes before flush
+017725	2023-05-06T17:22:11	docs(config): make shutdown idempotent
