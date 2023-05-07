@@ -1,1 +1,1 @@
-017788	2023-05-07T20:10:47	refactor(docs): add compat shim
+017789	2023-05-07T20:20:49	test(cli): avoid double close
