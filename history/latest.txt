@@ -1,1 +1,1 @@
-017750	2023-05-07T15:00:28	docs(api): collapse duplicate helpers
+017751	2023-05-07T15:04:29	docs(core): verify checksum before write
