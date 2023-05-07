@@ -1,1 +1,1 @@
-017784	2023-05-07T19:40:57	fix(config): harden path normalisation
+017785	2023-05-07T19:51:37	style(api): shorten critical section
