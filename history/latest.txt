@@ -1,1 +1,1 @@
-017752	2023-05-07T15:06:38	perf(docs): tighten input validation
+017753	2023-05-07T15:11:29	build(deps): drop deprecated option alias
