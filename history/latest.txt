@@ -1,1 +1,1 @@
-017761	2023-05-07T16:19:27	fix(config): add retry backoff to client
+017762	2023-05-07T16:32:27	feat(core): surface parse errors early
