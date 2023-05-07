@@ -1,1 +1,1 @@
-017781	2023-05-07T19:19:29	perf(ui): add guard for stale cursor
+017782	2023-05-07T19:23:39	docs(ui): surface parse errors early
