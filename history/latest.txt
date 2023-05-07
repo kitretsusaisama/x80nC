@@ -1,1 +1,1 @@
-017742	2023-05-07T14:14:52	build(core): harden path normalisation
+017743	2023-05-07T14:28:25	fix(store): reduce allocation in hot loop
