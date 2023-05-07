@@ -1,1 +1,1 @@
-017753	2023-05-07T15:11:29	build(deps): drop deprecated option alias
+017754	2023-05-07T15:15:55	style(store): tighten input validation
