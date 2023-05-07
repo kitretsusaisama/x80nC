@@ -1,1 +1,1 @@
-017758	2023-05-07T15:45:02	docs(runtime): add regression test for parser
+017759	2023-05-07T15:51:27	style(config): verify checksum before write
