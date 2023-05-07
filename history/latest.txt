@@ -1,1 +1,1 @@
-017771	2023-05-07T18:05:26	perf(core): add schema version field
+017772	2023-05-07T18:11:40	fix(build): add regression test for parser
