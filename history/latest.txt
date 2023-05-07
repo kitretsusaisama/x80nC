@@ -1,1 +1,1 @@
-017744	2023-05-07T14:30:47	chore(config): harden path normalisation
+017745	2023-05-07T14:32:33	feat(core): add schema version field
