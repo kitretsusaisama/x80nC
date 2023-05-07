@@ -1,1 +1,1 @@
-017764	2023-05-07T16:46:43	feat(build): add missing null check
+017765	2023-05-07T17:02:06	test(config): reduce allocation in hot loop
