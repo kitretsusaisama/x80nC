@@ -1,1 +1,1 @@
-017780	2023-05-07T19:13:18	test(cli): document error codes
+017781	2023-05-07T19:19:29	perf(ui): add guard for stale cursor
