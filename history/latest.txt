@@ -1,1 +1,1 @@
-017766	2023-05-07T17:13:17	fix(api): batch writes before flush
+017767	2023-05-07T17:20:55	test(deps): tighten input validation
