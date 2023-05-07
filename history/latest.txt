@@ -1,1 +1,1 @@
-017751	2023-05-07T15:04:29	docs(core): verify checksum before write
+017752	2023-05-07T15:06:38	perf(docs): tighten input validation
