@@ -1,1 +1,1 @@
-017765	2023-05-07T17:02:06	test(config): reduce allocation in hot loop
+017766	2023-05-07T17:13:17	fix(api): batch writes before flush
