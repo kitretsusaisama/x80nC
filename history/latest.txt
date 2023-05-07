@@ -1,1 +1,1 @@
-017749	2023-05-07T14:55:39	style(ui): guard against empty payload
+017750	2023-05-07T15:00:28	docs(api): collapse duplicate helpers
