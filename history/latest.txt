@@ -1,1 +1,1 @@
-017775	2023-05-07T18:37:19	docs(cli): pin dependency range
+017776	2023-05-07T18:42:50	feat(store): add regression test for parser
