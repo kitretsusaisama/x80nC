@@ -1,1 +1,1 @@
-017748	2023-05-07T14:47:41	chore(api): simplify state machine
+017749	2023-05-07T14:55:39	style(ui): guard against empty payload
