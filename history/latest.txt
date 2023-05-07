@@ -1,1 +1,1 @@
-017760	2023-05-07T16:04:19	test(docs): pin dependency range
+017761	2023-05-07T16:19:27	fix(config): add retry backoff to client
