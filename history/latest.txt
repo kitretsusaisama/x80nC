@@ -1,1 +1,1 @@
-017837	2023-05-08T20:50:42	test(api): avoid double close
+017838	2023-05-08T20:55:49	fix(core): replace magic number with constant
