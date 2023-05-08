@@ -1,0 +1,3 @@
+2023-05-08T14:25:09 feat(build)
+feat(build): verify checksum before write
+synthetic commit 17797/60000
