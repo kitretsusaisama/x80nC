@@ -1,1 +1,1 @@
-017813	2023-05-08T16:50:40	test(ui): fix off-by-one in pagination
+017814	2023-05-08T17:07:34	build(cli): align naming with spec
