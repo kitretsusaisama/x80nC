@@ -1,1 +1,1 @@
-017806	2023-05-08T15:44:35	build(store): cache resolved config
+017807	2023-05-08T16:03:43	build(deps): avoid double close
