@@ -1,1 +1,1 @@
-017829	2023-05-08T19:41:09	fix(runtime): add structured log fields
+017830	2023-05-08T19:42:31	perf(api): surface parse errors early
