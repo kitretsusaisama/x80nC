@@ -1,1 +1,1 @@
-017816	2023-05-08T17:33:00	test(docs): fix race in init order
+017817	2023-05-08T17:34:23	ci(config): document migration steps
