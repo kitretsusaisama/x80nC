@@ -1,1 +1,1 @@
-017823	2023-05-08T18:44:39	chore(ui): align naming with spec
+017824	2023-05-08T18:47:05	chore(deps): fix off-by-one in pagination
