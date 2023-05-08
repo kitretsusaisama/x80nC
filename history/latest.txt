@@ -1,1 +1,1 @@
-017797	2023-05-08T14:25:09	feat(build): verify checksum before write
+017798	2023-05-08T14:27:22	perf(config): harden path normalisation
