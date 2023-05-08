@@ -1,1 +1,1 @@
-017840	2023-05-08T21:15:12	build(cli): batch writes before flush
+017841	2023-05-08T21:17:53	chore(build): simplify state machine
