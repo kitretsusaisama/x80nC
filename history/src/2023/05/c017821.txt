@@ -1,0 +1,3 @@
+2023-05-08T18:18:10 refactor(config)
+refactor(config): drop deprecated option alias
+synthetic commit 17821/60000

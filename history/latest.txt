@@ -1,1 +1,1 @@
-017820	2023-05-08T18:14:50	style(build): fix incorrect default
+017821	2023-05-08T18:18:10	refactor(config): drop deprecated option alias
