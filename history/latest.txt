@@ -1,1 +1,1 @@
-017805	2023-05-08T15:41:39	chore(cli): add retry backoff to client
+017806	2023-05-08T15:44:35	build(store): cache resolved config
