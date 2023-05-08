@@ -1,1 +1,1 @@
-017801	2023-05-08T15:02:09	docs(config): tighten input validation
+017802	2023-05-08T15:17:14	ci(cli): add structured log fields
