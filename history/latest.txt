@@ -1,1 +1,1 @@
-017878	2023-05-09T13:45:33	chore(store): add structured log fields
+017879	2023-05-09T13:55:51	chore(ui): add retry backoff to client
