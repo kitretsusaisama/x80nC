@@ -1,1 +1,1 @@
-017853	2023-05-09T10:32:38	chore(cli): add guard for stale cursor
+017854	2023-05-09T10:33:32	chore(store): fix incorrect default
