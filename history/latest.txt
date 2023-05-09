@@ -1,1 +1,1 @@
-017895	2023-05-09T16:12:32	ci(api): harden path normalisation
+017896	2023-05-09T16:21:22	perf(store): add guard for stale cursor
