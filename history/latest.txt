@@ -1,1 +1,1 @@
-017854	2023-05-09T10:33:32	chore(store): fix incorrect default
+017855	2023-05-09T10:34:17	perf(config): cache resolved config
