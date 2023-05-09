@@ -1,1 +1,1 @@
-017845	2023-05-09T10:03:54	perf(ui): guard against empty payload
+017846	2023-05-09T10:04:44	build(core): make shutdown idempotent
