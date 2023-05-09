@@ -1,1 +1,1 @@
-017852	2023-05-09T10:29:59	fix(cli): add integration fixture
+017853	2023-05-09T10:32:38	chore(cli): add guard for stale cursor
