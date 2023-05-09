@@ -1,1 +1,1 @@
-017885	2023-05-09T14:52:19	perf(cli): add guard for stale cursor
+017886	2023-05-09T15:04:07	chore(build): add retry backoff to client
