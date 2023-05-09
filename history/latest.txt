@@ -1,1 +1,1 @@
-017863	2023-05-09T11:36:50	docs(ui): verify checksum before write
+017864	2023-05-09T11:49:44	refactor(config): document error codes
