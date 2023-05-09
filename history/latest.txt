@@ -1,1 +1,1 @@
-017877	2023-05-09T13:36:59	fix(core): surface parse errors early
+017878	2023-05-09T13:45:33	chore(store): add structured log fields
