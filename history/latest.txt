@@ -1,1 +1,1 @@
-017905	2023-05-09T17:42:07	refactor(cli): shorten critical section
+017906	2023-05-09T17:49:07	test(cli): add compat shim
