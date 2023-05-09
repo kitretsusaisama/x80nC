@@ -1,1 +1,1 @@
-017875	2023-05-09T13:19:11	feat(config): cache resolved config
+017876	2023-05-09T13:29:20	fix(store): add structured log fields
