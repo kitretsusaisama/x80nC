@@ -1,1 +1,1 @@
-017967	2023-05-10T17:55:08	ci(runtime): align naming with spec
+017968	2023-05-10T18:06:49	refactor(runtime): make shutdown idempotent
