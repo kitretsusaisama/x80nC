@@ -1,1 +1,1 @@
-017919	2023-05-10T11:58:19	build(store): drop deprecated option alias
+017920	2023-05-10T12:02:40	chore(config): make shutdown idempotent
