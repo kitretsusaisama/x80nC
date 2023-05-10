@@ -1,1 +1,1 @@
-017915	2023-05-10T11:19:23	refactor(config): extract shared serializer
+017916	2023-05-10T11:30:57	chore(cli): document migration steps
