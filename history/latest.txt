@@ -1,1 +1,1 @@
-017921	2023-05-10T12:04:46	refactor(deps): align naming with spec
+017922	2023-05-10T12:17:01	fix(cli): tighten input validation
