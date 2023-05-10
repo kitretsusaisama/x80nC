@@ -1,1 +1,1 @@
-017954	2023-05-10T16:21:56	refactor(runtime): add integration fixture
+017955	2023-05-10T16:36:16	build(api): extract shared serializer
