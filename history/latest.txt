@@ -1,1 +1,1 @@
-017960	2023-05-10T17:06:54	refactor(runtime): avoid double close
+017961	2023-05-10T17:17:17	docs(runtime): surface parse errors early
