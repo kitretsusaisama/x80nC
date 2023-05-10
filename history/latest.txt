@@ -1,1 +1,1 @@
-017944	2023-05-10T14:48:45	feat(core): fix race in init order
+017945	2023-05-10T15:02:17	refactor(config): add schema version field
