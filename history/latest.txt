@@ -1,1 +1,1 @@
-017934	2023-05-10T13:50:57	docs(deps): pin dependency range
+017935	2023-05-10T14:03:18	perf(runtime): add integration fixture
