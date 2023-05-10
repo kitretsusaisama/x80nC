@@ -1,1 +1,1 @@
-017942	2023-05-10T14:38:02	chore(cli): add timeout to outbound call
+017943	2023-05-10T14:39:30	chore(api): batch writes before flush
