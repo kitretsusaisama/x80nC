@@ -1,0 +1,3 @@
+2023-05-10T11:19:23 refactor(config)
+refactor(config): extract shared serializer
+synthetic commit 17915/60000
