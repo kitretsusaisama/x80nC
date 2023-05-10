@@ -1,1 +1,1 @@
-017946	2023-05-10T15:13:45	style(deps): remove dead branch
+017947	2023-05-10T15:28:09	fix(config): simplify state machine
