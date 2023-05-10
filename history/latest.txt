@@ -1,1 +1,1 @@
-017963	2023-05-10T17:32:07	test(build): fix incorrect default
+017964	2023-05-10T17:34:20	ci(ui): add schema version field
