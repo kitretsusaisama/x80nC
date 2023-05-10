@@ -1,1 +1,1 @@
-017929	2023-05-10T13:13:12	ci(config): add compat shim
+017930	2023-05-10T13:21:38	feat(docs): cache resolved config
