@@ -1,1 +1,1 @@
-017955	2023-05-10T16:36:16	build(api): extract shared serializer
+017956	2023-05-10T16:37:58	chore(ui): tighten input validation
