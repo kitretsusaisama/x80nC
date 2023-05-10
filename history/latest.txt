@@ -1,1 +1,1 @@
-017922	2023-05-10T12:17:01	fix(cli): tighten input validation
+017923	2023-05-10T12:29:13	perf(store): guard against empty payload
