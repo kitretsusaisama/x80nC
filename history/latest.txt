@@ -1,1 +1,1 @@
-017936	2023-05-10T14:09:30	test(core): add timeout to outbound call
+017937	2023-05-10T14:15:52	docs(store): verify checksum before write
