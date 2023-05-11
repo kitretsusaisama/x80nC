@@ -1,1 +1,1 @@
-017977	2023-05-11T16:00:16	ci(ui): remove dead branch
+017978	2023-05-11T16:39:06	refactor(deps): add guard for stale cursor
