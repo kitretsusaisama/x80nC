@@ -1,1 +1,1 @@
-017974	2023-05-11T13:19:23	style(runtime): avoid double close
+017975	2023-05-11T14:57:05	build(api): shorten critical section
