@@ -1,1 +1,1 @@
-017981	2023-05-11T19:38:21	style(docs): bound queue growth
+017982	2023-05-11T20:48:26	feat(config): add compat shim
