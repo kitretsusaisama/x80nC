@@ -1,1 +1,1 @@
-017975	2023-05-11T14:57:05	build(api): shorten critical section
+017976	2023-05-11T15:36:15	perf(deps): add schema version field
