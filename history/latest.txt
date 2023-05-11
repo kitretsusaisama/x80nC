@@ -1,1 +1,1 @@
-017971	2023-05-11T10:53:08	build(config): stabilise ordering of results
+017972	2023-05-11T11:29:23	feat(core): add schema version field
