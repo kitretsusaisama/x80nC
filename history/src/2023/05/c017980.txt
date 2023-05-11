@@ -1,0 +1,3 @@
+2023-05-11T18:16:14 refactor(core)
+refactor(core): add missing null check
+synthetic commit 17980/60000
