@@ -1,1 +1,1 @@
-017970	2023-05-11T09:19:40	test(store): drop deprecated option alias
+017971	2023-05-11T10:53:08	build(config): stabilise ordering of results
