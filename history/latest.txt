@@ -1,1 +1,1 @@
-017982	2023-05-11T20:48:26	feat(config): add compat shim
+017983	2023-05-11T21:23:19	docs(docs): guard against empty payload
