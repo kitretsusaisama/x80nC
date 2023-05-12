@@ -1,0 +1,3 @@
+2023-05-12T19:31:57 feat(cli)
+feat(cli): drop deprecated option alias
+synthetic commit 18036/60000
