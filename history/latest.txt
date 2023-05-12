@@ -1,1 +1,1 @@
-017985	2023-05-11T22:43:49	chore(build): add schema version field
+017986	2023-05-12T11:53:34	docs(runtime): replace magic number with constant
