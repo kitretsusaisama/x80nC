@@ -1,1 +1,1 @@
-017987	2023-05-12T12:01:50	docs(store): reduce allocation in hot loop
+017988	2023-05-12T12:02:52	ci(deps): add structured log fields
