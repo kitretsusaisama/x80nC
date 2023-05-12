@@ -1,1 +1,1 @@
-017994	2023-05-12T13:08:04	build(store): make shutdown idempotent
+017995	2023-05-12T13:22:43	test(runtime): batch writes before flush
