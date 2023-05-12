@@ -1,1 +1,1 @@
-017986	2023-05-12T11:53:34	docs(runtime): replace magic number with constant
+017987	2023-05-12T12:01:50	docs(store): reduce allocation in hot loop
