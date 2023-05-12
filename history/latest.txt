@@ -1,1 +1,1 @@
-018043	2023-05-12T20:49:59	ci(config): replace magic number with constant
+018044	2023-05-12T21:03:48	refactor(api): add retry backoff to client
