@@ -1,1 +1,1 @@
-018018	2023-05-12T16:52:33	refactor(docs): collapse duplicate helpers
+018019	2023-05-12T17:01:39	perf(core): guard against empty payload
