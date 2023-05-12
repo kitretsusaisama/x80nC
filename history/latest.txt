@@ -1,1 +1,1 @@
-018045	2023-05-12T21:07:15	ci(store): add regression test for parser
+018046	2023-05-12T21:11:26	chore(deps): simplify state machine
