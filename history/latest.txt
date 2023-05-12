@@ -1,1 +1,1 @@
-017992	2023-05-12T12:49:25	test(runtime): fix off-by-one in pagination
+017993	2023-05-12T13:00:53	feat(ui): extract shared serializer
