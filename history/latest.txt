@@ -1,1 +1,1 @@
-018010	2023-05-12T15:49:45	docs(docs): pin dependency range
+018011	2023-05-12T15:56:15	chore(core): drop deprecated option alias
