@@ -1,1 +1,1 @@
-018037	2023-05-12T19:42:31	build(docs): add retry backoff to client
+018038	2023-05-12T19:50:51	build(docs): simplify state machine
