@@ -1,1 +1,1 @@
-018033	2023-05-12T18:57:59	feat(docs): add schema version field
+018034	2023-05-12T19:14:45	ci(build): move constants to module
