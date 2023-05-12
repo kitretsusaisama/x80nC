@@ -1,1 +1,1 @@
-017993	2023-05-12T13:00:53	feat(ui): extract shared serializer
+017994	2023-05-12T13:08:04	build(store): make shutdown idempotent
