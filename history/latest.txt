@@ -1,1 +1,1 @@
-018059	2023-05-13T18:00:53	ci(core): fix race in init order
+018060	2023-05-13T18:38:41	docs(core): surface parse errors early
