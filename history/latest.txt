@@ -1,1 +1,1 @@
-018058	2023-05-13T17:40:09	perf(cli): bound queue growth
+018059	2023-05-13T18:00:53	ci(core): fix race in init order
