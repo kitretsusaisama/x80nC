@@ -1,1 +1,1 @@
-018066	2023-05-14T13:45:44	feat(config): shorten critical section
+018067	2023-05-14T15:11:27	perf(api): fix race in init order
