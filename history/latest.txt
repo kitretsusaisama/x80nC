@@ -1,1 +1,1 @@
-018063	2023-05-13T20:15:11	docs(store): simplify state machine
+018064	2023-05-14T11:30:37	style(runtime): shorten critical section
