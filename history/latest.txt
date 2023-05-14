@@ -1,1 +1,1 @@
-018068	2023-05-14T16:03:48	docs(config): add integration fixture
+018069	2023-05-14T16:30:21	docs(api): replace magic number with constant
