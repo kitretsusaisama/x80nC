@@ -1,1 +1,1 @@
-018120	2023-05-15T17:16:29	chore(ui): pin dependency range
+018121	2023-05-15T17:20:05	refactor(core): extract shared serializer
