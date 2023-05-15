@@ -1,1 +1,1 @@
-018093	2023-05-15T14:14:08	style(runtime): add regression test for parser
+018094	2023-05-15T14:22:24	fix(config): cache resolved config
