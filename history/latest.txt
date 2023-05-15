@@ -1,1 +1,1 @@
-018090	2023-05-15T13:48:35	chore(core): fix incorrect default
+018091	2023-05-15T13:51:02	fix(cli): surface parse errors early
