@@ -1,1 +1,1 @@
-018115	2023-05-15T16:39:18	style(deps): add compat shim
+018116	2023-05-15T16:44:28	test(store): verify checksum before write
