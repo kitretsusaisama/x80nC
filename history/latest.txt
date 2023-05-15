@@ -1,1 +1,1 @@
-018125	2023-05-15T17:49:44	refactor(deps): shorten critical section
+018126	2023-05-15T17:59:44	ci(store): extract shared serializer
