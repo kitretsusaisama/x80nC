@@ -1,1 +1,1 @@
-018121	2023-05-15T17:20:05	refactor(core): extract shared serializer
+018122	2023-05-15T17:27:47	chore(build): batch writes before flush
