@@ -1,1 +1,1 @@
-018072	2023-05-14T20:32:16	test(config): stabilise ordering of results
+018073	2023-05-15T11:31:04	fix(core): reduce allocation in hot loop
