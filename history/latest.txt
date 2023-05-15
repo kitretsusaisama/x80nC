@@ -1,1 +1,1 @@
-018075	2023-05-15T11:50:36	chore(core): pin dependency range
+018076	2023-05-15T11:58:11	test(core): move constants to module
