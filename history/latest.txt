@@ -1,1 +1,1 @@
-018087	2023-05-15T13:21:56	fix(api): cache resolved config
+018088	2023-05-15T13:27:12	style(core): add retry backoff to client
