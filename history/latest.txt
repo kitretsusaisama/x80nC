@@ -1,1 +1,1 @@
-018140	2023-05-15T19:21:21	refactor(core): reduce allocation in hot loop
+018141	2023-05-15T19:25:16	style(docs): tighten input validation
