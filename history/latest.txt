@@ -1,1 +1,1 @@
-018091	2023-05-15T13:51:02	fix(cli): surface parse errors early
+018092	2023-05-15T14:03:09	perf(ui): align naming with spec
