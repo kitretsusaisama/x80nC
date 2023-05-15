@@ -1,0 +1,3 @@
+2023-05-15T18:26:17 fix(config)
+fix(config): surface parse errors early
+synthetic commit 18132/60000
