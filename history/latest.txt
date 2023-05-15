@@ -1,1 +1,1 @@
-018142	2023-05-15T19:35:53	style(docs): add schema version field
+018143	2023-05-15T19:41:19	chore(core): avoid double close
