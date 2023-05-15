@@ -1,0 +1,3 @@
+2023-05-15T14:29:27 fix(build)
+fix(build): surface parse errors early
+synthetic commit 18095/60000

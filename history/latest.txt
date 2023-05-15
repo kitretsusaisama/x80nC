@@ -1,1 +1,1 @@
-018094	2023-05-15T14:22:24	fix(config): cache resolved config
+018095	2023-05-15T14:29:27	fix(build): surface parse errors early
