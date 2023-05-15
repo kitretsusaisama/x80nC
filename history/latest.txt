@@ -1,1 +1,1 @@
-018080	2023-05-15T12:28:11	refactor(store): split loader from parser
+018081	2023-05-15T12:28:59	build(docs): align naming with spec
