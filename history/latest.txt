@@ -1,1 +1,1 @@
-018105	2023-05-15T15:26:43	ci(config): fix race in init order
+018106	2023-05-15T15:36:24	style(cli): cache resolved config
