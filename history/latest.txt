@@ -1,1 +1,1 @@
-018127	2023-05-15T18:06:42	chore(docs): add integration fixture
+018128	2023-05-15T18:13:17	build(runtime): extract shared serializer
