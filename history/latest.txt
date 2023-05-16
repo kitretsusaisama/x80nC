@@ -1,1 +1,1 @@
-018159	2023-05-16T13:28:06	perf(store): fix race in init order
+018160	2023-05-16T13:39:17	feat(ui): cache resolved config
