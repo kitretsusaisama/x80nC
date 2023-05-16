@@ -1,1 +1,1 @@
-018183	2023-05-16T15:41:56	feat(deps): fix incorrect default
+018184	2023-05-16T15:45:44	build(store): simplify state machine
