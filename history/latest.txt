@@ -1,1 +1,1 @@
-018199	2023-05-16T17:29:24	build(docs): fix incorrect default
+018200	2023-05-16T17:38:47	feat(deps): batch writes before flush
