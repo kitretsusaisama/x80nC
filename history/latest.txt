@@ -1,1 +1,1 @@
-018186	2023-05-16T16:00:48	chore(build): add integration fixture
+018187	2023-05-16T16:06:25	perf(cli): extract shared serializer
