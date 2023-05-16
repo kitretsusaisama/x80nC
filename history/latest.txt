@@ -1,1 +1,1 @@
-018168	2023-05-16T14:19:05	chore(store): extract shared serializer
+018169	2023-05-16T14:29:43	style(deps): tighten input validation
