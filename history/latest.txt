@@ -1,1 +1,1 @@
-018208	2023-05-16T18:24:16	docs(build): add compat shim
+018209	2023-05-16T18:34:20	chore(config): fix incorrect default
