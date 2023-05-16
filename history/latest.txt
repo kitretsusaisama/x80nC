@@ -1,1 +1,1 @@
-018178	2023-05-16T15:17:09	test(docs): surface parse errors early
+018179	2023-05-16T15:21:00	chore(docs): verify checksum before write
