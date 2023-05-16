@@ -1,1 +1,1 @@
-018188	2023-05-16T16:14:43	docs(docs): batch writes before flush
+018189	2023-05-16T16:15:51	fix(api): bound queue growth
