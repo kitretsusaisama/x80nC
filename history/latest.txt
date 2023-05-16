@@ -1,1 +1,1 @@
-018219	2023-05-16T19:40:36	build(config): drop deprecated option alias
+018220	2023-05-16T19:48:21	test(core): move constants to module
