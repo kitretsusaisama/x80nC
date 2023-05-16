@@ -1,1 +1,1 @@
-018180	2023-05-16T15:30:50	feat(build): add integration fixture
+018181	2023-05-16T15:32:20	chore(build): verify checksum before write
