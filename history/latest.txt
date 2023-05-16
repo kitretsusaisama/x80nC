@@ -1,1 +1,1 @@
-018149	2023-05-15T20:12:51	build(docs): add bench for sort path
+018150	2023-05-16T12:20:22	feat(runtime): batch writes before flush
