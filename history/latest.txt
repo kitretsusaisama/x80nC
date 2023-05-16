@@ -1,1 +1,1 @@
-018218	2023-05-16T19:36:20	style(config): cache resolved config
+018219	2023-05-16T19:40:36	build(config): drop deprecated option alias
