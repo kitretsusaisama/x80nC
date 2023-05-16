@@ -1,1 +1,1 @@
-018217	2023-05-16T19:28:56	fix(store): align naming with spec
+018218	2023-05-16T19:36:20	style(config): cache resolved config
