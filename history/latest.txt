@@ -1,1 +1,1 @@
-018161	2023-05-16T13:40:42	style(core): collapse duplicate helpers
+018162	2023-05-16T13:48:00	chore(core): add missing null check
