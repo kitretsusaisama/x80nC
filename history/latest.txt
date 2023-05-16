@@ -1,1 +1,1 @@
-018212	2023-05-16T18:59:08	test(core): replace magic number with constant
+018213	2023-05-16T19:03:36	feat(runtime): surface parse errors early
