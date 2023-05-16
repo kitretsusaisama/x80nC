@@ -1,1 +1,1 @@
-018193	2023-05-16T16:47:50	chore(api): bound queue growth
+018194	2023-05-16T16:54:29	docs(runtime): batch writes before flush
