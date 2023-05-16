@@ -1,1 +1,1 @@
-018175	2023-05-16T15:02:27	perf(runtime): pin dependency range
+018176	2023-05-16T15:08:24	feat(core): avoid double close
