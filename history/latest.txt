@@ -1,1 +1,1 @@
-018169	2023-05-16T14:29:43	style(deps): tighten input validation
+018170	2023-05-16T14:33:24	perf(api): verify checksum before write
