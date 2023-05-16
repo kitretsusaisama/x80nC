@@ -1,1 +1,1 @@
-018163	2023-05-16T13:50:21	feat(core): fix off-by-one in pagination
+018164	2023-05-16T13:59:00	build(config): drop deprecated option alias
