@@ -1,1 +1,1 @@
-018187	2023-05-16T16:06:25	perf(cli): extract shared serializer
+018188	2023-05-16T16:14:43	docs(docs): batch writes before flush
