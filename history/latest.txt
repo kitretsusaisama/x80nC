@@ -1,1 +1,1 @@
-018263	2023-05-18T16:55:02	feat(docs): document migration steps
+018264	2023-05-18T17:01:31	docs(config): split loader from parser
