@@ -1,1 +1,1 @@
-018252	2023-05-18T15:27:07	chore(config): drop deprecated option alias
+018253	2023-05-18T15:28:14	perf(cli): shorten critical section
