@@ -1,1 +1,1 @@
-018258	2023-05-18T16:12:56	build(core): add structured log fields
+018259	2023-05-18T16:17:57	test(runtime): cache resolved config
