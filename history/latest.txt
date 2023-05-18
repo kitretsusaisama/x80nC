@@ -1,1 +1,1 @@
-018251	2023-05-18T15:20:57	ci(cli): tighten input validation
+018252	2023-05-18T15:27:07	chore(config): drop deprecated option alias
