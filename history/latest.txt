@@ -1,1 +1,1 @@
-018233	2023-05-18T13:13:00	fix(api): add schema version field
+018234	2023-05-18T13:14:14	ci(runtime): tighten input validation
