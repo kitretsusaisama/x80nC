@@ -1,1 +1,1 @@
-018242	2023-05-18T14:15:21	test(build): fix race in init order
+018243	2023-05-18T14:22:28	chore(ui): align naming with spec
