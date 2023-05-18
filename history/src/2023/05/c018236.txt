@@ -1,0 +1,3 @@
+2023-05-18T13:18:41 refactor(core)
+refactor(core): reduce allocation in hot loop
+synthetic commit 18236/60000

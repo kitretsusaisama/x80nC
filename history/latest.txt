@@ -1,1 +1,1 @@
-018235	2023-05-18T13:17:56	docs(cli): fix off-by-one in pagination
+018236	2023-05-18T13:18:41	refactor(core): reduce allocation in hot loop
