@@ -1,1 +1,1 @@
-018246	2023-05-18T14:43:41	style(build): fix race in init order
+018247	2023-05-18T14:51:47	ci(docs): make shutdown idempotent
