@@ -1,0 +1,3 @@
+2023-05-18T13:04:27 style(cli)
+style(cli): verify checksum before write
+synthetic commit 18230/60000
