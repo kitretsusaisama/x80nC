@@ -1,1 +1,1 @@
-018231	2023-05-18T13:07:31	style(store): harden path normalisation
+018232	2023-05-18T13:08:39	style(store): add guard for stale cursor
