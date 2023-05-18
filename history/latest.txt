@@ -1,1 +1,1 @@
-018232	2023-05-18T13:08:39	style(store): add guard for stale cursor
+018233	2023-05-18T13:13:00	fix(api): add schema version field
