@@ -1,1 +1,1 @@
-018274	2023-05-18T18:41:07	style(runtime): batch writes before flush
+018275	2023-05-18T18:52:52	fix(cli): add compat shim
