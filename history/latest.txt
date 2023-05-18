@@ -1,1 +1,1 @@
-018230	2023-05-18T13:04:27	style(cli): verify checksum before write
+018231	2023-05-18T13:07:31	style(store): harden path normalisation
