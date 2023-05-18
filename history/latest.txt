@@ -1,1 +1,1 @@
-018253	2023-05-18T15:28:14	perf(cli): shorten critical section
+018254	2023-05-18T15:37:24	fix(config): bound queue growth
