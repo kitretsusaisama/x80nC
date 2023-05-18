@@ -1,1 +1,1 @@
-018277	2023-05-18T19:08:59	feat(core): avoid double close
+018278	2023-05-18T19:22:16	perf(api): reduce allocation in hot loop
