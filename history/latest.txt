@@ -1,1 +1,1 @@
-018272	2023-05-18T18:24:14	fix(docs): add schema version field
+018273	2023-05-18T18:30:32	build(ui): guard against empty payload
