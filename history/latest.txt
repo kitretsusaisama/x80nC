@@ -1,1 +1,1 @@
-018264	2023-05-18T17:01:31	docs(config): split loader from parser
+018265	2023-05-18T17:15:46	docs(api): surface parse errors early
