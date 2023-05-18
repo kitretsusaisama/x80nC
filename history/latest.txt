@@ -1,1 +1,1 @@
-018276	2023-05-18T19:05:39	refactor(config): extract shared serializer
+018277	2023-05-18T19:08:59	feat(core): avoid double close
