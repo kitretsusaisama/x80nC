@@ -1,1 +1,1 @@
-018279	2023-05-18T19:35:04	fix(runtime): bound queue growth
+018280	2023-05-18T19:48:20	chore(runtime): simplify state machine
