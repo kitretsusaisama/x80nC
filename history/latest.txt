@@ -1,1 +1,1 @@
-018237	2023-05-18T13:29:13	fix(api): surface parse errors early
+018238	2023-05-18T13:37:17	build(cli): verify checksum before write

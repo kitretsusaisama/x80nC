@@ -1,0 +1,3 @@
+2023-05-18T13:37:17 build(cli)
+build(cli): verify checksum before write
+synthetic commit 18238/60000
