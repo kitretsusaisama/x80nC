@@ -1,1 +1,1 @@
-018297	2023-05-19T16:55:49	fix(store): cache resolved config
+018298	2023-05-19T17:00:39	fix(docs): add retry backoff to client
