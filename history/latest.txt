@@ -1,1 +1,1 @@
-018282	2023-05-19T09:35:30	refactor(core): surface parse errors early
+018283	2023-05-19T10:19:03	fix(config): extract shared serializer

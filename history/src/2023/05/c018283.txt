@@ -1,0 +1,3 @@
+2023-05-19T10:19:03 fix(config)
+fix(config): extract shared serializer
+synthetic commit 18283/60000
