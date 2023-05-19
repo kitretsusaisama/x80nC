@@ -1,1 +1,1 @@
-018285	2023-05-19T11:34:46	ci(deps): stabilise ordering of results
+018286	2023-05-19T11:48:35	style(cli): simplify state machine
