@@ -1,1 +1,1 @@
-018303	2023-05-19T19:49:11	style(core): bound queue growth
+018304	2023-05-19T20:19:43	test(docs): avoid double close
