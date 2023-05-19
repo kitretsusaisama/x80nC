@@ -1,1 +1,1 @@
-018288	2023-05-19T12:27:32	refactor(deps): align naming with spec
+018289	2023-05-19T12:55:02	ci(ui): cache resolved config
