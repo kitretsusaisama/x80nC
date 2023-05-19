@@ -1,1 +1,1 @@
-018298	2023-05-19T17:00:39	fix(docs): add retry backoff to client
+018299	2023-05-19T17:08:24	fix(cli): replace magic number with constant
