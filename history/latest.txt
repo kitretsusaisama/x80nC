@@ -1,1 +1,1 @@
-018301	2023-05-19T18:33:02	feat(core): add regression test for parser
+018302	2023-05-19T19:35:32	refactor(cli): shorten critical section
