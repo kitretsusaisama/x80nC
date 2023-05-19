@@ -1,1 +1,1 @@
-018283	2023-05-19T10:19:03	fix(config): extract shared serializer
+018284	2023-05-19T11:08:59	style(build): remove dead branch
