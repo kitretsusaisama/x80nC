@@ -1,1 +1,1 @@
-018343	2023-05-20T19:03:23	test(config): add schema version field
+018344	2023-05-20T19:15:43	chore(docs): reduce allocation in hot loop
