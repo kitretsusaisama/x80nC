@@ -1,1 +1,1 @@
-018332	2023-05-20T15:58:48	perf(config): add guard for stale cursor
+018333	2023-05-20T16:21:22	refactor(deps): cache resolved config
