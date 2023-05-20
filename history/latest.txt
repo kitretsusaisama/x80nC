@@ -1,1 +1,1 @@
-018333	2023-05-20T16:21:22	refactor(deps): cache resolved config
+018334	2023-05-20T16:27:33	refactor(api): surface parse errors early
