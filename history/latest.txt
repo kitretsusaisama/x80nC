@@ -1,1 +1,1 @@
-018334	2023-05-20T16:27:33	refactor(api): surface parse errors early
+018335	2023-05-20T16:43:26	style(deps): add compat shim
