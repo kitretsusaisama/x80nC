@@ -1,1 +1,1 @@
-018336	2023-05-20T16:55:13	feat(cli): split loader from parser
+018337	2023-05-20T17:01:28	build(docs): add regression test for parser
