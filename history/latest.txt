@@ -1,1 +1,1 @@
-018350	2023-05-21T12:28:27	chore(core): add compat shim
+018351	2023-05-21T12:48:48	ci(api): move constants to module
