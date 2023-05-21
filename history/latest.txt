@@ -1,1 +1,1 @@
-018351	2023-05-21T12:48:48	ci(api): move constants to module
+018352	2023-05-21T13:23:57	docs(cli): drop deprecated option alias
