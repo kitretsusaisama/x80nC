@@ -1,1 +1,1 @@
-018369	2023-05-22T14:06:38	test(api): stabilise ordering of results
+018370	2023-05-22T14:35:10	test(core): verify checksum before write
