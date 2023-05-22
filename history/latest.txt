@@ -1,1 +1,1 @@
-018386	2023-05-22T18:50:25	build(docs): add regression test for parser
+018387	2023-05-22T19:16:45	test(core): drop deprecated option alias
