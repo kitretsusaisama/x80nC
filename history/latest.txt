@@ -1,1 +1,1 @@
-018373	2023-05-22T14:56:03	build(cli): align naming with spec
+018374	2023-05-22T15:11:34	feat(docs): replace magic number with constant
