@@ -1,1 +1,1 @@
-018361	2023-05-21T20:49:53	docs(build): add missing null check
+018362	2023-05-22T11:53:31	fix(cli): document error codes
