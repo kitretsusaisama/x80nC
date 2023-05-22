@@ -1,1 +1,1 @@
-018383	2023-05-22T17:46:45	perf(store): bound queue growth
+018384	2023-05-22T18:04:18	chore(config): make shutdown idempotent
