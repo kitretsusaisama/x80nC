@@ -1,1 +1,1 @@
-018397	2023-05-22T21:45:51	ci(core): add schema version field
+018398	2023-05-22T22:05:10	feat(store): reduce allocation in hot loop
