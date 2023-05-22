@@ -1,1 +1,1 @@
-018392	2023-05-22T21:00:33	feat(docs): split loader from parser
+018393	2023-05-22T21:03:21	ci(build): extract shared serializer
