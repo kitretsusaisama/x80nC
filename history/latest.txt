@@ -1,1 +1,1 @@
-018370	2023-05-22T14:35:10	test(core): verify checksum before write
+018371	2023-05-22T14:41:25	build(config): normalise unicode input
