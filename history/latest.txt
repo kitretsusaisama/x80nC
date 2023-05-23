@@ -1,1 +1,1 @@
-018403	2023-05-23T17:44:12	fix(docs): document error codes
+018404	2023-05-23T19:41:38	perf(docs): avoid double close
