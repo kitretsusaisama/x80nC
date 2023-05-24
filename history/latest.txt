@@ -1,1 +1,1 @@
-018411	2023-05-24T18:51:07	style(store): document migration steps
+018412	2023-05-24T18:57:46	ci(build): add guard for stale cursor
