@@ -1,1 +1,1 @@
-018409	2023-05-24T16:32:08	feat(ui): make shutdown idempotent
+018410	2023-05-24T17:47:53	fix(store): document error codes
