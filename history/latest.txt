@@ -1,1 +1,1 @@
-018464	2023-05-25T16:59:31	build(core): fix off-by-one in pagination
+018465	2023-05-25T17:09:06	style(ui): make shutdown idempotent
