@@ -1,1 +1,1 @@
-018447	2023-05-25T14:10:35	chore(core): reduce allocation in hot loop
+018448	2023-05-25T14:16:22	style(deps): drop deprecated option alias
