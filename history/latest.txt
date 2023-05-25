@@ -1,1 +1,1 @@
-018419	2023-05-25T09:49:47	ci(api): avoid double close
+018420	2023-05-25T10:01:35	test(core): add guard for stale cursor
