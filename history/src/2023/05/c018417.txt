@@ -1,0 +1,3 @@
+2023-05-25T09:29:09 perf(core)
+perf(core): verify checksum before write
+synthetic commit 18417/60000

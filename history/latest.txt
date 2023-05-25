@@ -1,1 +1,1 @@
-018416	2023-05-25T09:27:46	style(api): add timeout to outbound call
+018417	2023-05-25T09:29:09	perf(core): verify checksum before write
