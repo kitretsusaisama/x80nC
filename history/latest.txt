@@ -1,1 +1,1 @@
-018445	2023-05-25T13:49:26	feat(store): simplify state machine
+018446	2023-05-25T14:06:35	perf(runtime): document migration steps
