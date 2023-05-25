@@ -1,1 +1,1 @@
-018453	2023-05-25T15:05:52	refactor(store): stabilise ordering of results
+018454	2023-05-25T15:22:52	chore(ui): extract shared serializer
