@@ -1,1 +1,1 @@
-018425	2023-05-25T11:03:35	docs(core): add retry backoff to client
+018426	2023-05-25T11:13:36	perf(core): replace magic number with constant
