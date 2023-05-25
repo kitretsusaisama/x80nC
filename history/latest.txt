@@ -1,1 +1,1 @@
-018427	2023-05-25T11:30:46	perf(runtime): bound queue growth
+018428	2023-05-25T11:39:27	fix(runtime): add guard for stale cursor
