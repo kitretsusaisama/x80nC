@@ -1,1 +1,1 @@
-018433	2023-05-25T12:15:23	build(runtime): pin dependency range
+018434	2023-05-25T12:25:55	ci(api): surface parse errors early
