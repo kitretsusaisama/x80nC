@@ -1,1 +1,1 @@
-018422	2023-05-25T10:20:51	perf(deps): avoid double close
+018423	2023-05-25T10:33:24	chore(deps): drop deprecated option alias
