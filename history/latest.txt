@@ -1,1 +1,1 @@
-018434	2023-05-25T12:25:55	ci(api): surface parse errors early
+018435	2023-05-25T12:38:50	chore(config): drop deprecated option alias
