@@ -1,1 +1,1 @@
-018469	2023-05-25T17:51:56	perf(core): split loader from parser
+018470	2023-05-25T18:00:09	style(cli): add integration fixture
