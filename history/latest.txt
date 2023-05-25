@@ -1,1 +1,1 @@
-018446	2023-05-25T14:06:35	perf(runtime): document migration steps
+018447	2023-05-25T14:10:35	chore(core): reduce allocation in hot loop
