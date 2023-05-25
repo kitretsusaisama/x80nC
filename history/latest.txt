@@ -1,1 +1,1 @@
-018457	2023-05-25T15:48:08	chore(core): add regression test for parser
+018458	2023-05-25T15:54:57	ci(cli): add regression test for parser
