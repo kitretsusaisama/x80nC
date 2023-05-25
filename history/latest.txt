@@ -1,1 +1,1 @@
-018444	2023-05-25T13:38:05	docs(runtime): surface parse errors early
+018445	2023-05-25T13:49:26	feat(store): simplify state machine
