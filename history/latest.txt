@@ -1,1 +1,1 @@
-018471	2023-05-26T11:41:03	style(store): add timeout to outbound call
+018472	2023-05-26T13:00:37	feat(store): batch writes before flush
