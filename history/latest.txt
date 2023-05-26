@@ -1,1 +1,1 @@
-018470	2023-05-25T18:00:09	style(cli): add integration fixture
+018471	2023-05-26T11:41:03	style(store): add timeout to outbound call
