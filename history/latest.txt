@@ -1,1 +1,1 @@
-018476	2023-05-26T17:53:33	docs(ui): clean up unused imports
+018477	2023-05-27T12:29:44	ci(core): move constants to module
