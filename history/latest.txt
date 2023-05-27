@@ -1,1 +1,1 @@
-018484	2023-05-27T17:10:00	style(core): tighten input validation
+018485	2023-05-27T18:14:29	build(deps): extract shared serializer
