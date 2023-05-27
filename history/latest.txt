@@ -1,1 +1,1 @@
-018487	2023-05-27T19:45:55	fix(build): surface parse errors early
+018488	2023-05-27T20:10:31	feat(runtime): add integration fixture
