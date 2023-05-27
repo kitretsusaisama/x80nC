@@ -1,1 +1,1 @@
-018480	2023-05-27T14:41:08	style(config): harden path normalisation
+018481	2023-05-27T15:05:50	docs(deps): drop deprecated option alias
