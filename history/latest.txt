@@ -1,1 +1,1 @@
-018481	2023-05-27T15:05:50	docs(deps): drop deprecated option alias
+018482	2023-05-27T15:39:24	feat(build): add structured log fields
