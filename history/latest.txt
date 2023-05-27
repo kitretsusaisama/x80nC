@@ -1,1 +1,1 @@
-018486	2023-05-27T18:29:08	docs(config): extract shared serializer
+018487	2023-05-27T19:45:55	fix(build): surface parse errors early
