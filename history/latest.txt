@@ -1,1 +1,1 @@
-018497	2023-05-28T14:30:18	style(api): document error codes
+018498	2023-05-28T14:45:31	style(cli): guard against empty payload
