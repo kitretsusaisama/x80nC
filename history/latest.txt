@@ -1,1 +1,1 @@
-018495	2023-05-28T14:24:53	chore(core): bound queue growth
+018496	2023-05-28T14:28:37	feat(runtime): tighten input validation
