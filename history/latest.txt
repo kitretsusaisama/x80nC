@@ -1,1 +1,1 @@
-018523	2023-05-28T19:40:51	build(cli): reduce allocation in hot loop
+018524	2023-05-28T19:48:03	build(store): drop deprecated option alias
