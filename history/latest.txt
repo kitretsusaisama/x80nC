@@ -1,1 +1,1 @@
-018500	2023-05-28T15:04:02	chore(deps): verify checksum before write
+018501	2023-05-28T15:25:58	build(core): add schema version field
