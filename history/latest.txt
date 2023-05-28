@@ -1,1 +1,1 @@
-018531	2023-05-28T21:13:19	perf(cli): reduce allocation in hot loop
+018532	2023-05-28T21:19:29	perf(config): surface parse errors early
