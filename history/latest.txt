@@ -1,1 +1,1 @@
-018530	2023-05-28T21:08:32	feat(api): extract shared serializer
+018531	2023-05-28T21:13:19	perf(cli): reduce allocation in hot loop
