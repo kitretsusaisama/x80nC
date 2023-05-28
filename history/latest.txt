@@ -1,1 +1,1 @@
-018520	2023-05-28T19:08:43	refactor(store): split loader from parser
+018521	2023-05-28T19:11:16	docs(build): cache resolved config
