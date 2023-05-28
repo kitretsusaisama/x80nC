@@ -1,1 +1,1 @@
-018504	2023-05-28T15:42:03	chore(api): fix race in init order
+018505	2023-05-28T15:49:39	fix(cli): replace magic number with constant
