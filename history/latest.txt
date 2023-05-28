@@ -1,1 +1,1 @@
-018525	2023-05-28T20:02:46	ci(runtime): add compat shim
+018526	2023-05-28T20:16:58	refactor(store): add missing null check
