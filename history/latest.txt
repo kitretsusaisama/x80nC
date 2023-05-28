@@ -1,1 +1,1 @@
-018506	2023-05-28T16:10:42	build(build): fix race in init order
+018507	2023-05-28T16:31:53	test(deps): extract shared serializer

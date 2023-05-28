@@ -1,0 +1,3 @@
+2023-05-28T16:31:53 test(deps)
+test(deps): extract shared serializer
+synthetic commit 18507/60000
