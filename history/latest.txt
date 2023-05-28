@@ -1,1 +1,1 @@
-018508	2023-05-28T16:35:16	test(build): add compat shim
+018509	2023-05-28T16:43:10	refactor(core): surface parse errors early
