@@ -1,1 +1,1 @@
-018498	2023-05-28T14:45:31	style(cli): guard against empty payload
+018499	2023-05-28T14:57:42	fix(api): add guard for stale cursor
