@@ -1,1 +1,1 @@
-018509	2023-05-28T16:43:10	refactor(core): surface parse errors early
+018510	2023-05-28T16:58:00	style(ui): add regression test for parser
