@@ -1,0 +1,3 @@
+2023-05-28T18:52:02 docs(docs)
+docs(docs): reduce allocation in hot loop
+synthetic commit 18517/60000
