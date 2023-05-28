@@ -1,0 +1,3 @@
+2023-05-28T21:08:32 feat(api)
+feat(api): extract shared serializer
+synthetic commit 18530/60000

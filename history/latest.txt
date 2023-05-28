@@ -1,1 +1,1 @@
-018529	2023-05-28T21:03:03	refactor(runtime): drop deprecated option alias
+018530	2023-05-28T21:08:32	feat(api): extract shared serializer
