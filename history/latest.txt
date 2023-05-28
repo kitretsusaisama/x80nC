@@ -1,1 +1,1 @@
-018507	2023-05-28T16:31:53	test(deps): extract shared serializer
+018508	2023-05-28T16:35:16	test(build): add compat shim
