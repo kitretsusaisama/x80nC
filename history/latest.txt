@@ -1,1 +1,1 @@
-018555	2023-05-29T18:35:16	perf(build): extract shared serializer
+018556	2023-05-29T18:51:54	chore(docs): fix off-by-one in pagination
