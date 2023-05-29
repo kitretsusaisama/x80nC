@@ -1,1 +1,1 @@
-018557	2023-05-29T19:00:21	fix(runtime): cache resolved config
+018558	2023-05-29T19:01:44	fix(docs): replace magic number with constant
