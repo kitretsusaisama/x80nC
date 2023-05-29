@@ -1,1 +1,1 @@
-018546	2023-05-29T14:52:02	feat(config): tighten input validation
+018547	2023-05-29T15:24:33	style(config): fix race in init order
