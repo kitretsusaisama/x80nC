@@ -1,1 +1,1 @@
-018551	2023-05-29T16:52:53	refactor(cli): reduce allocation in hot loop
+018552	2023-05-29T17:28:57	feat(store): surface parse errors early
