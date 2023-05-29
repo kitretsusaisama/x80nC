@@ -1,1 +1,1 @@
-018538	2023-05-29T12:15:18	build(store): normalise unicode input
+018539	2023-05-29T12:28:26	docs(deps): tighten input validation
