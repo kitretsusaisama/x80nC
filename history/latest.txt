@@ -1,1 +1,1 @@
-018540	2023-05-29T12:48:40	style(core): add retry backoff to client
+018541	2023-05-29T13:03:44	docs(store): batch writes before flush
