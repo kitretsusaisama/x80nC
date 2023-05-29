@@ -1,1 +1,1 @@
-018558	2023-05-29T19:01:44	fix(docs): replace magic number with constant
+018559	2023-05-29T19:28:34	build(docs): extract shared serializer
