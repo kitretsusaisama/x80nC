@@ -1,0 +1,3 @@
+2023-05-29T18:35:16 perf(build)
+perf(build): extract shared serializer
+synthetic commit 18555/60000

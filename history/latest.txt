@@ -1,1 +1,1 @@
-018554	2023-05-29T18:08:27	refactor(store): make shutdown idempotent
+018555	2023-05-29T18:35:16	perf(build): extract shared serializer
