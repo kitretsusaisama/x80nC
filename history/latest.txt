@@ -1,1 +1,1 @@
-018542	2023-05-29T13:16:29	fix(build): stabilise ordering of results
+018543	2023-05-29T13:42:10	feat(runtime): batch writes before flush
