@@ -1,1 +1,1 @@
-018559	2023-05-29T19:28:34	build(docs): extract shared serializer
+018560	2023-05-29T19:44:43	perf(docs): tighten input validation
