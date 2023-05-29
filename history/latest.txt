@@ -1,1 +1,1 @@
-018550	2023-05-29T16:27:35	refactor(cli): tighten input validation
+018551	2023-05-29T16:52:53	refactor(cli): reduce allocation in hot loop
