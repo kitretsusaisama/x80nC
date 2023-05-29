@@ -1,1 +1,1 @@
-018556	2023-05-29T18:51:54	chore(docs): fix off-by-one in pagination
+018557	2023-05-29T19:00:21	fix(runtime): cache resolved config
