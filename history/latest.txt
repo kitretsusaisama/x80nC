@@ -1,1 +1,1 @@
-018572	2023-05-30T15:24:25	feat(runtime): cache resolved config
+018573	2023-05-30T18:27:48	perf(cli): extract shared serializer
