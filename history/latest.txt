@@ -1,1 +1,1 @@
-018568	2023-05-29T21:42:18	ci(build): surface parse errors early
+018569	2023-05-30T09:37:46	perf(runtime): extract shared serializer
