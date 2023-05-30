@@ -1,1 +1,1 @@
-018573	2023-05-30T18:27:48	perf(cli): extract shared serializer
+018574	2023-05-30T22:40:40	style(cli): add regression test for parser
