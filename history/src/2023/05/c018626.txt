@@ -1,0 +1,3 @@
+2023-05-31T21:38:55 refactor(runtime)
+refactor(runtime): reduce allocation in hot loop
+synthetic commit 18626/60000
