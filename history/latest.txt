@@ -1,1 +1,1 @@
-018594	2023-05-31T15:07:06	style(ui): avoid double close
+018595	2023-05-31T15:19:51	test(ui): replace magic number with constant
