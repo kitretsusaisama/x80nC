@@ -1,1 +1,1 @@
-018622	2023-05-31T20:47:55	chore(ui): extract shared serializer
+018623	2023-05-31T20:49:12	fix(config): remove dead branch
