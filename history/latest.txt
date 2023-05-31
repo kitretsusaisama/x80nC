@@ -1,1 +1,1 @@
-018581	2023-05-31T12:00:50	fix(build): shorten critical section
+018582	2023-05-31T12:23:21	test(build): pin dependency range
