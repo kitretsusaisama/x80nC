@@ -1,1 +1,1 @@
-018583	2023-05-31T12:41:11	feat(core): fix incorrect default
+018584	2023-05-31T13:01:46	perf(cli): extract shared serializer
