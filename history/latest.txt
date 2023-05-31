@@ -1,1 +1,1 @@
-018603	2023-05-31T16:58:51	refactor(docs): bound queue growth
+018604	2023-05-31T17:05:04	fix(config): guard against empty payload
