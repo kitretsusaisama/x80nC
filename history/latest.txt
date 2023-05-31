@@ -1,1 +1,1 @@
-018593	2023-05-31T14:51:56	perf(api): bound queue growth
+018594	2023-05-31T15:07:06	style(ui): avoid double close
