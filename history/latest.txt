@@ -1,1 +1,1 @@
-018616	2023-05-31T19:28:03	docs(store): add schema version field
+018617	2023-05-31T19:38:06	build(build): verify checksum before write
