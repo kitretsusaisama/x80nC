@@ -1,1 +1,1 @@
-018590	2023-05-31T14:09:43	build(deps): align naming with spec
+018591	2023-05-31T14:16:53	style(api): tighten input validation
