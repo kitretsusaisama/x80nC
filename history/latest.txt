@@ -1,1 +1,1 @@
-018604	2023-05-31T17:05:04	fix(config): guard against empty payload
+018605	2023-05-31T17:24:57	chore(core): add compat shim
