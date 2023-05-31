@@ -1,1 +1,1 @@
-018577	2023-05-31T11:01:24	docs(cli): extract shared serializer
+018578	2023-05-31T11:24:36	chore(build): cache resolved config
