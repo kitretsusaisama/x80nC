@@ -1,1 +1,1 @@
-018614	2023-05-31T18:53:39	feat(cli): add schema version field
+018615	2023-05-31T19:16:07	docs(config): verify checksum before write
