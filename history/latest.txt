@@ -1,1 +1,1 @@
-018606	2023-05-31T17:46:52	refactor(docs): make shutdown idempotent
+018607	2023-05-31T17:49:25	perf(core): fix incorrect default
