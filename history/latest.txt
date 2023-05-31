@@ -1,1 +1,1 @@
-018600	2023-05-31T16:23:34	ci(runtime): drop deprecated option alias
+018601	2023-05-31T16:28:19	test(cli): add compat shim
