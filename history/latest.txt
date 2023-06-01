@@ -1,1 +1,1 @@
-018634	2023-06-01T12:11:20	build(api): fix race in init order
+018635	2023-06-01T12:13:46	ci(cli): replace magic number with constant
