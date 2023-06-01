@@ -1,1 +1,1 @@
-018637	2023-06-01T12:32:34	feat(build): reduce allocation in hot loop
+018638	2023-06-01T12:34:52	fix(build): document error codes
