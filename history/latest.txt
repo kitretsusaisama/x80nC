@@ -1,1 +1,1 @@
-018633	2023-06-01T11:53:31	perf(cli): bound queue growth
+018634	2023-06-01T12:11:20	build(api): fix race in init order
