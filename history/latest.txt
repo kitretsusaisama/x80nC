@@ -1,1 +1,1 @@
-018641	2023-06-01T13:07:51	perf(api): add integration fixture
+018642	2023-06-01T13:08:54	ci(store): reduce allocation in hot loop
