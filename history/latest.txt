@@ -1,1 +1,1 @@
-018677	2023-06-01T20:55:41	chore(runtime): harden path normalisation
+018678	2023-06-01T21:05:40	chore(core): reduce allocation in hot loop
