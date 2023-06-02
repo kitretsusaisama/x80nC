@@ -1,1 +1,1 @@
-018712	2023-06-02T17:19:35	refactor(ui): reduce allocation in hot loop
+018713	2023-06-02T17:29:07	build(core): replace magic number with constant
