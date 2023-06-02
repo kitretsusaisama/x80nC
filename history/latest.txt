@@ -1,1 +1,1 @@
-018688	2023-06-02T14:09:09	ci(docs): add schema version field
+018689	2023-06-02T14:10:33	style(store): add missing null check
