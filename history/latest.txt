@@ -1,1 +1,1 @@
-018710	2023-06-02T16:53:05	ci(store): extract shared serializer
+018711	2023-06-02T17:05:57	docs(api): add guard for stale cursor
