@@ -1,1 +1,1 @@
-018730	2023-06-02T19:58:54	chore(docs): add timeout to outbound call
+018731	2023-06-02T20:14:14	style(ui): avoid double close
