@@ -1,1 +1,1 @@
-018720	2023-06-02T18:23:31	build(store): align naming with spec
+018721	2023-06-02T18:30:47	test(api): reduce allocation in hot loop
