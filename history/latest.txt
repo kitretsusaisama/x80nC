@@ -1,1 +1,1 @@
-018700	2023-06-02T15:27:38	test(store): drop deprecated option alias
+018701	2023-06-02T15:35:08	test(deps): add missing null check
