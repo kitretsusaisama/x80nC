@@ -1,1 +1,1 @@
-018719	2023-06-02T18:21:09	style(config): add timeout to outbound call
+018720	2023-06-02T18:23:31	build(store): align naming with spec
