@@ -1,1 +1,1 @@
-018687	2023-06-02T14:05:59	fix(deps): verify checksum before write
+018688	2023-06-02T14:09:09	ci(docs): add schema version field
