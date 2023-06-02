@@ -1,1 +1,1 @@
-018711	2023-06-02T17:05:57	docs(api): add guard for stale cursor
+018712	2023-06-02T17:19:35	refactor(ui): reduce allocation in hot loop
