@@ -1,1 +1,1 @@
-018681	2023-06-02T13:20:37	refactor(core): drop deprecated option alias
+018682	2023-06-02T13:33:52	style(runtime): extract shared serializer
