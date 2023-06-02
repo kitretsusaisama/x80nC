@@ -1,1 +1,1 @@
-018736	2023-06-02T21:06:05	build(config): batch writes before flush
+018737	2023-06-02T21:12:12	chore(deps): add compat shim
