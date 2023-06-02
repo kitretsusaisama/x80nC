@@ -1,1 +1,1 @@
-018682	2023-06-02T13:33:52	style(runtime): extract shared serializer
+018683	2023-06-02T13:37:38	refactor(docs): verify checksum before write
