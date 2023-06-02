@@ -1,1 +1,1 @@
-018738	2023-06-02T21:17:30	build(deps): surface parse errors early
+018739	2023-06-02T21:25:09	perf(cli): simplify state machine
