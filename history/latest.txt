@@ -1,1 +1,1 @@
-018703	2023-06-02T15:59:42	ci(api): add schema version field
+018704	2023-06-02T16:12:03	style(store): make shutdown idempotent
