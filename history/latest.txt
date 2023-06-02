@@ -1,1 +1,1 @@
-018707	2023-06-02T16:25:19	test(deps): remove dead branch
+018708	2023-06-02T16:35:21	fix(core): avoid double close
