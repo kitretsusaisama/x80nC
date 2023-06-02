@@ -1,0 +1,3 @@
+2023-06-02T13:20:37 refactor(core)
+refactor(core): drop deprecated option alias
+synthetic commit 18681/60000

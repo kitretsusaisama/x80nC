@@ -1,1 +1,1 @@
-018680	2023-06-01T21:22:37	test(build): stabilise ordering of results
+018681	2023-06-02T13:20:37	refactor(core): drop deprecated option alias
