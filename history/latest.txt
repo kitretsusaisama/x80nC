@@ -1,1 +1,1 @@
-018702	2023-06-02T15:48:11	test(ui): replace magic number with constant
+018703	2023-06-02T15:59:42	ci(api): add schema version field
