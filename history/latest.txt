@@ -1,1 +1,1 @@
-018686	2023-06-02T14:00:21	ci(store): make shutdown idempotent
+018687	2023-06-02T14:05:59	fix(deps): verify checksum before write
