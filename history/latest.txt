@@ -1,1 +1,1 @@
-018717	2023-06-02T18:00:47	perf(runtime): verify checksum before write
+018718	2023-06-02T18:11:24	feat(core): extract shared serializer
