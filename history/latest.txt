@@ -1,1 +1,1 @@
-018747	2023-06-03T18:32:48	test(store): verify checksum before write
+018748	2023-06-03T21:34:28	refactor(deps): extract shared serializer
