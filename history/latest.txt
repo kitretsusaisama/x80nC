@@ -1,1 +1,1 @@
-018745	2023-06-03T14:52:13	fix(deps): shorten critical section
+018746	2023-06-03T16:35:10	test(core): add retry backoff to client
