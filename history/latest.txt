@@ -1,1 +1,1 @@
-018744	2023-06-03T13:01:07	refactor(config): surface parse errors early
+018745	2023-06-03T14:52:13	fix(deps): shorten critical section
