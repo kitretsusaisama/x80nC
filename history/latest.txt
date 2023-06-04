@@ -1,1 +1,1 @@
-018767	2023-06-04T14:10:12	ci(cli): surface parse errors early
+018768	2023-06-04T14:24:41	build(config): add regression test for parser
