@@ -1,1 +1,1 @@
-018809	2023-06-04T21:28:13	feat(cli): avoid double close
+018810	2023-06-04T21:34:58	test(build): batch writes before flush
