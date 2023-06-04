@@ -1,1 +1,1 @@
-018791	2023-06-04T18:14:57	feat(config): add schema version field
+018792	2023-06-04T18:26:00	feat(deps): add schema version field
