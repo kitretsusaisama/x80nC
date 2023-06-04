@@ -1,1 +1,1 @@
-018813	2023-06-04T22:03:55	test(build): extract shared serializer
+018814	2023-06-04T22:14:39	style(cli): make shutdown idempotent
