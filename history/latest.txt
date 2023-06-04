@@ -1,1 +1,1 @@
-018761	2023-06-04T13:00:25	build(build): reduce allocation in hot loop
+018762	2023-06-04T13:17:12	style(cli): align naming with spec
