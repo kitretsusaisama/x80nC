@@ -1,1 +1,1 @@
-018753	2023-06-04T11:41:49	build(core): align naming with spec
+018754	2023-06-04T11:50:41	refactor(ui): cache resolved config
