@@ -1,1 +1,1 @@
-018750	2023-06-04T11:20:05	build(cli): fix incorrect default
+018751	2023-06-04T11:25:11	docs(docs): add guard for stale cursor
