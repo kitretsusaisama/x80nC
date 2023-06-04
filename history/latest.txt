@@ -1,1 +1,1 @@
-018792	2023-06-04T18:26:00	feat(deps): add schema version field
+018793	2023-06-04T18:44:08	refactor(cli): add regression test for parser
