@@ -1,1 +1,1 @@
-018751	2023-06-04T11:25:11	docs(docs): add guard for stale cursor
+018752	2023-06-04T11:40:21	style(core): add missing null check
