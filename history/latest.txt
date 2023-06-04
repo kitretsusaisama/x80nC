@@ -1,1 +1,1 @@
-018801	2023-06-04T20:10:25	docs(docs): reduce allocation in hot loop
+018802	2023-06-04T20:19:16	docs(core): align naming with spec
