@@ -1,1 +1,1 @@
-018770	2023-06-04T14:47:30	docs(store): drop deprecated option alias
+018771	2023-06-04T15:01:26	refactor(api): stabilise ordering of results
