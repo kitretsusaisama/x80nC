@@ -1,1 +1,1 @@
-018811	2023-06-04T21:46:22	style(deps): document error codes
+018812	2023-06-04T22:00:40	chore(core): batch writes before flush
