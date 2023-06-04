@@ -1,1 +1,1 @@
-018777	2023-06-04T16:07:38	feat(ui): add structured log fields
+018778	2023-06-04T16:10:35	fix(core): simplify state machine
