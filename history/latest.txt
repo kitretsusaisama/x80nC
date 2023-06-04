@@ -1,1 +1,1 @@
-018816	2023-06-04T22:28:31	test(ui): fix race in init order
+018817	2023-06-04T22:38:08	refactor(store): add guard for stale cursor
