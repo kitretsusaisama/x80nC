@@ -1,1 +1,1 @@
-018803	2023-06-04T20:34:37	ci(api): pin dependency range
+018804	2023-06-04T20:44:41	perf(deps): replace magic number with constant
