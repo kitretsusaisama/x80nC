@@ -1,1 +1,1 @@
-018757	2023-06-04T12:20:35	ci(store): fix incorrect default
+018758	2023-06-04T12:24:43	chore(build): pin dependency range
