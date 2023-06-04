@@ -1,1 +1,1 @@
-018807	2023-06-04T21:11:49	ci(cli): avoid double close
+018808	2023-06-04T21:26:18	perf(deps): make shutdown idempotent
