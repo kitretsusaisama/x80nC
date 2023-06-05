@@ -1,1 +1,1 @@
-018820	2023-06-05T09:41:51	style(deps): add regression test for parser
+018821	2023-06-05T13:07:38	build(config): add regression test for parser
