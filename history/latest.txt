@@ -1,1 +1,1 @@
-018839	2023-06-06T15:05:49	style(ui): add structured log fields
+018840	2023-06-06T15:14:22	build(deps): surface parse errors early
