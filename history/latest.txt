@@ -1,1 +1,1 @@
-018855	2023-06-06T18:42:32	style(config): add schema version field
+018856	2023-06-06T18:48:47	fix(ui): normalise unicode input
