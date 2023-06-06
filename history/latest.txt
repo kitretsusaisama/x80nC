@@ -1,1 +1,1 @@
-018832	2023-06-06T13:24:45	build(config): remove dead branch
+018833	2023-06-06T13:33:17	chore(cli): guard against empty payload
