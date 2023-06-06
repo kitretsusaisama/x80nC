@@ -1,0 +1,3 @@
+2023-06-06T16:16:50 refactor(config)
+refactor(config): make shutdown idempotent
+synthetic commit 18847/60000
