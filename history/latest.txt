@@ -1,1 +1,1 @@
-018836	2023-06-06T14:26:46	refactor(api): add guard for stale cursor
+018837	2023-06-06T14:52:27	style(cli): shorten critical section
