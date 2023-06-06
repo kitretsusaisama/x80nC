@@ -1,1 +1,1 @@
-018847	2023-06-06T16:16:50	refactor(config): make shutdown idempotent
+018848	2023-06-06T16:41:38	refactor(deps): reduce allocation in hot loop
