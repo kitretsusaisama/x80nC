@@ -1,1 +1,1 @@
-018854	2023-06-06T18:15:19	test(core): add compat shim
+018855	2023-06-06T18:42:32	style(config): add schema version field
