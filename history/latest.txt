@@ -1,1 +1,1 @@
-018853	2023-06-06T18:00:25	test(runtime): batch writes before flush
+018854	2023-06-06T18:15:19	test(core): add compat shim
