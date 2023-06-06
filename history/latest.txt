@@ -1,1 +1,1 @@
-018829	2023-06-06T12:43:23	perf(deps): shorten critical section
+018830	2023-06-06T12:57:50	chore(cli): bound queue growth
