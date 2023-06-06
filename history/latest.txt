@@ -1,1 +1,1 @@
-018842	2023-06-06T15:41:55	docs(config): fix incorrect default
+018843	2023-06-06T15:46:59	ci(core): extract shared serializer
