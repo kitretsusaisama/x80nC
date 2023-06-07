@@ -1,1 +1,1 @@
-018875	2023-06-07T17:23:20	feat(ui): surface parse errors early
+018876	2023-06-07T17:51:45	build(cli): add structured log fields
