@@ -1,1 +1,1 @@
-018865	2023-06-07T12:48:34	chore(api): replace magic number with constant
+018866	2023-06-07T13:18:14	build(core): make shutdown idempotent
