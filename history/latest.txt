@@ -1,1 +1,1 @@
-018877	2023-06-07T18:22:54	feat(docs): shorten critical section
+018878	2023-06-07T18:52:38	style(runtime): add missing null check
