@@ -1,1 +1,1 @@
-018870	2023-06-07T15:14:38	build(cli): reduce allocation in hot loop
+018871	2023-06-07T15:26:13	style(runtime): verify checksum before write
