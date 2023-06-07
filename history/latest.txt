@@ -1,1 +1,1 @@
-018862	2023-06-07T12:13:32	docs(build): batch writes before flush
+018863	2023-06-07T12:21:03	perf(cli): align naming with spec
