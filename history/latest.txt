@@ -1,1 +1,1 @@
-018858	2023-06-06T19:11:25	test(store): reduce allocation in hot loop
+018859	2023-06-07T11:02:30	refactor(deps): move constants to module
