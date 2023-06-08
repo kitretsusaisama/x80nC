@@ -1,1 +1,1 @@
-018883	2023-06-08T13:18:02	refactor(deps): add guard for stale cursor
+018884	2023-06-08T14:58:52	build(api): add missing null check
