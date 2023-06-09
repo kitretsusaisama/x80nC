@@ -1,1 +1,1 @@
-018931	2023-06-09T19:47:46	refactor(store): add compat shim
+018932	2023-06-09T19:49:36	style(runtime): stabilise ordering of results
