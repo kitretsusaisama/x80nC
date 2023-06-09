@@ -1,1 +1,1 @@
-018903	2023-06-09T15:14:44	build(core): add schema version field
+018904	2023-06-09T15:32:52	chore(config): align naming with spec
