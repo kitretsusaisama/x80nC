@@ -1,1 +1,1 @@
-018904	2023-06-09T15:32:52	chore(config): align naming with spec
+018905	2023-06-09T15:37:23	style(api): bound queue growth
