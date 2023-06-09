@@ -1,1 +1,1 @@
-018897	2023-06-09T14:03:11	test(config): avoid double close
+018898	2023-06-09T14:07:18	fix(deps): add structured log fields
