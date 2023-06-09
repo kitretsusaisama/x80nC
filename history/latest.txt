@@ -1,1 +1,1 @@
-018896	2023-06-09T13:54:35	fix(cli): drop deprecated option alias
+018897	2023-06-09T14:03:11	test(config): avoid double close
