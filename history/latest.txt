@@ -1,1 +1,1 @@
-018906	2023-06-09T15:54:37	chore(config): normalise unicode input
+018907	2023-06-09T16:03:08	perf(cli): guard against empty payload
