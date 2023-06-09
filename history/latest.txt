@@ -1,1 +1,1 @@
-018899	2023-06-09T14:15:54	chore(store): normalise unicode input
+018900	2023-06-09T14:34:50	refactor(ui): extract shared serializer
