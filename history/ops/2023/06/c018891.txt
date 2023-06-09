@@ -1,0 +1,3 @@
+2023-06-09T13:15:51 ci(api)
+ci(api): make shutdown idempotent
+synthetic commit 18891/60000
