@@ -1,1 +1,1 @@
-018930	2023-06-09T19:42:11	perf(build): document migration steps
+018931	2023-06-09T19:47:46	refactor(store): add compat shim
