@@ -1,1 +1,1 @@
-018902	2023-06-09T14:56:59	fix(docs): align naming with spec
+018903	2023-06-09T15:14:44	build(core): add schema version field
