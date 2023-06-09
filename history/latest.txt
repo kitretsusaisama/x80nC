@@ -1,1 +1,1 @@
-018925	2023-06-09T19:08:40	chore(ui): move constants to module
+018926	2023-06-09T19:14:00	feat(ui): add schema version field
