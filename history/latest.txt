@@ -1,1 +1,1 @@
-018917	2023-06-09T17:49:46	test(cli): drop deprecated option alias
+018918	2023-06-09T17:56:14	perf(api): add retry backoff to client
