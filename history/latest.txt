@@ -1,1 +1,1 @@
-018912	2023-06-09T17:01:57	chore(ui): fix incorrect default
+018913	2023-06-09T17:07:42	refactor(core): add missing null check
