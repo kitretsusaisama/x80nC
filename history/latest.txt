@@ -1,1 +1,1 @@
-018948	2023-06-10T15:39:00	perf(api): surface parse errors early
+018949	2023-06-10T16:00:57	feat(ui): add compat shim
