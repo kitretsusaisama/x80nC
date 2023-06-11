@@ -1,1 +1,1 @@
-018960	2023-06-11T14:29:14	test(docs): fix incorrect default
+018961	2023-06-11T16:07:24	fix(config): move constants to module
