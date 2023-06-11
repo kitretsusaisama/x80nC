@@ -1,1 +1,1 @@
-018962	2023-06-11T17:12:36	fix(runtime): normalise unicode input
+018963	2023-06-11T18:24:00	ci(cli): move constants to module
