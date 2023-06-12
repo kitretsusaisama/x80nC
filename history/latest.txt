@@ -1,1 +1,1 @@
-018998	2023-06-12T17:07:11	test(docs): shorten critical section
+018999	2023-06-12T17:13:50	feat(cli): fix race in init order
