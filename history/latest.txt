@@ -1,1 +1,1 @@
-018984	2023-06-12T14:27:08	ci(core): collapse duplicate helpers
+018985	2023-06-12T14:36:29	style(docs): make shutdown idempotent
