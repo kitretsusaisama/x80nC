@@ -1,1 +1,1 @@
-018981	2023-06-12T13:58:54	chore(cli): fix race in init order
+018982	2023-06-12T14:10:10	build(config): verify checksum before write
