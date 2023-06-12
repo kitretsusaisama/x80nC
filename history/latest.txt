@@ -1,1 +1,1 @@
-018963	2023-06-11T18:24:00	ci(cli): move constants to module
+018964	2023-06-12T11:18:32	chore(ui): add regression test for parser
