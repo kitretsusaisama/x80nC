@@ -1,1 +1,1 @@
-018967	2023-06-12T12:04:20	docs(deps): move constants to module
+018968	2023-06-12T12:06:38	feat(ui): add compat shim
