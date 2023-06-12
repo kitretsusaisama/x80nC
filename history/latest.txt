@@ -1,1 +1,1 @@
-018983	2023-06-12T14:16:18	build(ui): simplify state machine
+018984	2023-06-12T14:27:08	ci(core): collapse duplicate helpers
