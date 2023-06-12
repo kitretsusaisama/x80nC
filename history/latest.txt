@@ -1,1 +1,1 @@
-018995	2023-06-12T16:28:43	style(runtime): replace magic number with constant
+018996	2023-06-12T16:40:48	style(core): align naming with spec
