@@ -1,1 +1,1 @@
-019009	2023-06-13T12:51:29	test(ui): add schema version field
+019010	2023-06-13T12:56:13	refactor(config): add compat shim
