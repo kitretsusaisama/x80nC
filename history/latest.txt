@@ -1,1 +1,1 @@
-019024	2023-06-13T16:54:42	fix(api): cache resolved config
+019025	2023-06-13T17:07:00	refactor(core): shorten critical section
