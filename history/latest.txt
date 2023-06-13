@@ -1,1 +1,1 @@
-019021	2023-06-13T16:24:23	perf(build): document error codes
+019022	2023-06-13T16:50:57	fix(deps): replace magic number with constant
