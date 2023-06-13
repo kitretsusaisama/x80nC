@@ -1,1 +1,1 @@
-019017	2023-06-13T15:18:36	ci(store): avoid double close
+019018	2023-06-13T15:47:20	docs(cli): move constants to module
