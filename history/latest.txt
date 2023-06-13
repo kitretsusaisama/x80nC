@@ -1,1 +1,1 @@
-019028	2023-06-13T18:06:52	fix(runtime): avoid double close
+019029	2023-06-13T18:24:38	style(core): add schema version field
