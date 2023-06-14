@@ -1,1 +1,1 @@
-019031	2023-06-14T10:21:27	fix(ui): add retry backoff to client
+019032	2023-06-14T13:22:04	refactor(build): verify checksum before write
