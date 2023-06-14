@@ -1,1 +1,1 @@
-019036	2023-06-14T19:25:22	chore(ui): add regression test for parser
+019037	2023-06-14T19:53:31	ci(build): replace magic number with constant
