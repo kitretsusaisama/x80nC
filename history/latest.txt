@@ -1,1 +1,1 @@
-019034	2023-06-14T16:35:10	build(core): reduce allocation in hot loop
+019035	2023-06-14T18:16:51	feat(store): fix incorrect default
