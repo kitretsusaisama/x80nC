@@ -1,0 +1,3 @@
+2023-06-15T18:29:07 refactor(build)
+refactor(build): move constants to module
+synthetic commit 19069/60000
