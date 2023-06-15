@@ -1,1 +1,1 @@
-019041	2023-06-15T10:49:23	feat(core): add timeout to outbound call
+019042	2023-06-15T11:12:13	style(cli): document error codes
