@@ -1,1 +1,1 @@
-019071	2023-06-15T18:58:35	fix(build): surface parse errors early
+019072	2023-06-15T19:15:52	chore(docs): simplify state machine
