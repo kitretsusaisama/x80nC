@@ -1,1 +1,1 @@
-019050	2023-06-15T13:23:31	test(runtime): simplify state machine
+019051	2023-06-15T13:36:07	fix(runtime): guard against empty payload
