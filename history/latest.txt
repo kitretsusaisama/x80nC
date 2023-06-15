@@ -1,1 +1,1 @@
-019055	2023-06-15T15:07:42	style(api): avoid double close
+019056	2023-06-15T15:23:43	style(deps): make shutdown idempotent
