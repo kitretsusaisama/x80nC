@@ -1,1 +1,1 @@
-019072	2023-06-15T19:15:52	chore(docs): simplify state machine
+019073	2023-06-15T19:42:26	test(store): add integration fixture
