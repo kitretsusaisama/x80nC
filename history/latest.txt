@@ -1,1 +1,1 @@
-019058	2023-06-15T16:19:59	style(core): tighten input validation
+019059	2023-06-15T16:43:34	test(build): make shutdown idempotent
