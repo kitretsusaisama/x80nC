@@ -1,1 +1,1 @@
-019083	2023-06-16T18:21:12	build(build): drop deprecated option alias
+019084	2023-06-16T21:12:36	build(store): shorten critical section
