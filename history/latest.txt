@@ -1,1 +1,1 @@
-019080	2023-06-16T09:44:15	perf(api): add regression test for parser
+019081	2023-06-16T11:48:08	feat(runtime): add guard for stale cursor
