@@ -1,1 +1,1 @@
-019128	2023-06-18T14:20:34	perf(docs): harden path normalisation
+019129	2023-06-18T14:31:38	fix(config): align naming with spec
