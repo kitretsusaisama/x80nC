@@ -1,1 +1,1 @@
-019103	2023-06-17T22:11:09	feat(core): add bench for sort path
+019104	2023-06-18T10:15:57	style(store): drop deprecated option alias
