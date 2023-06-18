@@ -1,1 +1,1 @@
-019104	2023-06-18T10:15:57	style(store): drop deprecated option alias
+019105	2023-06-18T10:27:38	feat(cli): fix off-by-one in pagination
