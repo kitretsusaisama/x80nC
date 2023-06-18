@@ -1,1 +1,1 @@
-019143	2023-06-18T16:54:34	docs(store): add timeout to outbound call
+019144	2023-06-18T17:14:04	style(core): shorten critical section
