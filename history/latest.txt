@@ -1,1 +1,1 @@
-019124	2023-06-18T13:22:03	test(docs): reduce allocation in hot loop
+019125	2023-06-18T13:36:54	style(deps): make shutdown idempotent
