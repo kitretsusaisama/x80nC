@@ -1,1 +1,1 @@
-019120	2023-06-18T12:33:49	fix(config): split loader from parser
+019121	2023-06-18T12:48:35	feat(api): move constants to module
