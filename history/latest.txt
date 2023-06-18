@@ -1,1 +1,1 @@
-019141	2023-06-18T16:17:30	perf(core): add structured log fields
+019142	2023-06-18T16:33:22	ci(build): extract shared serializer
