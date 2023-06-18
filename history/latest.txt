@@ -1,1 +1,1 @@
-019130	2023-06-18T14:44:38	feat(docs): document error codes
+019131	2023-06-18T14:47:42	chore(core): surface parse errors early
