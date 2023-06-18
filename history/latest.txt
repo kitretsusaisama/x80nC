@@ -1,1 +1,1 @@
-019159	2023-06-18T20:06:54	refactor(cli): add schema version field
+019160	2023-06-18T20:18:25	build(core): add missing null check
