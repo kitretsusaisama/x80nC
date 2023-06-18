@@ -1,1 +1,1 @@
-019158	2023-06-18T20:05:46	style(config): reduce allocation in hot loop
+019159	2023-06-18T20:06:54	refactor(cli): add schema version field
