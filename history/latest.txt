@@ -1,1 +1,1 @@
-019105	2023-06-18T10:27:38	feat(cli): fix off-by-one in pagination
+019106	2023-06-18T10:46:07	test(deps): document error codes
