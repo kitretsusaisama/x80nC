@@ -1,1 +1,1 @@
-019118	2023-06-18T12:21:19	test(config): normalise unicode input
+019119	2023-06-18T12:27:56	chore(config): drop deprecated option alias
