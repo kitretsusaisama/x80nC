@@ -1,1 +1,1 @@
-019123	2023-06-18T13:20:35	refactor(core): document migration steps
+019124	2023-06-18T13:22:03	test(docs): reduce allocation in hot loop
