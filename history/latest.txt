@@ -1,1 +1,1 @@
-019113	2023-06-18T11:43:25	refactor(cli): add compat shim
+019114	2023-06-18T11:47:01	style(store): simplify state machine
