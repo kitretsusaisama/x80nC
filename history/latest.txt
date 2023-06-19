@@ -1,1 +1,1 @@
-019169	2023-06-19T13:20:02	ci(ui): fix off-by-one in pagination
+019170	2023-06-19T13:48:49	refactor(store): drop deprecated option alias
