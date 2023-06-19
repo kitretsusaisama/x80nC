@@ -1,1 +1,1 @@
-019184	2023-06-19T19:04:24	fix(config): collapse duplicate helpers
+019185	2023-06-19T19:15:12	fix(config): replace magic number with constant
