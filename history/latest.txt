@@ -1,1 +1,1 @@
-019170	2023-06-19T13:48:49	refactor(store): drop deprecated option alias
+019171	2023-06-19T13:59:37	perf(api): stabilise ordering of results
