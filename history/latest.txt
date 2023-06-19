@@ -1,1 +1,1 @@
-019185	2023-06-19T19:15:12	fix(config): replace magic number with constant
+019186	2023-06-19T19:18:49	test(cli): add retry backoff to client
