@@ -1,1 +1,1 @@
-019186	2023-06-19T19:18:49	test(cli): add retry backoff to client
+019187	2023-06-19T19:34:31	feat(cli): document error codes
