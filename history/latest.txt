@@ -1,1 +1,1 @@
-019207	2023-06-20T20:40:01	build(api): verify checksum before write
+019208	2023-06-20T20:59:21	feat(store): document error codes
