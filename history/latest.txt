@@ -1,1 +1,1 @@
-019191	2023-06-20T10:24:13	style(docs): add compat shim
+019192	2023-06-20T10:53:18	fix(core): reduce allocation in hot loop
