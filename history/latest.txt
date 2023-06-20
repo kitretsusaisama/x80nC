@@ -1,1 +1,1 @@
-019203	2023-06-20T18:34:39	test(cli): avoid double close
+019204	2023-06-20T19:29:01	test(deps): bound queue growth
