@@ -1,1 +1,1 @@
-019192	2023-06-20T10:53:18	fix(core): reduce allocation in hot loop
+019193	2023-06-20T11:27:27	docs(core): document migration steps
