@@ -1,1 +1,1 @@
-019265	2023-06-21T18:34:07	chore(core): fix incorrect default
+019266	2023-06-21T18:43:14	ci(ui): replace magic number with constant

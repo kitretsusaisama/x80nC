@@ -1,0 +1,3 @@
+2023-06-21T18:43:14 ci(ui)
+ci(ui): replace magic number with constant
+synthetic commit 19266/60000
