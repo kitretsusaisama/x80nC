@@ -1,1 +1,1 @@
-019238	2023-06-21T15:19:41	refactor(cli): avoid double close
+019239	2023-06-21T15:32:25	style(runtime): reduce allocation in hot loop
