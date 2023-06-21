@@ -1,1 +1,1 @@
-019228	2023-06-21T13:59:17	chore(core): add schema version field
+019229	2023-06-21T14:07:17	perf(cli): fix race in init order

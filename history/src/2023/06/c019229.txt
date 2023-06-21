@@ -1,0 +1,3 @@
+2023-06-21T14:07:17 perf(cli)
+perf(cli): fix race in init order
+synthetic commit 19229/60000
