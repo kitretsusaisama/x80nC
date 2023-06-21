@@ -1,1 +1,1 @@
-019249	2023-06-21T17:03:51	docs(api): guard against empty payload
+019250	2023-06-21T17:12:55	ci(config): align naming with spec
