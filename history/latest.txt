@@ -1,1 +1,1 @@
-019213	2023-06-21T12:09:19	ci(api): align naming with spec
+019214	2023-06-21T12:13:02	docs(api): add schema version field
