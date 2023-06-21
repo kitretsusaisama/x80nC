@@ -1,1 +1,1 @@
-019218	2023-06-21T12:43:04	build(store): clean up unused imports
+019219	2023-06-21T12:53:03	fix(cli): surface parse errors early
