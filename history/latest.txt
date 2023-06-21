@@ -1,1 +1,1 @@
-019244	2023-06-21T16:19:07	perf(ui): normalise unicode input
+019245	2023-06-21T16:32:56	chore(deps): drop deprecated option alias
