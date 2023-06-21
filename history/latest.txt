@@ -1,1 +1,1 @@
-019235	2023-06-21T14:48:59	fix(runtime): surface parse errors early
+019236	2023-06-21T14:56:01	build(ui): replace magic number with constant
