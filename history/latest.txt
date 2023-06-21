@@ -1,1 +1,1 @@
-019214	2023-06-21T12:13:02	docs(api): add schema version field
+019215	2023-06-21T12:16:43	fix(build): fix incorrect default
