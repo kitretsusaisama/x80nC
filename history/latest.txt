@@ -1,1 +1,1 @@
-019237	2023-06-21T15:09:37	feat(docs): add structured log fields
+019238	2023-06-21T15:19:41	refactor(cli): avoid double close
