@@ -1,1 +1,1 @@
-019318	2023-06-22T18:26:18	fix(deps): add integration fixture
+019319	2023-06-22T18:39:33	feat(deps): surface parse errors early
