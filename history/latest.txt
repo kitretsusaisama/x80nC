@@ -1,1 +1,1 @@
-019293	2023-06-22T14:19:17	chore(config): document migration steps
+019294	2023-06-22T14:20:02	chore(docs): add schema version field
