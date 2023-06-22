@@ -1,1 +1,1 @@
-019296	2023-06-22T14:44:59	feat(deps): add missing null check
+019297	2023-06-22T14:55:09	style(api): cache resolved config
