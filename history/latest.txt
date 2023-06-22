@@ -1,1 +1,1 @@
-019300	2023-06-22T15:25:48	feat(ui): add missing null check
+019301	2023-06-22T15:35:26	docs(build): add schema version field
