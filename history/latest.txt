@@ -1,1 +1,1 @@
-019314	2023-06-22T17:47:42	chore(config): cache resolved config
+019315	2023-06-22T18:00:58	chore(config): add guard for stale cursor
