@@ -1,1 +1,1 @@
-019317	2023-06-22T18:14:59	perf(core): fix incorrect default
+019318	2023-06-22T18:26:18	fix(deps): add integration fixture
