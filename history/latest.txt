@@ -1,1 +1,1 @@
-019304	2023-06-22T15:58:58	docs(store): fix incorrect default
+019305	2023-06-22T16:15:00	test(store): add regression test for parser
