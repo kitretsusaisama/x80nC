@@ -1,1 +1,1 @@
-019313	2023-06-22T17:34:59	feat(build): avoid double close
+019314	2023-06-22T17:47:42	chore(config): cache resolved config
