@@ -1,1 +1,1 @@
-019302	2023-06-22T15:45:14	fix(build): add schema version field
+019303	2023-06-22T15:48:16	fix(build): fix incorrect default
