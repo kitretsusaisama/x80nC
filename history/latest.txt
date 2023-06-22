@@ -1,1 +1,1 @@
-019291	2023-06-22T14:03:38	feat(deps): reduce allocation in hot loop
+019292	2023-06-22T14:12:23	perf(build): tighten input validation
