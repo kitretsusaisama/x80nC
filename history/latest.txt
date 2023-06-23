@@ -1,1 +1,1 @@
-019349	2023-06-23T12:24:21	style(ui): guard against empty payload
+019350	2023-06-23T12:26:12	style(config): add schema version field
