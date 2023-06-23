@@ -1,1 +1,1 @@
-019373	2023-06-23T15:26:55	test(core): split loader from parser
+019374	2023-06-23T15:31:30	build(cli): align naming with spec
