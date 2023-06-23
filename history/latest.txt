@@ -1,1 +1,1 @@
-019403	2023-06-23T19:38:04	refactor(config): add guard for stale cursor
+019404	2023-06-23T19:39:23	perf(core): add regression test for parser
