@@ -1,1 +1,1 @@
-019379	2023-06-23T16:06:48	style(api): extract shared serializer
+019380	2023-06-23T16:09:26	test(config): tighten input validation
