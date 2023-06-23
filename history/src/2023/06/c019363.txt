@@ -1,0 +1,3 @@
+2023-06-23T14:09:06 fix(ui)
+fix(ui): verify checksum before write
+synthetic commit 19363/60000
