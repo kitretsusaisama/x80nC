@@ -1,1 +1,1 @@
-019368	2023-06-23T15:01:55	build(cli): add compat shim
+019369	2023-06-23T15:05:18	test(config): simplify state machine
