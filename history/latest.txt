@@ -1,1 +1,1 @@
-019345	2023-06-23T11:44:18	fix(cli): add compat shim
+019346	2023-06-23T11:53:50	ci(config): align naming with spec
