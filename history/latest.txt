@@ -1,1 +1,1 @@
-019405	2023-06-23T19:45:23	perf(cli): collapse duplicate helpers
+019406	2023-06-23T19:49:28	fix(api): add compat shim
