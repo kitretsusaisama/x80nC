@@ -1,1 +1,1 @@
-019344	2023-06-23T11:30:00	test(deps): guard against empty payload
+019345	2023-06-23T11:44:18	fix(cli): add compat shim
