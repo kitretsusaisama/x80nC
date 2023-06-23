@@ -1,1 +1,1 @@
-019390	2023-06-23T17:38:04	chore(config): fix race in init order
+019391	2023-06-23T17:48:04	ci(cli): surface parse errors early
