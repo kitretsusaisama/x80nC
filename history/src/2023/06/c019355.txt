@@ -1,0 +1,3 @@
+2023-06-23T13:12:49 perf(store)
+perf(store): replace magic number with constant
+synthetic commit 19355/60000
