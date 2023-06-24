@@ -1,1 +1,1 @@
-019428	2023-06-24T20:05:44	perf(ui): simplify state machine
+019429	2023-06-24T20:42:23	chore(store): shorten critical section
