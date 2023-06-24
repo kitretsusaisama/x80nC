@@ -1,1 +1,1 @@
-019430	2023-06-24T20:52:18	feat(api): batch writes before flush
+019431	2023-06-24T21:36:07	build(cli): add schema version field
