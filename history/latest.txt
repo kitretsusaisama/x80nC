@@ -1,1 +1,1 @@
-019425	2023-06-24T18:30:23	style(deps): extract shared serializer
+019426	2023-06-24T18:59:31	ci(cli): shorten critical section
