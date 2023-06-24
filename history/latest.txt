@@ -1,1 +1,1 @@
-019421	2023-06-24T16:08:41	test(core): reduce allocation in hot loop
+019422	2023-06-24T16:57:38	chore(deps): pin dependency range
