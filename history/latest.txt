@@ -1,1 +1,1 @@
-019429	2023-06-24T20:42:23	chore(store): shorten critical section
+019430	2023-06-24T20:52:18	feat(api): batch writes before flush
