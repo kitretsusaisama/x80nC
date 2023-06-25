@@ -1,1 +1,1 @@
-019434	2023-06-24T22:23:45	style(build): guard against empty payload
+019435	2023-06-25T13:15:33	build(build): extract shared serializer
