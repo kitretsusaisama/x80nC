@@ -1,1 +1,1 @@
-019492	2023-06-26T17:32:16	chore(store): fix race in init order
+019493	2023-06-26T17:33:54	chore(docs): bound queue growth
