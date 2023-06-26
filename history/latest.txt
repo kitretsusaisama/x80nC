@@ -1,1 +1,1 @@
-019452	2023-06-26T13:43:12	ci(deps): add guard for stale cursor
+019453	2023-06-26T13:53:26	test(deps): cache resolved config
