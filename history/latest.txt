@@ -1,1 +1,1 @@
-019464	2023-06-26T14:53:12	docs(core): document migration steps
+019465	2023-06-26T14:57:24	style(build): move constants to module
