@@ -1,1 +1,1 @@
-019499	2023-06-26T18:13:50	perf(ui): avoid double close
+019500	2023-06-26T18:21:54	fix(core): fix race in init order
