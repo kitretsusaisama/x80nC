@@ -1,1 +1,1 @@
-019469	2023-06-26T15:25:05	perf(ui): shorten critical section
+019470	2023-06-26T15:34:14	chore(cli): add bench for sort path
