@@ -1,1 +1,1 @@
-019462	2023-06-26T14:48:55	build(api): normalise unicode input
+019463	2023-06-26T14:50:20	fix(build): simplify state machine
