@@ -1,1 +1,1 @@
-019483	2023-06-26T16:32:28	docs(core): move constants to module
+019484	2023-06-26T16:37:41	docs(api): simplify state machine
