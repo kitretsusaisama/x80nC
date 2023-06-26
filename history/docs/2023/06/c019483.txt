@@ -1,0 +1,3 @@
+2023-06-26T16:32:28 docs(core)
+docs(core): move constants to module
+synthetic commit 19483/60000
