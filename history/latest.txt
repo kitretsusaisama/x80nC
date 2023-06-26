@@ -1,1 +1,1 @@
-019468	2023-06-26T15:19:51	test(core): add bench for sort path
+019469	2023-06-26T15:25:05	perf(ui): shorten critical section
