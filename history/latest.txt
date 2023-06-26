@@ -1,1 +1,1 @@
-019459	2023-06-26T14:25:52	perf(cli): move constants to module
+019460	2023-06-26T14:29:31	fix(ui): drop deprecated option alias
