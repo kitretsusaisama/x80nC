@@ -1,0 +1,3 @@
+2023-06-26T18:13:50 perf(ui)
+perf(ui): avoid double close
+synthetic commit 19499/60000

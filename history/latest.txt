@@ -1,1 +1,1 @@
-019498	2023-06-26T18:08:00	ci(core): tighten input validation
+019499	2023-06-26T18:13:50	perf(ui): avoid double close
