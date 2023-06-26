@@ -1,1 +1,1 @@
-019458	2023-06-26T14:23:52	test(api): shorten critical section
+019459	2023-06-26T14:25:52	perf(cli): move constants to module
