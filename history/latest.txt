@@ -1,1 +1,1 @@
-019506	2023-06-26T18:49:47	style(build): add compat shim
+019507	2023-06-26T18:59:04	feat(ui): tighten input validation
