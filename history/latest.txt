@@ -1,1 +1,1 @@
-019447	2023-06-26T13:20:14	docs(cli): normalise unicode input
+019448	2023-06-26T13:24:23	perf(cli): add compat shim
