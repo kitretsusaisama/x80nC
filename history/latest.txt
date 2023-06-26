@@ -1,1 +1,1 @@
-019503	2023-06-26T18:36:26	chore(api): add schema version field
+019504	2023-06-26T18:43:50	perf(build): align naming with spec
