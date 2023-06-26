@@ -1,1 +1,1 @@
-019493	2023-06-26T17:33:54	chore(docs): bound queue growth
+019494	2023-06-26T17:42:42	build(core): batch writes before flush
