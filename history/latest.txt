@@ -1,1 +1,1 @@
-019507	2023-06-26T18:59:04	feat(ui): tighten input validation
+019508	2023-06-26T19:05:57	refactor(core): guard against empty payload
