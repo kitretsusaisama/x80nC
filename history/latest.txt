@@ -1,1 +1,1 @@
-019470	2023-06-26T15:34:14	chore(cli): add bench for sort path
+019471	2023-06-26T15:36:42	style(build): drop deprecated option alias
