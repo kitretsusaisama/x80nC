@@ -1,1 +1,1 @@
-019451	2023-06-26T13:38:14	chore(api): verify checksum before write
+019452	2023-06-26T13:43:12	ci(deps): add guard for stale cursor
