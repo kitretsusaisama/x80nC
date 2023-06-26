@@ -1,1 +1,1 @@
-019497	2023-06-26T17:59:36	feat(cli): add timeout to outbound call
+019498	2023-06-26T18:08:00	ci(core): tighten input validation
