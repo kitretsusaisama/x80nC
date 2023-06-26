@@ -1,1 +1,1 @@
-019484	2023-06-26T16:37:41	docs(api): simplify state machine
+019485	2023-06-26T16:40:41	chore(core): replace magic number with constant
