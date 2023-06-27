@@ -1,1 +1,1 @@
-019545	2023-06-27T14:59:55	chore(config): add schema version field
+019546	2023-06-27T15:05:34	refactor(cli): drop deprecated option alias
