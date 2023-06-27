@@ -1,1 +1,1 @@
-019560	2023-06-27T16:26:01	feat(docs): extract shared serializer
+019561	2023-06-27T16:36:50	perf(runtime): pin dependency range
