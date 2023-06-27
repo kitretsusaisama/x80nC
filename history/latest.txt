@@ -1,1 +1,1 @@
-019559	2023-06-27T16:16:05	fix(config): extract shared serializer
+019560	2023-06-27T16:26:01	feat(docs): extract shared serializer
