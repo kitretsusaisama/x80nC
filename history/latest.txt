@@ -1,1 +1,1 @@
-019537	2023-06-27T14:08:52	perf(build): split loader from parser
+019538	2023-06-27T14:12:54	fix(deps): verify checksum before write
