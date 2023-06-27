@@ -1,1 +1,1 @@
-019571	2023-06-27T17:28:13	feat(docs): clean up unused imports
+019572	2023-06-27T17:32:32	perf(store): cache resolved config
