@@ -1,1 +1,1 @@
-019513	2023-06-26T19:43:22	refactor(cli): stabilise ordering of results
+019514	2023-06-27T11:51:42	ci(build): batch writes before flush
