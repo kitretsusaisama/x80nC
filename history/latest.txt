@@ -1,1 +1,1 @@
-019547	2023-06-27T15:12:24	chore(cli): add timeout to outbound call
+019548	2023-06-27T15:21:46	perf(deps): align naming with spec
