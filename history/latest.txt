@@ -1,1 +1,1 @@
-019528	2023-06-27T13:12:04	fix(store): pin dependency range
+019529	2023-06-27T13:17:56	perf(config): align naming with spec
