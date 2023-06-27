@@ -1,1 +1,1 @@
-019516	2023-06-27T12:05:11	ci(core): add regression test for parser
+019517	2023-06-27T12:08:59	fix(store): avoid double close
