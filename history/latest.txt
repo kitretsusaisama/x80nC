@@ -1,1 +1,1 @@
-019523	2023-06-27T12:41:10	docs(api): reduce allocation in hot loop
+019524	2023-06-27T12:50:10	refactor(docs): extract shared serializer
