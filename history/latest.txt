@@ -1,1 +1,1 @@
-019527	2023-06-27T13:09:47	feat(config): shorten critical section
+019528	2023-06-27T13:12:04	fix(store): pin dependency range
