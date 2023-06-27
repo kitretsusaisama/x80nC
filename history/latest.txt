@@ -1,1 +1,1 @@
-019551	2023-06-27T15:31:59	docs(cli): harden path normalisation
+019552	2023-06-27T15:33:34	perf(docs): pin dependency range
