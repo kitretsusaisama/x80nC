@@ -1,1 +1,1 @@
-019576	2023-06-27T18:02:23	ci(api): surface parse errors early
+019577	2023-06-27T18:12:29	docs(core): add missing null check
