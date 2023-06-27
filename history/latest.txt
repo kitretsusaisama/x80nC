@@ -1,1 +1,1 @@
-019569	2023-06-27T17:08:16	chore(cli): pin dependency range
+019570	2023-06-27T17:18:34	test(runtime): add regression test for parser
