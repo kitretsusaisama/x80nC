@@ -1,1 +1,1 @@
-019554	2023-06-27T15:40:18	perf(runtime): batch writes before flush
+019555	2023-06-27T15:47:37	refactor(core): stabilise ordering of results
