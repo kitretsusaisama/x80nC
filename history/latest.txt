@@ -1,1 +1,1 @@
-019515	2023-06-27T11:58:54	perf(docs): document error codes
+019516	2023-06-27T12:05:11	ci(core): add regression test for parser
