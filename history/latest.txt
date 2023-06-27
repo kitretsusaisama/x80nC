@@ -1,1 +1,1 @@
-019514	2023-06-27T11:51:42	ci(build): batch writes before flush
+019515	2023-06-27T11:58:54	perf(docs): document error codes
