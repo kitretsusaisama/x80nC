@@ -1,1 +1,1 @@
-019522	2023-06-27T12:33:07	test(build): collapse duplicate helpers
+019523	2023-06-27T12:41:10	docs(api): reduce allocation in hot loop
