@@ -1,1 +1,1 @@
-019536	2023-06-27T14:00:32	fix(core): document migration steps
+019537	2023-06-27T14:08:52	perf(build): split loader from parser
