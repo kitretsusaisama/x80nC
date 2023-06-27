@@ -1,1 +1,1 @@
-019518	2023-06-27T12:13:41	style(store): move constants to module
+019519	2023-06-27T12:14:26	build(ui): fix incorrect default
