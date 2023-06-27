@@ -1,1 +1,1 @@
-019575	2023-06-27T17:52:30	test(core): pin dependency range
+019576	2023-06-27T18:02:23	ci(api): surface parse errors early
