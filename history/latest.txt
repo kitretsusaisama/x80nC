@@ -1,1 +1,1 @@
-019552	2023-06-27T15:33:34	perf(docs): pin dependency range
+019553	2023-06-27T15:34:19	ci(config): fix race in init order
