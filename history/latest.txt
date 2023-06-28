@@ -1,1 +1,1 @@
-019622	2023-06-28T19:01:58	build(config): add compat shim
+019623	2023-06-28T19:12:18	ci(core): shorten critical section
