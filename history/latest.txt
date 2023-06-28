@@ -1,1 +1,1 @@
-019605	2023-06-28T15:40:50	chore(core): cache resolved config
+019606	2023-06-28T15:51:48	refactor(api): surface parse errors early
