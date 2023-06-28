@@ -1,1 +1,1 @@
-019612	2023-06-28T17:19:07	fix(core): add structured log fields
+019613	2023-06-28T17:28:13	docs(deps): avoid double close
