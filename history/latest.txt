@@ -1,1 +1,1 @@
-019626	2023-06-28T19:59:47	build(core): add guard for stale cursor
+019627	2023-06-28T20:01:43	refactor(store): harden path normalisation
