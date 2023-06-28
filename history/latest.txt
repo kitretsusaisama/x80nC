@@ -1,1 +1,1 @@
-019589	2023-06-28T12:37:19	perf(deps): replace magic number with constant
+019590	2023-06-28T12:59:23	perf(ui): align naming with spec
