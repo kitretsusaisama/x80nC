@@ -1,1 +1,1 @@
-019621	2023-06-28T18:40:36	style(api): surface parse errors early
+019622	2023-06-28T19:01:58	build(config): add compat shim
