@@ -1,1 +1,1 @@
-019625	2023-06-28T19:41:09	chore(config): document error codes
+019626	2023-06-28T19:59:47	build(core): add guard for stale cursor
