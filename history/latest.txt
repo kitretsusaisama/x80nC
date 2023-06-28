@@ -1,1 +1,1 @@
-019599	2023-06-28T14:00:55	feat(deps): add timeout to outbound call
+019600	2023-06-28T14:22:13	ci(cli): add integration fixture
