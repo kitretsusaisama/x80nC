@@ -1,1 +1,1 @@
-019587	2023-06-28T12:19:08	test(core): stabilise ordering of results
+019588	2023-06-28T12:36:34	feat(api): drop deprecated option alias
