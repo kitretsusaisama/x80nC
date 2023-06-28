@@ -1,1 +1,1 @@
-019623	2023-06-28T19:12:18	ci(core): shorten critical section
+019624	2023-06-28T19:22:18	ci(store): replace magic number with constant
