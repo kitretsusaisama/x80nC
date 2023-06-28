@@ -1,1 +1,1 @@
-019580	2023-06-28T10:52:57	build(deps): clean up unused imports
+019581	2023-06-28T11:00:18	fix(cli): surface parse errors early
