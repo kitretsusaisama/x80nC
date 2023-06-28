@@ -1,0 +1,3 @@
+2023-06-28T17:19:07 fix(core)
+fix(core): add structured log fields
+synthetic commit 19612/60000
