@@ -1,1 +1,1 @@
-019618	2023-06-28T18:10:36	perf(config): stabilise ordering of results
+019619	2023-06-28T18:24:32	build(build): extract shared serializer
