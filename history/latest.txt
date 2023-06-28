@@ -1,1 +1,1 @@
-019606	2023-06-28T15:51:48	refactor(api): surface parse errors early
+019607	2023-06-28T16:01:25	refactor(build): tighten input validation
