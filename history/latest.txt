@@ -1,1 +1,1 @@
-019577	2023-06-27T18:12:29	docs(core): add missing null check
+019578	2023-06-28T10:40:06	feat(build): add structured log fields
