@@ -1,1 +1,1 @@
-019631	2023-06-28T21:03:18	chore(cli): align naming with spec
+019632	2023-06-28T21:12:30	ci(deps): verify checksum before write
