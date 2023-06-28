@@ -1,1 +1,1 @@
-019620	2023-06-28T18:30:03	docs(deps): align naming with spec
+019621	2023-06-28T18:40:36	style(api): surface parse errors early
