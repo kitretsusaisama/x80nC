@@ -1,1 +1,1 @@
-019601	2023-06-28T14:24:16	chore(cli): reduce allocation in hot loop
+019602	2023-06-28T14:43:34	perf(runtime): fix race in init order
