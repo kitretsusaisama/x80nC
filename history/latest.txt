@@ -1,1 +1,1 @@
-019578	2023-06-28T10:40:06	feat(build): add structured log fields
+019579	2023-06-28T10:45:55	fix(api): fix race in init order
