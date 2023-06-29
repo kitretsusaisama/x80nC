@@ -1,1 +1,1 @@
-019641	2023-06-29T15:27:35	refactor(cli): fix incorrect default
+019642	2023-06-29T16:03:34	ci(config): tighten input validation
