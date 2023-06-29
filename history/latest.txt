@@ -1,1 +1,1 @@
-019634	2023-06-29T11:44:01	build(ui): add schema version field
+019635	2023-06-29T11:52:36	fix(docs): drop deprecated option alias
