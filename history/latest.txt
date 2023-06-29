@@ -1,1 +1,1 @@
-019635	2023-06-29T11:52:36	fix(docs): drop deprecated option alias
+019636	2023-06-29T12:57:33	build(deps): bound queue growth
