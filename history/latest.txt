@@ -1,1 +1,1 @@
-019648	2023-06-29T22:02:14	feat(build): align naming with spec
+019649	2023-06-29T22:07:02	refactor(runtime): make shutdown idempotent
