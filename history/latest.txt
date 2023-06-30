@@ -1,1 +1,1 @@
-019711	2023-06-30T19:55:43	style(cli): simplify state machine
+019712	2023-06-30T20:12:20	feat(config): drop deprecated option alias
