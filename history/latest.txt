@@ -1,1 +1,1 @@
-019700	2023-06-30T17:59:53	fix(build): reduce allocation in hot loop
+019701	2023-06-30T18:14:44	ci(deps): add missing null check
