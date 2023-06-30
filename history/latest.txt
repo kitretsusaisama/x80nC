@@ -1,1 +1,1 @@
-019681	2023-06-30T15:13:26	docs(runtime): verify checksum before write
+019682	2023-06-30T15:27:05	build(deps): pin dependency range
