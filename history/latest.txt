@@ -1,1 +1,1 @@
-019667	2023-06-30T12:44:02	build(deps): avoid double close
+019668	2023-06-30T12:53:57	docs(ui): verify checksum before write
