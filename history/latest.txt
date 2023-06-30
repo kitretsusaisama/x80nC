@@ -1,1 +1,1 @@
-019663	2023-06-30T12:12:28	fix(store): drop deprecated option alias
+019664	2023-06-30T12:17:00	build(cli): add structured log fields
