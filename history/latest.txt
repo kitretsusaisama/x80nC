@@ -1,1 +1,1 @@
-019702	2023-06-30T18:31:58	docs(store): add guard for stale cursor
+019703	2023-06-30T18:44:21	chore(build): add schema version field
