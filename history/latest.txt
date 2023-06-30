@@ -1,1 +1,1 @@
-019689	2023-06-30T16:30:39	refactor(core): pin dependency range
+019690	2023-06-30T16:35:34	docs(build): move constants to module
