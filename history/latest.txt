@@ -1,1 +1,1 @@
-019682	2023-06-30T15:27:05	build(deps): pin dependency range
+019683	2023-06-30T15:29:33	chore(core): fix off-by-one in pagination
