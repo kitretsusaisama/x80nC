@@ -1,1 +1,1 @@
-019701	2023-06-30T18:14:44	ci(deps): add missing null check
+019702	2023-06-30T18:31:58	docs(store): add guard for stale cursor
