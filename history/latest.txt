@@ -1,1 +1,1 @@
-019652	2023-06-30T10:15:20	perf(deps): fix incorrect default
+019653	2023-06-30T10:31:55	style(docs): add schema version field
