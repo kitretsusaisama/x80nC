@@ -1,1 +1,1 @@
-019671	2023-06-30T13:34:38	build(core): simplify state machine
+019672	2023-06-30T13:44:18	style(store): add compat shim
