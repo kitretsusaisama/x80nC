@@ -1,1 +1,1 @@
-019699	2023-06-30T17:52:01	docs(deps): pin dependency range
+019700	2023-06-30T17:59:53	fix(build): reduce allocation in hot loop
