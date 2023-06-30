@@ -1,1 +1,1 @@
-019688	2023-06-30T16:22:36	perf(deps): extract shared serializer
+019689	2023-06-30T16:30:39	refactor(core): pin dependency range
