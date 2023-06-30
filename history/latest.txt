@@ -1,1 +1,1 @@
-019670	2023-06-30T13:27:52	style(runtime): move constants to module
+019671	2023-06-30T13:34:38	build(core): simplify state machine
