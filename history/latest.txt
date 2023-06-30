@@ -1,1 +1,1 @@
-019714	2023-06-30T20:29:47	build(runtime): tighten input validation
+019715	2023-06-30T20:42:07	style(deps): move constants to module
