@@ -1,1 +1,1 @@
-019657	2023-06-30T11:10:57	docs(cli): verify checksum before write
+019658	2023-06-30T11:16:05	feat(api): add guard for stale cursor
