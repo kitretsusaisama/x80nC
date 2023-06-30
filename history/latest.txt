@@ -1,1 +1,1 @@
-019666	2023-06-30T12:38:31	perf(docs): document error codes
+019667	2023-06-30T12:44:02	build(deps): avoid double close
