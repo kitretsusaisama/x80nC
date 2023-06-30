@@ -1,1 +1,1 @@
-019683	2023-06-30T15:29:33	chore(core): fix off-by-one in pagination
+019684	2023-06-30T15:38:31	test(config): tighten input validation
