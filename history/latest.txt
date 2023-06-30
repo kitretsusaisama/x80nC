@@ -1,1 +1,1 @@
-019659	2023-06-30T11:20:41	test(ui): add bench for sort path
+019660	2023-06-30T11:29:20	ci(ui): split loader from parser
