@@ -1,1 +1,1 @@
-019696	2023-06-30T17:33:14	perf(cli): guard against empty payload
+019697	2023-06-30T17:36:05	fix(runtime): move constants to module
