@@ -1,1 +1,1 @@
-019704	2023-06-30T18:48:49	test(config): surface parse errors early
+019705	2023-06-30T19:05:28	test(api): tighten input validation
