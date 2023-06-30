@@ -1,1 +1,1 @@
-019665	2023-06-30T12:31:27	test(api): make shutdown idempotent
+019666	2023-06-30T12:38:31	perf(docs): document error codes
