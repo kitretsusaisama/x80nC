@@ -1,1 +1,1 @@
-019677	2023-06-30T14:37:34	fix(build): collapse duplicate helpers
+019678	2023-06-30T14:53:28	build(runtime): verify checksum before write
