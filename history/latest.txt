@@ -1,1 +1,1 @@
-019724	2023-06-30T21:49:43	test(build): remove dead branch
+019725	2023-06-30T22:06:33	build(cli): add integration fixture
