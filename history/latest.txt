@@ -1,1 +1,1 @@
-019697	2023-06-30T17:36:05	fix(runtime): move constants to module
+019698	2023-06-30T17:39:54	ci(docs): replace magic number with constant
