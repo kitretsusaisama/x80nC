@@ -1,1 +1,1 @@
-019709	2023-06-30T19:38:39	chore(runtime): make shutdown idempotent
+019710	2023-06-30T19:42:44	test(store): surface parse errors early
