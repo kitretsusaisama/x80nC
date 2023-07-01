@@ -1,0 +1,3 @@
+2023-07-01T12:48:27 perf(deps)
+perf(deps): split loader from parser
+synthetic commit 19733/60000

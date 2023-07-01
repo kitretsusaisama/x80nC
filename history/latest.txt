@@ -1,1 +1,1 @@
-019732	2023-07-01T12:45:39	fix(config): simplify state machine
+019733	2023-07-01T12:48:27	perf(deps): split loader from parser
