@@ -1,1 +1,1 @@
-019792	2023-07-01T20:11:12	ci(build): normalise unicode input
+019793	2023-07-01T20:17:01	test(store): stabilise ordering of results
