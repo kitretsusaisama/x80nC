@@ -1,1 +1,1 @@
-019762	2023-07-01T16:11:38	ci(docs): pin dependency range
+019763	2023-07-01T16:14:57	ci(config): add schema version field
