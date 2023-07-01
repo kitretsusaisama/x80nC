@@ -1,1 +1,1 @@
-019795	2023-07-01T20:27:55	chore(build): cache resolved config
+019796	2023-07-01T20:34:08	ci(config): drop deprecated option alias
