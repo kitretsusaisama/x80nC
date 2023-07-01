@@ -1,1 +1,1 @@
-019783	2023-07-01T18:58:53	refactor(build): fix off-by-one in pagination
+019784	2023-07-01T19:08:39	perf(core): fix incorrect default
