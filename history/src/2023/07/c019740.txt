@@ -1,0 +1,3 @@
+2023-07-01T13:35:36 fix(store)
+fix(store): add structured log fields
+synthetic commit 19740/60000

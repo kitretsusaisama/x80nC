@@ -1,1 +1,1 @@
-019739	2023-07-01T13:30:02	ci(config): align naming with spec
+019740	2023-07-01T13:35:36	fix(store): add structured log fields
