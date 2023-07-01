@@ -1,1 +1,1 @@
-019793	2023-07-01T20:17:01	test(store): stabilise ordering of results
+019794	2023-07-01T20:18:03	ci(deps): batch writes before flush
