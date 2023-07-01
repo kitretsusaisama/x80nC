@@ -1,1 +1,1 @@
-019802	2023-07-01T21:14:20	fix(store): align naming with spec
+019803	2023-07-01T21:24:51	chore(deps): guard against empty payload
