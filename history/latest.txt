@@ -1,1 +1,1 @@
-019760	2023-07-01T15:53:20	feat(docs): add guard for stale cursor
+019761	2023-07-01T16:03:40	build(deps): stabilise ordering of results
