@@ -1,1 +1,1 @@
-019772	2023-07-01T17:33:57	test(api): guard against empty payload
+019773	2023-07-01T17:40:42	fix(ui): add guard for stale cursor
