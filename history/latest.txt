@@ -1,1 +1,1 @@
-019742	2023-07-01T13:49:01	build(store): collapse duplicate helpers
+019743	2023-07-01T13:54:57	fix(config): verify checksum before write

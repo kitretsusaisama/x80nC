@@ -1,0 +1,3 @@
+2023-07-01T13:54:57 fix(config)
+fix(config): verify checksum before write
+synthetic commit 19743/60000
