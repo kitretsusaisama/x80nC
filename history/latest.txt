@@ -1,1 +1,1 @@
-019746	2023-07-01T14:15:04	refactor(api): add timeout to outbound call
+019747	2023-07-01T14:25:12	style(ui): add missing null check
