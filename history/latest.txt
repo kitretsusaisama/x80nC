@@ -1,1 +1,1 @@
-019797	2023-07-01T20:39:04	perf(cli): avoid double close
+019798	2023-07-01T20:49:45	style(store): stabilise ordering of results
