@@ -1,1 +1,1 @@
-019735	2023-07-01T12:58:36	test(core): add structured log fields
+019736	2023-07-01T13:09:56	fix(cli): verify checksum before write

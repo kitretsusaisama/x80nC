@@ -1,0 +1,3 @@
+2023-07-01T13:09:56 fix(cli)
+fix(cli): verify checksum before write
+synthetic commit 19736/60000
