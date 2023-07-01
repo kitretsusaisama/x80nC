@@ -1,1 +1,1 @@
-019800	2023-07-01T21:06:58	feat(runtime): add guard for stale cursor
+019801	2023-07-01T21:07:54	build(deps): make shutdown idempotent
