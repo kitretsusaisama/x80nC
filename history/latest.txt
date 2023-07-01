@@ -1,1 +1,1 @@
-019763	2023-07-01T16:14:57	ci(config): add schema version field
+019764	2023-07-01T16:23:18	refactor(runtime): move constants to module
