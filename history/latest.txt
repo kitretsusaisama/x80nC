@@ -1,1 +1,1 @@
-019775	2023-07-01T17:46:16	chore(cli): collapse duplicate helpers
+019776	2023-07-01T17:47:56	docs(store): replace magic number with constant
