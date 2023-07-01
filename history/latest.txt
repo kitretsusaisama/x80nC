@@ -1,1 +1,1 @@
-019755	2023-07-01T15:23:45	test(api): avoid double close
+019756	2023-07-01T15:25:59	perf(cli): add compat shim
