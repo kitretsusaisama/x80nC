@@ -1,1 +1,1 @@
-019754	2023-07-01T15:10:47	fix(core): add guard for stale cursor
+019755	2023-07-01T15:23:45	test(api): avoid double close
