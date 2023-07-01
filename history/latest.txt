@@ -1,1 +1,1 @@
-019759	2023-07-01T15:41:25	refactor(store): remove dead branch
+019760	2023-07-01T15:53:20	feat(docs): add guard for stale cursor
