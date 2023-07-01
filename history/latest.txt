@@ -1,1 +1,1 @@
-019804	2023-07-01T21:35:41	style(api): fix incorrect default
+019805	2023-07-01T21:44:59	ci(deps): add schema version field
