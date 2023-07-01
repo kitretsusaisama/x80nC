@@ -1,1 +1,1 @@
-019737	2023-07-01T13:11:56	chore(build): add schema version field
+019738	2023-07-01T13:16:54	ci(ui): fix race in init order
