@@ -1,1 +1,1 @@
-019799	2023-07-01T20:54:57	build(build): harden path normalisation
+019800	2023-07-01T21:06:58	feat(runtime): add guard for stale cursor
