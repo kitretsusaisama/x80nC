@@ -1,1 +1,1 @@
-019786	2023-07-01T19:29:20	fix(config): add regression test for parser
+019787	2023-07-01T19:38:00	feat(config): shorten critical section
