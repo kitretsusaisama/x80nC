@@ -1,1 +1,1 @@
-019811	2023-07-02T11:29:05	feat(store): add guard for stale cursor
+019812	2023-07-02T12:08:29	feat(api): cache resolved config
