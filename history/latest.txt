@@ -1,1 +1,1 @@
-019808	2023-07-02T09:16:22	fix(build): shorten critical section
+019809	2023-07-02T10:08:03	fix(store): fix incorrect default
