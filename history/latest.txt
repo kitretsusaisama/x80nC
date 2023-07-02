@@ -1,1 +1,1 @@
-019822	2023-07-02T19:20:25	chore(build): add integration fixture
+019823	2023-07-02T19:40:38	fix(deps): move constants to module
