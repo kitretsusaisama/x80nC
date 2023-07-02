@@ -1,1 +1,1 @@
-019816	2023-07-02T13:57:32	fix(core): harden path normalisation
+019817	2023-07-02T14:47:52	docs(runtime): move constants to module
