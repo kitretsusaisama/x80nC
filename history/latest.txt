@@ -1,1 +1,1 @@
-019820	2023-07-02T16:48:01	perf(core): add missing null check
+019821	2023-07-02T18:01:28	test(ui): document error codes
