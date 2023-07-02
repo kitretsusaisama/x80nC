@@ -1,1 +1,1 @@
-019810	2023-07-02T10:42:54	fix(ui): add integration fixture
+019811	2023-07-02T11:29:05	feat(store): add guard for stale cursor
