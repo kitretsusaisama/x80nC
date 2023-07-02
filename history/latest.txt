@@ -1,1 +1,1 @@
-019814	2023-07-02T13:20:41	style(cli): verify checksum before write
+019815	2023-07-02T13:39:51	test(cli): split loader from parser
