@@ -1,1 +1,1 @@
-019832	2023-07-03T11:53:46	ci(build): drop deprecated option alias
+019833	2023-07-03T12:04:32	chore(api): add regression test for parser
