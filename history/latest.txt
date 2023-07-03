@@ -1,1 +1,1 @@
-019874	2023-07-03T19:15:53	feat(config): bound queue growth
+019875	2023-07-03T19:20:42	build(cli): guard against empty payload
