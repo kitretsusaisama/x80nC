@@ -1,1 +1,1 @@
-019858	2023-07-03T16:56:40	refactor(ui): add compat shim
+019859	2023-07-03T17:09:19	perf(cli): add integration fixture
