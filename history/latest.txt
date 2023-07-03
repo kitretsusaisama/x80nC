@@ -1,1 +1,1 @@
-019868	2023-07-03T18:21:44	chore(build): fix race in init order
+019869	2023-07-03T18:40:00	feat(deps): add structured log fields
