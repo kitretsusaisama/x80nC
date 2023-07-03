@@ -1,1 +1,1 @@
-019872	2023-07-03T19:01:09	build(core): cache resolved config
+019873	2023-07-03T19:08:08	feat(config): add retry backoff to client
