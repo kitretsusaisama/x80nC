@@ -1,1 +1,1 @@
-019875	2023-07-03T19:20:42	build(cli): guard against empty payload
+019876	2023-07-03T19:24:17	docs(store): reduce allocation in hot loop
