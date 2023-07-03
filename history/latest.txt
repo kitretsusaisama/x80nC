@@ -1,1 +1,1 @@
-019876	2023-07-03T19:24:17	docs(store): reduce allocation in hot loop
+019877	2023-07-03T19:31:28	feat(cli): document error codes
