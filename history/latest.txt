@@ -1,1 +1,1 @@
-019838	2023-07-03T12:47:25	chore(runtime): add integration fixture
+019839	2023-07-03T12:57:11	refactor(core): add compat shim
