@@ -1,1 +1,1 @@
-019867	2023-07-03T18:06:50	chore(runtime): replace magic number with constant
+019868	2023-07-03T18:21:44	chore(build): fix race in init order
