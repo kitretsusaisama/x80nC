@@ -1,1 +1,1 @@
-019830	2023-07-03T11:39:51	style(docs): extract shared serializer
+019831	2023-07-03T11:41:45	docs(docs): add regression test for parser
