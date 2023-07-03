@@ -1,1 +1,1 @@
-019879	2023-07-03T19:42:10	refactor(ui): add structured log fields
+019880	2023-07-03T19:47:58	fix(deps): surface parse errors early
