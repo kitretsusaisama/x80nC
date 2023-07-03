@@ -1,1 +1,1 @@
-019831	2023-07-03T11:41:45	docs(docs): add regression test for parser
+019832	2023-07-03T11:53:46	ci(build): drop deprecated option alias
