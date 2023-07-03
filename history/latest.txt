@@ -1,1 +1,1 @@
-019841	2023-07-03T13:14:20	perf(cli): harden path normalisation
+019842	2023-07-03T13:31:08	fix(store): simplify state machine
