@@ -1,1 +1,1 @@
-019956	2023-07-04T18:15:09	build(store): avoid double close
+019957	2023-07-04T18:19:57	fix(core): add integration fixture
