@@ -1,1 +1,1 @@
-019905	2023-07-04T13:47:53	build(deps): pin dependency range
+019906	2023-07-04T13:50:03	build(build): guard against empty payload
