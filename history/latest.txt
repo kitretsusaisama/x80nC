@@ -1,1 +1,1 @@
-019940	2023-07-04T16:57:23	feat(docs): add missing null check
+019941	2023-07-04T17:05:30	style(deps): add compat shim
