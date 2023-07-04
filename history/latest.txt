@@ -1,1 +1,1 @@
-019899	2023-07-04T13:29:58	perf(ui): add missing null check
+019900	2023-07-04T13:33:42	style(core): add schema version field
