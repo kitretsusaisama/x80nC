@@ -1,1 +1,1 @@
-019935	2023-07-04T16:20:56	test(config): harden path normalisation
+019936	2023-07-04T16:25:14	chore(docs): batch writes before flush
