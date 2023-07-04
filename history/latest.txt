@@ -1,1 +1,1 @@
-019922	2023-07-04T15:10:15	fix(store): add missing null check
+019923	2023-07-04T15:14:29	feat(api): cache resolved config
