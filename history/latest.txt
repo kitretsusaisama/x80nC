@@ -1,1 +1,1 @@
-019889	2023-07-04T12:31:55	style(store): add guard for stale cursor
+019890	2023-07-04T12:37:54	fix(runtime): replace magic number with constant
