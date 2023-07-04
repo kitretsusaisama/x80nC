@@ -1,1 +1,1 @@
-019947	2023-07-04T17:32:52	fix(core): normalise unicode input
+019948	2023-07-04T17:41:17	build(core): add structured log fields
