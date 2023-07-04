@@ -1,1 +1,1 @@
-019952	2023-07-04T17:58:10	refactor(store): split loader from parser
+019953	2023-07-04T18:04:03	build(store): batch writes before flush
