@@ -1,1 +1,1 @@
-019937	2023-07-04T16:32:28	test(config): reduce allocation in hot loop
+019938	2023-07-04T16:40:41	feat(cli): fix off-by-one in pagination
