@@ -1,1 +1,1 @@
-019912	2023-07-04T14:16:43	feat(core): add regression test for parser
+019913	2023-07-04T14:25:11	perf(api): extract shared serializer
