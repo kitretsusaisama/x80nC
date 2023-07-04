@@ -1,1 +1,1 @@
-019895	2023-07-04T13:04:49	test(ui): make shutdown idempotent
+019896	2023-07-04T13:10:11	fix(runtime): fix race in init order
