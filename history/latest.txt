@@ -1,1 +1,1 @@
-019887	2023-07-04T12:22:18	ci(ui): document error codes
+019888	2023-07-04T12:29:37	chore(docs): guard against empty payload
