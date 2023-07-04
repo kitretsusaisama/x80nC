@@ -1,1 +1,1 @@
-019949	2023-07-04T17:48:19	ci(core): batch writes before flush
+019950	2023-07-04T17:51:33	docs(core): extract shared serializer
