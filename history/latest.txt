@@ -1,1 +1,1 @@
-019960	2023-07-04T18:31:11	test(api): collapse duplicate helpers
+019961	2023-07-04T18:35:03	perf(ui): add regression test for parser
