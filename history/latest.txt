@@ -1,1 +1,1 @@
-019927	2023-07-04T15:32:30	style(api): add compat shim
+019928	2023-07-04T15:35:32	test(deps): add integration fixture
