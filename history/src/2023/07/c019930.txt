@@ -1,0 +1,3 @@
+2023-07-04T15:45:43 fix(deps)
+fix(deps): add structured log fields
+synthetic commit 19930/60000
