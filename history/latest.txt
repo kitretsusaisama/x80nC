@@ -1,1 +1,1 @@
-019926	2023-07-04T15:28:05	chore(config): align naming with spec
+019927	2023-07-04T15:32:30	style(api): add compat shim
