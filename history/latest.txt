@@ -1,1 +1,1 @@
-019913	2023-07-04T14:25:11	perf(api): extract shared serializer
+019914	2023-07-04T14:31:15	style(runtime): avoid double close
