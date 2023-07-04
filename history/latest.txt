@@ -1,1 +1,1 @@
-019909	2023-07-04T14:01:26	chore(cli): add bench for sort path
+019910	2023-07-04T14:09:26	test(config): guard against empty payload
