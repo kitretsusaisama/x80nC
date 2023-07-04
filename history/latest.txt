@@ -1,1 +1,1 @@
-019941	2023-07-04T17:05:30	style(deps): add compat shim
+019942	2023-07-04T17:07:12	docs(docs): reduce allocation in hot loop
