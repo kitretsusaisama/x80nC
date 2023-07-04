@@ -1,1 +1,1 @@
-019958	2023-07-04T18:20:51	ci(config): add retry backoff to client
+019959	2023-07-04T18:24:49	style(ui): add integration fixture
