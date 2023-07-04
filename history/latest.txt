@@ -1,1 +1,1 @@
-019911	2023-07-04T14:14:21	ci(core): fix race in init order
+019912	2023-07-04T14:16:43	feat(core): add regression test for parser
