@@ -1,1 +1,1 @@
-019916	2023-07-04T14:44:40	perf(core): shorten critical section
+019917	2023-07-04T14:51:17	ci(store): simplify state machine
