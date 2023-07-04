@@ -1,1 +1,1 @@
-019919	2023-07-04T14:55:00	build(api): harden path normalisation
+019920	2023-07-04T14:58:41	fix(core): add schema version field
