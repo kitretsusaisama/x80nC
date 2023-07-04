@@ -1,1 +1,1 @@
-019894	2023-07-04T12:56:24	test(deps): add regression test for parser
+019895	2023-07-04T13:04:49	test(ui): make shutdown idempotent
