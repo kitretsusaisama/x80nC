@@ -1,1 +1,1 @@
-019915	2023-07-04T14:36:08	ci(core): remove dead branch
+019916	2023-07-04T14:44:40	perf(core): shorten critical section
