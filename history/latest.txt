@@ -1,1 +1,1 @@
-019900	2023-07-04T13:33:42	style(core): add schema version field
+019901	2023-07-04T13:34:45	feat(runtime): add compat shim
