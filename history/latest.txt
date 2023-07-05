@@ -1,1 +1,1 @@
-019964	2023-07-05T12:49:56	docs(ui): collapse duplicate helpers
+019965	2023-07-05T14:54:42	perf(config): add compat shim
