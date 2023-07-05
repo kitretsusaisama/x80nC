@@ -1,1 +1,1 @@
-019962	2023-07-04T18:38:24	build(config): add structured log fields
+019963	2023-07-05T12:15:44	test(build): align naming with spec
