@@ -1,1 +1,1 @@
-020005	2023-07-06T16:54:47	feat(config): reduce allocation in hot loop
+020006	2023-07-06T17:15:57	ci(runtime): tighten input validation
