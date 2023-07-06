@@ -1,1 +1,1 @@
-019992	2023-07-06T14:33:56	build(runtime): add structured log fields
+019993	2023-07-06T14:51:56	perf(deps): drop deprecated option alias
