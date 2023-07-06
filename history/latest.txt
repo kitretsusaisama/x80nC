@@ -1,1 +1,1 @@
-019985	2023-07-06T13:37:17	perf(core): shorten critical section
+019986	2023-07-06T13:41:54	chore(deps): add missing null check
