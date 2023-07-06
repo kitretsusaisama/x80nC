@@ -1,1 +1,1 @@
-019979	2023-07-06T12:29:08	build(deps): tighten input validation
+019980	2023-07-06T12:36:51	feat(docs): verify checksum before write
