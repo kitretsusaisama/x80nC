@@ -1,1 +1,1 @@
-020001	2023-07-06T16:10:14	fix(config): replace magic number with constant
+020002	2023-07-06T16:16:20	test(store): fix incorrect default
