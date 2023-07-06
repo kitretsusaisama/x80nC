@@ -1,1 +1,1 @@
-019970	2023-07-06T10:28:58	chore(store): clean up unused imports
+019971	2023-07-06T10:48:35	refactor(core): simplify state machine
