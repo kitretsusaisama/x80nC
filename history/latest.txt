@@ -1,1 +1,1 @@
-019983	2023-07-06T13:18:55	perf(api): verify checksum before write
+019984	2023-07-06T13:24:43	refactor(api): align naming with spec
