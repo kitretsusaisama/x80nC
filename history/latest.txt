@@ -1,1 +1,1 @@
-020000	2023-07-06T16:05:56	build(ui): move constants to module
+020001	2023-07-06T16:10:14	fix(config): replace magic number with constant
