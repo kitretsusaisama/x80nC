@@ -1,1 +1,1 @@
-019987	2023-07-06T14:02:59	feat(ui): document migration steps
+019988	2023-07-06T14:15:03	docs(config): replace magic number with constant
