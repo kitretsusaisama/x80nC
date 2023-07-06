@@ -1,1 +1,1 @@
-020013	2023-07-06T18:30:49	ci(ui): replace magic number with constant
+020014	2023-07-06T18:35:07	chore(build): add schema version field
