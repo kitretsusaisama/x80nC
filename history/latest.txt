@@ -1,1 +1,1 @@
-020024	2023-07-06T21:22:24	fix(deps): split loader from parser
+020025	2023-07-06T21:39:09	feat(config): align naming with spec
