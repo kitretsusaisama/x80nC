@@ -1,1 +1,1 @@
-020027	2023-07-06T21:50:02	docs(runtime): surface parse errors early
+020028	2023-07-06T21:58:00	docs(api): batch writes before flush
