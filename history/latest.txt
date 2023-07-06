@@ -1,1 +1,1 @@
-020016	2023-07-06T19:02:17	build(cli): add retry backoff to client
+020017	2023-07-06T19:13:52	build(core): drop deprecated option alias
