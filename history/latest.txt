@@ -1,1 +1,1 @@
-020021	2023-07-06T20:24:02	chore(deps): make shutdown idempotent
+020022	2023-07-06T20:44:46	ci(build): surface parse errors early
