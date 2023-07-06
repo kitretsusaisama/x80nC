@@ -1,1 +1,1 @@
-020004	2023-07-06T16:32:39	perf(deps): simplify state machine
+020005	2023-07-06T16:54:47	feat(config): reduce allocation in hot loop
