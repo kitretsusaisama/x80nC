@@ -1,1 +1,1 @@
-019976	2023-07-06T11:50:47	fix(docs): cache resolved config
+019977	2023-07-06T11:59:02	docs(docs): add retry backoff to client
