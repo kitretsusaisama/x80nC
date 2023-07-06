@@ -1,1 +1,1 @@
-019975	2023-07-06T11:39:39	build(api): reduce allocation in hot loop
+019976	2023-07-06T11:50:47	fix(docs): cache resolved config
