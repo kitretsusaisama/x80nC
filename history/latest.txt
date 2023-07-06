@@ -1,1 +1,1 @@
-020010	2023-07-06T18:08:37	fix(build): move constants to module
+020011	2023-07-06T18:19:02	chore(docs): surface parse errors early
