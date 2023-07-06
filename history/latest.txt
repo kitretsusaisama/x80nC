@@ -1,1 +1,1 @@
-019997	2023-07-06T15:29:53	chore(core): surface parse errors early
+019998	2023-07-06T15:44:58	test(ui): extract shared serializer
