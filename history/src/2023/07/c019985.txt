@@ -1,0 +1,3 @@
+2023-07-06T13:37:17 perf(core)
+perf(core): shorten critical section
+synthetic commit 19985/60000

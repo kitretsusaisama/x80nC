@@ -1,1 +1,1 @@
-019984	2023-07-06T13:24:43	refactor(api): align naming with spec
+019985	2023-07-06T13:37:17	perf(core): shorten critical section
