@@ -1,1 +1,1 @@
-020003	2023-07-06T16:18:10	test(deps): align naming with spec
+020004	2023-07-06T16:32:39	perf(deps): simplify state machine
