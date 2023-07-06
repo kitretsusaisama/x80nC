@@ -1,1 +1,1 @@
-020015	2023-07-06T18:46:16	docs(build): add schema version field
+020016	2023-07-06T19:02:17	build(cli): add retry backoff to client
