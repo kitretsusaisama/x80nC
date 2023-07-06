@@ -1,1 +1,1 @@
-020012	2023-07-06T18:22:29	style(cli): move constants to module
+020013	2023-07-06T18:30:49	ci(ui): replace magic number with constant
