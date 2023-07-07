@@ -1,1 +1,1 @@
-020037	2023-07-07T15:58:44	build(store): add timeout to outbound call
+020038	2023-07-07T16:29:26	refactor(store): tighten input validation
