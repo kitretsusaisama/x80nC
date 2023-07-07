@@ -1,1 +1,1 @@
-020029	2023-07-07T12:48:13	style(ui): document error codes
+020030	2023-07-07T13:26:07	test(ui): make shutdown idempotent

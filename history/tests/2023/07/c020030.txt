@@ -1,0 +1,3 @@
+2023-07-07T13:26:07 test(ui)
+test(ui): make shutdown idempotent
+synthetic commit 20030/60000
