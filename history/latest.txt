@@ -1,1 +1,1 @@
-020035	2023-07-07T15:17:41	feat(runtime): align naming with spec
+020036	2023-07-07T15:19:25	build(api): drop deprecated option alias
