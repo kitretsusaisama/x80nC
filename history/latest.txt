@@ -1,1 +1,1 @@
-020044	2023-07-08T11:17:23	refactor(api): reduce allocation in hot loop
+020045	2023-07-08T12:34:02	fix(store): cache resolved config
