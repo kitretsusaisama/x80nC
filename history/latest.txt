@@ -1,1 +1,1 @@
-020048	2023-07-08T15:46:07	test(core): replace magic number with constant
+020049	2023-07-08T17:16:13	build(store): normalise unicode input
