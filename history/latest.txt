@@ -1,1 +1,1 @@
-020046	2023-07-08T13:52:19	build(ui): make shutdown idempotent
+020047	2023-07-08T14:04:17	feat(build): document migration steps
