@@ -1,1 +1,1 @@
-020045	2023-07-08T12:34:02	fix(store): cache resolved config
+020046	2023-07-08T13:52:19	build(ui): make shutdown idempotent
