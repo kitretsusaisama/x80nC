@@ -1,0 +1,3 @@
+2023-07-08T15:46:07 test(core)
+test(core): replace magic number with constant
+synthetic commit 20048/60000
