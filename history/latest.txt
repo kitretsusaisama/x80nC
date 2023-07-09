@@ -1,1 +1,1 @@
-020060	2023-07-09T17:13:32	refactor(cli): tighten input validation
+020061	2023-07-09T17:34:16	feat(api): simplify state machine
