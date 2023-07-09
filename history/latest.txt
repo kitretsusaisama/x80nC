@@ -1,1 +1,1 @@
-020065	2023-07-09T20:42:11	chore(core): bound queue growth
+020066	2023-07-09T21:47:32	chore(cli): drop deprecated option alias
