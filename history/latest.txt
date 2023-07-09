@@ -1,1 +1,1 @@
-020051	2023-07-08T18:42:38	docs(store): harden path normalisation
+020052	2023-07-09T11:59:06	ci(cli): batch writes before flush
