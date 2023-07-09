@@ -1,1 +1,1 @@
-020055	2023-07-09T12:39:22	fix(api): drop deprecated option alias
+020056	2023-07-09T13:46:59	ci(config): document migration steps
