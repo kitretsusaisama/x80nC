@@ -1,1 +1,1 @@
-020068	2023-07-10T12:40:35	ci(api): replace magic number with constant
+020069	2023-07-10T14:29:40	fix(ui): document migration steps
