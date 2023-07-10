@@ -1,1 +1,1 @@
-020066	2023-07-09T21:47:32	chore(cli): drop deprecated option alias
+020067	2023-07-10T09:26:42	feat(config): make shutdown idempotent
