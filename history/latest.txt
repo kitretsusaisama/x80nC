@@ -1,1 +1,1 @@
-020099	2023-07-11T15:23:45	fix(config): align naming with spec
+020100	2023-07-11T15:27:14	build(cli): fix off-by-one in pagination
