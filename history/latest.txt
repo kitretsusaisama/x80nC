@@ -1,1 +1,1 @@
-020079	2023-07-11T11:09:02	docs(runtime): replace magic number with constant
+020080	2023-07-11T11:31:56	docs(build): shorten critical section
