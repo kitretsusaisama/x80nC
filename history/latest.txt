@@ -1,1 +1,1 @@
-020090	2023-07-11T13:31:22	build(core): surface parse errors early
+020091	2023-07-11T13:52:13	test(docs): replace magic number with constant
