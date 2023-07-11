@@ -1,1 +1,1 @@
-020113	2023-07-11T18:17:52	build(store): tighten input validation
+020114	2023-07-11T18:29:50	refactor(store): add schema version field
