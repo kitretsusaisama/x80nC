@@ -1,1 +1,1 @@
-020108	2023-07-11T17:10:31	docs(core): remove dead branch
+020109	2023-07-11T17:33:47	ci(build): verify checksum before write
