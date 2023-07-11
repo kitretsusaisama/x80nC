@@ -1,1 +1,1 @@
-020088	2023-07-11T13:02:12	fix(core): document migration steps
+020089	2023-07-11T13:12:16	refactor(docs): batch writes before flush
