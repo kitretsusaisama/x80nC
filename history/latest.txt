@@ -1,1 +1,1 @@
-020078	2023-07-11T11:00:54	refactor(build): extract shared serializer
+020079	2023-07-11T11:09:02	docs(runtime): replace magic number with constant
