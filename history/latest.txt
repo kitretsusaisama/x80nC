@@ -1,1 +1,1 @@
-020087	2023-07-11T12:42:34	ci(build): batch writes before flush
+020088	2023-07-11T13:02:12	fix(core): document migration steps
