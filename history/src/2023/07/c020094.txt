@@ -1,0 +1,3 @@
+2023-07-11T14:19:50 fix(docs)
+fix(docs): reduce allocation in hot loop
+synthetic commit 20094/60000
