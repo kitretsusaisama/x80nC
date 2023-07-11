@@ -1,1 +1,1 @@
-020101	2023-07-11T15:35:35	style(config): fix incorrect default
+020102	2023-07-11T15:40:39	fix(core): add schema version field
