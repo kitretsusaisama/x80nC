@@ -1,1 +1,1 @@
-020091	2023-07-11T13:52:13	test(docs): replace magic number with constant
+020092	2023-07-11T14:06:25	refactor(build): add retry backoff to client
