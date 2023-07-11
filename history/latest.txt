@@ -1,1 +1,1 @@
-020073	2023-07-11T09:43:33	perf(deps): extract shared serializer
+020074	2023-07-11T09:53:53	docs(runtime): replace magic number with constant
