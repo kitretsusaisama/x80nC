@@ -1,1 +1,1 @@
-020072	2023-07-10T21:48:14	build(cli): avoid double close
+020073	2023-07-11T09:43:33	perf(deps): extract shared serializer
