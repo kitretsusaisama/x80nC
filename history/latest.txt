@@ -1,1 +1,1 @@
-020089	2023-07-11T13:12:16	refactor(docs): batch writes before flush
+020090	2023-07-11T13:31:22	build(core): surface parse errors early
