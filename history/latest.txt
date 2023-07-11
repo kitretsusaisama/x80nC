@@ -1,1 +1,1 @@
-020109	2023-07-11T17:33:47	ci(build): verify checksum before write
+020110	2023-07-11T17:37:00	chore(docs): add schema version field
