@@ -1,1 +1,1 @@
-020106	2023-07-11T16:26:16	perf(core): add schema version field
+020107	2023-07-11T16:49:16	refactor(core): simplify state machine
