@@ -1,1 +1,1 @@
-020112	2023-07-11T18:15:20	chore(api): batch writes before flush
+020113	2023-07-11T18:17:52	build(store): tighten input validation
