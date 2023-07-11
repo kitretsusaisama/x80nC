@@ -1,1 +1,1 @@
-020116	2023-07-11T18:47:10	feat(runtime): move constants to module
+020117	2023-07-11T19:00:58	perf(store): replace magic number with constant
