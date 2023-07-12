@@ -1,1 +1,1 @@
-020119	2023-07-12T09:49:47	ci(ui): document error codes
+020120	2023-07-12T10:13:15	fix(ui): cache resolved config
