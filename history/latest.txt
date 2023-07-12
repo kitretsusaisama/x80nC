@@ -1,1 +1,1 @@
-020121	2023-07-12T11:52:42	feat(docs): batch writes before flush
+020122	2023-07-12T12:44:23	refactor(api): bound queue growth
