@@ -1,1 +1,1 @@
-020127	2023-07-12T18:00:38	fix(cli): fix incorrect default
+020128	2023-07-12T18:07:46	style(cli): bound queue growth
