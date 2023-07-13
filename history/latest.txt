@@ -1,1 +1,1 @@
-020133	2023-07-13T16:08:22	test(deps): document error codes
+020134	2023-07-13T17:54:45	feat(cli): move constants to module
