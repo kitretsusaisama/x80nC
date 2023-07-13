@@ -1,1 +1,1 @@
-020132	2023-07-13T14:07:31	fix(api): drop deprecated option alias
+020133	2023-07-13T16:08:22	test(deps): document error codes
