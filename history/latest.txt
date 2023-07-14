@@ -1,1 +1,1 @@
-020147	2023-07-14T17:55:21	refactor(cli): remove dead branch
+020148	2023-07-14T18:05:23	chore(docs): add missing null check
