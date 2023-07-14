@@ -1,1 +1,1 @@
-020141	2023-07-14T13:54:08	test(cli): add integration fixture
+020142	2023-07-14T14:12:26	chore(api): verify checksum before write
