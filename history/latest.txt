@@ -1,1 +1,1 @@
-020208	2023-07-15T21:10:43	test(api): drop deprecated option alias
+020209	2023-07-15T21:12:48	chore(core): batch writes before flush
