@@ -1,1 +1,1 @@
-020191	2023-07-15T18:27:40	fix(store): reduce allocation in hot loop
+020192	2023-07-15T18:38:18	feat(store): add missing null check
