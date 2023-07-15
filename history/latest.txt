@@ -1,1 +1,1 @@
-020177	2023-07-15T16:34:04	docs(build): add compat shim
+020178	2023-07-15T16:41:40	fix(store): align naming with spec
