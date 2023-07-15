@@ -1,1 +1,1 @@
-020167	2023-07-15T15:15:55	ci(config): document migration steps
+020168	2023-07-15T15:23:04	style(deps): cache resolved config
