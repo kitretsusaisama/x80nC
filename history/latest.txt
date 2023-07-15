@@ -1,1 +1,1 @@
-020209	2023-07-15T21:12:48	chore(core): batch writes before flush
+020210	2023-07-15T21:25:47	fix(api): make shutdown idempotent
