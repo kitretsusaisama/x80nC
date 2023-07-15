@@ -1,1 +1,1 @@
-020185	2023-07-15T17:32:34	docs(api): normalise unicode input
+020186	2023-07-15T17:41:13	build(runtime): avoid double close
