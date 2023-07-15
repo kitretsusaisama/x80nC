@@ -1,1 +1,1 @@
-020176	2023-07-15T16:30:13	build(cli): shorten critical section
+020177	2023-07-15T16:34:04	docs(build): add compat shim
