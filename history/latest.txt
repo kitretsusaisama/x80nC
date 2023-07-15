@@ -1,1 +1,1 @@
-020160	2023-07-15T14:18:24	fix(docs): avoid double close
+020161	2023-07-15T14:30:07	fix(deps): simplify state machine
