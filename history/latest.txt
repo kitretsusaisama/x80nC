@@ -1,1 +1,1 @@
-020152	2023-07-15T13:11:11	fix(api): shorten critical section
+020153	2023-07-15T13:19:59	fix(deps): cache resolved config
