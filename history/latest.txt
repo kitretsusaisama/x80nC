@@ -1,1 +1,1 @@
-020215	2023-07-15T21:37:48	style(docs): avoid double close
+020216	2023-07-15T21:39:48	fix(runtime): add missing null check
