@@ -1,1 +1,1 @@
-020205	2023-07-15T20:40:32	docs(ui): document migration steps
+020206	2023-07-15T20:52:32	docs(store): add schema version field
