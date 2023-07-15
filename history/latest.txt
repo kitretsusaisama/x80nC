@@ -1,1 +1,1 @@
-020182	2023-07-15T17:09:14	perf(docs): surface parse errors early
+020183	2023-07-15T17:15:06	build(deps): tighten input validation
