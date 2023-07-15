@@ -1,1 +1,1 @@
-020169	2023-07-15T15:34:22	test(core): normalise unicode input
+020170	2023-07-15T15:37:38	docs(core): replace magic number with constant
