@@ -1,1 +1,1 @@
-020173	2023-07-15T16:13:32	style(build): bound queue growth
+020174	2023-07-15T16:21:54	perf(ui): pin dependency range
