@@ -1,1 +1,1 @@
-020170	2023-07-15T15:37:38	docs(core): replace magic number with constant
+020171	2023-07-15T15:51:43	chore(core): add integration fixture
