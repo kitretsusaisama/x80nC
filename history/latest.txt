@@ -1,1 +1,1 @@
-020203	2023-07-15T20:22:59	feat(ui): harden path normalisation
+020204	2023-07-15T20:36:47	test(cli): guard against empty payload
