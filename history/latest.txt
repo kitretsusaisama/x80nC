@@ -1,1 +1,1 @@
-020178	2023-07-15T16:41:40	fix(store): align naming with spec
+020179	2023-07-15T16:45:43	fix(api): batch writes before flush
