@@ -1,1 +1,1 @@
-020179	2023-07-15T16:45:43	fix(api): batch writes before flush
+020180	2023-07-15T16:47:24	build(cli): pin dependency range
