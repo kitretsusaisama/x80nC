@@ -1,1 +1,1 @@
-020162	2023-07-15T14:37:21	test(deps): replace magic number with constant
+020163	2023-07-15T14:40:20	test(api): extract shared serializer
