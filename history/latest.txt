@@ -1,1 +1,1 @@
-020196	2023-07-15T19:02:45	refactor(ui): fix race in init order
+020197	2023-07-15T19:16:57	fix(ui): tighten input validation
