@@ -1,1 +1,1 @@
-020184	2023-07-15T17:23:40	perf(config): drop deprecated option alias
+020185	2023-07-15T17:32:34	docs(api): normalise unicode input
