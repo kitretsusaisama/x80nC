@@ -1,1 +1,1 @@
-020228	2023-07-16T12:57:43	test(config): add retry backoff to client
+020229	2023-07-16T13:13:08	chore(config): tighten input validation
