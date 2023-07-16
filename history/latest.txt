@@ -1,1 +1,1 @@
-020231	2023-07-16T13:21:34	fix(deps): fix off-by-one in pagination
+020232	2023-07-16T13:32:45	refactor(core): make shutdown idempotent
