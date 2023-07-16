@@ -1,1 +1,1 @@
-020242	2023-07-16T14:58:54	docs(build): extract shared serializer
+020243	2023-07-16T15:07:16	chore(ui): surface parse errors early
