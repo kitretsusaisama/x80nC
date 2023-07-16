@@ -1,1 +1,1 @@
-020273	2023-07-16T19:58:44	perf(store): normalise unicode input
+020274	2023-07-16T20:19:18	chore(docs): add regression test for parser
