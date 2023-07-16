@@ -1,1 +1,1 @@
-020243	2023-07-16T15:07:16	chore(ui): surface parse errors early
+020244	2023-07-16T15:10:41	feat(cli): add retry backoff to client
