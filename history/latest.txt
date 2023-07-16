@@ -1,1 +1,1 @@
-020235	2023-07-16T13:47:57	test(docs): move constants to module
+020236	2023-07-16T13:57:19	feat(core): simplify state machine
