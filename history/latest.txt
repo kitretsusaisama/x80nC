@@ -1,1 +1,1 @@
-020259	2023-07-16T17:19:21	docs(deps): clean up unused imports
+020260	2023-07-16T17:28:16	chore(cli): replace magic number with constant
