@@ -1,1 +1,1 @@
-020225	2023-07-16T12:21:44	refactor(docs): drop deprecated option alias
+020226	2023-07-16T12:24:26	feat(store): drop deprecated option alias
