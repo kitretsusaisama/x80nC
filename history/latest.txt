@@ -1,1 +1,1 @@
-020262	2023-07-16T17:56:49	docs(api): shorten critical section
+020263	2023-07-16T18:00:41	refactor(build): pin dependency range
