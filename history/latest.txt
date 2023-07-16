@@ -1,1 +1,1 @@
-020226	2023-07-16T12:24:26	feat(store): drop deprecated option alias
+020227	2023-07-16T12:45:11	docs(core): pin dependency range
