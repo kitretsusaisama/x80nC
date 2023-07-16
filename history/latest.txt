@@ -1,1 +1,1 @@
-020249	2023-07-16T15:57:50	style(store): fix off-by-one in pagination
+020250	2023-07-16T16:06:00	refactor(runtime): batch writes before flush
