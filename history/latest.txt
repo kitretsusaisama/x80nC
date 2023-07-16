@@ -1,1 +1,1 @@
-020274	2023-07-16T20:19:18	chore(docs): add regression test for parser
+020275	2023-07-16T20:33:27	style(store): surface parse errors early
