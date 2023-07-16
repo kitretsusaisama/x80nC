@@ -1,1 +1,1 @@
-020250	2023-07-16T16:06:00	refactor(runtime): batch writes before flush
+020251	2023-07-16T16:08:35	refactor(store): guard against empty payload
