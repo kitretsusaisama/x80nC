@@ -1,1 +1,1 @@
-020254	2023-07-16T16:41:44	chore(ui): drop deprecated option alias
+020255	2023-07-16T16:45:51	fix(cli): add regression test for parser
