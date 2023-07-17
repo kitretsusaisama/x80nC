@@ -1,1 +1,1 @@
-020310	2023-07-17T16:01:12	chore(build): drop deprecated option alias
+020311	2023-07-17T16:20:28	perf(runtime): shorten critical section
