@@ -1,1 +1,1 @@
-020292	2023-07-17T12:43:58	build(ui): move constants to module
+020293	2023-07-17T12:55:46	style(config): guard against empty payload
