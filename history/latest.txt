@@ -1,1 +1,1 @@
-020287	2023-07-17T11:56:10	ci(cli): document error codes
+020288	2023-07-17T12:05:22	test(deps): avoid double close
