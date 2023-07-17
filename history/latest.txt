@@ -1,1 +1,1 @@
-020289	2023-07-17T12:16:07	docs(deps): align naming with spec
+020290	2023-07-17T12:33:03	chore(build): simplify state machine
