@@ -1,1 +1,1 @@
-020295	2023-07-17T13:25:06	docs(core): pin dependency range
+020296	2023-07-17T13:39:55	feat(deps): simplify state machine
