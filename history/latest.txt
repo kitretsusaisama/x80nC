@@ -1,1 +1,1 @@
-020303	2023-07-17T14:41:55	fix(ui): shorten critical section
+020304	2023-07-17T14:44:51	feat(core): normalise unicode input
