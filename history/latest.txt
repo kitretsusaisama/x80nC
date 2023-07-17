@@ -1,1 +1,1 @@
-020312	2023-07-17T16:24:20	test(cli): add guard for stale cursor
+020313	2023-07-17T16:33:21	feat(api): replace magic number with constant
