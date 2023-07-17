@@ -1,1 +1,1 @@
-020320	2023-07-17T17:58:34	refactor(ui): align naming with spec
+020321	2023-07-17T18:18:41	feat(build): add guard for stale cursor
