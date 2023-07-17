@@ -1,1 +1,1 @@
-020294	2023-07-17T13:05:27	perf(store): add regression test for parser
+020295	2023-07-17T13:25:06	docs(core): pin dependency range
