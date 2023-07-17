@@ -1,1 +1,1 @@
-020302	2023-07-17T14:38:32	style(api): normalise unicode input
+020303	2023-07-17T14:41:55	fix(ui): shorten critical section
