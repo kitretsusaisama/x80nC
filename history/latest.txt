@@ -1,1 +1,1 @@
-020321	2023-07-17T18:18:41	feat(build): add guard for stale cursor
+020322	2023-07-17T18:21:55	test(cli): add schema version field
