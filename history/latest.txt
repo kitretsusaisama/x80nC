@@ -1,1 +1,1 @@
-020305	2023-07-17T15:00:45	fix(store): add schema version field
+020306	2023-07-17T15:06:26	ci(deps): reduce allocation in hot loop
