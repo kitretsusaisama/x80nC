@@ -1,1 +1,1 @@
-020301	2023-07-17T14:34:35	docs(cli): verify checksum before write
+020302	2023-07-17T14:38:32	style(api): normalise unicode input
