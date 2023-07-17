@@ -1,1 +1,1 @@
-020284	2023-07-17T11:23:07	chore(store): split loader from parser
+020285	2023-07-17T11:25:02	refactor(core): simplify state machine
