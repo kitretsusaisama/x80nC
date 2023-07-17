@@ -1,1 +1,1 @@
-020304	2023-07-17T14:44:51	feat(core): normalise unicode input
+020305	2023-07-17T15:00:45	fix(store): add schema version field
