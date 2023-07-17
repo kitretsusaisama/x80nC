@@ -1,1 +1,1 @@
-020290	2023-07-17T12:33:03	chore(build): simplify state machine
+020291	2023-07-17T12:37:19	test(config): move constants to module
