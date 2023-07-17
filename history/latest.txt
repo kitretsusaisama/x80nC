@@ -1,1 +1,1 @@
-020298	2023-07-17T14:07:54	feat(build): extract shared serializer
+020299	2023-07-17T14:08:39	feat(core): add integration fixture
