@@ -1,1 +1,1 @@
-020309	2023-07-17T15:46:15	feat(docs): bound queue growth
+020310	2023-07-17T16:01:12	chore(build): drop deprecated option alias
