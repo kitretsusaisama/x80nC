@@ -1,1 +1,1 @@
-020308	2023-07-17T15:26:53	build(cli): replace magic number with constant
+020309	2023-07-17T15:46:15	feat(docs): bound queue growth
