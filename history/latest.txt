@@ -1,1 +1,1 @@
-020297	2023-07-17T13:49:18	style(store): add timeout to outbound call
+020298	2023-07-17T14:07:54	feat(build): extract shared serializer
