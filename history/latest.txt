@@ -1,1 +1,1 @@
-020291	2023-07-17T12:37:19	test(config): move constants to module
+020292	2023-07-17T12:43:58	build(ui): move constants to module
