@@ -1,1 +1,1 @@
-020313	2023-07-17T16:33:21	feat(api): replace magic number with constant
+020314	2023-07-17T16:42:00	docs(core): add schema version field
