@@ -1,1 +1,1 @@
-020334	2023-07-19T12:57:00	ci(ui): reduce allocation in hot loop
+020335	2023-07-19T13:12:37	feat(api): tighten input validation
