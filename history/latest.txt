@@ -1,1 +1,1 @@
-020343	2023-07-19T18:39:36	refactor(runtime): verify checksum before write
+020344	2023-07-19T19:36:37	test(api): align naming with spec
