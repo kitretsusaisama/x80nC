@@ -1,1 +1,1 @@
-020389	2023-07-20T17:45:18	refactor(core): add integration fixture
+020390	2023-07-20T18:02:55	test(core): surface parse errors early
