@@ -1,1 +1,1 @@
-020365	2023-07-20T13:17:39	fix(runtime): avoid double close
+020366	2023-07-20T13:22:03	fix(build): reduce allocation in hot loop
