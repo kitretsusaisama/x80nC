@@ -1,1 +1,1 @@
-020388	2023-07-20T17:31:30	refactor(cli): batch writes before flush
+020389	2023-07-20T17:45:18	refactor(core): add integration fixture
