@@ -1,1 +1,1 @@
-020366	2023-07-20T13:22:03	fix(build): reduce allocation in hot loop
+020367	2023-07-20T13:36:28	feat(core): bound queue growth
