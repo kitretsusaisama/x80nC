@@ -1,1 +1,1 @@
-020359	2023-07-20T12:10:55	chore(runtime): batch writes before flush
+020360	2023-07-20T12:17:28	ci(cli): shorten critical section
