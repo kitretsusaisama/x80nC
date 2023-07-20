@@ -1,0 +1,3 @@
+2023-07-20T10:46:00 test(ui)
+test(ui): add guard for stale cursor
+synthetic commit 20352/60000

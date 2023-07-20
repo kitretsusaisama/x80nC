@@ -1,1 +1,1 @@
-020351	2023-07-20T10:37:35	feat(build): bound queue growth
+020352	2023-07-20T10:46:00	test(ui): add guard for stale cursor
