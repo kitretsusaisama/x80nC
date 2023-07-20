@@ -1,1 +1,1 @@
-020393	2023-07-20T18:19:04	ci(deps): normalise unicode input
+020394	2023-07-20T18:21:26	chore(api): add structured log fields
