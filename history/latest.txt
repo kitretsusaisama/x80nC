@@ -1,1 +1,1 @@
-020395	2023-07-20T18:28:47	refactor(store): add regression test for parser
+020396	2023-07-20T18:45:45	ci(runtime): batch writes before flush
