@@ -1,1 +1,1 @@
-020377	2023-07-20T15:08:56	feat(ui): add bench for sort path
+020378	2023-07-20T15:18:53	perf(store): align naming with spec
