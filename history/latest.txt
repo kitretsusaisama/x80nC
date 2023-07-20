@@ -1,1 +1,1 @@
-020350	2023-07-20T10:24:06	refactor(core): surface parse errors early
+020351	2023-07-20T10:37:35	feat(build): bound queue growth
