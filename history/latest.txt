@@ -1,1 +1,1 @@
-020378	2023-07-20T15:18:53	perf(store): align naming with spec
+020379	2023-07-20T15:31:37	fix(docs): split loader from parser
