@@ -1,1 +1,1 @@
-020349	2023-07-20T10:06:15	fix(config): harden path normalisation
+020350	2023-07-20T10:24:06	refactor(core): surface parse errors early

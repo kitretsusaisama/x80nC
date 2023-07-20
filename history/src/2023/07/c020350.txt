@@ -1,0 +1,3 @@
+2023-07-20T10:24:06 refactor(core)
+refactor(core): surface parse errors early
+synthetic commit 20350/60000
