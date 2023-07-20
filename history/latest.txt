@@ -1,1 +1,1 @@
-020419	2023-07-20T21:54:45	perf(store): simplify state machine
+020420	2023-07-20T21:59:05	fix(build): add compat shim
