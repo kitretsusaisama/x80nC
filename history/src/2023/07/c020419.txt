@@ -1,0 +1,3 @@
+2023-07-20T21:54:45 perf(store)
+perf(store): simplify state machine
+synthetic commit 20419/60000
