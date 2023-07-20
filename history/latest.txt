@@ -1,1 +1,1 @@
-020406	2023-07-20T20:14:43	ci(config): pin dependency range
+020407	2023-07-20T20:21:08	ci(deps): fix off-by-one in pagination
