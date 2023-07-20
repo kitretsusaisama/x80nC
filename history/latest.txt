@@ -1,1 +1,1 @@
-020420	2023-07-20T21:59:05	fix(build): add compat shim
+020421	2023-07-20T22:05:47	perf(api): avoid double close
