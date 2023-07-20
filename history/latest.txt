@@ -1,1 +1,1 @@
-020354	2023-07-20T11:08:43	style(cli): collapse duplicate helpers
+020355	2023-07-20T11:23:50	ci(ui): add structured log fields
