@@ -1,1 +1,1 @@
-020370	2023-07-20T14:10:13	ci(core): add structured log fields
+020371	2023-07-20T14:20:54	fix(deps): surface parse errors early
