@@ -1,1 +1,1 @@
-020400	2023-07-20T19:22:54	ci(cli): harden path normalisation
+020401	2023-07-20T19:25:32	perf(docs): add schema version field
