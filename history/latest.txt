@@ -1,1 +1,1 @@
-020372	2023-07-20T14:24:56	chore(store): move constants to module
+020373	2023-07-20T14:36:36	style(core): pin dependency range
