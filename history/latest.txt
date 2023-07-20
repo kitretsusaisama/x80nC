@@ -1,1 +1,1 @@
-020412	2023-07-20T21:04:00	ci(docs): align naming with spec
+020413	2023-07-20T21:07:02	refactor(config): add missing null check
