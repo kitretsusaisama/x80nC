@@ -1,1 +1,1 @@
-020391	2023-07-20T18:11:09	build(docs): align naming with spec
+020392	2023-07-20T18:14:24	docs(docs): surface parse errors early
