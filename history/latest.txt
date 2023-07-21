@@ -1,1 +1,1 @@
-020429	2023-07-21T12:05:12	perf(store): add bench for sort path
+020430	2023-07-21T12:57:39	ci(build): extract shared serializer
