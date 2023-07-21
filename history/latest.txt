@@ -1,1 +1,1 @@
-020439	2023-07-21T17:08:55	perf(docs): avoid double close
+020440	2023-07-21T17:52:05	style(cli): stabilise ordering of results
