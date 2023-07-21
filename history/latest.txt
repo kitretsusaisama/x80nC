@@ -1,1 +1,1 @@
-020438	2023-07-21T16:35:00	ci(ui): guard against empty payload
+020439	2023-07-21T17:08:55	perf(docs): avoid double close
