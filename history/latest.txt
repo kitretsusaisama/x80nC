@@ -1,1 +1,1 @@
-020431	2023-07-21T13:15:55	feat(config): split loader from parser
+020432	2023-07-21T13:54:29	ci(config): document migration steps
