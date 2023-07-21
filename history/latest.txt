@@ -1,1 +1,1 @@
-020440	2023-07-21T17:52:05	style(cli): stabilise ordering of results
+020441	2023-07-21T18:14:24	build(build): add missing null check
