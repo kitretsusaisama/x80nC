@@ -1,1 +1,1 @@
-020433	2023-07-21T14:17:53	chore(api): reduce allocation in hot loop
+020434	2023-07-21T15:01:58	perf(store): make shutdown idempotent
