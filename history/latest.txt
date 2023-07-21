@@ -1,1 +1,1 @@
-020437	2023-07-21T16:15:55	build(ui): add schema version field
+020438	2023-07-21T16:35:00	ci(ui): guard against empty payload
