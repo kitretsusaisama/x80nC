@@ -1,1 +1,1 @@
-020434	2023-07-21T15:01:58	perf(store): make shutdown idempotent
+020435	2023-07-21T15:54:44	style(cli): add regression test for parser
