@@ -1,1 +1,1 @@
-020443	2023-07-21T18:46:07	chore(cli): shorten critical section
+020444	2023-07-22T10:46:41	ci(config): verify checksum before write
