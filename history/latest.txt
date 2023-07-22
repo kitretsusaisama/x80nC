@@ -1,1 +1,1 @@
-020444	2023-07-22T10:46:41	ci(config): verify checksum before write
+020445	2023-07-22T12:10:51	fix(build): fix race in init order
