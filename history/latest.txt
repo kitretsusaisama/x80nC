@@ -1,1 +1,1 @@
-020447	2023-07-22T16:06:21	build(api): document migration steps
+020448	2023-07-22T17:42:20	test(docs): extract shared serializer
