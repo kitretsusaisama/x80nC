@@ -1,1 +1,1 @@
-020459	2023-07-23T13:04:57	build(store): harden path normalisation
+020460	2023-07-23T13:07:12	fix(api): extract shared serializer
