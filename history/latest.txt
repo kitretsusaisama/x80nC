@@ -1,1 +1,1 @@
-020502	2023-07-23T19:36:52	style(deps): shorten critical section
+020503	2023-07-23T19:42:12	perf(build): normalise unicode input
