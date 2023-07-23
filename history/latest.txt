@@ -1,1 +1,1 @@
-020514	2023-07-23T21:19:38	docs(deps): tighten input validation
+020515	2023-07-23T21:28:44	ci(store): move constants to module
