@@ -1,1 +1,1 @@
-020487	2023-07-23T17:03:31	docs(docs): surface parse errors early
+020488	2023-07-23T17:14:35	feat(build): drop deprecated option alias
