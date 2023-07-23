@@ -1,1 +1,1 @@
-020473	2023-07-23T14:44:22	ci(core): simplify state machine
+020474	2023-07-23T14:59:14	ci(core): batch writes before flush
