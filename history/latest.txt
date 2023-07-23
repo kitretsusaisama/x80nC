@@ -1,1 +1,1 @@
-020470	2023-07-23T14:24:17	test(deps): fix incorrect default
+020471	2023-07-23T14:31:28	perf(store): simplify state machine
