@@ -1,1 +1,1 @@
-020507	2023-07-23T20:19:36	test(docs): reduce allocation in hot loop
+020508	2023-07-23T20:27:00	refactor(ui): surface parse errors early
