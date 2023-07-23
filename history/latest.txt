@@ -1,1 +1,1 @@
-020456	2023-07-23T12:44:03	test(core): split loader from parser
+020457	2023-07-23T12:52:37	feat(ui): pin dependency range
