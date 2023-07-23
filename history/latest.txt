@@ -1,1 +1,1 @@
-020500	2023-07-23T19:17:59	feat(store): reduce allocation in hot loop
+020501	2023-07-23T19:24:37	style(store): add structured log fields
