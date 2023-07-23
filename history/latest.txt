@@ -1,1 +1,1 @@
-020506	2023-07-23T20:12:28	test(deps): add integration fixture
+020507	2023-07-23T20:19:36	test(docs): reduce allocation in hot loop
