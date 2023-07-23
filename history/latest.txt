@@ -1,1 +1,1 @@
-020511	2023-07-23T20:56:21	docs(store): tighten input validation
+020512	2023-07-23T20:59:37	build(config): add missing null check
