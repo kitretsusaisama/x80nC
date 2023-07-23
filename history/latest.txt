@@ -1,1 +1,1 @@
-020462	2023-07-23T13:18:22	docs(build): move constants to module
+020463	2023-07-23T13:27:19	ci(runtime): replace magic number with constant
