@@ -1,1 +1,1 @@
-020476	2023-07-23T15:22:03	ci(runtime): add missing null check
+020477	2023-07-23T15:38:22	style(cli): extract shared serializer
