@@ -1,1 +1,1 @@
-020477	2023-07-23T15:38:22	style(cli): extract shared serializer
+020478	2023-07-23T15:56:13	fix(config): extract shared serializer
