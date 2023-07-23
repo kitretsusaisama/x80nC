@@ -1,1 +1,1 @@
-020496	2023-07-23T18:38:08	test(ui): add timeout to outbound call
+020497	2023-07-23T18:50:30	perf(docs): add retry backoff to client

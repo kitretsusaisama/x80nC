@@ -1,0 +1,3 @@
+2023-07-23T18:50:30 perf(docs)
+perf(docs): add retry backoff to client
+synthetic commit 20497/60000
