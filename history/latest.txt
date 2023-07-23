@@ -1,1 +1,1 @@
-020491	2023-07-23T17:39:29	fix(core): shorten critical section
+020492	2023-07-23T17:53:42	perf(cli): move constants to module
