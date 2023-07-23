@@ -1,1 +1,1 @@
-020453	2023-07-23T12:05:11	perf(api): replace magic number with constant
+020454	2023-07-23T12:21:52	ci(api): drop deprecated option alias
