@@ -1,1 +1,1 @@
-020488	2023-07-23T17:14:35	feat(build): drop deprecated option alias
+020489	2023-07-23T17:19:05	refactor(store): pin dependency range
