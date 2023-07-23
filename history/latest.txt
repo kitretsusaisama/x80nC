@@ -1,1 +1,1 @@
-020490	2023-07-23T17:23:01	refactor(api): surface parse errors early
+020491	2023-07-23T17:39:29	fix(core): shorten critical section
