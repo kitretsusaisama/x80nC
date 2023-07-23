@@ -1,1 +1,1 @@
-020481	2023-07-23T16:33:06	perf(deps): batch writes before flush
+020482	2023-07-23T16:41:17	perf(runtime): surface parse errors early
