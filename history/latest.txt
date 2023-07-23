@@ -1,1 +1,1 @@
-020489	2023-07-23T17:19:05	refactor(store): pin dependency range
+020490	2023-07-23T17:23:01	refactor(api): surface parse errors early
