@@ -1,1 +1,1 @@
-020485	2023-07-23T16:57:58	feat(deps): document error codes
+020486	2023-07-23T17:00:23	perf(store): stabilise ordering of results
