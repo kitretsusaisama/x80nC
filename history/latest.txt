@@ -1,1 +1,1 @@
-020461	2023-07-23T13:09:36	fix(api): align naming with spec
+020462	2023-07-23T13:18:22	docs(build): move constants to module
