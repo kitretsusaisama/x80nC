@@ -1,1 +1,1 @@
-020520	2023-07-24T21:03:54	style(cli): guard against empty payload
+020521	2023-07-24T22:41:02	fix(cli): surface parse errors early
