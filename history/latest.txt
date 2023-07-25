@@ -1,1 +1,1 @@
-020524	2023-07-25T10:20:18	chore(config): drop deprecated option alias
+020525	2023-07-25T10:44:11	docs(config): add missing null check
