@@ -1,1 +1,1 @@
-020523	2023-07-25T10:09:58	docs(core): fix race in init order
+020524	2023-07-25T10:20:18	chore(config): drop deprecated option alias
