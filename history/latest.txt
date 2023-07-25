@@ -1,1 +1,1 @@
-020547	2023-07-25T19:35:33	feat(core): add guard for stale cursor
+020548	2023-07-25T20:04:27	ci(deps): fix incorrect default
