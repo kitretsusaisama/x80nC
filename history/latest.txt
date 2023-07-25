@@ -1,1 +1,1 @@
-020546	2023-07-25T18:49:49	docs(ui): fix off-by-one in pagination
+020547	2023-07-25T19:35:33	feat(core): add guard for stale cursor
