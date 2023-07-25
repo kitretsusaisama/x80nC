@@ -1,1 +1,1 @@
-020548	2023-07-25T20:04:27	ci(deps): fix incorrect default
+020549	2023-07-25T20:40:32	refactor(cli): add compat shim
