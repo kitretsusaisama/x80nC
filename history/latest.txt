@@ -1,1 +1,1 @@
-020532	2023-07-25T13:16:21	refactor(deps): verify checksum before write
+020533	2023-07-25T13:47:28	style(core): drop deprecated option alias
