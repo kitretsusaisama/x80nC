@@ -1,1 +1,1 @@
-020539	2023-07-25T15:46:41	ci(core): guard against empty payload
+020540	2023-07-25T16:16:40	ci(deps): verify checksum before write
