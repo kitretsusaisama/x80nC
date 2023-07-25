@@ -1,1 +1,1 @@
-020527	2023-07-25T11:19:58	chore(docs): add schema version field
+020528	2023-07-25T12:04:15	chore(api): add timeout to outbound call
