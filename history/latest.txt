@@ -1,1 +1,1 @@
-020537	2023-07-25T15:19:38	chore(api): fix incorrect default
+020538	2023-07-25T15:25:58	chore(config): bound queue growth
