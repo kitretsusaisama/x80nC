@@ -1,1 +1,1 @@
-020533	2023-07-25T13:47:28	style(core): drop deprecated option alias
+020534	2023-07-25T14:02:43	docs(core): add structured log fields
