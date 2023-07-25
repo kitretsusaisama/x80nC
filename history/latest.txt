@@ -1,1 +1,1 @@
-020541	2023-07-25T16:50:16	fix(api): normalise unicode input
+020542	2023-07-25T17:25:19	feat(core): add retry backoff to client
