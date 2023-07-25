@@ -1,1 +1,1 @@
-020538	2023-07-25T15:25:58	chore(config): bound queue growth
+020539	2023-07-25T15:46:41	ci(core): guard against empty payload
