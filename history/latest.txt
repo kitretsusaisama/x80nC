@@ -1,1 +1,1 @@
-020531	2023-07-25T12:52:23	docs(build): split loader from parser
+020532	2023-07-25T13:16:21	refactor(deps): verify checksum before write
