@@ -1,1 +1,1 @@
-020567	2023-07-26T16:05:46	refactor(ui): pin dependency range
+020568	2023-07-26T16:45:04	fix(config): add timeout to outbound call
