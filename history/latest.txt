@@ -1,1 +1,1 @@
-020566	2023-07-26T15:17:01	test(deps): reduce allocation in hot loop
+020567	2023-07-26T16:05:46	refactor(ui): pin dependency range
