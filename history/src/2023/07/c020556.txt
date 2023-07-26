@@ -1,0 +1,3 @@
+2023-07-26T10:27:42 refactor(ui)
+refactor(ui): move constants to module
+synthetic commit 20556/60000
