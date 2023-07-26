@@ -1,1 +1,1 @@
-020558	2023-07-26T11:13:11	perf(api): normalise unicode input
+020559	2023-07-26T11:56:53	perf(core): add retry backoff to client
