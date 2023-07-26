@@ -1,1 +1,1 @@
-020573	2023-07-26T18:48:36	chore(runtime): add guard for stale cursor
+020574	2023-07-26T19:18:00	perf(deps): add regression test for parser
