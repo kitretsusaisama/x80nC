@@ -1,1 +1,1 @@
-020556	2023-07-26T10:27:42	refactor(ui): move constants to module
+020557	2023-07-26T10:32:42	feat(docs): add integration fixture
