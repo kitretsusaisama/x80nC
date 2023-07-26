@@ -1,1 +1,1 @@
-020565	2023-07-26T15:08:03	ci(deps): bound queue growth
+020566	2023-07-26T15:17:01	test(deps): reduce allocation in hot loop
