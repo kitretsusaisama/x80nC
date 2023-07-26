@@ -1,1 +1,1 @@
-020572	2023-07-26T17:54:54	refactor(core): make shutdown idempotent
+020573	2023-07-26T18:48:36	chore(runtime): add guard for stale cursor
