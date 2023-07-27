@@ -1,1 +1,1 @@
-020579	2023-07-26T21:57:52	style(ui): split loader from parser
+020580	2023-07-27T12:05:27	docs(deps): drop deprecated option alias
