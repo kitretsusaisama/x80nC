@@ -1,1 +1,1 @@
-020582	2023-07-27T16:15:33	test(build): remove dead branch
+020583	2023-07-27T19:00:09	build(ui): avoid double close
