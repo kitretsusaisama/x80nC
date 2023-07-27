@@ -1,1 +1,1 @@
-020584	2023-07-27T21:07:46	docs(api): reduce allocation in hot loop
+020585	2023-07-27T21:40:51	style(api): add missing null check
