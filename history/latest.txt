@@ -1,1 +1,1 @@
-020580	2023-07-27T12:05:27	docs(deps): drop deprecated option alias
+020581	2023-07-27T14:56:03	refactor(deps): reduce allocation in hot loop
