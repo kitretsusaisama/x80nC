@@ -1,1 +1,1 @@
-020590	2023-07-28T12:38:03	fix(api): document migration steps
+020591	2023-07-28T13:15:09	test(docs): add missing null check
