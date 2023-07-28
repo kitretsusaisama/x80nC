@@ -1,1 +1,1 @@
-020592	2023-07-28T13:21:52	style(runtime): shorten critical section
+020593	2023-07-28T14:06:49	fix(runtime): add missing null check
