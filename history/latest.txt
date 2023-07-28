@@ -1,1 +1,1 @@
-020595	2023-07-28T16:10:51	build(build): add compat shim
+020596	2023-07-28T17:13:10	refactor(build): document migration steps
