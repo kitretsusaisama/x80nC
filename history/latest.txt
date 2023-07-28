@@ -1,1 +1,1 @@
-020593	2023-07-28T14:06:49	fix(runtime): add missing null check
+020594	2023-07-28T14:31:15	test(docs): cache resolved config
