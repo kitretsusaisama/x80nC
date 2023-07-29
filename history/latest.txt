@@ -1,1 +1,1 @@
-020604	2023-07-29T19:23:44	feat(deps): shorten critical section
+020605	2023-07-29T21:31:52	ci(runtime): move constants to module
