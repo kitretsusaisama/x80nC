@@ -1,1 +1,1 @@
-020600	2023-07-29T11:42:13	feat(ui): normalise unicode input
+020601	2023-07-29T14:33:31	chore(cli): add schema version field
