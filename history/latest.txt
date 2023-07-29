@@ -1,1 +1,1 @@
-020599	2023-07-28T20:54:07	chore(core): fix off-by-one in pagination
+020600	2023-07-29T11:42:13	feat(ui): normalise unicode input
