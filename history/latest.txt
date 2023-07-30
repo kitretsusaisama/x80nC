@@ -1,1 +1,1 @@
-020646	2023-07-30T19:30:42	feat(config): add retry backoff to client
+020647	2023-07-30T19:37:27	ci(core): bound queue growth
