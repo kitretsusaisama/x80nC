@@ -1,1 +1,1 @@
-020622	2023-07-30T13:53:06	build(build): drop deprecated option alias
+020623	2023-07-30T14:06:35	fix(store): add compat shim
