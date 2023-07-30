@@ -1,1 +1,1 @@
-020641	2023-07-30T18:17:45	perf(docs): extract shared serializer
+020642	2023-07-30T18:38:26	docs(build): replace magic number with constant
