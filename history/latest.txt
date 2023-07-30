@@ -1,1 +1,1 @@
-020629	2023-07-30T15:19:57	refactor(deps): make shutdown idempotent
+020630	2023-07-30T15:38:45	feat(build): add guard for stale cursor
