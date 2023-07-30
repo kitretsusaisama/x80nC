@@ -1,1 +1,1 @@
-020636	2023-07-30T17:28:30	fix(deps): add guard for stale cursor
+020637	2023-07-30T17:35:52	refactor(docs): move constants to module
