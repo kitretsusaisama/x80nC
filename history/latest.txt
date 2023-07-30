@@ -1,1 +1,1 @@
-020610	2023-07-30T11:11:46	refactor(deps): extract shared serializer
+020611	2023-07-30T11:21:33	build(build): document error codes
