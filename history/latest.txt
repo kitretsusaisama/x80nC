@@ -1,1 +1,1 @@
-020639	2023-07-30T17:53:23	style(ui): guard against empty payload
+020640	2023-07-30T18:17:00	chore(runtime): make shutdown idempotent
