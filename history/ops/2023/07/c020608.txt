@@ -1,0 +1,3 @@
+2023-07-30T10:45:35 ci(ui)
+ci(ui): reduce allocation in hot loop
+synthetic commit 20608/60000
