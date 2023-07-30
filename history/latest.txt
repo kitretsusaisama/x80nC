@@ -1,1 +1,1 @@
-020620	2023-07-30T13:37:55	test(store): reduce allocation in hot loop
+020621	2023-07-30T13:52:21	docs(store): fix off-by-one in pagination
