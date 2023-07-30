@@ -1,1 +1,1 @@
-020631	2023-07-30T16:02:47	ci(runtime): batch writes before flush
+020632	2023-07-30T16:19:15	chore(core): add missing null check
