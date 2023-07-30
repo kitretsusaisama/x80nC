@@ -1,1 +1,1 @@
-020638	2023-07-30T17:39:14	docs(deps): pin dependency range
+020639	2023-07-30T17:53:23	style(ui): guard against empty payload
