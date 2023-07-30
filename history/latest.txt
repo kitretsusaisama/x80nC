@@ -1,1 +1,1 @@
-020617	2023-07-30T12:48:09	docs(store): document migration steps
+020618	2023-07-30T13:00:27	refactor(config): add schema version field
