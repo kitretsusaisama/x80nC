@@ -1,1 +1,1 @@
-020609	2023-07-30T11:04:43	test(docs): surface parse errors early
+020610	2023-07-30T11:11:46	refactor(deps): extract shared serializer
