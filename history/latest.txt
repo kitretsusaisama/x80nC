@@ -1,1 +1,1 @@
-020623	2023-07-30T14:06:35	fix(store): add compat shim
+020624	2023-07-30T14:14:13	style(build): add missing null check
