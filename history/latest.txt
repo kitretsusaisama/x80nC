@@ -1,1 +1,1 @@
-020635	2023-07-30T17:14:25	refactor(runtime): pin dependency range
+020636	2023-07-30T17:28:30	fix(deps): add guard for stale cursor
