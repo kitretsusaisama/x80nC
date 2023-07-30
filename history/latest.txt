@@ -1,1 +1,1 @@
-020642	2023-07-30T18:38:26	docs(build): replace magic number with constant
+020643	2023-07-30T18:44:54	docs(store): pin dependency range
