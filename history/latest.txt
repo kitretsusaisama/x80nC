@@ -1,1 +1,1 @@
-020619	2023-07-30T13:17:07	feat(build): align naming with spec
+020620	2023-07-30T13:37:55	test(store): reduce allocation in hot loop
