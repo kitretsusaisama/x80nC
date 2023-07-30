@@ -1,1 +1,1 @@
-020645	2023-07-30T19:11:20	chore(build): verify checksum before write
+020646	2023-07-30T19:30:42	feat(config): add retry backoff to client
