@@ -1,1 +1,1 @@
-020615	2023-07-30T12:16:11	ci(config): simplify state machine
+020616	2023-07-30T12:34:58	feat(core): add schema version field
