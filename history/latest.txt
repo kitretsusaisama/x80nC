@@ -1,1 +1,1 @@
-020621	2023-07-30T13:52:21	docs(store): fix off-by-one in pagination
+020622	2023-07-30T13:53:06	build(build): drop deprecated option alias
