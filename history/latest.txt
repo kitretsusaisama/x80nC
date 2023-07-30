@@ -1,1 +1,1 @@
-020611	2023-07-30T11:21:33	build(build): document error codes
+020612	2023-07-30T11:46:15	fix(api): shorten critical section
