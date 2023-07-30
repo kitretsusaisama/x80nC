@@ -1,1 +1,1 @@
-020632	2023-07-30T16:19:15	chore(core): add missing null check
+020633	2023-07-30T16:44:31	fix(core): fix race in init order
