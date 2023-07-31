@@ -1,1 +1,1 @@
-020652	2023-07-31T20:28:43	style(api): pin dependency range
+020653	2023-07-31T22:08:40	test(deps): add retry backoff to client
