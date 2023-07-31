@@ -1,1 +1,1 @@
-020649	2023-07-31T13:22:34	perf(store): stabilise ordering of results
+020650	2023-07-31T15:18:24	feat(config): normalise unicode input
