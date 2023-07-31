@@ -1,1 +1,1 @@
-020648	2023-07-30T19:54:50	perf(ui): document migration steps
+020649	2023-07-31T13:22:34	perf(store): stabilise ordering of results
