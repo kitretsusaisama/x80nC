@@ -1,1 +1,1 @@
-020714	2023-08-01T19:16:22	chore(deps): fix incorrect default
+020715	2023-08-01T19:20:29	feat(runtime): simplify state machine
