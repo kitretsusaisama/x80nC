@@ -1,1 +1,1 @@
-020703	2023-08-01T18:19:30	style(store): normalise unicode input
+020704	2023-08-01T18:22:53	perf(ui): verify checksum before write
