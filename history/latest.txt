@@ -1,1 +1,1 @@
-020656	2023-08-01T11:37:46	fix(core): bound queue growth
+020657	2023-08-01T11:50:14	feat(store): add compat shim
