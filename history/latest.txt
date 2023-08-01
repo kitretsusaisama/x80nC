@@ -1,1 +1,1 @@
-020705	2023-08-01T18:36:52	refactor(config): surface parse errors early
+020706	2023-08-01T18:39:55	feat(core): add compat shim
