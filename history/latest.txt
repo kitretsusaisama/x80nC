@@ -1,1 +1,1 @@
-020668	2023-08-01T13:20:39	build(store): add guard for stale cursor
+020669	2023-08-01T13:24:01	fix(deps): avoid double close
