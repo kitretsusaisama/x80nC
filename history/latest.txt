@@ -1,1 +1,1 @@
-020701	2023-08-01T18:11:45	perf(deps): add integration fixture
+020702	2023-08-01T18:17:34	refactor(store): align naming with spec
