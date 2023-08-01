@@ -1,1 +1,1 @@
-020687	2023-08-01T15:48:29	feat(deps): verify checksum before write
+020688	2023-08-01T15:54:54	perf(core): add missing null check
