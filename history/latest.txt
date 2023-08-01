@@ -1,1 +1,1 @@
-020688	2023-08-01T15:54:54	perf(core): add missing null check
+020689	2023-08-01T16:05:00	style(store): replace magic number with constant
