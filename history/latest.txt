@@ -1,1 +1,1 @@
-020660	2023-08-01T12:14:11	test(cli): drop deprecated option alias
+020661	2023-08-01T12:25:03	docs(config): add bench for sort path
