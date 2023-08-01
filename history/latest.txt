@@ -1,1 +1,1 @@
-020654	2023-07-31T22:43:09	chore(runtime): split loader from parser
+020655	2023-08-01T11:29:25	test(cli): add regression test for parser
