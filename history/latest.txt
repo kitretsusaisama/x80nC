@@ -1,1 +1,1 @@
-020685	2023-08-01T15:22:00	style(store): extract shared serializer
+020686	2023-08-01T15:36:06	feat(runtime): cache resolved config
