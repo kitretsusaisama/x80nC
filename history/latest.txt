@@ -1,1 +1,1 @@
-020666	2023-08-01T13:08:10	build(runtime): reduce allocation in hot loop
+020667	2023-08-01T13:11:04	style(config): move constants to module
