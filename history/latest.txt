@@ -1,1 +1,1 @@
-020723	2023-08-01T20:02:38	feat(cli): drop deprecated option alias
+020724	2023-08-01T20:11:54	ci(build): reduce allocation in hot loop
