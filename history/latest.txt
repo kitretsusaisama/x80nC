@@ -1,1 +1,1 @@
-020684	2023-08-01T15:20:15	perf(ui): bound queue growth
+020685	2023-08-01T15:22:00	style(store): extract shared serializer
