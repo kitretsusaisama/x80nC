@@ -1,1 +1,1 @@
-020659	2023-08-01T12:04:28	perf(api): extract shared serializer
+020660	2023-08-01T12:14:11	test(cli): drop deprecated option alias
