@@ -1,1 +1,1 @@
-020690	2023-08-01T16:18:41	style(ui): batch writes before flush
+020691	2023-08-01T16:30:27	fix(store): add schema version field
