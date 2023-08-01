@@ -1,1 +1,1 @@
-020686	2023-08-01T15:36:06	feat(runtime): cache resolved config
+020687	2023-08-01T15:48:29	feat(deps): verify checksum before write
