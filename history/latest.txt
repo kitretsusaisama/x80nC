@@ -1,1 +1,1 @@
-020669	2023-08-01T13:24:01	fix(deps): avoid double close
+020670	2023-08-01T13:27:42	fix(docs): add regression test for parser
