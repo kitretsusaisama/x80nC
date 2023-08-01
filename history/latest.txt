@@ -1,1 +1,1 @@
-020677	2023-08-01T14:27:38	docs(docs): add structured log fields
+020678	2023-08-01T14:34:35	perf(core): cache resolved config
