@@ -1,1 +1,1 @@
-020724	2023-08-01T20:11:54	ci(build): reduce allocation in hot loop
+020725	2023-08-01T20:13:15	refactor(docs): add retry backoff to client
