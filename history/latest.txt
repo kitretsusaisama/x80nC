@@ -1,1 +1,1 @@
-020693	2023-08-01T16:49:09	test(config): extract shared serializer
+020694	2023-08-01T16:57:38	refactor(runtime): cache resolved config
