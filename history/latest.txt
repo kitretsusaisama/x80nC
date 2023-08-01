@@ -1,1 +1,1 @@
-020661	2023-08-01T12:25:03	docs(config): add bench for sort path
+020662	2023-08-01T12:33:18	chore(runtime): verify checksum before write
