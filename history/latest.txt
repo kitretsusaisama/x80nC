@@ -1,1 +1,1 @@
-020707	2023-08-01T18:42:09	perf(config): document migration steps
+020708	2023-08-01T18:45:48	chore(config): fix incorrect default
