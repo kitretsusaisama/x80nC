@@ -1,1 +1,1 @@
-020729	2023-08-01T20:47:59	perf(api): tighten input validation
+020730	2023-08-01T21:02:08	fix(core): add compat shim
