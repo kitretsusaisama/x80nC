@@ -1,1 +1,1 @@
-020691	2023-08-01T16:30:27	fix(store): add schema version field
+020692	2023-08-01T16:35:45	refactor(docs): add retry backoff to client
