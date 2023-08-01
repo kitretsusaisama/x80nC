@@ -1,1 +1,1 @@
-020655	2023-08-01T11:29:25	test(cli): add regression test for parser
+020656	2023-08-01T11:37:46	fix(core): bound queue growth
