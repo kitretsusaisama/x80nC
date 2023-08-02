@@ -1,1 +1,1 @@
-020766	2023-08-02T17:22:18	build(store): surface parse errors early
+020767	2023-08-02T17:44:19	docs(cli): add regression test for parser
