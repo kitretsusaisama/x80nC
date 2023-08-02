@@ -1,1 +1,1 @@
-020772	2023-08-02T18:59:57	test(runtime): add guard for stale cursor
+020773	2023-08-02T19:06:13	ci(build): guard against empty payload
