@@ -1,1 +1,1 @@
-020753	2023-08-02T14:28:45	ci(ui): document migration steps
+020754	2023-08-02T14:54:24	style(ui): surface parse errors early
