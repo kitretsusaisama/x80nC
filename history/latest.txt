@@ -1,1 +1,1 @@
-020743	2023-08-02T12:40:44	fix(ui): collapse duplicate helpers
+020744	2023-08-02T12:54:51	fix(ui): simplify state machine
