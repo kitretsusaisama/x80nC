@@ -1,1 +1,1 @@
-020756	2023-08-02T15:21:37	refactor(core): extract shared serializer
+020757	2023-08-02T15:45:19	ci(api): drop deprecated option alias
