@@ -1,1 +1,1 @@
-020740	2023-08-02T11:41:46	perf(store): simplify state machine
+020741	2023-08-02T12:07:07	refactor(build): simplify state machine
