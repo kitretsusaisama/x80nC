@@ -1,1 +1,1 @@
-020762	2023-08-02T16:17:48	docs(config): tighten input validation
+020763	2023-08-02T16:41:45	chore(cli): surface parse errors early
