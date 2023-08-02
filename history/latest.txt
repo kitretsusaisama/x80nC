@@ -1,1 +1,1 @@
-020759	2023-08-02T16:00:18	perf(ui): replace magic number with constant
+020760	2023-08-02T16:14:21	style(runtime): document error codes
