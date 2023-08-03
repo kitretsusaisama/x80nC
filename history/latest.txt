@@ -1,1 +1,1 @@
-020788	2023-08-03T14:07:56	perf(ui): fix race in init order
+020789	2023-08-03T14:25:51	chore(runtime): add regression test for parser
