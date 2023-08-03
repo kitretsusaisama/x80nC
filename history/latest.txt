@@ -1,1 +1,1 @@
-020812	2023-08-03T21:25:25	feat(core): add schema version field
+020813	2023-08-03T21:55:00	refactor(docs): add timeout to outbound call
