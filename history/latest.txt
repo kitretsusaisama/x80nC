@@ -1,1 +1,1 @@
-020791	2023-08-03T14:53:38	feat(api): split loader from parser
+020792	2023-08-03T15:12:49	docs(config): add compat shim
