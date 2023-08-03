@@ -1,1 +1,1 @@
-020801	2023-08-03T17:36:13	chore(core): add timeout to outbound call
+020802	2023-08-03T18:01:07	feat(core): verify checksum before write
