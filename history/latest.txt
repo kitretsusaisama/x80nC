@@ -1,1 +1,1 @@
-020779	2023-08-03T10:57:54	docs(deps): add missing null check
+020780	2023-08-03T11:28:13	docs(config): make shutdown idempotent
