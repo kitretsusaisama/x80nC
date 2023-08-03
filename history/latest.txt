@@ -1,1 +1,1 @@
-020787	2023-08-03T13:41:08	chore(runtime): pin dependency range
+020788	2023-08-03T14:07:56	perf(ui): fix race in init order
