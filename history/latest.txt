@@ -1,1 +1,1 @@
-020804	2023-08-03T18:41:03	refactor(store): extract shared serializer
+020805	2023-08-03T18:41:48	perf(core): add regression test for parser
