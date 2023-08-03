@@ -1,1 +1,1 @@
-020814	2023-08-03T22:25:44	fix(config): simplify state machine
+020815	2023-08-03T22:35:44	feat(cli): fix incorrect default
