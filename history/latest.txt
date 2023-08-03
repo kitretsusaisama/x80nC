@@ -1,1 +1,1 @@
-020785	2023-08-03T13:07:19	perf(cli): make shutdown idempotent
+020786	2023-08-03T13:19:21	build(cli): bound queue growth
