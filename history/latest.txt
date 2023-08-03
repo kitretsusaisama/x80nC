@@ -1,1 +1,1 @@
-020796	2023-08-03T16:10:36	docs(ui): pin dependency range
+020797	2023-08-03T16:15:50	style(runtime): extract shared serializer
