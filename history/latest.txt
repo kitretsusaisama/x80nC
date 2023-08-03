@@ -1,1 +1,1 @@
-020802	2023-08-03T18:01:07	feat(core): verify checksum before write
+020803	2023-08-03T18:15:15	fix(ui): move constants to module
