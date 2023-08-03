@@ -1,1 +1,1 @@
-020778	2023-08-02T20:02:28	build(cli): add regression test for parser
+020779	2023-08-03T10:57:54	docs(deps): add missing null check
