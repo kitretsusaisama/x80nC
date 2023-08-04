@@ -1,1 +1,1 @@
-020819	2023-08-04T12:39:49	docs(build): replace magic number with constant
+020820	2023-08-04T13:23:34	build(config): add compat shim
