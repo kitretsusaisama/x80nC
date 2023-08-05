@@ -1,1 +1,1 @@
-020827	2023-08-05T11:50:09	fix(deps): make shutdown idempotent
+020828	2023-08-05T13:06:28	docs(core): document error codes
