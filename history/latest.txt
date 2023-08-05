@@ -1,1 +1,1 @@
-020825	2023-08-05T10:45:31	build(ui): add regression test for parser
+020826	2023-08-05T10:56:31	chore(store): add guard for stale cursor
