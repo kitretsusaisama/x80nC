@@ -1,1 +1,1 @@
-020845	2023-08-06T15:26:08	perf(store): replace magic number with constant
+020846	2023-08-06T15:36:08	docs(build): pin dependency range
