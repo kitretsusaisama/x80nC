@@ -1,1 +1,1 @@
-020835	2023-08-05T21:38:54	docs(cli): shorten critical section
+020836	2023-08-06T12:16:36	perf(ui): add compat shim
