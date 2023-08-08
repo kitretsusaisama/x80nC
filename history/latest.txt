@@ -1,1 +1,1 @@
-020938	2023-08-08T20:54:10	style(store): add missing null check
+020939	2023-08-08T20:57:50	test(config): tighten input validation
