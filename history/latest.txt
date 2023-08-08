@@ -1,1 +1,1 @@
-020933	2023-08-08T20:25:40	test(core): align naming with spec
+020934	2023-08-08T20:37:01	perf(config): add missing null check
