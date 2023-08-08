@@ -1,1 +1,1 @@
-020931	2023-08-08T20:10:13	test(build): reduce allocation in hot loop
+020932	2023-08-08T20:18:18	fix(build): simplify state machine
