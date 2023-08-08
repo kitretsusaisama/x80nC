@@ -1,1 +1,1 @@
-020889	2023-08-08T15:00:00	feat(build): split loader from parser
+020890	2023-08-08T15:05:48	feat(config): add regression test for parser
