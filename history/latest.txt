@@ -1,1 +1,1 @@
-020948	2023-08-08T22:08:28	build(cli): document migration steps
+020949	2023-08-08T22:10:45	docs(api): guard against empty payload
