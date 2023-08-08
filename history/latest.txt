@@ -1,1 +1,1 @@
-020899	2023-08-08T15:55:40	ci(deps): align naming with spec
+020900	2023-08-08T16:08:49	style(config): fix off-by-one in pagination
