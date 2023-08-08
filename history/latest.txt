@@ -1,1 +1,1 @@
-020871	2023-08-08T12:14:39	feat(runtime): add schema version field
+020872	2023-08-08T12:19:07	feat(runtime): fix incorrect default
