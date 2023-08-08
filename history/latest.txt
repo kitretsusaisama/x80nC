@@ -1,1 +1,1 @@
-020909	2023-08-08T17:18:42	docs(api): reduce allocation in hot loop
+020910	2023-08-08T17:28:13	chore(runtime): move constants to module
