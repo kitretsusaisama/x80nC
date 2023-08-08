@@ -1,1 +1,1 @@
-020882	2023-08-08T14:01:05	test(core): align naming with spec
+020883	2023-08-08T14:14:39	fix(build): guard against empty payload
