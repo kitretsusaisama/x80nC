@@ -1,1 +1,1 @@
-020870	2023-08-07T21:10:15	docs(build): reduce allocation in hot loop
+020871	2023-08-08T12:14:39	feat(runtime): add schema version field
