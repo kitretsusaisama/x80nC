@@ -1,1 +1,1 @@
-020907	2023-08-08T17:06:24	fix(deps): add structured log fields
+020908	2023-08-08T17:14:00	fix(core): surface parse errors early
