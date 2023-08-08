@@ -1,1 +1,1 @@
-020890	2023-08-08T15:05:48	feat(config): add regression test for parser
+020891	2023-08-08T15:06:41	perf(ui): drop deprecated option alias
