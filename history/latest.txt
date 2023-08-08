@@ -1,1 +1,1 @@
-020885	2023-08-08T14:30:03	test(build): shorten critical section
+020886	2023-08-08T14:35:26	build(deps): add integration fixture
