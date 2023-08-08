@@ -1,1 +1,1 @@
-020897	2023-08-08T15:45:00	fix(ui): harden path normalisation
+020898	2023-08-08T15:53:21	refactor(docs): make shutdown idempotent
