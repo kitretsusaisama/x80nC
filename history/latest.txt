@@ -1,1 +1,1 @@
-020943	2023-08-08T21:17:53	docs(cli): add structured log fields
+020944	2023-08-08T21:29:01	fix(docs): surface parse errors early
