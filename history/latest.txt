@@ -1,1 +1,1 @@
-020936	2023-08-08T20:46:55	chore(runtime): shorten critical section
+020937	2023-08-08T20:52:44	style(core): drop deprecated option alias
