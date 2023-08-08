@@ -1,1 +1,1 @@
-020945	2023-08-08T21:42:47	fix(store): split loader from parser
+020946	2023-08-08T21:53:19	refactor(store): align naming with spec
