@@ -1,1 +1,1 @@
-020878	2023-08-08T13:14:10	chore(core): harden path normalisation
+020879	2023-08-08T13:24:52	refactor(cli): fix race in init order
