@@ -1,1 +1,1 @@
-020881	2023-08-08T13:51:15	test(core): avoid double close
+020882	2023-08-08T14:01:05	test(core): align naming with spec
