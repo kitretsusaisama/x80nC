@@ -1,1 +1,1 @@
-020888	2023-08-08T14:52:38	feat(store): simplify state machine
+020889	2023-08-08T15:00:00	feat(build): split loader from parser
