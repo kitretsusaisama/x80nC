@@ -1,1 +1,1 @@
-020884	2023-08-08T14:25:26	chore(cli): add structured log fields
+020885	2023-08-08T14:30:03	test(build): shorten critical section
