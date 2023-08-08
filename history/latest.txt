@@ -1,1 +1,1 @@
-020928	2023-08-08T19:45:55	refactor(ui): split loader from parser
+020929	2023-08-08T19:54:18	chore(runtime): replace magic number with constant
