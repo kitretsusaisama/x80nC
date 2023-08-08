@@ -1,1 +1,1 @@
-020873	2023-08-08T12:24:16	chore(api): add schema version field
+020874	2023-08-08T12:27:15	perf(config): harden path normalisation
