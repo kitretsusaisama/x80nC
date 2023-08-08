@@ -1,1 +1,1 @@
-020887	2023-08-08T14:44:46	refactor(cli): fix incorrect default
+020888	2023-08-08T14:52:38	feat(store): simplify state machine
