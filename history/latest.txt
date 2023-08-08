@@ -1,1 +1,1 @@
-020916	2023-08-08T18:07:19	ci(api): verify checksum before write
+020917	2023-08-08T18:11:18	fix(docs): add missing null check
