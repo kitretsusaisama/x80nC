@@ -1,1 +1,1 @@
-020883	2023-08-08T14:14:39	fix(build): guard against empty payload
+020884	2023-08-08T14:25:26	chore(cli): add structured log fields
