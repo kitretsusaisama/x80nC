@@ -1,1 +1,1 @@
-020979	2023-08-09T15:44:44	test(docs): verify checksum before write
+020980	2023-08-09T15:46:29	perf(core): reduce allocation in hot loop
