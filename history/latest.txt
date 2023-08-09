@@ -1,1 +1,1 @@
-020960	2023-08-09T14:12:04	ci(core): avoid double close
+020961	2023-08-09T14:17:27	ci(docs): simplify state machine
