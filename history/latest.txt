@@ -1,1 +1,1 @@
-020988	2023-08-09T16:07:53	perf(core): pin dependency range
+020989	2023-08-09T16:10:05	chore(build): fix off-by-one in pagination
