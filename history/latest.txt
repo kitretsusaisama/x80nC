@@ -1,1 +1,1 @@
-020974	2023-08-09T15:18:07	perf(store): reduce allocation in hot loop
+020975	2023-08-09T15:22:05	style(runtime): add regression test for parser
