@@ -1,1 +1,1 @@
-020977	2023-08-09T15:33:45	docs(config): document error codes
+020978	2023-08-09T15:41:03	fix(store): batch writes before flush

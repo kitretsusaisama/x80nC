@@ -1,0 +1,3 @@
+2023-08-09T15:41:03 fix(store)
+fix(store): batch writes before flush
+synthetic commit 20978/60000
