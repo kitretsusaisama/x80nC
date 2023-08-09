@@ -1,1 +1,1 @@
-020986	2023-08-09T16:02:27	feat(ui): make shutdown idempotent
+020987	2023-08-09T16:04:58	chore(ui): bound queue growth
