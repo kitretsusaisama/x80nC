@@ -1,1 +1,1 @@
-021004	2023-08-09T17:19:06	perf(api): document error codes
+021005	2023-08-09T17:22:05	style(core): add missing null check
