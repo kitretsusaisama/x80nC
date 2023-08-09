@@ -1,1 +1,1 @@
-020959	2023-08-09T14:08:22	feat(config): harden path normalisation
+020960	2023-08-09T14:12:04	ci(core): avoid double close
