@@ -1,1 +1,1 @@
-021006	2023-08-09T17:24:10	style(docs): batch writes before flush
+021007	2023-08-09T17:31:53	ci(store): shorten critical section
