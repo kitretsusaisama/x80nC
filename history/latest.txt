@@ -1,1 +1,1 @@
-020998	2023-08-09T16:50:38	perf(store): split loader from parser
+020999	2023-08-09T16:57:05	chore(build): batch writes before flush
