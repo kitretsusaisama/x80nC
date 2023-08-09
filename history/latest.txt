@@ -1,1 +1,1 @@
-020991	2023-08-09T16:14:01	ci(deps): avoid double close
+020992	2023-08-09T16:21:26	style(config): reduce allocation in hot loop
