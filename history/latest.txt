@@ -1,1 +1,1 @@
-020983	2023-08-09T15:55:05	chore(api): fix race in init order
+020984	2023-08-09T15:56:19	test(cli): add integration fixture
