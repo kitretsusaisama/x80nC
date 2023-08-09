@@ -1,1 +1,1 @@
-020980	2023-08-09T15:46:29	perf(core): reduce allocation in hot loop
+020981	2023-08-09T15:48:48	docs(cli): add regression test for parser
