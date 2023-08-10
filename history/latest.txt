@@ -1,1 +1,1 @@
-021023	2023-08-10T15:49:41	build(store): add structured log fields
+021024	2023-08-10T16:11:50	build(config): add guard for stale cursor
