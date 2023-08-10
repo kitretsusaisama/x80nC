@@ -1,1 +1,1 @@
-021024	2023-08-10T16:11:50	build(config): add guard for stale cursor
+021025	2023-08-10T16:16:50	docs(build): split loader from parser
