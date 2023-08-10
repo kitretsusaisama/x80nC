@@ -1,1 +1,1 @@
-021025	2023-08-10T16:16:50	docs(build): split loader from parser
+021026	2023-08-10T17:12:05	style(core): drop deprecated option alias
