@@ -1,1 +1,1 @@
-021022	2023-08-10T14:56:12	build(build): surface parse errors early
+021023	2023-08-10T15:49:41	build(store): add structured log fields
