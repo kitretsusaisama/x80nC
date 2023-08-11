@@ -1,1 +1,1 @@
-021036	2023-08-11T19:23:20	build(runtime): add regression test for parser
+021037	2023-08-11T20:00:28	feat(cli): add guard for stale cursor
