@@ -1,1 +1,1 @@
-021033	2023-08-11T16:24:21	build(config): add compat shim
+021034	2023-08-11T18:27:39	docs(store): bound queue growth
