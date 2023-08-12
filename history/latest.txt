@@ -1,1 +1,1 @@
-021038	2023-08-12T10:04:38	fix(core): harden path normalisation
+021039	2023-08-12T12:45:42	fix(ui): add guard for stale cursor
