@@ -1,1 +1,1 @@
-021037	2023-08-11T20:00:28	feat(cli): add guard for stale cursor
+021038	2023-08-12T10:04:38	fix(core): harden path normalisation
