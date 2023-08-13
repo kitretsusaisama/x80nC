@@ -1,1 +1,1 @@
-021069	2023-08-13T14:35:38	style(runtime): add guard for stale cursor
+021070	2023-08-13T14:38:32	refactor(runtime): verify checksum before write
