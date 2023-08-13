@@ -1,1 +1,1 @@
-021075	2023-08-13T15:23:39	ci(cli): add compat shim
+021076	2023-08-13T15:29:52	docs(build): extract shared serializer
