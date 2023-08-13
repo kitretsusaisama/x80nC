@@ -1,1 +1,1 @@
-021074	2023-08-13T15:10:56	test(deps): replace magic number with constant
+021075	2023-08-13T15:23:39	ci(cli): add compat shim
