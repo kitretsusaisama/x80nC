@@ -1,1 +1,1 @@
-021077	2023-08-13T15:41:36	feat(ui): add compat shim
+021078	2023-08-13T15:57:51	fix(core): fix race in init order
