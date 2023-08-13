@@ -1,1 +1,1 @@
-021062	2023-08-13T13:04:39	fix(build): add missing null check
+021063	2023-08-13T13:19:23	style(config): extract shared serializer
