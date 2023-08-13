@@ -1,1 +1,1 @@
-021057	2023-08-13T12:17:58	feat(cli): surface parse errors early
+021058	2023-08-13T12:29:25	refactor(build): fix incorrect default
