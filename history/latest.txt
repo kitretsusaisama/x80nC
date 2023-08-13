@@ -1,1 +1,1 @@
-021071	2023-08-13T14:41:08	ci(runtime): shorten critical section
+021072	2023-08-13T14:51:09	docs(core): reduce allocation in hot loop
