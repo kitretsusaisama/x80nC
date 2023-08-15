@@ -1,1 +1,1 @@
-021116	2023-08-15T12:50:12	docs(cli): align naming with spec
+021117	2023-08-15T12:56:00	chore(cli): add retry backoff to client
