@@ -1,1 +1,1 @@
-021115	2023-08-15T12:41:02	feat(build): extract shared serializer
+021116	2023-08-15T12:50:12	docs(cli): align naming with spec
