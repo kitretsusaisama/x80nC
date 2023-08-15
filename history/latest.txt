@@ -1,1 +1,1 @@
-021147	2023-08-15T17:49:10	feat(ui): add compat shim
+021148	2023-08-15T17:57:10	feat(build): verify checksum before write
