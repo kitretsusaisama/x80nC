@@ -1,1 +1,1 @@
-021164	2023-08-15T20:53:06	fix(deps): move constants to module
+021165	2023-08-15T21:01:55	build(core): simplify state machine
