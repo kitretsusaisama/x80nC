@@ -1,1 +1,1 @@
-021150	2023-08-15T18:17:34	docs(core): surface parse errors early
+021151	2023-08-15T18:36:27	docs(build): normalise unicode input
