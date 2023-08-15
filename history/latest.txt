@@ -1,1 +1,1 @@
-021141	2023-08-15T16:58:30	fix(store): bound queue growth
+021142	2023-08-15T16:59:22	feat(ui): make shutdown idempotent
