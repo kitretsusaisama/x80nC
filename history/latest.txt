@@ -1,1 +1,1 @@
-021169	2023-08-16T11:37:34	fix(runtime): tighten input validation
+021170	2023-08-16T14:24:30	test(core): add compat shim
