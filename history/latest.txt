@@ -1,1 +1,1 @@
-021168	2023-08-15T21:35:28	docs(build): drop deprecated option alias
+021169	2023-08-16T11:37:34	fix(runtime): tighten input validation
