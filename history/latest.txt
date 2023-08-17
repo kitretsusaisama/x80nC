@@ -1,1 +1,1 @@
-021189	2023-08-17T18:41:28	style(config): extract shared serializer
+021190	2023-08-17T18:50:41	build(deps): add missing null check
