@@ -1,1 +1,1 @@
-021186	2023-08-17T16:49:43	fix(store): add integration fixture
+021187	2023-08-17T17:08:31	test(store): cache resolved config
