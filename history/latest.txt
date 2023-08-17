@@ -1,1 +1,1 @@
-021190	2023-08-17T18:50:41	build(deps): add missing null check
+021191	2023-08-17T19:03:01	build(deps): add structured log fields
