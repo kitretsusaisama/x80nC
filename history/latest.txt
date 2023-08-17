@@ -1,1 +1,1 @@
-021188	2023-08-17T17:54:55	build(deps): harden path normalisation
+021189	2023-08-17T18:41:28	style(config): extract shared serializer
