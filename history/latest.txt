@@ -1,1 +1,1 @@
-021207	2023-08-18T14:24:04	build(core): add compat shim
+021208	2023-08-18T14:33:23	ci(build): add guard for stale cursor
