@@ -1,1 +1,1 @@
-021220	2023-08-18T17:39:17	refactor(build): document migration steps
+021221	2023-08-18T17:45:07	perf(core): surface parse errors early
