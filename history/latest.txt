@@ -1,1 +1,1 @@
-021256	2023-08-19T19:35:14	chore(store): document error codes
+021257	2023-08-19T19:53:04	chore(core): drop deprecated option alias
