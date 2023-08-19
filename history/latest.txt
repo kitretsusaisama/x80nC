@@ -1,1 +1,1 @@
-021238	2023-08-19T15:17:54	perf(cli): verify checksum before write
+021239	2023-08-19T15:26:11	test(core): verify checksum before write
