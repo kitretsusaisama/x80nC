@@ -1,1 +1,1 @@
-021235	2023-08-19T14:43:47	ci(core): stabilise ordering of results
+021236	2023-08-19T15:02:56	build(ui): shorten critical section
