@@ -1,1 +1,1 @@
-021245	2023-08-19T16:56:10	chore(core): move constants to module
+021246	2023-08-19T17:00:15	build(deps): add timeout to outbound call
