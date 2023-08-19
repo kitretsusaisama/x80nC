@@ -1,1 +1,1 @@
-021266	2023-08-19T21:35:54	chore(core): bound queue growth
+021267	2023-08-19T21:41:04	perf(core): add regression test for parser
