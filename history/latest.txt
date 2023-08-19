@@ -1,1 +1,1 @@
-021229	2023-08-19T13:38:24	refactor(cli): stabilise ordering of results
+021230	2023-08-19T13:42:52	build(store): cache resolved config
