@@ -1,1 +1,1 @@
-021257	2023-08-19T19:53:04	chore(core): drop deprecated option alias
+021258	2023-08-19T19:55:44	chore(runtime): simplify state machine
