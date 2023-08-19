@@ -1,1 +1,1 @@
-021250	2023-08-19T17:53:33	chore(cli): add structured log fields
+021251	2023-08-19T18:01:22	docs(api): replace magic number with constant
