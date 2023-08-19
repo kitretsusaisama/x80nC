@@ -1,1 +1,1 @@
-021249	2023-08-19T17:48:34	perf(cli): surface parse errors early
+021250	2023-08-19T17:53:33	chore(cli): add structured log fields
