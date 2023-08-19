@@ -1,1 +1,1 @@
-021264	2023-08-19T21:20:19	build(build): add missing null check
+021265	2023-08-19T21:32:21	refactor(store): add guard for stale cursor
