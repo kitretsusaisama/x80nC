@@ -1,1 +1,1 @@
-021265	2023-08-19T21:32:21	refactor(store): add guard for stale cursor
+021266	2023-08-19T21:35:54	chore(core): bound queue growth
