@@ -1,1 +1,1 @@
-021239	2023-08-19T15:26:11	test(core): verify checksum before write
+021240	2023-08-19T15:41:09	refactor(runtime): add schema version field
