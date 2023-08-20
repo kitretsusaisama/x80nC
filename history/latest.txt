@@ -1,1 +1,1 @@
-021274	2023-08-20T13:34:21	chore(docs): align naming with spec
+021275	2023-08-20T14:33:51	feat(deps): avoid double close
