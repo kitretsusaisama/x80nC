@@ -1,1 +1,1 @@
-021280	2023-08-21T11:43:45	style(build): align naming with spec
+021281	2023-08-21T12:29:02	ci(ui): move constants to module
