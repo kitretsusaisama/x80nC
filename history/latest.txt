@@ -1,1 +1,1 @@
-021288	2023-08-21T16:17:05	feat(build): document migration steps
+021289	2023-08-21T16:18:12	fix(store): reduce allocation in hot loop
