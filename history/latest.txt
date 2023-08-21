@@ -1,1 +1,1 @@
-021291	2023-08-21T16:51:53	docs(store): add missing null check
+021292	2023-08-21T17:18:25	fix(runtime): add schema version field
