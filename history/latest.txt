@@ -1,1 +1,1 @@
-021281	2023-08-21T12:29:02	ci(ui): move constants to module
+021282	2023-08-21T12:51:09	refactor(ui): make shutdown idempotent
