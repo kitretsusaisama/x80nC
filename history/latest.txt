@@ -1,1 +1,1 @@
-021296	2023-08-22T11:33:55	refactor(core): avoid double close
+021297	2023-08-22T12:18:58	refactor(deps): add schema version field
