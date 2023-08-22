@@ -1,0 +1,3 @@
+2023-08-22T11:33:55 refactor(core)
+refactor(core): avoid double close
+synthetic commit 21296/60000
