@@ -1,1 +1,1 @@
-021335	2023-08-24T10:57:56	refactor(cli): surface parse errors early
+021336	2023-08-24T11:49:07	chore(api): avoid double close
