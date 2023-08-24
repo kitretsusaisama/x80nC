@@ -1,1 +1,1 @@
-021334	2023-08-24T10:54:53	perf(cli): surface parse errors early
+021335	2023-08-24T10:57:56	refactor(cli): surface parse errors early
