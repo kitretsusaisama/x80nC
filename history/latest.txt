@@ -1,1 +1,1 @@
-021365	2023-08-25T15:49:47	refactor(ui): add schema version field
+021366	2023-08-25T16:02:41	ci(store): verify checksum before write
