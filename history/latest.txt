@@ -1,1 +1,1 @@
-021372	2023-08-25T17:28:09	perf(ui): avoid double close
+021373	2023-08-25T17:29:39	style(ui): batch writes before flush
