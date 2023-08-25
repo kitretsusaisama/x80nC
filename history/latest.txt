@@ -1,1 +1,1 @@
-021363	2023-08-25T15:15:21	style(api): batch writes before flush
+021364	2023-08-25T15:23:51	feat(docs): reduce allocation in hot loop
