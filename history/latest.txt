@@ -1,1 +1,1 @@
-021360	2023-08-25T14:16:37	feat(config): add schema version field
+021361	2023-08-25T14:27:02	docs(deps): document error codes
