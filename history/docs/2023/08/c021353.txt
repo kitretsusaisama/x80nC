@@ -1,0 +1,3 @@
+2023-08-25T12:37:25 docs(runtime)
+docs(runtime): reduce allocation in hot loop
+synthetic commit 21353/60000
