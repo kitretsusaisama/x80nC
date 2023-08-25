@@ -1,1 +1,1 @@
-021358	2023-08-25T13:38:05	fix(store): stabilise ordering of results
+021359	2023-08-25T14:04:26	docs(store): document migration steps
