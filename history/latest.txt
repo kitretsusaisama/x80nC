@@ -1,1 +1,1 @@
-021401	2023-08-26T13:32:35	chore(docs): extract shared serializer
+021402	2023-08-26T13:42:40	perf(core): add retry backoff to client
