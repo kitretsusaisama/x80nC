@@ -1,1 +1,1 @@
-021440	2023-08-26T19:15:34	style(store): add structured log fields
+021441	2023-08-26T19:25:26	test(ui): make shutdown idempotent
