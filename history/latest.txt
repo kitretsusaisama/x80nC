@@ -1,1 +1,1 @@
-021376	2023-08-26T10:02:22	feat(deps): avoid double close
+021377	2023-08-26T10:07:05	build(core): add guard for stale cursor
