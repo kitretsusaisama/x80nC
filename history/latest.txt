@@ -1,1 +1,1 @@
-021406	2023-08-26T14:20:20	test(config): make shutdown idempotent
+021407	2023-08-26T14:31:55	feat(store): batch writes before flush
