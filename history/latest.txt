@@ -1,1 +1,1 @@
-021454	2023-08-26T21:21:01	style(docs): tighten input validation
+021455	2023-08-26T21:23:09	perf(runtime): replace magic number with constant
