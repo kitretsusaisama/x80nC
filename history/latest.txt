@@ -1,1 +1,1 @@
-021400	2023-08-26T13:25:43	chore(core): pin dependency range
+021401	2023-08-26T13:32:35	chore(docs): extract shared serializer
