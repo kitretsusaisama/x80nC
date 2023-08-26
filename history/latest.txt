@@ -1,1 +1,1 @@
-021437	2023-08-26T18:48:01	fix(docs): add bench for sort path
+021438	2023-08-26T18:49:18	perf(cli): document migration steps
