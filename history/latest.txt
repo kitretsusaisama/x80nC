@@ -1,1 +1,1 @@
-021450	2023-08-26T20:46:10	build(runtime): document error codes
+021451	2023-08-26T20:56:38	style(build): reduce allocation in hot loop
