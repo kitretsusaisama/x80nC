@@ -1,1 +1,1 @@
-021466	2023-08-28T15:03:51	chore(config): make shutdown idempotent
+021467	2023-08-28T18:19:18	refactor(ui): fix incorrect default
