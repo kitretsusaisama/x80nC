@@ -1,1 +1,1 @@
-021465	2023-08-28T13:04:05	fix(runtime): document migration steps
+021466	2023-08-28T15:03:51	chore(config): make shutdown idempotent
