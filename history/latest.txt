@@ -1,1 +1,1 @@
-021463	2023-08-27T19:27:32	ci(cli): normalise unicode input
+021464	2023-08-28T11:57:56	chore(cli): add missing null check
