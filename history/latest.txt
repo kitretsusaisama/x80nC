@@ -1,1 +1,1 @@
-021496	2023-08-29T18:48:09	refactor(build): avoid double close
+021497	2023-08-29T19:09:35	perf(api): bound queue growth
