@@ -1,1 +1,1 @@
-021504	2023-08-29T20:25:01	perf(api): add retry backoff to client
+021505	2023-08-29T20:34:16	style(cli): add missing null check
