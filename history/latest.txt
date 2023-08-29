@@ -1,1 +1,1 @@
-021493	2023-08-29T18:13:22	chore(api): guard against empty payload
+021494	2023-08-29T18:23:19	refactor(core): stabilise ordering of results
