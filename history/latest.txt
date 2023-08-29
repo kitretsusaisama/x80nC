@@ -1,1 +1,1 @@
-021477	2023-08-29T14:36:14	test(build): add regression test for parser
+021478	2023-08-29T14:56:01	chore(runtime): extract shared serializer
