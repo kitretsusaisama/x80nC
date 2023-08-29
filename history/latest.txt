@@ -1,1 +1,1 @@
-021476	2023-08-29T14:17:30	chore(build): align naming with spec
+021477	2023-08-29T14:36:14	test(build): add regression test for parser
