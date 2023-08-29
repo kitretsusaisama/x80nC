@@ -1,1 +1,1 @@
-021478	2023-08-29T14:56:01	chore(runtime): extract shared serializer
+021479	2023-08-29T15:11:12	docs(cli): add guard for stale cursor
