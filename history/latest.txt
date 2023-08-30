@@ -1,1 +1,1 @@
-021516	2023-08-30T13:04:33	refactor(config): align naming with spec
+021517	2023-08-30T13:11:50	docs(api): extract shared serializer
