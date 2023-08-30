@@ -1,1 +1,1 @@
-021526	2023-08-30T15:27:48	build(store): drop deprecated option alias
+021527	2023-08-30T15:49:53	style(cli): add integration fixture
