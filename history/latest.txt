@@ -1,1 +1,1 @@
-021519	2023-08-30T13:29:02	docs(core): pin dependency range
+021520	2023-08-30T13:32:39	style(config): add missing null check
