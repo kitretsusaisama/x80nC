@@ -1,1 +1,1 @@
-021529	2023-08-30T16:09:09	feat(cli): collapse duplicate helpers
+021530	2023-08-30T16:13:37	style(docs): drop deprecated option alias
