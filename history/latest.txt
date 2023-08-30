@@ -1,1 +1,1 @@
-021512	2023-08-30T11:44:14	ci(ui): reduce allocation in hot loop
+021513	2023-08-30T12:10:33	ci(docs): extract shared serializer
