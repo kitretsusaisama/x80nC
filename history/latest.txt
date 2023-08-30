@@ -1,1 +1,1 @@
-021524	2023-08-30T14:58:17	chore(cli): harden path normalisation
+021525	2023-08-30T15:14:01	style(deps): tighten input validation
