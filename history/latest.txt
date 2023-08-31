@@ -1,1 +1,1 @@
-021559	2023-08-31T15:38:05	build(api): collapse duplicate helpers
+021560	2023-08-31T15:59:42	style(build): simplify state machine
