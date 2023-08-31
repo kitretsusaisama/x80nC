@@ -1,1 +1,1 @@
-021550	2023-08-31T13:30:48	test(store): collapse duplicate helpers
+021551	2023-08-31T13:54:46	perf(ui): shorten critical section
