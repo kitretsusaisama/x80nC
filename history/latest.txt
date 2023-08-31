@@ -1,1 +1,1 @@
-021538	2023-08-30T18:33:38	build(build): add guard for stale cursor
+021539	2023-08-31T11:20:29	test(cli): add missing null check
