@@ -1,1 +1,1 @@
-021578	2023-08-31T19:30:36	build(docs): add compat shim
+021579	2023-08-31T19:52:48	ci(config): normalise unicode input
