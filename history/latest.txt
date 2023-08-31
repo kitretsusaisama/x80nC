@@ -1,1 +1,1 @@
-021565	2023-08-31T17:06:21	style(ui): reduce allocation in hot loop
+021566	2023-08-31T17:12:05	refactor(runtime): simplify state machine
