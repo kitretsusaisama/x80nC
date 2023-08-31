@@ -1,1 +1,1 @@
-021539	2023-08-31T11:20:29	test(cli): add missing null check
+021540	2023-08-31T11:23:56	build(runtime): add structured log fields
