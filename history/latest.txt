@@ -1,1 +1,1 @@
-021582	2023-08-31T20:43:36	fix(core): tighten input validation
+021583	2023-08-31T20:47:42	feat(config): shorten critical section
