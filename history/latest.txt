@@ -1,1 +1,1 @@
-021592	2023-09-01T09:58:55	feat(core): align naming with spec
+021593	2023-09-01T10:09:58	refactor(store): remove dead branch
