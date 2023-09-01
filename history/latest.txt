@@ -1,1 +1,1 @@
-021597	2023-09-01T10:44:10	perf(cli): extract shared serializer
+021598	2023-09-01T11:00:37	fix(deps): add schema version field
