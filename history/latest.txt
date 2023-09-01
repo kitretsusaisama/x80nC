@@ -1,1 +1,1 @@
-021591	2023-09-01T09:45:31	ci(config): replace magic number with constant
+021592	2023-09-01T09:58:55	feat(core): align naming with spec
