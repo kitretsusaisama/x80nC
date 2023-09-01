@@ -1,1 +1,1 @@
-021634	2023-09-01T16:22:40	refactor(config): surface parse errors early
+021635	2023-09-01T16:33:03	build(ui): add regression test for parser
