@@ -1,1 +1,1 @@
-021589	2023-09-01T09:30:59	perf(core): move constants to module
+021590	2023-09-01T09:42:41	ci(cli): pin dependency range
