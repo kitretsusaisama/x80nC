@@ -1,1 +1,1 @@
-021633	2023-09-01T16:06:42	refactor(cli): document migration steps
+021634	2023-09-01T16:22:40	refactor(config): surface parse errors early

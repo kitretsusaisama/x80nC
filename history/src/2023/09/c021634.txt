@@ -1,0 +1,3 @@
+2023-09-01T16:22:40 refactor(config)
+refactor(config): surface parse errors early
+synthetic commit 21634/60000
