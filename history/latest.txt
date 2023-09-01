@@ -1,1 +1,1 @@
-021590	2023-09-01T09:42:41	ci(cli): pin dependency range
+021591	2023-09-01T09:45:31	ci(config): replace magic number with constant
