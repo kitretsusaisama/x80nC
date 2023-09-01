@@ -1,1 +1,1 @@
-021629	2023-09-01T15:33:29	chore(api): normalise unicode input
+021630	2023-09-01T15:42:24	refactor(store): cache resolved config
