@@ -1,1 +1,1 @@
-021614	2023-09-01T12:53:29	fix(core): add timeout to outbound call
+021615	2023-09-01T13:02:41	feat(core): surface parse errors early
