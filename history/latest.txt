@@ -1,1 +1,1 @@
-021627	2023-09-01T15:10:09	fix(ui): add timeout to outbound call
+021628	2023-09-01T15:24:33	style(build): surface parse errors early
