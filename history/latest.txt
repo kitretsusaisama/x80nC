@@ -1,1 +1,1 @@
-021586	2023-09-01T09:06:39	chore(store): reduce allocation in hot loop
+021587	2023-09-01T09:21:30	fix(cli): add regression test for parser
