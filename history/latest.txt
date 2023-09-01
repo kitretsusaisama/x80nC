@@ -1,1 +1,1 @@
-021609	2023-09-01T12:03:44	style(ui): surface parse errors early
+021610	2023-09-01T12:09:32	test(runtime): reduce allocation in hot loop
