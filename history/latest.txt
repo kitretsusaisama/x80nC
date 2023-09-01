@@ -1,1 +1,1 @@
-021596	2023-09-01T10:33:01	style(store): align naming with spec
+021597	2023-09-01T10:44:10	perf(cli): extract shared serializer
