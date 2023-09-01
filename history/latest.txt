@@ -1,1 +1,1 @@
-021585	2023-09-01T09:04:05	feat(runtime): drop deprecated option alias
+021586	2023-09-01T09:06:39	chore(store): reduce allocation in hot loop
