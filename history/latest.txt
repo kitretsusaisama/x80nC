@@ -1,1 +1,1 @@
-021598	2023-09-01T11:00:37	fix(deps): add schema version field
+021599	2023-09-01T11:10:11	fix(docs): avoid double close
