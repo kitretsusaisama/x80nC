@@ -1,1 +1,1 @@
-021632	2023-09-01T16:02:10	feat(build): add compat shim
+021633	2023-09-01T16:06:42	refactor(cli): document migration steps
