@@ -1,1 +1,1 @@
-021625	2023-09-01T14:44:54	docs(docs): fix incorrect default
+021626	2023-09-01T14:56:51	test(cli): add guard for stale cursor
