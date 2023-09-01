@@ -1,1 +1,1 @@
-021610	2023-09-01T12:09:32	test(runtime): reduce allocation in hot loop
+021611	2023-09-01T12:20:36	feat(store): add guard for stale cursor
