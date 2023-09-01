@@ -1,1 +1,1 @@
-021615	2023-09-01T13:02:41	feat(core): surface parse errors early
+021616	2023-09-01T13:12:45	style(ui): pin dependency range
