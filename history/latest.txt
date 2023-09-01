@@ -1,1 +1,1 @@
-021608	2023-09-01T12:02:49	feat(build): drop deprecated option alias
+021609	2023-09-01T12:03:44	style(ui): surface parse errors early
