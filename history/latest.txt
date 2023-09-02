@@ -1,1 +1,1 @@
-021653	2023-09-02T12:17:42	build(cli): batch writes before flush
+021654	2023-09-02T12:30:08	feat(store): cache resolved config
