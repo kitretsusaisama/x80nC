@@ -1,1 +1,1 @@
-021692	2023-09-02T16:48:43	test(deps): add guard for stale cursor
+021693	2023-09-02T16:50:20	build(docs): simplify state machine
