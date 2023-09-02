@@ -1,1 +1,1 @@
-021689	2023-09-02T16:32:07	fix(build): add regression test for parser
+021690	2023-09-02T16:40:25	perf(runtime): pin dependency range
