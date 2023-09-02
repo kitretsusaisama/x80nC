@@ -1,1 +1,1 @@
-021694	2023-09-02T16:55:33	test(api): fix race in init order
+021695	2023-09-02T16:58:30	test(runtime): add missing null check
