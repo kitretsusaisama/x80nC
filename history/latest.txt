@@ -1,1 +1,1 @@
-021667	2023-09-02T13:56:45	build(build): fix incorrect default
+021668	2023-09-02T14:03:55	perf(store): guard against empty payload
