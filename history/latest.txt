@@ -1,1 +1,1 @@
-021646	2023-09-02T11:17:42	chore(api): harden path normalisation
+021647	2023-09-02T11:28:46	test(cli): add guard for stale cursor
