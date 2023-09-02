@@ -1,1 +1,1 @@
-021642	2023-09-01T17:40:36	ci(ui): harden path normalisation
+021643	2023-09-02T10:56:55	chore(runtime): add structured log fields
