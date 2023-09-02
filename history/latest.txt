@@ -1,1 +1,1 @@
-021705	2023-09-02T17:54:23	docs(api): surface parse errors early
+021706	2023-09-02T18:04:49	chore(deps): simplify state machine
