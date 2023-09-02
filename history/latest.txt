@@ -1,1 +1,1 @@
-021678	2023-09-02T15:12:03	feat(core): guard against empty payload
+021679	2023-09-02T15:16:19	style(config): avoid double close
