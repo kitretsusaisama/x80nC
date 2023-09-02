@@ -1,1 +1,1 @@
-021654	2023-09-02T12:30:08	feat(store): cache resolved config
+021655	2023-09-02T12:32:47	perf(core): add retry backoff to client
