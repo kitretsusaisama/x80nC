@@ -1,1 +1,1 @@
-021684	2023-09-02T15:57:24	perf(api): align naming with spec
+021685	2023-09-02T16:00:25	perf(api): reduce allocation in hot loop
