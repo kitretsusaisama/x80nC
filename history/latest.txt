@@ -1,1 +1,1 @@
-021647	2023-09-02T11:28:46	test(cli): add guard for stale cursor
+021648	2023-09-02T11:35:47	refactor(runtime): move constants to module
