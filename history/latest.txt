@@ -1,1 +1,1 @@
-021680	2023-09-02T15:28:43	test(config): stabilise ordering of results
+021681	2023-09-02T15:32:55	refactor(cli): reduce allocation in hot loop
