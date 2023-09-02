@@ -1,1 +1,1 @@
-021702	2023-09-02T17:34:20	refactor(docs): extract shared serializer
+021703	2023-09-02T17:45:07	refactor(store): add integration fixture
