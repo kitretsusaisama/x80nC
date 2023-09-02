@@ -1,1 +1,1 @@
-021695	2023-09-02T16:58:30	test(runtime): add missing null check
+021696	2023-09-02T17:03:17	fix(config): add missing null check
