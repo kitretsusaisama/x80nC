@@ -1,1 +1,1 @@
-021677	2023-09-02T15:09:10	ci(runtime): remove dead branch
+021678	2023-09-02T15:12:03	feat(core): guard against empty payload
