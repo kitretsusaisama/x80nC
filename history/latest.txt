@@ -1,1 +1,1 @@
-021657	2023-09-02T12:55:05	chore(ui): avoid double close
+021658	2023-09-02T13:03:48	perf(store): extract shared serializer
