@@ -1,1 +1,1 @@
-021682	2023-09-02T15:38:03	docs(core): add compat shim
+021683	2023-09-02T15:46:04	chore(build): add schema version field
