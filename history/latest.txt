@@ -1,1 +1,1 @@
-021674	2023-09-02T14:49:18	fix(api): guard against empty payload
+021675	2023-09-02T14:58:54	ci(runtime): reduce allocation in hot loop
