@@ -1,1 +1,1 @@
-021669	2023-09-02T14:15:11	style(ui): bound queue growth
+021670	2023-09-02T14:26:42	test(core): add missing null check
