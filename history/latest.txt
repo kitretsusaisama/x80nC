@@ -1,1 +1,1 @@
-021651	2023-09-02T12:01:44	feat(store): add bench for sort path
+021652	2023-09-02T12:13:19	chore(core): extract shared serializer
