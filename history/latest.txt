@@ -1,1 +1,1 @@
-021652	2023-09-02T12:13:19	chore(core): extract shared serializer
+021653	2023-09-02T12:17:42	build(cli): batch writes before flush
