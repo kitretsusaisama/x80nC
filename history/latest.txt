@@ -1,1 +1,1 @@
-021768	2023-09-03T20:06:58	perf(core): replace magic number with constant
+021769	2023-09-03T20:07:51	style(api): move constants to module
