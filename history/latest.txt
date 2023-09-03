@@ -1,1 +1,1 @@
-021752	2023-09-03T18:03:42	docs(config): add integration fixture
+021753	2023-09-03T18:05:40	test(docs): add compat shim
