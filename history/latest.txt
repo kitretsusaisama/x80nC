@@ -1,1 +1,1 @@
-021755	2023-09-03T18:27:24	build(build): reduce allocation in hot loop
+021756	2023-09-03T18:40:00	chore(api): drop deprecated option alias
