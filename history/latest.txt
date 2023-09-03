@@ -1,1 +1,1 @@
-021756	2023-09-03T18:40:00	chore(api): drop deprecated option alias
+021757	2023-09-03T18:50:41	chore(api): add compat shim
