@@ -1,1 +1,1 @@
-021759	2023-09-03T19:05:01	build(docs): fix off-by-one in pagination
+021760	2023-09-03T19:08:48	fix(deps): avoid double close
