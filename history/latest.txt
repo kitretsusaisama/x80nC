@@ -1,1 +1,1 @@
-021762	2023-09-03T19:26:09	style(deps): remove dead branch
+021763	2023-09-03T19:35:50	refactor(build): add compat shim
