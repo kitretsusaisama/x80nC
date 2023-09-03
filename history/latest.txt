@@ -1,1 +1,1 @@
-021730	2023-09-03T15:10:39	build(cli): normalise unicode input
+021731	2023-09-03T15:20:02	ci(runtime): shorten critical section
