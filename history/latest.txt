@@ -1,1 +1,1 @@
-021773	2023-09-03T20:35:09	chore(ui): document migration steps
+021774	2023-09-03T20:35:54	fix(build): add missing null check
