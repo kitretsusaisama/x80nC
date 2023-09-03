@@ -1,1 +1,1 @@
-021774	2023-09-03T20:35:54	fix(build): add missing null check
+021775	2023-09-03T20:41:59	chore(core): replace magic number with constant
