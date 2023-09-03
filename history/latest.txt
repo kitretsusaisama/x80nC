@@ -1,1 +1,1 @@
-021766	2023-09-03T19:48:41	chore(deps): cache resolved config
+021767	2023-09-03T19:59:14	refactor(store): add missing null check
