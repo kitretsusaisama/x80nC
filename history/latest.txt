@@ -1,1 +1,1 @@
-021776	2023-09-03T20:55:32	build(core): add timeout to outbound call
+021777	2023-09-03T20:57:29	ci(config): avoid double close
