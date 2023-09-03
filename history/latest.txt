@@ -1,1 +1,1 @@
-021721	2023-09-03T13:49:35	refactor(core): guard against empty payload
+021722	2023-09-03T13:59:14	refactor(runtime): collapse duplicate helpers
