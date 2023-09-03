@@ -1,1 +1,1 @@
-021743	2023-09-03T16:43:58	feat(docs): add structured log fields
+021744	2023-09-03T16:51:57	style(cli): simplify state machine
