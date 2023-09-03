@@ -1,1 +1,1 @@
-021734	2023-09-03T15:49:09	ci(config): make shutdown idempotent
+021735	2023-09-03T15:50:52	build(runtime): add schema version field
