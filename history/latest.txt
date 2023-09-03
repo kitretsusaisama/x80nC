@@ -1,1 +1,1 @@
-021741	2023-09-03T16:28:10	style(cli): shorten critical section
+021742	2023-09-03T16:39:38	fix(core): fix race in init order
