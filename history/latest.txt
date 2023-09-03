@@ -1,1 +1,1 @@
-021753	2023-09-03T18:05:40	test(docs): add compat shim
+021754	2023-09-03T18:17:37	perf(build): simplify state machine
