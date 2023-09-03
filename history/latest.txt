@@ -1,1 +1,1 @@
-021767	2023-09-03T19:59:14	refactor(store): add missing null check
+021768	2023-09-03T20:06:58	perf(core): replace magic number with constant
