@@ -1,1 +1,1 @@
-021775	2023-09-03T20:41:59	chore(core): replace magic number with constant
+021776	2023-09-03T20:55:32	build(core): add timeout to outbound call
