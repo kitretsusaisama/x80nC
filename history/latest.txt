@@ -1,1 +1,1 @@
-021771	2023-09-03T20:22:31	chore(api): split loader from parser
+021772	2023-09-03T20:26:07	fix(docs): simplify state machine
