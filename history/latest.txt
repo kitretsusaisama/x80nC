@@ -1,1 +1,1 @@
-021708	2023-09-03T11:49:23	docs(store): reduce allocation in hot loop
+021709	2023-09-03T11:55:42	chore(core): surface parse errors early
