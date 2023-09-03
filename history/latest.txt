@@ -1,1 +1,1 @@
-021777	2023-09-03T20:57:29	ci(config): avoid double close
+021778	2023-09-03T21:11:42	build(build): make shutdown idempotent
