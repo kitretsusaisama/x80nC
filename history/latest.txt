@@ -1,1 +1,1 @@
-021735	2023-09-03T15:50:52	build(runtime): add schema version field
+021736	2023-09-03T15:59:48	feat(store): stabilise ordering of results
