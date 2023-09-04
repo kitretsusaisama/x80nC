@@ -1,1 +1,1 @@
-021785	2023-09-04T14:06:07	ci(core): reduce allocation in hot loop
+021786	2023-09-04T14:31:05	style(api): make shutdown idempotent
