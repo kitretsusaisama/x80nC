@@ -1,1 +1,1 @@
-021786	2023-09-04T14:31:05	style(api): make shutdown idempotent
+021787	2023-09-04T15:20:49	style(docs): normalise unicode input
