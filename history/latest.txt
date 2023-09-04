@@ -1,1 +1,1 @@
-021797	2023-09-04T19:42:23	perf(config): verify checksum before write
+021798	2023-09-04T20:31:05	style(core): document migration steps
