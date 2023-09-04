@@ -1,1 +1,1 @@
-021778	2023-09-03T21:11:42	build(build): make shutdown idempotent
+021779	2023-09-04T10:35:18	docs(store): add compat shim
