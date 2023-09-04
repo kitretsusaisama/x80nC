@@ -1,1 +1,1 @@
-021782	2023-09-04T12:20:45	style(core): pin dependency range
+021783	2023-09-04T13:08:26	docs(store): split loader from parser
