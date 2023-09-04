@@ -1,1 +1,1 @@
-021788	2023-09-04T16:12:44	test(store): add retry backoff to client
+021789	2023-09-04T16:19:45	fix(cli): align naming with spec
