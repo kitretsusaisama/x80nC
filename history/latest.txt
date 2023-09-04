@@ -1,1 +1,1 @@
-021779	2023-09-04T10:35:18	docs(store): add compat shim
+021780	2023-09-04T11:23:23	fix(api): add missing null check
