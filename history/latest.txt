@@ -1,1 +1,1 @@
-021780	2023-09-04T11:23:23	fix(api): add missing null check
+021781	2023-09-04T12:16:30	style(ui): cache resolved config
