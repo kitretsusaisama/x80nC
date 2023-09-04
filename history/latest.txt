@@ -1,1 +1,1 @@
-021791	2023-09-04T16:57:21	perf(store): document migration steps
+021792	2023-09-04T17:09:34	docs(docs): add schema version field
