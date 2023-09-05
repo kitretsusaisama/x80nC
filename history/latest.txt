@@ -1,1 +1,1 @@
-021828	2023-09-05T18:21:37	build(docs): add regression test for parser
+021829	2023-09-05T18:47:15	chore(cli): fix race in init order
