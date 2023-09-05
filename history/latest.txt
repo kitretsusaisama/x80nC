@@ -1,1 +1,1 @@
-021816	2023-09-05T14:47:43	test(config): add timeout to outbound call
+021817	2023-09-05T15:16:18	feat(core): add schema version field
