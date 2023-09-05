@@ -1,1 +1,1 @@
-021803	2023-09-05T11:29:58	refactor(docs): batch writes before flush
+021804	2023-09-05T11:44:47	refactor(store): shorten critical section
