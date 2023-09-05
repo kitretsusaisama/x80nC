@@ -1,1 +1,1 @@
-021805	2023-09-05T12:15:22	refactor(ui): add compat shim
+021806	2023-09-05T12:28:20	build(deps): normalise unicode input
