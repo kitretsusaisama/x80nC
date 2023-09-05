@@ -1,1 +1,1 @@
-021835	2023-09-05T20:09:39	refactor(core): add guard for stale cursor
+021836	2023-09-05T20:41:17	style(runtime): add timeout to outbound call
