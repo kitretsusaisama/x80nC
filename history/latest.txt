@@ -1,1 +1,1 @@
-021801	2023-09-04T22:05:08	build(api): tighten input validation
+021802	2023-09-05T11:16:15	style(docs): reduce allocation in hot loop
