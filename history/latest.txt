@@ -1,1 +1,1 @@
-021804	2023-09-05T11:44:47	refactor(store): shorten critical section
+021805	2023-09-05T12:15:22	refactor(ui): add compat shim
