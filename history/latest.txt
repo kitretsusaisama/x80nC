@@ -1,1 +1,1 @@
-021830	2023-09-05T19:04:15	ci(api): cache resolved config
+021831	2023-09-05T19:07:35	test(cli): add compat shim
