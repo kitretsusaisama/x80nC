@@ -1,1 +1,1 @@
-021810	2023-09-05T13:57:45	feat(runtime): verify checksum before write
+021811	2023-09-05T14:00:52	build(api): document migration steps
