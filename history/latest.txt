@@ -1,1 +1,1 @@
-021806	2023-09-05T12:28:20	build(deps): normalise unicode input
+021807	2023-09-05T12:59:53	test(core): move constants to module
