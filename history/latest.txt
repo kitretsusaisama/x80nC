@@ -1,1 +1,1 @@
-021822	2023-09-05T16:44:06	refactor(ui): add structured log fields
+021823	2023-09-05T17:01:20	build(ui): drop deprecated option alias
