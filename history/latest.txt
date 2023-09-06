@@ -1,1 +1,1 @@
-021844	2023-09-06T12:57:28	fix(build): make shutdown idempotent
+021845	2023-09-06T13:05:27	perf(cli): add missing null check
