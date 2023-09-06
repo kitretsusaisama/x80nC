@@ -1,1 +1,1 @@
-021883	2023-09-06T18:08:20	feat(ui): split loader from parser
+021884	2023-09-06T18:14:07	build(docs): add retry backoff to client
