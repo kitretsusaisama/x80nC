@@ -1,1 +1,1 @@
-021851	2023-09-06T13:51:02	chore(deps): tighten input validation
+021852	2023-09-06T14:05:28	fix(build): make shutdown idempotent
