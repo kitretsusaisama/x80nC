@@ -1,1 +1,1 @@
-021842	2023-09-06T12:45:38	chore(config): drop deprecated option alias
+021843	2023-09-06T12:54:34	fix(cli): cache resolved config

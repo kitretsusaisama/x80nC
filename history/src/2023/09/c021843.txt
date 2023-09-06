@@ -1,0 +1,3 @@
+2023-09-06T12:54:34 fix(cli)
+fix(cli): cache resolved config
+synthetic commit 21843/60000
