@@ -1,1 +1,1 @@
-021845	2023-09-06T13:05:27	perf(cli): add missing null check
+021846	2023-09-06T13:18:59	docs(api): add compat shim
