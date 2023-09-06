@@ -1,1 +1,1 @@
-021853	2023-09-06T14:07:08	style(cli): batch writes before flush
+021854	2023-09-06T14:21:05	perf(ui): document error codes
