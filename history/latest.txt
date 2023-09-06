@@ -1,1 +1,1 @@
-021846	2023-09-06T13:18:59	docs(api): add compat shim
+021847	2023-09-06T13:31:10	ci(config): add retry backoff to client
