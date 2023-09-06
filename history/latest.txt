@@ -1,1 +1,1 @@
-021885	2023-09-06T18:24:46	feat(docs): reduce allocation in hot loop
+021886	2023-09-06T18:29:15	docs(core): add timeout to outbound call
