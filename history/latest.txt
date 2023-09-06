@@ -1,1 +1,1 @@
-021886	2023-09-06T18:29:15	docs(core): add timeout to outbound call
+021887	2023-09-06T18:41:31	chore(store): tighten input validation
