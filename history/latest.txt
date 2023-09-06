@@ -1,1 +1,1 @@
-021884	2023-09-06T18:14:07	build(docs): add retry backoff to client
+021885	2023-09-06T18:24:46	feat(docs): reduce allocation in hot loop
