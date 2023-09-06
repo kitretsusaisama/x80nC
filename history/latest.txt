@@ -1,1 +1,1 @@
-021840	2023-09-06T12:39:49	perf(build): remove dead branch
+021841	2023-09-06T12:43:32	build(core): tighten input validation
