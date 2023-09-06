@@ -1,1 +1,1 @@
-021841	2023-09-06T12:43:32	build(core): tighten input validation
+021842	2023-09-06T12:45:38	chore(config): drop deprecated option alias
