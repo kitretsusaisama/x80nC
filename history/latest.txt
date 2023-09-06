@@ -1,1 +1,1 @@
-021859	2023-09-06T14:54:51	ci(ui): add guard for stale cursor
+021860	2023-09-06T15:00:18	feat(api): fix incorrect default
