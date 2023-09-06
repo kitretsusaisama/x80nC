@@ -1,1 +1,1 @@
-021876	2023-09-06T17:06:23	perf(api): document migration steps
+021877	2023-09-06T17:09:43	test(api): verify checksum before write
