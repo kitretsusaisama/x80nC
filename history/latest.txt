@@ -1,1 +1,1 @@
-021870	2023-09-06T16:28:24	ci(store): avoid double close
+021871	2023-09-06T16:36:55	feat(build): extract shared serializer

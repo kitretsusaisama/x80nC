@@ -1,0 +1,3 @@
+2023-09-06T16:36:55 feat(build)
+feat(build): extract shared serializer
+synthetic commit 21871/60000
