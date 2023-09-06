@@ -1,1 +1,1 @@
-021852	2023-09-06T14:05:28	fix(build): make shutdown idempotent
+021853	2023-09-06T14:07:08	style(cli): batch writes before flush
