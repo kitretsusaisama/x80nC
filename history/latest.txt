@@ -1,1 +1,1 @@
-021911	2023-09-07T14:13:19	fix(docs): document migration steps
+021912	2023-09-07T14:34:47	perf(config): shorten critical section
