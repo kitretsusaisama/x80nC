@@ -1,1 +1,1 @@
-021905	2023-09-07T13:13:20	chore(api): add missing null check
+021906	2023-09-07T13:16:22	test(api): verify checksum before write
