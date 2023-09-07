@@ -1,1 +1,1 @@
-021923	2023-09-07T18:03:47	feat(store): harden path normalisation
+021924	2023-09-07T18:06:05	perf(config): cache resolved config
