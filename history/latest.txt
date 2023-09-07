@@ -1,1 +1,1 @@
-021920	2023-09-07T16:57:52	ci(core): bound queue growth
+021921	2023-09-07T17:26:17	feat(api): extract shared serializer
