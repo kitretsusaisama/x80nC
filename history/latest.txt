@@ -1,1 +1,1 @@
-021904	2023-09-07T12:45:14	feat(config): shorten critical section
+021905	2023-09-07T13:13:20	chore(api): add missing null check
