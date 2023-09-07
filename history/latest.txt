@@ -1,1 +1,1 @@
-021910	2023-09-07T14:01:32	test(api): fix race in init order
+021911	2023-09-07T14:13:19	fix(docs): document migration steps
