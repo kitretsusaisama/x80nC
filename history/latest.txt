@@ -1,1 +1,1 @@
-021898	2023-09-07T11:02:29	refactor(docs): avoid double close
+021899	2023-09-07T11:35:16	ci(cli): fix off-by-one in pagination
