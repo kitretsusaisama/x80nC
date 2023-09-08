@@ -1,1 +1,1 @@
-021963	2023-09-08T15:38:38	refactor(ui): shorten critical section
+021964	2023-09-08T15:46:30	test(api): add retry backoff to client
