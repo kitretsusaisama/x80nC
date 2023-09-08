@@ -1,1 +1,1 @@
-021969	2023-09-08T16:27:08	build(core): add missing null check
+021970	2023-09-08T16:37:27	build(ui): collapse duplicate helpers
