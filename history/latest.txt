@@ -1,1 +1,1 @@
-021952	2023-09-08T14:29:52	refactor(ui): cache resolved config
+021953	2023-09-08T14:32:01	feat(core): add structured log fields
