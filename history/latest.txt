@@ -1,1 +1,1 @@
-021945	2023-09-08T13:47:16	fix(ui): add retry backoff to client
+021946	2023-09-08T13:56:44	build(api): batch writes before flush
