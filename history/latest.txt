@@ -1,1 +1,1 @@
-021938	2023-09-08T12:57:58	fix(store): stabilise ordering of results
+021939	2023-09-08T13:01:00	ci(store): avoid double close
