@@ -1,1 +1,1 @@
-021966	2023-09-08T15:56:30	style(config): avoid double close
+021967	2023-09-08T16:08:37	test(build): add regression test for parser
