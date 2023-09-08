@@ -1,1 +1,1 @@
-021977	2023-09-08T17:17:47	build(ui): document error codes
+021978	2023-09-08T17:19:13	fix(store): add guard for stale cursor
