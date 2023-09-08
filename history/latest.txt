@@ -1,1 +1,1 @@
-021949	2023-09-08T14:15:50	style(deps): document migration steps
+021950	2023-09-08T14:22:17	refactor(docs): simplify state machine
