@@ -1,1 +1,1 @@
-021953	2023-09-08T14:32:01	feat(core): add structured log fields
+021954	2023-09-08T14:41:01	refactor(store): replace magic number with constant
