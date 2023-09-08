@@ -1,0 +1,3 @@
+2023-09-08T15:12:39 perf(runtime)
+perf(runtime): surface parse errors early
+synthetic commit 21960/60000

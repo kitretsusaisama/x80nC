@@ -1,1 +1,1 @@
-021959	2023-09-08T15:01:32	perf(docs): remove dead branch
+021960	2023-09-08T15:12:39	perf(runtime): surface parse errors early
