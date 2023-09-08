@@ -1,1 +1,1 @@
-021965	2023-09-08T15:49:54	chore(build): tighten input validation
+021966	2023-09-08T15:56:30	style(config): avoid double close
