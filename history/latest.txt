@@ -1,1 +1,1 @@
-021937	2023-09-08T12:55:33	refactor(store): add missing null check
+021938	2023-09-08T12:57:58	fix(store): stabilise ordering of results
