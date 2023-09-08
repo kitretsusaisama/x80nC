@@ -1,1 +1,1 @@
-021962	2023-09-08T15:34:41	chore(config): add compat shim
+021963	2023-09-08T15:38:38	refactor(ui): shorten critical section
