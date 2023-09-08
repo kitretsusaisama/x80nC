@@ -1,1 +1,1 @@
-021951	2023-09-08T14:26:15	feat(config): cache resolved config
+021952	2023-09-08T14:29:52	refactor(ui): cache resolved config
