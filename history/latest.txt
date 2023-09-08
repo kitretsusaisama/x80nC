@@ -1,1 +1,1 @@
-021968	2023-09-08T16:17:47	ci(store): tighten input validation
+021969	2023-09-08T16:27:08	build(core): add missing null check
