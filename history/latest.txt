@@ -1,1 +1,1 @@
-021981	2023-09-08T17:37:47	build(deps): avoid double close
+021982	2023-09-08T17:47:55	perf(deps): align naming with spec
