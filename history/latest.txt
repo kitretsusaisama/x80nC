@@ -1,1 +1,1 @@
-021947	2023-09-08T14:01:04	ci(store): add regression test for parser
+021948	2023-09-08T14:12:40	chore(ui): cache resolved config
