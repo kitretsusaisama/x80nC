@@ -1,1 +1,1 @@
-021942	2023-09-08T13:23:48	fix(config): make shutdown idempotent
+021943	2023-09-08T13:31:13	fix(deps): guard against empty payload
