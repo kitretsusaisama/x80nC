@@ -1,1 +1,1 @@
-021975	2023-09-08T17:06:48	ci(build): pin dependency range
+021976	2023-09-08T17:11:49	refactor(config): add compat shim
