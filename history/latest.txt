@@ -1,1 +1,1 @@
-021939	2023-09-08T13:01:00	ci(store): avoid double close
+021940	2023-09-08T13:10:26	style(config): surface parse errors early
