@@ -1,1 +1,1 @@
-021946	2023-09-08T13:56:44	build(api): batch writes before flush
+021947	2023-09-08T14:01:04	ci(store): add regression test for parser
