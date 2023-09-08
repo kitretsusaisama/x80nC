@@ -1,1 +1,1 @@
-021941	2023-09-08T13:11:43	build(core): surface parse errors early
+021942	2023-09-08T13:23:48	fix(config): make shutdown idempotent
