@@ -1,1 +1,1 @@
-021998	2023-09-09T11:28:36	chore(core): collapse duplicate helpers
+021999	2023-09-09T11:44:12	chore(core): move constants to module
