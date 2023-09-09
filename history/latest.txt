@@ -1,1 +1,1 @@
-022010	2023-09-09T13:43:34	build(core): add missing null check
+022011	2023-09-09T13:52:57	build(store): add guard for stale cursor
