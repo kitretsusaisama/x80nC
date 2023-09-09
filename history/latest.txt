@@ -1,1 +1,1 @@
-022009	2023-09-09T13:38:32	build(core): extract shared serializer
+022010	2023-09-09T13:43:34	build(core): add missing null check
