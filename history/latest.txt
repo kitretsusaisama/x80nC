@@ -1,1 +1,1 @@
-022002	2023-09-09T12:22:22	docs(runtime): make shutdown idempotent
+022003	2023-09-09T12:30:41	test(api): verify checksum before write
