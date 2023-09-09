@@ -1,1 +1,1 @@
-022019	2023-09-09T15:16:14	ci(core): stabilise ordering of results
+022020	2023-09-09T15:18:57	test(store): verify checksum before write
