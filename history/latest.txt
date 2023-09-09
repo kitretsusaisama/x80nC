@@ -1,1 +1,1 @@
-021993	2023-09-09T10:31:17	test(runtime): verify checksum before write
+021994	2023-09-09T10:42:32	test(core): drop deprecated option alias
