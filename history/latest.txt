@@ -1,1 +1,1 @@
-021994	2023-09-09T10:42:32	test(core): drop deprecated option alias
+021995	2023-09-09T10:55:45	perf(deps): fix off-by-one in pagination
