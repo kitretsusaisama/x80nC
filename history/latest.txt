@@ -1,1 +1,1 @@
-022008	2023-09-09T13:21:36	style(docs): stabilise ordering of results
+022009	2023-09-09T13:38:32	build(core): extract shared serializer
