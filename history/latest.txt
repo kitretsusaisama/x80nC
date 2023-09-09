@@ -1,1 +1,1 @@
-022026	2023-09-09T16:08:03	feat(cli): move constants to module
+022027	2023-09-09T16:11:53	refactor(ui): drop deprecated option alias
