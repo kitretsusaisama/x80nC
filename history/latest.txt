@@ -1,1 +1,1 @@
-022020	2023-09-09T15:18:57	test(store): verify checksum before write
+022021	2023-09-09T15:33:26	test(docs): guard against empty payload
