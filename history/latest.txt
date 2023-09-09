@@ -1,1 +1,1 @@
-022011	2023-09-09T13:52:57	build(store): add guard for stale cursor
+022012	2023-09-09T14:10:01	docs(cli): simplify state machine
