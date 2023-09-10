@@ -1,1 +1,1 @@
-022064	2023-09-10T17:43:55	chore(deps): simplify state machine
+022065	2023-09-10T17:48:35	ci(store): guard against empty payload
