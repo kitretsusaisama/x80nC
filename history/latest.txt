@@ -1,1 +1,1 @@
-022071	2023-09-10T19:53:30	ci(cli): split loader from parser
+022072	2023-09-10T20:24:10	fix(ui): extract shared serializer
