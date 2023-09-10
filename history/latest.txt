@@ -1,1 +1,1 @@
-022045	2023-09-10T13:02:57	test(cli): add structured log fields
+022046	2023-09-10T13:22:50	fix(cli): stabilise ordering of results
