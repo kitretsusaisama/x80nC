@@ -1,1 +1,1 @@
-022042	2023-09-10T11:38:26	style(cli): add timeout to outbound call
+022043	2023-09-10T12:10:49	style(core): drop deprecated option alias
