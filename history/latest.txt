@@ -1,1 +1,1 @@
-022039	2023-09-09T17:47:54	docs(store): add structured log fields
+022040	2023-09-10T10:51:03	feat(runtime): move constants to module
