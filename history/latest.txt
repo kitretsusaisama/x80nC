@@ -1,1 +1,1 @@
-022066	2023-09-10T18:17:02	perf(store): add bench for sort path
+022067	2023-09-10T18:24:01	feat(build): pin dependency range
