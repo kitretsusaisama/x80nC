@@ -1,1 +1,1 @@
-022043	2023-09-10T12:10:49	style(core): drop deprecated option alias
+022044	2023-09-10T12:40:20	ci(deps): add retry backoff to client
