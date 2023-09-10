@@ -1,0 +1,3 @@
+2023-09-10T15:12:10 docs(core)
+docs(core): make shutdown idempotent
+synthetic commit 22054/60000
