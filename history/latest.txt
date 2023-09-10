@@ -1,1 +1,1 @@
-022072	2023-09-10T20:24:10	fix(ui): extract shared serializer
+022073	2023-09-10T20:38:31	refactor(ui): replace magic number with constant
