@@ -1,0 +1,3 @@
+2023-09-10T16:52:37 refactor(runtime)
+refactor(runtime): extract shared serializer
+synthetic commit 22060/60000
