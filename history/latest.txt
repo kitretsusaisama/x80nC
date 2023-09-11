@@ -1,1 +1,1 @@
-022074	2023-09-10T20:39:16	build(core): cache resolved config
+022075	2023-09-11T10:56:53	build(deps): shorten critical section
