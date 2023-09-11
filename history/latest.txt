@@ -1,1 +1,1 @@
-022080	2023-09-11T16:08:18	test(core): reduce allocation in hot loop
+022081	2023-09-11T17:37:22	style(docs): add guard for stale cursor

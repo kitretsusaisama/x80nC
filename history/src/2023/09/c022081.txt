@@ -1,0 +1,3 @@
+2023-09-11T17:37:22 style(docs)
+style(docs): add guard for stale cursor
+synthetic commit 22081/60000
