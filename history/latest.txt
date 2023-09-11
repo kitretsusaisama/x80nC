@@ -1,1 +1,1 @@
-022083	2023-09-11T19:43:16	style(api): replace magic number with constant
+022084	2023-09-11T20:03:28	test(deps): tighten input validation
