@@ -1,1 +1,1 @@
-022110	2023-09-12T15:02:01	docs(core): avoid double close
+022111	2023-09-12T15:10:14	chore(config): batch writes before flush
