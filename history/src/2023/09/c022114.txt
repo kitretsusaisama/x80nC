@@ -1,0 +1,3 @@
+2023-09-12T15:26:31 perf(core)
+perf(core): stabilise ordering of results
+synthetic commit 22114/60000
