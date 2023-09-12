@@ -1,1 +1,1 @@
-022096	2023-09-12T13:12:16	refactor(build): add compat shim
+022097	2023-09-12T13:19:48	feat(api): reduce allocation in hot loop
