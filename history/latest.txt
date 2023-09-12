@@ -1,1 +1,1 @@
-022123	2023-09-12T16:20:58	feat(api): drop deprecated option alias
+022124	2023-09-12T16:32:20	docs(ui): add structured log fields
