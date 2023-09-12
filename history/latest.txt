@@ -1,1 +1,1 @@
-022136	2023-09-12T17:59:10	style(deps): drop deprecated option alias
+022137	2023-09-12T18:10:18	style(cli): shorten critical section
