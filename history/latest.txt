@@ -1,1 +1,1 @@
-022138	2023-09-12T18:13:58	perf(runtime): replace magic number with constant
+022139	2023-09-12T18:20:55	docs(ui): surface parse errors early
