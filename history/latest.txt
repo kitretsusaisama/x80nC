@@ -1,1 +1,1 @@
-022097	2023-09-12T13:19:48	feat(api): reduce allocation in hot loop
+022098	2023-09-12T13:31:19	docs(runtime): tighten input validation
