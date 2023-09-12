@@ -1,1 +1,1 @@
-022112	2023-09-12T15:17:25	ci(build): document migration steps
+022113	2023-09-12T15:19:03	feat(core): batch writes before flush
