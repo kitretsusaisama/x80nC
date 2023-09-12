@@ -1,1 +1,1 @@
-022129	2023-09-12T16:58:38	docs(ui): document error codes
+022130	2023-09-12T17:09:35	feat(api): add structured log fields
