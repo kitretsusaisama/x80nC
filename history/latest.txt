@@ -1,1 +1,1 @@
-022103	2023-09-12T14:11:31	refactor(core): shorten critical section
+022104	2023-09-12T14:19:29	fix(build): guard against empty payload
