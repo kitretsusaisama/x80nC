@@ -1,1 +1,1 @@
-022109	2023-09-12T14:53:23	feat(build): replace magic number with constant
+022110	2023-09-12T15:02:01	docs(core): avoid double close
