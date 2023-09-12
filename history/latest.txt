@@ -1,1 +1,1 @@
-022111	2023-09-12T15:10:14	chore(config): batch writes before flush
+022112	2023-09-12T15:17:25	ci(build): document migration steps
