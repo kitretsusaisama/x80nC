@@ -1,1 +1,1 @@
-022122	2023-09-12T16:19:30	test(build): fix race in init order
+022123	2023-09-12T16:20:58	feat(api): drop deprecated option alias
