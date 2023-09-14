@@ -1,1 +1,1 @@
-022193	2023-09-14T19:08:10	chore(ui): add retry backoff to client
+022194	2023-09-14T19:21:53	style(api): shorten critical section
