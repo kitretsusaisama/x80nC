@@ -1,1 +1,1 @@
-022203	2023-09-14T20:40:07	ci(runtime): verify checksum before write
+022204	2023-09-14T20:44:01	refactor(api): add integration fixture
