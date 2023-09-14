@@ -1,1 +1,1 @@
-022162	2023-09-14T14:07:27	chore(store): align naming with spec
+022163	2023-09-14T14:24:22	style(config): add missing null check
