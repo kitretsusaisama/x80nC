@@ -1,1 +1,1 @@
-022165	2023-09-14T14:45:14	feat(cli): batch writes before flush
+022166	2023-09-14T14:59:35	docs(api): pin dependency range
