@@ -1,1 +1,1 @@
-022161	2023-09-14T14:02:32	ci(runtime): add schema version field
+022162	2023-09-14T14:07:27	chore(store): align naming with spec
