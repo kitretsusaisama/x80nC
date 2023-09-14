@@ -1,1 +1,1 @@
-022154	2023-09-14T13:11:42	build(ui): add regression test for parser
+022155	2023-09-14T13:19:50	style(cli): add integration fixture
