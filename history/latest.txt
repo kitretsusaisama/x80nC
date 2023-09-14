@@ -1,1 +1,1 @@
-022167	2023-09-14T15:07:35	chore(cli): clean up unused imports
+022168	2023-09-14T15:12:02	docs(deps): extract shared serializer
