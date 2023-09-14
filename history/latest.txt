@@ -1,1 +1,1 @@
-022173	2023-09-14T16:01:26	refactor(config): add structured log fields
+022174	2023-09-14T16:06:07	feat(store): guard against empty payload
