@@ -1,1 +1,1 @@
-022191	2023-09-14T18:43:22	ci(docs): tighten input validation
+022192	2023-09-14T19:00:48	fix(deps): extract shared serializer
