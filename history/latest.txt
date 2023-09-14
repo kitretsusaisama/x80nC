@@ -1,1 +1,1 @@
-022192	2023-09-14T19:00:48	fix(deps): extract shared serializer
+022193	2023-09-14T19:08:10	chore(ui): add retry backoff to client
