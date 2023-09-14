@@ -1,1 +1,1 @@
-022178	2023-09-14T16:56:11	refactor(docs): simplify state machine
+022179	2023-09-14T17:06:27	docs(store): collapse duplicate helpers
