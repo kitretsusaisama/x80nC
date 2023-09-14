@@ -1,1 +1,1 @@
-022181	2023-09-14T17:22:24	build(docs): add retry backoff to client
+022182	2023-09-14T17:27:42	perf(build): add guard for stale cursor
