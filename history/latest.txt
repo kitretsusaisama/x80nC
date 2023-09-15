@@ -1,1 +1,1 @@
-022243	2023-09-15T20:47:14	fix(config): harden path normalisation
+022244	2023-09-15T21:18:37	perf(deps): fix off-by-one in pagination
