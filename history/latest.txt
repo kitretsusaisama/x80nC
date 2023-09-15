@@ -1,1 +1,1 @@
-022209	2023-09-15T11:12:41	docs(build): tighten input validation
+022210	2023-09-15T11:23:57	chore(deps): surface parse errors early
