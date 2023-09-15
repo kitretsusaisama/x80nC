@@ -1,1 +1,1 @@
-022241	2023-09-15T20:16:19	style(ui): cache resolved config
+022242	2023-09-15T20:18:15	refactor(config): avoid double close
