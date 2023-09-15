@@ -1,1 +1,1 @@
-022219	2023-09-15T14:19:48	test(docs): add bench for sort path
+022220	2023-09-15T14:21:03	style(config): surface parse errors early
