@@ -1,1 +1,1 @@
-022212	2023-09-15T12:07:20	chore(api): add guard for stale cursor
+022213	2023-09-15T12:25:39	fix(api): reduce allocation in hot loop
