@@ -1,1 +1,1 @@
-022242	2023-09-15T20:18:15	refactor(config): avoid double close
+022243	2023-09-15T20:47:14	fix(config): harden path normalisation
