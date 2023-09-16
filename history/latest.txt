@@ -1,1 +1,1 @@
-022251	2023-09-16T11:03:30	fix(store): harden path normalisation
+022252	2023-09-16T11:28:17	style(cli): cache resolved config
