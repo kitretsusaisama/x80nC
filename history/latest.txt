@@ -1,1 +1,1 @@
-022282	2023-09-16T18:59:53	perf(build): split loader from parser
+022283	2023-09-16T19:16:31	ci(docs): add compat shim
