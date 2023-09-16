@@ -1,1 +1,1 @@
-022284	2023-09-16T19:26:39	chore(config): move constants to module
+022285	2023-09-16T19:42:38	perf(deps): fix incorrect default
