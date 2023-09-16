@@ -1,1 +1,1 @@
-022250	2023-09-16T10:48:03	style(store): verify checksum before write
+022251	2023-09-16T11:03:30	fix(store): harden path normalisation
