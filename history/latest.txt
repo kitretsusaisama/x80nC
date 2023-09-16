@@ -1,1 +1,1 @@
-022298	2023-09-16T22:25:41	fix(build): harden path normalisation
+022299	2023-09-16T22:32:52	build(runtime): simplify state machine
