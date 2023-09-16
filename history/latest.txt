@@ -1,1 +1,1 @@
-022265	2023-09-16T14:39:38	build(api): fix incorrect default
+022266	2023-09-16T14:43:20	test(deps): drop deprecated option alias
