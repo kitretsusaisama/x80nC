@@ -1,1 +1,1 @@
-022279	2023-09-16T18:07:55	docs(runtime): tighten input validation
+022280	2023-09-16T18:29:48	perf(store): move constants to module
