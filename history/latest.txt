@@ -1,1 +1,1 @@
-022259	2023-09-16T12:54:22	fix(ui): add integration fixture
+022260	2023-09-16T13:21:53	chore(core): batch writes before flush
