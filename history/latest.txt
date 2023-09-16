@@ -1,1 +1,1 @@
-022276	2023-09-16T17:25:45	build(build): batch writes before flush
+022277	2023-09-16T17:36:29	ci(config): add integration fixture
