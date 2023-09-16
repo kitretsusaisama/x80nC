@@ -1,1 +1,1 @@
-022264	2023-09-16T14:38:07	perf(api): batch writes before flush
+022265	2023-09-16T14:39:38	build(api): fix incorrect default
