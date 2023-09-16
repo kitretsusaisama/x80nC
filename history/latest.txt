@@ -1,1 +1,1 @@
-022249	2023-09-16T10:25:18	build(ui): pin dependency range
+022250	2023-09-16T10:48:03	style(store): verify checksum before write
