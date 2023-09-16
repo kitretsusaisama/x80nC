@@ -1,1 +1,1 @@
-022300	2023-09-16T22:46:45	build(deps): surface parse errors early
+022301	2023-09-16T22:50:03	style(build): extract shared serializer
