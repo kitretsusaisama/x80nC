@@ -1,1 +1,1 @@
-022263	2023-09-16T14:16:01	test(api): pin dependency range
+022264	2023-09-16T14:38:07	perf(api): batch writes before flush
