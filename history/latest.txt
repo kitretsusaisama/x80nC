@@ -1,1 +1,1 @@
-022262	2023-09-16T13:54:30	fix(deps): shorten critical section
+022263	2023-09-16T14:16:01	test(api): pin dependency range
