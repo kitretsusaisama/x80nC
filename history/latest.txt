@@ -1,1 +1,1 @@
-022277	2023-09-16T17:36:29	ci(config): add integration fixture
+022278	2023-09-16T18:02:13	feat(cli): pin dependency range
