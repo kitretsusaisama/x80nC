@@ -1,1 +1,1 @@
-022288	2023-09-16T20:10:59	chore(deps): add bench for sort path
+022289	2023-09-16T20:32:30	refactor(cli): simplify state machine
