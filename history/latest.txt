@@ -1,1 +1,1 @@
-022292	2023-09-16T20:54:39	refactor(core): split loader from parser
+022293	2023-09-16T21:14:03	fix(api): drop deprecated option alias
