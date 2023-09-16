@@ -1,1 +1,1 @@
-022266	2023-09-16T14:43:20	test(deps): drop deprecated option alias
+022267	2023-09-16T14:56:44	feat(deps): add missing null check
