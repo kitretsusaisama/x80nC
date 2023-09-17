@@ -1,1 +1,1 @@
-022302	2023-09-17T12:31:53	chore(cli): batch writes before flush
+022303	2023-09-17T13:47:03	docs(build): surface parse errors early
