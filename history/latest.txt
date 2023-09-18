@@ -1,1 +1,1 @@
-022351	2023-09-18T19:21:16	perf(api): align naming with spec
+022352	2023-09-18T19:24:06	build(api): cache resolved config
