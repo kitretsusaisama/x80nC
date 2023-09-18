@@ -1,1 +1,1 @@
-022356	2023-09-18T20:08:40	feat(ui): avoid double close
+022357	2023-09-18T20:18:30	build(docs): add guard for stale cursor
