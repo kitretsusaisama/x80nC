@@ -1,1 +1,1 @@
-022311	2023-09-18T12:35:55	fix(cli): drop deprecated option alias
+022312	2023-09-18T12:40:27	chore(docs): replace magic number with constant
