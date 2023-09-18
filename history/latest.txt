@@ -1,1 +1,1 @@
-022333	2023-09-18T16:39:40	test(deps): guard against empty payload
+022334	2023-09-18T16:54:05	docs(docs): reduce allocation in hot loop
