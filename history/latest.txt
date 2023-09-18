@@ -1,1 +1,1 @@
-022327	2023-09-18T15:34:35	ci(docs): add compat shim
+022328	2023-09-18T15:51:21	docs(api): extract shared serializer
