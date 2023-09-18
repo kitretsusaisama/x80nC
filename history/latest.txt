@@ -1,1 +1,1 @@
-022317	2023-09-18T13:42:35	refactor(core): fix incorrect default
+022318	2023-09-18T13:59:28	fix(ui): add guard for stale cursor
