@@ -1,1 +1,1 @@
-022314	2023-09-18T13:06:34	chore(store): add compat shim
+022315	2023-09-18T13:20:23	perf(build): guard against empty payload
