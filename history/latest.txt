@@ -1,1 +1,1 @@
-022309	2023-09-18T12:17:00	fix(ui): extract shared serializer
+022310	2023-09-18T12:21:07	fix(config): avoid double close
