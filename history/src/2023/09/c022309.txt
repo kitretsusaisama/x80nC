@@ -1,0 +1,3 @@
+2023-09-18T12:17:00 fix(ui)
+fix(ui): extract shared serializer
+synthetic commit 22309/60000

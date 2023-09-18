@@ -1,1 +1,1 @@
-022308	2023-09-18T12:07:02	fix(docs): fix incorrect default
+022309	2023-09-18T12:17:00	fix(ui): extract shared serializer
