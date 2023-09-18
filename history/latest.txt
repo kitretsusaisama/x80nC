@@ -1,1 +1,1 @@
-022334	2023-09-18T16:54:05	docs(docs): reduce allocation in hot loop
+022335	2023-09-18T17:01:19	style(build): avoid double close
