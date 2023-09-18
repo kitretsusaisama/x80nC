@@ -1,1 +1,1 @@
-022320	2023-09-18T14:17:09	test(config): replace magic number with constant
+022321	2023-09-18T14:25:37	test(runtime): surface parse errors early
