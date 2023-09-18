@@ -1,1 +1,1 @@
-022323	2023-09-18T14:52:18	fix(docs): align naming with spec
+022324	2023-09-18T14:54:11	chore(api): add retry backoff to client
