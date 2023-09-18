@@ -1,1 +1,1 @@
-022328	2023-09-18T15:51:21	docs(api): extract shared serializer
+022329	2023-09-18T15:56:34	test(deps): surface parse errors early
