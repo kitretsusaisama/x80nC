@@ -1,1 +1,1 @@
-022350	2023-09-18T19:10:48	chore(config): extract shared serializer
+022351	2023-09-18T19:21:16	perf(api): align naming with spec
