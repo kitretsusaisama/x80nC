@@ -1,1 +1,1 @@
-022354	2023-09-18T19:48:40	feat(deps): add guard for stale cursor
+022355	2023-09-18T19:54:13	fix(cli): align naming with spec
