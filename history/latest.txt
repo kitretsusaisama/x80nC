@@ -1,1 +1,1 @@
-022353	2023-09-18T19:33:11	chore(runtime): add integration fixture
+022354	2023-09-18T19:48:40	feat(deps): add guard for stale cursor
