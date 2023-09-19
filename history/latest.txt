@@ -1,1 +1,1 @@
-022395	2023-09-19T16:57:37	style(api): add compat shim
+022396	2023-09-19T17:15:29	ci(runtime): fix race in init order
