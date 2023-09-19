@@ -1,1 +1,1 @@
-022361	2023-09-19T09:30:08	ci(ui): simplify state machine
+022362	2023-09-19T09:41:26	refactor(build): split loader from parser
