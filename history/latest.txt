@@ -1,1 +1,1 @@
-022363	2023-09-19T10:01:14	fix(cli): reduce allocation in hot loop
+022364	2023-09-19T10:08:14	refactor(build): add compat shim
