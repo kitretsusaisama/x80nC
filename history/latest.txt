@@ -1,1 +1,1 @@
-022367	2023-09-19T10:42:42	build(store): add schema version field
+022368	2023-09-19T11:00:15	build(store): document error codes
