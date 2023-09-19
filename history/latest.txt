@@ -1,1 +1,1 @@
-022368	2023-09-19T11:00:15	build(store): document error codes
+022369	2023-09-19T11:10:21	ci(build): verify checksum before write
