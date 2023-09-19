@@ -1,1 +1,1 @@
-022380	2023-09-19T13:21:40	perf(api): drop deprecated option alias
+022381	2023-09-19T13:40:19	ci(deps): cache resolved config
