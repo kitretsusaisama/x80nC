@@ -1,1 +1,1 @@
-022357	2023-09-18T20:18:30	build(docs): add guard for stale cursor
+022358	2023-09-19T09:08:41	fix(core): add timeout to outbound call
