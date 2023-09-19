@@ -1,1 +1,1 @@
-022379	2023-09-19T13:16:48	test(config): guard against empty payload
+022380	2023-09-19T13:21:40	perf(api): drop deprecated option alias
