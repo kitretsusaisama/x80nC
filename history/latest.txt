@@ -1,1 +1,1 @@
-022369	2023-09-19T11:10:21	ci(build): verify checksum before write
+022370	2023-09-19T11:20:27	refactor(core): add missing null check
