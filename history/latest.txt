@@ -1,1 +1,1 @@
-022390	2023-09-19T16:03:27	build(cli): add regression test for parser
+022391	2023-09-19T16:20:03	ci(ui): add missing null check
