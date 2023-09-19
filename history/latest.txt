@@ -1,1 +1,1 @@
-022394	2023-09-19T16:40:21	fix(build): harden path normalisation
+022395	2023-09-19T16:57:37	style(api): add compat shim
