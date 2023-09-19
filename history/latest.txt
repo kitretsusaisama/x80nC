@@ -1,1 +1,1 @@
-022372	2023-09-19T12:01:36	refactor(deps): pin dependency range
+022373	2023-09-19T12:07:26	refactor(core): make shutdown idempotent
