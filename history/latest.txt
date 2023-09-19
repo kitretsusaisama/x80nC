@@ -1,1 +1,1 @@
-022389	2023-09-19T15:47:24	fix(core): add missing null check
+022390	2023-09-19T16:03:27	build(cli): add regression test for parser
