@@ -1,1 +1,1 @@
-022362	2023-09-19T09:41:26	refactor(build): split loader from parser
+022363	2023-09-19T10:01:14	fix(cli): reduce allocation in hot loop
