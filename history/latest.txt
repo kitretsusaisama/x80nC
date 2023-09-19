@@ -1,1 +1,1 @@
-022370	2023-09-19T11:20:27	refactor(core): add missing null check
+022371	2023-09-19T11:36:49	ci(runtime): pin dependency range
