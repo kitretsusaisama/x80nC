@@ -1,1 +1,1 @@
-022376	2023-09-19T12:45:28	ci(cli): fix off-by-one in pagination
+022377	2023-09-19T12:49:34	perf(deps): align naming with spec
