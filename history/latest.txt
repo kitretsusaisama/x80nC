@@ -1,1 +1,1 @@
-022366	2023-09-19T10:28:55	perf(config): fix off-by-one in pagination
+022367	2023-09-19T10:42:42	build(store): add schema version field
