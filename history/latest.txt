@@ -1,1 +1,1 @@
-022392	2023-09-19T16:24:53	fix(api): add schema version field
+022393	2023-09-19T16:31:37	perf(deps): surface parse errors early
