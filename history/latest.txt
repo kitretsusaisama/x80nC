@@ -1,1 +1,1 @@
-022391	2023-09-19T16:20:03	ci(ui): add missing null check
+022392	2023-09-19T16:24:53	fix(api): add schema version field
