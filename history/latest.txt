@@ -1,1 +1,1 @@
-022400	2023-09-20T14:19:26	feat(docs): pin dependency range
+022401	2023-09-20T17:57:07	fix(store): add guard for stale cursor
