@@ -1,1 +1,1 @@
-022401	2023-09-20T17:57:07	fix(store): add guard for stale cursor
+022402	2023-09-20T19:09:21	ci(build): fix race in init order
