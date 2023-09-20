@@ -1,1 +1,1 @@
-022402	2023-09-20T19:09:21	ci(build): fix race in init order
+022403	2023-09-20T19:41:29	style(core): cache resolved config
