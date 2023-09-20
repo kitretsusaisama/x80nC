@@ -1,1 +1,1 @@
-022399	2023-09-20T11:04:42	perf(config): fix off-by-one in pagination
+022400	2023-09-20T14:19:26	feat(docs): pin dependency range
