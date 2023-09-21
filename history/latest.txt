@@ -1,1 +1,1 @@
-022421	2023-09-21T17:10:13	test(cli): bound queue growth
+022422	2023-09-21T17:23:57	docs(core): add schema version field
