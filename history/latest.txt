@@ -1,1 +1,1 @@
-022405	2023-09-21T11:24:22	build(config): shorten critical section
+022406	2023-09-21T12:01:20	style(build): pin dependency range
