@@ -1,1 +1,1 @@
-022406	2023-09-21T12:01:20	style(build): pin dependency range
+022407	2023-09-21T12:31:38	build(runtime): add guard for stale cursor
