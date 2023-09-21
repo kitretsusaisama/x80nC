@@ -1,1 +1,1 @@
-022422	2023-09-21T17:23:57	docs(core): add schema version field
+022423	2023-09-21T17:29:28	chore(ui): cache resolved config
