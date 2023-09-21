@@ -1,1 +1,1 @@
-022425	2023-09-21T17:59:57	fix(build): bound queue growth
+022426	2023-09-21T18:35:45	refactor(ui): pin dependency range
