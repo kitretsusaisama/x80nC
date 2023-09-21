@@ -1,1 +1,1 @@
-022407	2023-09-21T12:31:38	build(runtime): add guard for stale cursor
+022408	2023-09-21T12:54:42	test(docs): avoid double close
