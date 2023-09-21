@@ -1,1 +1,1 @@
-022416	2023-09-21T15:18:42	feat(docs): cache resolved config
+022417	2023-09-21T15:46:42	docs(docs): move constants to module
