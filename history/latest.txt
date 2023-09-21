@@ -1,1 +1,1 @@
-022426	2023-09-21T18:35:45	refactor(ui): pin dependency range
+022427	2023-09-21T18:39:06	refactor(ui): split loader from parser
