@@ -1,1 +1,1 @@
-022403	2023-09-20T19:41:29	style(core): cache resolved config
+022404	2023-09-21T11:18:56	feat(config): verify checksum before write
