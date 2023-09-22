@@ -1,1 +1,1 @@
-022453	2023-09-22T15:40:25	style(store): reduce allocation in hot loop
+022454	2023-09-22T15:45:52	refactor(store): stabilise ordering of results
