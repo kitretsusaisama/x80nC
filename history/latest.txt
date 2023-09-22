@@ -1,1 +1,1 @@
-022475	2023-09-22T17:39:49	fix(store): add structured log fields
+022476	2023-09-22T17:49:27	perf(core): fix incorrect default
