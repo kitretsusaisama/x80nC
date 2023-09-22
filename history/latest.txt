@@ -1,1 +1,1 @@
-022474	2023-09-22T17:34:25	test(cli): simplify state machine
+022475	2023-09-22T17:39:49	fix(store): add structured log fields
