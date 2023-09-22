@@ -1,1 +1,1 @@
-022461	2023-09-22T16:25:55	perf(ui): normalise unicode input
+022462	2023-09-22T16:32:37	style(core): surface parse errors early
