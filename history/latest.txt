@@ -1,1 +1,1 @@
-022471	2023-09-22T17:21:22	test(cli): pin dependency range
+022472	2023-09-22T17:29:10	test(deps): extract shared serializer
