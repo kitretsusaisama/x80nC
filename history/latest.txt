@@ -1,1 +1,1 @@
-022443	2023-09-22T14:32:48	test(store): add guard for stale cursor
+022444	2023-09-22T14:39:48	style(build): tighten input validation
