@@ -1,1 +1,1 @@
-022435	2023-09-22T13:36:11	style(config): make shutdown idempotent
+022436	2023-09-22T13:42:05	build(config): add integration fixture
