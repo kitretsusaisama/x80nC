@@ -1,1 +1,1 @@
-022469	2023-09-22T17:08:11	test(api): cache resolved config
+022470	2023-09-22T17:17:41	fix(core): add integration fixture
