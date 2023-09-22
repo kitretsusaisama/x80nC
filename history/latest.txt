@@ -1,1 +1,1 @@
-022456	2023-09-22T15:53:43	ci(cli): normalise unicode input
+022457	2023-09-22T16:05:10	feat(cli): move constants to module
