@@ -1,1 +1,1 @@
-022434	2023-09-22T13:24:23	test(api): drop deprecated option alias
+022435	2023-09-22T13:36:11	style(config): make shutdown idempotent
