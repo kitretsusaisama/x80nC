@@ -1,1 +1,1 @@
-022482	2023-09-22T18:27:14	refactor(api): split loader from parser
+022483	2023-09-22T18:36:00	fix(config): surface parse errors early
