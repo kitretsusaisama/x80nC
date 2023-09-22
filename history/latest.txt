@@ -1,1 +1,1 @@
-022459	2023-09-22T16:21:10	style(deps): add integration fixture
+022460	2023-09-22T16:23:37	docs(build): guard against empty payload
