@@ -1,1 +1,1 @@
-022487	2023-09-22T19:07:25	style(docs): bound queue growth
+022488	2023-09-22T19:11:02	build(api): add compat shim
