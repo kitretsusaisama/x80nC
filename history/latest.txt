@@ -1,1 +1,1 @@
-022491	2023-09-22T19:29:47	build(runtime): fix race in init order
+022492	2023-09-22T19:39:15	chore(cli): add integration fixture
