@@ -1,1 +1,1 @@
-022462	2023-09-22T16:32:37	style(core): surface parse errors early
+022463	2023-09-22T16:33:44	perf(config): replace magic number with constant
