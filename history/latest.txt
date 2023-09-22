@@ -1,1 +1,1 @@
-022472	2023-09-22T17:29:10	test(deps): extract shared serializer
+022473	2023-09-22T17:30:23	perf(store): fix off-by-one in pagination
