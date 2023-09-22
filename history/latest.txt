@@ -1,1 +1,1 @@
-022463	2023-09-22T16:33:44	perf(config): replace magic number with constant
+022464	2023-09-22T16:37:52	build(docs): align naming with spec
