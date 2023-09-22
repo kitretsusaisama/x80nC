@@ -1,1 +1,1 @@
-022452	2023-09-22T15:34:06	chore(build): batch writes before flush
+022453	2023-09-22T15:40:25	style(store): reduce allocation in hot loop
