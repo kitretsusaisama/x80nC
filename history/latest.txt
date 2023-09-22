@@ -1,1 +1,1 @@
-022483	2023-09-22T18:36:00	fix(config): surface parse errors early
+022484	2023-09-22T18:46:42	test(docs): add integration fixture
