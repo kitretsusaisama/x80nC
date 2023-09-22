@@ -1,1 +1,1 @@
-022470	2023-09-22T17:17:41	fix(core): add integration fixture
+022471	2023-09-22T17:21:22	test(cli): pin dependency range
