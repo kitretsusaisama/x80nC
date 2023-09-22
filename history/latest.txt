@@ -1,1 +1,1 @@
-022442	2023-09-22T14:25:20	style(docs): surface parse errors early
+022443	2023-09-22T14:32:48	test(store): add guard for stale cursor
