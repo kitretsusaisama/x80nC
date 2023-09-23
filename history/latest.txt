@@ -1,1 +1,1 @@
-022496	2023-09-23T16:15:12	perf(core): add schema version field
+022497	2023-09-23T17:35:46	style(build): add missing null check
