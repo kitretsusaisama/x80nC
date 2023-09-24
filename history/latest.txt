@@ -1,1 +1,1 @@
-022525	2023-09-24T18:04:51	style(cli): document error codes
+022526	2023-09-24T18:09:26	refactor(api): shorten critical section
