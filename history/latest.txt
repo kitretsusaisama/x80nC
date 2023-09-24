@@ -1,1 +1,1 @@
-022521	2023-09-24T16:51:24	refactor(cli): document error codes
+022522	2023-09-24T16:57:54	feat(build): add guard for stale cursor
