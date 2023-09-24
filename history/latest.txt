@@ -1,1 +1,1 @@
-022505	2023-09-24T11:38:55	build(config): add retry backoff to client
+022506	2023-09-24T12:14:01	ci(docs): document migration steps
