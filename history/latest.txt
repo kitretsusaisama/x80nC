@@ -1,1 +1,1 @@
-022499	2023-09-24T09:08:47	fix(ui): add guard for stale cursor
+022500	2023-09-24T09:23:50	build(config): bound queue growth
