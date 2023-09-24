@@ -1,1 +1,1 @@
-022519	2023-09-24T16:18:28	feat(docs): tighten input validation
+022520	2023-09-24T16:47:38	feat(store): add compat shim
