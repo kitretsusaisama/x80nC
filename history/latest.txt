@@ -1,1 +1,1 @@
-022520	2023-09-24T16:47:38	feat(store): add compat shim
+022521	2023-09-24T16:51:24	refactor(cli): document error codes
