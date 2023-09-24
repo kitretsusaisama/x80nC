@@ -1,1 +1,1 @@
-022522	2023-09-24T16:57:54	feat(build): add guard for stale cursor
+022523	2023-09-24T17:18:11	feat(deps): split loader from parser
