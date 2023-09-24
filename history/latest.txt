@@ -1,1 +1,1 @@
-022510	2023-09-24T13:21:39	test(ui): add guard for stale cursor
+022511	2023-09-24T13:36:16	fix(api): simplify state machine
