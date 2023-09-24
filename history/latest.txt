@@ -1,1 +1,1 @@
-022517	2023-09-24T15:36:54	fix(cli): extract shared serializer
+022518	2023-09-24T15:49:37	style(runtime): reduce allocation in hot loop
