@@ -1,1 +1,1 @@
-022509	2023-09-24T12:58:45	fix(docs): batch writes before flush
+022510	2023-09-24T13:21:39	test(ui): add guard for stale cursor
