@@ -1,1 +1,1 @@
-022530	2023-09-25T10:59:02	build(ui): simplify state machine
+022531	2023-09-25T11:12:17	refactor(cli): make shutdown idempotent
