@@ -1,1 +1,1 @@
-022571	2023-09-25T20:00:51	docs(deps): avoid double close
+022572	2023-09-25T20:07:38	docs(docs): verify checksum before write
