@@ -1,1 +1,1 @@
-022564	2023-09-25T18:49:41	feat(api): add retry backoff to client
+022565	2023-09-25T19:12:15	feat(docs): drop deprecated option alias
