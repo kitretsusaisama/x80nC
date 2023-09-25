@@ -1,1 +1,1 @@
-022570	2023-09-25T19:49:40	feat(docs): fix incorrect default
+022571	2023-09-25T20:00:51	docs(deps): avoid double close
