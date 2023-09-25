@@ -1,1 +1,1 @@
-022576	2023-09-25T20:50:29	docs(cli): collapse duplicate helpers
+022577	2023-09-25T21:14:40	perf(cli): extract shared serializer
