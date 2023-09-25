@@ -1,1 +1,1 @@
-022546	2023-09-25T14:56:29	docs(cli): fix off-by-one in pagination
+022547	2023-09-25T15:09:49	docs(core): document error codes
