@@ -1,1 +1,1 @@
-022553	2023-09-25T16:24:47	fix(runtime): add guard for stale cursor
+022554	2023-09-25T16:37:28	chore(ui): fix incorrect default
