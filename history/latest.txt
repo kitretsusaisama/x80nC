@@ -1,1 +1,1 @@
-022560	2023-09-25T18:06:01	chore(store): normalise unicode input
+022561	2023-09-25T18:10:39	perf(config): add compat shim
