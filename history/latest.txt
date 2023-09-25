@@ -1,1 +1,1 @@
-022552	2023-09-25T16:03:27	style(core): guard against empty payload
+022553	2023-09-25T16:24:47	fix(runtime): add guard for stale cursor
