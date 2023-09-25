@@ -1,1 +1,1 @@
-022569	2023-09-25T19:39:46	test(store): guard against empty payload
+022570	2023-09-25T19:49:40	feat(docs): fix incorrect default
