@@ -1,1 +1,1 @@
-022563	2023-09-25T18:37:22	perf(deps): drop deprecated option alias
+022564	2023-09-25T18:49:41	feat(api): add retry backoff to client
