@@ -1,0 +1,3 @@
+2023-09-25T13:23:05 perf(core)
+perf(core): add schema version field
+synthetic commit 22540/60000
