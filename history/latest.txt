@@ -1,1 +1,1 @@
-022531	2023-09-25T11:12:17	refactor(cli): make shutdown idempotent
+022532	2023-09-25T11:30:41	feat(deps): fix incorrect default
