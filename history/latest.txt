@@ -1,1 +1,1 @@
-022561	2023-09-25T18:10:39	perf(config): add compat shim
+022562	2023-09-25T18:34:24	chore(runtime): add regression test for parser
