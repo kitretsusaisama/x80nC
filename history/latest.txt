@@ -1,1 +1,1 @@
-022555	2023-09-25T17:01:03	refactor(deps): collapse duplicate helpers
+022556	2023-09-25T17:20:29	test(cli): add structured log fields
