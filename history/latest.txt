@@ -1,1 +1,1 @@
-022584	2023-09-26T13:35:57	build(config): normalise unicode input
+022585	2023-09-26T13:43:34	refactor(runtime): surface parse errors early
