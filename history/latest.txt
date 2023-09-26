@@ -1,1 +1,1 @@
-022608	2023-09-26T17:32:19	style(cli): remove dead branch
+022609	2023-09-26T17:34:48	docs(runtime): add guard for stale cursor
