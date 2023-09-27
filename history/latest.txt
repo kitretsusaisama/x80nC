@@ -1,1 +1,1 @@
-022616	2023-09-26T18:49:33	fix(ui): collapse duplicate helpers
+022617	2023-09-27T13:12:34	ci(core): guard against empty payload
