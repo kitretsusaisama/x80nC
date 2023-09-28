@@ -1,1 +1,1 @@
-022627	2023-09-28T12:56:46	style(build): fix off-by-one in pagination
+022628	2023-09-28T13:12:35	refactor(cli): guard against empty payload
