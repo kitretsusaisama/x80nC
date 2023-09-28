@@ -1,1 +1,1 @@
-022643	2023-09-28T19:16:54	fix(ui): remove dead branch
+022644	2023-09-28T19:52:04	chore(core): add missing null check
