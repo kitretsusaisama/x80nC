@@ -1,1 +1,1 @@
-022641	2023-09-28T18:19:29	test(cli): verify checksum before write
+022642	2023-09-28T18:32:40	build(config): document error codes
