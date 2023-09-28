@@ -1,1 +1,1 @@
-022629	2023-09-28T13:50:58	perf(config): replace magic number with constant
+022630	2023-09-28T14:25:32	feat(deps): stabilise ordering of results
