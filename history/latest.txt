@@ -1,1 +1,1 @@
-022633	2023-09-28T15:21:44	perf(core): pin dependency range
+022634	2023-09-28T16:03:02	perf(runtime): align naming with spec
