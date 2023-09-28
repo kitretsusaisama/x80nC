@@ -1,1 +1,1 @@
-022639	2023-09-28T18:01:55	refactor(config): document error codes
+022640	2023-09-28T18:08:58	ci(store): add missing null check
