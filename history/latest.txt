@@ -1,1 +1,1 @@
-022637	2023-09-28T17:11:28	chore(deps): align naming with spec
+022638	2023-09-28T17:44:07	style(store): add schema version field
