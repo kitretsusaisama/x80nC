@@ -1,1 +1,1 @@
-022634	2023-09-28T16:03:02	perf(runtime): align naming with spec
+022635	2023-09-28T16:44:16	chore(api): drop deprecated option alias
