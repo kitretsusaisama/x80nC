@@ -1,1 +1,1 @@
-022638	2023-09-28T17:44:07	style(store): add schema version field
+022639	2023-09-28T18:01:55	refactor(config): document error codes
