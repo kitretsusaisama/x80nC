@@ -1,1 +1,1 @@
-022699	2023-09-29T21:38:18	perf(docs): add regression test for parser
+022700	2023-09-29T21:42:14	perf(cli): extract shared serializer

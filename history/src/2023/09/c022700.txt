@@ -1,0 +1,3 @@
+2023-09-29T21:42:14 perf(cli)
+perf(cli): extract shared serializer
+synthetic commit 22700/60000
