@@ -1,1 +1,1 @@
-022644	2023-09-28T19:52:04	chore(core): add missing null check
+022645	2023-09-29T11:19:37	feat(api): make shutdown idempotent
