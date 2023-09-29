@@ -1,1 +1,1 @@
-022678	2023-09-29T17:58:23	fix(config): fix off-by-one in pagination
+022679	2023-09-29T18:17:34	docs(deps): add schema version field
