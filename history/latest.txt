@@ -1,1 +1,1 @@
-022649	2023-09-29T12:24:48	build(ui): add schema version field
+022650	2023-09-29T12:44:38	test(docs): fix race in init order
