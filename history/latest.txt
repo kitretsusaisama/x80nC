@@ -1,1 +1,1 @@
-022672	2023-09-29T16:40:29	style(api): simplify state machine
+022673	2023-09-29T17:00:41	fix(cli): shorten critical section
