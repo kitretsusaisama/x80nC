@@ -1,1 +1,1 @@
-022650	2023-09-29T12:44:38	test(docs): fix race in init order
+022651	2023-09-29T13:01:35	feat(core): document error codes
