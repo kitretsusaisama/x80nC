@@ -1,1 +1,1 @@
-022656	2023-09-29T13:58:42	fix(cli): drop deprecated option alias
+022657	2023-09-29T14:07:47	docs(build): simplify state machine
