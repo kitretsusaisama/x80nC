@@ -1,1 +1,1 @@
-022702	2023-09-29T22:07:56	chore(build): add schema version field
+022703	2023-09-29T22:29:03	fix(deps): add schema version field
