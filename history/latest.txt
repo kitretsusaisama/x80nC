@@ -1,1 +1,1 @@
-022669	2023-09-29T16:07:16	style(runtime): bound queue growth
+022670	2023-09-29T16:12:58	fix(core): batch writes before flush
