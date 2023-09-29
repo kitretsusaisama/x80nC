@@ -1,1 +1,1 @@
-022651	2023-09-29T13:01:35	feat(core): document error codes
+022652	2023-09-29T13:15:42	ci(cli): reduce allocation in hot loop
