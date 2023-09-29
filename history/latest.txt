@@ -1,1 +1,1 @@
-022660	2023-09-29T14:43:14	docs(build): harden path normalisation
+022661	2023-09-29T14:47:25	build(api): guard against empty payload
