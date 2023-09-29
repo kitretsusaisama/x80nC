@@ -1,1 +1,1 @@
-022676	2023-09-29T17:31:00	build(cli): move constants to module
+022677	2023-09-29T17:39:41	refactor(docs): add missing null check
