@@ -1,1 +1,1 @@
-022652	2023-09-29T13:15:42	ci(cli): reduce allocation in hot loop
+022653	2023-09-29T13:37:15	feat(docs): bound queue growth
