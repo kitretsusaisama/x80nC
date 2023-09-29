@@ -1,0 +1,3 @@
+2023-09-29T22:57:50 perf(ui)
+perf(ui): surface parse errors early
+synthetic commit 22707/60000

@@ -1,1 +1,1 @@
-022706	2023-09-29T22:55:16	chore(cli): verify checksum before write
+022707	2023-09-29T22:57:50	perf(ui): surface parse errors early
