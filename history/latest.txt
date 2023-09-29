@@ -1,1 +1,1 @@
-022670	2023-09-29T16:12:58	fix(core): batch writes before flush
+022671	2023-09-29T16:21:54	chore(docs): collapse duplicate helpers
