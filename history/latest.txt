@@ -1,1 +1,1 @@
-022688	2023-09-29T19:38:29	refactor(cli): split loader from parser
+022689	2023-09-29T19:41:14	chore(config): align naming with spec
