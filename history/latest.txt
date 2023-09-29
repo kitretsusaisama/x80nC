@@ -1,1 +1,1 @@
-022704	2023-09-29T22:35:51	test(store): stabilise ordering of results
+022705	2023-09-29T22:49:14	chore(cli): add structured log fields
