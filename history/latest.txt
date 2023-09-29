@@ -1,1 +1,1 @@
-022655	2023-09-29T13:50:22	ci(deps): fix race in init order
+022656	2023-09-29T13:58:42	fix(cli): drop deprecated option alias
