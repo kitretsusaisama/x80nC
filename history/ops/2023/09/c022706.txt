@@ -1,0 +1,3 @@
+2023-09-29T22:55:16 chore(cli)
+chore(cli): verify checksum before write
+synthetic commit 22706/60000
