@@ -1,1 +1,1 @@
-022692	2023-09-29T20:13:08	docs(store): fix off-by-one in pagination
+022693	2023-09-29T20:32:26	perf(cli): harden path normalisation
