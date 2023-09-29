@@ -1,1 +1,1 @@
-022679	2023-09-29T18:17:34	docs(deps): add schema version field
+022680	2023-09-29T18:31:15	build(api): guard against empty payload
