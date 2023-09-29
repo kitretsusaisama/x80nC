@@ -1,1 +1,1 @@
-022674	2023-09-29T17:12:40	chore(core): add schema version field
+022675	2023-09-29T17:19:54	feat(build): split loader from parser
