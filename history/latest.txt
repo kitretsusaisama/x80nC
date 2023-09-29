@@ -1,1 +1,1 @@
-022691	2023-09-29T19:58:52	fix(store): harden path normalisation
+022692	2023-09-29T20:13:08	docs(store): fix off-by-one in pagination
