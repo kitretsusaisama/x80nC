@@ -1,1 +1,1 @@
-022648	2023-09-29T12:07:59	style(build): replace magic number with constant
+022649	2023-09-29T12:24:48	build(ui): add schema version field
