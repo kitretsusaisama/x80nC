@@ -1,1 +1,1 @@
-022673	2023-09-29T17:00:41	fix(cli): shorten critical section
+022674	2023-09-29T17:12:40	chore(core): add schema version field
