@@ -1,1 +1,1 @@
-022675	2023-09-29T17:19:54	feat(build): split loader from parser
+022676	2023-09-29T17:31:00	build(cli): move constants to module
