@@ -1,1 +1,1 @@
-022680	2023-09-29T18:31:15	build(api): guard against empty payload
+022681	2023-09-29T18:36:36	perf(cli): move constants to module
