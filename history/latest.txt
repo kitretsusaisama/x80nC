@@ -1,1 +1,1 @@
-022768	2023-09-30T21:31:07	build(core): move constants to module
+022769	2023-09-30T21:43:44	docs(store): simplify state machine
