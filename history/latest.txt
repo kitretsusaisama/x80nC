@@ -1,1 +1,1 @@
-022712	2023-09-30T12:09:22	style(cli): document error codes
+022713	2023-09-30T12:19:37	chore(core): add structured log fields
