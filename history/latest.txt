@@ -1,1 +1,1 @@
-022770	2023-09-30T21:59:41	docs(cli): document migration steps
+022771	2023-09-30T22:08:02	build(deps): simplify state machine
