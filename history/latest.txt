@@ -1,1 +1,1 @@
-022723	2023-09-30T13:34:36	ci(ui): simplify state machine
+022724	2023-09-30T13:42:50	feat(store): surface parse errors early
