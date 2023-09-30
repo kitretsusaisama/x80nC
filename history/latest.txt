@@ -1,1 +1,1 @@
-022730	2023-09-30T14:35:25	feat(api): make shutdown idempotent
+022731	2023-09-30T14:45:23	chore(cli): fix incorrect default
