@@ -1,1 +1,1 @@
-022734	2023-09-30T15:33:05	build(core): shorten critical section
+022735	2023-09-30T15:34:33	docs(config): bound queue growth
