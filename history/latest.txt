@@ -1,1 +1,1 @@
-022762	2023-09-30T20:45:32	test(ui): move constants to module
+022763	2023-09-30T20:55:57	chore(ui): tighten input validation
