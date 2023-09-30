@@ -1,1 +1,1 @@
-022718	2023-09-30T12:54:17	test(build): pin dependency range
+022719	2023-09-30T13:00:30	test(deps): avoid double close
