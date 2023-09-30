@@ -1,1 +1,1 @@
-022735	2023-09-30T15:34:33	docs(config): bound queue growth
+022736	2023-09-30T15:41:33	test(docs): add schema version field
