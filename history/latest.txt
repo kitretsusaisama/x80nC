@@ -1,1 +1,1 @@
-022724	2023-09-30T13:42:50	feat(store): surface parse errors early
+022725	2023-09-30T13:45:20	test(store): fix off-by-one in pagination
