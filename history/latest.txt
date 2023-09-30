@@ -1,1 +1,1 @@
-022751	2023-09-30T18:48:42	build(ui): remove dead branch
+022752	2023-09-30T19:01:56	ci(store): add regression test for parser
