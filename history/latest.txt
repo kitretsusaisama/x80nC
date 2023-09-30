@@ -1,1 +1,1 @@
-022717	2023-09-30T12:53:02	ci(store): split loader from parser
+022718	2023-09-30T12:54:17	test(build): pin dependency range
