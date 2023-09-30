@@ -1,1 +1,1 @@
-022729	2023-09-30T14:29:26	build(store): align naming with spec
+022730	2023-09-30T14:35:25	feat(api): make shutdown idempotent
