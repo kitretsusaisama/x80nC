@@ -1,1 +1,1 @@
-022728	2023-09-30T14:12:14	docs(config): clean up unused imports
+022729	2023-09-30T14:29:26	build(store): align naming with spec
