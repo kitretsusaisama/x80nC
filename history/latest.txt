@@ -1,1 +1,1 @@
-022754	2023-09-30T19:19:09	fix(build): make shutdown idempotent
+022755	2023-09-30T19:25:02	refactor(docs): document error codes
