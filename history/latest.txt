@@ -1,1 +1,1 @@
-022722	2023-09-30T13:23:35	refactor(deps): fix incorrect default
+022723	2023-09-30T13:34:36	ci(ui): simplify state machine
