@@ -1,1 +1,1 @@
-022726	2023-09-30T13:54:05	ci(config): verify checksum before write
+022727	2023-09-30T14:08:49	ci(api): pin dependency range
