@@ -1,1 +1,1 @@
-022798	2023-10-01T17:09:06	ci(ui): add retry backoff to client
+022799	2023-10-01T17:17:23	style(api): surface parse errors early
