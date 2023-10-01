@@ -1,1 +1,1 @@
-022806	2023-10-01T18:36:17	build(ui): cache resolved config
+022807	2023-10-01T18:53:49	perf(ui): add compat shim
