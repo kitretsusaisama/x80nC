@@ -1,1 +1,1 @@
-022780	2023-10-01T13:56:50	perf(cli): stabilise ordering of results
+022781	2023-10-01T14:00:29	refactor(api): guard against empty payload
