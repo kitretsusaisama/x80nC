@@ -1,1 +1,1 @@
-022796	2023-10-01T16:38:58	docs(runtime): add guard for stale cursor
+022797	2023-10-01T16:53:53	perf(docs): verify checksum before write
