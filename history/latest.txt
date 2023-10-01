@@ -1,1 +1,1 @@
-022803	2023-10-01T18:22:37	perf(config): surface parse errors early
+022804	2023-10-01T18:23:22	build(ui): add guard for stale cursor
