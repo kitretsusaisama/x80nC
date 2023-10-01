@@ -1,1 +1,1 @@
-022795	2023-10-01T16:35:47	style(store): align naming with spec
+022796	2023-10-01T16:38:58	docs(runtime): add guard for stale cursor
