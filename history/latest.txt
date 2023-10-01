@@ -1,1 +1,1 @@
-022813	2023-10-01T20:23:13	refactor(config): add retry backoff to client
+022814	2023-10-01T20:23:58	docs(config): add integration fixture
