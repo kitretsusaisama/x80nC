@@ -1,1 +1,1 @@
-022808	2023-10-01T19:01:21	docs(store): add compat shim
+022809	2023-10-01T19:20:46	chore(runtime): normalise unicode input
