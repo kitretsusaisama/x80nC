@@ -1,1 +1,1 @@
-022802	2023-10-01T18:07:55	build(docs): reduce allocation in hot loop
+022803	2023-10-01T18:22:37	perf(config): surface parse errors early
