@@ -1,1 +1,1 @@
-022814	2023-10-01T20:23:58	docs(config): add integration fixture
+022815	2023-10-01T20:40:25	chore(build): reduce allocation in hot loop
