@@ -1,1 +1,1 @@
-022787	2023-10-01T15:14:39	refactor(store): add integration fixture
+022788	2023-10-01T15:26:44	refactor(build): add compat shim
