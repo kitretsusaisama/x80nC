@@ -1,1 +1,1 @@
-022788	2023-10-01T15:26:44	refactor(build): add compat shim
+022789	2023-10-01T15:31:35	test(deps): move constants to module
