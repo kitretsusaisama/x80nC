@@ -1,1 +1,1 @@
-022825	2023-10-02T17:33:36	test(api): add guard for stale cursor
+022826	2023-10-02T19:36:40	fix(config): avoid double close
