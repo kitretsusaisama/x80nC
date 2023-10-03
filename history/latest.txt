@@ -1,1 +1,1 @@
-022836	2023-10-03T15:17:15	ci(docs): add guard for stale cursor
+022837	2023-10-03T15:41:58	fix(docs): simplify state machine
