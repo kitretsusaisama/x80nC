@@ -1,0 +1,3 @@
+2023-10-03T18:47:05 refactor(ui)
+refactor(ui): surface parse errors early
+synthetic commit 22842/60000

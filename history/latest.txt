@@ -1,1 +1,1 @@
-022841	2023-10-03T18:29:54	docs(config): remove dead branch
+022842	2023-10-03T18:47:05	refactor(ui): surface parse errors early
