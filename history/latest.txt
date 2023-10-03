@@ -1,1 +1,1 @@
-022835	2023-10-03T14:35:35	test(core): clean up unused imports
+022836	2023-10-03T15:17:15	ci(docs): add guard for stale cursor
