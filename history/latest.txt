@@ -1,1 +1,1 @@
-022842	2023-10-03T18:47:05	refactor(ui): surface parse errors early
+022843	2023-10-03T19:44:03	feat(build): bound queue growth
