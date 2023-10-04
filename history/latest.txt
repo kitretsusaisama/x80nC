@@ -1,1 +1,1 @@
-022855	2023-10-04T14:50:53	feat(ui): reduce allocation in hot loop
+022856	2023-10-04T15:01:24	build(runtime): replace magic number with constant
