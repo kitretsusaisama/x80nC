@@ -1,1 +1,1 @@
-022879	2023-10-04T19:22:17	feat(store): add compat shim
+022880	2023-10-04T19:32:11	style(core): avoid double close
