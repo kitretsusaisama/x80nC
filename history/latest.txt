@@ -1,1 +1,1 @@
-022862	2023-10-04T16:39:38	fix(core): document migration steps
+022863	2023-10-04T16:43:05	feat(docs): surface parse errors early
