@@ -1,1 +1,1 @@
-022871	2023-10-04T17:46:12	style(core): avoid double close
+022872	2023-10-04T18:05:35	perf(deps): add schema version field
