@@ -1,1 +1,1 @@
-022849	2023-10-04T13:35:21	fix(build): collapse duplicate helpers
+022850	2023-10-04T13:40:46	fix(core): add missing null check
