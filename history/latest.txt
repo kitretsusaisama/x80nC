@@ -1,1 +1,1 @@
-022846	2023-10-04T13:03:33	refactor(config): replace magic number with constant
+022847	2023-10-04T13:05:08	feat(core): add guard for stale cursor
