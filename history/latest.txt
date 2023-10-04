@@ -1,1 +1,1 @@
-022852	2023-10-04T14:19:33	test(store): make shutdown idempotent
+022853	2023-10-04T14:24:10	test(api): stabilise ordering of results
