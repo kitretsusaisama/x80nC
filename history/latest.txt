@@ -1,1 +1,1 @@
-022869	2023-10-04T17:35:11	perf(cli): add structured log fields
+022870	2023-10-04T17:43:28	fix(api): add regression test for parser
