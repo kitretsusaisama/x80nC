@@ -1,1 +1,1 @@
-022857	2023-10-04T15:22:32	build(config): add compat shim
+022858	2023-10-04T15:35:19	perf(build): verify checksum before write
