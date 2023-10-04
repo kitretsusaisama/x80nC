@@ -1,1 +1,1 @@
-022876	2023-10-04T18:55:56	build(build): drop deprecated option alias
+022877	2023-10-04T18:59:43	build(config): fix incorrect default
