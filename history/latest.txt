@@ -1,1 +1,1 @@
-022850	2023-10-04T13:40:46	fix(core): add missing null check
+022851	2023-10-04T13:59:46	fix(build): verify checksum before write
