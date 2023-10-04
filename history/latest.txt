@@ -1,1 +1,1 @@
-022867	2023-10-04T17:13:12	chore(cli): stabilise ordering of results
+022868	2023-10-04T17:27:05	style(store): verify checksum before write
