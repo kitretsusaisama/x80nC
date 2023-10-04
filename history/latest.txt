@@ -1,1 +1,1 @@
-022870	2023-10-04T17:43:28	fix(api): add regression test for parser
+022871	2023-10-04T17:46:12	style(core): avoid double close
