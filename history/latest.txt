@@ -1,1 +1,1 @@
-022872	2023-10-04T18:05:35	perf(deps): add schema version field
+022873	2023-10-04T18:08:39	chore(ui): normalise unicode input
