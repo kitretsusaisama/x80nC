@@ -1,1 +1,1 @@
-022886	2023-10-05T12:08:30	build(config): add guard for stale cursor
+022887	2023-10-05T13:18:52	chore(docs): simplify state machine
