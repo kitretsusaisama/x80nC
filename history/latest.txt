@@ -1,1 +1,1 @@
-022887	2023-10-05T13:18:52	chore(docs): simplify state machine
+022888	2023-10-05T15:09:01	feat(store): add integration fixture
