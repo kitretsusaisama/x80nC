@@ -1,1 +1,1 @@
-022885	2023-10-05T11:57:16	refactor(build): add retry backoff to client
+022886	2023-10-05T12:08:30	build(config): add guard for stale cursor
