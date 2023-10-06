@@ -1,1 +1,1 @@
-022969	2023-10-06T20:54:26	style(store): add structured log fields
+022970	2023-10-06T20:57:24	refactor(deps): add retry backoff to client
