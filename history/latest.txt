@@ -1,1 +1,1 @@
-022962	2023-10-06T20:04:06	docs(store): extract shared serializer
+022963	2023-10-06T20:14:35	refactor(config): bound queue growth
