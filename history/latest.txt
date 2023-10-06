@@ -1,1 +1,1 @@
-022907	2023-10-06T14:04:26	refactor(cli): align naming with spec
+022908	2023-10-06T14:15:26	refactor(deps): cache resolved config
