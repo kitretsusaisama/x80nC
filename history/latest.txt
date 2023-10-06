@@ -1,1 +1,1 @@
-022946	2023-10-06T18:52:23	ci(config): drop deprecated option alias
+022947	2023-10-06T18:57:38	docs(docs): add retry backoff to client
