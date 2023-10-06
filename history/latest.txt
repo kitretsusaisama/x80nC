@@ -1,1 +1,1 @@
-022915	2023-10-06T15:05:14	refactor(api): extract shared serializer
+022916	2023-10-06T15:09:15	refactor(docs): make shutdown idempotent
