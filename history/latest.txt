@@ -1,1 +1,1 @@
-022925	2023-10-06T16:02:13	feat(cli): avoid double close
+022926	2023-10-06T16:10:14	fix(store): bound queue growth
