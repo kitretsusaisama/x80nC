@@ -1,1 +1,1 @@
-022894	2023-10-06T12:43:23	fix(config): add schema version field
+022895	2023-10-06T12:50:09	chore(runtime): add guard for stale cursor
