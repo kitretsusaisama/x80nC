@@ -1,1 +1,1 @@
-022906	2023-10-06T13:53:45	test(deps): fix race in init order
+022907	2023-10-06T14:04:26	refactor(cli): align naming with spec
