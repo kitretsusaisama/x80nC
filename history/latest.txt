@@ -1,1 +1,1 @@
-022939	2023-10-06T18:07:19	build(build): document migration steps
+022940	2023-10-06T18:16:13	style(core): split loader from parser
