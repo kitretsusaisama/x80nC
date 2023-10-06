@@ -1,1 +1,1 @@
-022929	2023-10-06T16:37:20	ci(deps): surface parse errors early
+022930	2023-10-06T16:48:01	feat(api): add retry backoff to client
