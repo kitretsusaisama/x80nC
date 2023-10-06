@@ -1,1 +1,1 @@
-022967	2023-10-06T20:36:40	refactor(config): add guard for stale cursor
+022968	2023-10-06T20:45:57	perf(build): simplify state machine
