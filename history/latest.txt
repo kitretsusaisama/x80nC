@@ -1,1 +1,1 @@
-022947	2023-10-06T18:57:38	docs(docs): add retry backoff to client
+022948	2023-10-06T18:58:41	fix(cli): fix race in init order
