@@ -1,1 +1,1 @@
-022912	2023-10-06T14:46:31	perf(cli): add bench for sort path
+022913	2023-10-06T14:52:40	feat(api): extract shared serializer
