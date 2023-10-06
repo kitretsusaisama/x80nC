@@ -1,1 +1,1 @@
-022911	2023-10-06T14:35:56	perf(config): harden path normalisation
+022912	2023-10-06T14:46:31	perf(cli): add bench for sort path
