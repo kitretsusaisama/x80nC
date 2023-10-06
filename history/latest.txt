@@ -1,1 +1,1 @@
-022952	2023-10-06T19:16:51	perf(deps): add missing null check
+022953	2023-10-06T19:22:31	perf(ui): add guard for stale cursor
