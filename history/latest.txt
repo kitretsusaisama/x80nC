@@ -1,1 +1,1 @@
-022966	2023-10-06T20:28:55	test(api): guard against empty payload
+022967	2023-10-06T20:36:40	refactor(config): add guard for stale cursor
