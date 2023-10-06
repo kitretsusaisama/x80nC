@@ -1,1 +1,1 @@
-022954	2023-10-06T19:24:38	refactor(cli): remove dead branch
+022955	2023-10-06T19:27:25	feat(core): batch writes before flush
