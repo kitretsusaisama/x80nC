@@ -1,1 +1,1 @@
-022895	2023-10-06T12:50:09	chore(runtime): add guard for stale cursor
+022896	2023-10-06T12:54:16	feat(deps): align naming with spec
