@@ -1,1 +1,1 @@
-022901	2023-10-06T13:13:30	style(core): verify checksum before write
+022902	2023-10-06T13:21:12	fix(cli): fix off-by-one in pagination
