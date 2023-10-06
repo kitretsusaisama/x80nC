@@ -1,1 +1,1 @@
-022917	2023-10-06T15:12:09	docs(store): add compat shim
+022918	2023-10-06T15:14:30	style(deps): guard against empty payload
