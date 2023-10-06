@@ -1,0 +1,3 @@
+2023-10-06T12:43:23 fix(config)
+fix(config): add schema version field
+synthetic commit 22894/60000

@@ -1,1 +1,1 @@
-022893	2023-10-06T12:34:11	perf(core): guard against empty payload
+022894	2023-10-06T12:43:23	fix(config): add schema version field
