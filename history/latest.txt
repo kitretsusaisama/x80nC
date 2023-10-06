@@ -1,1 +1,1 @@
-022958	2023-10-06T19:40:30	feat(cli): add schema version field
+022959	2023-10-06T19:44:25	build(core): replace magic number with constant
