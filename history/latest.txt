@@ -1,1 +1,1 @@
-022922	2023-10-06T15:42:06	perf(ui): batch writes before flush
+022923	2023-10-06T15:45:37	test(runtime): extract shared serializer
