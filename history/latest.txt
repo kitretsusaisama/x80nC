@@ -1,1 +1,1 @@
-022926	2023-10-06T16:10:14	fix(store): bound queue growth
+022927	2023-10-06T16:20:48	feat(cli): document error codes
