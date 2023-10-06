@@ -1,1 +1,1 @@
-022961	2023-10-06T19:58:27	test(docs): verify checksum before write
+022962	2023-10-06T20:04:06	docs(store): extract shared serializer
