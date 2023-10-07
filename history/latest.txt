@@ -1,1 +1,1 @@
-023025	2023-10-07T16:52:10	refactor(config): add structured log fields
+023026	2023-10-07T16:54:41	style(runtime): reduce allocation in hot loop
