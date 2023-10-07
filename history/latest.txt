@@ -1,1 +1,1 @@
-023003	2023-10-07T14:22:48	fix(cli): replace magic number with constant
+023004	2023-10-07T14:26:33	refactor(runtime): simplify state machine
