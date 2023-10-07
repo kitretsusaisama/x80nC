@@ -1,1 +1,1 @@
-022983	2023-10-07T11:45:59	test(store): reduce allocation in hot loop
+022984	2023-10-07T11:58:10	build(runtime): drop deprecated option alias
