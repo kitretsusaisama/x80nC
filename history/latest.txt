@@ -1,1 +1,1 @@
-022989	2023-10-07T12:34:20	test(api): document error codes
+022990	2023-10-07T12:36:42	feat(deps): reduce allocation in hot loop
