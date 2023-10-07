@@ -1,1 +1,1 @@
-023023	2023-10-07T16:38:38	ci(runtime): surface parse errors early
+023024	2023-10-07T16:47:42	docs(core): move constants to module
