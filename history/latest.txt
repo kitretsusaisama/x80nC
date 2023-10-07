@@ -1,1 +1,1 @@
-022995	2023-10-07T13:13:38	style(build): add retry backoff to client
+022996	2023-10-07T13:20:20	refactor(docs): batch writes before flush
