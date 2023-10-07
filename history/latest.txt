@@ -1,1 +1,1 @@
-023041	2023-10-07T18:32:25	build(docs): add regression test for parser
+023042	2023-10-07T18:45:00	docs(ui): cache resolved config
