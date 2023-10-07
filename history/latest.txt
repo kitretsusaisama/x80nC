@@ -1,1 +1,1 @@
-022977	2023-10-07T11:14:44	chore(config): cache resolved config
+022978	2023-10-07T11:15:29	fix(config): fix incorrect default
