@@ -1,1 +1,1 @@
-023043	2023-10-07T18:52:51	perf(docs): pin dependency range
+023044	2023-10-07T19:02:38	style(deps): add schema version field
