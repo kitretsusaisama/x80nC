@@ -1,1 +1,1 @@
-023018	2023-10-07T16:02:00	build(core): drop deprecated option alias
+023019	2023-10-07T16:04:53	test(api): extract shared serializer
