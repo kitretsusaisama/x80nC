@@ -1,1 +1,1 @@
-023001	2023-10-07T14:09:24	style(cli): extract shared serializer
+023002	2023-10-07T14:20:53	style(deps): cache resolved config
