@@ -1,1 +1,1 @@
-023011	2023-10-07T15:22:34	build(docs): batch writes before flush
+023012	2023-10-07T15:28:27	fix(docs): pin dependency range
