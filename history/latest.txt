@@ -1,1 +1,1 @@
-023002	2023-10-07T14:20:53	style(deps): cache resolved config
+023003	2023-10-07T14:22:48	fix(cli): replace magic number with constant
