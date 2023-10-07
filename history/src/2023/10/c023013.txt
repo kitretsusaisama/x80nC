@@ -1,0 +1,3 @@
+2023-10-07T15:32:03 feat(core)
+feat(core): fix race in init order
+synthetic commit 23013/60000

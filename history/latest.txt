@@ -1,1 +1,1 @@
-023012	2023-10-07T15:28:27	fix(docs): pin dependency range
+023013	2023-10-07T15:32:03	feat(core): fix race in init order
