@@ -1,1 +1,1 @@
-022972	2023-10-06T21:17:40	chore(api): fix incorrect default
+022973	2023-10-07T10:45:03	test(config): add missing null check
