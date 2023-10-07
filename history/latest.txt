@@ -1,1 +1,1 @@
-023033	2023-10-07T17:32:53	ci(api): add guard for stale cursor
+023034	2023-10-07T17:35:18	ci(core): reduce allocation in hot loop
