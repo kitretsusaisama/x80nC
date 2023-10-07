@@ -1,1 +1,1 @@
-022973	2023-10-07T10:45:03	test(config): add missing null check
+022974	2023-10-07T10:51:57	ci(deps): add integration fixture
