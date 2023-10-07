@@ -1,1 +1,1 @@
-023005	2023-10-07T14:38:06	chore(cli): guard against empty payload
+023006	2023-10-07T14:41:04	feat(docs): add structured log fields
