@@ -1,1 +1,1 @@
-023022	2023-10-07T16:33:06	feat(deps): align naming with spec
+023023	2023-10-07T16:38:38	ci(runtime): surface parse errors early
