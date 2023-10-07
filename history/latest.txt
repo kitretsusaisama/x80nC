@@ -1,1 +1,1 @@
-023030	2023-10-07T17:27:02	ci(config): batch writes before flush
+023031	2023-10-07T17:29:31	style(api): tighten input validation
