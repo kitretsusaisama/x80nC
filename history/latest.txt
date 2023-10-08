@@ -1,1 +1,1 @@
-023077	2023-10-08T21:39:26	fix(runtime): add compat shim
+023078	2023-10-08T22:08:04	chore(build): reduce allocation in hot loop
