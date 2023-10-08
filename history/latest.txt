@@ -1,1 +1,1 @@
-023057	2023-10-08T14:02:23	refactor(docs): add compat shim
+023058	2023-10-08T14:22:19	test(deps): add schema version field
