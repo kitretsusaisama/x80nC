@@ -1,1 +1,1 @@
-023066	2023-10-08T17:12:36	style(store): remove dead branch
+023067	2023-10-08T17:57:53	style(runtime): guard against empty payload
