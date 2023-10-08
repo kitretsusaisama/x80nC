@@ -1,1 +1,1 @@
-023049	2023-10-08T09:59:37	chore(core): fix incorrect default
+023050	2023-10-08T10:23:41	refactor(cli): extract shared serializer
