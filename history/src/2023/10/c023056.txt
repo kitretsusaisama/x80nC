@@ -1,0 +1,3 @@
+2023-10-08T13:38:35 fix(api)
+fix(api): normalise unicode input
+synthetic commit 23056/60000

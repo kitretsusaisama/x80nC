@@ -1,1 +1,1 @@
-023055	2023-10-08T12:55:55	feat(core): drop deprecated option alias
+023056	2023-10-08T13:38:35	fix(api): normalise unicode input
