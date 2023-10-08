@@ -1,1 +1,1 @@
-023051	2023-10-08T10:48:27	feat(api): add compat shim
+023052	2023-10-08T10:59:47	feat(deps): simplify state machine
