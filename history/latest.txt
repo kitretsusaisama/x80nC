@@ -1,1 +1,1 @@
-023048	2023-10-08T09:40:25	test(cli): make shutdown idempotent
+023049	2023-10-08T09:59:37	chore(core): fix incorrect default
