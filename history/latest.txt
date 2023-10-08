@@ -1,1 +1,1 @@
-023056	2023-10-08T13:38:35	fix(api): normalise unicode input
+023057	2023-10-08T14:02:23	refactor(docs): add compat shim
