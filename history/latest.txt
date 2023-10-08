@@ -1,1 +1,1 @@
-023079	2023-10-08T22:09:10	feat(cli): fix race in init order
+023080	2023-10-08T22:11:19	docs(cli): simplify state machine
