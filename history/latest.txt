@@ -1,1 +1,1 @@
-023054	2023-10-08T12:12:40	ci(deps): guard against empty payload
+023055	2023-10-08T12:55:55	feat(core): drop deprecated option alias
