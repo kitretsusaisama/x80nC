@@ -1,1 +1,1 @@
-023050	2023-10-08T10:23:41	refactor(cli): extract shared serializer
+023051	2023-10-08T10:48:27	feat(api): add compat shim
