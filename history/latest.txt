@@ -1,1 +1,1 @@
-023084	2023-10-09T15:59:02	feat(core): split loader from parser
+023085	2023-10-09T17:11:36	fix(config): fix incorrect default
