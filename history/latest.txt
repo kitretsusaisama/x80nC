@@ -1,1 +1,1 @@
-023085	2023-10-09T17:11:36	fix(config): fix incorrect default
+023086	2023-10-09T18:26:21	refactor(build): reduce allocation in hot loop
