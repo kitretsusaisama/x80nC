@@ -1,1 +1,1 @@
-023081	2023-10-09T13:09:11	ci(core): document migration steps
+023082	2023-10-09T14:25:27	fix(core): add missing null check
