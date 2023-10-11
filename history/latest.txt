@@ -1,1 +1,1 @@
-023095	2023-10-11T12:40:47	perf(core): add retry backoff to client
+023096	2023-10-11T14:20:14	style(runtime): surface parse errors early
