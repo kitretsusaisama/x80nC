@@ -1,1 +1,1 @@
-023100	2023-10-11T18:29:15	feat(config): make shutdown idempotent
+023101	2023-10-11T18:57:54	perf(core): add structured log fields
