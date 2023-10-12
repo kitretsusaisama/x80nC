@@ -1,1 +1,1 @@
-023109	2023-10-12T17:05:00	perf(api): guard against empty payload
+023110	2023-10-12T18:33:49	chore(store): make shutdown idempotent
