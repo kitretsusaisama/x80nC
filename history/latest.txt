@@ -1,1 +1,1 @@
-023106	2023-10-12T15:05:03	refactor(config): replace magic number with constant
+023107	2023-10-12T15:18:12	chore(store): split loader from parser
