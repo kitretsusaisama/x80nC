@@ -1,1 +1,1 @@
-023130	2023-10-13T15:34:05	build(docs): guard against empty payload
+023131	2023-10-13T15:51:31	perf(build): add retry backoff to client
