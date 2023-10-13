@@ -1,1 +1,1 @@
-023141	2023-10-13T17:39:50	fix(docs): tighten input validation
+023142	2023-10-13T17:52:41	fix(docs): reduce allocation in hot loop
