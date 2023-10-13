@@ -1,1 +1,1 @@
-023120	2023-10-13T12:48:15	docs(core): stabilise ordering of results
+023121	2023-10-13T13:05:28	docs(deps): add schema version field
