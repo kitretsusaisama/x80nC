@@ -1,1 +1,1 @@
-023135	2023-10-13T16:23:54	docs(api): normalise unicode input
+023136	2023-10-13T16:39:36	style(api): replace magic number with constant
