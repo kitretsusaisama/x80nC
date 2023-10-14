@@ -1,1 +1,1 @@
-023144	2023-10-14T11:14:47	style(build): normalise unicode input
+023145	2023-10-14T14:29:58	style(cli): add guard for stale cursor
