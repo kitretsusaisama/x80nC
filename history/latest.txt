@@ -1,1 +1,1 @@
-023204	2023-10-15T17:36:18	ci(deps): add regression test for parser
+023205	2023-10-15T17:43:45	fix(build): add guard for stale cursor
