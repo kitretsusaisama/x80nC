@@ -1,1 +1,1 @@
-023202	2023-10-15T17:19:42	test(ui): pin dependency range
+023203	2023-10-15T17:33:46	style(deps): avoid double close
