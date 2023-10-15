@@ -1,1 +1,1 @@
-023192	2023-10-15T15:29:04	feat(deps): add missing null check
+023193	2023-10-15T15:46:07	test(cli): document error codes
