@@ -1,1 +1,1 @@
-023168	2023-10-15T11:44:13	feat(build): add compat shim
+023169	2023-10-15T11:49:30	feat(build): surface parse errors early
