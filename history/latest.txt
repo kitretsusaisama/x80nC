@@ -1,1 +1,1 @@
-023200	2023-10-15T17:04:15	feat(cli): add schema version field
+023201	2023-10-15T17:08:19	feat(deps): batch writes before flush
