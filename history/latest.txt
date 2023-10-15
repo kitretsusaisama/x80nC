@@ -1,1 +1,1 @@
-023149	2023-10-14T22:47:26	perf(api): move constants to module
+023150	2023-10-15T09:00:33	fix(ui): align naming with spec
