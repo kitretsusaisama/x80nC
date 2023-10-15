@@ -1,1 +1,1 @@
-023189	2023-10-15T15:02:43	feat(ui): replace magic number with constant
+023190	2023-10-15T15:15:58	refactor(config): fix race in init order
