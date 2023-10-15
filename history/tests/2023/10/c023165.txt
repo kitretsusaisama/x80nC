@@ -1,0 +1,3 @@
+2023-10-15T11:31:55 test(config)
+test(config): make shutdown idempotent
+synthetic commit 23165/60000
