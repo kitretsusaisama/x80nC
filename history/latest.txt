@@ -1,1 +1,1 @@
-023185	2023-10-15T14:25:19	ci(deps): replace magic number with constant
+023186	2023-10-15T14:38:13	refactor(store): drop deprecated option alias
