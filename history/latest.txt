@@ -1,1 +1,1 @@
-023197	2023-10-15T16:30:30	chore(api): batch writes before flush
+023198	2023-10-15T16:33:57	test(deps): avoid double close
