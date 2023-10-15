@@ -1,1 +1,1 @@
-023199	2023-10-15T16:46:54	style(store): reduce allocation in hot loop
+023200	2023-10-15T17:04:15	feat(cli): add schema version field
