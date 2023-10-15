@@ -1,0 +1,3 @@
+2023-10-15T10:30:50 perf(ui)
+perf(ui): tighten input validation
+synthetic commit 23158/60000
