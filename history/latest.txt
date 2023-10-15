@@ -1,1 +1,1 @@
-023190	2023-10-15T15:15:58	refactor(config): fix race in init order
+023191	2023-10-15T15:19:06	refactor(cli): document migration steps
