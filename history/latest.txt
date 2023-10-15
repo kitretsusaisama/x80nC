@@ -1,1 +1,1 @@
-023184	2023-10-15T14:18:26	style(core): clean up unused imports
+023185	2023-10-15T14:25:19	ci(deps): replace magic number with constant
