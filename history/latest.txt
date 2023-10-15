@@ -1,1 +1,1 @@
-023193	2023-10-15T15:46:07	test(cli): document error codes
+023194	2023-10-15T15:55:20	style(config): add retry backoff to client
