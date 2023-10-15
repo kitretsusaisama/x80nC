@@ -1,1 +1,1 @@
-023196	2023-10-15T16:26:53	ci(runtime): fix incorrect default
+023197	2023-10-15T16:30:30	chore(api): batch writes before flush
