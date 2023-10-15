@@ -1,1 +1,1 @@
-023188	2023-10-15T14:56:07	docs(ui): stabilise ordering of results
+023189	2023-10-15T15:02:43	feat(ui): replace magic number with constant
