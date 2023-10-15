@@ -1,1 +1,1 @@
-023160	2023-10-15T10:43:17	ci(store): make shutdown idempotent
+023161	2023-10-15T10:51:38	fix(docs): batch writes before flush
