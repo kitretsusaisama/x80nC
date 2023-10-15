@@ -1,1 +1,1 @@
-023166	2023-10-15T11:36:02	ci(config): fix off-by-one in pagination
+023167	2023-10-15T11:39:47	chore(api): align naming with spec
