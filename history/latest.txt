@@ -1,1 +1,1 @@
-023194	2023-10-15T15:55:20	style(config): add retry backoff to client
+023195	2023-10-15T16:10:02	docs(build): make shutdown idempotent
