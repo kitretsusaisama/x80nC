@@ -1,1 +1,1 @@
-023179	2023-10-15T13:30:12	refactor(config): clean up unused imports
+023180	2023-10-15T13:45:09	ci(build): surface parse errors early
