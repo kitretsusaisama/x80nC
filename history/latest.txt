@@ -1,1 +1,1 @@
-023175	2023-10-15T12:40:20	ci(deps): avoid double close
+023176	2023-10-15T12:54:36	ci(config): guard against empty payload
