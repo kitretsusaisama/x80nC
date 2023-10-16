@@ -1,1 +1,1 @@
-023214	2023-10-16T14:07:36	ci(core): document error codes
+023215	2023-10-16T14:11:13	fix(runtime): verify checksum before write
