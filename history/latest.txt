@@ -1,1 +1,1 @@
-023216	2023-10-16T14:37:15	feat(deps): add integration fixture
+023217	2023-10-16T15:20:03	ci(build): add regression test for parser
