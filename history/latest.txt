@@ -1,1 +1,1 @@
-023215	2023-10-16T14:11:13	fix(runtime): verify checksum before write
+023216	2023-10-16T14:37:15	feat(deps): add integration fixture
