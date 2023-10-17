@@ -1,1 +1,1 @@
-023232	2023-10-17T13:38:34	style(config): shorten critical section
+023233	2023-10-17T14:29:03	test(store): fix race in init order
