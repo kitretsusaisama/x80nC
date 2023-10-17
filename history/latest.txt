@@ -1,1 +1,1 @@
-023233	2023-10-17T14:29:03	test(store): fix race in init order
+023234	2023-10-17T15:05:55	chore(core): add structured log fields
