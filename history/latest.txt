@@ -1,1 +1,1 @@
-023231	2023-10-17T12:14:26	test(docs): reduce allocation in hot loop
+023232	2023-10-17T13:38:34	style(config): shorten critical section
