@@ -1,1 +1,1 @@
-023254	2023-10-18T16:06:30	fix(runtime): avoid double close
+023255	2023-10-18T16:21:47	chore(ui): cache resolved config
