@@ -1,1 +1,1 @@
-023256	2023-10-18T16:46:21	fix(api): remove dead branch
+023257	2023-10-18T17:04:13	test(cli): align naming with spec
