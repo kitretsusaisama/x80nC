@@ -1,1 +1,1 @@
-023249	2023-10-18T15:29:57	refactor(build): batch writes before flush
+023250	2023-10-18T15:30:42	ci(ui): add guard for stale cursor
