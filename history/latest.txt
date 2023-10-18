@@ -1,1 +1,1 @@
-023247	2023-10-18T14:56:40	chore(ui): reduce allocation in hot loop
+023248	2023-10-18T15:12:13	feat(docs): replace magic number with constant
