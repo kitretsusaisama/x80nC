@@ -1,1 +1,1 @@
-023251	2023-10-18T15:48:31	style(build): add guard for stale cursor
+023252	2023-10-18T15:55:18	ci(deps): verify checksum before write
