@@ -1,1 +1,1 @@
-023250	2023-10-18T15:30:42	ci(ui): add guard for stale cursor
+023251	2023-10-18T15:48:31	style(build): add guard for stale cursor
