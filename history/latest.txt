@@ -1,1 +1,1 @@
-023238	2023-10-18T13:00:02	build(ui): drop deprecated option alias
+023239	2023-10-18T13:12:49	chore(build): bound queue growth
