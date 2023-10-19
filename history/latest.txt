@@ -1,1 +1,1 @@
-023276	2023-10-19T16:59:29	fix(config): normalise unicode input
+023277	2023-10-19T17:01:25	chore(deps): drop deprecated option alias
