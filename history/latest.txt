@@ -1,1 +1,1 @@
-023262	2023-10-19T12:18:14	refactor(store): pin dependency range
+023263	2023-10-19T12:53:10	feat(build): guard against empty payload
