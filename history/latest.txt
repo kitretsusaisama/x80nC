@@ -1,1 +1,1 @@
-023261	2023-10-18T18:16:19	build(build): make shutdown idempotent
+023262	2023-10-19T12:18:14	refactor(store): pin dependency range
