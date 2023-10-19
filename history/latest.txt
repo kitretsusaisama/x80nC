@@ -1,1 +1,1 @@
-023277	2023-10-19T17:01:25	chore(deps): drop deprecated option alias
+023278	2023-10-19T17:40:12	test(store): stabilise ordering of results
