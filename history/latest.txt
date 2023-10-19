@@ -1,1 +1,1 @@
-023267	2023-10-19T14:37:32	build(build): guard against empty payload
+023268	2023-10-19T14:54:49	feat(core): reduce allocation in hot loop
