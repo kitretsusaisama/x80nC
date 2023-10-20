@@ -1,1 +1,1 @@
-023284	2023-10-20T13:22:16	test(config): document migration steps
+023285	2023-10-20T13:45:09	chore(core): add retry backoff to client
