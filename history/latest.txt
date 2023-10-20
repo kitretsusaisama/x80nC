@@ -1,1 +1,1 @@
-023289	2023-10-20T16:05:04	build(deps): split loader from parser
+023290	2023-10-20T16:14:27	feat(store): cache resolved config
