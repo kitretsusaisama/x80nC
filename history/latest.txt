@@ -1,1 +1,1 @@
-023288	2023-10-20T15:38:22	docs(ui): add integration fixture
+023289	2023-10-20T16:05:04	build(deps): split loader from parser
