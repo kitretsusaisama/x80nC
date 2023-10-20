@@ -1,1 +1,1 @@
-023286	2023-10-20T13:58:29	docs(core): add regression test for parser
+023287	2023-10-20T14:58:35	build(ui): surface parse errors early
