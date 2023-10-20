@@ -1,1 +1,1 @@
-023285	2023-10-20T13:45:09	chore(core): add retry backoff to client
+023286	2023-10-20T13:58:29	docs(core): add regression test for parser
