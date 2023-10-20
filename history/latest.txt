@@ -1,1 +1,1 @@
-023294	2023-10-20T18:27:47	refactor(deps): pin dependency range
+023295	2023-10-20T19:22:58	perf(ui): tighten input validation
