@@ -1,1 +1,1 @@
-023290	2023-10-20T16:14:27	feat(store): cache resolved config
+023291	2023-10-20T17:11:24	chore(ui): make shutdown idempotent
