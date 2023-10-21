@@ -1,1 +1,1 @@
-023299	2023-10-21T14:33:10	ci(config): add structured log fields
+023300	2023-10-21T16:42:06	chore(store): align naming with spec
