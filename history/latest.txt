@@ -1,1 +1,1 @@
-023300	2023-10-21T16:42:06	chore(store): align naming with spec
+023301	2023-10-21T17:31:39	ci(deps): add regression test for parser
