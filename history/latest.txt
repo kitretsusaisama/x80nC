@@ -1,1 +1,1 @@
-023296	2023-10-20T19:47:24	perf(cli): remove dead branch
+023297	2023-10-21T10:19:24	test(core): replace magic number with constant
