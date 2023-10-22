@@ -1,1 +1,1 @@
-023305	2023-10-22T11:23:26	ci(core): document error codes
+023306	2023-10-22T11:47:51	fix(config): bound queue growth
