@@ -1,1 +1,1 @@
-023319	2023-10-22T15:50:49	refactor(runtime): add guard for stale cursor
+023320	2023-10-22T15:51:48	refactor(build): shorten critical section
