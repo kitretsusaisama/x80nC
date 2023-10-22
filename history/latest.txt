@@ -1,1 +1,1 @@
-023326	2023-10-22T17:57:37	style(cli): add regression test for parser
+023327	2023-10-22T18:18:51	build(store): cache resolved config
