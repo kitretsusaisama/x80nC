@@ -1,1 +1,1 @@
-023324	2023-10-22T17:12:50	chore(cli): add bench for sort path
+023325	2023-10-22T17:30:14	ci(build): batch writes before flush
