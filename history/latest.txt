@@ -1,1 +1,1 @@
-023304	2023-10-22T11:05:27	chore(deps): add missing null check
+023305	2023-10-22T11:23:26	ci(core): document error codes
