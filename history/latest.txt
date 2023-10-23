@@ -1,1 +1,1 @@
-023347	2023-10-23T13:53:42	perf(cli): add missing null check
+023348	2023-10-23T14:20:11	chore(core): tighten input validation
