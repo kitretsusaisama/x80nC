@@ -1,1 +1,1 @@
-023351	2023-10-23T15:34:18	build(store): collapse duplicate helpers
+023352	2023-10-23T16:34:04	build(cli): align naming with spec
