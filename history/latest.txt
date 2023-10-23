@@ -1,1 +1,1 @@
-023353	2023-10-23T17:06:26	chore(runtime): simplify state machine
+023354	2023-10-23T17:31:44	fix(config): add structured log fields
