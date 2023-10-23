@@ -1,1 +1,1 @@
-023354	2023-10-23T17:31:44	fix(config): add structured log fields
+023355	2023-10-23T18:15:55	fix(config): add missing null check
