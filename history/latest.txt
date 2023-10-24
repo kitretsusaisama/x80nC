@@ -1,1 +1,1 @@
-023379	2023-10-24T18:55:15	feat(core): verify checksum before write
+023380	2023-10-24T19:34:43	refactor(core): document error codes
