@@ -1,1 +1,1 @@
-023367	2023-10-24T12:29:52	refactor(deps): add guard for stale cursor
+023368	2023-10-24T13:05:22	style(deps): split loader from parser
