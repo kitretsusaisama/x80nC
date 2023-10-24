@@ -1,1 +1,1 @@
-023378	2023-10-24T18:10:31	feat(core): tighten input validation
+023379	2023-10-24T18:55:15	feat(core): verify checksum before write
