@@ -1,1 +1,1 @@
-023366	2023-10-24T12:26:04	build(build): bound queue growth
+023367	2023-10-24T12:29:52	refactor(deps): add guard for stale cursor
