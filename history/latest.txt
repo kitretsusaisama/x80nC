@@ -1,1 +1,1 @@
-023363	2023-10-24T11:17:17	chore(core): avoid double close
+023364	2023-10-24T11:38:05	chore(docs): move constants to module
