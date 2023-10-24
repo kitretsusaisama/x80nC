@@ -1,1 +1,1 @@
-023377	2023-10-24T17:23:36	perf(build): pin dependency range
+023378	2023-10-24T18:10:31	feat(core): tighten input validation
