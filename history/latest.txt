@@ -1,1 +1,1 @@
-023381	2023-10-24T19:39:05	feat(store): add structured log fields
+023382	2023-10-24T20:03:51	docs(api): add retry backoff to client
