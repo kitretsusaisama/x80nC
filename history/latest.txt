@@ -1,1 +1,1 @@
-023401	2023-10-26T14:04:14	fix(ui): split loader from parser
+023402	2023-10-26T14:07:06	docs(config): avoid double close
