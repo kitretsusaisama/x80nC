@@ -1,1 +1,1 @@
-023418	2023-10-26T17:00:57	fix(docs): tighten input validation
+023419	2023-10-26T17:14:30	perf(store): reduce allocation in hot loop
