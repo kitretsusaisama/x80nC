@@ -1,1 +1,1 @@
-023421	2023-10-26T17:27:32	refactor(deps): fix off-by-one in pagination
+023422	2023-10-26T17:34:25	feat(ui): cache resolved config
