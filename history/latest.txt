@@ -1,1 +1,1 @@
-023442	2023-10-26T20:54:13	perf(config): replace magic number with constant
+023443	2023-10-26T21:06:15	test(config): add missing null check
