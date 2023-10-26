@@ -1,1 +1,1 @@
-023394	2023-10-26T12:44:13	test(config): add guard for stale cursor
+023395	2023-10-26T13:00:02	chore(build): move constants to module
