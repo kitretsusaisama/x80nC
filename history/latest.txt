@@ -1,1 +1,1 @@
-023415	2023-10-26T16:46:43	fix(api): add guard for stale cursor
+023416	2023-10-26T16:49:29	perf(store): document migration steps
