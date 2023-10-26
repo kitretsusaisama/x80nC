@@ -1,1 +1,1 @@
-023431	2023-10-26T19:07:35	fix(config): add compat shim
+023432	2023-10-26T19:24:07	perf(build): fix off-by-one in pagination
