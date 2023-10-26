@@ -1,1 +1,1 @@
-023400	2023-10-26T13:46:01	fix(docs): normalise unicode input
+023401	2023-10-26T14:04:14	fix(ui): split loader from parser
