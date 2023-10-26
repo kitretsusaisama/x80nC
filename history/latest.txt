@@ -1,1 +1,1 @@
-023396	2023-10-26T13:08:25	style(api): normalise unicode input
+023397	2023-10-26T13:10:39	fix(deps): add structured log fields
