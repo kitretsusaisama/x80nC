@@ -1,1 +1,1 @@
-023393	2023-10-26T12:41:19	feat(core): simplify state machine
+023394	2023-10-26T12:44:13	test(config): add guard for stale cursor
