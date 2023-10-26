@@ -1,1 +1,1 @@
-023419	2023-10-26T17:14:30	perf(store): reduce allocation in hot loop
+023420	2023-10-26T17:15:15	build(runtime): bound queue growth
