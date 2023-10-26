@@ -1,1 +1,1 @@
-023407	2023-10-26T15:02:11	chore(runtime): pin dependency range
+023408	2023-10-26T15:19:24	ci(deps): extract shared serializer
