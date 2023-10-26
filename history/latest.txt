@@ -1,1 +1,1 @@
-023440	2023-10-26T20:33:21	test(core): stabilise ordering of results
+023441	2023-10-26T20:39:00	style(build): replace magic number with constant
