@@ -1,1 +1,1 @@
-023429	2023-10-26T18:54:10	build(deps): fix incorrect default
+023430	2023-10-26T19:00:39	style(cli): extract shared serializer

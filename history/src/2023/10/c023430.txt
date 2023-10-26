@@ -1,0 +1,3 @@
+2023-10-26T19:00:39 style(cli)
+style(cli): extract shared serializer
+synthetic commit 23430/60000
