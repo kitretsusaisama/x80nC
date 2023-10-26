@@ -1,1 +1,1 @@
-023392	2023-10-26T12:33:34	chore(cli): tighten input validation
+023393	2023-10-26T12:41:19	feat(core): simplify state machine
