@@ -1,1 +1,1 @@
-023430	2023-10-26T19:00:39	style(cli): extract shared serializer
+023431	2023-10-26T19:07:35	fix(config): add compat shim
