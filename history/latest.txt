@@ -1,1 +1,1 @@
-023408	2023-10-26T15:19:24	ci(deps): extract shared serializer
+023409	2023-10-26T15:24:08	chore(api): make shutdown idempotent
