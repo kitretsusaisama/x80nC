@@ -1,1 +1,1 @@
-023389	2023-10-25T21:08:20	build(api): fix incorrect default
+023390	2023-10-26T12:30:12	refactor(build): drop deprecated option alias
