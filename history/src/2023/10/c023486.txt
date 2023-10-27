@@ -1,0 +1,3 @@
+2023-10-27T16:06:12 perf(core)
+perf(core): extract shared serializer
+synthetic commit 23486/60000
