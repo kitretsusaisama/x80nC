@@ -1,1 +1,1 @@
-023465	2023-10-27T13:55:48	perf(build): document migration steps
+023466	2023-10-27T14:00:54	test(cli): fix incorrect default
