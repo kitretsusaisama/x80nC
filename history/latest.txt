@@ -1,1 +1,1 @@
-023452	2023-10-27T12:53:54	feat(cli): add schema version field
+023453	2023-10-27T12:54:49	style(deps): add structured log fields
