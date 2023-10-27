@@ -1,1 +1,1 @@
-023491	2023-10-27T16:36:58	perf(runtime): avoid double close
+023492	2023-10-27T16:40:03	test(config): cache resolved config
