@@ -1,1 +1,1 @@
-023448	2023-10-27T12:30:19	build(core): add missing null check
+023449	2023-10-27T12:36:36	style(api): batch writes before flush
