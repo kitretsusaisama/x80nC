@@ -1,1 +1,1 @@
-023450	2023-10-27T12:43:06	ci(config): add schema version field
+023451	2023-10-27T12:52:35	docs(config): add missing null check
