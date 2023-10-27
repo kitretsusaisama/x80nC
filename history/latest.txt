@@ -1,1 +1,1 @@
-023477	2023-10-27T15:13:02	test(store): cache resolved config
+023478	2023-10-27T15:17:28	feat(runtime): move constants to module
