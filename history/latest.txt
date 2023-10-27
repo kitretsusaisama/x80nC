@@ -1,1 +1,1 @@
-023474	2023-10-27T14:55:55	test(api): shorten critical section
+023475	2023-10-27T15:04:03	style(core): add schema version field
