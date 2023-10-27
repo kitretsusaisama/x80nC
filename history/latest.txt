@@ -1,1 +1,1 @@
-023479	2023-10-27T15:20:13	chore(cli): normalise unicode input
+023480	2023-10-27T15:27:00	refactor(ui): verify checksum before write
