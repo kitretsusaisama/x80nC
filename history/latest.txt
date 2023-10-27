@@ -1,1 +1,1 @@
-023443	2023-10-26T21:06:15	test(config): add missing null check
+023444	2023-10-27T12:10:43	style(docs): drop deprecated option alias
