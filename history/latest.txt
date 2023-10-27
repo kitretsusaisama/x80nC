@@ -1,1 +1,1 @@
-023476	2023-10-27T15:04:52	build(runtime): fix incorrect default
+023477	2023-10-27T15:13:02	test(store): cache resolved config
