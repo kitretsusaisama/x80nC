@@ -1,1 +1,1 @@
-023473	2023-10-27T14:45:54	perf(core): batch writes before flush
+023474	2023-10-27T14:55:55	test(api): shorten critical section
