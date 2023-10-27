@@ -1,1 +1,1 @@
-023469	2023-10-27T14:14:38	ci(deps): harden path normalisation
+023470	2023-10-27T14:21:37	style(cli): verify checksum before write
