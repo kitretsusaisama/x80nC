@@ -1,1 +1,1 @@
-023455	2023-10-27T13:11:02	ci(docs): add schema version field
+023456	2023-10-27T13:19:26	fix(config): document error codes
