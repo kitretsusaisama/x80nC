@@ -1,1 +1,1 @@
-023503	2023-10-27T17:35:10	build(cli): drop deprecated option alias
+023504	2023-10-27T17:42:08	chore(api): align naming with spec
