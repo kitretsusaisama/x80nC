@@ -1,1 +1,1 @@
-023504	2023-10-27T17:42:08	chore(api): align naming with spec
+023505	2023-10-27T17:47:35	perf(store): batch writes before flush
