@@ -1,1 +1,1 @@
-023505	2023-10-27T17:47:35	perf(store): batch writes before flush
+023506	2023-10-27T17:50:28	docs(cli): reduce allocation in hot loop
