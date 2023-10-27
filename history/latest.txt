@@ -1,1 +1,1 @@
-023447	2023-10-27T12:24:13	refactor(core): add compat shim
+023448	2023-10-27T12:30:19	build(core): add missing null check
