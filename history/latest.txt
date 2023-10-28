@@ -1,1 +1,1 @@
-023507	2023-10-28T12:18:36	test(cli): split loader from parser
+023508	2023-10-28T12:40:50	refactor(cli): shorten critical section
