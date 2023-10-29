@@ -1,1 +1,1 @@
-023553	2023-10-29T17:59:45	test(docs): add missing null check
+023554	2023-10-29T18:11:42	fix(deps): drop deprecated option alias
