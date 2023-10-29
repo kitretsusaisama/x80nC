@@ -1,1 +1,1 @@
-023543	2023-10-29T16:29:24	refactor(config): drop deprecated option alias
+023544	2023-10-29T16:32:00	ci(core): add retry backoff to client
