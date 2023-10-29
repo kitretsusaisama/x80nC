@@ -1,1 +1,1 @@
-023540	2023-10-29T15:36:31	style(deps): cache resolved config
+023541	2023-10-29T15:55:01	test(build): add compat shim
