@@ -1,1 +1,1 @@
-023529	2023-10-29T13:31:04	refactor(api): document error codes
+023530	2023-10-29T13:49:34	build(cli): add schema version field
