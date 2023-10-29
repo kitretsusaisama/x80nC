@@ -1,1 +1,1 @@
-023550	2023-10-29T17:24:57	docs(store): fix incorrect default
+023551	2023-10-29T17:41:29	perf(store): normalise unicode input
