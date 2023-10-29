@@ -1,1 +1,1 @@
-023531	2023-10-29T14:03:15	test(cli): fix off-by-one in pagination
+023532	2023-10-29T14:19:53	refactor(cli): add schema version field
