@@ -1,1 +1,1 @@
-023512	2023-10-28T22:04:13	docs(config): align naming with spec
+023513	2023-10-29T09:51:32	style(core): fix off-by-one in pagination
