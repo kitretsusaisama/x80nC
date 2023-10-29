@@ -1,1 +1,1 @@
-023513	2023-10-29T09:51:32	style(core): fix off-by-one in pagination
+023514	2023-10-29T09:56:29	ci(ui): move constants to module
