@@ -1,1 +1,1 @@
-023537	2023-10-29T15:20:12	fix(config): remove dead branch
+023538	2023-10-29T15:23:41	docs(docs): surface parse errors early
