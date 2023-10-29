@@ -1,1 +1,1 @@
-023526	2023-10-29T12:38:09	chore(core): simplify state machine
+023527	2023-10-29T12:57:44	build(deps): add structured log fields
