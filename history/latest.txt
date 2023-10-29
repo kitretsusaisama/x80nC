@@ -1,1 +1,1 @@
-023522	2023-10-29T11:36:15	chore(core): reduce allocation in hot loop
+023523	2023-10-29T11:46:57	build(config): collapse duplicate helpers
