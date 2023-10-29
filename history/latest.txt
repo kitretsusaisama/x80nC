@@ -1,1 +1,1 @@
-023519	2023-10-29T11:01:04	feat(store): move constants to module
+023520	2023-10-29T11:18:00	build(docs): add integration fixture
