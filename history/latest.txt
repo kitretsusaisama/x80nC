@@ -1,1 +1,1 @@
-023547	2023-10-29T17:03:55	refactor(runtime): make shutdown idempotent
+023548	2023-10-29T17:10:43	style(api): add guard for stale cursor
