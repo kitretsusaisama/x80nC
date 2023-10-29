@@ -1,1 +1,1 @@
-023516	2023-10-29T10:24:06	docs(cli): pin dependency range
+023517	2023-10-29T10:40:11	chore(core): drop deprecated option alias
