@@ -1,1 +1,1 @@
-023542	2023-10-29T16:08:14	docs(cli): replace magic number with constant
+023543	2023-10-29T16:29:24	refactor(config): drop deprecated option alias
