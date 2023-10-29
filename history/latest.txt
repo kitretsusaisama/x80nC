@@ -1,1 +1,1 @@
-023552	2023-10-29T17:47:43	build(api): collapse duplicate helpers
+023553	2023-10-29T17:59:45	test(docs): add missing null check
