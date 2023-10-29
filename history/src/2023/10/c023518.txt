@@ -1,0 +1,3 @@
+2023-10-29T10:47:34 perf(docs)
+perf(docs): make shutdown idempotent
+synthetic commit 23518/60000
