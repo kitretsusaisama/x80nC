@@ -1,1 +1,1 @@
-023541	2023-10-29T15:55:01	test(build): add compat shim
+023542	2023-10-29T16:08:14	docs(cli): replace magic number with constant
