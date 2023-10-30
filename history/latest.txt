@@ -1,1 +1,1 @@
-023581	2023-10-30T14:52:20	chore(deps): add regression test for parser
+023582	2023-10-30T15:00:53	refactor(build): cache resolved config
