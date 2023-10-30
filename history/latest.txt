@@ -1,1 +1,1 @@
-023578	2023-10-30T14:13:21	feat(config): document migration steps
+023579	2023-10-30T14:28:21	docs(cli): add compat shim
