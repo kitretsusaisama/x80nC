@@ -1,1 +1,1 @@
-023595	2023-10-30T18:09:52	refactor(store): add missing null check
+023596	2023-10-30T18:17:44	build(docs): pin dependency range
