@@ -1,1 +1,1 @@
-023560	2023-10-30T09:42:32	chore(deps): reduce allocation in hot loop
+023561	2023-10-30T09:59:01	build(config): fix incorrect default
