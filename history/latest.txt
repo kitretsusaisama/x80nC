@@ -1,1 +1,1 @@
-023600	2023-10-30T18:58:03	build(core): batch writes before flush
+023601	2023-10-30T19:10:58	perf(deps): harden path normalisation
