@@ -1,1 +1,1 @@
-023599	2023-10-30T18:50:33	chore(build): add retry backoff to client
+023600	2023-10-30T18:58:03	build(core): batch writes before flush
