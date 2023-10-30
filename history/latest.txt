@@ -1,1 +1,1 @@
-023603	2023-10-30T19:41:50	fix(core): fix incorrect default
+023604	2023-10-30T20:07:18	feat(store): add integration fixture
