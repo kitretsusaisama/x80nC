@@ -1,1 +1,1 @@
-023556	2023-10-29T18:48:12	docs(core): pin dependency range
+023557	2023-10-30T09:06:33	style(config): add regression test for parser
