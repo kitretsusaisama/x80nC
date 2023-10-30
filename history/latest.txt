@@ -1,1 +1,1 @@
-023604	2023-10-30T20:07:18	feat(store): add integration fixture
+023605	2023-10-30T20:26:23	test(build): shorten critical section
