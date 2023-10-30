@@ -1,1 +1,1 @@
-023579	2023-10-30T14:28:21	docs(cli): add compat shim
+023580	2023-10-30T14:37:32	test(docs): guard against empty payload
