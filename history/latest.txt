@@ -1,1 +1,1 @@
-023607	2023-10-30T20:47:32	refactor(ui): drop deprecated option alias
+023608	2023-10-30T21:02:39	test(core): replace magic number with constant
