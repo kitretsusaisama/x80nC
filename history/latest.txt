@@ -1,1 +1,1 @@
-023594	2023-10-30T17:53:48	feat(api): tighten input validation
+023595	2023-10-30T18:09:52	refactor(store): add missing null check
