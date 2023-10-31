@@ -1,1 +1,1 @@
-023611	2023-10-31T13:37:47	style(build): tighten input validation
+023612	2023-10-31T15:43:32	refactor(runtime): batch writes before flush
