@@ -1,1 +1,1 @@
-023631	2023-11-01T11:47:53	style(config): add structured log fields
+023632	2023-11-01T12:00:01	refactor(config): add compat shim
