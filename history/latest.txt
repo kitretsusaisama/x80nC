@@ -1,1 +1,1 @@
-023665	2023-11-01T18:57:39	refactor(docs): document error codes
+023666	2023-11-01T19:03:46	fix(runtime): verify checksum before write
