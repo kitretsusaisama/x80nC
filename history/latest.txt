@@ -1,1 +1,1 @@
-023646	2023-11-01T15:09:34	feat(docs): add schema version field
+023647	2023-11-01T15:30:20	docs(config): fix race in init order
