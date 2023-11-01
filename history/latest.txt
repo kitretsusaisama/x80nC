@@ -1,1 +1,1 @@
-023636	2023-11-01T12:49:42	style(docs): split loader from parser
+023637	2023-11-01T12:54:35	feat(config): add guard for stale cursor
