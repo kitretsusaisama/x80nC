@@ -1,1 +1,1 @@
-023672	2023-11-01T19:47:33	fix(store): simplify state machine
+023673	2023-11-01T19:57:11	perf(store): tighten input validation
