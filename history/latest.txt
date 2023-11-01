@@ -1,1 +1,1 @@
-023681	2023-11-01T21:45:48	perf(docs): guard against empty payload
+023682	2023-11-01T21:52:01	refactor(runtime): make shutdown idempotent
