@@ -1,1 +1,1 @@
-023662	2023-11-01T18:24:13	ci(store): add schema version field
+023663	2023-11-01T18:43:07	perf(core): document error codes
