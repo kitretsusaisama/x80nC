@@ -1,1 +1,1 @@
-023642	2023-11-01T14:00:56	chore(ui): add timeout to outbound call
+023643	2023-11-01T14:19:17	build(core): batch writes before flush
