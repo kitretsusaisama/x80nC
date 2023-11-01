@@ -1,1 +1,1 @@
-023627	2023-11-01T10:47:42	refactor(docs): align naming with spec
+023628	2023-11-01T11:05:16	fix(build): add regression test for parser
