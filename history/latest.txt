@@ -1,1 +1,1 @@
-023639	2023-11-01T13:16:12	test(api): reduce allocation in hot loop
+023640	2023-11-01T13:22:34	fix(api): bound queue growth
