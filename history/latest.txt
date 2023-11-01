@@ -1,1 +1,1 @@
-023623	2023-11-01T10:25:04	perf(cli): make shutdown idempotent
+023624	2023-11-01T10:28:21	fix(config): surface parse errors early
