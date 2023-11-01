@@ -1,1 +1,1 @@
-023634	2023-11-01T12:24:46	fix(deps): normalise unicode input
+023635	2023-11-01T12:40:01	style(config): extract shared serializer
