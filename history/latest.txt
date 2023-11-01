@@ -1,1 +1,1 @@
-023677	2023-11-01T21:00:17	chore(ui): add guard for stale cursor
+023678	2023-11-01T21:08:23	build(api): cache resolved config
