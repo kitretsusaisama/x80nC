@@ -1,1 +1,1 @@
-023619	2023-11-01T09:59:18	perf(cli): reduce allocation in hot loop
+023620	2023-11-01T10:00:03	docs(build): fix race in init order
