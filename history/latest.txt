@@ -1,1 +1,1 @@
-023676	2023-11-01T20:48:30	refactor(deps): bound queue growth
+023677	2023-11-01T21:00:17	chore(ui): add guard for stale cursor
