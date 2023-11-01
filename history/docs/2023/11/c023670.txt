@@ -1,0 +1,3 @@
+2023-11-01T19:36:27 docs(core)
+docs(core): avoid double close
+synthetic commit 23670/60000
