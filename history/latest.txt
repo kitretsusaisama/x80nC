@@ -1,1 +1,1 @@
-023680	2023-11-01T21:37:45	build(cli): add schema version field
+023681	2023-11-01T21:45:48	perf(docs): guard against empty payload
