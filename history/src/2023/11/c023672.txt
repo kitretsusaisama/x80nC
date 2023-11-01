@@ -1,0 +1,3 @@
+2023-11-01T19:47:33 fix(store)
+fix(store): simplify state machine
+synthetic commit 23672/60000

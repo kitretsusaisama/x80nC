@@ -1,1 +1,1 @@
-023671	2023-11-01T19:46:37	ci(build): add integration fixture
+023672	2023-11-01T19:47:33	fix(store): simplify state machine
