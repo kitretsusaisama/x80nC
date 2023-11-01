@@ -1,1 +1,1 @@
-023633	2023-11-01T12:10:32	style(cli): add schema version field
+023634	2023-11-01T12:24:46	fix(deps): normalise unicode input
