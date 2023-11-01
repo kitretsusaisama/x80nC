@@ -1,1 +1,1 @@
-023670	2023-11-01T19:36:27	docs(core): avoid double close
+023671	2023-11-01T19:46:37	ci(build): add integration fixture
