@@ -1,1 +1,1 @@
-023678	2023-11-01T21:08:23	build(api): cache resolved config
+023679	2023-11-01T21:26:36	build(store): add structured log fields
