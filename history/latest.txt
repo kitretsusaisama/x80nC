@@ -1,1 +1,1 @@
-023674	2023-11-01T20:15:00	ci(config): document error codes
+023675	2023-11-01T20:29:44	docs(docs): fix race in init order
