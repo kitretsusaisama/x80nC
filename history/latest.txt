@@ -1,1 +1,1 @@
-023687	2023-11-02T20:58:11	fix(ui): surface parse errors early
+023688	2023-11-02T22:42:14	style(runtime): shorten critical section
