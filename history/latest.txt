@@ -1,1 +1,1 @@
-023704	2023-11-03T12:45:03	fix(api): fix race in init order
+023705	2023-11-03T12:45:59	feat(deps): extract shared serializer
