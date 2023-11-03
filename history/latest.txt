@@ -1,1 +1,1 @@
-023705	2023-11-03T12:45:59	feat(deps): extract shared serializer
+023706	2023-11-03T12:55:57	chore(config): add guard for stale cursor
