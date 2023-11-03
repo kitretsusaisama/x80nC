@@ -1,1 +1,1 @@
-023715	2023-11-03T13:48:50	chore(runtime): add guard for stale cursor
+023716	2023-11-03T13:56:47	perf(ui): document migration steps
