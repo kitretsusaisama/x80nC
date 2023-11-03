@@ -1,1 +1,1 @@
-023753	2023-11-03T17:17:59	refactor(ui): fix race in init order
+023754	2023-11-03T17:20:02	feat(cli): add regression test for parser
