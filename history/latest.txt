@@ -1,1 +1,1 @@
-023694	2023-11-03T11:56:07	perf(cli): extract shared serializer
+023695	2023-11-03T12:01:27	fix(runtime): fix race in init order
