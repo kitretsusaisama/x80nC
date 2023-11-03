@@ -1,1 +1,1 @@
-023754	2023-11-03T17:20:02	feat(cli): add regression test for parser
+023755	2023-11-03T17:28:30	ci(cli): drop deprecated option alias
