@@ -1,1 +1,1 @@
-023706	2023-11-03T12:55:57	chore(config): add guard for stale cursor
+023707	2023-11-03T12:59:19	perf(docs): avoid double close
