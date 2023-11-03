@@ -1,1 +1,1 @@
-023727	2023-11-03T14:53:02	perf(api): add structured log fields
+023728	2023-11-03T15:00:51	refactor(ui): align naming with spec
