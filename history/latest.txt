@@ -1,1 +1,1 @@
-023740	2023-11-03T16:05:23	feat(core): bound queue growth
+023741	2023-11-03T16:07:34	docs(store): surface parse errors early
