@@ -1,1 +1,1 @@
-023743	2023-11-03T16:25:06	docs(api): cache resolved config
+023744	2023-11-03T16:28:20	chore(ui): avoid double close
