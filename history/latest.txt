@@ -1,1 +1,1 @@
-023730	2023-11-03T15:13:22	feat(docs): simplify state machine
+023731	2023-11-03T15:21:41	feat(store): extract shared serializer
