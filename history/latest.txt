@@ -1,1 +1,1 @@
-023751	2023-11-03T17:08:50	docs(store): shorten critical section
+023752	2023-11-03T17:10:15	chore(store): split loader from parser
