@@ -1,1 +1,1 @@
-023736	2023-11-03T15:48:28	build(cli): drop deprecated option alias
+023737	2023-11-03T15:58:33	test(docs): move constants to module
