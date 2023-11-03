@@ -1,1 +1,1 @@
-023711	2023-11-03T13:23:01	style(config): add compat shim
+023712	2023-11-03T13:29:01	chore(ui): verify checksum before write
