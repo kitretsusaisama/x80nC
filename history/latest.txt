@@ -1,1 +1,1 @@
-023699	2023-11-03T12:22:22	style(build): split loader from parser
+023700	2023-11-03T12:30:07	build(cli): pin dependency range
