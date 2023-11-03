@@ -1,1 +1,1 @@
-023733	2023-11-03T15:32:17	style(core): split loader from parser
+023734	2023-11-03T15:37:08	test(ui): move constants to module
