@@ -1,1 +1,1 @@
-023745	2023-11-03T16:32:44	docs(ui): fix race in init order
+023746	2023-11-03T16:39:36	docs(cli): move constants to module
