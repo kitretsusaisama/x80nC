@@ -1,1 +1,1 @@
-023721	2023-11-03T14:22:33	style(docs): add structured log fields
+023722	2023-11-03T14:31:27	fix(deps): cache resolved config
