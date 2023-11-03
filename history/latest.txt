@@ -1,1 +1,1 @@
-023738	2023-11-03T16:00:32	fix(runtime): add timeout to outbound call
+023739	2023-11-03T16:02:04	refactor(runtime): surface parse errors early
