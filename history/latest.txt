@@ -1,1 +1,1 @@
-023739	2023-11-03T16:02:04	refactor(runtime): surface parse errors early
+023740	2023-11-03T16:05:23	feat(core): bound queue growth
