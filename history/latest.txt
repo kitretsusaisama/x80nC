@@ -1,1 +1,1 @@
-023748	2023-11-03T16:51:23	perf(config): avoid double close
+023749	2023-11-03T16:52:29	fix(build): normalise unicode input
