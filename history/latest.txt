@@ -1,1 +1,1 @@
-023741	2023-11-03T16:07:34	docs(store): surface parse errors early
+023742	2023-11-03T16:16:48	ci(build): drop deprecated option alias
