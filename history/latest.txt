@@ -1,1 +1,1 @@
-023707	2023-11-03T12:59:19	perf(docs): avoid double close
+023708	2023-11-03T13:05:53	test(api): verify checksum before write
