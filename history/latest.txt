@@ -1,1 +1,1 @@
-023719	2023-11-03T14:09:03	test(build): add retry backoff to client
+023720	2023-11-03T14:18:52	feat(config): document error codes
