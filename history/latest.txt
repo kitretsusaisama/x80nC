@@ -1,1 +1,1 @@
-023758	2023-11-03T17:45:36	chore(store): surface parse errors early
+023759	2023-11-03T17:48:18	test(store): reduce allocation in hot loop
