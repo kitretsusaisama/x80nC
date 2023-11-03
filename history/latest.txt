@@ -1,1 +1,1 @@
-023710	2023-11-03T13:17:28	perf(ui): add guard for stale cursor
+023711	2023-11-03T13:23:01	style(config): add compat shim
