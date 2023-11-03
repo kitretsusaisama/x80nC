@@ -1,1 +1,1 @@
-023749	2023-11-03T16:52:29	fix(build): normalise unicode input
+023750	2023-11-03T17:01:22	ci(ui): align naming with spec
