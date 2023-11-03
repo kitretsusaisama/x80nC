@@ -1,1 +1,1 @@
-023759	2023-11-03T17:48:18	test(store): reduce allocation in hot loop
+023760	2023-11-03T17:58:31	chore(deps): make shutdown idempotent
