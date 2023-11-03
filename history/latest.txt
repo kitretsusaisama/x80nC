@@ -1,1 +1,1 @@
-023724	2023-11-03T14:40:04	feat(store): add missing null check
+023725	2023-11-03T14:47:03	perf(runtime): tighten input validation
