@@ -1,1 +1,1 @@
-023744	2023-11-03T16:28:20	chore(ui): avoid double close
+023745	2023-11-03T16:32:44	docs(ui): fix race in init order
