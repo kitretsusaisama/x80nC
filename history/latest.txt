@@ -1,1 +1,1 @@
-023695	2023-11-03T12:01:27	fix(runtime): fix race in init order
+023696	2023-11-03T12:04:53	ci(docs): batch writes before flush
