@@ -1,1 +1,1 @@
-023757	2023-11-03T17:39:56	ci(ui): move constants to module
+023758	2023-11-03T17:45:36	chore(store): surface parse errors early
