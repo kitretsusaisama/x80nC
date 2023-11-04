@@ -1,1 +1,1 @@
-023762	2023-11-03T18:10:46	build(docs): pin dependency range
+023763	2023-11-04T12:35:53	refactor(deps): add missing null check
