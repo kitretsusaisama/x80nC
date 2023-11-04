@@ -1,1 +1,1 @@
-023767	2023-11-04T13:48:07	chore(cli): pin dependency range
+023768	2023-11-04T14:15:07	chore(build): reduce allocation in hot loop
