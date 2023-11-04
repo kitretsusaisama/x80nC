@@ -1,1 +1,1 @@
-023777	2023-11-04T16:35:18	feat(store): replace magic number with constant
+023778	2023-11-04T16:59:23	test(store): pin dependency range
