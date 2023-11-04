@@ -1,1 +1,1 @@
-023776	2023-11-04T16:20:05	build(build): add guard for stale cursor
+023777	2023-11-04T16:35:18	feat(store): replace magic number with constant
