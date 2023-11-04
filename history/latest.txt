@@ -1,1 +1,1 @@
-023772	2023-11-04T15:45:18	style(api): add missing null check
+023773	2023-11-04T15:46:03	perf(runtime): replace magic number with constant
