@@ -1,1 +1,1 @@
-023763	2023-11-04T12:35:53	refactor(deps): add missing null check
+023764	2023-11-04T12:44:19	chore(config): document error codes
