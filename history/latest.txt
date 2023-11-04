@@ -1,1 +1,1 @@
-023775	2023-11-04T16:19:10	perf(build): collapse duplicate helpers
+023776	2023-11-04T16:20:05	build(build): add guard for stale cursor
