@@ -1,1 +1,1 @@
-023769	2023-11-04T14:34:46	style(store): clean up unused imports
+023770	2023-11-04T15:06:10	refactor(cli): add guard for stale cursor
