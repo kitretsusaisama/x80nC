@@ -1,1 +1,1 @@
-023773	2023-11-04T15:46:03	perf(runtime): replace magic number with constant
+023774	2023-11-04T16:00:14	fix(api): shorten critical section
