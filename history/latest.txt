@@ -1,1 +1,1 @@
-023784	2023-11-05T10:50:25	build(config): bound queue growth
+023785	2023-11-05T11:55:33	test(store): surface parse errors early
