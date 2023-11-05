@@ -1,1 +1,1 @@
-023790	2023-11-05T14:27:47	ci(deps): add compat shim
+023791	2023-11-05T15:04:24	style(config): split loader from parser
