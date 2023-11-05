@@ -1,1 +1,1 @@
-023788	2023-11-05T13:20:01	test(build): add regression test for parser
+023789	2023-11-05T14:15:05	ci(core): make shutdown idempotent
