@@ -1,1 +1,1 @@
-023797	2023-11-05T19:13:10	style(store): add regression test for parser
+023798	2023-11-05T19:13:55	refactor(build): move constants to module
