@@ -1,1 +1,1 @@
-023783	2023-11-04T18:36:26	build(deps): harden path normalisation
+023784	2023-11-05T10:50:25	build(config): bound queue growth
