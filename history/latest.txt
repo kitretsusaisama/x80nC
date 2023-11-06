@@ -1,1 +1,1 @@
-023803	2023-11-06T17:28:35	refactor(store): make shutdown idempotent
+023804	2023-11-06T18:40:42	test(store): harden path normalisation
