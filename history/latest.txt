@@ -1,1 +1,1 @@
-023801	2023-11-06T14:50:26	build(cli): align naming with spec
+023802	2023-11-06T16:32:43	test(api): replace magic number with constant
