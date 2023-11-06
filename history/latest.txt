@@ -1,1 +1,1 @@
-023799	2023-11-05T19:47:29	test(runtime): surface parse errors early
+023800	2023-11-06T13:05:20	docs(store): fix off-by-one in pagination
