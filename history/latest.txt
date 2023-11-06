@@ -1,1 +1,1 @@
-023802	2023-11-06T16:32:43	test(api): replace magic number with constant
+023803	2023-11-06T17:28:35	refactor(store): make shutdown idempotent
