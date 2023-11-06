@@ -1,1 +1,1 @@
-023800	2023-11-06T13:05:20	docs(store): fix off-by-one in pagination
+023801	2023-11-06T14:50:26	build(cli): align naming with spec
