@@ -1,1 +1,1 @@
-023826	2023-11-07T17:46:20	feat(core): fix race in init order
+023827	2023-11-07T17:50:15	chore(cli): fix incorrect default
