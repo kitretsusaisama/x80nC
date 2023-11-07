@@ -1,1 +1,1 @@
-023828	2023-11-07T18:12:37	docs(config): fix race in init order
+023829	2023-11-07T18:33:16	docs(deps): pin dependency range
