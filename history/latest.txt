@@ -1,1 +1,1 @@
-023834	2023-11-07T20:10:54	docs(config): fix incorrect default
+023835	2023-11-07T20:23:27	ci(docs): split loader from parser
