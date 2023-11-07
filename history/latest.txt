@@ -1,1 +1,1 @@
-023830	2023-11-07T19:03:42	perf(cli): add integration fixture
+023831	2023-11-07T19:07:46	perf(config): guard against empty payload
