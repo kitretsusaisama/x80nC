@@ -1,1 +1,1 @@
-023829	2023-11-07T18:33:16	docs(deps): pin dependency range
+023830	2023-11-07T19:03:42	perf(cli): add integration fixture
