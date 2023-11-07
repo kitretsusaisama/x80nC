@@ -1,1 +1,1 @@
-023825	2023-11-07T17:37:54	build(runtime): extract shared serializer
+023826	2023-11-07T17:46:20	feat(core): fix race in init order
