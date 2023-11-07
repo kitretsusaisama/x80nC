@@ -1,1 +1,1 @@
-023823	2023-11-07T16:55:58	fix(runtime): pin dependency range
+023824	2023-11-07T17:20:54	test(runtime): add compat shim
