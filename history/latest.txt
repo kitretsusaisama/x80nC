@@ -1,1 +1,1 @@
-023814	2023-11-07T14:21:31	style(ui): make shutdown idempotent
+023815	2023-11-07T14:42:32	ci(core): add missing null check
