@@ -1,1 +1,1 @@
-023808	2023-11-07T12:35:11	refactor(cli): add regression test for parser
+023809	2023-11-07T12:51:20	perf(docs): add compat shim
