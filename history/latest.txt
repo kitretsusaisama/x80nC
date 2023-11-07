@@ -1,1 +1,1 @@
-023810	2023-11-07T12:57:31	ci(ui): fix incorrect default
+023811	2023-11-07T13:23:03	perf(ui): move constants to module
