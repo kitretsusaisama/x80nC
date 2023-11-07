@@ -1,1 +1,1 @@
-023813	2023-11-07T14:16:03	docs(config): guard against empty payload
+023814	2023-11-07T14:21:31	style(ui): make shutdown idempotent
