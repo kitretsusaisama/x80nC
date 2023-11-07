@@ -1,1 +1,1 @@
-023824	2023-11-07T17:20:54	test(runtime): add compat shim
+023825	2023-11-07T17:37:54	build(runtime): extract shared serializer
