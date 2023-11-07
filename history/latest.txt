@@ -1,1 +1,1 @@
-023818	2023-11-07T16:00:52	refactor(store): fix incorrect default
+023819	2023-11-07T16:03:49	chore(store): add integration fixture
