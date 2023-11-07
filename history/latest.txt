@@ -1,1 +1,1 @@
-023816	2023-11-07T15:11:26	style(config): stabilise ordering of results
+023817	2023-11-07T15:34:01	fix(ui): surface parse errors early
