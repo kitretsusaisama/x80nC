@@ -1,1 +1,1 @@
-023811	2023-11-07T13:23:03	perf(ui): move constants to module
+023812	2023-11-07T13:44:57	docs(core): make shutdown idempotent
