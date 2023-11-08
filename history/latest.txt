@@ -1,1 +1,1 @@
-023841	2023-11-08T13:15:41	refactor(core): add guard for stale cursor
+023842	2023-11-08T13:28:17	ci(store): add missing null check
