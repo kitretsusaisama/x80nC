@@ -1,1 +1,1 @@
-023837	2023-11-08T09:07:52	build(api): tighten input validation
+023838	2023-11-08T10:10:12	feat(ui): batch writes before flush
