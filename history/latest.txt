@@ -1,1 +1,1 @@
-023844	2023-11-08T14:31:32	test(deps): add regression test for parser
+023845	2023-11-08T15:30:20	feat(docs): drop deprecated option alias
