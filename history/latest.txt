@@ -1,1 +1,1 @@
-023846	2023-11-08T16:03:20	fix(config): guard against empty payload
+023847	2023-11-08T17:05:46	chore(store): verify checksum before write
