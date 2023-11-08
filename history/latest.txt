@@ -1,1 +1,1 @@
-023845	2023-11-08T15:30:20	feat(docs): drop deprecated option alias
+023846	2023-11-08T16:03:20	fix(config): guard against empty payload
