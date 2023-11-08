@@ -1,1 +1,1 @@
-023836	2023-11-08T09:03:06	docs(cli): add schema version field
+023837	2023-11-08T09:07:52	build(api): tighten input validation
