@@ -1,0 +1,3 @@
+2023-11-09T16:17:01 refactor(docs)
+refactor(docs): move constants to module
+synthetic commit 23861/60000
