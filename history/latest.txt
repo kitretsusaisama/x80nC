@@ -1,1 +1,1 @@
-023853	2023-11-09T14:08:25	feat(cli): shorten critical section
+023854	2023-11-09T14:25:07	ci(core): add missing null check
