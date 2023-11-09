@@ -1,1 +1,1 @@
-023859	2023-11-09T15:35:25	ci(ui): add compat shim
+023860	2023-11-09T15:49:11	feat(api): add missing null check
