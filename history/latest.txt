@@ -1,1 +1,1 @@
-023861	2023-11-09T16:17:01	refactor(docs): move constants to module
+023862	2023-11-09T16:46:52	test(cli): document migration steps
