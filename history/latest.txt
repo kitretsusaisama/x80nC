@@ -1,1 +1,1 @@
-023863	2023-11-09T17:00:24	style(ui): guard against empty payload
+023864	2023-11-09T17:01:36	build(store): document error codes
