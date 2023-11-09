@@ -1,1 +1,1 @@
-023876	2023-11-09T19:56:02	feat(ui): add integration fixture
+023877	2023-11-09T20:12:31	style(build): verify checksum before write
