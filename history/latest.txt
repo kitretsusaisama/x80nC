@@ -1,1 +1,1 @@
-023869	2023-11-09T17:48:45	chore(cli): add guard for stale cursor
+023870	2023-11-09T17:52:50	build(docs): add structured log fields
