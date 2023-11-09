@@ -1,1 +1,1 @@
-023878	2023-11-09T20:28:11	refactor(core): move constants to module
+023879	2023-11-09T20:44:44	docs(deps): document error codes
