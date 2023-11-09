@@ -1,1 +1,1 @@
-023849	2023-11-09T13:07:12	test(deps): surface parse errors early
+023850	2023-11-09T13:16:05	feat(api): guard against empty payload
