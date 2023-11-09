@@ -1,1 +1,1 @@
-023856	2023-11-09T14:56:13	feat(store): align naming with spec
+023857	2023-11-09T15:16:02	style(ui): extract shared serializer
