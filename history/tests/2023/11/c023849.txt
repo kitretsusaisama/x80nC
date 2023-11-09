@@ -1,0 +1,3 @@
+2023-11-09T13:07:12 test(deps)
+test(deps): surface parse errors early
+synthetic commit 23849/60000
