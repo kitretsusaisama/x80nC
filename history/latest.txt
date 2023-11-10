@@ -1,1 +1,1 @@
-023946	2023-11-10T19:36:34	style(store): add missing null check
+023947	2023-11-10T19:52:10	chore(ui): align naming with spec
