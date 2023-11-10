@@ -1,1 +1,1 @@
-023942	2023-11-10T18:53:58	chore(ui): split loader from parser
+023943	2023-11-10T19:03:59	fix(docs): pin dependency range
