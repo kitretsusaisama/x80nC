@@ -1,1 +1,1 @@
-023909	2023-11-10T14:30:58	ci(docs): pin dependency range
+023910	2023-11-10T14:35:08	feat(docs): add schema version field
