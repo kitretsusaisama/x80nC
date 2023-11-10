@@ -1,1 +1,1 @@
-023908	2023-11-10T14:17:36	docs(build): fix race in init order
+023909	2023-11-10T14:30:58	ci(docs): pin dependency range
