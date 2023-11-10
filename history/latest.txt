@@ -1,1 +1,1 @@
-023913	2023-11-10T14:43:09	perf(core): tighten input validation
+023914	2023-11-10T14:54:51	feat(build): add guard for stale cursor
