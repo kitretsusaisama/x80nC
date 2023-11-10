@@ -1,1 +1,1 @@
-023926	2023-11-10T16:41:33	chore(api): move constants to module
+023927	2023-11-10T16:43:30	refactor(runtime): pin dependency range
