@@ -1,1 +1,1 @@
-023921	2023-11-10T15:47:56	style(core): fix incorrect default
+023922	2023-11-10T16:01:12	ci(deps): fix race in init order
