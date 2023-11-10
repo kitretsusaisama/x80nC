@@ -1,1 +1,1 @@
-023900	2023-11-10T13:18:40	fix(core): add guard for stale cursor
+023901	2023-11-10T13:29:12	docs(runtime): add compat shim
