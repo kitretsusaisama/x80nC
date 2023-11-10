@@ -1,1 +1,1 @@
-023912	2023-11-10T14:42:07	fix(cli): harden path normalisation
+023913	2023-11-10T14:43:09	perf(core): tighten input validation
