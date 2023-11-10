@@ -1,1 +1,1 @@
-023898	2023-11-10T13:05:15	chore(runtime): split loader from parser
+023899	2023-11-10T13:12:48	perf(ui): cache resolved config
