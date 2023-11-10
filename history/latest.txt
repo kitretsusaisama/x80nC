@@ -1,1 +1,1 @@
-023939	2023-11-10T18:29:33	feat(deps): guard against empty payload
+023940	2023-11-10T18:40:29	chore(core): fix race in init order
