@@ -1,1 +1,1 @@
-023899	2023-11-10T13:12:48	perf(ui): cache resolved config
+023900	2023-11-10T13:18:40	fix(core): add guard for stale cursor
