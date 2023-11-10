@@ -1,1 +1,1 @@
-023906	2023-11-10T14:02:38	feat(cli): add regression test for parser
+023907	2023-11-10T14:07:05	docs(api): add schema version field
