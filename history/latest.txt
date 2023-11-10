@@ -1,1 +1,1 @@
-023938	2023-11-10T18:24:24	style(cli): extract shared serializer
+023939	2023-11-10T18:29:33	feat(deps): guard against empty payload
