@@ -1,1 +1,1 @@
-023937	2023-11-10T18:16:07	style(runtime): make shutdown idempotent
+023938	2023-11-10T18:24:24	style(cli): extract shared serializer
