@@ -1,1 +1,1 @@
-023907	2023-11-10T14:07:05	docs(api): add schema version field
+023908	2023-11-10T14:17:36	docs(build): fix race in init order
