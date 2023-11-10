@@ -1,1 +1,1 @@
-023887	2023-11-10T11:34:09	feat(api): cache resolved config
+023888	2023-11-10T11:43:38	test(core): reduce allocation in hot loop
