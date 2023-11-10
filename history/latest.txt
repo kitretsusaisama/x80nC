@@ -1,1 +1,1 @@
-023884	2023-11-10T11:04:25	chore(config): batch writes before flush
+023885	2023-11-10T11:17:14	chore(build): add integration fixture
