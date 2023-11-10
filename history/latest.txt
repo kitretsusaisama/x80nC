@@ -1,1 +1,1 @@
-023905	2023-11-10T13:52:50	chore(deps): harden path normalisation
+023906	2023-11-10T14:02:38	feat(cli): add regression test for parser
