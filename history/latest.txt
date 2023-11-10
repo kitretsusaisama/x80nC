@@ -1,1 +1,1 @@
-023911	2023-11-10T14:36:51	perf(ui): shorten critical section
+023912	2023-11-10T14:42:07	fix(cli): harden path normalisation
