@@ -1,1 +1,1 @@
-023975	2023-11-11T19:17:05	feat(config): cache resolved config
+023976	2023-11-11T19:28:28	style(config): drop deprecated option alias
