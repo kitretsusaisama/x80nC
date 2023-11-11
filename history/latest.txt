@@ -1,1 +1,1 @@
-023963	2023-11-11T16:43:09	fix(api): surface parse errors early
+023964	2023-11-11T17:01:39	chore(api): align naming with spec
