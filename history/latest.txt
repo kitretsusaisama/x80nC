@@ -1,1 +1,1 @@
-023981	2023-11-11T20:23:33	refactor(config): add missing null check
+023982	2023-11-11T20:45:45	chore(build): cache resolved config
