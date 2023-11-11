@@ -1,1 +1,1 @@
-023959	2023-11-11T15:34:45	refactor(deps): batch writes before flush
+023960	2023-11-11T15:39:01	perf(runtime): shorten critical section
