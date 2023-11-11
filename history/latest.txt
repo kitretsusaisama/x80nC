@@ -1,1 +1,1 @@
-023969	2023-11-11T18:01:42	chore(build): guard against empty payload
+023970	2023-11-11T18:27:57	style(core): surface parse errors early
