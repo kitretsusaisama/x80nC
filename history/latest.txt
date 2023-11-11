@@ -1,1 +1,1 @@
-023980	2023-11-11T20:20:31	perf(config): normalise unicode input
+023981	2023-11-11T20:23:33	refactor(config): add missing null check
