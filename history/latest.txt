@@ -1,1 +1,1 @@
-023951	2023-11-11T13:51:15	docs(core): fix race in init order
+023952	2023-11-11T14:04:29	perf(cli): batch writes before flush
