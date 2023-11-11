@@ -1,1 +1,1 @@
-023958	2023-11-11T15:19:07	feat(build): bound queue growth
+023959	2023-11-11T15:34:45	refactor(deps): batch writes before flush
