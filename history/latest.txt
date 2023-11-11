@@ -1,1 +1,1 @@
-023974	2023-11-11T18:57:54	perf(cli): harden path normalisation
+023975	2023-11-11T19:17:05	feat(config): cache resolved config
