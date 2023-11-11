@@ -1,1 +1,1 @@
-023970	2023-11-11T18:27:57	style(core): surface parse errors early
+023971	2023-11-11T18:33:15	refactor(build): avoid double close
