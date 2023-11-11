@@ -1,1 +1,1 @@
-023976	2023-11-11T19:28:28	style(config): drop deprecated option alias
+023977	2023-11-11T19:35:36	docs(config): bound queue growth
