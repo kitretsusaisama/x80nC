@@ -1,1 +1,1 @@
-023968	2023-11-11T17:47:51	ci(core): verify checksum before write
+023969	2023-11-11T18:01:42	chore(build): guard against empty payload
