@@ -1,1 +1,1 @@
-023972	2023-11-11T18:46:48	docs(cli): add integration fixture
+023973	2023-11-11T18:53:04	perf(config): add compat shim
