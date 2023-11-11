@@ -1,1 +1,1 @@
-023979	2023-11-11T20:12:52	feat(deps): add bench for sort path
+023980	2023-11-11T20:20:31	perf(config): normalise unicode input
