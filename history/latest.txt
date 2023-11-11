@@ -1,1 +1,1 @@
-023954	2023-11-11T14:22:06	refactor(ui): cache resolved config
+023955	2023-11-11T14:26:08	test(store): split loader from parser
