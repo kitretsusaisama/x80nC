@@ -1,1 +1,1 @@
-023971	2023-11-11T18:33:15	refactor(build): avoid double close
+023972	2023-11-11T18:46:48	docs(cli): add integration fixture
