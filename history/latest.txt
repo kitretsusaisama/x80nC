@@ -1,1 +1,1 @@
-024011	2023-11-12T15:59:33	test(deps): shorten critical section
+024012	2023-11-12T16:22:07	style(config): drop deprecated option alias
