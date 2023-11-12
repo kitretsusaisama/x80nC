@@ -1,1 +1,1 @@
-023991	2023-11-12T12:17:34	perf(config): simplify state machine
+023992	2023-11-12T12:20:34	fix(runtime): add regression test for parser
