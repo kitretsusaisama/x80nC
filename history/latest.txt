@@ -1,1 +1,1 @@
-023988	2023-11-12T11:43:27	ci(config): replace magic number with constant
+023989	2023-11-12T12:03:18	chore(config): split loader from parser
