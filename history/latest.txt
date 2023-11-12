@@ -1,1 +1,1 @@
-024009	2023-11-12T15:39:10	perf(store): fix incorrect default
+024010	2023-11-12T15:49:13	style(config): surface parse errors early
