@@ -1,1 +1,1 @@
-024010	2023-11-12T15:49:13	style(config): surface parse errors early
+024011	2023-11-12T15:59:33	test(deps): shorten critical section
