@@ -1,1 +1,1 @@
-024005	2023-11-12T15:07:10	feat(deps): document migration steps
+024006	2023-11-12T15:14:23	refactor(runtime): cache resolved config
