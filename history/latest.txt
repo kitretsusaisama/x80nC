@@ -1,1 +1,1 @@
-023989	2023-11-12T12:03:18	chore(config): split loader from parser
+023990	2023-11-12T12:12:05	perf(runtime): shorten critical section
