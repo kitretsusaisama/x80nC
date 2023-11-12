@@ -1,1 +1,1 @@
-023996	2023-11-12T13:04:41	fix(store): cache resolved config
+023997	2023-11-12T13:14:34	feat(store): split loader from parser
