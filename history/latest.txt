@@ -1,1 +1,1 @@
-024032	2023-11-13T12:02:38	docs(ui): make shutdown idempotent
+024033	2023-11-13T12:15:17	chore(config): drop deprecated option alias
