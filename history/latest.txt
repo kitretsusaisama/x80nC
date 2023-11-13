@@ -1,1 +1,1 @@
-024038	2023-11-13T13:04:21	ci(build): pin dependency range
+024039	2023-11-13T13:15:50	test(core): avoid double close
