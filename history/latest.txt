@@ -1,1 +1,1 @@
-024019	2023-11-13T09:08:27	ci(config): harden path normalisation
+024020	2023-11-13T09:25:14	ci(build): add schema version field
