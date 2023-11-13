@@ -1,1 +1,1 @@
-024082	2023-11-13T21:45:10	refactor(deps): add compat shim
+024083	2023-11-13T22:02:48	perf(ui): verify checksum before write
