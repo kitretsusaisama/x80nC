@@ -1,1 +1,1 @@
-024026	2023-11-13T10:51:33	docs(core): add guard for stale cursor
+024027	2023-11-13T10:58:33	ci(ui): align naming with spec
