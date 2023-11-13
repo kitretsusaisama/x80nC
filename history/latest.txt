@@ -1,1 +1,1 @@
-024037	2023-11-13T12:53:02	style(ui): verify checksum before write
+024038	2023-11-13T13:04:21	ci(build): pin dependency range
