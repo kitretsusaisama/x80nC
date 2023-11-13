@@ -1,1 +1,1 @@
-024030	2023-11-13T11:35:42	refactor(core): surface parse errors early
+024031	2023-11-13T11:43:31	feat(core): add schema version field
