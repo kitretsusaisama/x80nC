@@ -1,1 +1,1 @@
-024046	2023-11-13T14:24:02	fix(ui): verify checksum before write
+024047	2023-11-13T14:40:37	ci(cli): avoid double close
