@@ -1,1 +1,1 @@
-024078	2023-11-13T21:01:05	refactor(deps): remove dead branch
+024079	2023-11-13T21:04:10	docs(store): add compat shim
