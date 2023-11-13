@@ -1,0 +1,3 @@
+2023-11-13T21:22:16 refactor(cli)
+refactor(cli): add missing null check
+synthetic commit 24080/60000

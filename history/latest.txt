@@ -1,1 +1,1 @@
-024079	2023-11-13T21:04:10	docs(store): add compat shim
+024080	2023-11-13T21:22:16	refactor(cli): add missing null check
