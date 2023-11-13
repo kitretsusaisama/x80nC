@@ -1,1 +1,1 @@
-024031	2023-11-13T11:43:31	feat(core): add schema version field
+024032	2023-11-13T12:02:38	docs(ui): make shutdown idempotent
