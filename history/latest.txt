@@ -1,1 +1,1 @@
-024081	2023-11-13T21:26:47	feat(cli): fix off-by-one in pagination
+024082	2023-11-13T21:45:10	refactor(deps): add compat shim
