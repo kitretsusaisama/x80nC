@@ -1,1 +1,1 @@
-024036	2023-11-13T12:50:52	style(docs): surface parse errors early
+024037	2023-11-13T12:53:02	style(ui): verify checksum before write
