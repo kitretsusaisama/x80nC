@@ -1,1 +1,1 @@
-024023	2023-11-13T10:03:31	refactor(ui): guard against empty payload
+024024	2023-11-13T10:19:55	fix(api): move constants to module
