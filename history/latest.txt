@@ -1,1 +1,1 @@
-024050	2023-11-13T15:12:59	fix(runtime): add schema version field
+024051	2023-11-13T15:19:17	docs(deps): document error codes
