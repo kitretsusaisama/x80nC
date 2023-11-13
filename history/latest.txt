@@ -1,1 +1,1 @@
-024062	2023-11-13T17:46:56	build(ui): reduce allocation in hot loop
+024063	2023-11-13T18:04:10	feat(runtime): add integration fixture
