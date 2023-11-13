@@ -1,1 +1,1 @@
-024029	2023-11-13T11:21:03	fix(docs): fix race in init order
+024030	2023-11-13T11:35:42	refactor(core): surface parse errors early
