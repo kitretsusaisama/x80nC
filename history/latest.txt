@@ -1,1 +1,1 @@
-024040	2023-11-13T13:34:16	build(build): simplify state machine
+024041	2023-11-13T13:36:55	perf(cli): cache resolved config
