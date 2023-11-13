@@ -1,1 +1,1 @@
-024035	2023-11-13T12:41:01	style(config): fix race in init order
+024036	2023-11-13T12:50:52	style(docs): surface parse errors early
