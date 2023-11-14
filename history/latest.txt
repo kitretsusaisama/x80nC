@@ -1,1 +1,1 @@
-024096	2023-11-14T20:20:07	build(build): split loader from parser
+024097	2023-11-14T21:37:15	ci(build): add integration fixture
