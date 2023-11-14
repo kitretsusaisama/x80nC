@@ -1,1 +1,1 @@
-024087	2023-11-14T13:17:03	feat(api): replace magic number with constant
+024088	2023-11-14T14:20:00	chore(ui): fix race in init order
