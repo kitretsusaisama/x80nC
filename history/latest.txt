@@ -1,1 +1,1 @@
-024092	2023-11-14T17:26:55	style(core): normalise unicode input
+024093	2023-11-14T17:27:40	perf(deps): replace magic number with constant
