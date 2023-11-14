@@ -1,1 +1,1 @@
-024094	2023-11-14T18:07:13	docs(config): verify checksum before write
+024095	2023-11-14T19:07:36	chore(core): add missing null check
