@@ -1,1 +1,1 @@
-024085	2023-11-13T22:22:01	perf(api): guard against empty payload
+024086	2023-11-14T13:16:18	feat(store): extract shared serializer
