@@ -1,1 +1,1 @@
-024101	2023-11-15T13:13:46	build(config): extract shared serializer
+024102	2023-11-15T13:30:08	fix(cli): batch writes before flush
