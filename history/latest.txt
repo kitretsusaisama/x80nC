@@ -1,1 +1,1 @@
-024103	2023-11-15T13:46:13	fix(core): fix off-by-one in pagination
+024104	2023-11-15T14:02:33	perf(api): simplify state machine
