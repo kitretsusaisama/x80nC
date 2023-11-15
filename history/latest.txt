@@ -1,1 +1,1 @@
-024100	2023-11-15T12:52:17	build(store): fix off-by-one in pagination
+024101	2023-11-15T13:13:46	build(config): extract shared serializer
