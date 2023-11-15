@@ -1,1 +1,1 @@
-024097	2023-11-14T21:37:15	ci(build): add integration fixture
+024098	2023-11-15T12:17:46	build(ui): reduce allocation in hot loop
