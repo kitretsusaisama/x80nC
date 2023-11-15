@@ -1,1 +1,1 @@
-024115	2023-11-15T17:00:47	docs(build): add guard for stale cursor
+024116	2023-11-15T17:19:40	fix(build): simplify state machine
