@@ -1,1 +1,1 @@
-024130	2023-11-16T14:18:06	test(ui): add integration fixture
+024131	2023-11-16T14:58:11	fix(deps): drop deprecated option alias
