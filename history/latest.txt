@@ -1,1 +1,1 @@
-024133	2023-11-16T15:31:07	fix(api): move constants to module
+024134	2023-11-16T15:57:36	ci(deps): add integration fixture
