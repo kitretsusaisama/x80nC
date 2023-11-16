@@ -1,1 +1,1 @@
-024128	2023-11-16T13:07:13	ci(ui): add compat shim
+024129	2023-11-16T13:43:08	fix(core): verify checksum before write
