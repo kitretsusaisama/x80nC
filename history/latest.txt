@@ -1,1 +1,1 @@
-024123	2023-11-16T11:08:03	chore(docs): normalise unicode input
+024124	2023-11-16T11:20:53	feat(core): batch writes before flush
