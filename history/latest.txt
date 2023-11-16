@@ -1,1 +1,1 @@
-024131	2023-11-16T14:58:11	fix(deps): drop deprecated option alias
+024132	2023-11-16T15:23:47	test(runtime): extract shared serializer
