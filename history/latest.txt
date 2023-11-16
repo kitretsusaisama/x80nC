@@ -1,1 +1,1 @@
-024132	2023-11-16T15:23:47	test(runtime): extract shared serializer
+024133	2023-11-16T15:31:07	fix(api): move constants to module
