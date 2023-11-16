@@ -1,1 +1,1 @@
-024135	2023-11-16T16:13:08	fix(docs): extract shared serializer
+024136	2023-11-16T16:51:41	style(runtime): cache resolved config
