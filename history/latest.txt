@@ -1,1 +1,1 @@
-024119	2023-11-15T17:55:27	chore(config): shorten critical section
+024120	2023-11-16T10:11:13	feat(core): extract shared serializer
