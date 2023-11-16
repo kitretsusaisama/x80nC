@@ -1,1 +1,1 @@
-024121	2023-11-16T10:35:13	feat(api): extract shared serializer
+024122	2023-11-16T10:49:54	build(docs): fix incorrect default
