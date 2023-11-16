@@ -1,1 +1,1 @@
-024124	2023-11-16T11:20:53	feat(core): batch writes before flush
+024125	2023-11-16T11:58:24	chore(core): fix race in init order
