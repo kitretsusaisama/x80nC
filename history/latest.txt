@@ -1,1 +1,1 @@
-024147	2023-11-17T11:10:36	style(docs): tighten input validation
+024148	2023-11-17T13:51:35	ci(api): make shutdown idempotent
