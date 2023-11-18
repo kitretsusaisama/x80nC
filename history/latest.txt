@@ -1,1 +1,1 @@
-024160	2023-11-18T11:54:01	ci(cli): add guard for stale cursor
+024161	2023-11-18T12:19:10	perf(core): avoid double close
