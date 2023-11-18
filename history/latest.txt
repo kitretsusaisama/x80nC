@@ -1,1 +1,1 @@
-024178	2023-11-18T17:47:47	fix(core): add integration fixture
+024179	2023-11-18T17:53:44	fix(store): cache resolved config
