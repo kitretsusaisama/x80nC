@@ -1,1 +1,1 @@
-024175	2023-11-18T16:43:37	docs(runtime): move constants to module
+024176	2023-11-18T16:55:44	ci(store): cache resolved config
