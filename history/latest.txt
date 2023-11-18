@@ -1,1 +1,1 @@
-024170	2023-11-18T14:55:24	style(ui): document migration steps
+024171	2023-11-18T15:36:35	refactor(docs): avoid double close
