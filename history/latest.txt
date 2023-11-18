@@ -1,1 +1,1 @@
-024179	2023-11-18T17:53:44	fix(store): cache resolved config
+024180	2023-11-18T18:36:55	chore(cli): surface parse errors early
