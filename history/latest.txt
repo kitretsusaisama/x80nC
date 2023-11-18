@@ -1,1 +1,1 @@
-024155	2023-11-18T09:58:06	refactor(cli): document migration steps
+024156	2023-11-18T10:15:48	test(core): add guard for stale cursor
