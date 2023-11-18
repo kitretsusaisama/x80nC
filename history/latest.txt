@@ -1,1 +1,1 @@
-024162	2023-11-18T12:35:24	chore(build): align naming with spec
+024163	2023-11-18T13:19:05	refactor(api): simplify state machine
