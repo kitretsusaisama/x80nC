@@ -1,1 +1,1 @@
-024180	2023-11-18T18:36:55	chore(cli): surface parse errors early
+024181	2023-11-18T18:57:35	chore(config): add missing null check
