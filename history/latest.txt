@@ -1,1 +1,1 @@
-024193	2023-11-19T12:05:00	build(store): normalise unicode input
+024194	2023-11-19T12:38:57	refactor(ui): make shutdown idempotent
