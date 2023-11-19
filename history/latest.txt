@@ -1,1 +1,1 @@
-024199	2023-11-19T14:09:47	build(cli): add bench for sort path
+024200	2023-11-19T14:26:13	ci(runtime): guard against empty payload
