@@ -1,1 +1,1 @@
-024224	2023-11-19T21:50:36	perf(ui): document error codes
+024225	2023-11-19T22:02:22	build(deps): add retry backoff to client
