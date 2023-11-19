@@ -1,1 +1,1 @@
-024211	2023-11-19T18:18:18	ci(build): pin dependency range
+024212	2023-11-19T18:28:18	refactor(deps): verify checksum before write
