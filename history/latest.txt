@@ -1,1 +1,1 @@
-024203	2023-11-19T15:34:13	style(api): move constants to module
+024204	2023-11-19T15:43:28	chore(runtime): simplify state machine
