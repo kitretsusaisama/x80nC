@@ -1,1 +1,1 @@
-024194	2023-11-19T12:38:57	refactor(ui): make shutdown idempotent
+024195	2023-11-19T12:42:12	build(store): cache resolved config
