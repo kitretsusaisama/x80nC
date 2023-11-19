@@ -1,1 +1,1 @@
-024219	2023-11-19T20:46:22	test(api): extract shared serializer
+024220	2023-11-19T21:03:00	chore(cli): verify checksum before write
