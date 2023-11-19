@@ -1,1 +1,1 @@
-024202	2023-11-19T15:08:31	docs(ui): replace magic number with constant
+024203	2023-11-19T15:34:13	style(api): move constants to module
