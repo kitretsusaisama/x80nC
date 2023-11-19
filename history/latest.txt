@@ -1,1 +1,1 @@
-024209	2023-11-19T17:37:15	feat(deps): add regression test for parser
+024210	2023-11-19T17:47:16	feat(core): split loader from parser
