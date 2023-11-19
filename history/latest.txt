@@ -1,1 +1,1 @@
-024223	2023-11-19T21:37:03	feat(store): add missing null check
+024224	2023-11-19T21:50:36	perf(ui): document error codes
