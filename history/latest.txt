@@ -1,1 +1,1 @@
-024220	2023-11-19T21:03:00	chore(cli): verify checksum before write
+024221	2023-11-19T21:22:53	test(cli): drop deprecated option alias
