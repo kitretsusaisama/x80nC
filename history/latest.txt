@@ -1,1 +1,1 @@
-024196	2023-11-19T13:03:55	style(config): add regression test for parser
+024197	2023-11-19T13:36:35	feat(build): move constants to module
