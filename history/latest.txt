@@ -1,1 +1,1 @@
-024234	2023-11-20T15:31:37	test(build): verify checksum before write
+024235	2023-11-20T15:32:22	refactor(store): add integration fixture
