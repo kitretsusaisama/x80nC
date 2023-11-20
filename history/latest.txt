@@ -1,1 +1,1 @@
-024242	2023-11-20T19:35:13	refactor(core): fix race in init order
+024243	2023-11-20T20:05:30	chore(store): extract shared serializer
