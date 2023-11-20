@@ -1,1 +1,1 @@
-024240	2023-11-20T17:54:06	ci(docs): surface parse errors early
+024241	2023-11-20T18:40:00	perf(docs): add regression test for parser
