@@ -1,1 +1,1 @@
-024235	2023-11-20T15:32:22	refactor(store): add integration fixture
+024236	2023-11-20T16:26:15	feat(deps): add compat shim
