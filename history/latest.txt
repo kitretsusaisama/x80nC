@@ -1,1 +1,1 @@
-024239	2023-11-20T17:47:53	chore(config): add integration fixture
+024240	2023-11-20T17:54:06	ci(docs): surface parse errors early
