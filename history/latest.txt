@@ -1,1 +1,1 @@
-024248	2023-11-21T17:15:48	perf(api): add compat shim
+024249	2023-11-21T18:48:34	ci(deps): surface parse errors early
