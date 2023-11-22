@@ -1,1 +1,1 @@
-024284	2023-11-22T19:01:42	docs(api): drop deprecated option alias
+024285	2023-11-22T19:13:17	feat(ui): add schema version field
