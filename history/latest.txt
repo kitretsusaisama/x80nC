@@ -1,1 +1,1 @@
-024261	2023-11-22T14:18:54	fix(store): drop deprecated option alias
+024262	2023-11-22T14:21:35	docs(deps): add compat shim
