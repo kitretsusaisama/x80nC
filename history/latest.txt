@@ -1,1 +1,1 @@
-024254	2023-11-22T12:49:41	ci(deps): remove dead branch
+024255	2023-11-22T13:05:50	docs(core): add guard for stale cursor
