@@ -1,1 +1,1 @@
-024283	2023-11-22T18:48:27	docs(api): fix off-by-one in pagination
+024284	2023-11-22T19:01:42	docs(api): drop deprecated option alias
