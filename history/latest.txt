@@ -1,1 +1,1 @@
-024255	2023-11-22T13:05:50	docs(core): add guard for stale cursor
+024256	2023-11-22T13:13:50	style(runtime): simplify state machine
