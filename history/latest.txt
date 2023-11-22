@@ -1,1 +1,1 @@
-024249	2023-11-21T18:48:34	ci(deps): surface parse errors early
+024250	2023-11-22T12:13:27	refactor(cli): bound queue growth
