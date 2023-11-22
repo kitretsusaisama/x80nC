@@ -1,1 +1,1 @@
-024262	2023-11-22T14:21:35	docs(deps): add compat shim
+024263	2023-11-22T14:30:24	perf(docs): fix incorrect default
