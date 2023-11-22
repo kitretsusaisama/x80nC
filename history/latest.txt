@@ -1,1 +1,1 @@
-024291	2023-11-22T20:24:36	perf(build): add compat shim
+024292	2023-11-22T20:33:48	fix(cli): drop deprecated option alias
