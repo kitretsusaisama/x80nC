@@ -1,1 +1,1 @@
-024277	2023-11-22T17:59:26	refactor(deps): cache resolved config
+024278	2023-11-22T18:02:12	feat(api): add guard for stale cursor
