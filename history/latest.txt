@@ -1,1 +1,1 @@
-024260	2023-11-22T13:59:48	perf(runtime): document error codes
+024261	2023-11-22T14:18:54	fix(store): drop deprecated option alias
