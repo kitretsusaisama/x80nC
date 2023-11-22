@@ -1,1 +1,1 @@
-024275	2023-11-22T17:34:41	fix(cli): add compat shim
+024276	2023-11-22T17:43:26	build(build): fix off-by-one in pagination
