@@ -1,1 +1,1 @@
-024252	2023-11-22T12:25:19	fix(ui): fix incorrect default
+024253	2023-11-22T12:39:51	test(docs): add retry backoff to client
