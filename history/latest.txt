@@ -1,1 +1,1 @@
-024272	2023-11-22T16:43:19	test(config): add retry backoff to client
+024273	2023-11-22T17:00:39	chore(ui): document error codes
