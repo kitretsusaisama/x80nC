@@ -1,1 +1,1 @@
-024287	2023-11-22T19:47:55	test(cli): reduce allocation in hot loop
+024288	2023-11-22T19:56:20	build(config): guard against empty payload
