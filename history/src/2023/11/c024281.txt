@@ -1,0 +1,3 @@
+2023-11-22T18:41:47 feat(config)
+feat(config): reduce allocation in hot loop
+synthetic commit 24281/60000
