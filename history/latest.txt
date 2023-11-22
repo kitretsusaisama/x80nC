@@ -1,1 +1,1 @@
-024289	2023-11-22T20:10:10	perf(ui): surface parse errors early
+024290	2023-11-22T20:14:40	refactor(config): document error codes
