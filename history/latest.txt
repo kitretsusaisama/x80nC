@@ -1,1 +1,1 @@
-024268	2023-11-22T15:36:26	refactor(cli): normalise unicode input
+024269	2023-11-22T15:42:07	ci(cli): add structured log fields
