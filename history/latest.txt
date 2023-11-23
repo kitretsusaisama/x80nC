@@ -1,1 +1,1 @@
-024349	2023-11-23T19:16:22	refactor(deps): verify checksum before write
+024350	2023-11-23T19:31:13	perf(api): avoid double close
