@@ -1,1 +1,1 @@
-024338	2023-11-23T17:49:09	build(core): avoid double close
+024339	2023-11-23T17:56:40	feat(api): shorten critical section
