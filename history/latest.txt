@@ -1,1 +1,1 @@
-024319	2023-11-23T14:49:49	docs(config): add compat shim
+024320	2023-11-23T14:50:34	style(api): add structured log fields
