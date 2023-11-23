@@ -1,1 +1,1 @@
-024310	2023-11-23T13:33:44	docs(cli): surface parse errors early
+024311	2023-11-23T13:45:35	feat(cli): extract shared serializer
