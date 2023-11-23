@@ -1,1 +1,1 @@
-024295	2023-11-23T11:25:04	style(api): add guard for stale cursor
+024296	2023-11-23T11:26:16	test(build): batch writes before flush
