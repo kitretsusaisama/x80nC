@@ -1,1 +1,1 @@
-024294	2023-11-23T11:20:52	feat(core): fix race in init order
+024295	2023-11-23T11:25:04	style(api): add guard for stale cursor
