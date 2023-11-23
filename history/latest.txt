@@ -1,1 +1,1 @@
-024335	2023-11-23T17:20:35	style(core): document migration steps
+024336	2023-11-23T17:30:27	refactor(ui): add compat shim
