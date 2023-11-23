@@ -1,1 +1,1 @@
-024302	2023-11-23T12:28:39	style(store): add timeout to outbound call
+024303	2023-11-23T12:39:25	style(config): split loader from parser
