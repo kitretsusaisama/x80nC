@@ -1,1 +1,1 @@
-024346	2023-11-23T18:54:46	ci(config): reduce allocation in hot loop
+024347	2023-11-23T19:09:14	style(store): add compat shim
