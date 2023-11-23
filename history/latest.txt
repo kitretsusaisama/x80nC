@@ -1,1 +1,1 @@
-024362	2023-11-23T21:20:11	style(core): remove dead branch
+024363	2023-11-23T21:24:59	style(build): fix race in init order
