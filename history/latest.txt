@@ -1,1 +1,1 @@
-024347	2023-11-23T19:09:14	style(store): add compat shim
+024348	2023-11-23T19:10:02	perf(docs): add timeout to outbound call
