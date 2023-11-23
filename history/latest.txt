@@ -1,1 +1,1 @@
-024298	2023-11-23T11:40:30	refactor(core): replace magic number with constant
+024299	2023-11-23T11:50:32	chore(build): guard against empty payload
