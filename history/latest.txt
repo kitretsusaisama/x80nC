@@ -1,1 +1,1 @@
-024337	2023-11-23T17:41:08	refactor(api): stabilise ordering of results
+024338	2023-11-23T17:49:09	build(core): avoid double close
