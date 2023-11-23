@@ -1,0 +1,3 @@
+2023-11-23T12:54:47 chore(docs)
+chore(docs): reduce allocation in hot loop
+synthetic commit 24306/60000
