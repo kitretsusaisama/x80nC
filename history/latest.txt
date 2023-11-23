@@ -1,1 +1,1 @@
-024354	2023-11-23T20:02:48	build(api): extract shared serializer
+024355	2023-11-23T20:14:41	chore(docs): add guard for stale cursor
