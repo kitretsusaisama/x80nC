@@ -1,1 +1,1 @@
-024371	2023-11-23T22:39:37	perf(api): normalise unicode input
+024372	2023-11-23T22:40:22	fix(runtime): move constants to module
