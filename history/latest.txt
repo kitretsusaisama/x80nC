@@ -1,1 +1,1 @@
-024369	2023-11-23T22:14:22	perf(store): cache resolved config
+024370	2023-11-23T22:28:21	ci(build): surface parse errors early
