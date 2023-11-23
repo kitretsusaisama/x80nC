@@ -1,1 +1,1 @@
-024357	2023-11-23T20:28:02	build(core): pin dependency range
+024358	2023-11-23T20:39:27	docs(build): add missing null check
