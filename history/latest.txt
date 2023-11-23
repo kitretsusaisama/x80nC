@@ -1,1 +1,1 @@
-024311	2023-11-23T13:45:35	feat(cli): extract shared serializer
+024312	2023-11-23T13:47:32	chore(ui): add structured log fields
