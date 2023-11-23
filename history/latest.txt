@@ -1,1 +1,1 @@
-024300	2023-11-23T12:00:11	ci(build): clean up unused imports
+024301	2023-11-23T12:13:58	feat(cli): add schema version field
