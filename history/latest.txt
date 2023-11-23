@@ -1,1 +1,1 @@
-024306	2023-11-23T12:54:47	chore(docs): reduce allocation in hot loop
+024307	2023-11-23T13:09:39	fix(config): stabilise ordering of results
