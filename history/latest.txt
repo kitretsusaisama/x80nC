@@ -1,1 +1,1 @@
-024345	2023-11-23T18:43:58	refactor(store): document migration steps
+024346	2023-11-23T18:54:46	ci(config): reduce allocation in hot loop
