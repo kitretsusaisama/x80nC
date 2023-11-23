@@ -1,1 +1,1 @@
-024353	2023-11-23T19:55:51	chore(store): harden path normalisation
+024354	2023-11-23T20:02:48	build(api): extract shared serializer
