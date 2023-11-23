@@ -1,1 +1,1 @@
-024292	2023-11-22T20:33:48	fix(cli): drop deprecated option alias
+024293	2023-11-23T11:12:12	test(docs): extract shared serializer
