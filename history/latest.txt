@@ -1,1 +1,1 @@
-024386	2023-11-24T15:03:57	test(docs): replace magic number with constant
+024387	2023-11-24T15:16:27	ci(docs): tighten input validation
