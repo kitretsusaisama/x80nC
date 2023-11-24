@@ -1,1 +1,1 @@
-024394	2023-11-24T16:41:10	ci(runtime): harden path normalisation
+024395	2023-11-24T16:43:58	chore(api): extract shared serializer
