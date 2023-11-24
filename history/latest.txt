@@ -1,1 +1,1 @@
-024389	2023-11-24T15:31:23	fix(cli): normalise unicode input
+024390	2023-11-24T15:42:33	refactor(core): guard against empty payload
