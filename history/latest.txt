@@ -1,1 +1,1 @@
-024404	2023-11-24T19:36:29	fix(config): cache resolved config
+024405	2023-11-24T19:58:09	style(build): add regression test for parser
