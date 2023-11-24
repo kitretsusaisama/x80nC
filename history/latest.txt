@@ -1,1 +1,1 @@
-024381	2023-11-24T13:28:49	ci(config): add retry backoff to client
+024382	2023-11-24T13:45:12	build(docs): shorten critical section
