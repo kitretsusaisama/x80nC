@@ -1,1 +1,1 @@
-024378	2023-11-24T12:55:10	fix(config): drop deprecated option alias
+024379	2023-11-24T13:00:38	chore(runtime): add timeout to outbound call
