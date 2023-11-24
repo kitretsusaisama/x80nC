@@ -1,1 +1,1 @@
-024375	2023-11-24T11:17:47	feat(cli): simplify state machine
+024376	2023-11-24T11:54:36	fix(core): add integration fixture
