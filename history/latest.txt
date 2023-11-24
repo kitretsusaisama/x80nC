@@ -1,1 +1,1 @@
-024383	2023-11-24T13:49:33	fix(cli): surface parse errors early
+024384	2023-11-24T14:17:39	feat(store): add bench for sort path
