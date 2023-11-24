@@ -1,1 +1,1 @@
-024382	2023-11-24T13:45:12	build(docs): shorten critical section
+024383	2023-11-24T13:49:33	fix(cli): surface parse errors early
