@@ -1,1 +1,1 @@
-024399	2023-11-24T18:07:20	test(cli): tighten input validation
+024400	2023-11-24T18:29:25	chore(store): fix incorrect default
