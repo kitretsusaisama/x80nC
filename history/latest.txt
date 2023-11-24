@@ -1,1 +1,1 @@
-024398	2023-11-24T17:30:20	feat(core): pin dependency range
+024399	2023-11-24T18:07:20	test(cli): tighten input validation
