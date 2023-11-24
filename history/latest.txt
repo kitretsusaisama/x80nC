@@ -1,1 +1,1 @@
-024387	2023-11-24T15:16:27	ci(docs): tighten input validation
+024388	2023-11-24T15:29:29	build(docs): replace magic number with constant
