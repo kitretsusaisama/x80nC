@@ -1,1 +1,1 @@
-024377	2023-11-24T12:24:58	build(build): replace magic number with constant
+024378	2023-11-24T12:55:10	fix(config): drop deprecated option alias
