@@ -1,1 +1,1 @@
-024380	2023-11-24T13:20:04	style(api): replace magic number with constant
+024381	2023-11-24T13:28:49	ci(config): add retry backoff to client
