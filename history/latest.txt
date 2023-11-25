@@ -1,1 +1,1 @@
-024409	2023-11-25T16:43:59	fix(ui): add missing null check
+024410	2023-11-25T19:39:23	test(ui): add regression test for parser
