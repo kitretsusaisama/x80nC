@@ -1,1 +1,1 @@
-024408	2023-11-25T14:01:04	docs(ui): stabilise ordering of results
+024409	2023-11-25T16:43:59	fix(ui): add missing null check
