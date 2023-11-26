@@ -1,1 +1,1 @@
-024455	2023-11-26T21:33:40	docs(api): reduce allocation in hot loop
+024456	2023-11-26T21:53:11	style(store): document error codes
