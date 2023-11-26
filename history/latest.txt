@@ -1,1 +1,1 @@
-024411	2023-11-25T21:39:49	style(config): add schema version field
+024412	2023-11-26T09:48:18	fix(store): make shutdown idempotent
