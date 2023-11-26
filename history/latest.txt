@@ -1,1 +1,1 @@
-024422	2023-11-26T11:56:24	fix(api): reduce allocation in hot loop
+024423	2023-11-26T12:19:03	build(build): cache resolved config
