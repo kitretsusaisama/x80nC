@@ -1,1 +1,1 @@
-024438	2023-11-26T16:26:08	docs(build): extract shared serializer
+024439	2023-11-26T16:38:03	fix(deps): split loader from parser
