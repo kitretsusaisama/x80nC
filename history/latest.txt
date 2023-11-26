@@ -1,1 +1,1 @@
-024421	2023-11-26T11:34:01	feat(docs): normalise unicode input
+024422	2023-11-26T11:56:24	fix(api): reduce allocation in hot loop
