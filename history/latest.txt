@@ -1,1 +1,1 @@
-024415	2023-11-26T10:16:58	docs(runtime): make shutdown idempotent
+024416	2023-11-26T10:46:34	perf(core): cache resolved config
