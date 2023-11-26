@@ -1,1 +1,1 @@
-024449	2023-11-26T19:43:25	refactor(core): guard against empty payload
+024450	2023-11-26T20:10:00	fix(config): batch writes before flush
