@@ -1,1 +1,1 @@
-024437	2023-11-26T16:20:26	refactor(store): harden path normalisation
+024438	2023-11-26T16:26:08	docs(build): extract shared serializer
