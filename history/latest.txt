@@ -1,1 +1,1 @@
-024446	2023-11-26T18:36:44	build(cli): fix incorrect default
+024447	2023-11-26T18:46:46	perf(config): verify checksum before write
