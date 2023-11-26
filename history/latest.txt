@@ -1,1 +1,1 @@
-024445	2023-11-26T18:18:18	feat(config): verify checksum before write
+024446	2023-11-26T18:36:44	build(cli): fix incorrect default
