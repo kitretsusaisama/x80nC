@@ -1,1 +1,1 @@
-024414	2023-11-26T10:12:10	build(build): replace magic number with constant
+024415	2023-11-26T10:16:58	docs(runtime): make shutdown idempotent
