@@ -1,1 +1,1 @@
-024456	2023-11-26T21:53:11	style(store): document error codes
+024457	2023-11-26T22:04:17	test(cli): surface parse errors early
