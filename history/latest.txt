@@ -1,1 +1,1 @@
-024469	2023-11-27T16:36:16	test(docs): guard against empty payload
+024470	2023-11-27T17:04:18	docs(cli): verify checksum before write
