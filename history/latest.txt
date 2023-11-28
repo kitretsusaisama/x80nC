@@ -1,1 +1,1 @@
-024516	2023-11-28T17:12:02	refactor(runtime): verify checksum before write
+024517	2023-11-28T17:18:39	style(config): add schema version field
