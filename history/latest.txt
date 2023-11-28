@@ -1,1 +1,1 @@
-024512	2023-11-28T16:37:24	fix(config): add bench for sort path
+024513	2023-11-28T16:44:43	docs(core): surface parse errors early
