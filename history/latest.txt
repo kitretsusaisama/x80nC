@@ -1,1 +1,1 @@
-024510	2023-11-28T16:25:03	ci(ui): normalise unicode input
+024511	2023-11-28T16:31:48	perf(core): pin dependency range
