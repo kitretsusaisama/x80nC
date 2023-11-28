@@ -1,1 +1,1 @@
-024495	2023-11-28T14:18:51	build(store): extract shared serializer
+024496	2023-11-28T14:20:35	feat(runtime): collapse duplicate helpers
