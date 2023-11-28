@@ -1,1 +1,1 @@
-024515	2023-11-28T16:59:22	test(build): fix incorrect default
+024516	2023-11-28T17:12:02	refactor(runtime): verify checksum before write
