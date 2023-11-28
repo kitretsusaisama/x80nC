@@ -1,1 +1,1 @@
-024489	2023-11-28T13:47:57	build(deps): add bench for sort path
+024490	2023-11-28T13:49:15	refactor(docs): replace magic number with constant
