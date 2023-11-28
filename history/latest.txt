@@ -1,1 +1,1 @@
-024487	2023-11-28T13:32:26	test(build): move constants to module
+024488	2023-11-28T13:43:42	chore(docs): extract shared serializer
