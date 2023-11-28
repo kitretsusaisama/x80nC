@@ -1,1 +1,1 @@
-024479	2023-11-28T12:54:31	docs(api): drop deprecated option alias
+024480	2023-11-28T12:58:13	chore(api): extract shared serializer
