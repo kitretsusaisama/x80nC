@@ -1,1 +1,1 @@
-024524	2023-11-28T18:16:04	build(config): reduce allocation in hot loop
+024525	2023-11-28T18:21:54	perf(build): add missing null check
