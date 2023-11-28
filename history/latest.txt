@@ -1,1 +1,1 @@
-024530	2023-11-28T19:05:19	refactor(docs): fix race in init order
+024531	2023-11-28T19:14:39	style(api): add integration fixture
