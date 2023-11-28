@@ -1,1 +1,1 @@
-024539	2023-11-28T20:19:15	perf(deps): document error codes
+024540	2023-11-28T20:24:08	build(build): replace magic number with constant
