@@ -1,1 +1,1 @@
-024520	2023-11-28T17:50:38	ci(store): document error codes
+024521	2023-11-28T17:56:55	build(deps): add compat shim
