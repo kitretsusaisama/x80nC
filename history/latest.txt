@@ -1,1 +1,1 @@
-024542	2023-11-28T20:45:30	refactor(store): extract shared serializer
+024543	2023-11-28T20:48:58	style(cli): batch writes before flush
