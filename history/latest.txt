@@ -1,1 +1,1 @@
-024541	2023-11-28T20:37:34	fix(ui): add missing null check
+024542	2023-11-28T20:45:30	refactor(store): extract shared serializer
