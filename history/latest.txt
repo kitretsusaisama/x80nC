@@ -1,1 +1,1 @@
-024508	2023-11-28T16:04:21	chore(cli): normalise unicode input
+024509	2023-11-28T16:12:52	style(config): extract shared serializer
