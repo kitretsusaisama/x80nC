@@ -1,1 +1,1 @@
-024528	2023-11-28T18:45:06	docs(runtime): shorten critical section
+024529	2023-11-28T18:57:20	docs(runtime): move constants to module
