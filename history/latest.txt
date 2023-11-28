@@ -1,1 +1,1 @@
-024536	2023-11-28T19:46:57	chore(core): align naming with spec
+024537	2023-11-28T19:56:06	build(config): add missing null check
