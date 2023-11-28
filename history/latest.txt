@@ -1,1 +1,1 @@
-024538	2023-11-28T20:08:38	feat(store): replace magic number with constant
+024539	2023-11-28T20:19:15	perf(deps): document error codes
