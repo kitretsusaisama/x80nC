@@ -1,1 +1,1 @@
-024477	2023-11-28T12:43:23	feat(store): move constants to module
+024478	2023-11-28T12:52:11	build(store): document error codes
