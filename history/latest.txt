@@ -1,1 +1,1 @@
-024483	2023-11-28T13:18:01	perf(core): batch writes before flush
+024484	2023-11-28T13:21:51	fix(core): fix off-by-one in pagination
