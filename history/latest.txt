@@ -1,1 +1,1 @@
-024490	2023-11-28T13:49:15	refactor(docs): replace magic number with constant
+024491	2023-11-28T14:00:19	test(cli): add integration fixture
