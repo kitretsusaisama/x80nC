@@ -1,1 +1,1 @@
-024537	2023-11-28T19:56:06	build(config): add missing null check
+024538	2023-11-28T20:08:38	feat(store): replace magic number with constant
