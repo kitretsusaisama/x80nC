@@ -1,1 +1,1 @@
-024534	2023-11-28T19:37:17	build(runtime): add bench for sort path
+024535	2023-11-28T19:44:39	refactor(build): extract shared serializer
