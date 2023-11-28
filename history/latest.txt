@@ -1,1 +1,1 @@
-024502	2023-11-28T15:15:44	build(runtime): pin dependency range
+024503	2023-11-28T15:26:30	feat(build): make shutdown idempotent
