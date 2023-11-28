@@ -1,1 +1,1 @@
-024531	2023-11-28T19:14:39	style(api): add integration fixture
+024532	2023-11-28T19:23:36	ci(config): add schema version field
