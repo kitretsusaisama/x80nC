@@ -1,1 +1,1 @@
-024521	2023-11-28T17:56:55	build(deps): add compat shim
+024522	2023-11-28T18:02:42	ci(runtime): guard against empty payload
