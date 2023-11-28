@@ -1,1 +1,1 @@
-024540	2023-11-28T20:24:08	build(build): replace magic number with constant
+024541	2023-11-28T20:37:34	fix(ui): add missing null check

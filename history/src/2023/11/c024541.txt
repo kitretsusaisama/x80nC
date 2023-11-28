@@ -1,0 +1,3 @@
+2023-11-28T20:37:34 fix(ui)
+fix(ui): add missing null check
+synthetic commit 24541/60000
