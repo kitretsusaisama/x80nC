@@ -1,1 +1,1 @@
-024518	2023-11-28T17:31:34	style(cli): make shutdown idempotent
+024519	2023-11-28T17:41:12	style(config): tighten input validation
