@@ -1,1 +1,1 @@
-024549	2023-11-29T13:35:53	build(config): make shutdown idempotent
+024550	2023-11-29T13:43:41	docs(cli): document migration steps
