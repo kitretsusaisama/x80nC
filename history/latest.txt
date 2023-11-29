@@ -1,1 +1,1 @@
-024554	2023-11-29T14:40:24	fix(store): extract shared serializer
+024555	2023-11-29T14:41:32	docs(build): move constants to module
