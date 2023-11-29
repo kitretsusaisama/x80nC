@@ -1,1 +1,1 @@
-024568	2023-11-29T19:12:36	test(store): extract shared serializer
+024569	2023-11-29T19:26:28	feat(docs): make shutdown idempotent
