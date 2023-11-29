@@ -1,1 +1,1 @@
-024566	2023-11-29T18:15:44	build(config): shorten critical section
+024567	2023-11-29T18:45:12	test(api): surface parse errors early
