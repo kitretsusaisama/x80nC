@@ -1,1 +1,1 @@
-024576	2023-11-29T21:54:01	fix(ui): make shutdown idempotent
+024577	2023-11-29T22:12:37	build(deps): add schema version field
