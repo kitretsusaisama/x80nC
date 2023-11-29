@@ -1,1 +1,1 @@
-024550	2023-11-29T13:43:41	docs(cli): document migration steps
+024551	2023-11-29T13:51:42	feat(core): tighten input validation
