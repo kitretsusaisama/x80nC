@@ -1,1 +1,1 @@
-024567	2023-11-29T18:45:12	test(api): surface parse errors early
+024568	2023-11-29T19:12:36	test(store): extract shared serializer
