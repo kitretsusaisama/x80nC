@@ -1,1 +1,1 @@
-024579	2023-11-30T11:48:54	feat(config): fix off-by-one in pagination
+024580	2023-11-30T12:41:25	perf(ui): extract shared serializer
