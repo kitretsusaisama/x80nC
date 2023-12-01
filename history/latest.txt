@@ -1,1 +1,1 @@
-024587	2023-12-01T09:12:45	perf(deps): split loader from parser
+024588	2023-12-01T09:22:20	test(build): pin dependency range
