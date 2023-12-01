@@ -1,1 +1,1 @@
-024596	2023-12-01T11:50:44	docs(ui): document error codes
+024597	2023-12-01T12:26:40	ci(cli): add structured log fields
