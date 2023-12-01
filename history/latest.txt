@@ -1,1 +1,1 @@
-024589	2023-12-01T09:32:21	build(runtime): add missing null check
+024590	2023-12-01T09:47:38	feat(cli): add compat shim
