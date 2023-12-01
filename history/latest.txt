@@ -1,1 +1,1 @@
-024597	2023-12-01T12:26:40	ci(cli): add structured log fields
+024598	2023-12-01T12:30:03	perf(build): add compat shim
