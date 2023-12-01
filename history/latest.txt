@@ -1,1 +1,1 @@
-024610	2023-12-01T17:56:51	docs(config): add bench for sort path
+024611	2023-12-01T18:40:59	perf(config): normalise unicode input
