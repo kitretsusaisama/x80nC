@@ -1,1 +1,1 @@
-024608	2023-12-01T17:08:36	docs(cli): bound queue growth
+024609	2023-12-01T17:13:17	feat(core): add structured log fields
