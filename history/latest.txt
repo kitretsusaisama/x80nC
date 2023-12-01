@@ -1,1 +1,1 @@
-024614	2023-12-01T19:42:29	build(build): guard against empty payload
+024615	2023-12-01T20:17:29	build(core): drop deprecated option alias
