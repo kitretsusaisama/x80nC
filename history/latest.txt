@@ -1,1 +1,1 @@
-024612	2023-12-01T19:04:35	test(store): document migration steps
+024613	2023-12-01T19:24:40	fix(cli): fix incorrect default
