@@ -1,1 +1,1 @@
-024604	2023-12-01T15:19:16	chore(deps): verify checksum before write
+024605	2023-12-01T15:54:06	chore(api): make shutdown idempotent
