@@ -1,1 +1,1 @@
-024602	2023-12-01T14:14:20	docs(deps): align naming with spec
+024603	2023-12-01T14:40:55	refactor(cli): drop deprecated option alias
