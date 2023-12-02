@@ -1,1 +1,1 @@
-024628	2023-12-02T12:14:56	fix(build): document error codes
+024629	2023-12-02T12:47:17	docs(api): add schema version field
