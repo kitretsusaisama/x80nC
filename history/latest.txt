@@ -1,1 +1,1 @@
-024615	2023-12-01T20:17:29	build(core): drop deprecated option alias
+024616	2023-12-02T09:07:38	refactor(core): normalise unicode input
