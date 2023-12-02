@@ -1,1 +1,1 @@
-024644	2023-12-02T17:28:08	perf(store): verify checksum before write
+024645	2023-12-02T17:28:53	build(cli): pin dependency range
