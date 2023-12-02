@@ -1,1 +1,1 @@
-024616	2023-12-02T09:07:38	refactor(core): normalise unicode input
+024617	2023-12-02T09:29:14	build(deps): stabilise ordering of results
