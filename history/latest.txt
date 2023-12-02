@@ -1,1 +1,1 @@
-024625	2023-12-02T11:28:33	chore(build): add schema version field
+024626	2023-12-02T11:38:21	refactor(api): shorten critical section
