@@ -1,1 +1,1 @@
-024634	2023-12-02T14:33:21	ci(store): align naming with spec
+024635	2023-12-02T15:04:12	test(cli): fix incorrect default
