@@ -1,1 +1,1 @@
-024645	2023-12-02T17:28:53	build(cli): pin dependency range
+024646	2023-12-02T17:49:29	feat(build): guard against empty payload
