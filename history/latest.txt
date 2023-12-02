@@ -1,1 +1,1 @@
-024631	2023-12-02T13:16:10	build(runtime): add compat shim
+024632	2023-12-02T13:47:18	test(config): align naming with spec
