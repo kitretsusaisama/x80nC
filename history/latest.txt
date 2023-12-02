@@ -1,1 +1,1 @@
-024639	2023-12-02T15:43:42	docs(cli): split loader from parser
+024640	2023-12-02T16:03:54	chore(build): extract shared serializer
