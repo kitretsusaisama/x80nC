@@ -1,1 +1,1 @@
-024621	2023-12-02T10:40:17	docs(cli): drop deprecated option alias
+024622	2023-12-02T10:44:01	refactor(ui): extract shared serializer
