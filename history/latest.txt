@@ -1,1 +1,1 @@
-024619	2023-12-02T10:23:59	test(cli): add bench for sort path
+024620	2023-12-02T10:32:25	ci(ui): extract shared serializer
