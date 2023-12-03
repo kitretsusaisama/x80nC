@@ -1,1 +1,1 @@
-024651	2023-12-03T10:55:39	test(api): replace magic number with constant
+024652	2023-12-03T11:01:45	docs(runtime): add compat shim
