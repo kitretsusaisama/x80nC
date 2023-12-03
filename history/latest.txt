@@ -1,1 +1,1 @@
-024682	2023-12-03T19:04:39	style(runtime): replace magic number with constant
+024683	2023-12-03T19:18:36	test(cli): document error codes
