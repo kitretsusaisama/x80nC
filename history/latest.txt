@@ -1,1 +1,1 @@
-024664	2023-12-03T14:26:53	docs(cli): tighten input validation
+024665	2023-12-03T14:42:07	docs(store): verify checksum before write
