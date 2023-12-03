@@ -1,1 +1,1 @@
-024678	2023-12-03T17:33:50	docs(core): align naming with spec
+024679	2023-12-03T18:00:08	test(cli): avoid double close
