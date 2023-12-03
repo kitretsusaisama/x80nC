@@ -1,1 +1,1 @@
-024693	2023-12-03T21:42:24	build(store): move constants to module
+024694	2023-12-03T22:05:00	fix(runtime): replace magic number with constant
