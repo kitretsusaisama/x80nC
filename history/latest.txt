@@ -1,1 +1,1 @@
-024653	2023-12-03T11:04:59	style(core): add structured log fields
+024654	2023-12-03T11:34:14	fix(build): cache resolved config
