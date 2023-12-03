@@ -1,1 +1,1 @@
-024659	2023-12-03T13:07:39	ci(ui): pin dependency range
+024660	2023-12-03T13:24:37	perf(runtime): add compat shim
