@@ -1,1 +1,1 @@
-024688	2023-12-03T20:53:19	ci(core): replace magic number with constant
+024689	2023-12-03T21:00:56	feat(build): add missing null check
