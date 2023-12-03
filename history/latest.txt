@@ -1,1 +1,1 @@
-024670	2023-12-03T16:09:13	docs(build): cache resolved config
+024671	2023-12-03T16:24:10	build(core): fix incorrect default
