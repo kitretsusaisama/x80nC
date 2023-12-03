@@ -1,1 +1,1 @@
-024687	2023-12-03T20:36:54	docs(build): split loader from parser
+024688	2023-12-03T20:53:19	ci(core): replace magic number with constant
