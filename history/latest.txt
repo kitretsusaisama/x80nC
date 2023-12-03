@@ -1,1 +1,1 @@
-024679	2023-12-03T18:00:08	test(cli): avoid double close
+024680	2023-12-03T18:28:58	perf(config): bound queue growth
