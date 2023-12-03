@@ -1,1 +1,1 @@
-024674	2023-12-03T16:45:17	style(store): extract shared serializer
+024675	2023-12-03T17:02:46	feat(docs): add missing null check
