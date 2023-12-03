@@ -1,1 +1,1 @@
-024685	2023-12-03T19:46:37	style(ui): fix incorrect default
+024686	2023-12-03T20:09:52	ci(api): reduce allocation in hot loop
