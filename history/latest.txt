@@ -1,1 +1,1 @@
-024648	2023-12-03T10:11:47	ci(docs): cache resolved config
+024649	2023-12-03T10:25:14	ci(cli): add structured log fields
