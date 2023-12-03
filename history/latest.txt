@@ -1,1 +1,1 @@
-024667	2023-12-03T15:08:54	fix(runtime): add guard for stale cursor
+024668	2023-12-03T15:21:18	test(build): shorten critical section
