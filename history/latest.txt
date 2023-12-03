@@ -1,1 +1,1 @@
-024665	2023-12-03T14:42:07	docs(store): verify checksum before write
+024666	2023-12-03T15:04:11	build(deps): avoid double close
