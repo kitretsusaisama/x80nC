@@ -1,1 +1,1 @@
-024683	2023-12-03T19:18:36	test(cli): document error codes
+024684	2023-12-03T19:20:45	chore(api): replace magic number with constant
