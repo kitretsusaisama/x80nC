@@ -1,1 +1,1 @@
-024652	2023-12-03T11:01:45	docs(runtime): add compat shim
+024653	2023-12-03T11:04:59	style(core): add structured log fields
