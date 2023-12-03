@@ -1,1 +1,1 @@
-024660	2023-12-03T13:24:37	perf(runtime): add compat shim
+024661	2023-12-03T13:42:18	ci(docs): surface parse errors early
