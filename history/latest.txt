@@ -1,1 +1,1 @@
-024655	2023-12-03T11:51:24	chore(config): replace magic number with constant
+024656	2023-12-03T12:08:19	feat(build): move constants to module
