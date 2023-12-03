@@ -1,1 +1,1 @@
-024654	2023-12-03T11:34:14	fix(build): cache resolved config
+024655	2023-12-03T11:51:24	chore(config): replace magic number with constant
