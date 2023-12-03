@@ -1,1 +1,1 @@
-024692	2023-12-03T21:28:09	ci(build): document migration steps
+024693	2023-12-03T21:42:24	build(store): move constants to module
