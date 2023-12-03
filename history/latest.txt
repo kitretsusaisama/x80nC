@@ -1,1 +1,1 @@
-024671	2023-12-03T16:24:10	build(core): fix incorrect default
+024672	2023-12-03T16:32:03	docs(build): verify checksum before write
