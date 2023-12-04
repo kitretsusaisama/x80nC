@@ -1,1 +1,1 @@
-024705	2023-12-04T16:58:52	chore(ui): batch writes before flush
+024706	2023-12-04T17:39:16	fix(docs): extract shared serializer
