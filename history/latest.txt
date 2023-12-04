@@ -1,1 +1,1 @@
-024699	2023-12-04T12:43:51	refactor(config): pin dependency range
+024700	2023-12-04T13:24:58	docs(cli): add guard for stale cursor
