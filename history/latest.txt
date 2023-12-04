@@ -1,1 +1,1 @@
-024707	2023-12-04T18:50:19	perf(ui): reduce allocation in hot loop
+024708	2023-12-04T19:57:56	docs(deps): make shutdown idempotent
