@@ -1,1 +1,1 @@
-024698	2023-12-04T12:22:38	chore(config): add timeout to outbound call
+024699	2023-12-04T12:43:51	refactor(config): pin dependency range
