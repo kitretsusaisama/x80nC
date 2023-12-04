@@ -1,1 +1,1 @@
-024703	2023-12-04T14:47:33	style(cli): add schema version field
+024704	2023-12-04T16:05:35	docs(ui): cache resolved config
