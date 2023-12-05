@@ -1,1 +1,1 @@
-024714	2023-12-05T13:43:19	ci(cli): add timeout to outbound call
+024715	2023-12-05T15:42:49	style(store): fix incorrect default
