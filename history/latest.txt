@@ -1,1 +1,1 @@
-024712	2023-12-04T22:46:34	docs(deps): document migration steps
+024713	2023-12-05T13:03:36	ci(core): guard against empty payload
