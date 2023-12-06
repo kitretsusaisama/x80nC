@@ -1,1 +1,1 @@
-024727	2023-12-06T13:52:45	test(deps): add compat shim
+024728	2023-12-06T13:55:36	docs(docs): add retry backoff to client
