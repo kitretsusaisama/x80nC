@@ -1,0 +1,3 @@
+2023-12-06T13:16:35 perf(api)
+perf(api): simplify state machine
+synthetic commit 24722/60000
