@@ -1,1 +1,1 @@
-024722	2023-12-06T13:16:35	perf(api): simplify state machine
+024723	2023-12-06T13:21:46	perf(store): add missing null check
