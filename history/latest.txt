@@ -1,1 +1,1 @@
-024734	2023-12-06T15:25:06	chore(core): surface parse errors early
+024735	2023-12-06T15:40:15	feat(deps): add compat shim
