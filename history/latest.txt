@@ -1,1 +1,1 @@
-024735	2023-12-06T15:40:15	feat(deps): add compat shim
+024736	2023-12-06T15:56:31	feat(docs): fix off-by-one in pagination
