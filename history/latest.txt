@@ -1,1 +1,1 @@
-024739	2023-12-06T16:35:12	fix(build): guard against empty payload
+024740	2023-12-06T16:49:43	build(build): surface parse errors early
