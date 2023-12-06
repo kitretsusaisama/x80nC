@@ -1,1 +1,1 @@
-024743	2023-12-06T17:12:06	chore(config): add guard for stale cursor
+024744	2023-12-06T17:30:28	docs(runtime): add missing null check
