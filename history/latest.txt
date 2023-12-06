@@ -1,1 +1,1 @@
-024720	2023-12-06T12:46:16	refactor(config): extract shared serializer
+024721	2023-12-06T13:01:50	ci(docs): batch writes before flush
