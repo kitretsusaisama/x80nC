@@ -1,1 +1,1 @@
-024723	2023-12-06T13:21:46	perf(store): add missing null check
+024724	2023-12-06T13:31:56	docs(config): document migration steps
