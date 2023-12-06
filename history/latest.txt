@@ -1,1 +1,1 @@
-024744	2023-12-06T17:30:28	docs(runtime): add missing null check
+024745	2023-12-06T17:50:17	perf(core): collapse duplicate helpers
