@@ -1,1 +1,1 @@
-024745	2023-12-06T17:50:17	perf(core): collapse duplicate helpers
+024746	2023-12-06T17:57:05	build(config): fix race in init order
