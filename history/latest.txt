@@ -1,1 +1,1 @@
-024719	2023-12-06T12:24:41	test(build): harden path normalisation
+024720	2023-12-06T12:46:16	refactor(config): extract shared serializer
