@@ -1,1 +1,1 @@
-024733	2023-12-06T15:01:23	refactor(api): pin dependency range
+024734	2023-12-06T15:25:06	chore(core): surface parse errors early
