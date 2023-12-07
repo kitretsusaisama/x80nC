@@ -1,0 +1,3 @@
+2023-12-07T22:06:13 perf(deps)
+perf(deps): move constants to module
+synthetic commit 24795/60000
