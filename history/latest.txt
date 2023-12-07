@@ -1,1 +1,1 @@
-024750	2023-12-07T13:46:18	style(config): collapse duplicate helpers
+024751	2023-12-07T14:04:48	perf(build): add compat shim
