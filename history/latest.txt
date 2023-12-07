@@ -1,1 +1,1 @@
-024784	2023-12-07T20:20:30	chore(store): align naming with spec
+024785	2023-12-07T20:37:52	fix(runtime): add structured log fields

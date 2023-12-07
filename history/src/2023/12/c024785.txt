@@ -1,0 +1,3 @@
+2023-12-07T20:37:52 fix(runtime)
+fix(runtime): add structured log fields
+synthetic commit 24785/60000
