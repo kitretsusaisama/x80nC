@@ -1,1 +1,1 @@
-024747	2023-12-06T18:13:09	test(core): fix incorrect default
+024748	2023-12-07T13:18:02	test(deps): add guard for stale cursor
