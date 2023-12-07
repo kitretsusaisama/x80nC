@@ -1,1 +1,1 @@
-024789	2023-12-07T21:06:44	perf(build): add guard for stale cursor
+024790	2023-12-07T21:25:25	style(deps): fix off-by-one in pagination
