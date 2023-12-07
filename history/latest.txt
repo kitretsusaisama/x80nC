@@ -1,1 +1,1 @@
-024771	2023-12-07T17:59:51	style(deps): pin dependency range
+024772	2023-12-07T18:15:59	style(docs): add guard for stale cursor
