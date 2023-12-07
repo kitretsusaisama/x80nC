@@ -1,1 +1,1 @@
-024760	2023-12-07T16:04:20	build(config): shorten critical section
+024761	2023-12-07T16:07:48	fix(ui): extract shared serializer
