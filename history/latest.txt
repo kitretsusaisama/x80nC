@@ -1,1 +1,1 @@
-024759	2023-12-07T16:01:11	docs(runtime): make shutdown idempotent
+024760	2023-12-07T16:04:20	build(config): shorten critical section
