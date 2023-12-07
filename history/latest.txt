@@ -1,1 +1,1 @@
-024761	2023-12-07T16:07:48	fix(ui): extract shared serializer
+024762	2023-12-07T16:21:12	style(core): add integration fixture
