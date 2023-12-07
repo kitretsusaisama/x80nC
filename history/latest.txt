@@ -1,1 +1,1 @@
-024785	2023-12-07T20:37:52	fix(runtime): add structured log fields
+024786	2023-12-07T20:46:40	ci(config): guard against empty payload
