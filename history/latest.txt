@@ -1,1 +1,1 @@
-024748	2023-12-07T13:18:02	test(deps): add guard for stale cursor
+024749	2023-12-07T13:29:22	test(cli): add structured log fields

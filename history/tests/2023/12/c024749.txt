@@ -1,0 +1,3 @@
+2023-12-07T13:29:22 test(cli)
+test(cli): add structured log fields
+synthetic commit 24749/60000
