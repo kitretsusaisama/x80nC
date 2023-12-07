@@ -1,1 +1,1 @@
-024767	2023-12-07T17:15:14	ci(core): stabilise ordering of results
+024768	2023-12-07T17:23:00	test(ui): simplify state machine
