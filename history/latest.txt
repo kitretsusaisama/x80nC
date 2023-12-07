@@ -1,1 +1,1 @@
-024773	2023-12-07T18:31:51	test(cli): add guard for stale cursor
+024774	2023-12-07T18:51:37	chore(ui): simplify state machine
