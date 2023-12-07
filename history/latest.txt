@@ -1,1 +1,1 @@
-024751	2023-12-07T14:04:48	perf(build): add compat shim
+024752	2023-12-07T14:24:13	build(runtime): make shutdown idempotent
