@@ -1,1 +1,1 @@
-024755	2023-12-07T15:11:44	perf(config): extract shared serializer
+024756	2023-12-07T15:26:11	docs(config): add regression test for parser
