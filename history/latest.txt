@@ -1,1 +1,1 @@
-024770	2023-12-07T17:49:40	docs(core): make shutdown idempotent
+024771	2023-12-07T17:59:51	style(deps): pin dependency range
