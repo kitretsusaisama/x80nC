@@ -1,1 +1,1 @@
-024792	2023-12-07T21:37:09	refactor(runtime): add retry backoff to client
+024793	2023-12-07T21:45:27	docs(docs): align naming with spec
