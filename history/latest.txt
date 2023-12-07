@@ -1,1 +1,1 @@
-024775	2023-12-07T18:52:27	chore(docs): drop deprecated option alias
+024776	2023-12-07T19:12:32	style(config): add retry backoff to client
