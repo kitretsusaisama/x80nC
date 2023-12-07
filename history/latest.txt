@@ -1,1 +1,1 @@
-024766	2023-12-07T17:13:36	fix(config): verify checksum before write
+024767	2023-12-07T17:15:14	ci(core): stabilise ordering of results
