@@ -1,1 +1,1 @@
-024788	2023-12-07T21:05:49	test(cli): remove dead branch
+024789	2023-12-07T21:06:44	perf(build): add guard for stale cursor
