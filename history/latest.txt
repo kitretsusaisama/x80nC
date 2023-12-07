@@ -1,1 +1,1 @@
-024769	2023-12-07T17:35:20	feat(deps): add retry backoff to client
+024770	2023-12-07T17:49:40	docs(core): make shutdown idempotent
