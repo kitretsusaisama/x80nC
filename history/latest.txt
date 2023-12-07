@@ -1,1 +1,1 @@
-024783	2023-12-07T20:04:04	fix(runtime): shorten critical section
+024784	2023-12-07T20:20:30	chore(store): align naming with spec
