@@ -1,1 +1,1 @@
-024839	2023-12-08T14:48:52	fix(store): cache resolved config
+024840	2023-12-08T14:51:10	chore(deps): add integration fixture
