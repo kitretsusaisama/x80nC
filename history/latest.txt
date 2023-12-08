@@ -1,1 +1,1 @@
-024801	2023-12-08T10:59:07	fix(cli): add bench for sort path
+024802	2023-12-08T11:05:38	refactor(deps): pin dependency range
