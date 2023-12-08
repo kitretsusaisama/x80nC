@@ -1,1 +1,1 @@
-024851	2023-12-08T15:55:20	build(core): avoid double close
+024852	2023-12-08T16:07:02	style(runtime): make shutdown idempotent
