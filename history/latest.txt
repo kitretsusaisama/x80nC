@@ -1,1 +1,1 @@
-024816	2023-12-08T12:23:59	style(core): add retry backoff to client
+024817	2023-12-08T12:31:55	docs(docs): avoid double close
