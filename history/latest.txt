@@ -1,1 +1,1 @@
-024814	2023-12-08T12:10:07	feat(build): document error codes
+024815	2023-12-08T12:15:09	build(runtime): verify checksum before write
