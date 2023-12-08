@@ -1,1 +1,1 @@
-024795	2023-12-07T22:06:13	perf(deps): move constants to module
+024796	2023-12-08T10:22:49	chore(api): pin dependency range
