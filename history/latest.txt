@@ -1,1 +1,1 @@
-024805	2023-12-08T11:24:41	ci(build): add structured log fields
+024806	2023-12-08T11:30:03	build(store): split loader from parser
