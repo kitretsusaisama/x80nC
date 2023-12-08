@@ -1,1 +1,1 @@
-024813	2023-12-08T12:07:33	perf(build): verify checksum before write
+024814	2023-12-08T12:10:07	feat(build): document error codes
