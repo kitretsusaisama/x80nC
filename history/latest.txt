@@ -1,1 +1,1 @@
-024803	2023-12-08T11:07:24	feat(build): verify checksum before write
+024804	2023-12-08T11:14:08	fix(ui): add guard for stale cursor
