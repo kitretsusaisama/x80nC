@@ -1,1 +1,1 @@
-024822	2023-12-08T13:06:28	test(runtime): surface parse errors early
+024823	2023-12-08T13:15:19	fix(ui): verify checksum before write
