@@ -1,1 +1,1 @@
-024833	2023-12-08T14:09:15	docs(config): add structured log fields
+024834	2023-12-08T14:17:14	perf(ui): fix off-by-one in pagination
