@@ -1,1 +1,1 @@
-024799	2023-12-08T10:39:09	feat(ui): add timeout to outbound call
+024800	2023-12-08T10:50:50	fix(runtime): add missing null check
