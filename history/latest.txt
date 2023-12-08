@@ -1,1 +1,1 @@
-024823	2023-12-08T13:15:19	fix(ui): verify checksum before write
+024824	2023-12-08T13:16:34	chore(build): add regression test for parser
