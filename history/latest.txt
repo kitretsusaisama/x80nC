@@ -1,1 +1,1 @@
-024819	2023-12-08T12:39:26	docs(cli): shorten critical section
+024820	2023-12-08T12:51:08	refactor(runtime): simplify state machine
