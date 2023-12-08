@@ -1,1 +1,1 @@
-024804	2023-12-08T11:14:08	fix(ui): add guard for stale cursor
+024805	2023-12-08T11:24:41	ci(build): add structured log fields
