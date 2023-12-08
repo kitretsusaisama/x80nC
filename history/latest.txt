@@ -1,1 +1,1 @@
-024850	2023-12-08T15:49:08	feat(ui): bound queue growth
+024851	2023-12-08T15:55:20	build(core): avoid double close
