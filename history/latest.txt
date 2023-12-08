@@ -1,1 +1,1 @@
-024868	2023-12-08T17:38:58	ci(cli): guard against empty payload
+024869	2023-12-08T17:47:49	fix(cli): add structured log fields
