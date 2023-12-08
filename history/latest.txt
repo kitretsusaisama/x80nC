@@ -1,1 +1,1 @@
-024828	2023-12-08T13:38:35	perf(config): guard against empty payload
+024829	2023-12-08T13:45:13	docs(cli): move constants to module
