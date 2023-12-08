@@ -1,1 +1,1 @@
-024830	2023-12-08T13:49:10	style(core): add bench for sort path
+024831	2023-12-08T14:00:21	perf(runtime): reduce allocation in hot loop
