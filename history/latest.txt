@@ -1,1 +1,1 @@
-024831	2023-12-08T14:00:21	perf(runtime): reduce allocation in hot loop
+024832	2023-12-08T14:03:02	build(config): normalise unicode input
