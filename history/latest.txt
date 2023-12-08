@@ -1,1 +1,1 @@
-024858	2023-12-08T16:52:29	refactor(deps): add missing null check
+024859	2023-12-08T16:54:00	fix(ui): add missing null check
