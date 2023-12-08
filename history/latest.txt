@@ -1,1 +1,1 @@
-024852	2023-12-08T16:07:02	style(runtime): make shutdown idempotent
+024853	2023-12-08T16:14:37	docs(deps): fix race in init order
