@@ -1,1 +1,1 @@
-024802	2023-12-08T11:05:38	refactor(deps): pin dependency range
+024803	2023-12-08T11:07:24	feat(build): verify checksum before write
