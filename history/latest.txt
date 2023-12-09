@@ -1,1 +1,1 @@
-024898	2023-12-09T20:30:34	perf(core): pin dependency range
+024899	2023-12-09T21:11:31	build(core): add structured log fields
