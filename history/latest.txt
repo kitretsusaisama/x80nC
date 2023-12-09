@@ -1,1 +1,1 @@
-024874	2023-12-09T11:41:31	test(docs): reduce allocation in hot loop
+024875	2023-12-09T12:14:08	chore(build): replace magic number with constant
