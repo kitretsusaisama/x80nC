@@ -1,1 +1,1 @@
-024878	2023-12-09T13:24:08	style(runtime): avoid double close
+024879	2023-12-09T13:33:44	chore(config): add missing null check
