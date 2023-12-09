@@ -1,1 +1,1 @@
-024880	2023-12-09T13:39:40	style(cli): batch writes before flush
+024881	2023-12-09T14:00:40	feat(ui): add schema version field
