@@ -1,1 +1,1 @@
-024896	2023-12-09T19:46:00	feat(runtime): add regression test for parser
+024897	2023-12-09T20:01:21	perf(core): drop deprecated option alias
