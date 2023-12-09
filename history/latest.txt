@@ -1,1 +1,1 @@
-024870	2023-12-09T10:26:57	ci(docs): simplify state machine
+024871	2023-12-09T11:00:13	chore(api): add retry backoff to client
