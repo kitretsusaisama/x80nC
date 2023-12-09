@@ -1,1 +1,1 @@
-024879	2023-12-09T13:33:44	chore(config): add missing null check
+024880	2023-12-09T13:39:40	style(cli): batch writes before flush
