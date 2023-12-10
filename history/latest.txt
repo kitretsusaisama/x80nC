@@ -1,1 +1,1 @@
-024914	2023-12-10T12:29:55	chore(cli): fix off-by-one in pagination
+024915	2023-12-10T12:43:30	test(config): reduce allocation in hot loop
