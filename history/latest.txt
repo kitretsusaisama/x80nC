@@ -1,1 +1,1 @@
-024921	2023-12-10T13:34:36	style(ui): move constants to module
+024922	2023-12-10T13:50:27	test(config): surface parse errors early
