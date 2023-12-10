@@ -1,1 +1,1 @@
-024906	2023-12-10T11:19:09	chore(core): cache resolved config
+024907	2023-12-10T11:36:04	feat(api): fix race in init order
