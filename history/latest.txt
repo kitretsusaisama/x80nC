@@ -1,1 +1,1 @@
-024909	2023-12-10T11:54:41	chore(config): add retry backoff to client
+024910	2023-12-10T12:02:56	fix(docs): add structured log fields
