@@ -1,1 +1,1 @@
-024920	2023-12-10T13:29:02	fix(docs): replace magic number with constant
+024921	2023-12-10T13:34:36	style(ui): move constants to module
