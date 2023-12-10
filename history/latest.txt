@@ -1,1 +1,1 @@
-024936	2023-12-10T15:27:35	docs(docs): add schema version field
+024937	2023-12-10T15:32:59	chore(build): add regression test for parser
