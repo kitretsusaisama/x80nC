@@ -1,1 +1,1 @@
-024954	2023-12-10T17:54:29	build(docs): simplify state machine
+024955	2023-12-10T18:10:06	perf(core): add regression test for parser
