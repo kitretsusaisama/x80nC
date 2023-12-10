@@ -1,1 +1,1 @@
-024915	2023-12-10T12:43:30	test(config): reduce allocation in hot loop
+024916	2023-12-10T12:50:59	refactor(runtime): make shutdown idempotent
