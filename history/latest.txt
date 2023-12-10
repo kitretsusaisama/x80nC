@@ -1,1 +1,1 @@
-024905	2023-12-10T11:14:07	build(ui): batch writes before flush
+024906	2023-12-10T11:19:09	chore(core): cache resolved config
