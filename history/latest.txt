@@ -1,1 +1,1 @@
-024940	2023-12-10T15:48:24	ci(api): surface parse errors early
+024941	2023-12-10T16:00:32	perf(docs): verify checksum before write
