@@ -1,1 +1,1 @@
-024919	2023-12-10T13:13:51	build(docs): add compat shim
+024920	2023-12-10T13:29:02	fix(docs): replace magic number with constant
