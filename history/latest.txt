@@ -1,1 +1,1 @@
-024916	2023-12-10T12:50:59	refactor(runtime): make shutdown idempotent
+024917	2023-12-10T12:52:40	docs(docs): replace magic number with constant
