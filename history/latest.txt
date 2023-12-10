@@ -1,1 +1,1 @@
-024952	2023-12-10T17:45:38	fix(config): add retry backoff to client
+024953	2023-12-10T17:53:06	feat(api): make shutdown idempotent
