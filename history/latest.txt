@@ -1,1 +1,1 @@
-024908	2023-12-10T11:48:56	feat(ui): normalise unicode input
+024909	2023-12-10T11:54:41	chore(config): add retry backoff to client
