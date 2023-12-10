@@ -1,1 +1,1 @@
-024957	2023-12-10T18:33:36	test(ui): make shutdown idempotent
+024958	2023-12-10T18:47:27	docs(docs): extract shared serializer
