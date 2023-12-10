@@ -1,1 +1,1 @@
-024935	2023-12-10T15:13:00	chore(core): make shutdown idempotent
+024936	2023-12-10T15:27:35	docs(docs): add schema version field
