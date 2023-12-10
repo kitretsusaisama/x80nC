@@ -1,1 +1,1 @@
-024924	2023-12-10T13:54:52	build(config): extract shared serializer
+024925	2023-12-10T14:04:25	feat(deps): fix incorrect default
