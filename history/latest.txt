@@ -1,1 +1,1 @@
-024918	2023-12-10T13:05:12	build(config): add schema version field
+024919	2023-12-10T13:13:51	build(docs): add compat shim
