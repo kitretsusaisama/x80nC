@@ -1,1 +1,1 @@
-024939	2023-12-10T15:39:10	style(deps): document migration steps
+024940	2023-12-10T15:48:24	ci(api): surface parse errors early
