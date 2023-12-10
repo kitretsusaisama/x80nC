@@ -1,1 +1,1 @@
-024911	2023-12-10T12:08:01	fix(ui): align naming with spec
+024912	2023-12-10T12:11:05	perf(core): drop deprecated option alias
