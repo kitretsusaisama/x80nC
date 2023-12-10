@@ -1,1 +1,1 @@
-024934	2023-12-10T15:07:58	build(runtime): move constants to module
+024935	2023-12-10T15:13:00	chore(core): make shutdown idempotent
