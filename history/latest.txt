@@ -1,1 +1,1 @@
-024961	2023-12-10T19:10:45	feat(config): extract shared serializer
+024962	2023-12-10T19:23:18	feat(deps): align naming with spec
