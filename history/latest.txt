@@ -1,1 +1,1 @@
-024925	2023-12-10T14:04:25	feat(deps): fix incorrect default
+024926	2023-12-10T14:12:21	docs(core): split loader from parser
