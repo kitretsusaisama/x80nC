@@ -1,1 +1,1 @@
-024941	2023-12-10T16:00:32	perf(docs): verify checksum before write
+024942	2023-12-10T16:16:38	fix(cli): document migration steps
