@@ -1,1 +1,1 @@
-024962	2023-12-10T19:23:18	feat(deps): align naming with spec
+024963	2023-12-10T19:40:17	ci(build): move constants to module
