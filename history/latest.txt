@@ -1,1 +1,1 @@
-024949	2023-12-10T17:34:29	feat(cli): batch writes before flush
+024950	2023-12-10T17:36:49	build(ui): cache resolved config
