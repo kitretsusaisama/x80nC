@@ -1,1 +1,1 @@
-024953	2023-12-10T17:53:06	feat(api): make shutdown idempotent
+024954	2023-12-10T17:54:29	build(docs): simplify state machine
