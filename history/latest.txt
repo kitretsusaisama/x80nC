@@ -1,1 +1,1 @@
-024942	2023-12-10T16:16:38	fix(cli): document migration steps
+024943	2023-12-10T16:32:42	test(config): drop deprecated option alias
