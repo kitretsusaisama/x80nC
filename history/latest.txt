@@ -1,1 +1,1 @@
-024967	2023-12-11T10:34:38	docs(ui): replace magic number with constant
+024968	2023-12-11T10:42:42	ci(config): fix incorrect default
