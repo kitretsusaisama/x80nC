@@ -1,1 +1,1 @@
-024993	2023-12-11T18:52:29	refactor(ui): add retry backoff to client
+024994	2023-12-11T19:24:17	style(deps): cache resolved config
