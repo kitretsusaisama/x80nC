@@ -1,1 +1,1 @@
-024987	2023-12-11T16:44:41	test(api): add structured log fields
+024988	2023-12-11T16:58:59	fix(config): extract shared serializer
