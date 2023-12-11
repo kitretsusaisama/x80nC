@@ -1,1 +1,1 @@
-024981	2023-12-11T14:26:23	test(api): move constants to module
+024982	2023-12-11T14:43:57	perf(store): align naming with spec
