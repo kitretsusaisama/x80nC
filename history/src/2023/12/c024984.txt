@@ -1,0 +1,3 @@
+2023-12-11T15:25:06 style(ui)
+style(ui): verify checksum before write
+synthetic commit 24984/60000

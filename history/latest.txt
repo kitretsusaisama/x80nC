@@ -1,1 +1,1 @@
-024983	2023-12-11T15:21:28	perf(api): add guard for stale cursor
+024984	2023-12-11T15:25:06	style(ui): verify checksum before write
