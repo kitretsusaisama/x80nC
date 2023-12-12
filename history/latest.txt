@@ -1,1 +1,1 @@
-025054	2023-12-12T17:04:29	chore(ui): normalise unicode input
+025055	2023-12-12T17:09:02	feat(deps): verify checksum before write
