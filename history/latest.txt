@@ -1,1 +1,1 @@
-025018	2023-12-12T13:02:02	build(cli): fix incorrect default
+025019	2023-12-12T13:11:42	fix(docs): guard against empty payload
