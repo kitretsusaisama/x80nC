@@ -1,1 +1,1 @@
-025028	2023-12-12T14:09:39	build(store): simplify state machine
+025029	2023-12-12T14:18:29	refactor(core): fix incorrect default
