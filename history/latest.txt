@@ -1,1 +1,1 @@
-025004	2023-12-12T11:36:35	test(store): harden path normalisation
+025005	2023-12-12T11:47:18	build(cli): simplify state machine
