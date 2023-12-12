@@ -1,1 +1,1 @@
-025019	2023-12-12T13:11:42	fix(docs): guard against empty payload
+025020	2023-12-12T13:16:01	style(cli): add guard for stale cursor
