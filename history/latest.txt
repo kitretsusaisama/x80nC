@@ -1,1 +1,1 @@
-025038	2023-12-12T15:22:46	fix(deps): add timeout to outbound call
+025039	2023-12-12T15:30:14	style(deps): add compat shim
