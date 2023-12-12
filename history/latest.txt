@@ -1,1 +1,1 @@
-025049	2023-12-12T16:30:14	feat(core): split loader from parser
+025050	2023-12-12T16:38:31	fix(cli): verify checksum before write
