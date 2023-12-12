@@ -1,1 +1,1 @@
-025001	2023-12-12T11:17:51	perf(docs): fix off-by-one in pagination
+025002	2023-12-12T11:27:08	fix(docs): pin dependency range
