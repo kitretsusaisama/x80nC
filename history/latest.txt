@@ -1,1 +1,1 @@
-025051	2023-12-12T16:43:48	test(core): make shutdown idempotent
+025052	2023-12-12T16:50:21	build(cli): align naming with spec
