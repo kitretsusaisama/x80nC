@@ -1,1 +1,1 @@
-025091	2023-12-13T19:51:22	docs(deps): batch writes before flush
+025092	2023-12-13T20:03:16	fix(api): guard against empty payload
