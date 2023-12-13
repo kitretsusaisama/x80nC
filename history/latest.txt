@@ -1,1 +1,1 @@
-025089	2023-12-13T19:20:10	perf(config): surface parse errors early
+025090	2023-12-13T19:38:05	docs(store): split loader from parser
