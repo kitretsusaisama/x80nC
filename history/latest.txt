@@ -1,1 +1,1 @@
-025086	2023-12-13T18:56:45	feat(runtime): cache resolved config
+025087	2023-12-13T19:00:43	test(cli): make shutdown idempotent
