@@ -1,1 +1,1 @@
-025090	2023-12-13T19:38:05	docs(store): split loader from parser
+025091	2023-12-13T19:51:22	docs(deps): batch writes before flush
