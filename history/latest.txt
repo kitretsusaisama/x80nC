@@ -1,1 +1,1 @@
-025081	2023-12-13T17:50:07	docs(cli): tighten input validation
+025082	2023-12-13T17:57:00	refactor(deps): simplify state machine
