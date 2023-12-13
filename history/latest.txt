@@ -1,1 +1,1 @@
-025065	2023-12-13T13:05:25	feat(docs): avoid double close
+025066	2023-12-13T13:31:18	chore(build): verify checksum before write
