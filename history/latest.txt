@@ -1,1 +1,1 @@
-025087	2023-12-13T19:00:43	test(cli): make shutdown idempotent
+025088	2023-12-13T19:03:06	chore(cli): fix race in init order
