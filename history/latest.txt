@@ -1,1 +1,1 @@
-025082	2023-12-13T17:57:00	refactor(deps): simplify state machine
+025083	2023-12-13T18:00:23	style(config): make shutdown idempotent
