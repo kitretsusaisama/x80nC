@@ -1,1 +1,1 @@
-025070	2023-12-13T14:56:23	test(cli): add missing null check
+025071	2023-12-13T15:05:43	perf(config): shorten critical section
