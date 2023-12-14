@@ -1,1 +1,1 @@
-025100	2023-12-14T15:13:22	style(config): shorten critical section
+025101	2023-12-14T16:13:56	refactor(cli): pin dependency range
