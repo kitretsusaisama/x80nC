@@ -1,1 +1,1 @@
-025104	2023-12-14T19:21:04	style(deps): guard against empty payload
+025105	2023-12-15T13:29:10	build(api): replace magic number with constant
