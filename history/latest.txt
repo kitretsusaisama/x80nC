@@ -1,1 +1,1 @@
-025106	2023-12-15T14:32:49	perf(core): guard against empty payload
+025107	2023-12-15T15:11:48	refactor(cli): add missing null check
