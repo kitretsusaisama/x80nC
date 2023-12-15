@@ -1,1 +1,1 @@
-025107	2023-12-15T15:11:48	refactor(cli): add missing null check
+025108	2023-12-15T16:08:50	build(docs): fix incorrect default
