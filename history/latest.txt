@@ -1,1 +1,1 @@
-025118	2023-12-16T13:13:50	feat(config): move constants to module
+025119	2023-12-16T13:42:25	chore(deps): align naming with spec
