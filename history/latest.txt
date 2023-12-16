@@ -1,1 +1,1 @@
-025110	2023-12-15T20:34:59	build(api): simplify state machine
+025111	2023-12-16T09:46:18	docs(store): fix incorrect default
