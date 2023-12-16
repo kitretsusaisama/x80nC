@@ -1,0 +1,3 @@
+2023-12-16T13:13:50 feat(config)
+feat(config): move constants to module
+synthetic commit 25118/60000
