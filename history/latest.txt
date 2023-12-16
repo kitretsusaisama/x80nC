@@ -1,1 +1,1 @@
-025126	2023-12-16T17:33:22	docs(docs): surface parse errors early
+025127	2023-12-16T18:32:41	fix(config): align naming with spec
