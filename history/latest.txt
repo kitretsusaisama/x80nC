@@ -1,1 +1,1 @@
-025112	2023-12-16T10:05:34	chore(docs): add guard for stale cursor
+025113	2023-12-16T10:16:30	docs(config): make shutdown idempotent
