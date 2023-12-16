@@ -1,1 +1,1 @@
-025127	2023-12-16T18:32:41	fix(config): align naming with spec
+025128	2023-12-16T19:12:23	perf(docs): normalise unicode input
