@@ -1,1 +1,1 @@
-025133	2023-12-17T10:35:39	build(config): fix off-by-one in pagination
+025134	2023-12-17T10:44:42	perf(docs): reduce allocation in hot loop

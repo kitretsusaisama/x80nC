@@ -1,0 +1,3 @@
+2023-12-17T10:44:42 perf(docs)
+perf(docs): reduce allocation in hot loop
+synthetic commit 25134/60000
