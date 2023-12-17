@@ -1,1 +1,1 @@
-025169	2023-12-17T16:36:50	refactor(store): replace magic number with constant
+025170	2023-12-17T16:47:18	chore(runtime): add schema version field
