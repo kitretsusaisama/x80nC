@@ -1,1 +1,1 @@
-025152	2023-12-17T13:28:26	chore(cli): document error codes
+025153	2023-12-17T13:32:48	docs(api): add guard for stale cursor
