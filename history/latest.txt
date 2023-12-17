@@ -1,1 +1,1 @@
-025181	2023-12-17T19:03:42	docs(deps): document migration steps
+025182	2023-12-17T19:22:45	fix(store): tighten input validation
