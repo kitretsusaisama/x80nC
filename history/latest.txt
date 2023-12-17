@@ -1,1 +1,1 @@
-025134	2023-12-17T10:44:42	perf(docs): reduce allocation in hot loop
+025135	2023-12-17T10:49:09	style(docs): add retry backoff to client
