@@ -1,1 +1,1 @@
-025157	2023-12-17T14:04:58	ci(api): add schema version field
+025158	2023-12-17T14:18:38	chore(config): simplify state machine
