@@ -1,1 +1,1 @@
-025155	2023-12-17T13:46:35	perf(runtime): align naming with spec
+025156	2023-12-17T14:04:13	refactor(build): replace magic number with constant
