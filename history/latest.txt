@@ -1,1 +1,1 @@
-025184	2023-12-17T19:33:22	chore(config): cache resolved config
+025185	2023-12-17T19:50:25	refactor(store): add integration fixture
