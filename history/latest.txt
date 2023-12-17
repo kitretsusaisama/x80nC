@@ -1,1 +1,1 @@
-025148	2023-12-17T12:49:12	chore(store): document migration steps
+025149	2023-12-17T12:51:54	chore(docs): move constants to module
