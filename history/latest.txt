@@ -1,1 +1,1 @@
-025156	2023-12-17T14:04:13	refactor(build): replace magic number with constant
+025157	2023-12-17T14:04:58	ci(api): add schema version field
