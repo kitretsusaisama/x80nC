@@ -1,1 +1,1 @@
-025178	2023-12-17T18:15:47	chore(api): fix incorrect default
+025179	2023-12-17T18:33:48	build(core): make shutdown idempotent
