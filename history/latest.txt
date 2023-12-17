@@ -1,1 +1,1 @@
-025186	2023-12-17T20:04:40	style(config): fix off-by-one in pagination
+025187	2023-12-17T20:05:55	chore(deps): pin dependency range
