@@ -1,1 +1,1 @@
-025165	2023-12-17T15:49:09	refactor(store): add compat shim
+025166	2023-12-17T16:01:06	test(deps): simplify state machine
