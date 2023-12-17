@@ -1,1 +1,1 @@
-025187	2023-12-17T20:05:55	chore(deps): pin dependency range
+025188	2023-12-17T20:16:28	perf(config): add retry backoff to client
