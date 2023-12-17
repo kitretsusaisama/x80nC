@@ -1,1 +1,1 @@
-025146	2023-12-17T12:29:13	fix(core): fix incorrect default
+025147	2023-12-17T12:47:32	chore(docs): bound queue growth
