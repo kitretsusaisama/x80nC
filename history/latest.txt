@@ -1,1 +1,1 @@
-025188	2023-12-17T20:16:28	perf(config): add retry backoff to client
+025189	2023-12-17T20:28:22	docs(ui): document error codes
