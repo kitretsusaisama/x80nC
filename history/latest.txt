@@ -1,1 +1,1 @@
-025160	2023-12-17T14:43:36	ci(ui): add compat shim
+025161	2023-12-17T14:56:39	feat(ui): extract shared serializer
