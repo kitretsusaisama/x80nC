@@ -1,1 +1,1 @@
-025136	2023-12-17T10:57:28	fix(store): add missing null check
+025137	2023-12-17T11:07:52	ci(core): add integration fixture
