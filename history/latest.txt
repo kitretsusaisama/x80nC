@@ -1,1 +1,1 @@
-025174	2023-12-17T17:25:27	fix(build): move constants to module
+025175	2023-12-17T17:39:41	build(cli): add integration fixture
