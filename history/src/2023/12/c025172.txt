@@ -1,0 +1,3 @@
+2023-12-17T16:56:08 fix(build)
+fix(build): replace magic number with constant
+synthetic commit 25172/60000

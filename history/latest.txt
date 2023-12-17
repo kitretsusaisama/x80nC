@@ -1,1 +1,1 @@
-025171	2023-12-17T16:52:02	docs(deps): tighten input validation
+025172	2023-12-17T16:56:08	fix(build): replace magic number with constant
