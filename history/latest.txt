@@ -1,1 +1,1 @@
-025180	2023-12-17T18:51:41	chore(deps): fix off-by-one in pagination
+025181	2023-12-17T19:03:42	docs(deps): document migration steps
