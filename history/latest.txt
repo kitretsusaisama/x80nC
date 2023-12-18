@@ -1,1 +1,1 @@
-025213	2023-12-18T17:56:07	feat(build): add compat shim
+025214	2023-12-18T18:16:12	refactor(ui): tighten input validation
