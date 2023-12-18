@@ -1,1 +1,1 @@
-025196	2023-12-18T12:29:39	docs(build): fix incorrect default
+025197	2023-12-18T12:48:26	style(config): verify checksum before write
