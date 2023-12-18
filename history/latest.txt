@@ -1,1 +1,1 @@
-025199	2023-12-18T13:07:05	test(store): verify checksum before write
+025200	2023-12-18T13:38:33	build(core): make shutdown idempotent
