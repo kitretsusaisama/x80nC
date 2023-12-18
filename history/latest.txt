@@ -1,1 +1,1 @@
-025225	2023-12-18T21:30:12	build(cli): add integration fixture
+025226	2023-12-18T22:06:00	test(ui): add retry backoff to client
