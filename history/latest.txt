@@ -1,1 +1,1 @@
-025227	2023-12-18T22:13:36	refactor(store): collapse duplicate helpers
+025228	2023-12-18T22:17:33	feat(core): avoid double close
