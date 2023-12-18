@@ -1,1 +1,1 @@
-025228	2023-12-18T22:17:33	feat(core): avoid double close
+025229	2023-12-18T22:48:37	ci(deps): add structured log fields
