@@ -1,1 +1,1 @@
-025208	2023-12-18T16:25:16	style(store): move constants to module
+025209	2023-12-18T16:37:07	docs(cli): add regression test for parser
