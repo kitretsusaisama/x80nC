@@ -1,1 +1,1 @@
-025211	2023-12-18T17:26:02	feat(store): make shutdown idempotent
+025212	2023-12-18T17:46:03	perf(config): batch writes before flush
