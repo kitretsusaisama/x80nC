@@ -1,1 +1,1 @@
-025209	2023-12-18T16:37:07	docs(cli): add regression test for parser
+025210	2023-12-18T17:13:07	feat(core): add missing null check
