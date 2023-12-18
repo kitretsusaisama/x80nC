@@ -1,0 +1,3 @@
+2023-12-18T16:25:16 style(store)
+style(store): move constants to module
+synthetic commit 25208/60000

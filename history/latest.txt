@@ -1,1 +1,1 @@
-025207	2023-12-18T15:50:29	fix(runtime): add missing null check
+025208	2023-12-18T16:25:16	style(store): move constants to module
