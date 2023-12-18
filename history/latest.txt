@@ -1,1 +1,1 @@
-025200	2023-12-18T13:38:33	build(core): make shutdown idempotent
+025201	2023-12-18T14:01:26	feat(deps): batch writes before flush
