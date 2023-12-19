@@ -1,1 +1,1 @@
-025287	2023-12-19T16:33:23	fix(runtime): add guard for stale cursor
+025288	2023-12-19T16:44:17	test(cli): drop deprecated option alias
