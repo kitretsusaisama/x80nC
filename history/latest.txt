@@ -1,1 +1,1 @@
-025283	2023-12-19T16:16:33	chore(docs): collapse duplicate helpers
+025284	2023-12-19T16:23:04	docs(build): surface parse errors early
