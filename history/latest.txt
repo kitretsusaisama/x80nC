@@ -1,1 +1,1 @@
-025274	2023-12-19T15:16:07	chore(build): move constants to module
+025275	2023-12-19T15:25:31	chore(build): verify checksum before write
