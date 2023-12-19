@@ -1,1 +1,1 @@
-025276	2023-12-19T15:30:48	docs(api): remove dead branch
+025277	2023-12-19T15:37:59	feat(cli): add retry backoff to client
