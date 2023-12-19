@@ -1,1 +1,1 @@
-025232	2023-12-19T11:03:46	test(runtime): add integration fixture
+025233	2023-12-19T11:04:33	refactor(ui): add guard for stale cursor
