@@ -1,1 +1,1 @@
-025268	2023-12-19T14:23:57	perf(api): cache resolved config
+025269	2023-12-19T14:34:02	build(ui): add schema version field
