@@ -1,1 +1,1 @@
-025247	2023-12-19T12:42:10	fix(docs): add retry backoff to client
+025248	2023-12-19T12:45:45	test(core): replace magic number with constant
