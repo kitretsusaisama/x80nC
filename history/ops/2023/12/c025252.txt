@@ -1,0 +1,3 @@
+2023-12-19T13:06:20 ci(build)
+ci(build): reduce allocation in hot loop
+synthetic commit 25252/60000
