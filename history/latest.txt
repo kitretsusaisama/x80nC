@@ -1,1 +1,1 @@
-025295	2023-12-19T17:42:41	docs(api): add schema version field
+025296	2023-12-19T17:45:31	test(core): extract shared serializer
