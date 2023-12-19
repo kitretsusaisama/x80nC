@@ -1,1 +1,1 @@
-025253	2023-12-19T13:07:34	docs(config): collapse duplicate helpers
+025254	2023-12-19T13:10:46	chore(config): replace magic number with constant
