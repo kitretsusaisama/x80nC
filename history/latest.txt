@@ -1,1 +1,1 @@
-025243	2023-12-19T12:09:33	perf(config): extract shared serializer
+025244	2023-12-19T12:18:23	ci(cli): add structured log fields
