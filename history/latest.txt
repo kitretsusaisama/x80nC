@@ -1,1 +1,1 @@
-025246	2023-12-19T12:33:09	chore(api): split loader from parser
+025247	2023-12-19T12:42:10	fix(docs): add retry backoff to client
