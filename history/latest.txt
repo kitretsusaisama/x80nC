@@ -1,1 +1,1 @@
-025252	2023-12-19T13:06:20	ci(build): reduce allocation in hot loop
+025253	2023-12-19T13:07:34	docs(config): collapse duplicate helpers
