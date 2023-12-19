@@ -1,1 +1,1 @@
-025272	2023-12-19T14:57:39	test(store): add regression test for parser
+025273	2023-12-19T15:07:59	refactor(core): make shutdown idempotent
