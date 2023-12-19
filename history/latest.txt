@@ -1,1 +1,1 @@
-025273	2023-12-19T15:07:59	refactor(core): make shutdown idempotent
+025274	2023-12-19T15:16:07	chore(build): move constants to module
