@@ -1,1 +1,1 @@
-025250	2023-12-19T12:53:18	chore(docs): shorten critical section
+025251	2023-12-19T12:59:40	feat(cli): reduce allocation in hot loop
