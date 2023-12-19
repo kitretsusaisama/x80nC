@@ -1,1 +1,1 @@
-025267	2023-12-19T14:16:22	perf(store): add regression test for parser
+025268	2023-12-19T14:23:57	perf(api): cache resolved config
