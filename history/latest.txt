@@ -1,1 +1,1 @@
-025277	2023-12-19T15:37:59	feat(cli): add retry backoff to client
+025278	2023-12-19T15:43:55	build(config): drop deprecated option alias
