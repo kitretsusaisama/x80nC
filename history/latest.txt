@@ -1,1 +1,1 @@
-025259	2023-12-19T13:33:42	docs(runtime): guard against empty payload
+025260	2023-12-19T13:36:46	style(ui): batch writes before flush
