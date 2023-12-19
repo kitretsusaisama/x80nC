@@ -1,1 +1,1 @@
-025279	2023-12-19T15:53:31	style(docs): document error codes
+025280	2023-12-19T15:56:32	test(runtime): batch writes before flush
