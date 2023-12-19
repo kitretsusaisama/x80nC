@@ -1,1 +1,1 @@
-025257	2023-12-19T13:22:07	perf(runtime): split loader from parser
+025258	2023-12-19T13:32:20	ci(ui): pin dependency range
