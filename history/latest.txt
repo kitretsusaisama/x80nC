@@ -1,1 +1,1 @@
-025254	2023-12-19T13:10:46	chore(config): replace magic number with constant
+025255	2023-12-19T13:17:07	refactor(build): tighten input validation
