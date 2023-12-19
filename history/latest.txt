@@ -1,1 +1,1 @@
-025280	2023-12-19T15:56:32	test(runtime): batch writes before flush
+025281	2023-12-19T16:04:17	docs(core): reduce allocation in hot loop
