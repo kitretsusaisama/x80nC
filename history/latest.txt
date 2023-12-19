@@ -1,1 +1,1 @@
-025302	2023-12-19T18:28:41	perf(ui): fix off-by-one in pagination
+025303	2023-12-19T18:32:03	style(api): shorten critical section
