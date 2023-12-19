@@ -1,1 +1,1 @@
-025288	2023-12-19T16:44:17	test(cli): drop deprecated option alias
+025289	2023-12-19T16:49:35	chore(docs): move constants to module
