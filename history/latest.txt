@@ -1,1 +1,1 @@
-025309	2023-12-20T10:31:30	build(deps): tighten input validation
+025310	2023-12-20T10:41:38	style(build): replace magic number with constant
