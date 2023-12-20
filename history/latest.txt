@@ -1,1 +1,1 @@
-025318	2023-12-20T11:55:29	docs(config): add structured log fields
+025319	2023-12-20T11:58:35	feat(core): add missing null check
