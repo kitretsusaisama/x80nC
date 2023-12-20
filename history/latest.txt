@@ -1,1 +1,1 @@
-025359	2023-12-20T19:33:32	chore(core): add integration fixture
+025360	2023-12-20T19:45:52	refactor(core): bound queue growth
