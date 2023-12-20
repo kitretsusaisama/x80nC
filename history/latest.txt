@@ -1,1 +1,1 @@
-025357	2023-12-20T19:03:33	build(store): bound queue growth
+025358	2023-12-20T19:14:26	style(deps): guard against empty payload
