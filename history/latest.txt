@@ -1,1 +1,1 @@
-025322	2023-12-20T12:42:54	docs(ui): bound queue growth
+025323	2023-12-20T12:51:05	refactor(cli): reduce allocation in hot loop
