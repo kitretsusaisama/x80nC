@@ -1,1 +1,1 @@
-025310	2023-12-20T10:41:38	style(build): replace magic number with constant
+025311	2023-12-20T10:55:55	fix(build): align naming with spec
