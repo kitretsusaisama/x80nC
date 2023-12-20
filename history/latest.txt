@@ -1,1 +1,1 @@
-025334	2023-12-20T14:45:53	fix(docs): cache resolved config
+025335	2023-12-20T14:50:43	ci(cli): fix race in init order
