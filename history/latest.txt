@@ -1,1 +1,1 @@
-025319	2023-12-20T11:58:35	feat(core): add missing null check
+025320	2023-12-20T12:04:10	chore(store): surface parse errors early
