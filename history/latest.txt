@@ -1,1 +1,1 @@
-025346	2023-12-20T16:34:47	fix(store): normalise unicode input
+025347	2023-12-20T16:51:24	feat(runtime): shorten critical section
