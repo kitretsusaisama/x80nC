@@ -1,1 +1,1 @@
-025336	2023-12-20T14:54:47	perf(store): fix incorrect default
+025337	2023-12-20T15:09:25	refactor(runtime): drop deprecated option alias
