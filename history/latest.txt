@@ -1,1 +1,1 @@
-025344	2023-12-20T16:14:00	perf(cli): add schema version field
+025345	2023-12-20T16:24:33	build(cli): fix off-by-one in pagination
