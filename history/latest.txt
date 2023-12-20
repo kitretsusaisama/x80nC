@@ -1,1 +1,1 @@
-025308	2023-12-20T10:27:18	fix(build): add compat shim
+025309	2023-12-20T10:31:30	build(deps): tighten input validation
