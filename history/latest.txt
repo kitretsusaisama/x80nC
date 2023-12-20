@@ -1,1 +1,1 @@
-025306	2023-12-20T10:03:04	style(core): document error codes
+025307	2023-12-20T10:17:36	refactor(core): replace magic number with constant
