@@ -1,1 +1,1 @@
-025361	2023-12-21T13:25:35	test(deps): make shutdown idempotent
+025362	2023-12-21T14:36:33	test(core): reduce allocation in hot loop
