@@ -1,1 +1,1 @@
-025360	2023-12-20T19:45:52	refactor(core): bound queue growth
+025361	2023-12-21T13:25:35	test(deps): make shutdown idempotent
