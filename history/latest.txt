@@ -1,1 +1,1 @@
-025370	2023-12-22T11:58:29	build(deps): replace magic number with constant
+025371	2023-12-22T12:52:24	docs(store): add structured log fields
