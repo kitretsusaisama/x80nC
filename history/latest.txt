@@ -1,1 +1,1 @@
-025382	2023-12-23T13:11:53	feat(docs): add schema version field
+025383	2023-12-23T14:07:36	ci(docs): fix off-by-one in pagination
