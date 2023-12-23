@@ -1,1 +1,1 @@
-025376	2023-12-23T10:27:57	test(docs): add structured log fields
+025377	2023-12-23T11:16:53	ci(cli): extract shared serializer
