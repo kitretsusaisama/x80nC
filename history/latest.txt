@@ -1,1 +1,1 @@
-025377	2023-12-23T11:16:53	ci(cli): extract shared serializer
+025378	2023-12-23T11:24:18	ci(ui): add timeout to outbound call
