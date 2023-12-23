@@ -1,1 +1,1 @@
-025388	2023-12-23T17:28:46	ci(store): add regression test for parser
+025389	2023-12-23T18:16:29	style(deps): add schema version field
