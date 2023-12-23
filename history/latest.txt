@@ -1,1 +1,1 @@
-025379	2023-12-23T11:39:24	test(config): fix incorrect default
+025380	2023-12-23T12:16:30	perf(ui): add structured log fields
