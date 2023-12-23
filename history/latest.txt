@@ -1,1 +1,1 @@
-025374	2023-12-23T09:47:36	ci(config): add retry backoff to client
+025375	2023-12-23T10:02:01	refactor(config): add structured log fields

@@ -1,0 +1,3 @@
+2023-12-23T10:02:01 refactor(config)
+refactor(config): add structured log fields
+synthetic commit 25375/60000
