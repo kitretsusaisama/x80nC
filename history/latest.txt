@@ -1,1 +1,1 @@
-025387	2023-12-23T16:52:50	fix(deps): replace magic number with constant
+025388	2023-12-23T17:28:46	ci(store): add regression test for parser
