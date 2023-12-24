@@ -1,1 +1,1 @@
-025392	2023-12-24T12:45:03	perf(store): add integration fixture
+025393	2023-12-24T13:12:55	test(cli): fix race in init order
