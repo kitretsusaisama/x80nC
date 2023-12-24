@@ -1,1 +1,1 @@
-025395	2023-12-24T13:23:56	build(cli): fix race in init order
+025396	2023-12-24T13:52:11	style(docs): bound queue growth
