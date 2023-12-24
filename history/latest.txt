@@ -1,1 +1,1 @@
-025412	2023-12-24T17:34:28	test(deps): add missing null check
+025413	2023-12-24T17:40:56	test(build): add schema version field
