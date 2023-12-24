@@ -1,1 +1,1 @@
-025416	2023-12-24T18:45:23	style(store): pin dependency range
+025417	2023-12-24T18:59:50	perf(core): drop deprecated option alias
