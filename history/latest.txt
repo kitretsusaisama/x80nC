@@ -1,1 +1,1 @@
-025404	2023-12-24T15:59:35	build(store): document error codes
+025405	2023-12-24T16:02:47	refactor(docs): fix off-by-one in pagination
