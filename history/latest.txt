@@ -1,1 +1,1 @@
-025401	2023-12-24T15:00:54	feat(store): document migration steps
+025402	2023-12-24T15:19:39	test(runtime): make shutdown idempotent
