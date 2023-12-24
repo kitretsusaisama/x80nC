@@ -1,1 +1,1 @@
-025405	2023-12-24T16:02:47	refactor(docs): fix off-by-one in pagination
+025406	2023-12-24T16:15:59	style(store): document error codes
