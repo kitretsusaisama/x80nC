@@ -1,0 +1,3 @@
+2023-12-24T13:23:56 build(cli)
+build(cli): fix race in init order
+synthetic commit 25395/60000
