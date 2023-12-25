@@ -1,1 +1,1 @@
-025420	2023-12-24T19:32:31	docs(api): fix race in init order
+025421	2023-12-25T12:55:30	ci(config): extract shared serializer
