@@ -1,1 +1,1 @@
-025444	2023-12-25T14:36:08	feat(runtime): pin dependency range
+025445	2023-12-25T14:41:55	ci(core): tighten input validation
