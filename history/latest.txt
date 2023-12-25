@@ -1,1 +1,1 @@
-025447	2023-12-25T14:52:08	docs(runtime): shorten critical section
+025448	2023-12-25T15:01:05	style(build): split loader from parser
