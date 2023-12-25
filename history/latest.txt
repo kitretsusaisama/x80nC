@@ -1,1 +1,1 @@
-025481	2023-12-25T17:50:00	fix(deps): batch writes before flush
+025482	2023-12-25T17:59:24	test(api): avoid double close
