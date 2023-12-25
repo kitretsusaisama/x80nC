@@ -1,1 +1,1 @@
-025427	2023-12-25T13:21:39	fix(api): cache resolved config
+025428	2023-12-25T13:23:40	refactor(cli): add structured log fields
