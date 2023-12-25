@@ -1,1 +1,1 @@
-025429	2023-12-25T13:30:01	docs(docs): split loader from parser
+025430	2023-12-25T13:32:37	fix(ui): make shutdown idempotent
