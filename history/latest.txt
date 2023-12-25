@@ -1,1 +1,1 @@
-025421	2023-12-25T12:55:30	ci(config): extract shared serializer
+025422	2023-12-25T12:58:16	refactor(cli): normalise unicode input
