@@ -1,1 +1,1 @@
-025454	2023-12-25T15:28:34	docs(core): collapse duplicate helpers
+025455	2023-12-25T15:33:43	refactor(ui): reduce allocation in hot loop
