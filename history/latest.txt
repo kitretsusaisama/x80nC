@@ -1,1 +1,1 @@
-025470	2023-12-25T16:57:22	chore(docs): make shutdown idempotent
+025471	2023-12-25T16:58:57	feat(runtime): surface parse errors early
