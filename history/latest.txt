@@ -1,1 +1,1 @@
-025458	2023-12-25T15:56:00	chore(runtime): avoid double close
+025459	2023-12-25T16:02:07	perf(deps): add schema version field
