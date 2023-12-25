@@ -1,1 +1,1 @@
-025449	2023-12-25T15:04:33	fix(core): add schema version field
+025450	2023-12-25T15:06:54	build(runtime): add integration fixture
