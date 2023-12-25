@@ -1,1 +1,1 @@
-025460	2023-12-25T16:04:41	ci(runtime): split loader from parser
+025461	2023-12-25T16:09:20	fix(core): verify checksum before write
