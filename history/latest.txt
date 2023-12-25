@@ -1,1 +1,1 @@
-025428	2023-12-25T13:23:40	refactor(cli): add structured log fields
+025429	2023-12-25T13:30:01	docs(docs): split loader from parser
