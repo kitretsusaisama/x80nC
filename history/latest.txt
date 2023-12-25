@@ -1,1 +1,1 @@
-025463	2023-12-25T16:17:02	fix(deps): make shutdown idempotent
+025464	2023-12-25T16:24:46	refactor(deps): cache resolved config
