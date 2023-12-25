@@ -1,1 +1,1 @@
-025468	2023-12-25T16:42:20	docs(docs): remove dead branch
+025469	2023-12-25T16:48:01	test(config): guard against empty payload
