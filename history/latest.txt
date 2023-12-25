@@ -1,1 +1,1 @@
-025445	2023-12-25T14:41:55	ci(core): tighten input validation
+025446	2023-12-25T14:48:13	fix(runtime): move constants to module
