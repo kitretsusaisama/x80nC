@@ -1,1 +1,1 @@
-025464	2023-12-25T16:24:46	refactor(deps): cache resolved config
+025465	2023-12-25T16:33:19	feat(store): replace magic number with constant
