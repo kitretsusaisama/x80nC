@@ -1,1 +1,1 @@
-025456	2023-12-25T15:38:43	chore(api): avoid double close
+025457	2023-12-25T15:46:29	style(cli): fix incorrect default
