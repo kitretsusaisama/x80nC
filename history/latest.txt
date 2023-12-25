@@ -1,1 +1,1 @@
-025455	2023-12-25T15:33:43	refactor(ui): reduce allocation in hot loop
+025456	2023-12-25T15:38:43	chore(api): avoid double close
