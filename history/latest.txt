@@ -1,1 +1,1 @@
-025465	2023-12-25T16:33:19	feat(store): replace magic number with constant
+025466	2023-12-25T16:36:55	ci(cli): replace magic number with constant
