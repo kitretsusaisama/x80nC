@@ -1,1 +1,1 @@
-025431	2023-12-25T13:37:27	build(api): surface parse errors early
+025432	2023-12-25T13:39:35	test(runtime): move constants to module
