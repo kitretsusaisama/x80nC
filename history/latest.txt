@@ -1,1 +1,1 @@
-025476	2023-12-25T17:21:17	perf(config): add regression test for parser
+025477	2023-12-25T17:26:28	fix(build): guard against empty payload
