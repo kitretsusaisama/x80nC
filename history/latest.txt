@@ -1,1 +1,1 @@
-025436	2023-12-25T13:56:38	ci(ui): add retry backoff to client
+025437	2023-12-25T14:02:36	perf(docs): reduce allocation in hot loop
