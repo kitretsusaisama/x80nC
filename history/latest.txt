@@ -1,1 +1,1 @@
-025466	2023-12-25T16:36:55	ci(cli): replace magic number with constant
+025467	2023-12-25T16:40:23	ci(docs): fix off-by-one in pagination
