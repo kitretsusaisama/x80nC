@@ -1,1 +1,1 @@
-025442	2023-12-25T14:29:00	test(build): simplify state machine
+025443	2023-12-25T14:31:43	chore(runtime): extract shared serializer
