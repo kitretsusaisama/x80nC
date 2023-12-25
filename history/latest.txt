@@ -1,1 +1,1 @@
-025478	2023-12-25T17:35:05	test(core): surface parse errors early
+025479	2023-12-25T17:37:09	perf(ui): add timeout to outbound call
