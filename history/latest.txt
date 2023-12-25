@@ -1,1 +1,1 @@
-025452	2023-12-25T15:14:37	chore(config): make shutdown idempotent
+025453	2023-12-25T15:24:31	chore(ui): verify checksum before write
