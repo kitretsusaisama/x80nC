@@ -1,1 +1,1 @@
-025432	2023-12-25T13:39:35	test(runtime): move constants to module
+025433	2023-12-25T13:42:39	docs(runtime): add compat shim
