@@ -1,1 +1,1 @@
-025486	2023-12-26T12:03:40	feat(build): add guard for stale cursor
+025487	2023-12-26T12:26:45	ci(ui): bound queue growth
