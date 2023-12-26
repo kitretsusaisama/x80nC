@@ -1,1 +1,1 @@
-025485	2023-12-26T11:29:07	test(deps): align naming with spec
+025486	2023-12-26T12:03:40	feat(build): add guard for stale cursor
