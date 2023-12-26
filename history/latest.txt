@@ -1,1 +1,1 @@
-025489	2023-12-26T12:45:25	refactor(core): make shutdown idempotent
+025490	2023-12-26T13:19:13	ci(build): add retry backoff to client
