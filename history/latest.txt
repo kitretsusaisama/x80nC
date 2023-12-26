@@ -1,1 +1,1 @@
-025499	2023-12-26T16:09:49	build(build): collapse duplicate helpers
+025500	2023-12-26T16:19:54	test(core): pin dependency range
