@@ -1,1 +1,1 @@
-025496	2023-12-26T15:12:02	refactor(store): add structured log fields
+025497	2023-12-26T15:42:23	fix(config): tighten input validation
