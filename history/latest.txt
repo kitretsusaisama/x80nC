@@ -1,1 +1,1 @@
-025497	2023-12-26T15:42:23	fix(config): tighten input validation
+025498	2023-12-26T15:49:25	fix(api): add structured log fields
