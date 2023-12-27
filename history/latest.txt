@@ -1,1 +1,1 @@
-025511	2023-12-27T11:39:34	refactor(build): surface parse errors early
+025512	2023-12-27T13:06:19	test(build): split loader from parser
