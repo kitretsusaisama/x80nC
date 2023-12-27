@@ -1,1 +1,1 @@
-025514	2023-12-27T16:22:39	perf(cli): tighten input validation
+025515	2023-12-27T18:09:26	style(api): batch writes before flush
