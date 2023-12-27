@@ -1,1 +1,1 @@
-025515	2023-12-27T18:09:26	style(api): batch writes before flush
+025516	2023-12-27T18:13:32	refactor(config): pin dependency range
