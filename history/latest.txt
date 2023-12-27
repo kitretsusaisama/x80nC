@@ -1,1 +1,1 @@
-025509	2023-12-27T11:05:43	build(core): add guard for stale cursor
+025510	2023-12-27T11:18:47	build(ui): add schema version field
