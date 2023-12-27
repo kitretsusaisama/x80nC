@@ -1,1 +1,1 @@
-025510	2023-12-27T11:18:47	build(ui): add schema version field
+025511	2023-12-27T11:39:34	refactor(build): surface parse errors early
