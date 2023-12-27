@@ -1,0 +1,3 @@
+2023-12-27T16:22:39 perf(cli)
+perf(cli): tighten input validation
+synthetic commit 25514/60000
