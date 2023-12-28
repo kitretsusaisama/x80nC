@@ -1,1 +1,1 @@
-025555	2023-12-28T17:31:41	refactor(docs): fix race in init order
+025556	2023-12-28T17:55:04	docs(cli): batch writes before flush
