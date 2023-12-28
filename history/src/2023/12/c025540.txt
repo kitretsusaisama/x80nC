@@ -1,0 +1,3 @@
+2023-12-28T13:31:20 fix(core)
+fix(core): add missing null check
+synthetic commit 25540/60000
