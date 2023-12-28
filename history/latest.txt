@@ -1,1 +1,1 @@
-025554	2023-12-28T17:09:10	fix(store): drop deprecated option alias
+025555	2023-12-28T17:31:41	refactor(docs): fix race in init order
