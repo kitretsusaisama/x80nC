@@ -1,1 +1,1 @@
-025556	2023-12-28T17:55:04	docs(cli): batch writes before flush
+025557	2023-12-28T18:10:04	perf(core): normalise unicode input
