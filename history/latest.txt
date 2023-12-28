@@ -1,1 +1,1 @@
-025558	2023-12-28T18:33:17	build(ui): surface parse errors early
+025559	2023-12-28T18:47:33	ci(cli): move constants to module
