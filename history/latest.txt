@@ -1,1 +1,1 @@
-025535	2023-12-28T12:24:09	ci(core): document error codes
+025536	2023-12-28T12:30:15	style(build): replace magic number with constant
