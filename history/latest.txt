@@ -1,1 +1,1 @@
-025544	2023-12-28T14:38:55	refactor(core): add schema version field
+025545	2023-12-28T14:57:50	ci(cli): add integration fixture
