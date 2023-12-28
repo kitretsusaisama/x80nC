@@ -1,0 +1,3 @@
+2023-12-28T10:45:35 refactor(store)
+refactor(store): move constants to module
+synthetic commit 25528/60000
