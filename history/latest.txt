@@ -1,1 +1,1 @@
-025536	2023-12-28T12:30:15	style(build): replace magic number with constant
+025537	2023-12-28T12:50:41	refactor(docs): surface parse errors early
