@@ -1,1 +1,1 @@
-025532	2023-12-28T11:24:24	feat(docs): drop deprecated option alias
+025533	2023-12-28T11:42:32	test(deps): reduce allocation in hot loop
