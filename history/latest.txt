@@ -1,1 +1,1 @@
-025548	2023-12-28T15:10:02	style(store): document error codes
+025549	2023-12-28T15:35:19	chore(core): avoid double close
