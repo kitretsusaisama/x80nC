@@ -1,1 +1,1 @@
-025519	2023-12-28T09:12:14	fix(cli): collapse duplicate helpers
+025520	2023-12-28T09:16:09	docs(ui): move constants to module
