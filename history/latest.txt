@@ -1,1 +1,1 @@
-025528	2023-12-28T10:45:35	refactor(store): move constants to module
+025529	2023-12-28T11:08:47	refactor(deps): add compat shim
