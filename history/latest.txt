@@ -1,1 +1,1 @@
-025533	2023-12-28T11:42:32	test(deps): reduce allocation in hot loop
+025534	2023-12-28T12:09:20	test(store): verify checksum before write
