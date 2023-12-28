@@ -1,1 +1,1 @@
-025524	2023-12-28T09:49:43	docs(deps): align naming with spec
+025525	2023-12-28T10:10:46	refactor(build): add compat shim
