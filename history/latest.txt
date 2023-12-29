@@ -1,1 +1,1 @@
-025562	2023-12-29T09:15:01	refactor(api): pin dependency range
+025563	2023-12-29T09:47:43	feat(core): batch writes before flush
