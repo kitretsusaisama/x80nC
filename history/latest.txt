@@ -1,1 +1,1 @@
-025588	2023-12-29T16:56:04	ci(cli): pin dependency range
+025589	2023-12-29T17:09:09	refactor(docs): replace magic number with constant
