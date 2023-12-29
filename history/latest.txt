@@ -1,1 +1,1 @@
-025572	2023-12-29T12:36:09	feat(cli): add bench for sort path
+025573	2023-12-29T12:44:13	ci(config): fix race in init order
