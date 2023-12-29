@@ -1,1 +1,1 @@
-025561	2023-12-28T19:08:47	perf(deps): fix off-by-one in pagination
+025562	2023-12-29T09:15:01	refactor(api): pin dependency range
