@@ -1,1 +1,1 @@
-025568	2023-12-29T11:05:34	style(api): split loader from parser
+025569	2023-12-29T11:37:36	ci(core): fix race in init order
