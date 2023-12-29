@@ -1,1 +1,1 @@
-025580	2023-12-29T14:59:45	perf(cli): avoid double close
+025581	2023-12-29T15:02:16	chore(runtime): simplify state machine
