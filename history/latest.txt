@@ -1,1 +1,1 @@
-025563	2023-12-29T09:47:43	feat(core): batch writes before flush
+025564	2023-12-29T10:04:05	feat(runtime): cache resolved config
