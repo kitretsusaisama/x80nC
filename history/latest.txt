@@ -1,1 +1,1 @@
-025569	2023-12-29T11:37:36	ci(core): fix race in init order
+025570	2023-12-29T11:57:17	docs(api): verify checksum before write
