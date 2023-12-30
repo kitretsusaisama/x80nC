@@ -1,1 +1,1 @@
-025596	2023-12-30T12:04:02	fix(build): simplify state machine
+025597	2023-12-30T16:17:56	feat(docs): add structured log fields
