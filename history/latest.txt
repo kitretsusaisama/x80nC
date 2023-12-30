@@ -1,1 +1,1 @@
-025593	2023-12-29T18:19:04	refactor(cli): add integration fixture
+025594	2023-12-30T09:14:04	fix(core): drop deprecated option alias
