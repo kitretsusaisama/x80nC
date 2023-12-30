@@ -1,1 +1,1 @@
-025598	2023-12-30T17:31:32	perf(api): extract shared serializer
+025599	2023-12-30T22:17:04	perf(config): replace magic number with constant
