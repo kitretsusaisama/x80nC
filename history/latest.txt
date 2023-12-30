@@ -1,1 +1,1 @@
-025594	2023-12-30T09:14:04	fix(core): drop deprecated option alias
+025595	2023-12-30T10:19:52	build(store): cache resolved config
