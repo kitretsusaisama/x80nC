@@ -1,1 +1,1 @@
-025595	2023-12-30T10:19:52	build(store): cache resolved config
+025596	2023-12-30T12:04:02	fix(build): simplify state machine
