@@ -1,1 +1,1 @@
-025597	2023-12-30T16:17:56	feat(docs): add structured log fields
+025598	2023-12-30T17:31:32	perf(api): extract shared serializer
