@@ -1,1 +1,1 @@
-025646	2023-12-31T15:36:02	docs(runtime): bound queue growth
+025647	2023-12-31T15:41:50	test(deps): add guard for stale cursor
