@@ -1,1 +1,1 @@
-025602	2023-12-31T10:54:28	chore(cli): verify checksum before write
+025603	2023-12-31T10:58:46	feat(runtime): make shutdown idempotent
