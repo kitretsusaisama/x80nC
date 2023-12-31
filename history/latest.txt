@@ -1,1 +1,1 @@
-025657	2023-12-31T16:55:04	docs(runtime): reduce allocation in hot loop
+025658	2023-12-31T16:59:05	ci(ui): add integration fixture
