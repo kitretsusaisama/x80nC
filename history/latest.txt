@@ -1,1 +1,1 @@
-025651	2023-12-31T16:10:07	docs(docs): add compat shim
+025652	2023-12-31T16:13:08	refactor(deps): cache resolved config
