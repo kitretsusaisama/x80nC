@@ -1,1 +1,1 @@
-025627	2023-12-31T13:33:21	docs(config): document migration steps
+025628	2023-12-31T13:43:34	feat(ui): add retry backoff to client
