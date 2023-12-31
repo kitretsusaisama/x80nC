@@ -1,1 +1,1 @@
-025660	2023-12-31T17:01:59	docs(ui): fix off-by-one in pagination
+025661	2023-12-31T17:08:08	refactor(deps): move constants to module
