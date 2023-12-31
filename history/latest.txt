@@ -1,1 +1,1 @@
-025610	2023-12-31T11:39:01	build(deps): collapse duplicate helpers
+025611	2023-12-31T11:43:42	fix(store): add structured log fields
