@@ -1,1 +1,1 @@
-025641	2023-12-31T14:58:45	style(store): replace magic number with constant
+025642	2023-12-31T15:09:04	test(docs): fix incorrect default
