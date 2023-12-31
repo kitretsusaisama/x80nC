@@ -1,1 +1,1 @@
-025605	2023-12-31T11:07:55	test(core): move constants to module
+025606	2023-12-31T11:09:57	style(cli): document migration steps
