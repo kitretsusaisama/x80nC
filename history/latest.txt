@@ -1,1 +1,1 @@
-025616	2023-12-31T12:19:27	chore(core): make shutdown idempotent
+025617	2023-12-31T12:21:44	feat(config): document migration steps
