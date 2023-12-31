@@ -1,1 +1,1 @@
-025634	2023-12-31T14:21:00	refactor(cli): fix incorrect default
+025635	2023-12-31T14:23:01	chore(ui): verify checksum before write
