@@ -1,1 +1,1 @@
-025644	2023-12-31T15:23:15	ci(ui): surface parse errors early
+025645	2023-12-31T15:30:58	refactor(runtime): pin dependency range
