@@ -1,1 +1,1 @@
-025656	2023-12-31T16:48:08	perf(cli): stabilise ordering of results
+025657	2023-12-31T16:55:04	docs(runtime): reduce allocation in hot loop
