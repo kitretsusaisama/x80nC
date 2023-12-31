@@ -1,1 +1,1 @@
-025659	2023-12-31T17:00:30	chore(config): add integration fixture
+025660	2023-12-31T17:01:59	docs(ui): fix off-by-one in pagination
