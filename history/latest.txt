@@ -1,1 +1,1 @@
-025631	2023-12-31T13:55:21	build(api): shorten critical section
+025632	2023-12-31T14:04:17	test(docs): add retry backoff to client
