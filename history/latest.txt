@@ -1,1 +1,1 @@
-025649	2023-12-31T15:54:05	build(docs): batch writes before flush
+025650	2023-12-31T15:59:50	chore(docs): shorten critical section
