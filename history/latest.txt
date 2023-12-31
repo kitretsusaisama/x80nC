@@ -1,1 +1,1 @@
-025600	2023-12-31T10:43:43	fix(store): add retry backoff to client
+025601	2023-12-31T10:53:29	ci(store): add integration fixture
