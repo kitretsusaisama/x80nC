@@ -1,1 +1,1 @@
-025615	2023-12-31T12:15:14	build(build): reduce allocation in hot loop
+025616	2023-12-31T12:19:27	chore(core): make shutdown idempotent
