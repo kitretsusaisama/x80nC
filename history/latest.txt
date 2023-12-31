@@ -1,1 +1,1 @@
-025652	2023-12-31T16:13:08	refactor(deps): cache resolved config
+025653	2023-12-31T16:23:29	refactor(cli): fix race in init order
