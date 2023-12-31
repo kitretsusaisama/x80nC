@@ -1,1 +1,1 @@
-025617	2023-12-31T12:21:44	feat(config): document migration steps
+025618	2023-12-31T12:31:48	ci(cli): avoid double close
