@@ -1,1 +1,1 @@
-025611	2023-12-31T11:43:42	fix(store): add structured log fields
+025612	2023-12-31T11:50:07	docs(config): split loader from parser
