@@ -1,1 +1,1 @@
-025662	2023-12-31T17:09:32	perf(core): fix incorrect default
+025663	2023-12-31T17:17:54	chore(docs): verify checksum before write
