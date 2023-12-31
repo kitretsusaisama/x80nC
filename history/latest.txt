@@ -1,1 +1,1 @@
-025637	2023-12-31T14:34:17	refactor(ui): stabilise ordering of results
+025638	2023-12-31T14:45:29	build(store): shorten critical section
