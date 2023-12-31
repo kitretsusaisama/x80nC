@@ -1,1 +1,1 @@
-025643	2023-12-31T15:18:15	perf(docs): harden path normalisation
+025644	2023-12-31T15:23:15	ci(ui): surface parse errors early
