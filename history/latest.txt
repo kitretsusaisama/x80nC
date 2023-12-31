@@ -1,1 +1,1 @@
-025664	2023-12-31T17:24:48	test(cli): verify checksum before write
+025665	2023-12-31T17:26:13	refactor(cli): add schema version field
