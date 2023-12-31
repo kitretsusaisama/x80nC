@@ -1,1 +1,1 @@
-025654	2023-12-31T16:32:11	docs(store): harden path normalisation
+025655	2023-12-31T16:37:35	ci(api): verify checksum before write
