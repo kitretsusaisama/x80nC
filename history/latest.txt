@@ -1,1 +1,1 @@
-025648	2023-12-31T15:52:19	perf(cli): split loader from parser
+025649	2023-12-31T15:54:05	build(docs): batch writes before flush
