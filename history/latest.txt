@@ -1,1 +1,1 @@
-025653	2023-12-31T16:23:29	refactor(cli): fix race in init order
+025654	2023-12-31T16:32:11	docs(store): harden path normalisation
