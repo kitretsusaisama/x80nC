@@ -1,1 +1,1 @@
-025661	2023-12-31T17:08:08	refactor(deps): move constants to module
+025662	2023-12-31T17:09:32	perf(core): fix incorrect default
