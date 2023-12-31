@@ -1,1 +1,1 @@
-025635	2023-12-31T14:23:01	chore(ui): verify checksum before write
+025636	2023-12-31T14:23:46	ci(store): cache resolved config
