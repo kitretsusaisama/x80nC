@@ -1,1 +1,1 @@
-025619	2023-12-31T12:35:46	refactor(store): add integration fixture
+025620	2023-12-31T12:37:28	fix(store): document migration steps
