@@ -1,1 +1,1 @@
-025603	2023-12-31T10:58:46	feat(runtime): make shutdown idempotent
+025604	2023-12-31T11:01:50	docs(config): cache resolved config
