@@ -1,1 +1,1 @@
-025599	2023-12-30T22:17:04	perf(config): replace magic number with constant
+025600	2023-12-31T10:43:43	fix(store): add retry backoff to client
