@@ -1,1 +1,1 @@
-025626	2023-12-31T13:23:37	feat(build): fix race in init order
+025627	2023-12-31T13:33:21	docs(config): document migration steps
