@@ -1,1 +1,1 @@
-025625	2023-12-31T13:12:38	perf(deps): add missing null check
+025626	2023-12-31T13:23:37	feat(build): fix race in init order
