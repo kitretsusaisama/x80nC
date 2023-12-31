@@ -1,1 +1,1 @@
-025638	2023-12-31T14:45:29	build(store): shorten critical section
+025639	2023-12-31T14:49:59	fix(ui): split loader from parser
