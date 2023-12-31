@@ -1,0 +1,3 @@
+2023-12-31T18:00:39 style(deps)
+style(deps): replace magic number with constant
+synthetic commit 25671/60000
