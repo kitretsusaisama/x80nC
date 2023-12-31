@@ -1,1 +1,1 @@
-025604	2023-12-31T11:01:50	docs(config): cache resolved config
+025605	2023-12-31T11:07:55	test(core): move constants to module
