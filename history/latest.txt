@@ -1,1 +1,1 @@
-025645	2023-12-31T15:30:58	refactor(runtime): pin dependency range
+025646	2023-12-31T15:36:02	docs(runtime): bound queue growth
