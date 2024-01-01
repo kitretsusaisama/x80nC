@@ -1,1 +1,1 @@
-025674	2023-12-31T18:22:43	test(store): replace magic number with constant
+025675	2024-01-01T11:27:55	docs(api): align naming with spec
