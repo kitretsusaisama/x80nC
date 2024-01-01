@@ -1,1 +1,1 @@
-025676	2024-01-01T12:09:42	fix(runtime): make shutdown idempotent
+025677	2024-01-01T12:47:17	feat(build): add compat shim
