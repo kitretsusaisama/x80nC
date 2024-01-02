@@ -1,1 +1,1 @@
-025685	2024-01-02T12:38:30	docs(deps): align naming with spec
+025686	2024-01-02T13:17:58	build(runtime): cache resolved config
