@@ -1,1 +1,1 @@
-025694	2024-01-02T18:01:46	style(runtime): replace magic number with constant
+025695	2024-01-02T18:41:51	chore(deps): fix race in init order
