@@ -1,1 +1,1 @@
-025692	2024-01-02T17:23:08	docs(docs): avoid double close
+025693	2024-01-02T17:23:53	style(deps): replace magic number with constant
