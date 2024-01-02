@@ -1,1 +1,1 @@
-025688	2024-01-02T14:55:50	test(deps): reduce allocation in hot loop
+025689	2024-01-02T15:48:45	test(ui): add guard for stale cursor
