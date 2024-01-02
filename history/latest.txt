@@ -1,1 +1,1 @@
-025690	2024-01-02T16:35:38	fix(store): fix race in init order
+025691	2024-01-02T17:09:04	docs(core): document migration steps
