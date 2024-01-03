@@ -1,1 +1,1 @@
-025716	2024-01-03T19:39:54	build(store): drop deprecated option alias
+025717	2024-01-03T19:44:52	perf(store): add integration fixture
