@@ -1,1 +1,1 @@
-025711	2024-01-03T17:20:14	build(api): add retry backoff to client
+025712	2024-01-03T17:40:38	feat(ui): add retry backoff to client
