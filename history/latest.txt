@@ -1,1 +1,1 @@
-025697	2024-01-02T19:28:40	chore(store): fix incorrect default
+025698	2024-01-03T13:21:31	perf(core): verify checksum before write
