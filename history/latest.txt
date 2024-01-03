@@ -1,1 +1,1 @@
-025721	2024-01-03T20:50:52	refactor(store): fix off-by-one in pagination
+025722	2024-01-03T21:17:07	chore(deps): pin dependency range
