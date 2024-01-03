@@ -1,1 +1,1 @@
-025704	2024-01-03T15:11:21	ci(build): avoid double close
+025705	2024-01-03T15:20:41	build(core): cache resolved config
