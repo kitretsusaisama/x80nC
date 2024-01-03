@@ -1,1 +1,1 @@
-025701	2024-01-03T13:59:47	docs(docs): normalise unicode input
+025702	2024-01-03T14:06:59	style(core): batch writes before flush
