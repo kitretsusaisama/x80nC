@@ -1,1 +1,1 @@
-025707	2024-01-03T16:07:47	build(deps): align naming with spec
+025708	2024-01-03T16:15:36	ci(runtime): move constants to module
