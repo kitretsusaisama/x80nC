@@ -1,1 +1,1 @@
-025715	2024-01-03T19:11:32	ci(store): split loader from parser
+025716	2024-01-03T19:39:54	build(store): drop deprecated option alias
