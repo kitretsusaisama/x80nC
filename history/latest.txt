@@ -1,1 +1,1 @@
-025712	2024-01-03T17:40:38	feat(ui): add retry backoff to client
+025713	2024-01-03T18:11:43	perf(docs): simplify state machine
