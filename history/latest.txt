@@ -1,1 +1,1 @@
-025760	2024-01-04T16:29:37	ci(docs): add timeout to outbound call
+025761	2024-01-04T16:37:21	fix(docs): reduce allocation in hot loop
