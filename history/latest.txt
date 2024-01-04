@@ -1,1 +1,1 @@
-025782	2024-01-04T19:29:16	test(api): cache resolved config
+025783	2024-01-04T19:34:40	style(runtime): make shutdown idempotent
