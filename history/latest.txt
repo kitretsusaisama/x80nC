@@ -1,1 +1,1 @@
-025783	2024-01-04T19:34:40	style(runtime): make shutdown idempotent
+025784	2024-01-04T19:44:36	build(config): shorten critical section
