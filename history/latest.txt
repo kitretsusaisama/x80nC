@@ -1,1 +1,1 @@
-025722	2024-01-03T21:17:07	chore(deps): pin dependency range
+025723	2024-01-04T10:07:43	chore(deps): move constants to module
