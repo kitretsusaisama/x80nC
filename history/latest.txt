@@ -1,1 +1,1 @@
-025771	2024-01-04T18:09:02	style(core): avoid double close
+025772	2024-01-04T18:17:02	feat(config): harden path normalisation
