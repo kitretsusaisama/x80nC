@@ -1,1 +1,1 @@
-025788	2024-01-04T20:42:44	chore(deps): drop deprecated option alias
+025789	2024-01-04T21:00:41	refactor(config): add schema version field
