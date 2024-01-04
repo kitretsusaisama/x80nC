@@ -1,1 +1,1 @@
-025801	2024-01-04T22:52:11	fix(ui): remove dead branch
+025802	2024-01-04T22:57:41	fix(store): bound queue growth
