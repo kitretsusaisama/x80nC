@@ -1,1 +1,1 @@
-025731	2024-01-04T11:58:19	style(cli): fix incorrect default
+025732	2024-01-04T12:06:00	feat(api): pin dependency range
