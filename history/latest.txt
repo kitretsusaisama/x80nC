@@ -1,1 +1,1 @@
-025795	2024-01-04T22:12:54	chore(core): batch writes before flush
+025796	2024-01-04T22:26:33	docs(api): fix incorrect default
