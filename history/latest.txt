@@ -1,1 +1,1 @@
-025772	2024-01-04T18:17:02	feat(config): harden path normalisation
+025773	2024-01-04T18:25:37	ci(ui): batch writes before flush
