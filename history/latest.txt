@@ -1,1 +1,1 @@
-025756	2024-01-04T15:55:55	chore(api): add compat shim
+025757	2024-01-04T16:09:47	fix(store): fix off-by-one in pagination
