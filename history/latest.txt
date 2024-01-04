@@ -1,1 +1,1 @@
-025739	2024-01-04T13:24:47	ci(store): document error codes
+025740	2024-01-04T13:26:36	perf(cli): add structured log fields
