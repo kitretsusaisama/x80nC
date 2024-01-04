@@ -1,1 +1,1 @@
-025774	2024-01-04T18:32:21	ci(deps): collapse duplicate helpers
+025775	2024-01-04T18:39:31	docs(runtime): verify checksum before write
