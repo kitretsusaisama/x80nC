@@ -1,0 +1,3 @@
+2024-01-04T16:54:46 chore(runtime)
+chore(runtime): reduce allocation in hot loop
+synthetic commit 25762/60000

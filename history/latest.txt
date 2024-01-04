@@ -1,1 +1,1 @@
-025761	2024-01-04T16:37:21	fix(docs): reduce allocation in hot loop
+025762	2024-01-04T16:54:46	chore(runtime): reduce allocation in hot loop
