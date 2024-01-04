@@ -1,1 +1,1 @@
-025741	2024-01-04T13:41:52	docs(docs): guard against empty payload
+025742	2024-01-04T13:44:41	refactor(api): fix incorrect default
