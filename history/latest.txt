@@ -1,1 +1,1 @@
-025787	2024-01-04T20:28:22	feat(docs): add missing null check
+025788	2024-01-04T20:42:44	chore(deps): drop deprecated option alias
