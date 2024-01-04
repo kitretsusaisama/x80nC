@@ -1,1 +1,1 @@
-025766	2024-01-04T17:16:01	ci(ui): avoid double close
+025767	2024-01-04T17:32:14	refactor(cli): drop deprecated option alias
