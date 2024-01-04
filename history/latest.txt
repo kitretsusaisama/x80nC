@@ -1,1 +1,1 @@
-025745	2024-01-04T14:09:59	fix(ui): add missing null check
+025746	2024-01-04T14:16:35	style(api): add schema version field
