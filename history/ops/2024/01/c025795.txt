@@ -1,0 +1,3 @@
+2024-01-04T22:12:54 chore(core)
+chore(core): batch writes before flush
+synthetic commit 25795/60000
