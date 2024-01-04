@@ -1,1 +1,1 @@
-025786	2024-01-04T20:11:35	build(config): document error codes
+025787	2024-01-04T20:28:22	feat(docs): add missing null check
