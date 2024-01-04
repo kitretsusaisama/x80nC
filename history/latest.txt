@@ -1,1 +1,1 @@
-025753	2024-01-04T15:39:53	refactor(docs): guard against empty payload
+025754	2024-01-04T15:40:38	fix(store): tighten input validation
