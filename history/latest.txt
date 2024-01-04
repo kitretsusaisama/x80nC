@@ -1,1 +1,1 @@
-025790	2024-01-04T21:11:58	ci(store): batch writes before flush
+025791	2024-01-04T21:13:01	fix(runtime): simplify state machine
