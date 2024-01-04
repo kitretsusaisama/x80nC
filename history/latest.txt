@@ -1,1 +1,1 @@
-025784	2024-01-04T19:44:36	build(config): shorten critical section
+025785	2024-01-04T20:01:26	refactor(config): add missing null check
