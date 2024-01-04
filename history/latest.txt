@@ -1,1 +1,1 @@
-025785	2024-01-04T20:01:26	refactor(config): add missing null check
+025786	2024-01-04T20:11:35	build(config): document error codes
