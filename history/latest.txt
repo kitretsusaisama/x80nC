@@ -1,1 +1,1 @@
-025727	2024-01-04T11:08:18	test(deps): add timeout to outbound call
+025728	2024-01-04T11:22:53	ci(config): add compat shim
