@@ -1,1 +1,1 @@
-025767	2024-01-04T17:32:14	refactor(cli): drop deprecated option alias
+025768	2024-01-04T17:38:30	ci(store): shorten critical section
