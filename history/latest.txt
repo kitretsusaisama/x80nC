@@ -1,1 +1,1 @@
-025796	2024-01-04T22:26:33	docs(api): fix incorrect default
+025797	2024-01-04T22:28:10	perf(api): add structured log fields
