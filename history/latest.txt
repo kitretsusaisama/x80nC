@@ -1,1 +1,1 @@
-025735	2024-01-04T12:38:16	docs(core): clean up unused imports
+025736	2024-01-04T12:54:01	chore(ui): add structured log fields
