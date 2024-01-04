@@ -1,1 +1,1 @@
-025730	2024-01-04T11:43:41	docs(store): move constants to module
+025731	2024-01-04T11:58:19	style(cli): fix incorrect default
