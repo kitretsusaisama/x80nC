@@ -1,1 +1,1 @@
-025809	2024-01-05T20:37:47	style(api): replace magic number with constant
+025810	2024-01-05T22:40:12	test(store): align naming with spec
