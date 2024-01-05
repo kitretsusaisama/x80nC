@@ -1,1 +1,1 @@
-025808	2024-01-05T18:57:49	test(store): move constants to module
+025809	2024-01-05T20:37:47	style(api): replace magic number with constant
