@@ -1,1 +1,1 @@
-025807	2024-01-05T18:08:56	feat(ui): fix incorrect default
+025808	2024-01-05T18:57:49	test(store): move constants to module
