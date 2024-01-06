@@ -1,1 +1,1 @@
-025830	2024-01-06T17:35:22	style(cli): add regression test for parser
+025831	2024-01-06T17:57:42	docs(core): surface parse errors early
