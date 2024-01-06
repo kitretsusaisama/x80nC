@@ -1,1 +1,1 @@
-025816	2024-01-06T13:18:15	fix(runtime): normalise unicode input
+025817	2024-01-06T13:29:56	fix(deps): surface parse errors early
