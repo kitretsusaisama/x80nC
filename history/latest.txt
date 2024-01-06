@@ -1,1 +1,1 @@
-025811	2024-01-06T11:36:13	docs(api): pin dependency range
+025812	2024-01-06T11:52:13	fix(build): avoid double close
