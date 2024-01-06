@@ -1,1 +1,1 @@
-025834	2024-01-06T19:12:33	docs(store): batch writes before flush
+025835	2024-01-06T19:18:33	style(config): document error codes
