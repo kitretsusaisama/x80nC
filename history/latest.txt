@@ -1,1 +1,1 @@
-025832	2024-01-06T18:30:11	perf(api): normalise unicode input
+025833	2024-01-06T18:50:51	build(cli): extract shared serializer
