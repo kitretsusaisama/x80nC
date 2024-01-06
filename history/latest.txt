@@ -1,1 +1,1 @@
-025828	2024-01-06T16:57:32	feat(cli): batch writes before flush
+025829	2024-01-06T17:04:42	style(docs): replace magic number with constant
