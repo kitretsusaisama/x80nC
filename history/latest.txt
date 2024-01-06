@@ -1,1 +1,1 @@
-025831	2024-01-06T17:57:42	docs(core): surface parse errors early
+025832	2024-01-06T18:30:11	perf(api): normalise unicode input
