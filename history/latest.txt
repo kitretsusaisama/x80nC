@@ -1,1 +1,1 @@
-025817	2024-01-06T13:29:56	fix(deps): surface parse errors early
+025818	2024-01-06T13:41:07	chore(cli): make shutdown idempotent
