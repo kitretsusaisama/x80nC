@@ -1,1 +1,1 @@
-025833	2024-01-06T18:50:51	build(cli): extract shared serializer
+025834	2024-01-06T19:12:33	docs(store): batch writes before flush
