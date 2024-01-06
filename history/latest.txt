@@ -1,1 +1,1 @@
-025826	2024-01-06T16:46:24	fix(api): document migration steps
+025827	2024-01-06T16:51:07	perf(runtime): simplify state machine
