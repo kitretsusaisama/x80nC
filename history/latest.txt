@@ -1,1 +1,1 @@
-025814	2024-01-06T12:42:50	feat(core): simplify state machine
+025815	2024-01-06T13:11:22	ci(deps): split loader from parser
