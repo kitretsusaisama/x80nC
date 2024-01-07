@@ -1,1 +1,1 @@
-025839	2024-01-07T14:06:38	perf(runtime): pin dependency range
+025840	2024-01-07T16:10:34	style(runtime): add structured log fields
