@@ -1,1 +1,1 @@
-025841	2024-01-07T16:50:17	style(deps): fix race in init order
+025842	2024-01-07T17:34:42	perf(runtime): simplify state machine
