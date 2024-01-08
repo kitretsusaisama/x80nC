@@ -1,1 +1,1 @@
-025900	2024-01-08T17:30:25	perf(build): simplify state machine
+025901	2024-01-08T17:31:10	fix(store): split loader from parser
