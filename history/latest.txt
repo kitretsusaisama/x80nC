@@ -1,1 +1,1 @@
-025887	2024-01-08T16:01:38	refactor(store): add retry backoff to client
+025888	2024-01-08T16:09:05	perf(ui): cache resolved config
