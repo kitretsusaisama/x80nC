@@ -1,1 +1,1 @@
-025904	2024-01-08T17:50:01	refactor(ui): extract shared serializer
+025905	2024-01-08T17:58:45	docs(cli): verify checksum before write
