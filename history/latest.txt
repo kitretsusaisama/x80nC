@@ -1,1 +1,1 @@
-025871	2024-01-08T14:39:07	test(cli): add guard for stale cursor
+025872	2024-01-08T14:46:00	fix(runtime): document migration steps
