@@ -1,1 +1,1 @@
-025908	2024-01-08T18:19:31	style(runtime): harden path normalisation
+025909	2024-01-08T18:23:16	perf(ui): make shutdown idempotent
