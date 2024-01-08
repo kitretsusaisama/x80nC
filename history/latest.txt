@@ -1,1 +1,1 @@
-025894	2024-01-08T16:45:49	perf(core): stabilise ordering of results
+025895	2024-01-08T16:55:19	style(ui): extract shared serializer
