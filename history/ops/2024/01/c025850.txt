@@ -1,0 +1,3 @@
+2024-01-08T12:41:19 build(store)
+build(store): replace magic number with constant
+synthetic commit 25850/60000

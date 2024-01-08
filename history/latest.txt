@@ -1,1 +1,1 @@
-025849	2024-01-08T12:32:07	ci(core): stabilise ordering of results
+025850	2024-01-08T12:41:19	build(store): replace magic number with constant
