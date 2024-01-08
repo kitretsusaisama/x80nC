@@ -1,1 +1,1 @@
-025881	2024-01-08T15:27:41	perf(runtime): cache resolved config
+025882	2024-01-08T15:33:42	ci(build): add compat shim
