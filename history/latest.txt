@@ -1,1 +1,1 @@
-025857	2024-01-08T13:22:05	perf(build): align naming with spec
+025858	2024-01-08T13:22:50	feat(ui): add retry backoff to client
