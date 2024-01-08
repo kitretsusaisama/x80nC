@@ -1,1 +1,1 @@
-025884	2024-01-08T15:45:59	build(store): bound queue growth
+025885	2024-01-08T15:50:04	feat(deps): add integration fixture
