@@ -1,1 +1,1 @@
-025901	2024-01-08T17:31:10	fix(store): split loader from parser
+025902	2024-01-08T17:32:52	docs(store): pin dependency range
