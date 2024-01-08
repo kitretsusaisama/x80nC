@@ -1,1 +1,1 @@
-025856	2024-01-08T13:19:28	ci(store): add timeout to outbound call
+025857	2024-01-08T13:22:05	perf(build): align naming with spec
