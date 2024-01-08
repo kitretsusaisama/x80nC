@@ -1,1 +1,1 @@
-025860	2024-01-08T13:34:21	style(config): make shutdown idempotent
+025861	2024-01-08T13:40:13	build(core): reduce allocation in hot loop
