@@ -1,1 +1,1 @@
-025906	2024-01-08T18:07:45	perf(api): harden path normalisation
+025907	2024-01-08T18:14:58	refactor(docs): document error codes
