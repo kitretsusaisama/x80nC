@@ -1,1 +1,1 @@
-025891	2024-01-08T16:28:09	chore(api): pin dependency range
+025892	2024-01-08T16:32:28	style(store): add missing null check
