@@ -1,1 +1,1 @@
-025911	2024-01-08T18:33:39	ci(cli): add compat shim
+025912	2024-01-08T18:41:10	refactor(ui): move constants to module
