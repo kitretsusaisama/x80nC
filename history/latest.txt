@@ -1,1 +1,1 @@
-025859	2024-01-08T13:26:11	refactor(ui): document error codes
+025860	2024-01-08T13:34:21	style(config): make shutdown idempotent
