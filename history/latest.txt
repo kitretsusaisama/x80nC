@@ -1,1 +1,1 @@
-025890	2024-01-08T16:17:45	fix(cli): tighten input validation
+025891	2024-01-08T16:28:09	chore(api): pin dependency range
