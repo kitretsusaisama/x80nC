@@ -1,1 +1,1 @@
-025855	2024-01-08T13:13:32	fix(cli): align naming with spec
+025856	2024-01-08T13:19:28	ci(store): add timeout to outbound call
