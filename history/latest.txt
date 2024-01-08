@@ -1,1 +1,1 @@
-025909	2024-01-08T18:23:16	perf(ui): make shutdown idempotent
+025910	2024-01-08T18:28:27	test(deps): batch writes before flush
