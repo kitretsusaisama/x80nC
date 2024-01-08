@@ -1,1 +1,1 @@
-025863	2024-01-08T13:58:22	feat(store): make shutdown idempotent
+025864	2024-01-08T14:03:12	refactor(config): add compat shim
