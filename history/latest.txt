@@ -1,1 +1,1 @@
-025868	2024-01-08T14:25:13	feat(core): fix race in init order
+025869	2024-01-08T14:30:43	style(core): add integration fixture
