@@ -1,1 +1,1 @@
-025866	2024-01-08T14:18:06	build(core): bound queue growth
+025867	2024-01-08T14:22:20	refactor(docs): move constants to module
