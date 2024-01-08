@@ -1,1 +1,1 @@
-025876	2024-01-08T15:08:31	feat(store): remove dead branch
+025877	2024-01-08T15:09:33	docs(store): make shutdown idempotent
