@@ -1,1 +1,1 @@
-025905	2024-01-08T17:58:45	docs(cli): verify checksum before write
+025906	2024-01-08T18:07:45	perf(api): harden path normalisation
