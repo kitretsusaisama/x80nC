@@ -1,1 +1,1 @@
-025879	2024-01-08T15:22:08	perf(store): add compat shim
+025880	2024-01-08T15:26:56	docs(store): add timeout to outbound call
