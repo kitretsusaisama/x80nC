@@ -1,1 +1,1 @@
-025880	2024-01-08T15:26:56	docs(store): add timeout to outbound call
+025881	2024-01-08T15:27:41	perf(runtime): cache resolved config
