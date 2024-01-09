@@ -1,1 +1,1 @@
-025937	2024-01-09T16:22:24	chore(config): cache resolved config
+025938	2024-01-09T16:28:33	style(api): avoid double close
