@@ -1,1 +1,1 @@
-025930	2024-01-09T15:26:07	build(ui): align naming with spec
+025931	2024-01-09T15:39:55	chore(api): surface parse errors early
