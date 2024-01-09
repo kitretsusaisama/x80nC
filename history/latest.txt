@@ -1,1 +1,1 @@
-025931	2024-01-09T15:39:55	chore(api): surface parse errors early
+025932	2024-01-09T15:45:05	build(build): tighten input validation
