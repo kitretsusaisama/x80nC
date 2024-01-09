@@ -1,1 +1,1 @@
-025964	2024-01-09T19:39:20	refactor(core): drop deprecated option alias
+025965	2024-01-09T19:47:39	chore(runtime): guard against empty payload
