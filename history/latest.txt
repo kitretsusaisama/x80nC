@@ -1,1 +1,1 @@
-025941	2024-01-09T16:57:18	style(build): surface parse errors early
+025942	2024-01-09T17:05:52	chore(config): add regression test for parser
