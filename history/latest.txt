@@ -1,1 +1,1 @@
-025916	2024-01-09T13:12:56	perf(store): add missing null check
+025917	2024-01-09T13:22:49	style(build): surface parse errors early
