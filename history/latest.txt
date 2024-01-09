@@ -1,1 +1,1 @@
-025940	2024-01-09T16:46:44	fix(core): simplify state machine
+025941	2024-01-09T16:57:18	style(build): surface parse errors early
