@@ -1,1 +1,1 @@
-025932	2024-01-09T15:45:05	build(build): tighten input validation
+025933	2024-01-09T15:49:14	chore(config): verify checksum before write
