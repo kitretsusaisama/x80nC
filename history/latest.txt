@@ -1,1 +1,1 @@
-025938	2024-01-09T16:28:33	style(api): avoid double close
+025939	2024-01-09T16:39:00	perf(cli): tighten input validation
