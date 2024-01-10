@@ -1,1 +1,1 @@
-025977	2024-01-10T12:51:58	feat(cli): surface parse errors early
+025978	2024-01-10T13:25:48	refactor(build): add integration fixture
