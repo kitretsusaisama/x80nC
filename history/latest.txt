@@ -1,1 +1,1 @@
-025976	2024-01-09T21:24:58	chore(config): document error codes
+025977	2024-01-10T12:51:58	feat(cli): surface parse errors early
