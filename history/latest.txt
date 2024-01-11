@@ -1,1 +1,1 @@
-026013	2024-01-11T19:56:14	fix(build): collapse duplicate helpers
+026014	2024-01-11T20:08:51	style(deps): verify checksum before write
