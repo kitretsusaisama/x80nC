@@ -1,1 +1,1 @@
-025985	2024-01-11T10:24:38	style(deps): remove dead branch
+025986	2024-01-11T10:52:48	docs(docs): guard against empty payload
