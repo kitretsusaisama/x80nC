@@ -1,1 +1,1 @@
-026008	2024-01-11T18:09:47	refactor(docs): fix incorrect default
+026009	2024-01-11T18:40:53	ci(api): move constants to module
