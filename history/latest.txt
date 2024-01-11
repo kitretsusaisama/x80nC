@@ -1,1 +1,1 @@
-025989	2024-01-11T11:59:19	refactor(store): collapse duplicate helpers
+025990	2024-01-11T12:06:02	style(ui): drop deprecated option alias
