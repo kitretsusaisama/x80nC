@@ -1,1 +1,1 @@
-026001	2024-01-11T15:44:14	chore(core): drop deprecated option alias
+026002	2024-01-11T16:23:46	perf(docs): add compat shim
