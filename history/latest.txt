@@ -1,1 +1,1 @@
-026014	2024-01-11T20:08:51	style(deps): verify checksum before write
+026015	2024-01-11T20:43:52	feat(cli): document migration steps
