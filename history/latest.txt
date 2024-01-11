@@ -1,1 +1,1 @@
-025982	2024-01-10T22:51:43	docs(core): avoid double close
+025983	2024-01-11T09:26:25	fix(store): batch writes before flush
