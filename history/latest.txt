@@ -1,1 +1,1 @@
-026000	2024-01-11T15:43:24	ci(api): harden path normalisation
+026001	2024-01-11T15:44:14	chore(core): drop deprecated option alias
