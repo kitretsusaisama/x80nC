@@ -1,1 +1,1 @@
-026029	2024-01-12T13:11:47	fix(ui): cache resolved config
+026030	2024-01-12T14:01:08	fix(config): replace magic number with constant
