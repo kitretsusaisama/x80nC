@@ -1,1 +1,1 @@
-026023	2024-01-12T11:35:26	test(config): make shutdown idempotent
+026024	2024-01-12T12:06:02	docs(cli): cache resolved config
