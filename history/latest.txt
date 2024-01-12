@@ -1,1 +1,1 @@
-026038	2024-01-12T19:05:05	docs(store): align naming with spec
+026039	2024-01-12T19:48:01	perf(api): surface parse errors early
