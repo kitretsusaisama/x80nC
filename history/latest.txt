@@ -1,1 +1,1 @@
-026031	2024-01-12T14:54:50	ci(core): align naming with spec
+026032	2024-01-12T15:06:07	ci(ui): split loader from parser
