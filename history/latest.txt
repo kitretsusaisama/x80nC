@@ -1,1 +1,1 @@
-026030	2024-01-12T14:01:08	fix(config): replace magic number with constant
+026031	2024-01-12T14:54:50	ci(core): align naming with spec
