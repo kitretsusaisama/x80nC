@@ -1,1 +1,1 @@
-026049	2024-01-13T13:35:18	docs(core): add integration fixture
+026050	2024-01-13T13:49:31	refactor(core): add schema version field
