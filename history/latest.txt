@@ -1,1 +1,1 @@
-026086	2024-01-13T18:56:33	perf(ui): fix incorrect default
+026087	2024-01-13T19:02:30	feat(core): extract shared serializer
