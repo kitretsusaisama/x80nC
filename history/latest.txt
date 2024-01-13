@@ -1,1 +1,1 @@
-026050	2024-01-13T13:49:31	refactor(core): add schema version field
+026051	2024-01-13T14:06:09	test(ui): pin dependency range
