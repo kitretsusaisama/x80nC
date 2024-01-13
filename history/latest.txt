@@ -1,1 +1,1 @@
-026095	2024-01-13T20:14:00	docs(cli): extract shared serializer
+026096	2024-01-13T20:19:35	fix(deps): cache resolved config
