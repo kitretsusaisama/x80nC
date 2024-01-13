@@ -1,1 +1,1 @@
-026062	2024-01-13T15:14:45	docs(api): add schema version field
+026063	2024-01-13T15:25:08	docs(docs): fix off-by-one in pagination
