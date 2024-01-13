@@ -1,1 +1,1 @@
-026079	2024-01-13T17:51:06	ci(ui): surface parse errors early
+026080	2024-01-13T18:04:21	refactor(config): replace magic number with constant
