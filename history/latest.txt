@@ -1,1 +1,1 @@
-026102	2024-01-13T21:05:22	fix(ui): clean up unused imports
+026103	2024-01-13T21:18:39	feat(core): pin dependency range
