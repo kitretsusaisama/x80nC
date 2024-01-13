@@ -1,1 +1,1 @@
-026100	2024-01-13T20:42:20	build(store): reduce allocation in hot loop
+026101	2024-01-13T20:55:13	ci(core): add regression test for parser
