@@ -1,1 +1,1 @@
-026080	2024-01-13T18:04:21	refactor(config): replace magic number with constant
+026081	2024-01-13T18:09:56	fix(core): simplify state machine
