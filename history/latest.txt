@@ -1,1 +1,1 @@
-026082	2024-01-13T18:18:13	chore(cli): reduce allocation in hot loop
+026083	2024-01-13T18:32:58	refactor(api): make shutdown idempotent
