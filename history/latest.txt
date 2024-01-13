@@ -1,1 +1,1 @@
-026046	2024-01-13T12:53:51	build(ui): normalise unicode input
+026047	2024-01-13T13:10:35	chore(ui): simplify state machine
