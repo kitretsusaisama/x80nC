@@ -1,1 +1,1 @@
-026093	2024-01-13T19:56:45	docs(core): verify checksum before write
+026094	2024-01-13T20:05:47	test(cli): shorten critical section
