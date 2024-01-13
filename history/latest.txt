@@ -1,1 +1,1 @@
-026047	2024-01-13T13:10:35	chore(ui): simplify state machine
+026048	2024-01-13T13:26:49	fix(ui): extract shared serializer
