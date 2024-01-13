@@ -1,1 +1,1 @@
-026090	2024-01-13T19:24:58	ci(deps): add timeout to outbound call
+026091	2024-01-13T19:35:39	perf(docs): pin dependency range
