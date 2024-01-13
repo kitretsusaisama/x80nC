@@ -1,1 +1,1 @@
-026054	2024-01-13T14:20:46	ci(deps): add guard for stale cursor
+026055	2024-01-13T14:28:20	style(api): fix incorrect default
