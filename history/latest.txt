@@ -1,1 +1,1 @@
-026066	2024-01-13T15:56:18	build(api): avoid double close
+026067	2024-01-13T16:07:53	test(api): document error codes
