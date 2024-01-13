@@ -1,1 +1,1 @@
-026056	2024-01-13T14:32:05	refactor(deps): split loader from parser
+026057	2024-01-13T14:35:43	fix(docs): pin dependency range
