@@ -1,1 +1,1 @@
-026070	2024-01-13T16:27:33	fix(core): guard against empty payload
+026071	2024-01-13T16:40:39	test(store): shorten critical section
