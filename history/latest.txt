@@ -1,1 +1,1 @@
-026084	2024-01-13T18:35:06	style(ui): document error codes
+026085	2024-01-13T18:46:02	chore(ui): guard against empty payload
