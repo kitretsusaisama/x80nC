@@ -1,1 +1,1 @@
-026058	2024-01-13T14:41:12	docs(docs): add structured log fields
+026059	2024-01-13T14:45:30	perf(store): verify checksum before write
