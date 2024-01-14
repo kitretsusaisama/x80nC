@@ -1,1 +1,1 @@
-026118	2024-01-14T13:15:44	refactor(runtime): shorten critical section
+026119	2024-01-14T13:27:20	style(build): pin dependency range
