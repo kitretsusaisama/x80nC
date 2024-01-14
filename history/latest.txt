@@ -1,1 +1,1 @@
-026174	2024-01-14T19:49:02	refactor(core): cache resolved config
+026175	2024-01-14T19:59:50	build(config): fix off-by-one in pagination
