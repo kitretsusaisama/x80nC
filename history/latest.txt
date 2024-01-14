@@ -1,1 +1,1 @@
-026173	2024-01-14T19:47:46	fix(deps): verify checksum before write
+026174	2024-01-14T19:49:02	refactor(core): cache resolved config
