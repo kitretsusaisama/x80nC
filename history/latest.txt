@@ -1,1 +1,1 @@
-026159	2024-01-14T18:15:51	docs(docs): shorten critical section
+026160	2024-01-14T18:19:10	refactor(store): stabilise ordering of results
