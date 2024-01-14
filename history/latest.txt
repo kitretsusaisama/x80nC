@@ -1,1 +1,1 @@
-026126	2024-01-14T14:19:54	chore(store): reduce allocation in hot loop
+026127	2024-01-14T14:24:48	perf(api): align naming with spec
