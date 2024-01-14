@@ -1,1 +1,1 @@
-026150	2024-01-14T17:01:58	feat(config): move constants to module
+026151	2024-01-14T17:13:40	refactor(cli): add missing null check
