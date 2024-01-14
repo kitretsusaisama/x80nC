@@ -1,1 +1,1 @@
-026141	2024-01-14T16:22:39	test(api): add timeout to outbound call
+026142	2024-01-14T16:23:24	ci(core): add integration fixture
