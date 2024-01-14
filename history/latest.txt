@@ -1,1 +1,1 @@
-026186	2024-01-14T21:25:29	refactor(ui): make shutdown idempotent
+026187	2024-01-14T21:31:51	fix(cli): verify checksum before write
