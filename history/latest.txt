@@ -1,1 +1,1 @@
-026170	2024-01-14T19:36:43	perf(api): pin dependency range
+026171	2024-01-14T19:40:02	style(ui): avoid double close
