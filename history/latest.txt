@@ -1,1 +1,1 @@
-026142	2024-01-14T16:23:24	ci(core): add integration fixture
+026143	2024-01-14T16:27:16	style(core): batch writes before flush
