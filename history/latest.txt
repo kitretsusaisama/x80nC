@@ -1,1 +1,1 @@
-026161	2024-01-14T18:24:24	docs(store): surface parse errors early
+026162	2024-01-14T18:29:55	build(build): batch writes before flush
