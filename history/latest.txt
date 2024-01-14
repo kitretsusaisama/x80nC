@@ -1,1 +1,1 @@
-026165	2024-01-14T18:57:14	test(config): add schema version field
+026166	2024-01-14T19:05:13	ci(cli): pin dependency range
