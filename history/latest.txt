@@ -1,1 +1,1 @@
-026160	2024-01-14T18:19:10	refactor(store): stabilise ordering of results
+026161	2024-01-14T18:24:24	docs(store): surface parse errors early
