@@ -1,1 +1,1 @@
-026180	2024-01-14T20:27:44	fix(core): add schema version field
+026181	2024-01-14T20:40:03	fix(build): add regression test for parser
