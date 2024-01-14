@@ -1,1 +1,1 @@
-026164	2024-01-14T18:45:39	fix(store): replace magic number with constant
+026165	2024-01-14T18:57:14	test(config): add schema version field
