@@ -1,1 +1,1 @@
-026117	2024-01-14T13:07:08	style(api): add guard for stale cursor
+026118	2024-01-14T13:15:44	refactor(runtime): shorten critical section
