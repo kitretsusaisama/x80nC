@@ -1,0 +1,3 @@
+2024-01-14T20:27:44 fix(core)
+fix(core): add schema version field
+synthetic commit 26180/60000

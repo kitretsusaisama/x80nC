@@ -1,1 +1,1 @@
-026179	2024-01-14T20:17:56	docs(build): bound queue growth
+026180	2024-01-14T20:27:44	fix(core): add schema version field
