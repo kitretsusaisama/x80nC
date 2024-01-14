@@ -1,1 +1,1 @@
-026155	2024-01-14T17:44:16	test(ui): split loader from parser
+026156	2024-01-14T17:51:07	style(api): verify checksum before write
