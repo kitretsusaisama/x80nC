@@ -1,1 +1,1 @@
-026198	2024-01-15T13:45:44	build(build): add guard for stale cursor
+026199	2024-01-15T14:12:07	ci(core): verify checksum before write
