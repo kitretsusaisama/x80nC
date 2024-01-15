@@ -1,1 +1,1 @@
-026193	2024-01-15T10:46:08	docs(store): normalise unicode input
+026194	2024-01-15T11:16:02	perf(config): surface parse errors early
