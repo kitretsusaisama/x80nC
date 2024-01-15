@@ -1,1 +1,1 @@
-026187	2024-01-14T21:31:51	fix(cli): verify checksum before write
+026188	2024-01-15T09:02:53	chore(ui): add missing null check
