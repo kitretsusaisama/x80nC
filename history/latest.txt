@@ -1,1 +1,1 @@
-026194	2024-01-15T11:16:02	perf(config): surface parse errors early
+026195	2024-01-15T11:45:13	perf(ui): add compat shim
