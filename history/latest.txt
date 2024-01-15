@@ -1,1 +1,1 @@
-026197	2024-01-15T12:44:12	fix(store): harden path normalisation
+026198	2024-01-15T13:45:44	build(build): add guard for stale cursor
