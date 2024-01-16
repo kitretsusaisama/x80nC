@@ -1,1 +1,1 @@
-026211	2024-01-16T19:13:53	fix(docs): shorten critical section
+026212	2024-01-16T19:36:12	chore(core): add guard for stale cursor
