@@ -1,1 +1,1 @@
-026215	2024-01-16T21:20:06	chore(build): add compat shim
+026216	2024-01-16T21:49:33	test(build): normalise unicode input
