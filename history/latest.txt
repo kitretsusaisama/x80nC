@@ -1,1 +1,1 @@
-026213	2024-01-16T20:38:29	test(store): split loader from parser
+026214	2024-01-16T21:09:53	docs(cli): verify checksum before write
