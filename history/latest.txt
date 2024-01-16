@@ -1,1 +1,1 @@
-026209	2024-01-16T16:16:47	refactor(config): split loader from parser
+026210	2024-01-16T17:26:25	docs(store): drop deprecated option alias
