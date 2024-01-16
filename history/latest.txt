@@ -1,1 +1,1 @@
-026212	2024-01-16T19:36:12	chore(core): add guard for stale cursor
+026213	2024-01-16T20:38:29	test(store): split loader from parser
