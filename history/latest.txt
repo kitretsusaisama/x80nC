@@ -1,1 +1,1 @@
-026207	2024-01-16T14:57:52	refactor(deps): add regression test for parser
+026208	2024-01-16T15:45:26	chore(deps): drop deprecated option alias
