@@ -1,1 +1,1 @@
-026218	2024-01-17T12:58:15	perf(cli): fix off-by-one in pagination
+026219	2024-01-17T14:40:13	docs(store): add schema version field
