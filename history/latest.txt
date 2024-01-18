@@ -1,1 +1,1 @@
-026228	2024-01-18T12:09:05	fix(deps): extract shared serializer
+026229	2024-01-18T12:17:35	perf(core): pin dependency range
