@@ -1,1 +1,1 @@
-026226	2024-01-18T12:02:05	fix(build): reduce allocation in hot loop
+026227	2024-01-18T12:04:45	fix(api): reduce allocation in hot loop
