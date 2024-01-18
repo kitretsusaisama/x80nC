@@ -1,1 +1,1 @@
-026280	2024-01-18T17:02:29	refactor(core): add schema version field
+026281	2024-01-18T17:04:11	feat(docs): cache resolved config
