@@ -1,1 +1,1 @@
-026270	2024-01-18T15:58:43	perf(runtime): document error codes
+026271	2024-01-18T16:04:39	chore(runtime): extract shared serializer
