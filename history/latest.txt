@@ -1,1 +1,1 @@
-026235	2024-01-18T12:53:43	test(build): add compat shim
+026236	2024-01-18T12:55:00	build(docs): replace magic number with constant
