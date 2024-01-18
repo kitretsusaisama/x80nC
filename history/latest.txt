@@ -1,1 +1,1 @@
-026279	2024-01-18T16:58:29	style(api): surface parse errors early
+026280	2024-01-18T17:02:29	refactor(core): add schema version field
