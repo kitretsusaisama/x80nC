@@ -1,1 +1,1 @@
-026243	2024-01-18T13:34:49	refactor(core): add compat shim
+026244	2024-01-18T13:39:05	perf(cli): batch writes before flush
