@@ -1,1 +1,1 @@
-026251	2024-01-18T14:30:18	ci(config): shorten critical section
+026252	2024-01-18T14:36:11	ci(cli): move constants to module
