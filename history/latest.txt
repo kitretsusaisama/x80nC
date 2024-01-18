@@ -1,1 +1,1 @@
-026287	2024-01-18T17:50:28	test(docs): reduce allocation in hot loop
+026288	2024-01-18T17:57:18	build(store): extract shared serializer
