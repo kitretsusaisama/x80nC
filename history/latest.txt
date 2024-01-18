@@ -1,1 +1,1 @@
-026236	2024-01-18T12:55:00	build(docs): replace magic number with constant
+026237	2024-01-18T13:02:01	perf(api): align naming with spec
