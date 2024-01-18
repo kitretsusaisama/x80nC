@@ -1,1 +1,1 @@
-026258	2024-01-18T15:05:12	style(docs): document migration steps
+026259	2024-01-18T15:12:22	perf(cli): extract shared serializer
