@@ -1,1 +1,1 @@
-026248	2024-01-18T14:07:50	style(api): extract shared serializer
+026249	2024-01-18T14:16:56	refactor(api): surface parse errors early
