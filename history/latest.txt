@@ -1,1 +1,1 @@
-026266	2024-01-18T15:43:13	feat(ui): fix incorrect default
+026267	2024-01-18T15:49:37	perf(config): add schema version field
