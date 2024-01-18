@@ -1,1 +1,1 @@
-026288	2024-01-18T17:57:18	build(store): extract shared serializer
+026289	2024-01-18T18:06:09	perf(deps): add integration fixture
