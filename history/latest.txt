@@ -1,1 +1,1 @@
-026244	2024-01-18T13:39:05	perf(cli): batch writes before flush
+026245	2024-01-18T13:45:09	test(ui): add guard for stale cursor
