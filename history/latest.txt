@@ -1,1 +1,1 @@
-026262	2024-01-18T15:24:10	test(cli): guard against empty payload
+026263	2024-01-18T15:26:54	ci(cli): shorten critical section
