@@ -1,1 +1,1 @@
-026263	2024-01-18T15:26:54	ci(cli): shorten critical section
+026264	2024-01-18T15:31:33	refactor(ui): simplify state machine
