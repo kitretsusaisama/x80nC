@@ -1,1 +1,1 @@
-026239	2024-01-18T13:12:56	ci(deps): avoid double close
+026240	2024-01-18T13:19:34	build(build): pin dependency range
