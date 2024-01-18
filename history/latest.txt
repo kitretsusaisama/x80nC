@@ -1,1 +1,1 @@
-026292	2024-01-18T18:31:44	ci(api): replace magic number with constant
+026293	2024-01-18T18:36:45	style(store): add schema version field
