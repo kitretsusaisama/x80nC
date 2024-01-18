@@ -1,1 +1,1 @@
-026278	2024-01-18T16:51:41	fix(core): extract shared serializer
+026279	2024-01-18T16:58:29	style(api): surface parse errors early
