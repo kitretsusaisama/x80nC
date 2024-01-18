@@ -1,1 +1,1 @@
-026242	2024-01-18T13:33:35	chore(build): document error codes
+026243	2024-01-18T13:34:49	refactor(core): add compat shim
