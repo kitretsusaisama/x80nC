@@ -1,1 +1,1 @@
-026277	2024-01-18T16:49:20	feat(config): split loader from parser
+026278	2024-01-18T16:51:41	fix(core): extract shared serializer
