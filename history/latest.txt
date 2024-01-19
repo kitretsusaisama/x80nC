@@ -1,1 +1,1 @@
-026308	2024-01-19T17:35:09	style(store): cache resolved config
+026309	2024-01-19T18:07:20	feat(core): fix off-by-one in pagination
