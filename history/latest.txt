@@ -1,1 +1,1 @@
-026306	2024-01-19T16:46:32	fix(config): add regression test for parser
+026307	2024-01-19T17:30:06	fix(docs): bound queue growth
