@@ -1,1 +1,1 @@
-026307	2024-01-19T17:30:06	fix(docs): bound queue growth
+026308	2024-01-19T17:35:09	style(store): cache resolved config
