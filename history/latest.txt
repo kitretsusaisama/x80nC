@@ -1,1 +1,1 @@
-026319	2024-01-19T22:43:56	docs(cli): verify checksum before write
+026320	2024-01-19T22:49:41	perf(core): fix off-by-one in pagination
