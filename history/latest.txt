@@ -1,1 +1,1 @@
-026302	2024-01-19T13:35:24	chore(ui): document migration steps
+026303	2024-01-19T14:23:56	style(deps): verify checksum before write
