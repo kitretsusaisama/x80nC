@@ -1,1 +1,1 @@
-026318	2024-01-19T21:53:37	perf(deps): add regression test for parser
+026319	2024-01-19T22:43:56	docs(cli): verify checksum before write
