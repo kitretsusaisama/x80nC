@@ -1,1 +1,1 @@
-026321	2024-01-20T09:54:52	fix(store): reduce allocation in hot loop
+026322	2024-01-20T10:40:29	build(cli): add schema version field
