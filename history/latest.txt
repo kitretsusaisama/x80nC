@@ -1,1 +1,1 @@
-026327	2024-01-20T14:36:28	chore(config): fix off-by-one in pagination
+026328	2024-01-20T15:46:53	build(cli): extract shared serializer
