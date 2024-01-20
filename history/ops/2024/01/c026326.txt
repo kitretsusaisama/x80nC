@@ -1,0 +1,3 @@
+2024-01-20T13:23:13 build(api)
+build(api): extract shared serializer
+synthetic commit 26326/60000

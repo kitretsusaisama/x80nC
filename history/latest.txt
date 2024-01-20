@@ -1,1 +1,1 @@
-026325	2024-01-20T12:30:14	feat(build): surface parse errors early
+026326	2024-01-20T13:23:13	build(api): extract shared serializer
