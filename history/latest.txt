@@ -1,1 +1,1 @@
-026323	2024-01-20T11:45:02	feat(build): pin dependency range
+026324	2024-01-20T12:10:53	test(deps): tighten input validation
