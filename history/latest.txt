@@ -1,1 +1,1 @@
-026322	2024-01-20T10:40:29	build(cli): add schema version field
+026323	2024-01-20T11:45:02	feat(build): pin dependency range
