@@ -1,1 +1,1 @@
-026320	2024-01-19T22:49:41	perf(core): fix off-by-one in pagination
+026321	2024-01-20T09:54:52	fix(store): reduce allocation in hot loop
