@@ -1,1 +1,1 @@
-026339	2024-01-21T15:14:26	chore(api): reduce allocation in hot loop
+026340	2024-01-21T15:29:52	test(store): batch writes before flush
