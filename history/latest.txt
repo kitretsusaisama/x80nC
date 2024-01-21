@@ -1,1 +1,1 @@
-026341	2024-01-21T16:49:23	fix(docs): fix race in init order
+026342	2024-01-21T18:07:52	build(config): tighten input validation
