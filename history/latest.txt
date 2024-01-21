@@ -1,1 +1,1 @@
-026338	2024-01-21T14:57:48	test(config): fix race in init order
+026339	2024-01-21T15:14:26	chore(api): reduce allocation in hot loop
