@@ -1,1 +1,1 @@
-026342	2024-01-21T18:07:52	build(config): tighten input validation
+026343	2024-01-21T19:24:34	chore(api): make shutdown idempotent
