@@ -1,1 +1,1 @@
-026333	2024-01-21T10:09:17	fix(build): batch writes before flush
+026334	2024-01-21T11:08:33	refactor(cli): add integration fixture
