@@ -1,1 +1,1 @@
-026343	2024-01-21T19:24:34	chore(api): make shutdown idempotent
+026344	2024-01-21T20:19:24	style(cli): extract shared serializer
