@@ -1,1 +1,1 @@
-026336	2024-01-21T13:28:51	feat(api): shorten critical section
+026337	2024-01-21T14:31:21	style(config): add guard for stale cursor
