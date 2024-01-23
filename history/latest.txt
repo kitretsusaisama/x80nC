@@ -1,1 +1,1 @@
-026355	2024-01-23T13:57:58	test(store): fix incorrect default
+026356	2024-01-23T15:23:36	style(cli): add structured log fields
