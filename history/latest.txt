@@ -1,1 +1,1 @@
-026357	2024-01-23T17:01:53	perf(store): bound queue growth
+026358	2024-01-23T17:49:19	style(config): extract shared serializer
