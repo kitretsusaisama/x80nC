@@ -1,1 +1,1 @@
-026362	2024-01-23T20:21:27	style(core): add guard for stale cursor
+026363	2024-01-23T21:36:05	fix(api): drop deprecated option alias
