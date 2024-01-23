@@ -1,1 +1,1 @@
-026361	2024-01-23T18:38:37	ci(deps): cache resolved config
+026362	2024-01-23T20:21:27	style(core): add guard for stale cursor
