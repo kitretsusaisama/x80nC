@@ -1,1 +1,1 @@
-026363	2024-01-23T21:36:05	fix(api): drop deprecated option alias
+026364	2024-01-24T11:20:17	test(cli): drop deprecated option alias
