@@ -1,1 +1,1 @@
-026367	2024-01-24T14:39:17	docs(config): add retry backoff to client
+026368	2024-01-24T14:59:20	style(runtime): surface parse errors early
