@@ -1,1 +1,1 @@
-026378	2024-01-25T17:29:58	fix(docs): replace magic number with constant
+026379	2024-01-25T17:30:43	feat(config): split loader from parser
