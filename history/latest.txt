@@ -1,1 +1,1 @@
-026375	2024-01-25T13:44:12	test(cli): tighten input validation
+026376	2024-01-25T15:49:05	test(store): batch writes before flush
