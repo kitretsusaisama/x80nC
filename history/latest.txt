@@ -1,1 +1,1 @@
-026381	2024-01-25T21:14:31	style(api): tighten input validation
+026382	2024-01-25T21:30:04	refactor(ui): guard against empty payload
