@@ -1,1 +1,1 @@
-026374	2024-01-25T12:08:28	perf(build): add guard for stale cursor
+026375	2024-01-25T13:44:12	test(cli): tighten input validation
