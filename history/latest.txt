@@ -1,1 +1,1 @@
-026373	2024-01-25T10:06:55	ci(core): fix off-by-one in pagination
+026374	2024-01-25T12:08:28	perf(build): add guard for stale cursor
