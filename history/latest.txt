@@ -1,1 +1,1 @@
-026377	2024-01-25T15:49:50	feat(ui): collapse duplicate helpers
+026378	2024-01-25T17:29:58	fix(docs): replace magic number with constant
