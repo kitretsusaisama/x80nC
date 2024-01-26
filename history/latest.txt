@@ -1,1 +1,1 @@
-026404	2024-01-26T12:03:25	test(core): drop deprecated option alias
+026405	2024-01-26T12:05:16	test(store): add missing null check
