@@ -1,1 +1,1 @@
-026400	2024-01-26T11:41:51	perf(store): drop deprecated option alias
+026401	2024-01-26T11:45:01	style(api): replace magic number with constant
