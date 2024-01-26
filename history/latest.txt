@@ -1,1 +1,1 @@
-026426	2024-01-26T14:11:49	build(cli): make shutdown idempotent
+026427	2024-01-26T14:19:35	feat(api): cache resolved config
