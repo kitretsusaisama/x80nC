@@ -1,1 +1,1 @@
-026440	2024-01-26T15:38:38	refactor(config): add structured log fields
+026441	2024-01-26T15:40:04	ci(build): align naming with spec
