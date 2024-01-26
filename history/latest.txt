@@ -1,1 +1,1 @@
-026401	2024-01-26T11:45:01	style(api): replace magic number with constant
+026402	2024-01-26T11:52:33	docs(api): drop deprecated option alias
