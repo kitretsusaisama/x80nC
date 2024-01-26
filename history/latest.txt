@@ -1,1 +1,1 @@
-026389	2024-01-26T10:26:55	ci(cli): document error codes
+026390	2024-01-26T10:30:06	feat(store): guard against empty payload
