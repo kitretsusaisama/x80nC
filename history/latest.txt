@@ -1,1 +1,1 @@
-026452	2024-01-26T17:11:04	chore(cli): tighten input validation
+026453	2024-01-26T17:20:58	build(cli): drop deprecated option alias
