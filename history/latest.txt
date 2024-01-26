@@ -1,1 +1,1 @@
-026447	2024-01-26T16:24:59	test(deps): add regression test for parser
+026448	2024-01-26T16:35:03	docs(cli): pin dependency range
