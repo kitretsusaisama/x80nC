@@ -1,1 +1,1 @@
-026434	2024-01-26T14:59:13	build(ui): fix race in init order
+026435	2024-01-26T15:01:58	fix(store): bound queue growth
