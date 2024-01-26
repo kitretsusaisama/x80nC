@@ -1,1 +1,1 @@
-026387	2024-01-26T10:07:48	docs(docs): reduce allocation in hot loop
+026388	2024-01-26T10:14:45	style(core): tighten input validation
