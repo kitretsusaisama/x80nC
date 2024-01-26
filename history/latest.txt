@@ -1,1 +1,1 @@
-026453	2024-01-26T17:20:58	build(cli): drop deprecated option alias
+026454	2024-01-26T17:22:29	ci(docs): add structured log fields
