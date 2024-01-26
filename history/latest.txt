@@ -1,1 +1,1 @@
-026424	2024-01-26T13:56:39	refactor(build): stabilise ordering of results
+026425	2024-01-26T14:02:51	fix(config): align naming with spec
