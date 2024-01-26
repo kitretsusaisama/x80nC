@@ -1,1 +1,1 @@
-026425	2024-01-26T14:02:51	fix(config): align naming with spec
+026426	2024-01-26T14:11:49	build(cli): make shutdown idempotent
