@@ -1,1 +1,1 @@
-026385	2024-01-26T10:00:41	perf(build): normalise unicode input
+026386	2024-01-26T10:05:30	docs(ui): surface parse errors early
