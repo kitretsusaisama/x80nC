@@ -1,1 +1,1 @@
-026403	2024-01-26T11:59:21	chore(docs): pin dependency range
+026404	2024-01-26T12:03:25	test(core): drop deprecated option alias
