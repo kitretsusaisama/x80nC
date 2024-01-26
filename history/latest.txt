@@ -1,1 +1,1 @@
-026393	2024-01-26T10:53:34	feat(ui): extract shared serializer
+026394	2024-01-26T11:04:00	test(store): move constants to module
