@@ -1,1 +1,1 @@
-026435	2024-01-26T15:01:58	fix(store): bound queue growth
+026436	2024-01-26T15:13:24	refactor(deps): document migration steps
