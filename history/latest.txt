@@ -1,1 +1,1 @@
-026427	2024-01-26T14:19:35	feat(api): cache resolved config
+026428	2024-01-26T14:30:37	test(build): pin dependency range
