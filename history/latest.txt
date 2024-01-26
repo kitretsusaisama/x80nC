@@ -1,1 +1,1 @@
-026384	2024-01-26T09:50:10	perf(config): move constants to module
+026385	2024-01-26T10:00:41	perf(build): normalise unicode input
