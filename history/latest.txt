@@ -1,1 +1,1 @@
-026457	2024-01-26T17:41:36	test(deps): guard against empty payload
+026458	2024-01-26T17:49:55	perf(store): add guard for stale cursor
