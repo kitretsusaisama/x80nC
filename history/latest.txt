@@ -1,1 +1,1 @@
-026433	2024-01-26T14:54:36	perf(config): document migration steps
+026434	2024-01-26T14:59:13	build(ui): fix race in init order
