@@ -1,1 +1,1 @@
-026489	2024-01-27T16:21:26	docs(api): cache resolved config
+026490	2024-01-27T16:33:09	chore(api): add structured log fields
