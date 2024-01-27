@@ -1,1 +1,1 @@
-026494	2024-01-27T17:06:18	perf(runtime): batch writes before flush
+026495	2024-01-27T17:16:11	style(api): add guard for stale cursor
