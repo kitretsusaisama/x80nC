@@ -1,1 +1,1 @@
-026474	2024-01-27T14:35:38	build(core): align naming with spec
+026475	2024-01-27T14:42:23	style(api): add schema version field
