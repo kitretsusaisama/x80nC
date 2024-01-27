@@ -1,1 +1,1 @@
-026510	2024-01-27T19:15:26	build(core): add integration fixture
+026511	2024-01-27T19:18:51	test(build): verify checksum before write
