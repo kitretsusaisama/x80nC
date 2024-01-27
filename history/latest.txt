@@ -1,1 +1,1 @@
-026477	2024-01-27T14:56:46	style(api): fix off-by-one in pagination
+026478	2024-01-27T15:05:35	chore(config): cache resolved config
