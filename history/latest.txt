@@ -1,1 +1,1 @@
-026465	2024-01-27T13:11:48	fix(cli): add timeout to outbound call
+026466	2024-01-27T13:19:46	feat(core): pin dependency range
