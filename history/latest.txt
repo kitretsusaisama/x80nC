@@ -1,1 +1,1 @@
-026493	2024-01-27T17:02:18	build(api): extract shared serializer
+026494	2024-01-27T17:06:18	perf(runtime): batch writes before flush
