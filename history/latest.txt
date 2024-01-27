@@ -1,1 +1,1 @@
-026492	2024-01-27T16:51:01	chore(store): remove dead branch
+026493	2024-01-27T17:02:18	build(api): extract shared serializer
