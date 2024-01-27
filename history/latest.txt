@@ -1,1 +1,1 @@
-026505	2024-01-27T18:32:50	fix(build): simplify state machine
+026506	2024-01-27T18:35:41	refactor(runtime): reduce allocation in hot loop
