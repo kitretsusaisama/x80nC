@@ -1,1 +1,1 @@
-026471	2024-01-27T14:08:27	fix(core): align naming with spec
+026472	2024-01-27T14:21:10	docs(deps): add compat shim
