@@ -1,1 +1,1 @@
-026508	2024-01-27T18:58:24	docs(core): pin dependency range
+026509	2024-01-27T19:05:45	perf(docs): tighten input validation
