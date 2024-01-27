@@ -1,1 +1,1 @@
-026512	2024-01-27T19:20:58	refactor(build): add structured log fields
+026513	2024-01-27T19:34:29	feat(cli): reduce allocation in hot loop
