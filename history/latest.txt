@@ -1,1 +1,1 @@
-026460	2024-01-27T12:47:10	feat(store): guard against empty payload
+026461	2024-01-27T12:49:07	build(api): tighten input validation
