@@ -1,1 +1,1 @@
-026500	2024-01-27T17:48:54	test(docs): move constants to module
+026501	2024-01-27T17:50:54	test(store): add integration fixture
