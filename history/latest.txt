@@ -1,1 +1,1 @@
-026470	2024-01-27T14:03:53	build(store): pin dependency range
+026471	2024-01-27T14:08:27	fix(core): align naming with spec
