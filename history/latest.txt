@@ -1,1 +1,1 @@
-026463	2024-01-27T13:01:16	feat(build): fix race in init order
+026464	2024-01-27T13:05:33	docs(config): fix incorrect default
