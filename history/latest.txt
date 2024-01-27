@@ -1,1 +1,1 @@
-026496	2024-01-27T17:20:49	feat(core): surface parse errors early
+026497	2024-01-27T17:28:31	test(deps): pin dependency range
