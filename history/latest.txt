@@ -1,1 +1,1 @@
-026518	2024-01-28T18:13:43	style(runtime): bound queue growth
+026519	2024-01-28T19:31:38	chore(store): extract shared serializer
