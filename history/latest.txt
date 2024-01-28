@@ -1,1 +1,1 @@
-026516	2024-01-28T15:10:25	ci(runtime): shorten critical section
+026517	2024-01-28T16:51:53	feat(cli): add structured log fields
