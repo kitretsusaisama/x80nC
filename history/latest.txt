@@ -1,1 +1,1 @@
-026519	2024-01-28T19:31:38	chore(store): extract shared serializer
+026520	2024-01-28T19:32:23	style(cli): document error codes
