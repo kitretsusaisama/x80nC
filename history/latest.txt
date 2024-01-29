@@ -1,1 +1,1 @@
-026522	2024-01-29T09:36:22	ci(deps): surface parse errors early
+026523	2024-01-29T10:07:54	feat(core): reduce allocation in hot loop
