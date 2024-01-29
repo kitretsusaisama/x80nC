@@ -1,1 +1,1 @@
-026538	2024-01-29T16:21:33	style(cli): reduce allocation in hot loop
+026539	2024-01-29T16:51:56	build(store): add structured log fields
