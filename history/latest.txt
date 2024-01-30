@@ -1,1 +1,1 @@
-026546	2024-01-30T10:20:10	chore(core): fix race in init order
+026547	2024-01-30T10:35:17	perf(build): split loader from parser
