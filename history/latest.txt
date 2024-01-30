@@ -1,1 +1,1 @@
-026573	2024-01-30T14:03:28	style(runtime): tighten input validation
+026574	2024-01-30T14:15:59	ci(api): pin dependency range
