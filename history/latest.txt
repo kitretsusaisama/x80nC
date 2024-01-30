@@ -1,1 +1,1 @@
-026597	2024-01-30T17:23:07	fix(store): fix incorrect default
+026598	2024-01-30T17:35:56	ci(docs): batch writes before flush
