@@ -1,1 +1,1 @@
-026556	2024-01-30T11:54:52	fix(config): drop deprecated option alias
+026557	2024-01-30T12:09:02	chore(cli): add structured log fields
