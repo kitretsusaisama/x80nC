@@ -1,1 +1,1 @@
-026602	2024-01-30T18:15:43	build(config): stabilise ordering of results
+026603	2024-01-30T18:20:20	style(api): drop deprecated option alias
