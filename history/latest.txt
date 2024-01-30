@@ -1,1 +1,1 @@
-026576	2024-01-30T14:19:34	chore(docs): move constants to module
+026577	2024-01-30T14:28:29	perf(runtime): split loader from parser
