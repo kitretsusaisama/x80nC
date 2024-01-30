@@ -1,1 +1,1 @@
-026560	2024-01-30T12:17:26	chore(docs): add guard for stale cursor
+026561	2024-01-30T12:22:50	ci(docs): add missing null check
