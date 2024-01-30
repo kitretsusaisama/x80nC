@@ -1,1 +1,1 @@
-026557	2024-01-30T12:09:02	chore(cli): add structured log fields
+026558	2024-01-30T12:11:09	style(runtime): align naming with spec
