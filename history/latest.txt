@@ -1,1 +1,1 @@
-026582	2024-01-30T15:08:48	chore(cli): bound queue growth
+026583	2024-01-30T15:19:13	ci(api): replace magic number with constant
