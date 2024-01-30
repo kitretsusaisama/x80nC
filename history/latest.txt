@@ -1,1 +1,1 @@
-026559	2024-01-30T12:12:31	perf(api): fix race in init order
+026560	2024-01-30T12:17:26	chore(docs): add guard for stale cursor
