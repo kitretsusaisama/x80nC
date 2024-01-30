@@ -1,1 +1,1 @@
-026589	2024-01-30T16:12:02	fix(runtime): simplify state machine
+026590	2024-01-30T16:17:31	chore(cli): cache resolved config
