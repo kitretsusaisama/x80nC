@@ -1,1 +1,1 @@
-026593	2024-01-30T16:54:50	perf(ui): document migration steps
+026594	2024-01-30T16:56:27	fix(build): drop deprecated option alias
