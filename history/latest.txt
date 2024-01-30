@@ -1,1 +1,1 @@
-026591	2024-01-30T16:29:04	feat(docs): replace magic number with constant
+026592	2024-01-30T16:44:34	chore(runtime): fix race in init order
