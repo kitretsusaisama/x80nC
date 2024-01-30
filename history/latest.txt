@@ -1,1 +1,1 @@
-026588	2024-01-30T16:04:18	ci(core): split loader from parser
+026589	2024-01-30T16:12:02	fix(runtime): simplify state machine
