@@ -1,1 +1,1 @@
-026603	2024-01-30T18:20:20	style(api): drop deprecated option alias
+026604	2024-01-30T18:26:25	build(config): extract shared serializer
