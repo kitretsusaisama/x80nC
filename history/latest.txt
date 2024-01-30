@@ -1,1 +1,1 @@
-026609	2024-01-30T19:10:13	ci(runtime): bound queue growth
+026610	2024-01-30T19:17:17	fix(store): tighten input validation
