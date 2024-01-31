@@ -1,1 +1,1 @@
-026651	2024-01-31T20:01:37	feat(core): avoid double close
+026652	2024-01-31T20:16:05	fix(store): cache resolved config
