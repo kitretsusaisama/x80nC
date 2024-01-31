@@ -1,1 +1,1 @@
-026624	2024-01-31T14:02:44	docs(build): add compat shim
+026625	2024-01-31T14:23:49	ci(ui): add structured log fields
