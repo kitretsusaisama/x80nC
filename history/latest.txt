@@ -1,1 +1,1 @@
-026626	2024-01-31T14:38:01	style(core): harden path normalisation
+026627	2024-01-31T14:46:39	docs(cli): fix incorrect default
