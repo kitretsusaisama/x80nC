@@ -1,1 +1,1 @@
-026629	2024-01-31T15:04:23	feat(config): avoid double close
+026630	2024-01-31T15:20:50	ci(build): align naming with spec
