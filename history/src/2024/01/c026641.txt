@@ -1,0 +1,3 @@
+2024-01-31T18:01:18 feat(deps)
+feat(deps): reduce allocation in hot loop
+synthetic commit 26641/60000
