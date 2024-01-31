@@ -1,1 +1,1 @@
-026643	2024-01-31T18:37:50	feat(cli): fix incorrect default
+026644	2024-01-31T18:52:35	perf(config): normalise unicode input
