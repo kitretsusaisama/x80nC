@@ -1,1 +1,1 @@
-026660	2024-01-31T21:47:58	test(ui): extract shared serializer
+026661	2024-01-31T22:00:22	refactor(api): move constants to module
