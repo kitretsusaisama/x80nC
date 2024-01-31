@@ -1,1 +1,1 @@
-026658	2024-01-31T21:28:42	fix(docs): add bench for sort path
+026659	2024-01-31T21:40:18	chore(docs): surface parse errors early
