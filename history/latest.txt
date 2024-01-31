@@ -1,1 +1,1 @@
-026650	2024-01-31T19:42:34	docs(store): avoid double close
+026651	2024-01-31T20:01:37	feat(core): avoid double close
