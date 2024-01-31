@@ -1,1 +1,1 @@
-026642	2024-01-31T18:24:04	test(store): avoid double close
+026643	2024-01-31T18:37:50	feat(cli): fix incorrect default
