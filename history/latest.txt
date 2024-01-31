@@ -1,1 +1,1 @@
-026619	2024-01-31T13:22:23	ci(build): pin dependency range
+026620	2024-01-31T13:28:30	feat(deps): fix incorrect default
