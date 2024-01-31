@@ -1,1 +1,1 @@
-026633	2024-01-31T15:56:47	docs(build): shorten critical section
+026634	2024-01-31T16:09:51	perf(build): split loader from parser
