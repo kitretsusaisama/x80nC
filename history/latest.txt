@@ -1,1 +1,1 @@
-026665	2024-02-01T13:07:22	feat(docs): drop deprecated option alias
+026666	2024-02-01T14:51:11	perf(api): avoid double close
