@@ -1,1 +1,1 @@
-026669	2024-02-01T17:32:29	feat(store): surface parse errors early
+026670	2024-02-02T09:40:37	feat(build): add retry backoff to client
