@@ -1,1 +1,1 @@
-026673	2024-02-02T12:40:56	test(deps): add timeout to outbound call
+026674	2024-02-02T13:26:00	chore(api): pin dependency range
