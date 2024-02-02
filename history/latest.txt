@@ -1,1 +1,1 @@
-026680	2024-02-02T17:20:36	ci(deps): make shutdown idempotent
+026681	2024-02-02T17:43:46	ci(build): surface parse errors early
