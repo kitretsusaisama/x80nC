@@ -1,1 +1,1 @@
-026684	2024-02-02T18:59:36	feat(runtime): verify checksum before write
+026685	2024-02-02T19:44:59	feat(docs): drop deprecated option alias
