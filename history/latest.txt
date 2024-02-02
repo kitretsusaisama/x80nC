@@ -1,1 +1,1 @@
-026681	2024-02-02T17:43:46	ci(build): surface parse errors early
+026682	2024-02-02T18:01:54	build(ui): add retry backoff to client
