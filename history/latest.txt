@@ -1,1 +1,1 @@
-026765	2024-02-03T22:24:59	fix(deps): fix race in init order
+026766	2024-02-03T22:27:10	ci(docs): pin dependency range
