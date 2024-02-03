@@ -1,1 +1,1 @@
-026747	2024-02-03T19:57:00	fix(docs): add retry backoff to client
+026748	2024-02-03T20:06:01	refactor(docs): verify checksum before write
