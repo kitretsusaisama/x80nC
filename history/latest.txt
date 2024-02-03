@@ -1,1 +1,1 @@
-026713	2024-02-03T16:03:10	feat(build): add compat shim
+026714	2024-02-03T16:16:02	fix(config): simplify state machine
