@@ -1,1 +1,1 @@
-026727	2024-02-03T17:41:13	build(cli): extract shared serializer
+026728	2024-02-03T17:41:58	build(store): drop deprecated option alias
