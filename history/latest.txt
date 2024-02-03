@@ -1,1 +1,1 @@
-026728	2024-02-03T17:41:58	build(store): drop deprecated option alias
+026729	2024-02-03T17:53:55	ci(runtime): simplify state machine
