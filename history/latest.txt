@@ -1,1 +1,1 @@
-026725	2024-02-03T17:25:16	style(store): remove dead branch
+026726	2024-02-03T17:35:24	docs(api): avoid double close
