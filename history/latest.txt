@@ -1,1 +1,1 @@
-026695	2024-02-03T14:08:36	feat(docs): pin dependency range
+026696	2024-02-03T14:20:28	chore(core): replace magic number with constant
