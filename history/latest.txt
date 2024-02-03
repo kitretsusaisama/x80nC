@@ -1,1 +1,1 @@
-026757	2024-02-03T21:07:09	docs(runtime): add compat shim
+026758	2024-02-03T21:18:59	build(runtime): shorten critical section
