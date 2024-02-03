@@ -1,1 +1,1 @@
-026746	2024-02-03T19:55:53	fix(build): fix race in init order
+026747	2024-02-03T19:57:00	fix(docs): add retry backoff to client
