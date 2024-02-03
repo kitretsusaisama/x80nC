@@ -1,1 +1,1 @@
-026759	2024-02-03T21:26:58	fix(deps): avoid double close
+026760	2024-02-03T21:36:20	chore(docs): align naming with spec
