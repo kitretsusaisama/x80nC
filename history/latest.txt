@@ -1,1 +1,1 @@
-026701	2024-02-03T14:45:53	chore(api): remove dead branch
+026702	2024-02-03T14:53:48	feat(core): verify checksum before write
