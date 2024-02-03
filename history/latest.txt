@@ -1,1 +1,1 @@
-026714	2024-02-03T16:16:02	fix(config): simplify state machine
+026715	2024-02-03T16:18:07	style(store): align naming with spec
