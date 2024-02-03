@@ -1,1 +1,1 @@
-026688	2024-02-03T13:20:03	feat(config): collapse duplicate helpers
+026689	2024-02-03T13:26:03	refactor(core): guard against empty payload
