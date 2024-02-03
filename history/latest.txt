@@ -1,1 +1,1 @@
-026726	2024-02-03T17:35:24	docs(api): avoid double close
+026727	2024-02-03T17:41:13	build(cli): extract shared serializer
