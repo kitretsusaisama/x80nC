@@ -1,1 +1,1 @@
-026692	2024-02-03T13:51:11	refactor(store): extract shared serializer
+026693	2024-02-03T13:59:59	perf(docs): fix incorrect default
