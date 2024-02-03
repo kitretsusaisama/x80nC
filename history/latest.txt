@@ -1,1 +1,1 @@
-026703	2024-02-03T14:56:27	feat(docs): shorten critical section
+026704	2024-02-03T15:06:55	refactor(docs): make shutdown idempotent
