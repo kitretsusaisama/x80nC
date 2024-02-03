@@ -1,1 +1,1 @@
-026753	2024-02-03T20:34:09	perf(api): add compat shim
+026754	2024-02-03T20:45:39	refactor(deps): replace magic number with constant
