@@ -1,1 +1,1 @@
-026719	2024-02-03T16:44:12	fix(store): clean up unused imports
+026720	2024-02-03T16:57:02	fix(config): replace magic number with constant
