@@ -1,1 +1,1 @@
-026734	2024-02-03T18:38:54	chore(core): cache resolved config
+026735	2024-02-03T18:45:03	feat(store): add compat shim
