@@ -1,1 +1,1 @@
-026691	2024-02-03T13:43:42	ci(core): guard against empty payload
+026692	2024-02-03T13:51:11	refactor(store): extract shared serializer
