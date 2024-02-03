@@ -1,1 +1,1 @@
-026744	2024-02-03T19:44:55	test(core): bound queue growth
+026745	2024-02-03T19:55:00	refactor(build): add guard for stale cursor
