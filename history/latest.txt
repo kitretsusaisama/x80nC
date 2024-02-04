@@ -1,1 +1,1 @@
-026802	2024-02-04T17:28:54	refactor(ui): document migration steps
+026803	2024-02-04T17:32:21	fix(runtime): add integration fixture
