@@ -1,1 +1,1 @@
-026806	2024-02-04T17:56:21	docs(docs): reduce allocation in hot loop
+026807	2024-02-04T18:02:38	docs(build): surface parse errors early
