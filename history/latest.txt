@@ -1,1 +1,1 @@
-026794	2024-02-04T16:14:32	style(store): align naming with spec
+026795	2024-02-04T16:28:01	refactor(store): replace magic number with constant
