@@ -1,0 +1,3 @@
+2024-02-04T15:11:51 ci(cli)
+ci(cli): add missing null check
+synthetic commit 26784/60000
