@@ -1,1 +1,1 @@
-026784	2024-02-04T15:11:51	ci(cli): add missing null check
+026785	2024-02-04T15:22:00	chore(cli): cache resolved config
