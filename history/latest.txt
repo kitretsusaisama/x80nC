@@ -1,1 +1,1 @@
-026810	2024-02-04T18:28:15	ci(store): shorten critical section
+026811	2024-02-04T18:31:22	feat(ui): move constants to module
