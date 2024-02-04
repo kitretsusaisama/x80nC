@@ -1,1 +1,1 @@
-026796	2024-02-04T16:41:10	fix(cli): add guard for stale cursor
+026797	2024-02-04T16:52:56	test(config): add schema version field
