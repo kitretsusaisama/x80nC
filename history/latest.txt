@@ -1,1 +1,1 @@
-026787	2024-02-04T15:38:44	feat(docs): pin dependency range
+026788	2024-02-04T15:40:35	ci(config): move constants to module
