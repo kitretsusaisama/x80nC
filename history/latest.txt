@@ -1,1 +1,1 @@
-026768	2024-02-04T13:01:54	perf(build): add schema version field
+026769	2024-02-04T13:05:19	perf(core): fix off-by-one in pagination
