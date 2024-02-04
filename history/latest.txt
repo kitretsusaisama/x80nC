@@ -1,1 +1,1 @@
-026825	2024-02-04T20:05:17	build(config): align naming with spec
+026826	2024-02-04T20:11:13	style(ui): avoid double close
