@@ -1,1 +1,1 @@
-026782	2024-02-04T15:00:21	refactor(ui): collapse duplicate helpers
+026783	2024-02-04T15:02:55	style(store): split loader from parser
