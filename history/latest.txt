@@ -1,1 +1,1 @@
-026788	2024-02-04T15:40:35	ci(config): move constants to module
+026789	2024-02-04T15:44:18	fix(ui): document migration steps
