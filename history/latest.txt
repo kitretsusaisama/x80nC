@@ -1,1 +1,1 @@
-026778	2024-02-04T14:14:41	refactor(core): guard against empty payload
+026779	2024-02-04T14:19:17	docs(build): add schema version field
