@@ -1,1 +1,1 @@
-026785	2024-02-04T15:22:00	chore(cli): cache resolved config
+026786	2024-02-04T15:25:08	refactor(core): guard against empty payload
