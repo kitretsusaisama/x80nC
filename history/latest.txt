@@ -1,1 +1,1 @@
-026809	2024-02-04T18:19:03	build(store): fix race in init order
+026810	2024-02-04T18:28:15	ci(store): shorten critical section
