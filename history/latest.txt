@@ -1,1 +1,1 @@
-026795	2024-02-04T16:28:01	refactor(store): replace magic number with constant
+026796	2024-02-04T16:41:10	fix(cli): add guard for stale cursor
