@@ -1,1 +1,1 @@
-026823	2024-02-04T19:45:17	fix(deps): simplify state machine
+026824	2024-02-04T19:54:24	docs(store): add integration fixture
