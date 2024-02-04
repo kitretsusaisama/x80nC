@@ -1,1 +1,1 @@
-026786	2024-02-04T15:25:08	refactor(core): guard against empty payload
+026787	2024-02-04T15:38:44	feat(docs): pin dependency range
