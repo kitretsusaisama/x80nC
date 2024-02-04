@@ -1,1 +1,1 @@
-026790	2024-02-04T15:48:57	test(build): cache resolved config
+026791	2024-02-04T15:51:09	chore(deps): add regression test for parser
