@@ -1,1 +1,1 @@
-026772	2024-02-04T13:19:15	ci(core): add schema version field
+026773	2024-02-04T13:32:54	build(ui): cache resolved config
