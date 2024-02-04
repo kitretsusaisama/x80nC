@@ -1,1 +1,1 @@
-026814	2024-02-04T18:46:10	style(config): split loader from parser
+026815	2024-02-04T18:55:18	style(config): surface parse errors early
