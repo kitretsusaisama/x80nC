@@ -1,0 +1,3 @@
+2024-02-04T14:01:58 feat(core)
+feat(core): avoid double close
+synthetic commit 26777/60000

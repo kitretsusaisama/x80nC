@@ -1,1 +1,1 @@
-026776	2024-02-04T13:53:46	docs(core): document error codes
+026777	2024-02-04T14:01:58	feat(core): avoid double close
