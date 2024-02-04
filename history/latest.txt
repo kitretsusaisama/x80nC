@@ -1,1 +1,1 @@
-026820	2024-02-04T19:25:46	feat(docs): surface parse errors early
+026821	2024-02-04T19:33:16	perf(core): verify checksum before write
