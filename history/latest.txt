@@ -1,1 +1,1 @@
-026818	2024-02-04T19:11:08	feat(ui): surface parse errors early
+026819	2024-02-04T19:21:54	ci(store): replace magic number with constant
