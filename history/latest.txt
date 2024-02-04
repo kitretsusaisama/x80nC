@@ -1,1 +1,1 @@
-026793	2024-02-04T16:06:47	style(deps): add schema version field
+026794	2024-02-04T16:14:32	style(store): align naming with spec
