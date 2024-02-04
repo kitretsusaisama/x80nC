@@ -1,1 +1,1 @@
-026819	2024-02-04T19:21:54	ci(store): replace magic number with constant
+026820	2024-02-04T19:25:46	feat(docs): surface parse errors early
