@@ -1,1 +1,1 @@
-026777	2024-02-04T14:01:58	feat(core): avoid double close
+026778	2024-02-04T14:14:41	refactor(core): guard against empty payload
