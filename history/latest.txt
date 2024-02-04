@@ -1,1 +1,1 @@
-026830	2024-02-04T20:31:09	feat(build): harden path normalisation
+026831	2024-02-04T20:36:28	feat(cli): pin dependency range
