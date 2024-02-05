@@ -1,1 +1,1 @@
-026896	2024-02-05T16:05:14	feat(config): harden path normalisation
+026897	2024-02-05T16:09:11	build(config): move constants to module
