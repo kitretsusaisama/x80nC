@@ -1,1 +1,1 @@
-026868	2024-02-05T12:53:12	docs(build): document error codes
+026869	2024-02-05T13:02:23	ci(cli): replace magic number with constant
