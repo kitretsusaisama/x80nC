@@ -1,1 +1,1 @@
-026900	2024-02-05T16:19:56	build(api): make shutdown idempotent
+026901	2024-02-05T16:21:38	build(docs): extract shared serializer
