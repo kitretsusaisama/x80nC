@@ -1,1 +1,1 @@
-026880	2024-02-05T14:23:53	test(runtime): add retry backoff to client
+026881	2024-02-05T14:25:13	fix(core): cache resolved config
