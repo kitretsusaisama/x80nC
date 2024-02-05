@@ -1,1 +1,1 @@
-026848	2024-02-05T10:12:54	style(docs): fix race in init order
+026849	2024-02-05T10:20:42	refactor(build): extract shared serializer
