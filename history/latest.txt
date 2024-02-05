@@ -1,1 +1,1 @@
-026858	2024-02-05T11:20:31	chore(ui): shorten critical section
+026859	2024-02-05T11:26:17	chore(cli): add missing null check
