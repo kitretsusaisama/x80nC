@@ -1,1 +1,1 @@
-026888	2024-02-05T15:05:03	docs(config): verify checksum before write
+026889	2024-02-05T15:17:30	ci(cli): add compat shim
