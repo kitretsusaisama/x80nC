@@ -1,1 +1,1 @@
-026917	2024-02-05T17:52:11	build(build): verify checksum before write
+026918	2024-02-05T18:03:39	build(cli): replace magic number with constant
