@@ -1,1 +1,1 @@
-026886	2024-02-05T14:59:12	fix(runtime): shorten critical section
+026887	2024-02-05T15:01:47	feat(cli): batch writes before flush
