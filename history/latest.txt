@@ -1,1 +1,1 @@
-026885	2024-02-05T14:49:24	chore(docs): simplify state machine
+026886	2024-02-05T14:59:12	fix(runtime): shorten critical section
