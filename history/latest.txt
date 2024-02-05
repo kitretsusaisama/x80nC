@@ -1,1 +1,1 @@
-026877	2024-02-05T14:02:22	ci(config): fix incorrect default
+026878	2024-02-05T14:05:41	perf(deps): normalise unicode input
