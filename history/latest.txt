@@ -1,1 +1,1 @@
-026863	2024-02-05T12:00:07	refactor(api): add timeout to outbound call
+026864	2024-02-05T12:12:02	build(store): document error codes
