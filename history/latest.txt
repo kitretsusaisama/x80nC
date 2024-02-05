@@ -1,1 +1,1 @@
-026855	2024-02-05T10:57:39	test(cli): add compat shim
+026856	2024-02-05T11:03:20	perf(deps): add missing null check
