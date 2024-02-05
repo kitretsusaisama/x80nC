@@ -1,1 +1,1 @@
-026874	2024-02-05T13:44:23	ci(api): avoid double close
+026875	2024-02-05T13:49:08	perf(store): make shutdown idempotent
