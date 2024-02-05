@@ -1,1 +1,1 @@
-026904	2024-02-05T16:35:20	feat(core): replace magic number with constant
+026905	2024-02-05T16:45:03	fix(build): add missing null check
