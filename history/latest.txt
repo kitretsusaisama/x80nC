@@ -1,1 +1,1 @@
-026915	2024-02-05T17:46:23	style(deps): document migration steps
+026916	2024-02-05T17:47:49	chore(deps): replace magic number with constant
