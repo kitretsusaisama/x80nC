@@ -1,0 +1,3 @@
+2024-02-05T16:28:46 refactor(deps)
+refactor(deps): reduce allocation in hot loop
+synthetic commit 26902/60000
