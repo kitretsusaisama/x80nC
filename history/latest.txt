@@ -1,1 +1,1 @@
-026875	2024-02-05T13:49:08	perf(store): make shutdown idempotent
+026876	2024-02-05T13:52:41	feat(store): tighten input validation
