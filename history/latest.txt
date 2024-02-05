@@ -1,1 +1,1 @@
-026869	2024-02-05T13:02:23	ci(cli): replace magic number with constant
+026870	2024-02-05T13:14:52	refactor(cli): move constants to module
