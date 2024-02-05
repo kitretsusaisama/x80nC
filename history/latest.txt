@@ -1,1 +1,1 @@
-026866	2024-02-05T12:35:46	perf(build): fix off-by-one in pagination
+026867	2024-02-05T12:44:10	build(ui): drop deprecated option alias
