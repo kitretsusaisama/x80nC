@@ -1,1 +1,1 @@
-026852	2024-02-05T10:41:13	test(config): collapse duplicate helpers
+026853	2024-02-05T10:53:01	feat(store): surface parse errors early
