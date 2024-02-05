@@ -1,1 +1,1 @@
-026859	2024-02-05T11:26:17	chore(cli): add missing null check
+026860	2024-02-05T11:34:03	style(cli): add missing null check
