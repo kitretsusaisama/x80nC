@@ -1,1 +1,1 @@
-026881	2024-02-05T14:25:13	fix(core): cache resolved config
+026882	2024-02-05T14:33:55	fix(ui): batch writes before flush
