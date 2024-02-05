@@ -1,0 +1,3 @@
+2024-02-05T16:35:20 feat(core)
+feat(core): replace magic number with constant
+synthetic commit 26904/60000
