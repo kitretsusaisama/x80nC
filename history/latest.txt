@@ -1,1 +1,1 @@
-026876	2024-02-05T13:52:41	feat(store): tighten input validation
+026877	2024-02-05T14:02:22	ci(config): fix incorrect default
