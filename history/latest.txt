@@ -1,1 +1,1 @@
-026892	2024-02-05T15:35:33	refactor(deps): tighten input validation
+026893	2024-02-05T15:48:00	docs(api): add missing null check
