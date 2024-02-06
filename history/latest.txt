@@ -1,1 +1,1 @@
-026935	2024-02-06T17:22:07	refactor(build): drop deprecated option alias
+026936	2024-02-06T18:09:04	fix(config): fix off-by-one in pagination
