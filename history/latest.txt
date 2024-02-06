@@ -1,1 +1,1 @@
-026925	2024-02-06T13:05:35	chore(store): add compat shim
+026926	2024-02-06T13:45:52	feat(deps): surface parse errors early
