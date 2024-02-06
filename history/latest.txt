@@ -1,1 +1,1 @@
-026926	2024-02-06T13:45:52	feat(deps): surface parse errors early
+026927	2024-02-06T14:06:37	ci(build): document error codes
