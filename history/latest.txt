@@ -1,1 +1,1 @@
-026919	2024-02-06T10:08:52	style(api): add guard for stale cursor
+026920	2024-02-06T10:12:52	docs(store): surface parse errors early
