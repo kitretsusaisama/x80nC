@@ -1,1 +1,1 @@
-026922	2024-02-06T11:39:23	chore(core): simplify state machine
+026923	2024-02-06T12:25:40	feat(store): add schema version field
