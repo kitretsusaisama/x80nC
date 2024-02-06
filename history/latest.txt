@@ -1,1 +1,1 @@
-026938	2024-02-06T18:42:05	feat(api): add regression test for parser
+026939	2024-02-06T18:56:04	fix(config): add retry backoff to client
