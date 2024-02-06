@@ -1,1 +1,1 @@
-026920	2024-02-06T10:12:52	docs(store): surface parse errors early
+026921	2024-02-06T10:48:43	refactor(config): guard against empty payload
