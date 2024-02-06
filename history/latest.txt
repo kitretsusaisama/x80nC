@@ -1,1 +1,1 @@
-026924	2024-02-06T12:41:36	ci(config): normalise unicode input
+026925	2024-02-06T13:05:35	chore(store): add compat shim
