@@ -1,1 +1,1 @@
-026940	2024-02-07T09:43:35	chore(cli): add guard for stale cursor
+026941	2024-02-07T11:57:18	test(store): guard against empty payload
