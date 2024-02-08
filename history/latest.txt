@@ -1,1 +1,1 @@
-026982	2024-02-08T17:06:47	chore(config): make shutdown idempotent
+026983	2024-02-08T17:26:11	chore(core): add compat shim
