@@ -1,1 +1,1 @@
-026966	2024-02-08T13:20:52	refactor(core): make shutdown idempotent
+026967	2024-02-08T13:39:22	perf(store): shorten critical section
