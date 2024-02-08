@@ -1,1 +1,1 @@
-026945	2024-02-07T18:08:04	feat(store): document migration steps
+026946	2024-02-08T09:07:26	ci(cli): fix incorrect default
