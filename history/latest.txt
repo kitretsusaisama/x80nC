@@ -1,1 +1,1 @@
-026947	2024-02-08T09:15:33	chore(core): make shutdown idempotent
+026948	2024-02-08T09:19:53	test(runtime): shorten critical section
