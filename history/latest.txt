@@ -1,1 +1,1 @@
-026968	2024-02-08T13:44:03	fix(api): add schema version field
+026969	2024-02-08T14:02:55	perf(build): add retry backoff to client
