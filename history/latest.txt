@@ -1,1 +1,1 @@
-026989	2024-02-08T18:19:57	chore(core): move constants to module
+026990	2024-02-08T18:35:59	test(ui): drop deprecated option alias
