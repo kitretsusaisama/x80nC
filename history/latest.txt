@@ -1,1 +1,1 @@
-026980	2024-02-08T16:42:35	test(cli): batch writes before flush
+026981	2024-02-08T17:04:48	refactor(store): add regression test for parser
