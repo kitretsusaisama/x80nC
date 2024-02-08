@@ -1,1 +1,1 @@
-026990	2024-02-08T18:35:59	test(ui): drop deprecated option alias
+026991	2024-02-08T18:45:47	chore(cli): cache resolved config
