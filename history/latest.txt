@@ -1,1 +1,1 @@
-026946	2024-02-08T09:07:26	ci(cli): fix incorrect default
+026947	2024-02-08T09:15:33	chore(core): make shutdown idempotent

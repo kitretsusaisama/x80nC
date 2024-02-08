@@ -1,0 +1,3 @@
+2024-02-08T09:15:33 chore(core)
+chore(core): make shutdown idempotent
+synthetic commit 26947/60000
