@@ -1,1 +1,1 @@
-026979	2024-02-08T16:35:53	test(cli): shorten critical section
+026980	2024-02-08T16:42:35	test(cli): batch writes before flush
