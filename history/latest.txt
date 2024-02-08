@@ -1,1 +1,1 @@
-026954	2024-02-08T10:44:47	feat(config): make shutdown idempotent
+026955	2024-02-08T10:51:04	style(api): document error codes
