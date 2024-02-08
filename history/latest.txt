@@ -1,1 +1,1 @@
-026985	2024-02-08T17:30:10	style(build): replace magic number with constant
+026986	2024-02-08T17:40:46	fix(ui): add missing null check
