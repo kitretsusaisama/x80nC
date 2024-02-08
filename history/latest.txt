@@ -1,1 +1,1 @@
-026962	2024-02-08T12:16:08	ci(api): avoid double close
+026963	2024-02-08T12:24:50	feat(ui): tighten input validation
