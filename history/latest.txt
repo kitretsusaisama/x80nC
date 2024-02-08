@@ -1,1 +1,1 @@
-026986	2024-02-08T17:40:46	fix(ui): add missing null check
+026987	2024-02-08T17:59:39	docs(core): verify checksum before write
