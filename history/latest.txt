@@ -1,1 +1,1 @@
-026991	2024-02-08T18:45:47	chore(cli): cache resolved config
+026992	2024-02-08T19:04:13	fix(deps): pin dependency range
