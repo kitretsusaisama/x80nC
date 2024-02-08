@@ -1,1 +1,1 @@
-026972	2024-02-08T14:46:00	perf(docs): surface parse errors early
+026973	2024-02-08T14:59:07	test(build): fix race in init order
