@@ -1,1 +1,1 @@
-026987	2024-02-08T17:59:39	docs(core): verify checksum before write
+026988	2024-02-08T18:03:52	ci(store): stabilise ordering of results
