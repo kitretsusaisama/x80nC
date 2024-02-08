@@ -1,1 +1,1 @@
-026967	2024-02-08T13:39:22	perf(store): shorten critical section
+026968	2024-02-08T13:44:03	fix(api): add schema version field
