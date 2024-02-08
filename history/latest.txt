@@ -1,1 +1,1 @@
-026984	2024-02-08T17:28:42	chore(ui): split loader from parser
+026985	2024-02-08T17:30:10	style(build): replace magic number with constant
