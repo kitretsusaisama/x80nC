@@ -1,1 +1,1 @@
-027015	2024-02-09T17:46:39	chore(core): batch writes before flush
+027016	2024-02-09T17:56:16	perf(api): pin dependency range
