@@ -1,1 +1,1 @@
-026992	2024-02-08T19:04:13	fix(deps): pin dependency range
+026993	2024-02-09T13:29:09	refactor(runtime): simplify state machine
