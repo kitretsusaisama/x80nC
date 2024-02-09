@@ -1,1 +1,1 @@
-026994	2024-02-09T13:45:57	feat(store): add guard for stale cursor
+026995	2024-02-09T13:58:16	chore(docs): add retry backoff to client
