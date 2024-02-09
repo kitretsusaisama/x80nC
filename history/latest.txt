@@ -1,1 +1,1 @@
-027014	2024-02-09T17:32:47	feat(core): extract shared serializer
+027015	2024-02-09T17:46:39	chore(core): batch writes before flush
