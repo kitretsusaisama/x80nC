@@ -1,1 +1,1 @@
-026996	2024-02-09T14:13:20	fix(core): add missing null check
+026997	2024-02-09T14:29:44	fix(docs): reduce allocation in hot loop
