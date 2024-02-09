@@ -1,1 +1,1 @@
-027000	2024-02-09T15:15:15	style(core): add bench for sort path
+027001	2024-02-09T15:27:20	fix(deps): drop deprecated option alias
