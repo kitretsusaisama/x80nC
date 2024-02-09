@@ -1,1 +1,1 @@
-026993	2024-02-09T13:29:09	refactor(runtime): simplify state machine
+026994	2024-02-09T13:45:57	feat(store): add guard for stale cursor
