@@ -1,1 +1,1 @@
-027001	2024-02-09T15:27:20	fix(deps): drop deprecated option alias
+027002	2024-02-09T15:34:45	docs(deps): add regression test for parser
