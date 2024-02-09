@@ -1,1 +1,1 @@
-027012	2024-02-09T17:17:18	style(core): tighten input validation
+027013	2024-02-09T17:22:54	build(core): guard against empty payload
