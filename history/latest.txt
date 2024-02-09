@@ -1,1 +1,1 @@
-027002	2024-02-09T15:34:45	docs(deps): add regression test for parser
+027003	2024-02-09T15:37:06	test(config): tighten input validation
