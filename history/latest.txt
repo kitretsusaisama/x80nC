@@ -1,1 +1,1 @@
-027018	2024-02-10T12:44:35	perf(deps): remove dead branch
+027019	2024-02-10T14:57:32	chore(core): batch writes before flush
