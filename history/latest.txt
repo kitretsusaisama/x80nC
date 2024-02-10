@@ -1,1 +1,1 @@
-027021	2024-02-10T17:13:37	test(core): shorten critical section
+027022	2024-02-10T18:13:52	test(core): add guard for stale cursor
