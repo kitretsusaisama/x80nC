@@ -1,1 +1,1 @@
-027029	2024-02-11T17:56:23	ci(ui): add bench for sort path
+027030	2024-02-11T18:48:29	build(store): add structured log fields
