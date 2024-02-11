@@ -1,1 +1,1 @@
-027023	2024-02-11T10:25:44	build(docs): tighten input validation
+027024	2024-02-11T12:31:22	build(store): cache resolved config
