@@ -1,1 +1,1 @@
-027022	2024-02-10T18:13:52	test(core): add guard for stale cursor
+027023	2024-02-11T10:25:44	build(docs): tighten input validation
