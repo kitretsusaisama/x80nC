@@ -1,0 +1,3 @@
+2024-02-12T15:51:55 ci(core)
+ci(core): reduce allocation in hot loop
+synthetic commit 27066/60000
