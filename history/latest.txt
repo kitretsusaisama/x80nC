@@ -1,1 +1,1 @@
-027037	2024-02-12T12:01:07	fix(runtime): avoid double close
+027038	2024-02-12T12:08:48	test(cli): add structured log fields
