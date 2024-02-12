@@ -1,1 +1,1 @@
-027031	2024-02-11T20:57:19	docs(docs): move constants to module
+027032	2024-02-12T11:32:29	test(cli): add regression test for parser
