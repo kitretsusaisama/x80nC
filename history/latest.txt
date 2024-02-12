@@ -1,1 +1,1 @@
-027050	2024-02-12T13:54:15	test(deps): add structured log fields
+027051	2024-02-12T14:05:03	perf(store): reduce allocation in hot loop
