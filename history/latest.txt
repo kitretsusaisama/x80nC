@@ -1,1 +1,1 @@
-027082	2024-02-12T18:20:45	perf(cli): add missing null check
+027083	2024-02-12T18:24:15	perf(cli): add structured log fields
