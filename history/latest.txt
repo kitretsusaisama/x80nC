@@ -1,1 +1,1 @@
-027066	2024-02-12T15:51:55	ci(core): reduce allocation in hot loop
+027067	2024-02-12T15:58:53	chore(runtime): add missing null check
