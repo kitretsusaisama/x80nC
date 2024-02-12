@@ -1,1 +1,1 @@
-027032	2024-02-12T11:32:29	test(cli): add regression test for parser
+027033	2024-02-12T11:34:02	docs(cli): add guard for stale cursor
