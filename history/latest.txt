@@ -1,1 +1,1 @@
-027158	2024-02-13T17:55:18	feat(cli): move constants to module
+027159	2024-02-13T18:05:25	ci(core): shorten critical section
