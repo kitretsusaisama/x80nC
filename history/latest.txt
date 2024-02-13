@@ -1,1 +1,1 @@
-027131	2024-02-13T14:07:33	refactor(store): add guard for stale cursor
+027132	2024-02-13T14:23:54	perf(deps): document error codes
