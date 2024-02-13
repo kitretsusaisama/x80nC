@@ -1,1 +1,1 @@
-027129	2024-02-13T13:44:53	feat(api): drop deprecated option alias
+027130	2024-02-13T13:50:40	chore(api): replace magic number with constant
