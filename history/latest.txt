@@ -1,1 +1,1 @@
-027144	2024-02-13T16:17:36	feat(store): align naming with spec
+027145	2024-02-13T16:20:09	fix(core): add guard for stale cursor
