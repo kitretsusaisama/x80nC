@@ -1,1 +1,1 @@
-027108	2024-02-13T10:41:36	build(ui): document error codes
+027109	2024-02-13T10:42:46	feat(api): surface parse errors early
