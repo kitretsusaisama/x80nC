@@ -1,1 +1,1 @@
-027117	2024-02-13T11:51:50	feat(ui): avoid double close
+027118	2024-02-13T12:05:52	build(cli): add retry backoff to client
