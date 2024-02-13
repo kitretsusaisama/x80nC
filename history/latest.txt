@@ -1,1 +1,1 @@
-027102	2024-02-13T09:41:05	ci(build): batch writes before flush
+027103	2024-02-13T09:49:43	build(docs): extract shared serializer
