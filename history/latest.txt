@@ -1,1 +1,1 @@
-027114	2024-02-13T11:18:51	style(build): add retry backoff to client
+027115	2024-02-13T11:29:08	style(cli): add structured log fields
