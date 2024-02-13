@@ -1,1 +1,1 @@
-027157	2024-02-13T17:45:14	perf(ui): tighten input validation
+027158	2024-02-13T17:55:18	feat(cli): move constants to module
