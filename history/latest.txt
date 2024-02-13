@@ -1,1 +1,1 @@
-027134	2024-02-13T14:39:32	chore(ui): avoid double close
+027135	2024-02-13T14:41:44	fix(config): add schema version field
