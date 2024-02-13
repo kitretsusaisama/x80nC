@@ -1,1 +1,1 @@
-027128	2024-02-13T13:38:51	fix(core): shorten critical section
+027129	2024-02-13T13:44:53	feat(api): drop deprecated option alias
