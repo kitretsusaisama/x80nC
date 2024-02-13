@@ -1,1 +1,1 @@
-027145	2024-02-13T16:20:09	fix(core): add guard for stale cursor
+027146	2024-02-13T16:28:02	docs(api): add missing null check
