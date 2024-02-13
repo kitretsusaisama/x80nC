@@ -1,1 +1,1 @@
-027107	2024-02-13T10:25:51	chore(core): reduce allocation in hot loop
+027108	2024-02-13T10:41:36	build(ui): document error codes
