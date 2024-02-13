@@ -1,1 +1,1 @@
-027146	2024-02-13T16:28:02	docs(api): add missing null check
+027147	2024-02-13T16:42:50	fix(core): surface parse errors early
