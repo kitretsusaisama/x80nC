@@ -1,0 +1,3 @@
+2024-02-13T12:49:13 chore(core)
+chore(core): verify checksum before write
+synthetic commit 27123/60000
