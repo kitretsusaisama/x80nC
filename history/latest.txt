@@ -1,1 +1,1 @@
-027174	2024-02-14T18:16:10	perf(cli): move constants to module
+027175	2024-02-14T18:45:45	refactor(runtime): surface parse errors early
