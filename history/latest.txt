@@ -1,1 +1,1 @@
-027169	2024-02-13T19:36:25	ci(deps): guard against empty payload
+027170	2024-02-14T09:47:15	build(cli): document error codes
