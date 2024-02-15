@@ -1,1 +1,1 @@
-027207	2024-02-15T15:12:32	ci(store): avoid double close
+027208	2024-02-15T15:16:58	feat(api): simplify state machine
