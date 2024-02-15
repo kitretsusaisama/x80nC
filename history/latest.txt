@@ -1,1 +1,1 @@
-027223	2024-02-15T16:43:51	feat(config): add compat shim
+027224	2024-02-15T16:46:13	fix(store): align naming with spec
