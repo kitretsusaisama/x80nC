@@ -1,1 +1,1 @@
-027242	2024-02-15T18:34:49	chore(deps): replace magic number with constant
+027243	2024-02-15T18:36:25	build(api): add missing null check
