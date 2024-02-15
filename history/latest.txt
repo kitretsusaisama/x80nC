@@ -1,1 +1,1 @@
-027176	2024-02-15T12:15:03	chore(cli): stabilise ordering of results
+027177	2024-02-15T12:17:06	perf(store): pin dependency range
