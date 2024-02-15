@@ -1,1 +1,1 @@
-027240	2024-02-15T18:17:40	perf(runtime): batch writes before flush
+027241	2024-02-15T18:25:48	chore(core): drop deprecated option alias
