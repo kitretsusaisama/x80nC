@@ -1,1 +1,1 @@
-027180	2024-02-15T12:37:57	ci(store): shorten critical section
+027181	2024-02-15T12:48:54	docs(runtime): drop deprecated option alias
