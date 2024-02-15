@@ -1,1 +1,1 @@
-027222	2024-02-15T16:33:04	perf(config): extract shared serializer
+027223	2024-02-15T16:43:51	feat(config): add compat shim
