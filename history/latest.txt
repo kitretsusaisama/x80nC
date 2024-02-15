@@ -1,1 +1,1 @@
-027228	2024-02-15T17:02:09	test(store): document error codes
+027229	2024-02-15T17:08:33	docs(api): surface parse errors early
