@@ -1,1 +1,1 @@
-027198	2024-02-15T14:18:44	feat(cli): document migration steps
+027199	2024-02-15T14:28:32	feat(deps): add compat shim
