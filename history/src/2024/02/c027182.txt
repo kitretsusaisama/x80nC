@@ -1,0 +1,3 @@
+2024-02-15T12:50:28 fix(build)
+fix(build): extract shared serializer
+synthetic commit 27182/60000
