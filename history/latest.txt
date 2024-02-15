@@ -1,1 +1,1 @@
-027205	2024-02-15T15:07:08	docs(build): align naming with spec
+027206	2024-02-15T15:08:59	chore(ui): verify checksum before write
