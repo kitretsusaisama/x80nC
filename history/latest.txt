@@ -1,1 +1,1 @@
-027177	2024-02-15T12:17:06	perf(store): pin dependency range
+027178	2024-02-15T12:25:08	test(api): verify checksum before write
