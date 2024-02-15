@@ -1,1 +1,1 @@
-027192	2024-02-15T13:51:58	ci(ui): avoid double close
+027193	2024-02-15T13:53:23	style(core): drop deprecated option alias
