@@ -1,1 +1,1 @@
-027218	2024-02-15T16:16:13	test(build): add schema version field
+027219	2024-02-15T16:19:39	build(cli): add compat shim
