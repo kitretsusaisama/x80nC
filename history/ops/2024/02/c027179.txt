@@ -1,0 +1,3 @@
+2024-02-15T12:30:42 chore(cli)
+chore(cli): drop deprecated option alias
+synthetic commit 27179/60000
