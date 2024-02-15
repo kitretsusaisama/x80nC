@@ -1,1 +1,1 @@
-027194	2024-02-15T13:54:54	style(config): collapse duplicate helpers
+027195	2024-02-15T14:01:26	chore(api): add guard for stale cursor
