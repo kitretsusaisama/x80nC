@@ -1,1 +1,1 @@
-027241	2024-02-15T18:25:48	chore(core): drop deprecated option alias
+027242	2024-02-15T18:34:49	chore(deps): replace magic number with constant
