@@ -1,0 +1,3 @@
+2024-02-15T13:51:58 ci(ui)
+ci(ui): avoid double close
+synthetic commit 27192/60000
