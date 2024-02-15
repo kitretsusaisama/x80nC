@@ -1,1 +1,1 @@
-027229	2024-02-15T17:08:33	docs(api): surface parse errors early
+027230	2024-02-15T17:19:34	docs(store): fix off-by-one in pagination
