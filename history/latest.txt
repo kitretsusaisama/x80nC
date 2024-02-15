@@ -1,1 +1,1 @@
-027236	2024-02-15T17:48:10	test(store): add missing null check
+027237	2024-02-15T17:55:14	style(cli): extract shared serializer
