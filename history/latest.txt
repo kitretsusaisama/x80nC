@@ -1,1 +1,1 @@
-027184	2024-02-15T13:04:18	feat(build): bound queue growth
+027185	2024-02-15T13:14:18	feat(runtime): surface parse errors early

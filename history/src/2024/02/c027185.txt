@@ -1,0 +1,3 @@
+2024-02-15T13:14:18 feat(runtime)
+feat(runtime): surface parse errors early
+synthetic commit 27185/60000
