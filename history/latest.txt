@@ -1,1 +1,1 @@
-027251	2024-02-16T19:18:30	refactor(ui): replace magic number with constant
+027252	2024-02-16T19:38:11	fix(core): align naming with spec
