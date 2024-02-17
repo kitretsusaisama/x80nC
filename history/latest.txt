@@ -1,1 +1,1 @@
-027259	2024-02-17T14:19:12	test(cli): batch writes before flush
+027260	2024-02-17T14:59:48	docs(core): add guard for stale cursor
