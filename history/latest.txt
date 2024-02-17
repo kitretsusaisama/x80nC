@@ -1,1 +1,1 @@
-027257	2024-02-17T13:33:28	fix(cli): harden path normalisation
+027258	2024-02-17T14:10:12	fix(deps): add integration fixture
