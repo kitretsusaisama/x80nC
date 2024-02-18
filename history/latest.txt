@@ -1,1 +1,1 @@
-027298	2024-02-18T18:09:15	test(ui): add integration fixture
+027299	2024-02-18T18:19:55	ci(runtime): add schema version field
