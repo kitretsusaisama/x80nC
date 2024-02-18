@@ -1,1 +1,1 @@
-027301	2024-02-18T18:41:01	test(store): pin dependency range
+027302	2024-02-18T18:53:21	feat(ui): batch writes before flush
