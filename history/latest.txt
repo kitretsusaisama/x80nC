@@ -1,1 +1,1 @@
-027304	2024-02-18T19:07:00	build(core): bound queue growth
+027305	2024-02-18T19:12:09	fix(runtime): batch writes before flush
