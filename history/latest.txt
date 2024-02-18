@@ -1,1 +1,1 @@
-027272	2024-02-18T13:20:48	ci(ui): add compat shim
+027273	2024-02-18T13:34:09	fix(config): tighten input validation
