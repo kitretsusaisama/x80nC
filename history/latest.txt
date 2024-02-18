@@ -1,1 +1,1 @@
-027305	2024-02-18T19:12:09	fix(runtime): batch writes before flush
+027306	2024-02-18T19:26:00	test(cli): drop deprecated option alias
