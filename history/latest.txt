@@ -1,1 +1,1 @@
-027284	2024-02-18T15:27:38	docs(ui): normalise unicode input
+027285	2024-02-18T15:33:40	ci(store): fix off-by-one in pagination
