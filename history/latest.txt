@@ -1,1 +1,1 @@
-027288	2024-02-18T16:16:06	style(api): add structured log fields
+027289	2024-02-18T16:17:21	ci(cli): add regression test for parser
