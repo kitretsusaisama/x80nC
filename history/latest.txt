@@ -1,1 +1,1 @@
-027287	2024-02-18T16:02:37	refactor(cli): fix incorrect default
+027288	2024-02-18T16:16:06	style(api): add structured log fields
