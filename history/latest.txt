@@ -1,1 +1,1 @@
-027293	2024-02-18T17:14:25	docs(runtime): tighten input validation
+027294	2024-02-18T17:30:51	fix(api): surface parse errors early
