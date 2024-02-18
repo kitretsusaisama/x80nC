@@ -1,1 +1,1 @@
-027319	2024-02-18T21:10:30	perf(core): shorten critical section
+027320	2024-02-18T21:26:39	refactor(store): replace magic number with constant
