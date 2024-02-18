@@ -1,1 +1,1 @@
-027315	2024-02-18T20:53:20	test(ui): make shutdown idempotent
+027316	2024-02-18T21:02:11	build(core): drop deprecated option alias
