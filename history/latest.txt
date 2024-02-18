@@ -1,1 +1,1 @@
-027323	2024-02-18T21:55:56	style(build): surface parse errors early
+027324	2024-02-18T22:11:58	feat(store): fix incorrect default
