@@ -1,1 +1,1 @@
-027327	2024-02-19T13:32:32	test(store): add regression test for parser
+027328	2024-02-19T13:35:03	perf(store): extract shared serializer
