@@ -1,1 +1,1 @@
-027329	2024-02-19T13:49:44	style(deps): cache resolved config
+027330	2024-02-19T13:56:07	feat(cli): verify checksum before write
