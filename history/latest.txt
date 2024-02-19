@@ -1,1 +1,1 @@
-027350	2024-02-19T16:52:18	ci(docs): add integration fixture
+027351	2024-02-19T16:57:45	docs(docs): move constants to module
