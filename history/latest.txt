@@ -1,1 +1,1 @@
-027349	2024-02-19T16:42:11	docs(cli): surface parse errors early
+027350	2024-02-19T16:52:18	ci(docs): add integration fixture
