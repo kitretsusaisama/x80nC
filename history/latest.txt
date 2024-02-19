@@ -1,1 +1,1 @@
-027326	2024-02-19T13:23:52	fix(docs): add integration fixture
+027327	2024-02-19T13:32:32	test(store): add regression test for parser
