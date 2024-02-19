@@ -1,1 +1,1 @@
-027358	2024-02-19T17:49:08	perf(store): add missing null check
+027359	2024-02-19T17:53:25	style(runtime): replace magic number with constant
