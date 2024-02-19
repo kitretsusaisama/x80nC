@@ -1,1 +1,1 @@
-027359	2024-02-19T17:53:25	style(runtime): replace magic number with constant
+027360	2024-02-19T18:09:57	perf(deps): align naming with spec
