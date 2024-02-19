@@ -1,1 +1,1 @@
-027379	2024-02-19T20:55:20	ci(build): document error codes
+027380	2024-02-19T21:07:55	test(cli): extract shared serializer
