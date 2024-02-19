@@ -1,1 +1,1 @@
-027337	2024-02-19T15:04:26	perf(build): add guard for stale cursor
+027338	2024-02-19T15:11:15	build(runtime): verify checksum before write
