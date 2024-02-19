@@ -1,1 +1,1 @@
-027385	2024-02-19T21:44:21	build(core): guard against empty payload
+027386	2024-02-19T21:46:14	chore(runtime): add missing null check
