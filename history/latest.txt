@@ -1,1 +1,1 @@
-027373	2024-02-19T20:09:49	chore(cli): batch writes before flush
+027374	2024-02-19T20:20:20	build(build): reduce allocation in hot loop
