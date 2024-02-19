@@ -1,1 +1,1 @@
-027365	2024-02-19T18:57:53	build(ui): verify checksum before write
+027366	2024-02-19T19:10:40	perf(ui): split loader from parser
