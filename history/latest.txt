@@ -1,1 +1,1 @@
-027372	2024-02-19T20:04:28	perf(deps): normalise unicode input
+027373	2024-02-19T20:09:49	chore(cli): batch writes before flush
