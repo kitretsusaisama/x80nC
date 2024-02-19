@@ -1,1 +1,1 @@
-027355	2024-02-19T17:41:18	style(api): add compat shim
+027356	2024-02-19T17:43:36	feat(api): replace magic number with constant
