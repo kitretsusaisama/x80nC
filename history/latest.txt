@@ -1,1 +1,1 @@
-027354	2024-02-19T17:24:52	chore(store): guard against empty payload
+027355	2024-02-19T17:41:18	style(api): add compat shim
