@@ -1,1 +1,1 @@
-027439	2024-02-21T20:07:18	perf(api): surface parse errors early
+027440	2024-02-21T20:31:55	test(core): make shutdown idempotent
