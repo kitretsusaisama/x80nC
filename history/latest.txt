@@ -1,1 +1,1 @@
-027427	2024-02-21T16:24:34	feat(ui): add regression test for parser
+027428	2024-02-21T16:53:31	style(cli): fix race in init order
