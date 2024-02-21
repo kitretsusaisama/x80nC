@@ -1,1 +1,1 @@
-027422	2024-02-21T14:52:18	fix(store): reduce allocation in hot loop
+027423	2024-02-21T15:15:14	perf(deps): surface parse errors early
