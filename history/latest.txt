@@ -1,1 +1,1 @@
-027421	2024-02-21T14:38:27	build(store): add integration fixture
+027422	2024-02-21T14:52:18	fix(store): reduce allocation in hot loop
