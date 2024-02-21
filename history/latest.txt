@@ -1,1 +1,1 @@
-027433	2024-02-21T18:25:01	chore(ui): add retry backoff to client
+027434	2024-02-21T18:30:33	feat(cli): make shutdown idempotent
