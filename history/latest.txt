@@ -1,1 +1,1 @@
-027431	2024-02-21T17:47:46	build(cli): move constants to module
+027432	2024-02-21T17:57:33	feat(deps): extract shared serializer
