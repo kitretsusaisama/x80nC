@@ -1,1 +1,1 @@
-027438	2024-02-21T19:49:34	docs(store): split loader from parser
+027439	2024-02-21T20:07:18	perf(api): surface parse errors early
