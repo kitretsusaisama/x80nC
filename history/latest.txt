@@ -1,1 +1,1 @@
-027402	2024-02-21T10:05:47	refactor(config): add bench for sort path
+027403	2024-02-21T10:17:49	ci(config): tighten input validation
