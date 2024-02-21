@@ -1,1 +1,1 @@
-027408	2024-02-21T11:48:52	chore(ui): verify checksum before write
+027409	2024-02-21T12:02:56	style(api): collapse duplicate helpers
