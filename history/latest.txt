@@ -1,1 +1,1 @@
-027420	2024-02-21T14:29:49	build(config): pin dependency range
+027421	2024-02-21T14:38:27	build(store): add integration fixture
