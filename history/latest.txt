@@ -1,1 +1,1 @@
-027399	2024-02-20T20:10:03	perf(build): split loader from parser
+027400	2024-02-21T09:39:04	build(api): replace magic number with constant
