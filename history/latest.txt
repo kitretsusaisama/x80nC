@@ -1,1 +1,1 @@
-027455	2024-02-22T19:43:10	ci(build): add guard for stale cursor
+027456	2024-02-22T20:56:09	fix(cli): fix race in init order
