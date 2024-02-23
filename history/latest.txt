@@ -1,1 +1,1 @@
-027477	2024-02-23T19:05:24	refactor(docs): tighten input validation
+027478	2024-02-23T19:12:47	test(core): add guard for stale cursor
