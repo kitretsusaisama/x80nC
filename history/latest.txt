@@ -1,1 +1,1 @@
-027471	2024-02-23T16:01:04	refactor(deps): fix off-by-one in pagination
+027472	2024-02-23T16:10:29	chore(api): simplify state machine
