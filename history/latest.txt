@@ -1,1 +1,1 @@
-027465	2024-02-23T13:34:49	refactor(cli): move constants to module
+027466	2024-02-23T14:17:51	build(deps): document migration steps
