@@ -1,1 +1,1 @@
-027467	2024-02-23T14:30:32	fix(ui): shorten critical section
+027468	2024-02-23T14:54:27	test(store): add integration fixture
