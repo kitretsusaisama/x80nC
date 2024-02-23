@@ -1,1 +1,1 @@
-027479	2024-02-23T19:44:57	style(build): simplify state machine
+027480	2024-02-23T19:58:56	build(build): move constants to module
