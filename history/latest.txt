@@ -1,1 +1,1 @@
-027476	2024-02-23T18:37:16	fix(api): fix race in init order
+027477	2024-02-23T19:05:24	refactor(docs): tighten input validation
