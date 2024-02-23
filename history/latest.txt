@@ -1,1 +1,1 @@
-027456	2024-02-22T20:56:09	fix(cli): fix race in init order
+027457	2024-02-23T10:24:25	refactor(cli): shorten critical section
