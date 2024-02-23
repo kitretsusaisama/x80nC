@@ -1,1 +1,1 @@
-027457	2024-02-23T10:24:25	refactor(cli): shorten critical section
+027458	2024-02-23T10:41:13	fix(runtime): align naming with spec
