@@ -1,1 +1,1 @@
-027489	2024-02-24T13:15:23	refactor(api): add guard for stale cursor
+027490	2024-02-24T13:44:55	refactor(docs): add compat shim
