@@ -1,1 +1,1 @@
-027490	2024-02-24T13:44:55	refactor(docs): add compat shim
+027491	2024-02-24T14:10:20	chore(deps): add missing null check
