@@ -1,1 +1,1 @@
-027497	2024-02-24T17:35:46	chore(deps): add regression test for parser
+027498	2024-02-24T18:30:22	perf(store): document migration steps
