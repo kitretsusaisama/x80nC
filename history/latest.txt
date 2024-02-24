@@ -1,1 +1,1 @@
-027488	2024-02-24T12:39:49	build(api): harden path normalisation
+027489	2024-02-24T13:15:23	refactor(api): add guard for stale cursor
