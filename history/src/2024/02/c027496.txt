@@ -1,0 +1,3 @@
+2024-02-24T17:24:12 feat(build)
+feat(build): move constants to module
+synthetic commit 27496/60000

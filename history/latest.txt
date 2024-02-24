@@ -1,1 +1,1 @@
-027495	2024-02-24T16:27:53	style(cli): split loader from parser
+027496	2024-02-24T17:24:12	feat(build): move constants to module
