@@ -1,1 +1,1 @@
-027496	2024-02-24T17:24:12	feat(build): move constants to module
+027497	2024-02-24T17:35:46	chore(deps): add regression test for parser
