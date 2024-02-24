@@ -1,1 +1,1 @@
-027484	2024-02-24T10:04:43	chore(config): pin dependency range
+027485	2024-02-24T10:19:31	feat(deps): replace magic number with constant
