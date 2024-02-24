@@ -1,1 +1,1 @@
-027504	2024-02-24T21:47:53	chore(runtime): add retry backoff to client
+027505	2024-02-24T22:07:47	docs(runtime): make shutdown idempotent
