@@ -1,1 +1,1 @@
-027486	2024-02-24T11:13:43	perf(docs): bound queue growth
+027487	2024-02-24T11:46:34	refactor(api): reduce allocation in hot loop
