@@ -1,1 +1,1 @@
-027512	2024-02-25T17:43:07	perf(build): fix race in init order
+027513	2024-02-25T20:03:22	docs(deps): surface parse errors early
