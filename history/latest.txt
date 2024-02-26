@@ -1,1 +1,1 @@
-027519	2024-02-26T21:48:17	ci(runtime): document error codes
+027520	2024-02-26T22:27:57	refactor(docs): add structured log fields
