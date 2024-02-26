@@ -1,1 +1,1 @@
-027513	2024-02-25T20:03:22	docs(deps): surface parse errors early
+027514	2024-02-26T09:03:13	feat(core): guard against empty payload
