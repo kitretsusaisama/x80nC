@@ -1,1 +1,1 @@
-027523	2024-02-27T10:44:59	feat(ui): make shutdown idempotent
+027524	2024-02-27T10:55:36	refactor(deps): replace magic number with constant
