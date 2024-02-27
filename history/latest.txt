@@ -1,1 +1,1 @@
-027560	2024-02-27T20:37:30	refactor(docs): add missing null check
+027561	2024-02-27T20:48:53	fix(config): add regression test for parser
