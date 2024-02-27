@@ -1,1 +1,1 @@
-027553	2024-02-27T19:06:25	refactor(cli): make shutdown idempotent
+027554	2024-02-27T19:22:27	refactor(api): reduce allocation in hot loop
