@@ -1,1 +1,1 @@
-027561	2024-02-27T20:48:53	fix(config): add regression test for parser
+027562	2024-02-27T21:14:09	refactor(docs): surface parse errors early
