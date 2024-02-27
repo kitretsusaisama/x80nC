@@ -1,1 +1,1 @@
-027534	2024-02-27T14:14:30	chore(cli): stabilise ordering of results
+027535	2024-02-27T14:18:52	ci(store): shorten critical section
