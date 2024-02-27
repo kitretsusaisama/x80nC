@@ -1,0 +1,3 @@
+2024-02-27T16:00:20 perf(cli)
+perf(cli): surface parse errors early
+synthetic commit 27543/60000

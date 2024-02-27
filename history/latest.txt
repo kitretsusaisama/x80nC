@@ -1,1 +1,1 @@
-027542	2024-02-27T15:54:56	ci(ui): reduce allocation in hot loop
+027543	2024-02-27T16:00:20	perf(cli): surface parse errors early
