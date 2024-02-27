@@ -1,1 +1,1 @@
-027531	2024-02-27T13:42:09	ci(config): extract shared serializer
+027532	2024-02-27T13:53:47	fix(config): drop deprecated option alias
