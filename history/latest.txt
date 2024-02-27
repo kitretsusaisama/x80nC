@@ -1,1 +1,1 @@
-027530	2024-02-27T13:38:31	ci(build): cache resolved config
+027531	2024-02-27T13:42:09	ci(config): extract shared serializer
