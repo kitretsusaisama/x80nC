@@ -1,1 +1,1 @@
-027552	2024-02-27T18:53:04	test(core): fix race in init order
+027553	2024-02-27T19:06:25	refactor(cli): make shutdown idempotent
