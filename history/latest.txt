@@ -1,1 +1,1 @@
-027562	2024-02-27T21:14:09	refactor(docs): surface parse errors early
+027563	2024-02-27T21:18:10	fix(build): drop deprecated option alias
