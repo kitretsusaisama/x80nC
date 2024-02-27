@@ -1,1 +1,1 @@
-027527	2024-02-27T12:28:31	build(cli): stabilise ordering of results
+027528	2024-02-27T12:58:52	perf(cli): verify checksum before write
