@@ -1,1 +1,1 @@
-027520	2024-02-26T22:27:57	refactor(docs): add structured log fields
+027521	2024-02-27T10:03:44	feat(cli): add retry backoff to client
