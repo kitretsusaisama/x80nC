@@ -1,1 +1,1 @@
-027539	2024-02-27T15:06:33	ci(runtime): guard against empty payload
+027540	2024-02-27T15:17:04	chore(config): make shutdown idempotent
