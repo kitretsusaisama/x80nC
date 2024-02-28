@@ -1,1 +1,1 @@
-027568	2024-02-28T19:13:38	refactor(api): add timeout to outbound call
+027569	2024-02-28T20:19:27	feat(store): extract shared serializer
