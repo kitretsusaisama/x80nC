@@ -1,1 +1,1 @@
-027565	2024-02-28T13:06:38	refactor(ui): add retry backoff to client
+027566	2024-02-28T15:08:13	build(ui): surface parse errors early
