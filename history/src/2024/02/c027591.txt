@@ -1,0 +1,3 @@
+2024-02-29T17:10:10 perf(config)
+perf(config): drop deprecated option alias
+synthetic commit 27591/60000
