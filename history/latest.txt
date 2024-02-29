@@ -1,1 +1,1 @@
-027591	2024-02-29T17:10:10	perf(config): drop deprecated option alias
+027592	2024-02-29T17:40:18	refactor(cli): batch writes before flush
