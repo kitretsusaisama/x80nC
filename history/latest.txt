@@ -1,1 +1,1 @@
-027604	2024-02-29T21:15:24	chore(store): batch writes before flush
+027605	2024-02-29T21:40:33	feat(api): surface parse errors early
