@@ -1,1 +1,1 @@
-027629	2024-03-01T13:25:11	build(cli): add schema version field
+027630	2024-03-01T13:31:30	refactor(ui): add guard for stale cursor
