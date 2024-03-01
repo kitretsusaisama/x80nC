@@ -1,1 +1,1 @@
-027613	2024-03-01T12:10:29	perf(core): fix incorrect default
+027614	2024-03-01T12:13:35	refactor(core): pin dependency range
