@@ -1,1 +1,1 @@
-027651	2024-03-01T15:26:19	build(store): document error codes
+027652	2024-03-01T15:28:05	build(deps): add compat shim
