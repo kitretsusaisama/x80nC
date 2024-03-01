@@ -1,1 +1,1 @@
-027685	2024-03-01T17:53:29	build(config): verify checksum before write
+027686	2024-03-01T18:01:19	refactor(build): document error codes
