@@ -1,1 +1,1 @@
-027637	2024-03-01T14:04:31	style(ui): make shutdown idempotent
+027638	2024-03-01T14:07:54	feat(core): shorten critical section
