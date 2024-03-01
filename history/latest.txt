@@ -1,1 +1,1 @@
-027655	2024-03-01T15:37:53	test(build): reduce allocation in hot loop
+027656	2024-03-01T15:41:34	ci(config): align naming with spec
