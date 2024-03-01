@@ -1,1 +1,1 @@
-027667	2024-03-01T16:22:56	build(store): simplify state machine
+027668	2024-03-01T16:24:38	fix(deps): add compat shim
