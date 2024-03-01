@@ -1,1 +1,1 @@
-027672	2024-03-01T16:47:45	docs(api): harden path normalisation
+027673	2024-03-01T16:54:29	feat(api): add missing null check
