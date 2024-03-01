@@ -1,1 +1,1 @@
-027687	2024-03-01T18:02:18	refactor(deps): make shutdown idempotent
+027688	2024-03-01T18:03:22	ci(core): add compat shim
