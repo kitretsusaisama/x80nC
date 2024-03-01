@@ -1,1 +1,1 @@
-027612	2024-03-01T12:04:40	perf(build): batch writes before flush
+027613	2024-03-01T12:10:29	perf(core): fix incorrect default
