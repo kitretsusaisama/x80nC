@@ -1,1 +1,1 @@
-027661	2024-03-01T15:59:11	fix(core): add regression test for parser
+027662	2024-03-01T16:07:34	test(core): document error codes
