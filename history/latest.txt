@@ -1,1 +1,1 @@
-027737	2024-03-02T18:05:40	test(runtime): fix incorrect default
+027738	2024-03-02T18:16:18	ci(store): verify checksum before write
