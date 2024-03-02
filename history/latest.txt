@@ -1,1 +1,1 @@
-027755	2024-03-02T20:08:53	test(config): add structured log fields
+027756	2024-03-02T20:15:11	docs(ui): surface parse errors early
