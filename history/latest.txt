@@ -1,1 +1,1 @@
-027711	2024-03-02T15:00:31	style(ui): extract shared serializer
+027712	2024-03-02T15:05:03	fix(config): add missing null check
