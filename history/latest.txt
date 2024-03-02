@@ -1,1 +1,1 @@
-027700	2024-03-02T13:42:16	fix(config): simplify state machine
+027701	2024-03-02T13:51:53	style(ui): make shutdown idempotent
