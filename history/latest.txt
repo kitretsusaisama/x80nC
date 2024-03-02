@@ -1,1 +1,1 @@
-027704	2024-03-02T14:16:51	build(config): bound queue growth
+027705	2024-03-02T14:28:43	refactor(build): add compat shim
