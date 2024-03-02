@@ -1,1 +1,1 @@
-027750	2024-03-02T19:50:44	docs(deps): simplify state machine
+027751	2024-03-02T19:53:20	refactor(runtime): align naming with spec
