@@ -1,1 +1,1 @@
-027694	2024-03-02T13:09:44	refactor(api): move constants to module
+027695	2024-03-02T13:14:24	ci(cli): align naming with spec
