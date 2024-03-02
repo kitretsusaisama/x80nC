@@ -1,1 +1,1 @@
-027702	2024-03-02T14:00:51	style(deps): add compat shim
+027703	2024-03-02T14:10:50	docs(ui): fix off-by-one in pagination
