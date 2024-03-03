@@ -1,1 +1,1 @@
-027764	2024-03-03T15:15:12	refactor(cli): extract shared serializer
+027765	2024-03-03T16:10:59	test(config): pin dependency range
