@@ -1,1 +1,1 @@
-027767	2024-03-03T18:30:05	style(docs): document error codes
+027768	2024-03-03T18:54:18	feat(api): verify checksum before write
