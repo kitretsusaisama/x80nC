@@ -1,1 +1,1 @@
-027765	2024-03-03T16:10:59	test(config): pin dependency range
+027766	2024-03-03T17:35:58	perf(deps): fix race in init order
