@@ -1,1 +1,1 @@
-027793	2024-03-04T18:28:59	build(docs): replace magic number with constant
+027794	2024-03-04T18:45:42	fix(docs): move constants to module
