@@ -1,1 +1,1 @@
-027778	2024-03-04T12:56:52	fix(api): bound queue growth
+027779	2024-03-04T13:24:16	refactor(core): align naming with spec
