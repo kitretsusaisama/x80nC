@@ -1,1 +1,1 @@
-027781	2024-03-04T14:17:37	fix(build): align naming with spec
+027782	2024-03-04T14:26:38	feat(store): add regression test for parser
