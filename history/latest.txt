@@ -1,1 +1,1 @@
-027783	2024-03-04T14:30:13	build(store): tighten input validation
+027784	2024-03-04T14:52:10	fix(runtime): move constants to module
