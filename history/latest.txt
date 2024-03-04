@@ -1,1 +1,1 @@
-027787	2024-03-04T16:11:08	test(store): drop deprecated option alias
+027788	2024-03-04T16:27:19	fix(config): add structured log fields
