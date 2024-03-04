@@ -1,1 +1,1 @@
-027786	2024-03-04T15:26:47	perf(api): fix incorrect default
+027787	2024-03-04T16:11:08	test(store): drop deprecated option alias
