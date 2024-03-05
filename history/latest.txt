@@ -1,1 +1,1 @@
-027800	2024-03-05T18:37:00	style(store): add compat shim
+027801	2024-03-05T20:26:10	chore(config): batch writes before flush
