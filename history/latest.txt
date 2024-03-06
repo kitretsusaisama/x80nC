@@ -1,1 +1,1 @@
-027859	2024-03-06T15:42:38	fix(store): surface parse errors early
+027860	2024-03-06T15:48:22	ci(cli): add guard for stale cursor
