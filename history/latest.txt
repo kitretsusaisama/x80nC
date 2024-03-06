@@ -1,1 +1,1 @@
-027878	2024-03-06T17:27:28	style(deps): make shutdown idempotent
+027879	2024-03-06T17:30:02	test(store): extract shared serializer
