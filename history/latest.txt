@@ -1,1 +1,1 @@
-027858	2024-03-06T15:39:13	chore(store): batch writes before flush
+027859	2024-03-06T15:42:38	fix(store): surface parse errors early
