@@ -1,1 +1,1 @@
-027864	2024-03-06T16:11:56	refactor(config): harden path normalisation
+027865	2024-03-06T16:20:10	build(api): document error codes
