@@ -1,1 +1,1 @@
-027880	2024-03-06T17:35:28	style(config): add compat shim
+027881	2024-03-06T17:44:39	feat(deps): split loader from parser
