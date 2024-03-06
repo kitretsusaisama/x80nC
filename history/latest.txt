@@ -1,1 +1,1 @@
-027831	2024-03-06T13:01:15	perf(cli): harden path normalisation
+027832	2024-03-06T13:09:48	fix(cli): add integration fixture
