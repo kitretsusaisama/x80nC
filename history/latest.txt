@@ -1,1 +1,1 @@
-027817	2024-03-06T11:41:06	fix(config): pin dependency range
+027818	2024-03-06T11:44:14	ci(cli): bound queue growth
