@@ -1,1 +1,1 @@
-027860	2024-03-06T15:48:22	ci(cli): add guard for stale cursor
+027861	2024-03-06T15:49:37	fix(deps): harden path normalisation
