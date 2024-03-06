@@ -1,1 +1,1 @@
-027810	2024-03-06T11:03:14	chore(deps): tighten input validation
+027811	2024-03-06T11:05:34	docs(api): surface parse errors early
