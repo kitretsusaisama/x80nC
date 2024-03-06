@@ -1,1 +1,1 @@
-027848	2024-03-06T14:39:20	style(cli): add guard for stale cursor
+027849	2024-03-06T14:49:39	test(store): add compat shim
