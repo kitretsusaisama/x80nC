@@ -1,1 +1,1 @@
-027812	2024-03-06T11:07:49	feat(api): bound queue growth
+027813	2024-03-06T11:16:40	feat(ui): surface parse errors early
