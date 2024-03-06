@@ -1,1 +1,1 @@
-027816	2024-03-06T11:33:19	perf(ui): collapse duplicate helpers
+027817	2024-03-06T11:41:06	fix(config): pin dependency range
