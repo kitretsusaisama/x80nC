@@ -1,1 +1,1 @@
-027842	2024-03-06T14:15:13	fix(cli): guard against empty payload
+027843	2024-03-06T14:17:01	ci(core): add compat shim
