@@ -1,1 +1,1 @@
-027841	2024-03-06T14:08:55	style(config): avoid double close
+027842	2024-03-06T14:15:13	fix(cli): guard against empty payload
