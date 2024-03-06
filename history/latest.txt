@@ -1,1 +1,1 @@
-027807	2024-03-06T10:42:56	fix(config): tighten input validation
+027808	2024-03-06T10:47:04	chore(api): document error codes
