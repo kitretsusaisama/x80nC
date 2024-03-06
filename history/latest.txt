@@ -1,1 +1,1 @@
-027839	2024-03-06T13:51:11	docs(docs): fix race in init order
+027840	2024-03-06T14:01:29	docs(runtime): simplify state machine
