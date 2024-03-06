@@ -1,0 +1,3 @@
+2024-03-06T15:27:23 fix(deps)
+fix(deps): verify checksum before write
+synthetic commit 27855/60000
