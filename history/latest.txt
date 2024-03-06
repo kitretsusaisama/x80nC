@@ -1,1 +1,1 @@
-027833	2024-03-06T13:11:10	build(ui): drop deprecated option alias
+027834	2024-03-06T13:14:24	docs(cli): add missing null check
