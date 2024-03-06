@@ -1,1 +1,1 @@
-027865	2024-03-06T16:20:10	build(api): document error codes
+027866	2024-03-06T16:22:13	style(store): shorten critical section
