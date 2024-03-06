@@ -1,1 +1,1 @@
-027844	2024-03-06T14:19:58	docs(runtime): replace magic number with constant
+027845	2024-03-06T14:25:54	fix(deps): document migration steps
