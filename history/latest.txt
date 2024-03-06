@@ -1,1 +1,1 @@
-027847	2024-03-06T14:37:00	ci(deps): pin dependency range
+027848	2024-03-06T14:39:20	style(cli): add guard for stale cursor
