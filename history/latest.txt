@@ -1,1 +1,1 @@
-027881	2024-03-06T17:44:39	feat(deps): split loader from parser
+027882	2024-03-06T17:49:36	docs(ui): simplify state machine
