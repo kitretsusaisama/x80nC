@@ -1,1 +1,1 @@
-027893	2024-03-07T15:17:56	fix(deps): add integration fixture
+027894	2024-03-07T16:24:49	build(config): drop deprecated option alias
