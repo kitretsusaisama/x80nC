@@ -1,1 +1,1 @@
-027901	2024-03-07T21:04:38	test(config): verify checksum before write
+027902	2024-03-08T09:23:24	feat(build): make shutdown idempotent
