@@ -1,1 +1,1 @@
-027949	2024-03-08T16:17:17	build(cli): add missing null check
+027950	2024-03-08T16:18:41	docs(cli): move constants to module
