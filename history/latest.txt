@@ -1,1 +1,1 @@
-027917	2024-03-08T11:36:50	perf(ui): replace magic number with constant
+027918	2024-03-08T11:40:23	test(deps): document migration steps
