@@ -1,1 +1,1 @@
-027950	2024-03-08T16:18:41	docs(cli): move constants to module
+027951	2024-03-08T16:35:23	refactor(runtime): simplify state machine
