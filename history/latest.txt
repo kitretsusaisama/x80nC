@@ -1,1 +1,1 @@
-027915	2024-03-08T11:08:31	perf(ui): align naming with spec
+027916	2024-03-08T11:20:24	fix(runtime): drop deprecated option alias
