@@ -1,1 +1,1 @@
-027944	2024-03-08T15:41:48	style(core): add missing null check
+027945	2024-03-08T15:49:01	refactor(api): avoid double close
