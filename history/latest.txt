@@ -1,1 +1,1 @@
-027947	2024-03-08T16:02:05	build(runtime): avoid double close
+027948	2024-03-08T16:07:19	docs(config): add structured log fields
