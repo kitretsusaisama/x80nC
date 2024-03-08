@@ -1,1 +1,1 @@
-027905	2024-03-08T09:56:12	perf(ui): align naming with spec
+027906	2024-03-08T10:08:44	chore(docs): make shutdown idempotent
