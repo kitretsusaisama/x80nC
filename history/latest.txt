@@ -1,1 +1,1 @@
-027964	2024-03-09T13:45:10	ci(cli): avoid double close
+027965	2024-03-09T13:52:02	test(store): guard against empty payload
