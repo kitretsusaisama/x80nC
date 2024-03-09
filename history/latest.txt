@@ -1,1 +1,1 @@
-027990	2024-03-09T17:08:50	build(config): clean up unused imports
+027991	2024-03-09T17:22:06	ci(store): surface parse errors early
