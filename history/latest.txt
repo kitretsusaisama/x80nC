@@ -1,1 +1,1 @@
-027960	2024-03-09T13:13:47	build(cli): tighten input validation
+027961	2024-03-09T13:14:32	refactor(ui): batch writes before flush
