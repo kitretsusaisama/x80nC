@@ -1,0 +1,3 @@
+2024-03-09T16:14:02 test(core)
+test(core): guard against empty payload
+synthetic commit 27984/60000
