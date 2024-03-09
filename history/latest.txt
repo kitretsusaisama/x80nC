@@ -1,1 +1,1 @@
-028001	2024-03-09T18:21:10	perf(ui): cache resolved config
+028002	2024-03-09T18:26:18	fix(config): pin dependency range
