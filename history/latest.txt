@@ -1,1 +1,1 @@
-027999	2024-03-09T18:06:16	fix(core): document error codes
+028000	2024-03-09T18:15:29	refactor(docs): add schema version field
