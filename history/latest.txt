@@ -1,1 +1,1 @@
-027978	2024-03-09T15:22:50	docs(store): add missing null check
+027979	2024-03-09T15:32:39	feat(cli): make shutdown idempotent
