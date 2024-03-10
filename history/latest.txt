@@ -1,1 +1,1 @@
-028004	2024-03-10T13:57:06	ci(core): cache resolved config
+028005	2024-03-10T16:26:20	ci(core): drop deprecated option alias
