@@ -1,1 +1,1 @@
-028003	2024-03-10T13:08:44	chore(config): add compat shim
+028004	2024-03-10T13:57:06	ci(core): cache resolved config
