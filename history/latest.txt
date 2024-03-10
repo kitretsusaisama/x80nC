@@ -1,1 +1,1 @@
-028005	2024-03-10T16:26:20	ci(core): drop deprecated option alias
+028006	2024-03-10T18:15:03	perf(config): drop deprecated option alias
