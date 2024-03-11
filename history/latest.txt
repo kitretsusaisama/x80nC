@@ -1,1 +1,1 @@
-028008	2024-03-10T20:47:38	feat(api): shorten critical section
+028009	2024-03-11T11:27:44	ci(docs): add missing null check
