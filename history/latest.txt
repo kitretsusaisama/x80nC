@@ -1,1 +1,1 @@
-028021	2024-03-11T20:57:16	refactor(deps): batch writes before flush
+028022	2024-03-11T22:21:11	chore(docs): document error codes
