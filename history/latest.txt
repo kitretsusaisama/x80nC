@@ -1,1 +1,1 @@
-028034	2024-03-12T16:33:09	feat(api): move constants to module
+028035	2024-03-12T16:36:49	fix(build): document error codes
