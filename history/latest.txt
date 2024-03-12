@@ -1,1 +1,1 @@
-028045	2024-03-12T19:02:56	docs(runtime): pin dependency range
+028046	2024-03-12T19:28:02	chore(docs): move constants to module
