@@ -1,1 +1,1 @@
-028084	2024-03-13T15:46:02	build(docs): replace magic number with constant
+028085	2024-03-13T15:54:38	feat(deps): shorten critical section
