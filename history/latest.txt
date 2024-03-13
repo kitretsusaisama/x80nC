@@ -1,1 +1,1 @@
-028050	2024-03-13T11:27:45	style(deps): batch writes before flush
+028051	2024-03-13T11:35:05	test(config): pin dependency range
