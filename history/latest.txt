@@ -1,1 +1,1 @@
-028076	2024-03-13T14:49:29	ci(config): extract shared serializer
+028077	2024-03-13T14:59:43	ci(cli): guard against empty payload
