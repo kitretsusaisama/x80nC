@@ -1,1 +1,1 @@
-028074	2024-03-13T14:44:09	chore(docs): add missing null check
+028075	2024-03-13T14:45:02	ci(ui): surface parse errors early
