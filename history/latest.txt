@@ -1,1 +1,1 @@
-028081	2024-03-13T15:30:38	fix(docs): align naming with spec
+028082	2024-03-13T15:38:07	style(config): add compat shim
