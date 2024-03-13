@@ -1,1 +1,1 @@
-028054	2024-03-13T12:05:49	ci(api): document migration steps
+028055	2024-03-13T12:16:07	build(config): add structured log fields
