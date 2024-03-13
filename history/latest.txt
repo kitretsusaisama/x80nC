@@ -1,1 +1,1 @@
-028049	2024-03-13T11:23:59	docs(core): pin dependency range
+028050	2024-03-13T11:27:45	style(deps): batch writes before flush
