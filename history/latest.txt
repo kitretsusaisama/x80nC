@@ -1,1 +1,1 @@
-028068	2024-03-13T13:56:22	perf(build): replace magic number with constant
+028069	2024-03-13T14:04:52	style(config): document migration steps
