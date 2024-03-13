@@ -1,1 +1,1 @@
-028080	2024-03-13T15:22:50	feat(docs): add retry backoff to client
+028081	2024-03-13T15:30:38	fix(docs): align naming with spec
