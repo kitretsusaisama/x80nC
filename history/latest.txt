@@ -1,1 +1,1 @@
-028069	2024-03-13T14:04:52	style(config): document migration steps
+028070	2024-03-13T14:10:55	docs(store): add regression test for parser
