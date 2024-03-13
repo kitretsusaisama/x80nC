@@ -1,1 +1,1 @@
-028086	2024-03-13T16:04:10	perf(api): verify checksum before write
+028087	2024-03-13T16:15:36	test(store): harden path normalisation
