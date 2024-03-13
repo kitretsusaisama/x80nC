@@ -1,1 +1,1 @@
-028062	2024-03-13T13:09:03	feat(config): document migration steps
+028063	2024-03-13T13:18:29	build(cli): add structured log fields
