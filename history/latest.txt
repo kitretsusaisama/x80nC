@@ -1,1 +1,1 @@
-028077	2024-03-13T14:59:43	ci(cli): guard against empty payload
+028078	2024-03-13T15:05:50	chore(ui): avoid double close
