@@ -1,1 +1,1 @@
-028119	2024-03-14T17:33:49	test(cli): verify checksum before write
+028120	2024-03-14T17:34:42	refactor(ui): align naming with spec
