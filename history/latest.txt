@@ -1,1 +1,1 @@
-028099	2024-03-14T13:04:59	feat(api): reduce allocation in hot loop
+028100	2024-03-14T13:09:46	build(runtime): shorten critical section
