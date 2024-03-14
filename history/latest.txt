@@ -1,1 +1,1 @@
-028098	2024-03-14T12:37:20	ci(runtime): fix off-by-one in pagination
+028099	2024-03-14T13:04:59	feat(api): reduce allocation in hot loop
