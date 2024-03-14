@@ -1,1 +1,1 @@
-028116	2024-03-14T17:01:11	feat(core): harden path normalisation
+028117	2024-03-14T17:16:45	docs(cli): add structured log fields
