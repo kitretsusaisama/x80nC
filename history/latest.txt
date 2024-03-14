@@ -1,1 +1,1 @@
-028100	2024-03-14T13:09:46	build(runtime): shorten critical section
+028101	2024-03-14T13:31:01	docs(config): cache resolved config
