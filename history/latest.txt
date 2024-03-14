@@ -1,1 +1,1 @@
-028117	2024-03-14T17:16:45	docs(cli): add structured log fields
+028118	2024-03-14T17:17:30	chore(api): make shutdown idempotent
