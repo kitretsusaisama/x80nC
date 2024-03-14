@@ -1,1 +1,1 @@
-028113	2024-03-14T16:10:42	chore(config): replace magic number with constant
+028114	2024-03-14T16:27:16	chore(config): tighten input validation
