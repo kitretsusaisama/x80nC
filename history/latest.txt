@@ -1,1 +1,1 @@
-028152	2024-03-15T18:59:57	refactor(config): avoid double close
+028153	2024-03-15T19:18:54	perf(store): shorten critical section
