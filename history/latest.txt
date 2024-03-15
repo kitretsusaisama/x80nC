@@ -1,1 +1,1 @@
-028147	2024-03-15T17:19:00	perf(store): reduce allocation in hot loop
+028148	2024-03-15T17:24:34	ci(cli): shorten critical section
