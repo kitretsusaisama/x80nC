@@ -1,1 +1,1 @@
-028146	2024-03-15T16:58:47	build(docs): add structured log fields
+028147	2024-03-15T17:19:00	perf(store): reduce allocation in hot loop
