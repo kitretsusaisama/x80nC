@@ -1,1 +1,1 @@
-028145	2024-03-15T16:53:08	style(cli): avoid double close
+028146	2024-03-15T16:58:47	build(docs): add structured log fields
