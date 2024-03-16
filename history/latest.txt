@@ -1,1 +1,1 @@
-028191	2024-03-16T17:51:17	fix(runtime): pin dependency range
+028192	2024-03-16T17:59:40	fix(ui): move constants to module
