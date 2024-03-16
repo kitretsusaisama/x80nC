@@ -1,1 +1,1 @@
-028162	2024-03-16T13:00:21	docs(build): make shutdown idempotent
+028163	2024-03-16T13:17:39	docs(cli): add retry backoff to client
