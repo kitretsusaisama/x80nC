@@ -1,1 +1,1 @@
-028160	2024-03-16T12:40:46	style(deps): replace magic number with constant
+028161	2024-03-16T12:52:07	style(runtime): reduce allocation in hot loop
