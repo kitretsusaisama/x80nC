@@ -1,1 +1,1 @@
-028171	2024-03-16T14:55:40	test(store): surface parse errors early
+028172	2024-03-16T14:58:22	fix(ui): align naming with spec
