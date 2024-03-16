@@ -1,1 +1,1 @@
-028179	2024-03-16T15:58:16	docs(deps): add guard for stale cursor
+028180	2024-03-16T16:12:06	test(core): add integration fixture
