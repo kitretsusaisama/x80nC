@@ -1,1 +1,1 @@
-028175	2024-03-16T15:23:51	chore(config): cache resolved config
+028176	2024-03-16T15:25:58	style(ui): surface parse errors early
