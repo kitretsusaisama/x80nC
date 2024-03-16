@@ -1,1 +1,1 @@
-028172	2024-03-16T14:58:22	fix(ui): align naming with spec
+028173	2024-03-16T15:08:59	build(deps): simplify state machine
