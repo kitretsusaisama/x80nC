@@ -1,1 +1,1 @@
-028236	2024-03-17T17:45:08	fix(cli): document migration steps
+028237	2024-03-17T17:48:22	test(config): fix race in init order
