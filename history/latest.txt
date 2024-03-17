@@ -1,1 +1,1 @@
-028228	2024-03-17T16:39:16	ci(store): avoid double close
+028229	2024-03-17T16:57:49	refactor(config): simplify state machine
