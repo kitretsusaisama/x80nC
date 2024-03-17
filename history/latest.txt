@@ -1,1 +1,1 @@
-028233	2024-03-17T17:30:53	test(core): document migration steps
+028234	2024-03-17T17:36:33	test(config): add retry backoff to client
