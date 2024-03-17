@@ -1,1 +1,1 @@
-028211	2024-03-17T13:12:10	perf(config): fix incorrect default
+028212	2024-03-17T13:32:36	style(deps): tighten input validation
