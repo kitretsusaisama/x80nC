@@ -1,1 +1,1 @@
-028195	2024-03-17T10:45:17	build(deps): guard against empty payload
+028196	2024-03-17T10:48:13	feat(core): extract shared serializer
