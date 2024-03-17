@@ -1,1 +1,1 @@
-028220	2024-03-17T15:01:38	feat(docs): split loader from parser
+028221	2024-03-17T15:12:49	test(cli): replace magic number with constant
