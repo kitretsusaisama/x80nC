@@ -1,1 +1,1 @@
-028206	2024-03-17T12:21:30	style(core): fix off-by-one in pagination
+028207	2024-03-17T12:40:11	chore(deps): replace magic number with constant
