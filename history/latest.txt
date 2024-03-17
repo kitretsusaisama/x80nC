@@ -1,1 +1,1 @@
-028239	2024-03-17T18:11:46	chore(core): surface parse errors early
+028240	2024-03-17T18:18:59	perf(api): fix incorrect default
