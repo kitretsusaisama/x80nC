@@ -1,1 +1,1 @@
-028238	2024-03-17T17:56:26	docs(deps): stabilise ordering of results
+028239	2024-03-17T18:11:46	chore(core): surface parse errors early
