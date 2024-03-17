@@ -1,1 +1,1 @@
-028218	2024-03-17T14:47:28	fix(api): shorten critical section
+028219	2024-03-17T14:50:53	test(cli): pin dependency range
