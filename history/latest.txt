@@ -1,1 +1,1 @@
-028258	2024-03-18T22:11:26	style(config): collapse duplicate helpers
+028259	2024-03-18T22:36:20	test(cli): add guard for stale cursor
