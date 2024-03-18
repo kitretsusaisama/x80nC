@@ -1,1 +1,1 @@
-028246	2024-03-18T13:27:49	build(store): make shutdown idempotent
+028247	2024-03-18T13:42:38	style(cli): reduce allocation in hot loop
