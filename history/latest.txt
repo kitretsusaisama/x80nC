@@ -1,1 +1,1 @@
-028247	2024-03-18T13:42:38	style(cli): reduce allocation in hot loop
+028248	2024-03-18T14:04:26	feat(deps): pin dependency range
