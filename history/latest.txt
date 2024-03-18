@@ -1,1 +1,1 @@
-028244	2024-03-18T11:30:11	test(cli): move constants to module
+028245	2024-03-18T12:37:09	fix(ui): shorten critical section
