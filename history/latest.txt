@@ -1,1 +1,1 @@
-028255	2024-03-18T20:03:28	ci(core): align naming with spec
+028256	2024-03-18T21:05:19	ci(deps): add timeout to outbound call
