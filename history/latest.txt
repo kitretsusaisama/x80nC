@@ -1,1 +1,1 @@
-028261	2024-03-19T12:30:50	feat(api): batch writes before flush
+028262	2024-03-19T14:17:40	build(api): align naming with spec
