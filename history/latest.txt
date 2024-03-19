@@ -1,1 +1,1 @@
-028266	2024-03-19T18:01:53	fix(store): pin dependency range
+028267	2024-03-19T19:10:29	perf(runtime): document error codes
