@@ -1,1 +1,1 @@
-028263	2024-03-19T14:50:42	test(cli): harden path normalisation
+028264	2024-03-19T16:54:38	refactor(ui): cache resolved config
