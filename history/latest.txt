@@ -1,1 +1,1 @@
-028259	2024-03-18T22:36:20	test(cli): add guard for stale cursor
+028260	2024-03-19T11:17:41	test(runtime): tighten input validation
