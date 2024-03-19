@@ -1,1 +1,1 @@
-028265	2024-03-19T17:08:11	test(docs): shorten critical section
+028266	2024-03-19T18:01:53	fix(store): pin dependency range
