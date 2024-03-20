@@ -1,1 +1,1 @@
-028289	2024-03-20T21:15:32	feat(config): pin dependency range
+028290	2024-03-20T21:30:03	feat(core): cache resolved config
