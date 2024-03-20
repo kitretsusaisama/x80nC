@@ -1,1 +1,1 @@
-028287	2024-03-20T19:59:55	fix(cli): split loader from parser
+028288	2024-03-20T20:35:03	test(config): reduce allocation in hot loop

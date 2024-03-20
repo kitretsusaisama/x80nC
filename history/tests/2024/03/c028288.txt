@@ -1,0 +1,3 @@
+2024-03-20T20:35:03 test(config)
+test(config): reduce allocation in hot loop
+synthetic commit 28288/60000
