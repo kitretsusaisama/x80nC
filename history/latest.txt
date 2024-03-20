@@ -1,1 +1,1 @@
-028270	2024-03-20T12:57:55	build(api): drop deprecated option alias
+028271	2024-03-20T13:43:42	perf(config): surface parse errors early
