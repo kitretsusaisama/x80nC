@@ -1,1 +1,1 @@
-028347	2024-03-21T16:25:08	feat(core): add structured log fields
+028348	2024-03-21T16:31:15	feat(runtime): reduce allocation in hot loop
