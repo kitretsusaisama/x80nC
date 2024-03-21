@@ -1,1 +1,1 @@
-028297	2024-03-21T11:56:46	fix(build): drop deprecated option alias
+028298	2024-03-21T11:59:34	ci(cli): shorten critical section
