@@ -1,1 +1,1 @@
-028312	2024-03-21T13:05:54	refactor(config): add regression test for parser
+028313	2024-03-21T13:08:30	docs(config): reduce allocation in hot loop
