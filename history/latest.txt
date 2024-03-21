@@ -1,1 +1,1 @@
-028323	2024-03-21T14:14:09	build(docs): reduce allocation in hot loop
+028324	2024-03-21T14:20:21	perf(docs): add compat shim
