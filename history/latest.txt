@@ -1,1 +1,1 @@
-028321	2024-03-21T13:59:15	perf(docs): reduce allocation in hot loop
+028322	2024-03-21T14:05:21	refactor(cli): split loader from parser
