@@ -1,1 +1,1 @@
-028307	2024-03-21T12:45:37	fix(cli): make shutdown idempotent
+028308	2024-03-21T12:48:06	docs(docs): avoid double close
