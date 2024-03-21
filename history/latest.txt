@@ -1,1 +1,1 @@
-028337	2024-03-21T15:22:50	style(build): verify checksum before write
+028338	2024-03-21T15:31:01	build(docs): move constants to module
