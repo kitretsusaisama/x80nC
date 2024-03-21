@@ -1,1 +1,1 @@
-028300	2024-03-21T12:08:53	build(ui): fix race in init order
+028301	2024-03-21T12:13:48	refactor(cli): add guard for stale cursor
