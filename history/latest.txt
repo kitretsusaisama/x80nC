@@ -1,1 +1,1 @@
-028349	2024-03-21T16:33:53	chore(deps): stabilise ordering of results
+028350	2024-03-21T16:37:20	feat(config): simplify state machine
