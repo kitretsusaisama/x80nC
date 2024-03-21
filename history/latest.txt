@@ -1,1 +1,1 @@
-028292	2024-03-21T11:35:29	refactor(core): add compat shim
+028293	2024-03-21T11:40:09	style(api): drop deprecated option alias
