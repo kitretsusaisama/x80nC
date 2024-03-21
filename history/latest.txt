@@ -1,1 +1,1 @@
-028296	2024-03-21T11:55:43	docs(deps): add timeout to outbound call
+028297	2024-03-21T11:56:46	fix(build): drop deprecated option alias
