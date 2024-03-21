@@ -1,1 +1,1 @@
-028335	2024-03-21T15:13:37	refactor(build): move constants to module
+028336	2024-03-21T15:14:38	build(core): verify checksum before write
