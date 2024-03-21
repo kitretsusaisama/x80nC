@@ -1,1 +1,1 @@
-028327	2024-03-21T14:37:19	feat(build): drop deprecated option alias
+028328	2024-03-21T14:40:51	ci(config): simplify state machine
