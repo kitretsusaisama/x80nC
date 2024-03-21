@@ -1,1 +1,1 @@
-028355	2024-03-21T17:08:55	docs(ui): add timeout to outbound call
+028356	2024-03-21T17:12:23	refactor(deps): align naming with spec
