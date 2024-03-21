@@ -1,1 +1,1 @@
-028305	2024-03-21T12:29:57	perf(config): cache resolved config
+028306	2024-03-21T12:39:06	feat(ui): add schema version field
