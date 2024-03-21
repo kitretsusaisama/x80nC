@@ -1,1 +1,1 @@
-028328	2024-03-21T14:40:51	ci(config): simplify state machine
+028329	2024-03-21T14:43:05	chore(core): add missing null check
