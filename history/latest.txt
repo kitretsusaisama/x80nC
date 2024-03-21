@@ -1,1 +1,1 @@
-028291	2024-03-21T11:31:05	build(api): document error codes
+028292	2024-03-21T11:35:29	refactor(core): add compat shim
