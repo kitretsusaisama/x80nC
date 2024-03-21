@@ -1,1 +1,1 @@
-028311	2024-03-21T13:03:54	chore(cli): add missing null check
+028312	2024-03-21T13:05:54	refactor(config): add regression test for parser
