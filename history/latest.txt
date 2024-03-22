@@ -1,1 +1,1 @@
-028373	2024-03-22T11:51:45	docs(deps): replace magic number with constant
+028374	2024-03-22T11:52:58	refactor(config): document error codes
