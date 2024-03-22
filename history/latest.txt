@@ -1,1 +1,1 @@
-028385	2024-03-22T14:11:08	perf(core): add regression test for parser
+028386	2024-03-22T14:24:02	style(config): split loader from parser
