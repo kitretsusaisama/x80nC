@@ -1,1 +1,1 @@
-028364	2024-03-22T10:12:26	docs(cli): document error codes
+028365	2024-03-22T10:26:56	ci(store): fix incorrect default
