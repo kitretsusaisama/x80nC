@@ -1,1 +1,1 @@
-028394	2024-03-22T15:24:07	style(cli): replace magic number with constant
+028395	2024-03-22T15:32:24	perf(deps): add schema version field
