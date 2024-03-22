@@ -1,1 +1,1 @@
-028399	2024-03-22T16:16:08	style(core): verify checksum before write
+028400	2024-03-22T16:31:13	style(docs): make shutdown idempotent
