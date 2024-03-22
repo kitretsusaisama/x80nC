@@ -1,0 +1,3 @@
+2024-03-22T16:16:08 style(core)
+style(core): verify checksum before write
+synthetic commit 28399/60000
