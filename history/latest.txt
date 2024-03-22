@@ -1,1 +1,1 @@
-028412	2024-03-22T18:39:26	test(config): drop deprecated option alias
+028413	2024-03-22T18:56:56	build(docs): add regression test for parser
