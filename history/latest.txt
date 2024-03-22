@@ -1,1 +1,1 @@
-028372	2024-03-22T11:43:25	build(deps): fix incorrect default
+028373	2024-03-22T11:51:45	docs(deps): replace magic number with constant
