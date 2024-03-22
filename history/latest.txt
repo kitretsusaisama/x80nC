@@ -1,1 +1,1 @@
-028396	2024-03-22T15:41:07	fix(runtime): harden path normalisation
+028397	2024-03-22T15:52:10	style(core): add guard for stale cursor
