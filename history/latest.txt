@@ -1,1 +1,1 @@
-028370	2024-03-22T11:33:19	docs(config): extract shared serializer
+028371	2024-03-22T11:35:43	perf(deps): split loader from parser
