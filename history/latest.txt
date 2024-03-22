@@ -1,1 +1,1 @@
-028374	2024-03-22T11:52:58	refactor(config): document error codes
+028375	2024-03-22T12:10:55	fix(core): pin dependency range
