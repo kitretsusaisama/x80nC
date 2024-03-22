@@ -1,1 +1,1 @@
-028382	2024-03-22T13:44:18	ci(ui): surface parse errors early
+028383	2024-03-22T13:54:18	chore(deps): reduce allocation in hot loop
