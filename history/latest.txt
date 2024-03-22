@@ -1,1 +1,1 @@
-028368	2024-03-22T11:03:21	chore(config): add regression test for parser
+028369	2024-03-22T11:20:02	style(docs): replace magic number with constant
