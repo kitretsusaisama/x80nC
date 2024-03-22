@@ -1,1 +1,1 @@
-028411	2024-03-22T18:33:33	test(core): add integration fixture
+028412	2024-03-22T18:39:26	test(config): drop deprecated option alias
