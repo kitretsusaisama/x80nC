@@ -1,1 +1,1 @@
-028400	2024-03-22T16:31:13	style(docs): make shutdown idempotent
+028401	2024-03-22T16:36:11	feat(deps): add retry backoff to client
