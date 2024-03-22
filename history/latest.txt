@@ -1,1 +1,1 @@
-028391	2024-03-22T14:54:04	refactor(api): fix race in init order
+028392	2024-03-22T15:11:21	refactor(ui): align naming with spec
