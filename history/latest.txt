@@ -1,1 +1,1 @@
-028435	2024-03-24T16:56:57	feat(api): drop deprecated option alias
+028436	2024-03-24T17:17:47	test(cli): add regression test for parser
