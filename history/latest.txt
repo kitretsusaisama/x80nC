@@ -1,1 +1,1 @@
-028428	2024-03-24T09:30:04	ci(config): harden path normalisation
+028429	2024-03-24T10:13:31	style(api): shorten critical section
