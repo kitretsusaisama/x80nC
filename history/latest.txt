@@ -1,1 +1,1 @@
-028438	2024-03-24T20:59:18	ci(cli): document error codes
+028439	2024-03-24T21:35:12	refactor(docs): guard against empty payload
