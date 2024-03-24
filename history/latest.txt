@@ -1,1 +1,1 @@
-028429	2024-03-24T10:13:31	style(api): shorten critical section
+028430	2024-03-24T10:38:23	fix(api): replace magic number with constant
