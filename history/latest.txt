@@ -1,1 +1,1 @@
-028430	2024-03-24T10:38:23	fix(api): replace magic number with constant
+028431	2024-03-24T12:37:49	docs(core): tighten input validation
