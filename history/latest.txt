@@ -1,1 +1,1 @@
-028436	2024-03-24T17:17:47	test(cli): add regression test for parser
+028437	2024-03-24T19:16:28	perf(runtime): add compat shim
