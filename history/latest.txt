@@ -1,1 +1,1 @@
-028446	2024-03-25T16:49:29	chore(docs): simplify state machine
+028447	2024-03-25T17:50:43	fix(docs): add schema version field
