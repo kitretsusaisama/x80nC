@@ -1,1 +1,1 @@
-028442	2024-03-25T14:26:31	fix(runtime): drop deprecated option alias
+028443	2024-03-25T15:14:03	refactor(store): stabilise ordering of results
