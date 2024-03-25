@@ -1,1 +1,1 @@
-028439	2024-03-24T21:35:12	refactor(docs): guard against empty payload
+028440	2024-03-25T11:46:02	fix(deps): add compat shim
