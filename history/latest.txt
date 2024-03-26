@@ -1,1 +1,1 @@
-028447	2024-03-25T17:50:43	fix(docs): add schema version field
+028448	2024-03-26T10:55:07	chore(cli): surface parse errors early
