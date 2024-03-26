@@ -1,1 +1,1 @@
-028452	2024-03-26T20:59:34	test(ui): document migration steps
+028453	2024-03-26T21:49:12	build(api): add guard for stale cursor
