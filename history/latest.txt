@@ -1,1 +1,1 @@
-028450	2024-03-26T14:40:19	fix(deps): remove dead branch
+028451	2024-03-26T17:12:37	refactor(deps): tighten input validation
