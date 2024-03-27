@@ -1,1 +1,1 @@
-028524	2024-03-27T22:09:12	fix(build): reduce allocation in hot loop
+028525	2024-03-27T22:22:50	ci(api): add schema version field
