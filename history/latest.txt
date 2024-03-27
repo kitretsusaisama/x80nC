@@ -1,1 +1,1 @@
-028505	2024-03-27T19:00:35	build(build): harden path normalisation
+028506	2024-03-27T19:14:15	fix(cli): add regression test for parser
