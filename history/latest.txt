@@ -1,1 +1,1 @@
-028506	2024-03-27T19:14:15	fix(cli): add regression test for parser
+028507	2024-03-27T19:28:31	chore(config): normalise unicode input
