@@ -1,1 +1,1 @@
-028478	2024-03-27T14:38:43	docs(ui): add missing null check
+028479	2024-03-27T14:49:33	refactor(ui): surface parse errors early
