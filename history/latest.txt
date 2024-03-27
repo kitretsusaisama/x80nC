@@ -1,1 +1,1 @@
-028518	2024-03-27T21:10:12	style(cli): verify checksum before write
+028519	2024-03-27T21:23:40	build(core): add retry backoff to client
