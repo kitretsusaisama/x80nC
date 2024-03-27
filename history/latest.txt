@@ -1,1 +1,1 @@
-028523	2024-03-27T22:05:22	test(ui): align naming with spec
+028524	2024-03-27T22:09:12	fix(build): reduce allocation in hot loop
