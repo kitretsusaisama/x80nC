@@ -1,1 +1,1 @@
-028471	2024-03-27T13:38:05	perf(build): add compat shim
+028472	2024-03-27T13:54:55	fix(ui): reduce allocation in hot loop
