@@ -1,1 +1,1 @@
-028475	2024-03-27T14:20:45	test(build): add compat shim
+028476	2024-03-27T14:35:00	refactor(ui): make shutdown idempotent
