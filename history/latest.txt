@@ -1,1 +1,1 @@
-028485	2024-03-27T15:51:22	ci(config): guard against empty payload
+028486	2024-03-27T16:05:39	style(store): add compat shim
