@@ -1,1 +1,1 @@
-028453	2024-03-26T21:49:12	build(api): add guard for stale cursor
+028454	2024-03-27T11:11:23	refactor(config): align naming with spec
