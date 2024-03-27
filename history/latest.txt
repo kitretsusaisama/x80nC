@@ -1,1 +1,1 @@
-028520	2024-03-27T21:39:26	build(build): drop deprecated option alias
+028521	2024-03-27T21:46:55	build(config): shorten critical section
