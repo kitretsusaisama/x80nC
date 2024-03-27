@@ -1,1 +1,1 @@
-028474	2024-03-27T14:16:06	ci(docs): split loader from parser
+028475	2024-03-27T14:20:45	test(build): add compat shim
