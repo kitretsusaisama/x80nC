@@ -1,1 +1,1 @@
-028472	2024-03-27T13:54:55	fix(ui): reduce allocation in hot loop
+028473	2024-03-27T14:01:18	test(deps): extract shared serializer
