@@ -1,1 +1,1 @@
-028525	2024-03-27T22:22:50	ci(api): add schema version field
+028526	2024-03-27T22:25:40	perf(api): tighten input validation
