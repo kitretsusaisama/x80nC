@@ -1,1 +1,1 @@
-028508	2024-03-27T19:30:37	chore(cli): collapse duplicate helpers
+028509	2024-03-27T19:46:45	ci(config): add regression test for parser
