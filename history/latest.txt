@@ -1,1 +1,1 @@
-028460	2024-03-27T12:15:04	docs(docs): add guard for stale cursor
+028461	2024-03-27T12:17:06	refactor(deps): fix incorrect default
