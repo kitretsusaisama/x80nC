@@ -1,1 +1,1 @@
-028465	2024-03-27T12:48:42	ci(deps): add compat shim
+028466	2024-03-27T12:50:05	docs(runtime): batch writes before flush
