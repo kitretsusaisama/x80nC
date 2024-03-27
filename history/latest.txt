@@ -1,1 +1,1 @@
-028517	2024-03-27T21:03:59	chore(api): harden path normalisation
+028518	2024-03-27T21:10:12	style(cli): verify checksum before write
