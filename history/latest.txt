@@ -1,1 +1,1 @@
-028483	2024-03-27T15:21:57	build(ui): batch writes before flush
+028484	2024-03-27T15:34:09	docs(build): add schema version field
