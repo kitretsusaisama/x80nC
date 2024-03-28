@@ -1,1 +1,1 @@
-028532	2024-03-28T12:42:05	ci(api): replace magic number with constant
+028533	2024-03-28T15:31:35	chore(docs): verify checksum before write
