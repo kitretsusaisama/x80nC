@@ -1,1 +1,1 @@
-028531	2024-03-28T09:48:20	test(core): surface parse errors early
+028532	2024-03-28T12:42:05	ci(api): replace magic number with constant
