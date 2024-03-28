@@ -1,1 +1,1 @@
-028534	2024-03-28T17:49:47	feat(cli): shorten critical section
+028535	2024-03-28T21:28:31	refactor(store): fix incorrect default
