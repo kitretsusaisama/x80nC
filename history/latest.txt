@@ -1,1 +1,1 @@
-028530	2024-03-28T09:46:38	feat(deps): drop deprecated option alias
+028531	2024-03-28T09:48:20	test(core): surface parse errors early
