@@ -1,1 +1,1 @@
-028529	2024-03-27T22:49:40	build(ui): tighten input validation
+028530	2024-03-28T09:46:38	feat(deps): drop deprecated option alias
