@@ -1,1 +1,1 @@
-028537	2024-03-29T10:18:41	docs(build): align naming with spec
+028538	2024-03-29T10:50:23	ci(build): add structured log fields

@@ -1,0 +1,3 @@
+2024-03-29T10:50:23 ci(build)
+ci(build): add structured log fields
+synthetic commit 28538/60000
