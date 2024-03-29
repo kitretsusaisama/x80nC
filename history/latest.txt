@@ -1,1 +1,1 @@
-028546	2024-03-29T12:50:14	fix(core): extract shared serializer
+028547	2024-03-29T13:07:01	docs(ui): fix off-by-one in pagination
