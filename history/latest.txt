@@ -1,1 +1,1 @@
-028563	2024-03-29T18:23:09	style(docs): harden path normalisation
+028564	2024-03-29T18:25:08	build(deps): verify checksum before write
