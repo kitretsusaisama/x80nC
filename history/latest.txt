@@ -1,1 +1,1 @@
-028553	2024-03-29T15:35:50	refactor(ui): avoid double close
+028554	2024-03-29T15:51:41	docs(build): add compat shim
