@@ -1,1 +1,1 @@
-028547	2024-03-29T13:07:01	docs(ui): fix off-by-one in pagination
+028548	2024-03-29T13:21:46	feat(config): collapse duplicate helpers
