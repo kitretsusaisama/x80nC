@@ -1,1 +1,1 @@
-028538	2024-03-29T10:50:23	ci(build): add structured log fields
+028539	2024-03-29T11:05:55	fix(config): surface parse errors early
