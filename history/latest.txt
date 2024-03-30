@@ -1,1 +1,1 @@
-028578	2024-03-30T16:57:22	docs(config): add guard for stale cursor
+028579	2024-03-30T17:09:07	build(build): make shutdown idempotent
