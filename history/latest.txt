@@ -1,1 +1,1 @@
-028571	2024-03-30T13:36:49	perf(ui): document error codes
+028572	2024-03-30T13:56:29	build(config): reduce allocation in hot loop
