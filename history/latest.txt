@@ -1,1 +1,1 @@
-028583	2024-03-31T11:33:50	ci(config): tighten input validation
+028584	2024-03-31T13:35:10	fix(deps): normalise unicode input
