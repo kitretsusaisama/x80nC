@@ -1,1 +1,1 @@
-028584	2024-03-31T13:35:10	fix(deps): normalise unicode input
+028585	2024-03-31T16:30:48	perf(runtime): simplify state machine
