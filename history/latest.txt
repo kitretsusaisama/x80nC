@@ -1,1 +1,1 @@
-028608	2024-04-01T17:45:21	ci(config): drop deprecated option alias
+028609	2024-04-01T18:15:20	build(store): make shutdown idempotent
