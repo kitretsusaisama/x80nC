@@ -1,1 +1,1 @@
-028615	2024-04-01T20:27:50	style(docs): fix off-by-one in pagination
+028616	2024-04-01T20:54:02	build(deps): fix incorrect default
