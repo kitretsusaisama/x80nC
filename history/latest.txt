@@ -1,1 +1,1 @@
-028604	2024-04-01T16:16:14	chore(cli): shorten critical section
+028605	2024-04-01T16:48:39	feat(store): verify checksum before write
