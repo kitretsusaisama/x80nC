@@ -1,1 +1,1 @@
-028618	2024-04-01T21:02:29	style(ui): make shutdown idempotent
+028619	2024-04-01T21:08:05	perf(cli): avoid double close
