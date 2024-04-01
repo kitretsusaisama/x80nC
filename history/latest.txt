@@ -1,1 +1,1 @@
-028611	2024-04-01T18:31:50	test(store): add structured log fields
+028612	2024-04-01T18:54:47	fix(core): add regression test for parser
