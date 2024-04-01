@@ -1,1 +1,1 @@
-028610	2024-04-01T18:17:48	fix(build): collapse duplicate helpers
+028611	2024-04-01T18:31:50	test(store): add structured log fields
