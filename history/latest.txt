@@ -1,1 +1,1 @@
-028617	2024-04-01T21:01:44	refactor(api): add compat shim
+028618	2024-04-01T21:02:29	style(ui): make shutdown idempotent
