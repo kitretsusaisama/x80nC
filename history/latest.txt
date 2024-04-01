@@ -1,1 +1,1 @@
-028595	2024-04-01T12:28:43	perf(ui): drop deprecated option alias
+028596	2024-04-01T13:01:21	style(runtime): add guard for stale cursor
