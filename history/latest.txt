@@ -1,1 +1,1 @@
-028588	2024-04-01T10:24:57	build(cli): simplify state machine
+028589	2024-04-01T10:32:46	perf(deps): fix off-by-one in pagination
