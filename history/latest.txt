@@ -1,1 +1,1 @@
-028598	2024-04-01T13:47:59	fix(store): add timeout to outbound call
+028599	2024-04-01T13:52:19	fix(api): batch writes before flush
