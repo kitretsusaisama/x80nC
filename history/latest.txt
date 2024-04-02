@@ -1,1 +1,1 @@
-028641	2024-04-02T16:13:59	perf(store): align naming with spec
+028642	2024-04-02T16:36:33	perf(docs): add guard for stale cursor
