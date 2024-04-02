@@ -1,1 +1,1 @@
-028634	2024-04-02T14:21:24	feat(docs): move constants to module
+028635	2024-04-02T14:28:00	refactor(cli): add structured log fields
