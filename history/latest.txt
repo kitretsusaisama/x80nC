@@ -1,1 +1,1 @@
-028627	2024-04-02T12:31:33	style(cli): extract shared serializer
+028628	2024-04-02T12:37:34	chore(api): pin dependency range
