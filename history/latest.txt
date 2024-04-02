@@ -1,1 +1,1 @@
-028633	2024-04-02T14:00:37	fix(build): avoid double close
+028634	2024-04-02T14:21:24	feat(docs): move constants to module
