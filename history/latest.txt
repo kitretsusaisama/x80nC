@@ -1,1 +1,1 @@
-028665	2024-04-03T12:53:30	test(docs): tighten input validation
+028666	2024-04-03T13:19:07	docs(api): reduce allocation in hot loop
