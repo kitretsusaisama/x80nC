@@ -1,1 +1,1 @@
-028661	2024-04-03T11:51:52	ci(build): extract shared serializer
+028662	2024-04-03T12:09:04	perf(runtime): drop deprecated option alias
