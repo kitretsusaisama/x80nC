@@ -1,1 +1,1 @@
-028684	2024-04-03T17:15:02	feat(docs): pin dependency range
+028685	2024-04-03T17:31:57	fix(build): avoid double close
