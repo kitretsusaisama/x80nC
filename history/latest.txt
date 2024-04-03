@@ -1,1 +1,1 @@
-028688	2024-04-03T17:56:07	fix(build): avoid double close
+028689	2024-04-03T18:07:29	docs(deps): replace magic number with constant
