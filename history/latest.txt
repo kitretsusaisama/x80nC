@@ -1,1 +1,1 @@
-028671	2024-04-03T14:32:23	chore(core): extract shared serializer
+028672	2024-04-03T14:37:51	docs(deps): make shutdown idempotent
