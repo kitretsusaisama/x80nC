@@ -1,1 +1,1 @@
-028679	2024-04-03T15:51:15	fix(cli): surface parse errors early
+028680	2024-04-03T16:17:13	docs(store): fix incorrect default
