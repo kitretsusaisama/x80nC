@@ -1,1 +1,1 @@
-028680	2024-04-03T16:17:13	docs(store): fix incorrect default
+028681	2024-04-03T16:43:00	docs(docs): add retry backoff to client
