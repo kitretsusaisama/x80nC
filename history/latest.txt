@@ -1,1 +1,1 @@
-028678	2024-04-03T15:45:56	test(docs): split loader from parser
+028679	2024-04-03T15:51:15	fix(cli): surface parse errors early
