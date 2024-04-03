@@ -1,1 +1,1 @@
-028694	2024-04-03T19:21:29	refactor(deps): document error codes
+028695	2024-04-03T19:46:12	fix(store): make shutdown idempotent
