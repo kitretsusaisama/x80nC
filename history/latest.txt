@@ -1,1 +1,1 @@
-028702	2024-04-04T13:37:46	fix(build): tighten input validation
+028703	2024-04-04T14:29:29	refactor(runtime): surface parse errors early
