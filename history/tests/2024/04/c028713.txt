@@ -1,0 +1,3 @@
+2024-04-05T19:37:35 test(cli)
+test(cli): fix race in init order
+synthetic commit 28713/60000

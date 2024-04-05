@@ -1,1 +1,1 @@
-028712	2024-04-05T19:05:49	build(docs): add missing null check
+028713	2024-04-05T19:37:35	test(cli): fix race in init order
