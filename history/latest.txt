@@ -1,1 +1,1 @@
-028713	2024-04-05T19:37:35	test(cli): fix race in init order
+028714	2024-04-05T20:43:02	fix(store): add guard for stale cursor
