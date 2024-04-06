@@ -1,1 +1,1 @@
-028718	2024-04-06T09:42:30	fix(cli): add integration fixture
+028719	2024-04-06T12:56:30	build(build): drop deprecated option alias
