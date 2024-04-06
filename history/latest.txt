@@ -1,1 +1,1 @@
-028721	2024-04-06T17:11:51	style(docs): align naming with spec
+028722	2024-04-06T21:35:45	docs(docs): replace magic number with constant
