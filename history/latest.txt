@@ -1,1 +1,1 @@
-028717	2024-04-06T09:17:56	build(store): harden path normalisation
+028718	2024-04-06T09:42:30	fix(cli): add integration fixture
