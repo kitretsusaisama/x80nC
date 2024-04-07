@@ -1,1 +1,1 @@
-028755	2024-04-07T17:33:16	test(store): fix off-by-one in pagination
+028756	2024-04-07T17:47:42	ci(docs): shorten critical section
