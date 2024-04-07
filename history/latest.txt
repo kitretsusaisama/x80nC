@@ -1,1 +1,1 @@
-028744	2024-04-07T16:13:03	docs(docs): add missing null check
+028745	2024-04-07T16:16:35	style(ui): avoid double close
