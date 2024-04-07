@@ -1,1 +1,1 @@
-028725	2024-04-07T13:21:35	build(core): shorten critical section
+028726	2024-04-07T13:28:42	test(ui): split loader from parser
