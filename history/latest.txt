@@ -1,1 +1,1 @@
-028740	2024-04-07T15:23:29	refactor(core): fix off-by-one in pagination
+028741	2024-04-07T15:36:54	feat(api): batch writes before flush
