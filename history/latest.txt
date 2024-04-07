@@ -1,1 +1,1 @@
-028763	2024-04-07T18:45:17	perf(docs): add compat shim
+028764	2024-04-07T18:59:38	perf(config): move constants to module
