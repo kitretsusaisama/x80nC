@@ -1,1 +1,1 @@
-028757	2024-04-07T17:50:44	feat(api): make shutdown idempotent
+028758	2024-04-07T18:03:00	fix(runtime): add structured log fields
