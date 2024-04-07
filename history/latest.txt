@@ -1,1 +1,1 @@
-028761	2024-04-07T18:24:10	style(cli): fix race in init order
+028762	2024-04-07T18:35:15	ci(build): reduce allocation in hot loop
