@@ -1,1 +1,1 @@
-028734	2024-04-07T14:15:23	feat(runtime): batch writes before flush
+028735	2024-04-07T14:27:51	ci(deps): extract shared serializer
