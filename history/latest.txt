@@ -1,1 +1,1 @@
-028752	2024-04-07T17:20:15	style(config): tighten input validation
+028753	2024-04-07T17:31:41	style(ui): add compat shim
