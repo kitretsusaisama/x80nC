@@ -1,1 +1,1 @@
-028732	2024-04-07T14:07:35	fix(runtime): add schema version field
+028733	2024-04-07T14:08:36	docs(core): drop deprecated option alias
