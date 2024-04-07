@@ -1,1 +1,1 @@
-028756	2024-04-07T17:47:42	ci(docs): shorten critical section
+028757	2024-04-07T17:50:44	feat(api): make shutdown idempotent
