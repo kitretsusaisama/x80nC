@@ -1,1 +1,1 @@
-028748	2024-04-07T16:50:03	test(cli): bound queue growth
+028749	2024-04-07T16:52:51	style(core): replace magic number with constant
