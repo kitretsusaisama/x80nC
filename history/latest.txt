@@ -1,1 +1,1 @@
-028805	2024-04-08T16:36:48	style(api): move constants to module
+028806	2024-04-08T16:42:39	feat(core): shorten critical section
