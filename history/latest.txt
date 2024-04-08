@@ -1,1 +1,1 @@
-028797	2024-04-08T15:32:23	feat(config): harden path normalisation
+028798	2024-04-08T15:33:56	ci(runtime): verify checksum before write
