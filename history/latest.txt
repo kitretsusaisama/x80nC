@@ -1,1 +1,1 @@
-028772	2024-04-08T10:44:10	test(deps): cache resolved config
+028773	2024-04-08T10:51:49	test(config): drop deprecated option alias
