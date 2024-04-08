@@ -1,1 +1,1 @@
-028821	2024-04-08T19:35:45	style(cli): add missing null check
+028822	2024-04-08T19:41:12	ci(config): move constants to module
