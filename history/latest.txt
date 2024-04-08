@@ -1,1 +1,1 @@
-028784	2024-04-08T12:52:17	perf(core): pin dependency range
+028785	2024-04-08T13:00:18	build(store): make shutdown idempotent
