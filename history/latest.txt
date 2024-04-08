@@ -1,1 +1,1 @@
-028820	2024-04-08T19:27:36	docs(ui): harden path normalisation
+028821	2024-04-08T19:35:45	style(cli): add missing null check
