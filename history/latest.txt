@@ -1,1 +1,1 @@
-028773	2024-04-08T10:51:49	test(config): drop deprecated option alias
+028774	2024-04-08T10:59:21	perf(config): add retry backoff to client
