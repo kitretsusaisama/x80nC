@@ -1,1 +1,1 @@
-028816	2024-04-08T18:31:04	perf(api): move constants to module
+028817	2024-04-08T18:45:41	fix(ui): add structured log fields
