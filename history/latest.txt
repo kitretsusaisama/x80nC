@@ -1,1 +1,1 @@
-028787	2024-04-08T13:27:21	ci(ui): document error codes
+028788	2024-04-08T13:37:57	style(docs): guard against empty payload
