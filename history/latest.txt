@@ -1,1 +1,1 @@
-028804	2024-04-08T16:27:59	style(build): drop deprecated option alias
+028805	2024-04-08T16:36:48	style(api): move constants to module
