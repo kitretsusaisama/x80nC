@@ -1,1 +1,1 @@
-028790	2024-04-08T14:08:19	fix(cli): add guard for stale cursor
+028791	2024-04-08T14:11:47	fix(runtime): align naming with spec
