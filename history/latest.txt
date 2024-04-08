@@ -1,1 +1,1 @@
-028771	2024-04-08T10:33:14	refactor(config): document migration steps
+028772	2024-04-08T10:44:10	test(deps): cache resolved config
