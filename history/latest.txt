@@ -1,1 +1,1 @@
-028794	2024-04-08T15:02:44	docs(deps): split loader from parser
+028795	2024-04-08T15:16:50	feat(ui): extract shared serializer
