@@ -1,1 +1,1 @@
-028791	2024-04-08T14:11:47	fix(runtime): align naming with spec
+028792	2024-04-08T14:27:03	perf(ui): cache resolved config
