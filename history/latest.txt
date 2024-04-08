@@ -1,1 +1,1 @@
-028800	2024-04-08T15:55:52	chore(ui): shorten critical section
+028801	2024-04-08T16:00:35	feat(ui): cache resolved config
