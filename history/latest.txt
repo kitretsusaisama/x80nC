@@ -1,1 +1,1 @@
-028841	2024-04-09T17:23:49	refactor(store): batch writes before flush
+028842	2024-04-09T17:34:26	fix(config): fix off-by-one in pagination
