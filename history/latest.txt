@@ -1,1 +1,1 @@
-028827	2024-04-09T13:51:18	chore(ui): normalise unicode input
+028828	2024-04-09T14:03:16	ci(config): move constants to module
