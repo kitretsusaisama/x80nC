@@ -1,1 +1,1 @@
-028830	2024-04-09T14:27:16	chore(ui): document migration steps
+028831	2024-04-09T14:45:25	test(ui): add retry backoff to client
