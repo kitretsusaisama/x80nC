@@ -1,1 +1,1 @@
-028828	2024-04-09T14:03:16	ci(config): move constants to module
+028829	2024-04-09T14:20:12	refactor(store): pin dependency range
