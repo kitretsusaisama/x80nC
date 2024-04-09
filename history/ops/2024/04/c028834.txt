@@ -1,0 +1,3 @@
+2024-04-09T15:35:51 ci(core)
+ci(core): verify checksum before write
+synthetic commit 28834/60000
