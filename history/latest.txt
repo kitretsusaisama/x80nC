@@ -1,1 +1,1 @@
-028846	2024-04-09T19:45:07	docs(core): extract shared serializer
+028847	2024-04-10T12:52:24	feat(build): batch writes before flush
