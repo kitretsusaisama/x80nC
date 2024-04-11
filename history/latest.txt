@@ -1,1 +1,1 @@
-028886	2024-04-11T14:20:23	feat(api): surface parse errors early
+028887	2024-04-11T14:31:42	refactor(runtime): add guard for stale cursor
