@@ -1,1 +1,1 @@
-028870	2024-04-11T12:33:37	perf(core): normalise unicode input
+028871	2024-04-11T12:45:07	feat(store): add missing null check
