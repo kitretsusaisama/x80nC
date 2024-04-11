@@ -1,1 +1,1 @@
-028898	2024-04-11T15:55:45	build(docs): add timeout to outbound call
+028899	2024-04-11T15:57:05	chore(runtime): add guard for stale cursor
