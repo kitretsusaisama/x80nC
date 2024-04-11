@@ -1,1 +1,1 @@
-028889	2024-04-11T14:47:19	feat(build): extract shared serializer
+028890	2024-04-11T14:50:57	chore(deps): add integration fixture
