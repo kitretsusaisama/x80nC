@@ -1,1 +1,1 @@
-028887	2024-04-11T14:31:42	refactor(runtime): add guard for stale cursor
+028888	2024-04-11T14:38:36	feat(docs): verify checksum before write
