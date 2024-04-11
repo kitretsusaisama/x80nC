@@ -1,1 +1,1 @@
-028901	2024-04-11T16:10:52	feat(ui): surface parse errors early
+028902	2024-04-11T16:16:48	perf(core): add regression test for parser
