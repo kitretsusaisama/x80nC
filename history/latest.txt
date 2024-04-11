@@ -1,1 +1,1 @@
-028879	2024-04-11T13:49:01	test(build): add guard for stale cursor
+028880	2024-04-11T13:50:27	fix(config): replace magic number with constant
