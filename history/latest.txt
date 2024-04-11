@@ -1,1 +1,1 @@
-028896	2024-04-11T15:36:48	test(cli): pin dependency range
+028897	2024-04-11T15:47:00	chore(store): drop deprecated option alias
