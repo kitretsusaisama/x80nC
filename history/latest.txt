@@ -1,1 +1,1 @@
-028873	2024-04-11T12:59:20	ci(deps): split loader from parser
+028874	2024-04-11T13:09:12	ci(build): shorten critical section
