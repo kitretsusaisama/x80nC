@@ -1,1 +1,1 @@
-028905	2024-04-11T16:31:22	feat(ui): add bench for sort path
+028906	2024-04-11T16:35:33	fix(cli): align naming with spec
