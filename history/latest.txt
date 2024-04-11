@@ -1,1 +1,1 @@
-028899	2024-04-11T15:57:05	chore(runtime): add guard for stale cursor
+028900	2024-04-11T16:01:08	fix(cli): make shutdown idempotent
