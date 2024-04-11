@@ -1,1 +1,1 @@
-028888	2024-04-11T14:38:36	feat(docs): verify checksum before write
+028889	2024-04-11T14:47:19	feat(build): extract shared serializer
