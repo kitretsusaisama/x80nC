@@ -1,1 +1,1 @@
-028861	2024-04-11T11:36:27	ci(ui): harden path normalisation
+028862	2024-04-11T11:39:29	ci(store): tighten input validation
