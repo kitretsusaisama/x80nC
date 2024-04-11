@@ -1,1 +1,1 @@
-028865	2024-04-11T11:51:37	perf(config): batch writes before flush
+028866	2024-04-11T11:58:43	chore(core): guard against empty payload
