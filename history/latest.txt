@@ -1,1 +1,1 @@
-028906	2024-04-11T16:35:33	fix(cli): align naming with spec
+028907	2024-04-11T16:44:36	refactor(api): avoid double close
