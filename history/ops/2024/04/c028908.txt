@@ -1,0 +1,3 @@
+2024-04-11T16:46:39 chore(cli)
+chore(cli): make shutdown idempotent
+synthetic commit 28908/60000
