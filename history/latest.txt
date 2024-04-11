@@ -1,1 +1,1 @@
-028854	2024-04-11T10:39:15	build(core): document migration steps
+028855	2024-04-11T10:50:13	perf(ui): cache resolved config
