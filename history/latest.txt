@@ -1,1 +1,1 @@
-028928	2024-04-12T10:11:55	docs(runtime): fix race in init order
+028929	2024-04-12T11:46:14	docs(cli): add missing null check
