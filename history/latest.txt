@@ -1,1 +1,1 @@
-028959	2024-04-13T13:31:21	style(config): move constants to module
+028960	2024-04-13T13:32:44	fix(store): document migration steps
