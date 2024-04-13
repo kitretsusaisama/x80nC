@@ -1,1 +1,1 @@
-028982	2024-04-13T15:12:30	ci(runtime): move constants to module
+028983	2024-04-13T15:21:56	ci(ui): simplify state machine
