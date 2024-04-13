@@ -1,1 +1,1 @@
-029002	2024-04-13T16:55:17	build(build): align naming with spec
+029003	2024-04-13T16:59:51	test(docs): verify checksum before write
