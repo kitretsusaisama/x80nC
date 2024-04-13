@@ -1,1 +1,1 @@
-028955	2024-04-13T13:09:35	build(core): stabilise ordering of results
+028956	2024-04-13T13:12:50	chore(ui): simplify state machine
