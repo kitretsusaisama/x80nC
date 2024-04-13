@@ -1,1 +1,1 @@
-028974	2024-04-13T14:34:06	fix(config): add missing null check
+028975	2024-04-13T14:38:12	style(deps): drop deprecated option alias
