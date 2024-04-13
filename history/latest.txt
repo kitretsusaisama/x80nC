@@ -1,1 +1,1 @@
-028994	2024-04-13T16:04:32	perf(deps): document migration steps
+028995	2024-04-13T16:11:45	test(core): verify checksum before write
