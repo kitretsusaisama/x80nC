@@ -1,1 +1,1 @@
-028951	2024-04-13T12:44:18	test(deps): move constants to module
+028952	2024-04-13T12:52:24	style(build): add compat shim
