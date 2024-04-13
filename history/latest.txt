@@ -1,1 +1,1 @@
-029000	2024-04-13T16:40:15	chore(cli): clean up unused imports
+029001	2024-04-13T16:46:03	style(runtime): add structured log fields
