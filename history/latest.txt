@@ -1,1 +1,1 @@
-028962	2024-04-13T13:38:19	chore(runtime): document error codes
+028963	2024-04-13T13:46:43	build(store): verify checksum before write
