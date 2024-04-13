@@ -1,1 +1,1 @@
-028963	2024-04-13T13:46:43	build(store): verify checksum before write
+028964	2024-04-13T13:48:59	docs(runtime): cache resolved config
