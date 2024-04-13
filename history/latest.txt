@@ -1,1 +1,1 @@
-028970	2024-04-13T14:11:05	refactor(core): fix off-by-one in pagination
+028971	2024-04-13T14:12:53	ci(core): verify checksum before write
