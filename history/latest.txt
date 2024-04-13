@@ -1,1 +1,1 @@
-029004	2024-04-13T17:06:10	fix(deps): split loader from parser
+029005	2024-04-13T17:13:15	style(store): add compat shim
