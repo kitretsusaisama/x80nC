@@ -1,1 +1,1 @@
-028998	2024-04-13T16:26:43	chore(build): replace magic number with constant
+028999	2024-04-13T16:34:29	refactor(core): avoid double close
