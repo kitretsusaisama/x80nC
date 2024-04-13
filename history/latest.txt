@@ -1,1 +1,1 @@
-028983	2024-04-13T15:21:56	ci(ui): simplify state machine
+028984	2024-04-13T15:25:01	ci(store): make shutdown idempotent
