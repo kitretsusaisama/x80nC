@@ -1,1 +1,1 @@
-028943	2024-04-13T12:03:01	docs(store): cache resolved config
+028944	2024-04-13T12:07:41	test(api): extract shared serializer
