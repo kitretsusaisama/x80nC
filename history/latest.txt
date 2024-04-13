@@ -1,1 +1,1 @@
-028947	2024-04-13T12:16:33	docs(ui): avoid double close
+028948	2024-04-13T12:20:26	perf(config): bound queue growth
