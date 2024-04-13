@@ -1,1 +1,1 @@
-028966	2024-04-13T13:54:02	fix(runtime): add integration fixture
+028967	2024-04-13T14:01:19	build(build): add structured log fields
