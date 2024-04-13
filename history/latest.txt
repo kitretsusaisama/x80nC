@@ -1,1 +1,1 @@
-028984	2024-04-13T15:25:01	ci(store): make shutdown idempotent
+028985	2024-04-13T15:28:32	fix(cli): add regression test for parser
