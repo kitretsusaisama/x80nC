@@ -1,1 +1,1 @@
-028940	2024-04-13T11:42:34	fix(build): add regression test for parser
+028941	2024-04-13T11:45:34	ci(ui): reduce allocation in hot loop
