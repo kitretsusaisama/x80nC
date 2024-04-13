@@ -1,1 +1,1 @@
-028987	2024-04-13T15:33:37	fix(deps): cache resolved config
+028988	2024-04-13T15:41:28	feat(api): bound queue growth
