@@ -1,1 +1,1 @@
-029011	2024-04-13T17:45:50	fix(deps): tighten input validation
+029012	2024-04-13T17:51:37	perf(ui): add schema version field
