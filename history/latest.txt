@@ -1,1 +1,1 @@
-028961	2024-04-13T13:36:15	build(store): avoid double close
+028962	2024-04-13T13:38:19	chore(runtime): document error codes
