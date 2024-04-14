@@ -1,1 +1,1 @@
-029025	2024-04-14T12:12:55	perf(core): stabilise ordering of results
+029026	2024-04-14T12:33:32	fix(core): make shutdown idempotent
