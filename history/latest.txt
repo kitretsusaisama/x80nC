@@ -1,1 +1,1 @@
-029022	2024-04-14T11:42:21	fix(runtime): drop deprecated option alias
+029023	2024-04-14T11:49:35	feat(store): cache resolved config
