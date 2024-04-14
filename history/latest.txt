@@ -1,1 +1,1 @@
-029029	2024-04-14T12:51:31	feat(runtime): surface parse errors early
+029030	2024-04-14T13:07:53	fix(build): replace magic number with constant
