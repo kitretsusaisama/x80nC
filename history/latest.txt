@@ -1,1 +1,1 @@
-029059	2024-04-14T18:38:27	feat(docs): surface parse errors early
+029060	2024-04-14T18:54:46	chore(ui): add retry backoff to client
