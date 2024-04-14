@@ -1,1 +1,1 @@
-029024	2024-04-14T12:07:14	perf(ui): avoid double close
+029025	2024-04-14T12:12:55	perf(core): stabilise ordering of results
