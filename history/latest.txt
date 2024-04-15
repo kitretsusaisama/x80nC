@@ -1,1 +1,1 @@
-029093	2024-04-15T17:19:32	ci(cli): guard against empty payload
+029094	2024-04-15T17:37:01	perf(cli): fix race in init order
