@@ -1,1 +1,1 @@
-029083	2024-04-15T15:15:36	build(cli): verify checksum before write
+029084	2024-04-15T15:30:49	fix(cli): tighten input validation
