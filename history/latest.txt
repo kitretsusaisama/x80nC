@@ -1,1 +1,1 @@
-029096	2024-04-15T18:14:16	refactor(core): document migration steps
+029097	2024-04-15T18:35:32	build(api): verify checksum before write
