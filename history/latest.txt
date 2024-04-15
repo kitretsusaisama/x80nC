@@ -1,1 +1,1 @@
-029089	2024-04-15T16:33:15	test(deps): add guard for stale cursor
+029090	2024-04-15T16:57:48	style(core): add structured log fields
