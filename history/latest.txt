@@ -1,1 +1,1 @@
-029094	2024-04-15T17:37:01	perf(cli): fix race in init order
+029095	2024-04-15T17:58:53	build(deps): add integration fixture
