@@ -1,1 +1,1 @@
-029102	2024-04-16T12:56:26	ci(docs): add guard for stale cursor
+029103	2024-04-16T13:56:00	feat(config): fix off-by-one in pagination
