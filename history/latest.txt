@@ -1,1 +1,1 @@
-029114	2024-04-16T18:57:14	feat(cli): add regression test for parser
+029115	2024-04-16T19:03:58	build(ui): pin dependency range
