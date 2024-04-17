@@ -1,0 +1,3 @@
+2024-04-17T21:32:40 chore(cli)
+chore(cli): add guard for stale cursor
+synthetic commit 29150/60000
