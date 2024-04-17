@@ -1,1 +1,1 @@
-029131	2024-04-17T16:52:25	feat(core): drop deprecated option alias
+029132	2024-04-17T16:55:52	refactor(core): reduce allocation in hot loop
