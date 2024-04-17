@@ -1,1 +1,1 @@
-029130	2024-04-17T16:24:19	test(core): avoid double close
+029131	2024-04-17T16:52:25	feat(core): drop deprecated option alias
