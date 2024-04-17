@@ -1,1 +1,1 @@
-029141	2024-04-17T19:14:14	docs(docs): make shutdown idempotent
+029142	2024-04-17T19:24:31	chore(ui): document error codes
