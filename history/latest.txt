@@ -1,1 +1,1 @@
-029147	2024-04-17T20:25:48	ci(cli): add guard for stale cursor
+029148	2024-04-17T20:55:25	docs(build): cache resolved config
