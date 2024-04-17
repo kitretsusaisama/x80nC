@@ -1,1 +1,1 @@
-029132	2024-04-17T16:55:52	refactor(core): reduce allocation in hot loop
+029133	2024-04-17T17:22:07	perf(ui): cache resolved config
