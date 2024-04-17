@@ -1,1 +1,1 @@
-029121	2024-04-17T13:34:41	perf(api): normalise unicode input
+029122	2024-04-17T13:47:07	fix(runtime): drop deprecated option alias
