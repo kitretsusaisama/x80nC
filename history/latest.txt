@@ -1,1 +1,1 @@
-029143	2024-04-17T19:30:05	ci(core): batch writes before flush
+029144	2024-04-17T19:38:45	perf(cli): surface parse errors early
