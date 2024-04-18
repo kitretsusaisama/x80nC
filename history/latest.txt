@@ -1,1 +1,1 @@
-029155	2024-04-18T17:14:15	feat(cli): drop deprecated option alias
+029156	2024-04-18T18:30:23	style(ui): pin dependency range
