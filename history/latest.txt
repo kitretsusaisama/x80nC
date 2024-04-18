@@ -1,1 +1,1 @@
-029156	2024-04-18T18:30:23	style(ui): pin dependency range
+029157	2024-04-18T19:28:40	style(store): replace magic number with constant
