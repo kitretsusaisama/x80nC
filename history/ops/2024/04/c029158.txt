@@ -1,0 +1,3 @@
+2024-04-19T09:10:48 build(core)
+build(core): replace magic number with constant
+synthetic commit 29158/60000
