@@ -1,1 +1,1 @@
-029161	2024-04-19T10:31:35	chore(build): avoid double close
+029162	2024-04-19T11:42:56	fix(api): fix race in init order
