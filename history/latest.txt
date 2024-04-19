@@ -1,1 +1,1 @@
-029166	2024-04-19T14:43:21	perf(core): tighten input validation
+029167	2024-04-19T14:51:18	perf(cli): add regression test for parser
