@@ -1,1 +1,1 @@
-029165	2024-04-19T14:30:05	chore(config): add schema version field
+029166	2024-04-19T14:43:21	perf(core): tighten input validation
