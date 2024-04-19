@@ -1,1 +1,1 @@
-029169	2024-04-19T16:38:58	ci(build): shorten critical section
+029170	2024-04-19T17:33:46	perf(build): move constants to module
