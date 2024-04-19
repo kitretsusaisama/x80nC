@@ -1,1 +1,1 @@
-029160	2024-04-19T09:50:52	chore(config): fix incorrect default
+029161	2024-04-19T10:31:35	chore(build): avoid double close
