@@ -1,1 +1,1 @@
-029175	2024-04-20T14:59:05	fix(core): cache resolved config
+029176	2024-04-20T18:11:42	docs(store): bound queue growth
