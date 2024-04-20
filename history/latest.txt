@@ -1,1 +1,1 @@
-029174	2024-04-20T13:24:52	build(store): extract shared serializer
+029175	2024-04-20T14:59:05	fix(core): cache resolved config
