@@ -1,1 +1,1 @@
-029173	2024-04-20T11:40:29	style(deps): align naming with spec
+029174	2024-04-20T13:24:52	build(store): extract shared serializer
