@@ -1,1 +1,1 @@
-029222	2024-04-21T19:09:04	perf(deps): add guard for stale cursor
+029223	2024-04-21T19:19:49	style(build): drop deprecated option alias
