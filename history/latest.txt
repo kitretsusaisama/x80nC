@@ -1,1 +1,1 @@
-029205	2024-04-21T16:21:08	test(store): surface parse errors early
+029206	2024-04-21T16:37:28	build(cli): add compat shim
