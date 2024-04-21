@@ -1,0 +1,3 @@
+2024-04-21T21:51:17 fix(build)
+fix(build): add schema version field
+synthetic commit 29238/60000
