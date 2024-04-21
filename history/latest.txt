@@ -1,1 +1,1 @@
-029203	2024-04-21T16:05:49	feat(core): replace magic number with constant
+029204	2024-04-21T16:08:05	feat(cli): move constants to module
