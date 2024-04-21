@@ -1,1 +1,1 @@
-029193	2024-04-21T14:17:42	build(runtime): pin dependency range
+029194	2024-04-21T14:20:27	ci(deps): align naming with spec
