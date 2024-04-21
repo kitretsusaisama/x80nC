@@ -1,1 +1,1 @@
-029232	2024-04-21T20:41:29	chore(store): document migration steps
+029233	2024-04-21T21:00:23	ci(docs): add regression test for parser
