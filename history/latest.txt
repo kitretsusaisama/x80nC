@@ -1,1 +1,1 @@
-029204	2024-04-21T16:08:05	feat(cli): move constants to module
+029205	2024-04-21T16:21:08	test(store): surface parse errors early
