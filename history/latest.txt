@@ -1,1 +1,1 @@
-029226	2024-04-21T19:44:29	build(core): harden path normalisation
+029227	2024-04-21T20:03:33	chore(config): add guard for stale cursor
