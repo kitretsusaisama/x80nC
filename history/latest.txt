@@ -1,1 +1,1 @@
-029196	2024-04-21T14:46:03	docs(store): normalise unicode input
+029197	2024-04-21T14:51:23	refactor(api): add guard for stale cursor
