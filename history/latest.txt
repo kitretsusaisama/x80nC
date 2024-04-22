@@ -1,1 +1,1 @@
-029275	2024-04-22T16:56:06	feat(docs): fix race in init order
+029276	2024-04-22T17:06:03	build(core): add missing null check
