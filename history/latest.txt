@@ -1,1 +1,1 @@
-029271	2024-04-22T16:12:40	ci(docs): add regression test for parser
+029272	2024-04-22T16:23:36	test(config): pin dependency range
