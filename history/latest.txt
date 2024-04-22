@@ -1,1 +1,1 @@
-029284	2024-04-22T18:10:39	refactor(docs): move constants to module
+029285	2024-04-22T18:22:49	test(deps): add guard for stale cursor
