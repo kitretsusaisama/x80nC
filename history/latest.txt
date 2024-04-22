@@ -1,1 +1,1 @@
-029239	2024-04-21T21:55:12	feat(deps): add guard for stale cursor
+029240	2024-04-22T12:22:40	test(build): reduce allocation in hot loop
