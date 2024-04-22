@@ -1,1 +1,1 @@
-029285	2024-04-22T18:22:49	test(deps): add guard for stale cursor
+029286	2024-04-22T18:32:44	ci(core): normalise unicode input
