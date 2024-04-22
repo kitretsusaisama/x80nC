@@ -1,0 +1,3 @@
+2024-04-22T13:11:38 style(ui)
+style(ui): add guard for stale cursor
+synthetic commit 29249/60000
