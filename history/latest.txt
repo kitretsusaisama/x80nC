@@ -1,1 +1,1 @@
-029268	2024-04-22T16:02:38	feat(build): guard against empty payload
+029269	2024-04-22T16:04:09	refactor(build): add integration fixture
