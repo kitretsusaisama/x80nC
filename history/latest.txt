@@ -1,1 +1,1 @@
-029294	2024-04-23T14:07:54	docs(runtime): align naming with spec
+029295	2024-04-23T14:13:44	feat(cli): verify checksum before write
