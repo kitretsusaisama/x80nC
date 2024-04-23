@@ -1,1 +1,1 @@
-029309	2024-04-23T16:46:12	fix(core): cache resolved config
+029310	2024-04-23T16:50:53	ci(runtime): verify checksum before write
