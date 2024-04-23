@@ -1,1 +1,1 @@
-029286	2024-04-22T18:32:44	ci(core): normalise unicode input
+029287	2024-04-23T12:53:17	fix(config): batch writes before flush
