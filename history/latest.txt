@@ -1,1 +1,1 @@
-029296	2024-04-23T14:22:45	test(runtime): avoid double close
+029297	2024-04-23T14:35:24	ci(runtime): add guard for stale cursor
