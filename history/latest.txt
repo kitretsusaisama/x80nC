@@ -1,1 +1,1 @@
-029289	2024-04-23T13:17:36	build(api): add schema version field
+029290	2024-04-23T13:27:12	docs(cli): reduce allocation in hot loop
