@@ -1,1 +1,1 @@
-029329	2024-04-23T20:07:10	chore(build): fix incorrect default
+029330	2024-04-23T20:13:36	fix(config): reduce allocation in hot loop
