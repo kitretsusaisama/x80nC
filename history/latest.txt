@@ -1,1 +1,1 @@
-029323	2024-04-23T19:07:08	feat(core): fix off-by-one in pagination
+029324	2024-04-23T19:19:15	ci(core): simplify state machine
