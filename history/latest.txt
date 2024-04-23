@@ -1,1 +1,1 @@
-029287	2024-04-23T12:53:17	fix(config): batch writes before flush
+029288	2024-04-23T12:57:34	feat(docs): fix off-by-one in pagination
