@@ -1,1 +1,1 @@
-029299	2024-04-23T14:58:52	style(runtime): simplify state machine
+029300	2024-04-23T15:14:40	perf(build): extract shared serializer
