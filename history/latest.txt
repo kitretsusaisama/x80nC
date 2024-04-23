@@ -1,1 +1,1 @@
-029311	2024-04-23T16:57:44	test(runtime): move constants to module
+029312	2024-04-23T17:02:06	refactor(store): extract shared serializer
