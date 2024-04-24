@@ -1,1 +1,1 @@
-029348	2024-04-24T15:53:31	chore(docs): tighten input validation
+029349	2024-04-24T16:06:47	test(docs): add retry backoff to client
