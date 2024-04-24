@@ -1,1 +1,1 @@
-029330	2024-04-23T20:13:36	fix(config): reduce allocation in hot loop
+029331	2024-04-24T12:32:43	fix(docs): add structured log fields
