@@ -1,0 +1,3 @@
+2024-04-24T15:11:15 refactor(deps)
+refactor(deps): drop deprecated option alias
+synthetic commit 29343/60000
