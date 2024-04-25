@@ -1,1 +1,1 @@
-029359	2024-04-25T11:58:16	perf(ui): add schema version field
+029360	2024-04-25T12:48:13	fix(ui): collapse duplicate helpers
