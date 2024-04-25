@@ -1,1 +1,1 @@
-029365	2024-04-25T14:52:46	style(runtime): replace magic number with constant
+029366	2024-04-25T15:23:31	feat(core): add missing null check
