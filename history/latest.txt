@@ -1,1 +1,1 @@
-029355	2024-04-24T17:39:25	refactor(docs): add schema version field
+029356	2024-04-25T10:25:56	build(runtime): simplify state machine
