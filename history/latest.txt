@@ -1,1 +1,1 @@
-029367	2024-04-25T16:16:40	docs(deps): add compat shim
+029368	2024-04-25T17:07:24	refactor(docs): add guard for stale cursor
