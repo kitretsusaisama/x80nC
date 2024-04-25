@@ -1,1 +1,1 @@
-029366	2024-04-25T15:23:31	feat(core): add missing null check
+029367	2024-04-25T16:16:40	docs(deps): add compat shim
