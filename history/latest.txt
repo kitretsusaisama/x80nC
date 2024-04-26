@@ -1,1 +1,1 @@
-029399	2024-04-26T17:08:50	chore(cli): fix off-by-one in pagination
+029400	2024-04-26T17:38:26	style(cli): pin dependency range
