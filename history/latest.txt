@@ -1,1 +1,1 @@
-029402	2024-04-26T18:01:43	chore(deps): add schema version field
+029403	2024-04-26T18:27:12	refactor(core): move constants to module
