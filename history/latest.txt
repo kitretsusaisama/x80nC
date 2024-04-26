@@ -1,1 +1,1 @@
-029391	2024-04-26T15:07:31	build(core): add regression test for parser
+029392	2024-04-26T15:37:12	fix(deps): move constants to module
