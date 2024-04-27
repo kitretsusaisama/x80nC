@@ -1,0 +1,3 @@
+2024-04-27T19:45:22 perf(ui)
+perf(ui): extract shared serializer
+synthetic commit 29460/60000
