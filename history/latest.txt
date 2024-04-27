@@ -1,1 +1,1 @@
-029435	2024-04-27T15:37:47	style(docs): replace magic number with constant
+029436	2024-04-27T15:52:07	perf(store): pin dependency range
