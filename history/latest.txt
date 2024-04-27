@@ -1,1 +1,1 @@
-029441	2024-04-27T16:47:45	fix(runtime): surface parse errors early
+029442	2024-04-27T16:49:21	feat(ui): pin dependency range
