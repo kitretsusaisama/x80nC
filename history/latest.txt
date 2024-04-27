@@ -1,1 +1,1 @@
-029414	2024-04-27T11:16:58	fix(config): add schema version field
+029415	2024-04-27T11:27:58	style(store): split loader from parser
