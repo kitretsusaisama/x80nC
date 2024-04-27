@@ -1,1 +1,1 @@
-029434	2024-04-27T15:30:55	perf(api): reduce allocation in hot loop
+029435	2024-04-27T15:37:47	style(docs): replace magic number with constant
