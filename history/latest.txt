@@ -1,1 +1,1 @@
-029452	2024-04-27T18:33:58	test(cli): clean up unused imports
+029453	2024-04-27T18:35:35	fix(api): document error codes
