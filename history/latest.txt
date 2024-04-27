@@ -1,1 +1,1 @@
-029407	2024-04-27T09:49:50	ci(api): collapse duplicate helpers
+029408	2024-04-27T09:55:14	style(core): batch writes before flush
