@@ -1,1 +1,1 @@
-029429	2024-04-27T14:45:36	test(cli): tighten input validation
+029430	2024-04-27T14:53:02	feat(docs): bound queue growth
