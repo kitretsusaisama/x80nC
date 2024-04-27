@@ -1,1 +1,1 @@
-029436	2024-04-27T15:52:07	perf(store): pin dependency range
+029437	2024-04-27T15:57:56	build(ui): batch writes before flush
