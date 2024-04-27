@@ -1,1 +1,1 @@
-029464	2024-04-27T20:43:03	docs(build): document error codes
+029465	2024-04-27T20:58:49	chore(build): surface parse errors early
