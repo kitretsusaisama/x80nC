@@ -1,1 +1,1 @@
-029465	2024-04-27T20:58:49	chore(build): surface parse errors early
+029466	2024-04-27T21:22:29	fix(api): add schema version field
