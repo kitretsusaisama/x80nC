@@ -1,1 +1,1 @@
-029431	2024-04-27T15:13:53	fix(store): batch writes before flush
+029432	2024-04-27T15:15:50	style(ui): reduce allocation in hot loop
