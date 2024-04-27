@@ -1,1 +1,1 @@
-029445	2024-04-27T17:18:46	perf(build): avoid double close
+029446	2024-04-27T17:25:10	build(core): pin dependency range
