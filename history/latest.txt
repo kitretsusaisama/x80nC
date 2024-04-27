@@ -1,1 +1,1 @@
-029419	2024-04-27T12:26:58	docs(api): replace magic number with constant
+029420	2024-04-27T12:38:10	refactor(docs): bound queue growth
