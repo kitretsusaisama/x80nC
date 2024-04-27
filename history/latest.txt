@@ -1,1 +1,1 @@
-029461	2024-04-27T20:00:53	refactor(store): avoid double close
+029462	2024-04-27T20:09:37	chore(runtime): surface parse errors early
