@@ -1,1 +1,1 @@
-029440	2024-04-27T16:41:26	fix(config): guard against empty payload
+029441	2024-04-27T16:47:45	fix(runtime): surface parse errors early
