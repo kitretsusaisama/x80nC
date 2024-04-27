@@ -1,1 +1,1 @@
-029454	2024-04-27T18:46:27	perf(core): fix incorrect default
+029455	2024-04-27T18:47:57	feat(config): add guard for stale cursor
