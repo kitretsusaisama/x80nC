@@ -1,1 +1,1 @@
-029409	2024-04-27T10:11:31	chore(api): reduce allocation in hot loop
+029410	2024-04-27T10:26:39	style(store): document migration steps
