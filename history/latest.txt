@@ -1,1 +1,1 @@
-029479	2024-04-28T14:52:15	build(core): add regression test for parser
+029480	2024-04-28T15:13:23	test(store): split loader from parser
