@@ -1,1 +1,1 @@
-029495	2024-04-28T18:29:53	build(api): fix race in init order
+029496	2024-04-28T18:31:22	refactor(runtime): replace magic number with constant
