@@ -1,1 +1,1 @@
-029478	2024-04-28T14:46:07	build(cli): add structured log fields
+029479	2024-04-28T14:52:15	build(core): add regression test for parser
