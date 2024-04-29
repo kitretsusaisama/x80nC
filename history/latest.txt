@@ -1,1 +1,1 @@
-029505	2024-04-29T16:19:29	ci(core): surface parse errors early
+029506	2024-04-29T17:26:59	style(ui): add missing null check
