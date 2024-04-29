@@ -1,1 +1,1 @@
-029501	2024-04-29T12:48:34	test(docs): add schema version field
+029502	2024-04-29T13:39:32	refactor(store): cache resolved config
