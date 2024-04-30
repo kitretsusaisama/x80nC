@@ -1,1 +1,1 @@
-029516	2024-04-30T13:56:52	style(store): normalise unicode input
+029517	2024-04-30T13:57:37	perf(store): surface parse errors early
