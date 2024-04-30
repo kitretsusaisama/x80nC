@@ -1,1 +1,1 @@
-029514	2024-04-30T11:22:31	perf(docs): document migration steps
+029515	2024-04-30T12:35:35	style(ui): reduce allocation in hot loop
