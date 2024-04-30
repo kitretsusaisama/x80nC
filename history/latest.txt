@@ -1,1 +1,1 @@
-029517	2024-04-30T13:57:37	perf(store): surface parse errors early
+029518	2024-04-30T14:41:23	chore(store): add structured log fields
