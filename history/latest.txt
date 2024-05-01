@@ -1,1 +1,1 @@
-029537	2024-05-01T16:33:49	refactor(deps): harden path normalisation
+029538	2024-05-01T17:17:49	perf(cli): reduce allocation in hot loop
