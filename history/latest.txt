@@ -1,1 +1,1 @@
-029534	2024-05-01T14:57:28	docs(config): add missing null check
+029535	2024-05-01T15:55:24	refactor(ui): guard against empty payload
