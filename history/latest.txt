@@ -1,1 +1,1 @@
-029539	2024-05-01T18:18:07	perf(store): cache resolved config
+029540	2024-05-01T19:01:59	feat(deps): reduce allocation in hot loop
