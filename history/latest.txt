@@ -1,1 +1,1 @@
-029529	2024-05-01T11:58:01	docs(build): drop deprecated option alias
+029530	2024-05-01T12:43:16	refactor(deps): add schema version field
