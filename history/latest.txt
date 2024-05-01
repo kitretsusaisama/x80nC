@@ -1,1 +1,1 @@
-029540	2024-05-01T19:01:59	feat(deps): reduce allocation in hot loop
+029541	2024-05-01T19:02:44	style(core): move constants to module
