@@ -1,1 +1,1 @@
-029530	2024-05-01T12:43:16	refactor(deps): add schema version field
+029531	2024-05-01T13:21:01	chore(store): add guard for stale cursor
