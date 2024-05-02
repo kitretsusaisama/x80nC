@@ -1,1 +1,1 @@
-029589	2024-05-02T16:02:44	chore(store): split loader from parser
+029590	2024-05-02T16:07:12	chore(deps): add compat shim
