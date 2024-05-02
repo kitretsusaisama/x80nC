@@ -1,1 +1,1 @@
-029598	2024-05-02T16:58:29	build(store): pin dependency range
+029599	2024-05-02T17:08:14	perf(ui): add compat shim
