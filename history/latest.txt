@@ -1,1 +1,1 @@
-029563	2024-05-02T12:27:54	docs(store): surface parse errors early
+029564	2024-05-02T12:32:14	fix(runtime): align naming with spec
