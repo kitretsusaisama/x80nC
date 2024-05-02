@@ -1,0 +1,3 @@
+2024-05-02T17:58:03 perf(docs)
+perf(docs): reduce allocation in hot loop
+synthetic commit 29604/60000
