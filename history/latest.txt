@@ -1,1 +1,1 @@
-029566	2024-05-02T12:43:05	docs(store): add integration fixture
+029567	2024-05-02T12:50:44	feat(deps): batch writes before flush
