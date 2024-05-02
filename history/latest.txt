@@ -1,1 +1,1 @@
-029562	2024-05-02T12:17:09	feat(core): document error codes
+029563	2024-05-02T12:27:54	docs(store): surface parse errors early
