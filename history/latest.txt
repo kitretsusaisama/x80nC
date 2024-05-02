@@ -1,1 +1,1 @@
-029593	2024-05-02T16:17:56	fix(runtime): drop deprecated option alias
+029594	2024-05-02T16:28:58	test(docs): cache resolved config
