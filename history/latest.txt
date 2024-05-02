@@ -1,1 +1,1 @@
-029553	2024-05-02T11:16:35	chore(deps): guard against empty payload
+029554	2024-05-02T11:31:00	perf(cli): document error codes
