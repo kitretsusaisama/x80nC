@@ -1,1 +1,1 @@
-029573	2024-05-02T14:00:13	perf(api): shorten critical section
+029574	2024-05-02T14:11:48	perf(runtime): add regression test for parser
