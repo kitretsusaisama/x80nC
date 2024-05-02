@@ -1,1 +1,1 @@
-029602	2024-05-02T17:41:20	refactor(config): move constants to module
+029603	2024-05-02T17:53:50	feat(runtime): add missing null check
