@@ -1,1 +1,1 @@
-029549	2024-05-02T10:45:27	docs(ui): move constants to module
+029550	2024-05-02T10:53:49	fix(core): tighten input validation

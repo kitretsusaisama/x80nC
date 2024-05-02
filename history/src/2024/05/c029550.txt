@@ -1,0 +1,3 @@
+2024-05-02T10:53:49 fix(core)
+fix(core): tighten input validation
+synthetic commit 29550/60000
