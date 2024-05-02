@@ -1,1 +1,1 @@
-029584	2024-05-02T15:29:45	style(docs): fix off-by-one in pagination
+029585	2024-05-02T15:36:25	test(core): drop deprecated option alias
