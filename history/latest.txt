@@ -1,1 +1,1 @@
-029588	2024-05-02T15:58:34	refactor(runtime): replace magic number with constant
+029589	2024-05-02T16:02:44	chore(store): split loader from parser
