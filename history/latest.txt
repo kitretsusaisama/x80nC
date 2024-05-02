@@ -1,1 +1,1 @@
-029567	2024-05-02T12:50:44	feat(deps): batch writes before flush
+029568	2024-05-02T13:04:59	feat(config): document migration steps
