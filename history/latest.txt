@@ -1,1 +1,1 @@
-029612	2024-05-03T12:49:36	feat(build): add guard for stale cursor
+029613	2024-05-03T14:03:26	ci(build): move constants to module
