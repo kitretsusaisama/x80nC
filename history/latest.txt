@@ -1,1 +1,1 @@
-029614	2024-05-03T15:24:21	docs(core): add schema version field
+029615	2024-05-03T16:44:21	fix(ui): guard against empty payload
