@@ -1,1 +1,1 @@
-029613	2024-05-03T14:03:26	ci(build): move constants to module
+029614	2024-05-03T15:24:21	docs(core): add schema version field
