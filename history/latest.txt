@@ -1,1 +1,1 @@
-029651	2024-05-04T17:28:36	build(build): bound queue growth
+029652	2024-05-04T17:43:44	docs(deps): surface parse errors early
