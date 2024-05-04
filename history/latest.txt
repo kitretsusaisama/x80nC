@@ -1,1 +1,1 @@
-029628	2024-05-04T13:38:01	perf(docs): fix race in init order
+029629	2024-05-04T13:42:53	fix(api): add missing null check
