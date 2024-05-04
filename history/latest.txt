@@ -1,1 +1,1 @@
-029657	2024-05-04T18:36:56	test(ui): add structured log fields
+029658	2024-05-04T18:52:52	fix(api): split loader from parser
