@@ -1,0 +1,3 @@
+2024-05-04T19:10:43 style(ui)
+style(ui): reduce allocation in hot loop
+synthetic commit 29659/60000
