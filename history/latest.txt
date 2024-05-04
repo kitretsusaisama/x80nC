@@ -1,1 +1,1 @@
-029635	2024-05-04T14:45:46	fix(store): add compat shim
+029636	2024-05-04T14:47:35	refactor(deps): cache resolved config
