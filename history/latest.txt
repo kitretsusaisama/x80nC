@@ -1,1 +1,1 @@
-029662	2024-05-04T19:33:51	fix(config): fix off-by-one in pagination
+029663	2024-05-04T19:46:33	test(cli): add regression test for parser
