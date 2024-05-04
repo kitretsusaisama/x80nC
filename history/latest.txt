@@ -1,1 +1,1 @@
-029625	2024-05-04T13:13:12	chore(store): normalise unicode input
+029626	2024-05-04T13:18:49	refactor(ui): add compat shim
