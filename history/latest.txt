@@ -1,1 +1,1 @@
-029666	2024-05-04T19:59:18	feat(store): add schema version field
+029667	2024-05-04T20:16:03	chore(deps): shorten critical section
