@@ -1,1 +1,1 @@
-029649	2024-05-04T17:16:29	style(cli): remove dead branch
+029650	2024-05-04T17:23:26	style(api): fix race in init order
