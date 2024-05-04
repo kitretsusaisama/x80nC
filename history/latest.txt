@@ -1,1 +1,1 @@
-029652	2024-05-04T17:43:44	docs(deps): surface parse errors early
+029653	2024-05-04T17:54:42	feat(store): cache resolved config
