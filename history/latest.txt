@@ -1,1 +1,1 @@
-029663	2024-05-04T19:46:33	test(cli): add regression test for parser
+029664	2024-05-04T19:47:58	docs(core): extract shared serializer
