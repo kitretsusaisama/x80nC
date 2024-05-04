@@ -1,1 +1,1 @@
-029623	2024-05-03T22:13:20	fix(ui): align naming with spec
+029624	2024-05-04T13:10:44	build(config): add missing null check
