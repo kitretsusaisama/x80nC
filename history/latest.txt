@@ -1,1 +1,1 @@
-029689	2024-05-06T11:52:00	perf(docs): drop deprecated option alias
+029690	2024-05-06T12:10:18	test(cli): fix off-by-one in pagination
