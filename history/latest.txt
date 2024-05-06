@@ -1,1 +1,1 @@
-029688	2024-05-06T09:29:46	test(ui): simplify state machine
+029689	2024-05-06T11:52:00	perf(docs): drop deprecated option alias
