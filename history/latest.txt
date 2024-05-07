@@ -1,1 +1,1 @@
-029698	2024-05-07T11:39:19	docs(runtime): harden path normalisation
+029699	2024-05-07T14:08:44	style(api): drop deprecated option alias
