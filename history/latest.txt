@@ -1,1 +1,1 @@
-029700	2024-05-07T17:25:54	docs(ui): fix incorrect default
+029701	2024-05-07T20:00:53	refactor(store): surface parse errors early
