@@ -1,1 +1,1 @@
-029701	2024-05-07T20:00:53	refactor(store): surface parse errors early
+029702	2024-05-07T22:19:37	ci(cli): fix incorrect default
