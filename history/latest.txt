@@ -1,1 +1,1 @@
-029722	2024-05-08T16:54:14	build(core): make shutdown idempotent
+029723	2024-05-08T17:00:45	fix(api): fix race in init order
