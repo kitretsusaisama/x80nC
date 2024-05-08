@@ -1,1 +1,1 @@
-029719	2024-05-08T16:15:03	chore(core): add missing null check
+029720	2024-05-08T16:29:21	build(core): fix race in init order
