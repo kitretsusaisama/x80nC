@@ -1,1 +1,1 @@
-029717	2024-05-08T15:41:49	ci(store): add guard for stale cursor
+029718	2024-05-08T15:46:19	style(store): simplify state machine
