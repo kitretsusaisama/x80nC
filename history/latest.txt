@@ -1,1 +1,1 @@
-029720	2024-05-08T16:29:21	build(core): fix race in init order
+029721	2024-05-08T16:32:17	feat(core): guard against empty payload
