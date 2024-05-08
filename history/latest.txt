@@ -1,1 +1,1 @@
-029703	2024-05-08T11:59:35	fix(config): cache resolved config
+029704	2024-05-08T12:01:46	refactor(store): split loader from parser
