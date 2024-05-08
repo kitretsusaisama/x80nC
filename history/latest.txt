@@ -1,1 +1,1 @@
-029715	2024-05-08T15:03:57	ci(store): make shutdown idempotent
+029716	2024-05-08T15:15:41	perf(store): document error codes
