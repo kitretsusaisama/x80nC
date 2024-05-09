@@ -1,1 +1,1 @@
-029777	2024-05-09T20:13:00	build(api): add compat shim
+029778	2024-05-09T20:29:44	test(api): tighten input validation
