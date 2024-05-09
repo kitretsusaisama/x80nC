@@ -1,1 +1,1 @@
-029743	2024-05-09T12:36:23	test(core): pin dependency range
+029744	2024-05-09T12:44:25	refactor(core): fix race in init order
