@@ -1,1 +1,1 @@
-029775	2024-05-09T19:39:17	ci(core): reduce allocation in hot loop
+029776	2024-05-09T19:51:27	build(config): document error codes
