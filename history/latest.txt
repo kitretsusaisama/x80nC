@@ -1,1 +1,1 @@
-029780	2024-05-09T21:07:45	chore(docs): document migration steps
+029781	2024-05-09T21:32:41	ci(store): move constants to module
