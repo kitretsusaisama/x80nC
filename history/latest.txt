@@ -1,1 +1,1 @@
-029753	2024-05-09T14:59:35	fix(api): add guard for stale cursor
+029754	2024-05-09T15:02:48	refactor(docs): simplify state machine
