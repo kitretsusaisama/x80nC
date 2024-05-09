@@ -1,1 +1,1 @@
-029727	2024-05-09T09:13:46	test(api): avoid double close
+029728	2024-05-09T09:25:12	feat(cli): document error codes
