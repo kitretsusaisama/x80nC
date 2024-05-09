@@ -1,1 +1,1 @@
-029758	2024-05-09T15:33:42	test(cli): add structured log fields
+029759	2024-05-09T15:43:30	feat(cli): add schema version field
