@@ -1,1 +1,1 @@
-029744	2024-05-09T12:44:25	refactor(core): fix race in init order
+029745	2024-05-09T13:06:57	docs(deps): make shutdown idempotent
