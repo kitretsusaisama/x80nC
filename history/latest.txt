@@ -1,1 +1,1 @@
-029751	2024-05-09T14:26:25	perf(runtime): add guard for stale cursor
+029752	2024-05-09T14:49:49	docs(deps): surface parse errors early
