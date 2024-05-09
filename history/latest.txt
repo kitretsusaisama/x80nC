@@ -1,1 +1,1 @@
-029752	2024-05-09T14:49:49	docs(deps): surface parse errors early
+029753	2024-05-09T14:59:35	fix(api): add guard for stale cursor
