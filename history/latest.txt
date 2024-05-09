@@ -1,1 +1,1 @@
-029734	2024-05-09T10:39:48	test(api): add missing null check
+029735	2024-05-09T10:57:10	chore(cli): replace magic number with constant
