@@ -1,1 +1,1 @@
-029738	2024-05-09T11:33:21	fix(core): fix off-by-one in pagination
+029739	2024-05-09T11:53:19	feat(api): drop deprecated option alias
