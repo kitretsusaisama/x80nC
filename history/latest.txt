@@ -1,1 +1,1 @@
-029778	2024-05-09T20:29:44	test(api): tighten input validation
+029779	2024-05-09T20:53:48	refactor(docs): drop deprecated option alias
