@@ -1,1 +1,1 @@
-029792	2024-05-10T13:05:32	docs(runtime): cache resolved config
+029793	2024-05-10T13:16:03	feat(config): align naming with spec
