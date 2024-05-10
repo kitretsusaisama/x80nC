@@ -1,1 +1,1 @@
-029816	2024-05-10T16:36:04	refactor(store): align naming with spec
+029817	2024-05-10T16:47:35	style(config): guard against empty payload
