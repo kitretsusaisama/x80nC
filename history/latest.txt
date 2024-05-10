@@ -1,1 +1,1 @@
-029794	2024-05-10T13:22:25	test(ui): add compat shim
+029795	2024-05-10T13:23:24	feat(docs): guard against empty payload
