@@ -1,1 +1,1 @@
-029785	2024-05-10T11:55:30	perf(build): replace magic number with constant
+029786	2024-05-10T12:08:00	feat(cli): add structured log fields
