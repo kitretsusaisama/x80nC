@@ -1,1 +1,1 @@
-029826	2024-05-10T18:24:39	docs(deps): add timeout to outbound call
+029827	2024-05-10T18:36:49	ci(build): add schema version field
