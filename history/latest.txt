@@ -1,1 +1,1 @@
-029790	2024-05-10T12:36:10	test(store): document migration steps
+029791	2024-05-10T12:50:58	build(core): batch writes before flush
