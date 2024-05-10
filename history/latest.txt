@@ -1,1 +1,1 @@
-029818	2024-05-10T16:58:33	fix(core): clean up unused imports
+029819	2024-05-10T17:03:51	refactor(config): fix incorrect default
