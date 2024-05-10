@@ -1,1 +1,1 @@
-029786	2024-05-10T12:08:00	feat(cli): add structured log fields
+029787	2024-05-10T12:21:25	ci(deps): add compat shim
