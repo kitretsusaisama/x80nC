@@ -1,1 +1,1 @@
-029795	2024-05-10T13:23:24	feat(docs): guard against empty payload
+029796	2024-05-10T13:38:45	fix(config): make shutdown idempotent
