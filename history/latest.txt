@@ -1,1 +1,1 @@
-029815	2024-05-10T16:34:35	build(core): drop deprecated option alias
+029816	2024-05-10T16:36:04	refactor(store): align naming with spec
