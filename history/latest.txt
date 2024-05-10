@@ -1,1 +1,1 @@
-029791	2024-05-10T12:50:58	build(core): batch writes before flush
+029792	2024-05-10T13:05:32	docs(runtime): cache resolved config
