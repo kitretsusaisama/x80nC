@@ -1,1 +1,1 @@
-029865	2024-05-11T16:25:04	test(cli): add guard for stale cursor
+029866	2024-05-11T16:32:07	chore(api): extract shared serializer
