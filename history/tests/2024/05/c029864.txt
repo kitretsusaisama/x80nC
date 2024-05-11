@@ -1,0 +1,3 @@
+2024-05-11T16:19:29 test(cli)
+test(cli): add missing null check
+synthetic commit 29864/60000
