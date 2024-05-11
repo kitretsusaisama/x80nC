@@ -1,1 +1,1 @@
-029878	2024-05-11T17:58:04	test(store): add compat shim
+029879	2024-05-11T18:06:22	docs(cli): surface parse errors early
