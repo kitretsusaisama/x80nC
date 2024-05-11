@@ -1,1 +1,1 @@
-029830	2024-05-11T13:00:24	perf(cli): add integration fixture
+029831	2024-05-11T13:07:49	build(config): add missing null check
