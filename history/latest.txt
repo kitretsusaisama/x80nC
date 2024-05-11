@@ -1,1 +1,1 @@
-029891	2024-05-11T19:00:42	docs(store): replace magic number with constant
+029892	2024-05-11T19:05:28	docs(ui): surface parse errors early
