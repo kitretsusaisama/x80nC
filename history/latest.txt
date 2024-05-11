@@ -1,1 +1,1 @@
-029860	2024-05-11T15:50:48	fix(ui): normalise unicode input
+029861	2024-05-11T16:00:55	feat(ui): add compat shim
