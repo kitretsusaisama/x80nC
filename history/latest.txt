@@ -1,1 +1,1 @@
-029875	2024-05-11T17:41:20	refactor(cli): verify checksum before write
+029876	2024-05-11T17:44:33	fix(runtime): simplify state machine
