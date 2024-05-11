@@ -1,1 +1,1 @@
-029840	2024-05-11T14:02:24	test(build): harden path normalisation
+029841	2024-05-11T14:10:49	build(deps): verify checksum before write
