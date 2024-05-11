@@ -1,1 +1,1 @@
-029838	2024-05-11T13:56:09	refactor(docs): clean up unused imports
+029839	2024-05-11T14:01:39	refactor(core): add compat shim
