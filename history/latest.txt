@@ -1,1 +1,1 @@
-029833	2024-05-11T13:25:13	fix(store): add schema version field
+029834	2024-05-11T13:27:34	refactor(build): add integration fixture
