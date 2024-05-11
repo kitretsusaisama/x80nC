@@ -1,1 +1,1 @@
-029885	2024-05-11T18:32:52	refactor(store): tighten input validation
+029886	2024-05-11T18:33:45	fix(core): surface parse errors early
