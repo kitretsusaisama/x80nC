@@ -1,1 +1,1 @@
-029854	2024-05-11T15:19:37	fix(core): split loader from parser
+029855	2024-05-11T15:22:53	style(runtime): batch writes before flush
