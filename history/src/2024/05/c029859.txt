@@ -1,0 +1,3 @@
+2024-05-11T15:42:20 feat(cli)
+feat(cli): add regression test for parser
+synthetic commit 29859/60000
