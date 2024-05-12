@@ -1,1 +1,1 @@
-029914	2024-05-12T18:09:23	fix(config): drop deprecated option alias
+029915	2024-05-12T18:17:20	build(docs): tighten input validation
