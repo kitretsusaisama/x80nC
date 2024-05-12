@@ -1,1 +1,1 @@
-029900	2024-05-12T13:11:15	style(cli): fix off-by-one in pagination
+029901	2024-05-12T13:35:34	style(store): add schema version field
