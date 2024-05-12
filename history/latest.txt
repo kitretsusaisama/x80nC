@@ -1,1 +1,1 @@
-029916	2024-05-12T18:37:01	build(docs): replace magic number with constant
+029917	2024-05-12T19:04:33	chore(ui): shorten critical section
