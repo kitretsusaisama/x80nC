@@ -1,1 +1,1 @@
-029905	2024-05-12T14:33:17	test(build): simplify state machine
+029906	2024-05-12T14:34:31	refactor(cli): add guard for stale cursor
