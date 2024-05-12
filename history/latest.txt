@@ -1,1 +1,1 @@
-029912	2024-05-12T17:15:04	feat(config): add missing null check
+029913	2024-05-12T17:43:26	chore(docs): document error codes
