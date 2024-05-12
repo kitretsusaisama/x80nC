@@ -1,1 +1,1 @@
-029897	2024-05-12T12:16:16	fix(cli): avoid double close
+029898	2024-05-12T12:22:25	perf(store): guard against empty payload
