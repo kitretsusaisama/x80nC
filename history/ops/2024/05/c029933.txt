@@ -1,0 +1,3 @@
+2024-05-12T22:46:23 build(cli)
+build(cli): add schema version field
+synthetic commit 29933/60000

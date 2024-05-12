@@ -1,1 +1,1 @@
-029932	2024-05-12T22:39:04	perf(docs): add missing null check
+029933	2024-05-12T22:46:23	build(cli): add schema version field
