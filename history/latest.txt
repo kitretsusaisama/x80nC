@@ -1,1 +1,1 @@
-029908	2024-05-12T15:36:03	docs(core): add retry backoff to client
+029909	2024-05-12T16:08:27	refactor(ui): align naming with spec
