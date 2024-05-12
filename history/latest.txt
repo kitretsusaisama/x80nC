@@ -1,1 +1,1 @@
-029907	2024-05-12T15:08:33	docs(runtime): add guard for stale cursor
+029908	2024-05-12T15:36:03	docs(core): add retry backoff to client
