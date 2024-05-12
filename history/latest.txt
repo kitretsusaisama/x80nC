@@ -1,1 +1,1 @@
-029930	2024-05-12T22:22:49	style(cli): move constants to module
+029931	2024-05-12T22:34:05	ci(ui): add retry backoff to client
