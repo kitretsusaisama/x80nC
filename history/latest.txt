@@ -1,1 +1,1 @@
-029893	2024-05-11T19:12:26	ci(ui): add integration fixture
+029894	2024-05-12T11:19:52	perf(docs): move constants to module
