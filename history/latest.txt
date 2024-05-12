@@ -1,1 +1,1 @@
-029920	2024-05-12T19:34:12	feat(store): add structured log fields
+029921	2024-05-12T20:02:39	fix(build): guard against empty payload
