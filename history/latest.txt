@@ -1,1 +1,1 @@
-029919	2024-05-12T19:31:59	chore(deps): shorten critical section
+029920	2024-05-12T19:34:12	feat(store): add structured log fields
