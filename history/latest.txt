@@ -1,1 +1,1 @@
-029949	2024-05-13T14:08:01	refactor(docs): add compat shim
+029950	2024-05-13T14:21:52	fix(runtime): surface parse errors early
