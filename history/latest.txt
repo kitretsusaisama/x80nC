@@ -1,1 +1,1 @@
-029998	2024-05-13T20:50:16	chore(core): remove dead branch
+029999	2024-05-13T20:57:20	feat(config): replace magic number with constant
