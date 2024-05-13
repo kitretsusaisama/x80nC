@@ -1,1 +1,1 @@
-029991	2024-05-13T19:21:33	docs(core): normalise unicode input
+029992	2024-05-13T19:33:10	perf(deps): align naming with spec
