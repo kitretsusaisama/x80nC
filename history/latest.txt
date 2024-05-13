@@ -1,1 +1,1 @@
-029981	2024-05-13T18:15:06	feat(runtime): reduce allocation in hot loop
+029982	2024-05-13T18:16:30	test(deps): extract shared serializer
