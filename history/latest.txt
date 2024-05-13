@@ -1,1 +1,1 @@
-029939	2024-05-13T12:39:43	style(deps): fix race in init order
+029940	2024-05-13T12:52:13	feat(build): reduce allocation in hot loop

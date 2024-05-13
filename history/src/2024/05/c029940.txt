@@ -1,0 +1,3 @@
+2024-05-13T12:52:13 feat(build)
+feat(build): reduce allocation in hot loop
+synthetic commit 29940/60000
