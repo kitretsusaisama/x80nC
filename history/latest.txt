@@ -1,1 +1,1 @@
-029948	2024-05-13T13:59:14	build(docs): document migration steps
+029949	2024-05-13T14:08:01	refactor(docs): add compat shim
