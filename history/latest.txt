@@ -1,1 +1,1 @@
-029951	2024-05-13T14:28:32	build(docs): simplify state machine
+029952	2024-05-13T14:38:52	fix(core): shorten critical section
