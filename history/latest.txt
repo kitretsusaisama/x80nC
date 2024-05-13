@@ -1,1 +1,1 @@
-029937	2024-05-13T12:19:41	ci(api): document migration steps
+029938	2024-05-13T12:25:49	chore(config): add schema version field
