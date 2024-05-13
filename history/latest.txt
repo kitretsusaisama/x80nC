@@ -1,1 +1,1 @@
-029954	2024-05-13T14:52:17	fix(deps): fix incorrect default
+029955	2024-05-13T14:59:58	refactor(config): pin dependency range
