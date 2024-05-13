@@ -1,1 +1,1 @@
-029938	2024-05-13T12:25:49	chore(config): add schema version field
+029939	2024-05-13T12:39:43	style(deps): fix race in init order
