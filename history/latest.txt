@@ -1,1 +1,1 @@
-029990	2024-05-13T19:16:02	build(config): verify checksum before write
+029991	2024-05-13T19:21:33	docs(core): normalise unicode input
