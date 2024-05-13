@@ -1,1 +1,1 @@
-029940	2024-05-13T12:52:13	feat(build): reduce allocation in hot loop
+029941	2024-05-13T13:06:00	test(config): surface parse errors early
