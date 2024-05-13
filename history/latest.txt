@@ -1,1 +1,1 @@
-029950	2024-05-13T14:21:52	fix(runtime): surface parse errors early
+029951	2024-05-13T14:28:32	build(docs): simplify state machine
