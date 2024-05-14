@@ -1,1 +1,1 @@
-030014	2024-05-14T12:53:26	build(core): surface parse errors early
+030015	2024-05-14T13:02:04	docs(core): add guard for stale cursor
