@@ -1,1 +1,1 @@
-030008	2024-05-14T12:20:17	docs(runtime): fix incorrect default
+030009	2024-05-14T12:25:40	style(config): replace magic number with constant
