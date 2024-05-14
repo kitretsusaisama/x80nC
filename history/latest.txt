@@ -1,1 +1,1 @@
-030007	2024-05-14T12:10:15	build(ui): add guard for stale cursor
+030008	2024-05-14T12:20:17	docs(runtime): fix incorrect default
