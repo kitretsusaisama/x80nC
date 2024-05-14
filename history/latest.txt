@@ -1,1 +1,1 @@
-030028	2024-05-14T14:06:37	chore(deps): add compat shim
+030029	2024-05-14T14:12:37	build(ui): add structured log fields
