@@ -1,1 +1,1 @@
-030053	2024-05-14T16:29:53	style(deps): pin dependency range
+030054	2024-05-14T16:34:15	test(config): drop deprecated option alias

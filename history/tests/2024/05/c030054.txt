@@ -1,0 +1,3 @@
+2024-05-14T16:34:15 test(config)
+test(config): drop deprecated option alias
+synthetic commit 30054/60000
