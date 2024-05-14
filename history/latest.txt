@@ -1,1 +1,1 @@
-030034	2024-05-14T14:36:52	perf(deps): verify checksum before write
+030035	2024-05-14T14:39:21	ci(store): tighten input validation
