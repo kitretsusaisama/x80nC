@@ -1,1 +1,1 @@
-030002	2024-05-14T11:47:51	feat(config): fix race in init order
+030003	2024-05-14T11:56:35	style(store): cache resolved config
