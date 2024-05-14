@@ -1,1 +1,1 @@
-030009	2024-05-14T12:25:40	style(config): replace magic number with constant
+030010	2024-05-14T12:35:19	fix(store): reduce allocation in hot loop
