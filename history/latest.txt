@@ -1,1 +1,1 @@
-030054	2024-05-14T16:34:15	test(config): drop deprecated option alias
+030055	2024-05-14T16:44:29	chore(config): verify checksum before write
