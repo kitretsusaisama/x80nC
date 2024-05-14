@@ -1,1 +1,1 @@
-030088	2024-05-14T19:53:39	fix(api): batch writes before flush
+030089	2024-05-14T20:01:46	test(store): pin dependency range
