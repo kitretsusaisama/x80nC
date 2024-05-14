@@ -1,1 +1,1 @@
-030020	2024-05-14T13:29:30	perf(config): fix incorrect default
+030021	2024-05-14T13:39:36	chore(store): batch writes before flush
