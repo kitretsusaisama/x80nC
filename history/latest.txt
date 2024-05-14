@@ -1,1 +1,1 @@
-030004	2024-05-14T11:59:21	feat(build): harden path normalisation
+030005	2024-05-14T12:03:34	chore(deps): tighten input validation
