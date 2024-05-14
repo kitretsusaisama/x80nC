@@ -1,1 +1,1 @@
-030062	2024-05-14T17:37:35	perf(docs): split loader from parser
+030063	2024-05-14T17:41:39	fix(store): surface parse errors early
