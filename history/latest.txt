@@ -1,1 +1,1 @@
-030048	2024-05-14T15:59:13	feat(docs): split loader from parser
+030049	2024-05-14T16:00:20	chore(store): tighten input validation
