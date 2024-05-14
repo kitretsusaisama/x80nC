@@ -1,1 +1,1 @@
-030035	2024-05-14T14:39:21	ci(store): tighten input validation
+030036	2024-05-14T14:44:47	fix(docs): batch writes before flush
