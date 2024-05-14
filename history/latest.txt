@@ -1,1 +1,1 @@
-030081	2024-05-14T19:16:53	fix(api): batch writes before flush
+030082	2024-05-14T19:22:37	style(runtime): shorten critical section
