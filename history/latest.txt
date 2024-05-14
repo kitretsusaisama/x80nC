@@ -1,1 +1,1 @@
-030041	2024-05-14T15:14:10	docs(config): move constants to module
+030042	2024-05-14T15:16:27	fix(build): add missing null check
