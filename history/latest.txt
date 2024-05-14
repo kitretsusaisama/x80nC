@@ -1,1 +1,1 @@
-030001	2024-05-13T21:04:08	test(config): collapse duplicate helpers
+030002	2024-05-14T11:47:51	feat(config): fix race in init order
