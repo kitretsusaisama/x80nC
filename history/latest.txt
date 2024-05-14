@@ -1,1 +1,1 @@
-030027	2024-05-14T14:05:36	docs(config): document migration steps
+030028	2024-05-14T14:06:37	chore(deps): add compat shim
