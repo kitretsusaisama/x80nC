@@ -1,1 +1,1 @@
-030013	2024-05-14T12:47:34	feat(config): fix off-by-one in pagination
+030014	2024-05-14T12:53:26	build(core): surface parse errors early
