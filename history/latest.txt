@@ -1,1 +1,1 @@
-030052	2024-05-14T16:22:09	fix(store): add schema version field
+030053	2024-05-14T16:29:53	style(deps): pin dependency range
