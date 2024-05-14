@@ -1,1 +1,1 @@
-030056	2024-05-14T16:54:17	ci(deps): add missing null check
+030057	2024-05-14T17:01:53	test(core): extract shared serializer
