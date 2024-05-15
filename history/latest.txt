@@ -1,1 +1,1 @@
-030111	2024-05-15T20:54:45	docs(core): cache resolved config
+030112	2024-05-15T21:02:07	perf(store): add schema version field
