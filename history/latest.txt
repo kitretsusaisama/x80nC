@@ -1,1 +1,1 @@
-030100	2024-05-15T15:08:04	perf(deps): add retry backoff to client
+030101	2024-05-15T15:18:42	refactor(ui): verify checksum before write
