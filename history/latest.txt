@@ -1,1 +1,1 @@
-030101	2024-05-15T15:18:42	refactor(ui): verify checksum before write
+030102	2024-05-15T16:04:20	build(runtime): normalise unicode input
