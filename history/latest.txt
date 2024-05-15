@@ -1,1 +1,1 @@
-030094	2024-05-15T11:40:04	feat(ui): verify checksum before write
+030095	2024-05-15T12:22:54	style(runtime): split loader from parser
