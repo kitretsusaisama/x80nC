@@ -1,1 +1,1 @@
-030091	2024-05-15T10:53:03	perf(docs): drop deprecated option alias
+030092	2024-05-15T10:59:36	feat(config): add guard for stale cursor
