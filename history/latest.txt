@@ -1,1 +1,1 @@
-030093	2024-05-15T11:15:56	build(core): drop deprecated option alias
+030094	2024-05-15T11:40:04	feat(ui): verify checksum before write
