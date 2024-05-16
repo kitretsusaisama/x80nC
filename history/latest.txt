@@ -1,1 +1,1 @@
-030118	2024-05-16T16:40:29	ci(runtime): add schema version field
+030119	2024-05-16T19:15:22	refactor(docs): drop deprecated option alias
