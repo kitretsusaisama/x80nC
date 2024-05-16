@@ -1,1 +1,1 @@
-030115	2024-05-16T11:51:48	test(config): add structured log fields
+030116	2024-05-16T12:34:34	build(cli): add schema version field
