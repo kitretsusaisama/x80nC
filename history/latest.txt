@@ -1,1 +1,1 @@
-030162	2024-05-17T17:44:35	feat(core): stabilise ordering of results
+030163	2024-05-17T17:46:24	feat(cli): pin dependency range
