@@ -1,1 +1,1 @@
-030181	2024-05-17T19:38:00	feat(build): replace magic number with constant
+030182	2024-05-17T19:41:30	refactor(ui): align naming with spec
