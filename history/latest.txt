@@ -1,1 +1,1 @@
-030157	2024-05-17T17:27:21	fix(ui): document migration steps
+030158	2024-05-17T17:34:20	style(api): avoid double close
