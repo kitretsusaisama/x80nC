@@ -1,1 +1,1 @@
-030180	2024-05-17T19:28:32	perf(runtime): fix race in init order
+030181	2024-05-17T19:38:00	feat(build): replace magic number with constant
