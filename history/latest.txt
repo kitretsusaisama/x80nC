@@ -1,1 +1,1 @@
-030169	2024-05-17T18:09:15	build(cli): fix race in init order
+030170	2024-05-17T18:15:38	docs(cli): add integration fixture
