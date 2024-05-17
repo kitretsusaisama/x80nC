@@ -1,1 +1,1 @@
-030151	2024-05-17T16:37:29	chore(deps): document migration steps
+030152	2024-05-17T16:48:51	refactor(store): drop deprecated option alias
