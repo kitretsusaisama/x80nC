@@ -1,1 +1,1 @@
-030182	2024-05-17T19:41:30	refactor(ui): align naming with spec
+030183	2024-05-17T19:42:40	build(core): avoid double close
