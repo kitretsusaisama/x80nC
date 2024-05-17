@@ -1,1 +1,1 @@
-030142	2024-05-17T15:41:49	feat(core): document migration steps
+030143	2024-05-17T15:50:45	perf(build): pin dependency range
