@@ -1,1 +1,1 @@
-030163	2024-05-17T17:46:24	feat(cli): pin dependency range
+030164	2024-05-17T17:48:06	build(core): shorten critical section
