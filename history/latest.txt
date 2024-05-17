@@ -1,1 +1,1 @@
-030178	2024-05-17T19:21:33	fix(build): simplify state machine
+030179	2024-05-17T19:25:45	perf(runtime): add missing null check
