@@ -1,1 +1,1 @@
-030127	2024-05-17T14:08:06	refactor(build): add missing null check
+030128	2024-05-17T14:14:12	chore(core): batch writes before flush
