@@ -1,1 +1,1 @@
-030120	2024-05-17T13:17:46	chore(core): replace magic number with constant
+030121	2024-05-17T13:24:13	style(runtime): add missing null check
