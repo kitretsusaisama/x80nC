@@ -1,1 +1,1 @@
-030129	2024-05-17T14:18:19	docs(store): replace magic number with constant
+030130	2024-05-17T14:24:46	style(build): document error codes
