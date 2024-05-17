@@ -1,1 +1,1 @@
-030152	2024-05-17T16:48:51	refactor(store): drop deprecated option alias
+030153	2024-05-17T16:52:01	style(config): move constants to module
