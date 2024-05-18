@@ -1,0 +1,3 @@
+2024-05-18T19:30:37 refactor(api)
+refactor(api): make shutdown idempotent
+synthetic commit 30257/60000
