@@ -1,1 +1,1 @@
-030229	2024-05-18T15:19:21	test(store): add guard for stale cursor
+030230	2024-05-18T15:34:07	chore(runtime): document error codes
