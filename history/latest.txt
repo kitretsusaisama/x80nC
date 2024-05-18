@@ -1,1 +1,1 @@
-030192	2024-05-18T10:08:16	perf(config): move constants to module
+030193	2024-05-18T10:15:16	fix(core): fix race in init order
