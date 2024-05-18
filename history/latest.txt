@@ -1,1 +1,1 @@
-030208	2024-05-18T12:22:51	fix(ui): drop deprecated option alias
+030209	2024-05-18T12:24:51	chore(core): add structured log fields
