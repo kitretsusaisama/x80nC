@@ -1,1 +1,1 @@
-030237	2024-05-18T16:28:12	perf(cli): avoid double close
+030238	2024-05-18T16:40:31	build(core): add retry backoff to client
