@@ -1,1 +1,1 @@
-030193	2024-05-18T10:15:16	fix(core): fix race in init order
+030194	2024-05-18T10:29:34	perf(deps): add structured log fields
