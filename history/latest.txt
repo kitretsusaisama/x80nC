@@ -1,1 +1,1 @@
-030211	2024-05-18T12:44:59	fix(api): split loader from parser
+030212	2024-05-18T12:52:09	fix(deps): extract shared serializer
