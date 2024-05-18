@@ -1,1 +1,1 @@
-030218	2024-05-18T13:45:00	feat(store): batch writes before flush
+030219	2024-05-18T13:57:13	build(deps): add missing null check
