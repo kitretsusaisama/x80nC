@@ -1,1 +1,1 @@
-030207	2024-05-18T12:19:42	build(deps): document migration steps
+030208	2024-05-18T12:22:51	fix(ui): drop deprecated option alias
