@@ -1,1 +1,1 @@
-030232	2024-05-18T15:50:31	feat(cli): simplify state machine
+030233	2024-05-18T16:05:10	chore(core): fix race in init order
