@@ -1,1 +1,1 @@
-030262	2024-05-18T19:59:52	fix(api): add schema version field
+030263	2024-05-18T20:16:22	perf(docs): tighten input validation
