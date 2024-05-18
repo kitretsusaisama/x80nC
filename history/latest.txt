@@ -1,1 +1,1 @@
-030247	2024-05-18T18:10:45	chore(ui): document migration steps
+030248	2024-05-18T18:12:05	perf(ui): guard against empty payload
