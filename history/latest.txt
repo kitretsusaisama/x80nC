@@ -1,1 +1,1 @@
-030241	2024-05-18T17:10:48	perf(api): add schema version field
+030242	2024-05-18T17:20:14	feat(docs): reduce allocation in hot loop
