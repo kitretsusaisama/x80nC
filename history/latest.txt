@@ -1,1 +1,1 @@
-030231	2024-05-18T15:36:30	fix(deps): cache resolved config
+030232	2024-05-18T15:50:31	feat(cli): simplify state machine
