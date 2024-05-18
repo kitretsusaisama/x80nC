@@ -1,1 +1,1 @@
-030205	2024-05-18T11:49:52	chore(docs): document error codes
+030206	2024-05-18T12:05:21	fix(build): add regression test for parser
