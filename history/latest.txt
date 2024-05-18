@@ -1,1 +1,1 @@
-030242	2024-05-18T17:20:14	feat(docs): reduce allocation in hot loop
+030243	2024-05-18T17:31:04	fix(ui): document migration steps
