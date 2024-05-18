@@ -1,1 +1,1 @@
-030212	2024-05-18T12:52:09	fix(deps): extract shared serializer
+030213	2024-05-18T12:54:17	chore(build): add regression test for parser
