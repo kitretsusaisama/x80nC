@@ -1,1 +1,1 @@
-030266	2024-05-19T14:17:13	test(config): align naming with spec
+030267	2024-05-19T14:29:30	chore(store): avoid double close
