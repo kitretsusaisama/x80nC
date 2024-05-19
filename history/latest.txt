@@ -1,1 +1,1 @@
-030264	2024-05-18T20:21:57	style(build): fix race in init order
+030265	2024-05-19T12:03:35	style(config): surface parse errors early
