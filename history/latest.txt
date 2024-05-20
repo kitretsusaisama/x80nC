@@ -1,1 +1,1 @@
-030291	2024-05-20T12:22:59	fix(ui): fix off-by-one in pagination
+030292	2024-05-20T12:34:09	perf(runtime): simplify state machine
