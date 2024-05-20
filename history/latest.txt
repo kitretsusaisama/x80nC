@@ -1,1 +1,1 @@
-030288	2024-05-20T12:15:31	perf(cli): split loader from parser
+030289	2024-05-20T12:17:17	refactor(config): shorten critical section
