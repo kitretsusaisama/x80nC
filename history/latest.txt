@@ -1,1 +1,1 @@
-030272	2024-05-20T10:30:01	docs(store): split loader from parser
+030273	2024-05-20T10:34:54	refactor(api): document error codes
