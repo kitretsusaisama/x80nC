@@ -1,1 +1,1 @@
-030322	2024-05-20T15:53:25	refactor(ui): document migration steps
+030323	2024-05-20T16:00:30	perf(config): surface parse errors early
