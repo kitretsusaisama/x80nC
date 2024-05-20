@@ -1,1 +1,1 @@
-030321	2024-05-20T15:49:13	fix(store): shorten critical section
+030322	2024-05-20T15:53:25	refactor(ui): document migration steps
