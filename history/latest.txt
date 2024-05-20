@@ -1,1 +1,1 @@
-030304	2024-05-20T13:59:50	style(docs): split loader from parser
+030305	2024-05-20T14:07:42	build(core): move constants to module
