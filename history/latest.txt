@@ -1,1 +1,1 @@
-030300	2024-05-20T13:25:59	build(build): replace magic number with constant
+030301	2024-05-20T13:37:37	chore(api): shorten critical section
