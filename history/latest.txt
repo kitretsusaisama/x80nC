@@ -1,1 +1,1 @@
-030329	2024-05-20T16:39:15	style(core): pin dependency range
+030330	2024-05-20T16:40:51	refactor(config): make shutdown idempotent
