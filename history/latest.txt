@@ -1,1 +1,1 @@
-030328	2024-05-20T16:28:38	style(api): avoid double close
+030329	2024-05-20T16:39:15	style(core): pin dependency range
