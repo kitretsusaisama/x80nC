@@ -1,1 +1,1 @@
-030345	2024-05-20T18:02:11	perf(runtime): align naming with spec
+030346	2024-05-20T18:05:18	style(docs): verify checksum before write
