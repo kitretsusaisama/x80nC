@@ -1,1 +1,1 @@
-030323	2024-05-20T16:00:30	perf(config): surface parse errors early
+030324	2024-05-20T16:05:53	build(build): make shutdown idempotent
