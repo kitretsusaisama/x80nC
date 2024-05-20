@@ -1,1 +1,1 @@
-030299	2024-05-20T13:14:36	ci(config): move constants to module
+030300	2024-05-20T13:25:59	build(build): replace magic number with constant
