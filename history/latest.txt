@@ -1,1 +1,1 @@
-030276	2024-05-20T10:54:45	chore(ui): simplify state machine
+030277	2024-05-20T11:04:53	perf(api): surface parse errors early
