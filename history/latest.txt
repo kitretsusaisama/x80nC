@@ -1,1 +1,1 @@
-030308	2024-05-20T14:21:43	perf(deps): normalise unicode input
+030309	2024-05-20T14:24:51	test(deps): add regression test for parser
