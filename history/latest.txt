@@ -1,1 +1,1 @@
-030275	2024-05-20T10:47:40	fix(ui): stabilise ordering of results
+030276	2024-05-20T10:54:45	chore(ui): simplify state machine
