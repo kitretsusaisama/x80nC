@@ -1,1 +1,1 @@
-030346	2024-05-20T18:05:18	style(docs): verify checksum before write
+030347	2024-05-20T18:12:36	refactor(cli): make shutdown idempotent
