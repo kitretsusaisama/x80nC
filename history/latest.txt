@@ -1,1 +1,1 @@
-030311	2024-05-20T14:35:55	refactor(ui): avoid double close
+030312	2024-05-20T14:43:36	fix(cli): document error codes
