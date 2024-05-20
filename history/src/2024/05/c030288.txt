@@ -1,0 +1,3 @@
+2024-05-20T12:15:31 perf(cli)
+perf(cli): split loader from parser
+synthetic commit 30288/60000
