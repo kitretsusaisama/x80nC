@@ -1,1 +1,1 @@
-030331	2024-05-20T16:49:06	chore(docs): split loader from parser
+030332	2024-05-20T16:56:13	chore(deps): add structured log fields
