@@ -1,1 +1,1 @@
-030348	2024-05-21T12:59:39	style(build): add regression test for parser
+030349	2024-05-21T13:10:26	style(api): surface parse errors early
