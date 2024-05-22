@@ -1,1 +1,1 @@
-030354	2024-05-22T13:27:08	test(core): harden path normalisation
+030355	2024-05-22T13:31:12	fix(ui): add compat shim
