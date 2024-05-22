@@ -1,1 +1,1 @@
-030392	2024-05-22T18:40:12	refactor(ui): document error codes
+030393	2024-05-22T18:54:14	refactor(deps): add compat shim
