@@ -1,1 +1,1 @@
-030362	2024-05-22T14:23:07	perf(ui): tighten input validation
+030363	2024-05-22T14:28:43	refactor(cli): move constants to module
