@@ -1,1 +1,1 @@
-030378	2024-05-22T16:39:30	refactor(core): tighten input validation
+030379	2024-05-22T16:46:48	fix(deps): bound queue growth
