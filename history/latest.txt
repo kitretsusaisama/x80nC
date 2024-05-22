@@ -1,1 +1,1 @@
-030376	2024-05-22T16:21:13	test(docs): add compat shim
+030377	2024-05-22T16:27:30	docs(config): split loader from parser
