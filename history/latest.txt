@@ -1,1 +1,1 @@
-030387	2024-05-22T17:48:04	chore(config): pin dependency range
+030388	2024-05-22T17:54:20	test(config): add integration fixture
