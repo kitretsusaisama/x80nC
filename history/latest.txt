@@ -1,1 +1,1 @@
-030382	2024-05-22T17:19:40	build(deps): avoid double close
+030383	2024-05-22T17:21:53	feat(core): document migration steps
