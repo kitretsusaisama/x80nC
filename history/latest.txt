@@ -1,1 +1,1 @@
-030360	2024-05-22T14:11:58	build(api): add regression test for parser
+030361	2024-05-22T14:12:43	style(config): tighten input validation
