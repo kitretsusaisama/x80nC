@@ -1,1 +1,1 @@
-030355	2024-05-22T13:31:12	fix(ui): add compat shim
+030356	2024-05-22T13:35:09	build(build): add guard for stale cursor
