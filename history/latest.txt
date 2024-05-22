@@ -1,1 +1,1 @@
-030365	2024-05-22T14:47:17	perf(docs): drop deprecated option alias
+030366	2024-05-22T14:59:17	build(api): add structured log fields
