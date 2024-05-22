@@ -1,1 +1,1 @@
-030381	2024-05-22T17:11:41	fix(build): document error codes
+030382	2024-05-22T17:19:40	build(deps): avoid double close
