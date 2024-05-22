@@ -1,1 +1,1 @@
-030366	2024-05-22T14:59:17	build(api): add structured log fields
+030367	2024-05-22T15:12:13	feat(ui): add missing null check
