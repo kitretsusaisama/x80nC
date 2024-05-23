@@ -1,1 +1,1 @@
-030396	2024-05-23T11:44:54	perf(ui): drop deprecated option alias
+030397	2024-05-23T12:51:43	chore(core): add bench for sort path
