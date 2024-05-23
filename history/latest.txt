@@ -1,1 +1,1 @@
-030398	2024-05-23T13:45:22	chore(cli): add retry backoff to client
+030399	2024-05-23T14:58:06	refactor(ui): add structured log fields
