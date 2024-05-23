@@ -1,1 +1,1 @@
-030407	2024-05-23T19:39:15	docs(api): collapse duplicate helpers
+030408	2024-05-23T19:41:15	feat(store): add guard for stale cursor
