@@ -1,1 +1,1 @@
-030395	2024-05-22T19:09:43	docs(runtime): surface parse errors early
+030396	2024-05-23T11:44:54	perf(ui): drop deprecated option alias
