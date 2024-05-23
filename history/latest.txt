@@ -1,1 +1,1 @@
-030402	2024-05-23T16:08:33	fix(deps): add bench for sort path
+030403	2024-05-23T16:48:52	feat(cli): pin dependency range
