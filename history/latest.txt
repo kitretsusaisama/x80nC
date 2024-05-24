@@ -1,1 +1,1 @@
-030438	2024-05-24T19:39:25	fix(docs): normalise unicode input
+030439	2024-05-24T19:58:32	fix(cli): shorten critical section
