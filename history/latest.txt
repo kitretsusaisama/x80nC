@@ -1,1 +1,1 @@
-030429	2024-05-24T16:57:00	refactor(core): remove dead branch
+030430	2024-05-24T17:07:01	ci(core): add schema version field
