@@ -1,1 +1,1 @@
-030433	2024-05-24T18:13:12	feat(build): pin dependency range
+030434	2024-05-24T18:37:29	ci(cli): add guard for stale cursor

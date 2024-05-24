@@ -1,0 +1,3 @@
+2024-05-24T18:37:29 ci(cli)
+ci(cli): add guard for stale cursor
+synthetic commit 30434/60000
