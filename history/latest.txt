@@ -1,1 +1,1 @@
-030413	2024-05-23T22:41:32	perf(build): bound queue growth
+030414	2024-05-24T12:53:10	chore(build): add retry backoff to client
