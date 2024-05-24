@@ -1,1 +1,1 @@
-030414	2024-05-24T12:53:10	chore(build): add retry backoff to client
+030415	2024-05-24T13:21:39	ci(cli): batch writes before flush
