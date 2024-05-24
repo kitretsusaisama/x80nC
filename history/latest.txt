@@ -1,1 +1,1 @@
-030432	2024-05-24T17:47:26	docs(deps): stabilise ordering of results
+030433	2024-05-24T18:13:12	feat(build): pin dependency range
