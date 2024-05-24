@@ -1,1 +1,1 @@
-030426	2024-05-24T16:03:27	ci(core): shorten critical section
+030427	2024-05-24T16:36:33	perf(config): surface parse errors early
