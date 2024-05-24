@@ -1,1 +1,1 @@
-030427	2024-05-24T16:36:33	perf(config): surface parse errors early
+030428	2024-05-24T16:40:46	feat(docs): normalise unicode input
