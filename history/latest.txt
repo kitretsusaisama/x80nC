@@ -1,1 +1,1 @@
-030443	2024-05-24T20:59:39	feat(store): move constants to module
+030444	2024-05-24T21:02:05	docs(ui): add timeout to outbound call
