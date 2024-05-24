@@ -1,1 +1,1 @@
-030442	2024-05-24T20:53:20	refactor(store): fix race in init order
+030443	2024-05-24T20:59:39	feat(store): move constants to module
