@@ -1,1 +1,1 @@
-030415	2024-05-24T13:21:39	ci(cli): batch writes before flush
+030416	2024-05-24T13:40:51	chore(api): surface parse errors early
