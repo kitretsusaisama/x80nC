@@ -1,1 +1,1 @@
-030430	2024-05-24T17:07:01	ci(core): add schema version field
+030431	2024-05-24T17:15:57	feat(cli): align naming with spec
