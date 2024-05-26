@@ -1,1 +1,1 @@
-030506	2024-05-26T21:02:51	test(store): make shutdown idempotent
+030507	2024-05-26T21:17:33	refactor(runtime): surface parse errors early
