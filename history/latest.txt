@@ -1,1 +1,1 @@
-030482	2024-05-26T17:00:44	style(cli): simplify state machine
+030483	2024-05-26T17:17:03	perf(store): normalise unicode input
