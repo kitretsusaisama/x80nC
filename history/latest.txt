@@ -1,1 +1,1 @@
-030485	2024-05-26T17:40:47	ci(api): pin dependency range
+030486	2024-05-26T17:58:39	feat(deps): guard against empty payload
