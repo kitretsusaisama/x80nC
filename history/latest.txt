@@ -1,1 +1,1 @@
-030483	2024-05-26T17:17:03	perf(store): normalise unicode input
+030484	2024-05-26T17:29:57	fix(build): document migration steps
