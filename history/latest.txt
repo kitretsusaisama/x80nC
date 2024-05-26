@@ -1,1 +1,1 @@
-030459	2024-05-26T13:15:06	style(runtime): reduce allocation in hot loop
+030460	2024-05-26T13:23:25	fix(runtime): verify checksum before write
