@@ -1,1 +1,1 @@
-030492	2024-05-26T18:51:21	feat(cli): fix incorrect default
+030493	2024-05-26T18:58:46	test(runtime): tighten input validation
