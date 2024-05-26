@@ -1,1 +1,1 @@
-030497	2024-05-26T19:42:44	fix(build): pin dependency range
+030498	2024-05-26T19:58:19	chore(docs): drop deprecated option alias
