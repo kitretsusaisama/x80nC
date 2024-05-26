@@ -1,1 +1,1 @@
-030488	2024-05-26T18:12:33	feat(runtime): harden path normalisation
+030489	2024-05-26T18:25:03	refactor(build): extract shared serializer
