@@ -1,1 +1,1 @@
-030455	2024-05-26T12:35:14	style(deps): harden path normalisation
+030456	2024-05-26T12:39:56	perf(store): document migration steps
