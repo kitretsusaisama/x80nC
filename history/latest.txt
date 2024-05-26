@@ -1,1 +1,1 @@
-030476	2024-05-26T16:06:08	test(config): batch writes before flush
+030477	2024-05-26T16:16:33	test(runtime): add guard for stale cursor
