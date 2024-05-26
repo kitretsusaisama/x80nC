@@ -1,1 +1,1 @@
-030458	2024-05-26T13:02:03	fix(api): add schema version field
+030459	2024-05-26T13:15:06	style(runtime): reduce allocation in hot loop

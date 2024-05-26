@@ -1,0 +1,3 @@
+2024-05-26T13:15:06 style(runtime)
+style(runtime): reduce allocation in hot loop
+synthetic commit 30459/60000
