@@ -1,1 +1,1 @@
-030478	2024-05-26T16:21:08	build(cli): move constants to module
+030479	2024-05-26T16:30:08	fix(deps): shorten critical section
