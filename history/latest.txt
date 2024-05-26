@@ -1,1 +1,1 @@
-030501	2024-05-26T20:33:13	docs(build): add guard for stale cursor
+030502	2024-05-26T20:42:53	build(runtime): replace magic number with constant
