@@ -1,1 +1,1 @@
-030498	2024-05-26T19:58:19	chore(docs): drop deprecated option alias
+030499	2024-05-26T20:05:20	ci(ui): add regression test for parser
