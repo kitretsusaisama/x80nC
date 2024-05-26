@@ -1,1 +1,1 @@
-030491	2024-05-26T18:38:14	feat(build): remove dead branch
+030492	2024-05-26T18:51:21	feat(cli): fix incorrect default
