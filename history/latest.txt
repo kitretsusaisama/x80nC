@@ -1,1 +1,1 @@
-030473	2024-05-26T15:32:03	chore(core): drop deprecated option alias
+030474	2024-05-26T15:44:40	ci(core): cache resolved config
