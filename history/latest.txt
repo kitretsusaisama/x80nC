@@ -1,1 +1,1 @@
-030463	2024-05-26T13:55:47	perf(docs): fix off-by-one in pagination
+030464	2024-05-26T14:02:49	build(build): add guard for stale cursor
