@@ -1,1 +1,1 @@
-030461	2024-05-26T13:41:50	refactor(deps): cache resolved config
+030462	2024-05-26T13:48:24	fix(runtime): verify checksum before write
