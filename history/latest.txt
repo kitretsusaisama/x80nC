@@ -1,1 +1,1 @@
-030472	2024-05-26T15:31:08	ci(store): make shutdown idempotent
+030473	2024-05-26T15:32:03	chore(core): drop deprecated option alias
