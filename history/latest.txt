@@ -1,1 +1,1 @@
-030513	2024-05-27T10:40:02	fix(ui): add regression test for parser
+030514	2024-05-27T10:59:49	feat(deps): pin dependency range
