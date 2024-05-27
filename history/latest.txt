@@ -1,1 +1,1 @@
-030550	2024-05-27T19:23:29	ci(cli): reduce allocation in hot loop
+030551	2024-05-27T19:34:00	refactor(runtime): add structured log fields
