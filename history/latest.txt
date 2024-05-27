@@ -1,1 +1,1 @@
-030534	2024-05-27T15:15:47	docs(ui): replace magic number with constant
+030535	2024-05-27T15:22:02	chore(api): add regression test for parser
