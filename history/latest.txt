@@ -1,1 +1,1 @@
-030519	2024-05-27T12:02:20	fix(deps): document migration steps
+030520	2024-05-27T12:16:28	style(ui): verify checksum before write
