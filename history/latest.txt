@@ -1,1 +1,1 @@
-030549	2024-05-27T19:20:04	style(runtime): harden path normalisation
+030550	2024-05-27T19:23:29	ci(cli): reduce allocation in hot loop
