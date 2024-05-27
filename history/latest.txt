@@ -1,1 +1,1 @@
-030536	2024-05-27T15:30:38	style(ui): avoid double close
+030537	2024-05-27T15:50:13	refactor(runtime): replace magic number with constant
