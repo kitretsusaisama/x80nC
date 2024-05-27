@@ -1,1 +1,1 @@
-030539	2024-05-27T16:39:03	feat(store): add timeout to outbound call
+030540	2024-05-27T17:01:32	ci(cli): add schema version field
