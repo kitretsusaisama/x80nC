@@ -1,1 +1,1 @@
-030542	2024-05-27T17:18:35	refactor(cli): surface parse errors early
+030543	2024-05-27T17:32:52	feat(runtime): harden path normalisation
