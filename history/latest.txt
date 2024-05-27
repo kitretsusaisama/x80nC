@@ -1,1 +1,1 @@
-030514	2024-05-27T10:59:49	feat(deps): pin dependency range
+030515	2024-05-27T11:02:47	refactor(cli): replace magic number with constant
