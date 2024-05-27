@@ -1,1 +1,1 @@
-030535	2024-05-27T15:22:02	chore(api): add regression test for parser
+030536	2024-05-27T15:30:38	style(ui): avoid double close
