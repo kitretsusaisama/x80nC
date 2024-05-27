@@ -1,1 +1,1 @@
-030509	2024-05-26T21:21:10	style(build): add integration fixture
+030510	2024-05-27T09:51:01	ci(cli): add compat shim
