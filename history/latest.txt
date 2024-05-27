@@ -1,1 +1,1 @@
-030531	2024-05-27T14:37:04	feat(runtime): shorten critical section
+030532	2024-05-27T14:58:03	refactor(core): tighten input validation
