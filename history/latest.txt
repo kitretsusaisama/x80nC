@@ -1,1 +1,1 @@
-030544	2024-05-27T17:58:45	fix(core): split loader from parser
+030545	2024-05-27T18:10:19	perf(store): verify checksum before write
