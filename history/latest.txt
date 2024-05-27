@@ -1,1 +1,1 @@
-030541	2024-05-27T17:02:46	chore(build): add bench for sort path
+030542	2024-05-27T17:18:35	refactor(cli): surface parse errors early
