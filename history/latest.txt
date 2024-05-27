@@ -1,1 +1,1 @@
-030510	2024-05-27T09:51:01	ci(cli): add compat shim
+030511	2024-05-27T10:13:03	test(cli): align naming with spec
