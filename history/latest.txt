@@ -1,1 +1,1 @@
-030511	2024-05-27T10:13:03	test(cli): align naming with spec
+030512	2024-05-27T10:20:03	refactor(build): add integration fixture
