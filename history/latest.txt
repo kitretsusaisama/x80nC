@@ -1,1 +1,1 @@
-030518	2024-05-27T11:51:51	ci(store): harden path normalisation
+030519	2024-05-27T12:02:20	fix(deps): document migration steps
