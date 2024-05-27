@@ -1,1 +1,1 @@
-030530	2024-05-27T14:32:40	perf(config): harden path normalisation
+030531	2024-05-27T14:37:04	feat(runtime): shorten critical section
