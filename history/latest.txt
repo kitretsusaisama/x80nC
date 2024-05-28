@@ -1,1 +1,1 @@
-030552	2024-05-27T19:42:01	refactor(store): split loader from parser
+030553	2024-05-28T09:03:36	chore(deps): verify checksum before write
