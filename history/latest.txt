@@ -1,1 +1,1 @@
-030557	2024-05-28T17:24:07	docs(store): fix race in init order
+030558	2024-05-28T22:02:50	perf(core): add integration fixture
