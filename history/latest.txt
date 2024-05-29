@@ -1,1 +1,1 @@
-030614	2024-05-29T20:01:04	build(store): add compat shim
+030615	2024-05-29T20:15:29	refactor(config): simplify state machine
