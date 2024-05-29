@@ -1,1 +1,1 @@
-030590	2024-05-29T16:16:42	feat(core): pin dependency range
+030591	2024-05-29T16:33:05	test(store): extract shared serializer
