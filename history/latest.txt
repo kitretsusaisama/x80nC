@@ -1,1 +1,1 @@
-030579	2024-05-29T14:20:27	feat(runtime): add bench for sort path
+030580	2024-05-29T14:23:37	build(build): replace magic number with constant
