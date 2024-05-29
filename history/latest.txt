@@ -1,1 +1,1 @@
-030586	2024-05-29T15:34:41	test(core): batch writes before flush
+030587	2024-05-29T15:52:18	chore(build): add compat shim
