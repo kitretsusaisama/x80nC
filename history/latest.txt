@@ -1,1 +1,1 @@
-030577	2024-05-29T14:07:01	ci(store): document error codes
+030578	2024-05-29T14:14:44	ci(build): verify checksum before write
