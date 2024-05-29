@@ -1,1 +1,1 @@
-030568	2024-05-29T12:56:02	ci(store): fix incorrect default
+030569	2024-05-29T12:59:59	feat(runtime): drop deprecated option alias
