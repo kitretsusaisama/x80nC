@@ -1,1 +1,1 @@
-030582	2024-05-29T14:47:03	style(runtime): shorten critical section
+030583	2024-05-29T15:03:30	style(build): add guard for stale cursor
