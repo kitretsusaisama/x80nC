@@ -1,1 +1,1 @@
-030607	2024-05-29T19:01:26	chore(cli): add guard for stale cursor
+030608	2024-05-29T19:14:29	chore(store): tighten input validation
