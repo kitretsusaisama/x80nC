@@ -1,1 +1,1 @@
-030587	2024-05-29T15:52:18	chore(build): add compat shim
+030588	2024-05-29T16:00:35	build(runtime): align naming with spec
