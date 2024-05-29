@@ -1,1 +1,1 @@
-030589	2024-05-29T16:02:31	perf(store): add regression test for parser
+030590	2024-05-29T16:16:42	feat(core): pin dependency range
