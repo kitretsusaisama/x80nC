@@ -1,1 +1,1 @@
-030602	2024-05-29T18:12:55	refactor(store): shorten critical section
+030603	2024-05-29T18:21:25	refactor(cli): add missing null check
