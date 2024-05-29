@@ -1,1 +1,1 @@
-030624	2024-05-29T21:32:15	chore(cli): simplify state machine
+030625	2024-05-29T21:36:37	build(runtime): add regression test for parser
