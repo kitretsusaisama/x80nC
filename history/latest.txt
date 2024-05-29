@@ -1,1 +1,1 @@
-030596	2024-05-29T17:19:47	test(ui): tighten input validation
+030597	2024-05-29T17:29:05	feat(store): replace magic number with constant
