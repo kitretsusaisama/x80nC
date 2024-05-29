@@ -1,1 +1,1 @@
-030570	2024-05-29T13:04:41	docs(api): reduce allocation in hot loop
+030571	2024-05-29T13:10:28	chore(build): document error codes
