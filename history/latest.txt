@@ -1,1 +1,1 @@
-030592	2024-05-29T16:43:14	docs(docs): split loader from parser
+030593	2024-05-29T16:45:24	build(api): surface parse errors early
