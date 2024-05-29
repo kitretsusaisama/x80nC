@@ -1,1 +1,1 @@
-030580	2024-05-29T14:23:37	build(build): replace magic number with constant
+030581	2024-05-29T14:31:08	docs(docs): add retry backoff to client
