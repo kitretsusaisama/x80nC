@@ -1,1 +1,1 @@
-030588	2024-05-29T16:00:35	build(runtime): align naming with spec
+030589	2024-05-29T16:02:31	perf(store): add regression test for parser
