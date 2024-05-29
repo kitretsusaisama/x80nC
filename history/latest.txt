@@ -1,1 +1,1 @@
-030617	2024-05-29T20:34:09	style(store): remove dead branch
+030618	2024-05-29T20:40:38	ci(store): pin dependency range
