@@ -1,1 +1,1 @@
-030594	2024-05-29T17:03:53	fix(config): add structured log fields
+030595	2024-05-29T17:17:12	build(deps): drop deprecated option alias
