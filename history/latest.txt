@@ -1,1 +1,1 @@
-030569	2024-05-29T12:59:59	feat(runtime): drop deprecated option alias
+030570	2024-05-29T13:04:41	docs(api): reduce allocation in hot loop
