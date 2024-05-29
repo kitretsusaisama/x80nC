@@ -1,1 +1,1 @@
-030593	2024-05-29T16:45:24	build(api): surface parse errors early
+030594	2024-05-29T17:03:53	fix(config): add structured log fields
