@@ -1,1 +1,1 @@
-030643	2024-05-30T17:27:05	test(core): fix race in init order
+030644	2024-05-30T17:42:03	fix(docs): add integration fixture
