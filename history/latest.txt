@@ -1,1 +1,1 @@
-030642	2024-05-30T17:24:48	feat(ui): surface parse errors early
+030643	2024-05-30T17:27:05	test(core): fix race in init order
