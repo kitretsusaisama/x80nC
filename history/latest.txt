@@ -1,1 +1,1 @@
-030650	2024-05-31T11:17:33	perf(config): extract shared serializer
+030651	2024-05-31T15:04:51	feat(api): collapse duplicate helpers
