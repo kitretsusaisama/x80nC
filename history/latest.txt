@@ -1,1 +1,1 @@
-030654	2024-05-31T20:53:40	feat(runtime): add guard for stale cursor
+030655	2024-05-31T21:34:33	feat(core): batch writes before flush
