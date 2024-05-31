@@ -1,0 +1,3 @@
+2024-05-31T20:53:40 feat(runtime)
+feat(runtime): add guard for stale cursor
+synthetic commit 30654/60000

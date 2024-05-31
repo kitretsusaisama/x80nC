@@ -1,1 +1,1 @@
-030653	2024-05-31T18:31:02	docs(cli): fix off-by-one in pagination
+030654	2024-05-31T20:53:40	feat(runtime): add guard for stale cursor
