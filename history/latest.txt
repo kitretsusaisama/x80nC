@@ -1,1 +1,1 @@
-030652	2024-05-31T18:12:17	docs(docs): document error codes
+030653	2024-05-31T18:31:02	docs(cli): fix off-by-one in pagination
