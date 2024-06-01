@@ -1,1 +1,1 @@
-030681	2024-06-01T17:19:47	feat(store): split loader from parser
+030682	2024-06-01T17:35:25	fix(config): fix incorrect default
