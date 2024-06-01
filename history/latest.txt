@@ -1,1 +1,1 @@
-030675	2024-06-01T15:14:57	refactor(build): document error codes
+030676	2024-06-01T15:18:31	refactor(store): cache resolved config
