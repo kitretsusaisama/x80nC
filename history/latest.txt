@@ -1,1 +1,1 @@
-030659	2024-06-01T10:16:43	ci(build): add integration fixture
+030660	2024-06-01T10:38:45	build(cli): pin dependency range
