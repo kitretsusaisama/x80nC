@@ -1,1 +1,1 @@
-030655	2024-05-31T21:34:33	feat(core): batch writes before flush
+030656	2024-06-01T09:15:03	test(store): extract shared serializer
