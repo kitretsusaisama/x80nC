@@ -1,1 +1,1 @@
-030682	2024-06-01T17:35:25	fix(config): fix incorrect default
+030683	2024-06-01T17:51:49	ci(ui): verify checksum before write
