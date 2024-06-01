@@ -1,1 +1,1 @@
-030684	2024-06-01T18:06:40	docs(build): fix off-by-one in pagination
+030685	2024-06-01T18:07:44	fix(api): shorten critical section
