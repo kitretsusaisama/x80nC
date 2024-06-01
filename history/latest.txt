@@ -1,1 +1,1 @@
-030685	2024-06-01T18:07:44	fix(api): shorten critical section
+030686	2024-06-01T18:21:41	chore(runtime): add compat shim
