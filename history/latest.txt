@@ -1,1 +1,1 @@
-030696	2024-06-01T20:34:13	build(runtime): add missing null check
+030697	2024-06-01T20:46:36	build(deps): add guard for stale cursor
