@@ -1,1 +1,1 @@
-030686	2024-06-01T18:21:41	chore(runtime): add compat shim
+030687	2024-06-01T18:31:52	fix(api): tighten input validation
