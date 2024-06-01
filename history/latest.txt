@@ -1,1 +1,1 @@
-030669	2024-06-01T13:25:46	docs(api): align naming with spec
+030670	2024-06-01T13:26:31	fix(cli): pin dependency range
