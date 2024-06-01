@@ -1,1 +1,1 @@
-030692	2024-06-01T19:33:04	ci(config): avoid double close
+030693	2024-06-01T19:44:59	feat(core): drop deprecated option alias
