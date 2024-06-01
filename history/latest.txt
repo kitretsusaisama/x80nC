@@ -1,1 +1,1 @@
-030678	2024-06-01T15:56:44	fix(build): add retry backoff to client
+030679	2024-06-01T16:20:28	docs(build): document error codes
