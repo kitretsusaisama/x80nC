@@ -1,1 +1,1 @@
-030656	2024-06-01T09:15:03	test(store): extract shared serializer
+030657	2024-06-01T09:34:06	feat(docs): fix race in init order
