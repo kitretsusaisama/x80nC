@@ -1,1 +1,1 @@
-030670	2024-06-01T13:26:31	fix(cli): pin dependency range
+030671	2024-06-01T13:46:56	refactor(docs): collapse duplicate helpers
