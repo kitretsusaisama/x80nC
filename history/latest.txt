@@ -1,1 +1,1 @@
-030747	2024-06-02T15:55:34	fix(ui): cache resolved config
+030748	2024-06-02T15:57:22	refactor(core): guard against empty payload
