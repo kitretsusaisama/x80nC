@@ -1,1 +1,1 @@
-030710	2024-06-02T10:23:13	test(runtime): add guard for stale cursor
+030711	2024-06-02T10:28:06	test(build): tighten input validation
