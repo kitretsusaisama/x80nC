@@ -1,1 +1,1 @@
-030727	2024-06-02T12:35:07	feat(deps): surface parse errors early
+030728	2024-06-02T12:49:44	test(ui): normalise unicode input
