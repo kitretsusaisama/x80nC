@@ -1,0 +1,3 @@
+2024-06-02T12:01:21 style(config)
+style(config): reduce allocation in hot loop
+synthetic commit 30724/60000
