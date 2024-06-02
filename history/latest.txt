@@ -1,1 +1,1 @@
-030737	2024-06-02T14:29:13	chore(cli): add integration fixture
+030738	2024-06-02T14:30:30	fix(core): cache resolved config
