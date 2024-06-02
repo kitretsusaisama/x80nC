@@ -1,1 +1,1 @@
-030698	2024-06-02T09:00:38	fix(store): add schema version field
+030699	2024-06-02T09:06:50	feat(config): reduce allocation in hot loop
