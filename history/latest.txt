@@ -1,1 +1,1 @@
-030718	2024-06-02T11:19:16	chore(cli): align naming with spec
+030719	2024-06-02T11:23:39	fix(docs): batch writes before flush
