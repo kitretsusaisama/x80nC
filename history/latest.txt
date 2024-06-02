@@ -1,1 +1,1 @@
-030770	2024-06-02T18:25:49	feat(core): add compat shim
+030771	2024-06-02T18:30:01	feat(api): add structured log fields
