@@ -1,1 +1,1 @@
-030735	2024-06-02T14:10:04	perf(build): add regression test for parser
+030736	2024-06-02T14:22:17	build(cli): move constants to module
