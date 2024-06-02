@@ -1,1 +1,1 @@
-030731	2024-06-02T13:26:03	chore(config): drop deprecated option alias
+030732	2024-06-02T13:33:18	chore(build): add compat shim
