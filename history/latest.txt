@@ -1,1 +1,1 @@
-030713	2024-06-02T10:45:58	fix(store): bound queue growth
+030714	2024-06-02T11:00:40	chore(cli): batch writes before flush
