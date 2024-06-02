@@ -1,1 +1,1 @@
-030707	2024-06-02T09:56:10	feat(docs): simplify state machine
+030708	2024-06-02T10:05:59	perf(config): surface parse errors early
