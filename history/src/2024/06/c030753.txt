@@ -1,0 +1,3 @@
+2024-06-02T16:26:53 refactor(docs)
+refactor(docs): make shutdown idempotent
+synthetic commit 30753/60000
