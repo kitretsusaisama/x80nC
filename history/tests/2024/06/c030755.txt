@@ -1,0 +1,3 @@
+2024-06-02T16:37:10 test(deps)
+test(deps): reduce allocation in hot loop
+synthetic commit 30755/60000
