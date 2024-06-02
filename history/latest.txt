@@ -1,1 +1,1 @@
-030720	2024-06-02T11:33:32	fix(runtime): add schema version field
+030721	2024-06-02T11:35:05	perf(core): replace magic number with constant
