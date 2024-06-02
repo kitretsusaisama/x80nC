@@ -1,1 +1,1 @@
-030716	2024-06-02T11:14:55	docs(config): cache resolved config
+030717	2024-06-02T11:17:28	build(api): reduce allocation in hot loop
