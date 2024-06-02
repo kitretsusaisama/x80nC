@@ -1,1 +1,1 @@
-030699	2024-06-02T09:06:50	feat(config): reduce allocation in hot loop
+030700	2024-06-02T09:08:55	perf(core): add retry backoff to client
