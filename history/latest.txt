@@ -1,1 +1,1 @@
-030749	2024-06-02T16:05:48	chore(core): harden path normalisation
+030750	2024-06-02T16:08:44	fix(store): drop deprecated option alias
