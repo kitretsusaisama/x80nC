@@ -1,1 +1,1 @@
-030756	2024-06-02T16:46:39	ci(ui): make shutdown idempotent
+030757	2024-06-02T16:55:35	refactor(docs): add structured log fields
