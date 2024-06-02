@@ -1,1 +1,1 @@
-030769	2024-06-02T18:14:45	test(ui): make shutdown idempotent
+030770	2024-06-02T18:25:49	feat(core): add compat shim
