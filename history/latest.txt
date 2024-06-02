@@ -1,1 +1,1 @@
-030717	2024-06-02T11:17:28	build(api): reduce allocation in hot loop
+030718	2024-06-02T11:19:16	chore(cli): align naming with spec
