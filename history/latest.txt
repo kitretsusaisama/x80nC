@@ -1,1 +1,1 @@
-030750	2024-06-02T16:08:44	fix(store): drop deprecated option alias
+030751	2024-06-02T16:10:40	refactor(deps): reduce allocation in hot loop
