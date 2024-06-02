@@ -1,1 +1,1 @@
-030721	2024-06-02T11:35:05	perf(core): replace magic number with constant
+030722	2024-06-02T11:42:49	style(runtime): document error codes
