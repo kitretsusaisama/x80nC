@@ -1,1 +1,1 @@
-030757	2024-06-02T16:55:35	refactor(docs): add structured log fields
+030758	2024-06-02T16:56:47	docs(api): reduce allocation in hot loop
