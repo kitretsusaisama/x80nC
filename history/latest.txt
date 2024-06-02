@@ -1,1 +1,1 @@
-030714	2024-06-02T11:00:40	chore(cli): batch writes before flush
+030715	2024-06-02T11:12:45	docs(runtime): document error codes
