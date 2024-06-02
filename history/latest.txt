@@ -1,1 +1,1 @@
-030697	2024-06-01T20:46:36	build(deps): add guard for stale cursor
+030698	2024-06-02T09:00:38	fix(store): add schema version field
