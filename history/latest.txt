@@ -1,1 +1,1 @@
-030706	2024-06-02T09:48:12	build(runtime): guard against empty payload
+030707	2024-06-02T09:56:10	feat(docs): simplify state machine
