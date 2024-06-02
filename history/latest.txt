@@ -1,1 +1,1 @@
-030705	2024-06-02T09:46:38	perf(store): fix off-by-one in pagination
+030706	2024-06-02T09:48:12	build(runtime): guard against empty payload
