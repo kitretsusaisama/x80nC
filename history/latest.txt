@@ -1,1 +1,1 @@
-030765	2024-06-02T17:48:07	refactor(ui): guard against empty payload
+030766	2024-06-02T17:51:51	feat(store): extract shared serializer
