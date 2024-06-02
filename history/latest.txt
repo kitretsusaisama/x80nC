@@ -1,1 +1,1 @@
-030704	2024-06-02T09:39:30	test(cli): cache resolved config
+030705	2024-06-02T09:46:38	perf(store): fix off-by-one in pagination
