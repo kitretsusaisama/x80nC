@@ -1,1 +1,1 @@
-030729	2024-06-02T13:02:55	ci(deps): clean up unused imports
+030730	2024-06-02T13:11:30	ci(store): extract shared serializer
