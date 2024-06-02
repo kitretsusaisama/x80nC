@@ -1,1 +1,1 @@
-030724	2024-06-02T12:01:21	style(config): reduce allocation in hot loop
+030725	2024-06-02T12:12:50	docs(store): stabilise ordering of results
