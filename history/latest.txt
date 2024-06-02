@@ -1,1 +1,1 @@
-030740	2024-06-02T14:52:02	style(build): add compat shim
+030741	2024-06-02T15:05:09	ci(config): stabilise ordering of results
