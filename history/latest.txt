@@ -1,1 +1,1 @@
-030759	2024-06-02T17:06:36	chore(cli): remove dead branch
+030760	2024-06-02T17:15:52	fix(config): batch writes before flush
