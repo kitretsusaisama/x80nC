@@ -1,1 +1,1 @@
-030766	2024-06-02T17:51:51	feat(store): extract shared serializer
+030767	2024-06-02T17:57:30	docs(core): surface parse errors early
