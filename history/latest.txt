@@ -1,1 +1,1 @@
-030790	2024-06-03T14:18:28	chore(build): drop deprecated option alias
+030791	2024-06-03T14:21:21	feat(core): add guard for stale cursor
