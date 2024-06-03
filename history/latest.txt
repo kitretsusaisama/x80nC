@@ -1,1 +1,1 @@
-030791	2024-06-03T14:21:21	feat(core): add guard for stale cursor
+030792	2024-06-03T14:33:33	docs(build): document error codes
