@@ -1,1 +1,1 @@
-030780	2024-06-03T12:58:23	docs(build): document migration steps
+030781	2024-06-03T13:01:05	build(runtime): move constants to module
