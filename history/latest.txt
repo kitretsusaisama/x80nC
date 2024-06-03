@@ -1,1 +1,1 @@
-030795	2024-06-03T14:57:10	test(deps): harden path normalisation
+030796	2024-06-03T14:57:55	style(deps): drop deprecated option alias
