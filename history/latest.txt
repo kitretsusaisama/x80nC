@@ -1,1 +1,1 @@
-030805	2024-06-03T16:11:05	chore(build): add integration fixture
+030806	2024-06-03T16:13:12	fix(cli): normalise unicode input
