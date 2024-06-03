@@ -1,1 +1,1 @@
-030793	2024-06-03T14:37:37	feat(ui): fix race in init order
+030794	2024-06-03T14:46:49	ci(core): fix incorrect default
