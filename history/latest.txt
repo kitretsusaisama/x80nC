@@ -1,1 +1,1 @@
-030811	2024-06-03T16:58:38	test(docs): fix incorrect default
+030812	2024-06-03T17:07:35	fix(config): split loader from parser
