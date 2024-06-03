@@ -1,1 +1,1 @@
-030802	2024-06-03T15:51:30	test(cli): batch writes before flush
+030803	2024-06-03T16:02:58	ci(build): simplify state machine
