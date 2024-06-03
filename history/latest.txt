@@ -1,1 +1,1 @@
-030797	2024-06-03T15:10:55	docs(store): simplify state machine
+030798	2024-06-03T15:24:15	feat(core): make shutdown idempotent
