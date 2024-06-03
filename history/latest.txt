@@ -1,1 +1,1 @@
-030801	2024-06-03T15:50:45	fix(api): shorten critical section
+030802	2024-06-03T15:51:30	test(cli): batch writes before flush
