@@ -1,1 +1,1 @@
-030817	2024-06-03T17:39:21	style(ui): bound queue growth
+030818	2024-06-03T17:49:07	refactor(core): add guard for stale cursor
