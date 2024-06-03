@@ -1,1 +1,1 @@
-030807	2024-06-03T16:14:49	feat(store): harden path normalisation
+030808	2024-06-03T16:19:21	style(runtime): surface parse errors early
