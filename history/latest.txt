@@ -1,1 +1,1 @@
-030782	2024-06-03T13:09:33	docs(docs): guard against empty payload
+030783	2024-06-03T13:13:23	docs(api): batch writes before flush
