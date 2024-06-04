@@ -1,1 +1,1 @@
-030837	2024-06-04T16:03:10	feat(build): normalise unicode input
+030838	2024-06-04T16:03:55	docs(cli): add compat shim
