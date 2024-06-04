@@ -1,1 +1,1 @@
-030835	2024-06-04T15:32:44	refactor(ui): verify checksum before write
+030836	2024-06-04T15:54:57	refactor(store): add structured log fields
