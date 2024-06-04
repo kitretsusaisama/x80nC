@@ -1,1 +1,1 @@
-030838	2024-06-04T16:03:55	docs(cli): add compat shim
+030839	2024-06-04T16:24:30	style(ui): pin dependency range
