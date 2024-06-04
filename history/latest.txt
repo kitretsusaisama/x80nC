@@ -1,1 +1,1 @@
-030848	2024-06-04T19:05:52	fix(runtime): fix incorrect default
+030849	2024-06-04T19:13:54	ci(api): extract shared serializer
