@@ -1,1 +1,1 @@
-030823	2024-06-04T12:42:13	feat(runtime): batch writes before flush
+030824	2024-06-04T13:02:24	chore(build): add guard for stale cursor
