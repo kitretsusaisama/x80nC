@@ -1,1 +1,1 @@
-030829	2024-06-04T14:09:03	ci(config): collapse duplicate helpers
+030830	2024-06-04T14:30:58	chore(core): drop deprecated option alias
