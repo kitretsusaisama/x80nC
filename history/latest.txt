@@ -1,1 +1,1 @@
-030841	2024-06-04T17:05:44	chore(api): align naming with spec
+030842	2024-06-04T17:23:35	fix(store): add regression test for parser
