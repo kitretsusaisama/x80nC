@@ -1,1 +1,1 @@
-030827	2024-06-04T13:45:38	docs(config): move constants to module
+030828	2024-06-04T14:07:15	refactor(store): guard against empty payload
