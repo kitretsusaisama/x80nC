@@ -1,1 +1,1 @@
-030851	2024-06-05T09:52:44	feat(docs): replace magic number with constant
+030852	2024-06-05T09:53:29	fix(core): avoid double close
