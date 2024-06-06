@@ -1,1 +1,1 @@
-030869	2024-06-06T14:14:57	perf(core): verify checksum before write
+030870	2024-06-06T14:21:49	fix(runtime): document migration steps
