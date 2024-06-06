@@ -1,1 +1,1 @@
-030888	2024-06-06T17:04:41	style(build): surface parse errors early
+030889	2024-06-06T17:16:37	chore(api): extract shared serializer
