@@ -1,1 +1,1 @@
-030890	2024-06-06T17:20:42	refactor(build): simplify state machine
+030891	2024-06-06T17:27:47	ci(docs): make shutdown idempotent
