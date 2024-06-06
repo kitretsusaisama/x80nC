@@ -1,1 +1,1 @@
-030868	2024-06-06T14:13:16	feat(store): split loader from parser
+030869	2024-06-06T14:14:57	perf(core): verify checksum before write
