@@ -1,1 +1,1 @@
-030876	2024-06-06T15:32:04	build(api): drop deprecated option alias
+030877	2024-06-06T15:35:41	feat(core): simplify state machine
