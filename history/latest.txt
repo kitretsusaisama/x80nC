@@ -1,1 +1,1 @@
-030891	2024-06-06T17:27:47	ci(docs): make shutdown idempotent
+030892	2024-06-06T17:34:15	chore(cli): add regression test for parser
