@@ -1,1 +1,1 @@
-030895	2024-06-06T18:18:47	style(cli): add retry backoff to client
+030896	2024-06-06T18:25:22	chore(api): fix incorrect default
