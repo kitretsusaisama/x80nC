@@ -1,1 +1,1 @@
-030899	2024-06-06T18:45:45	build(cli): document error codes
+030900	2024-06-06T19:02:33	docs(build): add schema version field
