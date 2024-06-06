@@ -1,1 +1,1 @@
-030887	2024-06-06T16:56:58	docs(api): clean up unused imports
+030888	2024-06-06T17:04:41	style(build): surface parse errors early
