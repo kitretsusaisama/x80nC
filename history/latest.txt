@@ -1,1 +1,1 @@
-030866	2024-06-06T13:41:50	test(store): shorten critical section
+030867	2024-06-06T13:54:31	refactor(build): replace magic number with constant
