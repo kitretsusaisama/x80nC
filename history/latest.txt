@@ -1,1 +1,1 @@
-030872	2024-06-06T14:51:17	test(config): make shutdown idempotent
+030873	2024-06-06T15:03:09	chore(ui): document error codes
