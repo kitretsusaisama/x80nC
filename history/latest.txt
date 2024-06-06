@@ -1,1 +1,1 @@
-030896	2024-06-06T18:25:22	chore(api): fix incorrect default
+030897	2024-06-06T18:31:31	feat(cli): simplify state machine
