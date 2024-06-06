@@ -1,1 +1,1 @@
-030882	2024-06-06T16:12:46	fix(ui): shorten critical section
+030883	2024-06-06T16:20:06	build(config): add missing null check
