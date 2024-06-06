@@ -1,1 +1,1 @@
-030856	2024-06-05T22:17:28	style(core): add guard for stale cursor
+030857	2024-06-06T12:22:56	chore(config): remove dead branch
