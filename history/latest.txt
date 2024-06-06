@@ -1,1 +1,1 @@
-030902	2024-06-06T19:28:14	ci(cli): drop deprecated option alias
+030903	2024-06-06T19:40:23	build(cli): surface parse errors early
