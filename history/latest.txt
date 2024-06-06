@@ -1,1 +1,1 @@
-030861	2024-06-06T12:47:56	chore(ui): add schema version field
+030862	2024-06-06T13:05:14	test(deps): add missing null check
