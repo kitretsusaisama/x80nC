@@ -1,1 +1,1 @@
-030864	2024-06-06T13:28:15	fix(build): make shutdown idempotent
+030865	2024-06-06T13:33:09	docs(build): replace magic number with constant
