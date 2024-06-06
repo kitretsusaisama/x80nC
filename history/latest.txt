@@ -1,1 +1,1 @@
-030860	2024-06-06T12:38:01	build(build): collapse duplicate helpers
+030861	2024-06-06T12:47:56	chore(ui): add schema version field
