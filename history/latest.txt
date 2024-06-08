@@ -1,1 +1,1 @@
-030926	2024-06-08T16:21:36	ci(api): pin dependency range
+030927	2024-06-08T16:28:10	perf(ui): add guard for stale cursor
