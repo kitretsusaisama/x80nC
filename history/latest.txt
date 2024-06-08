@@ -1,1 +1,1 @@
-030918	2024-06-08T14:07:02	ci(docs): split loader from parser
+030919	2024-06-08T14:11:20	chore(runtime): verify checksum before write
