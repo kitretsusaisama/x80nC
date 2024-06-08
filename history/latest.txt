@@ -1,1 +1,1 @@
-030929	2024-06-08T17:17:05	ci(api): document migration steps
+030930	2024-06-08T17:19:58	ci(ui): replace magic number with constant
