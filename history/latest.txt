@@ -1,1 +1,1 @@
-030912	2024-06-07T20:19:45	refactor(core): cache resolved config
+030913	2024-06-08T13:06:22	style(api): reduce allocation in hot loop
