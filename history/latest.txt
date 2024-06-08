@@ -1,1 +1,1 @@
-030931	2024-06-08T17:33:38	refactor(config): bound queue growth
+030932	2024-06-08T18:04:33	style(core): split loader from parser
