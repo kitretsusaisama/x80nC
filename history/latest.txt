@@ -1,1 +1,1 @@
-030927	2024-06-08T16:28:10	perf(ui): add guard for stale cursor
+030928	2024-06-08T16:47:10	refactor(core): document migration steps
