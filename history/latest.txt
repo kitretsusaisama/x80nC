@@ -1,1 +1,1 @@
-030917	2024-06-08T13:52:14	docs(core): add guard for stale cursor
+030918	2024-06-08T14:07:02	ci(docs): split loader from parser
