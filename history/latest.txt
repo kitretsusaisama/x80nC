@@ -1,1 +1,1 @@
-030932	2024-06-08T18:04:33	style(core): split loader from parser
+030933	2024-06-08T18:25:54	chore(build): batch writes before flush
