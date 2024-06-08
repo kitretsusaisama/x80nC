@@ -1,1 +1,1 @@
-030915	2024-06-08T13:18:54	perf(ui): replace magic number with constant
+030916	2024-06-08T13:46:44	chore(core): simplify state machine
