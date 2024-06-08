@@ -1,1 +1,1 @@
-030924	2024-06-08T15:59:17	fix(build): pin dependency range
+030925	2024-06-08T16:12:50	feat(build): replace magic number with constant
