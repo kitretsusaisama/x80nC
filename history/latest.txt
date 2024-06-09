@@ -1,1 +1,1 @@
-030938	2024-06-09T14:09:18	ci(runtime): fix race in init order
+030939	2024-06-09T14:25:43	refactor(runtime): move constants to module
