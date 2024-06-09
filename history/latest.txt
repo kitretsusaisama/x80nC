@@ -1,1 +1,1 @@
-030944	2024-06-09T15:55:44	test(core): split loader from parser
+030945	2024-06-09T16:26:52	feat(core): bound queue growth
