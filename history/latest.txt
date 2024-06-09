@@ -1,1 +1,1 @@
-030942	2024-06-09T15:48:48	refactor(docs): reduce allocation in hot loop
+030943	2024-06-09T15:51:10	feat(config): add missing null check
