@@ -1,1 +1,1 @@
-030950	2024-06-09T17:37:13	feat(ui): document error codes
+030951	2024-06-09T18:14:37	ci(docs): add regression test for parser
