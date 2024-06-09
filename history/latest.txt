@@ -1,1 +1,1 @@
-030940	2024-06-09T14:50:50	docs(docs): tighten input validation
+030941	2024-06-09T15:22:32	fix(core): surface parse errors early
