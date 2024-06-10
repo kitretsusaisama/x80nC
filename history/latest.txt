@@ -1,1 +1,1 @@
-030951	2024-06-09T18:14:37	ci(docs): add regression test for parser
+030952	2024-06-10T10:17:38	fix(ui): split loader from parser
