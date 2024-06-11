@@ -1,1 +1,1 @@
-030973	2024-06-11T19:43:11	chore(store): simplify state machine
+030974	2024-06-11T20:03:53	ci(ui): surface parse errors early
