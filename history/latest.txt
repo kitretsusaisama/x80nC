@@ -1,1 +1,1 @@
-030965	2024-06-11T14:13:11	refactor(cli): make shutdown idempotent
+030966	2024-06-11T14:30:44	chore(config): extract shared serializer
