@@ -1,1 +1,1 @@
-030972	2024-06-11T18:36:43	docs(core): add timeout to outbound call
+030973	2024-06-11T19:43:11	chore(store): simplify state machine
