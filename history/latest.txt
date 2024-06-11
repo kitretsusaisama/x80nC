@@ -1,1 +1,1 @@
-030961	2024-06-11T11:28:57	feat(deps): add missing null check
+030962	2024-06-11T12:21:21	test(core): add integration fixture
