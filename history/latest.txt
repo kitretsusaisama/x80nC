@@ -1,1 +1,1 @@
-030960	2024-06-11T10:04:10	test(deps): surface parse errors early
+030961	2024-06-11T11:28:57	feat(deps): add missing null check
