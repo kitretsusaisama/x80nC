@@ -1,1 +1,1 @@
-030963	2024-06-11T12:38:29	style(deps): normalise unicode input
+030964	2024-06-11T14:04:06	perf(deps): shorten critical section
