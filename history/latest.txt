@@ -1,1 +1,1 @@
-030968	2024-06-11T15:41:57	ci(build): reduce allocation in hot loop
+030969	2024-06-11T17:08:56	style(api): cache resolved config
