@@ -1,1 +1,1 @@
-030977	2024-06-12T14:05:17	perf(store): add guard for stale cursor
+030978	2024-06-12T15:03:35	style(core): guard against empty payload
