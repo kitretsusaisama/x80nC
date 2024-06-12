@@ -1,1 +1,1 @@
-030976	2024-06-12T10:25:50	chore(api): tighten input validation
+030977	2024-06-12T14:05:17	perf(store): add guard for stale cursor
