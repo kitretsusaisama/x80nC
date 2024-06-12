@@ -1,1 +1,1 @@
-030978	2024-06-12T15:03:35	style(core): guard against empty payload
+030979	2024-06-12T15:11:48	chore(docs): make shutdown idempotent
