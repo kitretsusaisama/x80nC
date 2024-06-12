@@ -1,1 +1,1 @@
-030975	2024-06-11T21:31:06	style(api): add compat shim
+030976	2024-06-12T10:25:50	chore(api): tighten input validation
