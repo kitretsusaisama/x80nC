@@ -1,1 +1,1 @@
-031002	2024-06-13T20:15:42	fix(docs): fix race in init order
+031003	2024-06-13T20:41:28	perf(build): add missing null check
