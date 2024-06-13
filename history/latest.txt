@@ -1,1 +1,1 @@
-031001	2024-06-13T19:30:20	docs(config): pin dependency range
+031002	2024-06-13T20:15:42	fix(docs): fix race in init order
