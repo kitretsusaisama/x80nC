@@ -1,1 +1,1 @@
-030983	2024-06-13T11:42:45	style(core): reduce allocation in hot loop
+030984	2024-06-13T11:58:29	docs(api): tighten input validation
