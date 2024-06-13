@@ -1,1 +1,1 @@
-030982	2024-06-13T11:29:36	chore(docs): cache resolved config
+030983	2024-06-13T11:42:45	style(core): reduce allocation in hot loop
