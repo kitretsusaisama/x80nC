@@ -1,1 +1,1 @@
-030998	2024-06-13T18:24:25	perf(api): add missing null check
+030999	2024-06-13T18:42:54	style(store): verify checksum before write
