@@ -1,1 +1,1 @@
-030995	2024-06-13T16:52:15	refactor(config): normalise unicode input
+030996	2024-06-13T17:18:14	build(config): reduce allocation in hot loop
