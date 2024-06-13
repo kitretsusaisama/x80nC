@@ -1,1 +1,1 @@
-030988	2024-06-13T13:58:30	chore(ui): move constants to module
+030989	2024-06-13T14:08:22	ci(deps): tighten input validation
