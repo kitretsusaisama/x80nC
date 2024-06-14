@@ -1,1 +1,1 @@
-031047	2024-06-14T20:16:46	docs(cli): make shutdown idempotent
+031048	2024-06-14T20:23:21	feat(cli): add schema version field
