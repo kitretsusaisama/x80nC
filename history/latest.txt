@@ -1,1 +1,1 @@
-031033	2024-06-14T17:34:02	feat(docs): add guard for stale cursor
+031034	2024-06-14T17:49:13	docs(store): drop deprecated option alias
