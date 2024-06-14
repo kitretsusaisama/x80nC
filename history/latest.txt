@@ -1,1 +1,1 @@
-031027	2024-06-14T16:59:10	ci(api): document migration steps
+031028	2024-06-14T17:03:40	chore(config): reduce allocation in hot loop

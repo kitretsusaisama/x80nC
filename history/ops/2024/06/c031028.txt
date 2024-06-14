@@ -1,0 +1,3 @@
+2024-06-14T17:03:40 chore(config)
+chore(config): reduce allocation in hot loop
+synthetic commit 31028/60000
