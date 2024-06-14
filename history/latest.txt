@@ -1,1 +1,1 @@
-031046	2024-06-14T20:07:36	perf(api): avoid double close
+031047	2024-06-14T20:16:46	docs(cli): make shutdown idempotent
