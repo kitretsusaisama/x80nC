@@ -1,1 +1,1 @@
-031003	2024-06-13T20:41:28	perf(build): add missing null check
+031004	2024-06-14T13:17:53	chore(cli): cache resolved config
