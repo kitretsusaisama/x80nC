@@ -1,1 +1,1 @@
-031039	2024-06-14T18:44:53	style(ui): avoid double close
+031040	2024-06-14T18:56:28	refactor(ui): add structured log fields
