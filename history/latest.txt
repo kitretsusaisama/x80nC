@@ -1,1 +1,1 @@
-031015	2024-06-14T15:15:25	perf(docs): drop deprecated option alias
+031016	2024-06-14T15:16:10	fix(api): guard against empty payload
