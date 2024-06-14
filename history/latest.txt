@@ -1,1 +1,1 @@
-031013	2024-06-14T14:54:50	test(config): add missing null check
+031014	2024-06-14T15:12:33	docs(store): align naming with spec
