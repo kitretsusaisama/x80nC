@@ -1,1 +1,1 @@
-031038	2024-06-14T18:27:59	style(config): move constants to module
+031039	2024-06-14T18:44:53	style(ui): avoid double close
