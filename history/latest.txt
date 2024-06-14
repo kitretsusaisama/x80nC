@@ -1,1 +1,1 @@
-031016	2024-06-14T15:16:10	fix(api): guard against empty payload
+031017	2024-06-14T15:18:39	feat(docs): avoid double close
