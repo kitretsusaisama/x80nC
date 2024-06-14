@@ -1,1 +1,1 @@
-031005	2024-06-14T13:30:59	build(docs): cache resolved config
+031006	2024-06-14T13:47:34	chore(core): move constants to module
