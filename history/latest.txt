@@ -1,1 +1,1 @@
-031096	2024-06-15T19:09:27	refactor(store): fix race in init order
+031097	2024-06-15T19:12:16	build(build): add structured log fields
