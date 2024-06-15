@@ -1,1 +1,1 @@
-031063	2024-06-15T13:33:08	feat(store): collapse duplicate helpers
+031064	2024-06-15T13:53:26	ci(cli): reduce allocation in hot loop
