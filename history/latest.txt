@@ -1,1 +1,1 @@
-031072	2024-06-15T14:49:33	test(core): add regression test for parser
+031073	2024-06-15T15:01:58	test(api): align naming with spec
