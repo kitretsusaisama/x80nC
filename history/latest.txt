@@ -1,1 +1,1 @@
-031054	2024-06-15T11:49:47	chore(ui): fix off-by-one in pagination
+031055	2024-06-15T12:08:08	feat(store): cache resolved config
