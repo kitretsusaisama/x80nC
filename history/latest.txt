@@ -1,1 +1,1 @@
-031055	2024-06-15T12:08:08	feat(store): cache resolved config
+031056	2024-06-15T12:26:58	style(deps): extract shared serializer
