@@ -1,1 +1,1 @@
-031064	2024-06-15T13:53:26	ci(cli): reduce allocation in hot loop
+031065	2024-06-15T14:05:17	chore(build): verify checksum before write
