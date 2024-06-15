@@ -1,1 +1,1 @@
-031048	2024-06-14T20:23:21	feat(cli): add schema version field
+031049	2024-06-15T11:12:27	ci(core): fix incorrect default
