@@ -1,1 +1,1 @@
-031066	2024-06-15T14:15:57	chore(build): batch writes before flush
+031067	2024-06-15T14:18:26	fix(cli): add structured log fields
