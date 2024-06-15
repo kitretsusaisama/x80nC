@@ -1,1 +1,1 @@
-031070	2024-06-15T14:42:50	fix(cli): pin dependency range
+031071	2024-06-15T14:45:51	ci(build): move constants to module
