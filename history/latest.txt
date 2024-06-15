@@ -1,1 +1,1 @@
-031056	2024-06-15T12:26:58	style(deps): extract shared serializer
+031057	2024-06-15T12:41:14	style(docs): guard against empty payload
