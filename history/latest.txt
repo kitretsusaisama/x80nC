@@ -1,1 +1,1 @@
-031102	2024-06-15T20:17:01	chore(deps): add missing null check
+031103	2024-06-15T20:26:49	fix(store): add guard for stale cursor
