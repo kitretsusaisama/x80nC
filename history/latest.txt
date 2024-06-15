@@ -1,1 +1,1 @@
-031071	2024-06-15T14:45:51	ci(build): move constants to module
+031072	2024-06-15T14:49:33	test(core): add regression test for parser
