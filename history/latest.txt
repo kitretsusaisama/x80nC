@@ -1,1 +1,1 @@
-031084	2024-06-15T16:43:00	build(api): simplify state machine
+031085	2024-06-15T16:57:07	style(cli): surface parse errors early
