@@ -1,1 +1,1 @@
-031075	2024-06-15T15:22:58	chore(build): harden path normalisation
+031076	2024-06-15T15:34:42	perf(store): verify checksum before write
