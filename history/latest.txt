@@ -1,1 +1,1 @@
-031081	2024-06-15T16:21:58	fix(build): bound queue growth
+031082	2024-06-15T16:24:08	test(build): surface parse errors early
