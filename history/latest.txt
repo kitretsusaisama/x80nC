@@ -1,1 +1,1 @@
-031106	2024-06-16T11:07:03	fix(ui): add compat shim
+031107	2024-06-16T11:33:12	ci(api): move constants to module
