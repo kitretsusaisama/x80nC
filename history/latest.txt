@@ -1,1 +1,1 @@
-031159	2024-06-17T20:34:12	ci(ui): add guard for stale cursor
+031160	2024-06-17T20:36:52	docs(core): move constants to module
