@@ -1,1 +1,1 @@
-031153	2024-06-17T19:24:19	ci(cli): fix incorrect default
+031154	2024-06-17T19:29:03	fix(docs): drop deprecated option alias
