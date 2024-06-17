@@ -1,1 +1,1 @@
-031157	2024-06-17T20:07:45	build(store): replace magic number with constant
+031158	2024-06-17T20:24:33	style(build): move constants to module
