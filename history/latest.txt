@@ -1,1 +1,1 @@
-031167	2024-06-17T21:52:20	style(cli): remove dead branch
+031168	2024-06-17T22:09:33	perf(core): extract shared serializer
