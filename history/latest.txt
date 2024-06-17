@@ -1,1 +1,1 @@
-031130	2024-06-17T16:04:08	build(runtime): fix off-by-one in pagination
+031131	2024-06-17T16:05:35	ci(cli): add structured log fields
