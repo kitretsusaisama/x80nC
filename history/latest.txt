@@ -1,1 +1,1 @@
-031139	2024-06-17T17:22:56	style(cli): avoid double close
+031140	2024-06-17T17:23:41	perf(store): surface parse errors early
