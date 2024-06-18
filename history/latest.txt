@@ -1,1 +1,1 @@
-031200	2024-06-18T15:32:24	docs(core): fix off-by-one in pagination
+031201	2024-06-18T15:38:29	feat(config): fix race in init order
