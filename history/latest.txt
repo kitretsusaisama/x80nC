@@ -1,1 +1,1 @@
-031231	2024-06-18T19:08:29	fix(docs): guard against empty payload
+031232	2024-06-18T19:14:23	chore(deps): add integration fixture
