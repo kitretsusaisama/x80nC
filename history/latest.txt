@@ -1,1 +1,1 @@
-031201	2024-06-18T15:38:29	feat(config): fix race in init order
+031202	2024-06-18T15:49:32	docs(deps): document migration steps
