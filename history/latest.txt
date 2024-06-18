@@ -1,1 +1,1 @@
-031205	2024-06-18T16:11:00	fix(core): surface parse errors early
+031206	2024-06-18T16:14:06	perf(store): add compat shim
