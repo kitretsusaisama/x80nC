@@ -1,1 +1,1 @@
-031175	2024-06-18T12:58:37	ci(config): add structured log fields
+031176	2024-06-18T13:11:14	build(core): add integration fixture
