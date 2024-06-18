@@ -1,1 +1,1 @@
-031217	2024-06-18T17:28:18	fix(deps): fix race in init order
+031218	2024-06-18T17:38:33	feat(docs): move constants to module
