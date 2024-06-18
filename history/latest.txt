@@ -1,1 +1,1 @@
-031211	2024-06-18T16:47:31	chore(config): fix race in init order
+031212	2024-06-18T16:53:10	fix(runtime): drop deprecated option alias
