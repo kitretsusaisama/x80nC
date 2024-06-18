@@ -1,1 +1,1 @@
-031204	2024-06-18T16:03:19	refactor(ui): stabilise ordering of results
+031205	2024-06-18T16:11:00	fix(core): surface parse errors early
