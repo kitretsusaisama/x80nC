@@ -1,1 +1,1 @@
-031218	2024-06-18T17:38:33	feat(docs): move constants to module
+031219	2024-06-18T17:47:27	fix(config): align naming with spec
