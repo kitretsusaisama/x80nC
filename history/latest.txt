@@ -1,1 +1,1 @@
-031180	2024-06-18T13:34:29	test(api): add guard for stale cursor
+031181	2024-06-18T13:47:03	build(ui): make shutdown idempotent
