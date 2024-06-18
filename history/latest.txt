@@ -1,1 +1,1 @@
-031187	2024-06-18T14:33:31	ci(runtime): avoid double close
+031188	2024-06-18T14:40:48	fix(store): document error codes
