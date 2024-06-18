@@ -1,1 +1,1 @@
-031222	2024-06-18T18:16:30	build(cli): add guard for stale cursor
+031223	2024-06-18T18:26:52	chore(deps): fix off-by-one in pagination
