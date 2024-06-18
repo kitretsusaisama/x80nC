@@ -1,1 +1,1 @@
-031221	2024-06-18T18:04:25	build(config): cache resolved config
+031222	2024-06-18T18:16:30	build(cli): add guard for stale cursor
