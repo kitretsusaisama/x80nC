@@ -1,1 +1,1 @@
-031247	2024-06-20T14:47:17	build(core): split loader from parser
+031248	2024-06-20T15:52:49	feat(cli): guard against empty payload
