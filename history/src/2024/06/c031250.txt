@@ -1,0 +1,3 @@
+2024-06-20T17:37:58 feat(cli)
+feat(cli): add missing null check
+synthetic commit 31250/60000
