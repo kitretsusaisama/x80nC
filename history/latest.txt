@@ -1,1 +1,1 @@
-031250	2024-06-20T17:37:58	feat(cli): add missing null check
+031251	2024-06-20T18:34:04	docs(docs): fix incorrect default
