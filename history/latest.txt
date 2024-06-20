@@ -1,1 +1,1 @@
-031243	2024-06-20T11:44:57	ci(cli): add schema version field
+031244	2024-06-20T12:39:41	perf(build): add retry backoff to client
