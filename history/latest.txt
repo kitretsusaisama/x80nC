@@ -1,1 +1,1 @@
-031252	2024-06-20T18:38:01	feat(build): add compat shim
+031253	2024-06-20T19:10:10	fix(deps): guard against empty payload
