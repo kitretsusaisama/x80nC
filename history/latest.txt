@@ -1,1 +1,1 @@
-031242	2024-06-20T11:40:57	build(build): cache resolved config
+031243	2024-06-20T11:44:57	ci(cli): add schema version field
