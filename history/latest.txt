@@ -1,1 +1,1 @@
-031246	2024-06-20T14:19:23	chore(docs): pin dependency range
+031247	2024-06-20T14:47:17	build(core): split loader from parser
