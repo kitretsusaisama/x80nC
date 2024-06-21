@@ -1,1 +1,1 @@
-031258	2024-06-21T10:15:24	perf(runtime): fix off-by-one in pagination
+031259	2024-06-21T10:44:56	feat(cli): add regression test for parser
