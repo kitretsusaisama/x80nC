@@ -1,1 +1,1 @@
-031260	2024-06-21T10:53:06	test(ui): move constants to module
+031261	2024-06-21T11:29:18	feat(ui): avoid double close
