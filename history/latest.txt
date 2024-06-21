@@ -1,1 +1,1 @@
-031279	2024-06-21T17:20:55	feat(config): tighten input validation
+031280	2024-06-21T17:49:28	fix(deps): drop deprecated option alias
