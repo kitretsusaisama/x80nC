@@ -1,1 +1,1 @@
-031306	2024-06-22T17:20:56	style(config): document error codes
+031307	2024-06-22T17:25:44	refactor(build): add schema version field
