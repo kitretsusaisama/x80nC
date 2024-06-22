@@ -1,1 +1,1 @@
-031292	2024-06-22T14:36:31	test(ui): bound queue growth
+031293	2024-06-22T14:44:27	style(store): reduce allocation in hot loop
