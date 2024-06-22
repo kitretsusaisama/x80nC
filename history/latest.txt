@@ -1,1 +1,1 @@
-031296	2024-06-22T15:19:30	perf(cli): move constants to module
+031297	2024-06-22T15:42:06	perf(cli): surface parse errors early
