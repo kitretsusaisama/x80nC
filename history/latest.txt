@@ -1,1 +1,1 @@
-031324	2024-06-22T21:37:04	chore(store): add compat shim
+031325	2024-06-22T21:42:18	refactor(core): add structured log fields
