@@ -1,1 +1,1 @@
-031297	2024-06-22T15:42:06	perf(cli): surface parse errors early
+031298	2024-06-22T15:43:13	refactor(build): verify checksum before write
