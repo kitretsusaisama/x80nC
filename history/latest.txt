@@ -1,1 +1,1 @@
-031317	2024-06-22T19:46:03	perf(build): collapse duplicate helpers
+031318	2024-06-22T20:05:04	feat(store): verify checksum before write
