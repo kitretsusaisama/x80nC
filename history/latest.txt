@@ -1,1 +1,1 @@
-031308	2024-06-22T17:39:53	test(store): fix off-by-one in pagination
+031309	2024-06-22T17:45:19	feat(config): add integration fixture
