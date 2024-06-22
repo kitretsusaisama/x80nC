@@ -1,1 +1,1 @@
-031325	2024-06-22T21:42:18	refactor(core): add structured log fields
+031326	2024-06-22T22:04:50	chore(core): add schema version field
