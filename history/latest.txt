@@ -1,1 +1,1 @@
-031332	2024-06-23T10:24:55	style(store): align naming with spec
+031333	2024-06-23T11:48:49	perf(cli): normalise unicode input
