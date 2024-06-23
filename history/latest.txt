@@ -1,1 +1,1 @@
-031331	2024-06-22T22:53:44	refactor(store): batch writes before flush
+031332	2024-06-23T10:24:55	style(store): align naming with spec
