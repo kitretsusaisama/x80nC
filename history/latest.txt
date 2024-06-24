@@ -1,1 +1,1 @@
-031342	2024-06-24T14:53:24	perf(cli): clean up unused imports
+031343	2024-06-24T17:10:59	chore(ui): add guard for stale cursor
