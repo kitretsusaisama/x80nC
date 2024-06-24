@@ -1,1 +1,1 @@
-031340	2024-06-24T12:00:13	docs(api): harden path normalisation
+031341	2024-06-24T13:58:28	refactor(ui): pin dependency range
