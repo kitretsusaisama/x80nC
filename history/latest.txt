@@ -1,1 +1,1 @@
-031338	2024-06-24T09:27:59	test(build): shorten critical section
+031339	2024-06-24T11:20:25	style(build): replace magic number with constant
