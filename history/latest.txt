@@ -1,1 +1,1 @@
-031385	2024-06-25T18:45:30	test(deps): batch writes before flush
+031386	2024-06-25T18:51:18	feat(ui): extract shared serializer
