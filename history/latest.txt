@@ -1,1 +1,1 @@
-031346	2024-06-25T12:33:50	ci(ui): avoid double close
+031347	2024-06-25T12:39:24	build(store): align naming with spec
