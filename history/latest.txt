@@ -1,1 +1,1 @@
-031366	2024-06-25T15:47:32	docs(core): add compat shim
+031367	2024-06-25T16:00:10	ci(api): surface parse errors early
