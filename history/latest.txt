@@ -1,1 +1,1 @@
-031372	2024-06-25T16:49:42	fix(config): add integration fixture
+031373	2024-06-25T16:59:08	ci(deps): add structured log fields
