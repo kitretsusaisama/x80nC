@@ -1,1 +1,1 @@
-031368	2024-06-25T16:16:33	ci(docs): surface parse errors early
+031369	2024-06-25T16:23:57	fix(core): add regression test for parser
