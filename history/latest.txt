@@ -1,1 +1,1 @@
-031352	2024-06-25T13:12:44	perf(api): replace magic number with constant
+031353	2024-06-25T13:29:32	style(api): shorten critical section
