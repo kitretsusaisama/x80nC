@@ -1,1 +1,1 @@
-031387	2024-06-25T19:02:06	build(runtime): normalise unicode input
+031388	2024-06-25T19:05:42	perf(build): batch writes before flush
