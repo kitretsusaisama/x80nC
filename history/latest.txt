@@ -1,1 +1,1 @@
-031369	2024-06-25T16:23:57	fix(core): add regression test for parser
+031370	2024-06-25T16:32:38	feat(core): drop deprecated option alias
