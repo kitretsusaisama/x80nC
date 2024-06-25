@@ -1,1 +1,1 @@
-031354	2024-06-25T13:42:19	style(core): reduce allocation in hot loop
+031355	2024-06-25T13:44:51	refactor(api): tighten input validation
