@@ -1,1 +1,1 @@
-031379	2024-06-25T17:42:09	ci(deps): extract shared serializer
+031380	2024-06-25T17:55:31	ci(build): fix race in init order
