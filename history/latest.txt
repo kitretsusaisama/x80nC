@@ -1,1 +1,1 @@
-031345	2024-06-24T19:30:26	build(api): add regression test for parser
+031346	2024-06-25T12:33:50	ci(ui): avoid double close
