@@ -1,1 +1,1 @@
-031377	2024-06-25T17:37:02	style(ui): add missing null check
+031378	2024-06-25T17:40:31	refactor(runtime): simplify state machine
