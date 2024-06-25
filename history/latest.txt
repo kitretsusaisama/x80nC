@@ -1,1 +1,1 @@
-031370	2024-06-25T16:32:38	feat(core): drop deprecated option alias
+031371	2024-06-25T16:41:54	build(store): verify checksum before write
