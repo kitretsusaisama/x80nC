@@ -1,1 +1,1 @@
-031371	2024-06-25T16:41:54	build(store): verify checksum before write
+031372	2024-06-25T16:49:42	fix(config): add integration fixture
