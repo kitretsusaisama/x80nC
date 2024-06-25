@@ -1,1 +1,1 @@
-031374	2024-06-25T17:11:02	fix(docs): collapse duplicate helpers
+031375	2024-06-25T17:19:52	refactor(deps): add guard for stale cursor
