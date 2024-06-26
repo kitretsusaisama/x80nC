@@ -1,1 +1,1 @@
-031390	2024-06-26T09:06:17	build(build): move constants to module
+031391	2024-06-26T09:20:29	ci(config): align naming with spec
