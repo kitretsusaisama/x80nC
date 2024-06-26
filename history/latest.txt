@@ -1,1 +1,1 @@
-031413	2024-06-26T14:39:06	refactor(store): shorten critical section
+031414	2024-06-26T14:42:22	refactor(runtime): extract shared serializer
