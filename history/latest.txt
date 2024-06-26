@@ -1,1 +1,1 @@
-031427	2024-06-26T17:12:35	ci(config): fix incorrect default
+031428	2024-06-26T17:19:57	build(ui): simplify state machine
