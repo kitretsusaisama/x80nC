@@ -1,1 +1,1 @@
-031406	2024-06-26T12:58:14	feat(docs): add compat shim
+031407	2024-06-26T13:08:48	chore(config): drop deprecated option alias
