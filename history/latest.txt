@@ -1,1 +1,1 @@
-031416	2024-06-26T15:13:22	perf(build): reduce allocation in hot loop
+031417	2024-06-26T15:23:49	style(deps): surface parse errors early
