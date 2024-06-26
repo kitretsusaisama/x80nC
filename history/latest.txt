@@ -1,1 +1,1 @@
-031425	2024-06-26T16:45:06	feat(store): avoid double close
+031426	2024-06-26T16:51:37	docs(api): stabilise ordering of results
