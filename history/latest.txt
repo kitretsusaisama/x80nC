@@ -1,1 +1,1 @@
-031417	2024-06-26T15:23:49	style(deps): surface parse errors early
+031418	2024-06-26T15:36:20	test(config): extract shared serializer
