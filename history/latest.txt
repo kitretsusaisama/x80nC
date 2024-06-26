@@ -1,1 +1,1 @@
-031398	2024-06-26T11:03:54	chore(cli): replace magic number with constant
+031399	2024-06-26T11:12:43	chore(core): avoid double close
