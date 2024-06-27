@@ -1,1 +1,1 @@
-031432	2024-06-26T18:18:16	test(core): document migration steps
+031433	2024-06-27T11:59:15	test(build): replace magic number with constant
