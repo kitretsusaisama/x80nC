@@ -1,1 +1,1 @@
-031435	2024-06-27T16:16:25	refactor(api): collapse duplicate helpers
+031436	2024-06-27T16:45:05	ci(ui): verify checksum before write
