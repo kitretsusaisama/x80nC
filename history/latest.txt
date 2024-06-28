@@ -1,1 +1,1 @@
-031469	2024-06-28T16:08:35	chore(deps): simplify state machine
+031470	2024-06-28T16:20:35	feat(store): collapse duplicate helpers
