@@ -1,1 +1,1 @@
-031465	2024-06-28T15:50:00	feat(core): add compat shim
+031466	2024-06-28T15:51:57	chore(ui): add missing null check
