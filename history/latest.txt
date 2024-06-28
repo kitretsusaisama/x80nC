@@ -1,1 +1,1 @@
-031459	2024-06-28T15:19:48	fix(cli): cache resolved config
+031460	2024-06-28T15:24:54	fix(store): reduce allocation in hot loop
