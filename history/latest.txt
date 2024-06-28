@@ -1,1 +1,1 @@
-031474	2024-06-28T16:50:51	chore(config): reduce allocation in hot loop
+031475	2024-06-28T16:57:20	perf(config): avoid double close
