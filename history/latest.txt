@@ -1,1 +1,1 @@
-031456	2024-06-28T14:49:04	refactor(build): add missing null check
+031457	2024-06-28T15:00:23	ci(api): reduce allocation in hot loop
