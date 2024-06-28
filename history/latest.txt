@@ -1,1 +1,1 @@
-031471	2024-06-28T16:29:20	feat(config): extract shared serializer
+031472	2024-06-28T16:37:29	ci(core): replace magic number with constant
