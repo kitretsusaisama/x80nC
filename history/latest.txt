@@ -1,1 +1,1 @@
-031470	2024-06-28T16:20:35	feat(store): collapse duplicate helpers
+031471	2024-06-28T16:29:20	feat(config): extract shared serializer
