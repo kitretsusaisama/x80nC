@@ -1,1 +1,1 @@
-031460	2024-06-28T15:24:54	fix(store): reduce allocation in hot loop
+031461	2024-06-28T15:27:07	chore(runtime): make shutdown idempotent
