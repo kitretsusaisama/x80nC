@@ -1,1 +1,1 @@
-031464	2024-06-28T15:47:42	build(api): move constants to module
+031465	2024-06-28T15:50:00	feat(core): add compat shim
