@@ -1,1 +1,1 @@
-031473	2024-06-28T16:40:07	build(build): tighten input validation
+031474	2024-06-28T16:50:51	chore(config): reduce allocation in hot loop
