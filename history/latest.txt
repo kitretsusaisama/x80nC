@@ -1,1 +1,1 @@
-031484	2024-06-28T18:07:02	docs(api): extract shared serializer
+031485	2024-06-28T18:14:25	perf(ui): drop deprecated option alias
