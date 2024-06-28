@@ -1,1 +1,1 @@
-031444	2024-06-28T13:33:38	perf(config): document migration steps
+031445	2024-06-28T13:36:42	refactor(core): simplify state machine
