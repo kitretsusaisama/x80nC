@@ -1,1 +1,1 @@
-031451	2024-06-28T14:10:10	chore(store): add bench for sort path
+031452	2024-06-28T14:19:53	fix(deps): verify checksum before write
