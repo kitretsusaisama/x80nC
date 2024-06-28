@@ -1,1 +1,1 @@
-031485	2024-06-28T18:14:25	perf(ui): drop deprecated option alias
+031486	2024-06-28T18:25:13	chore(cli): bound queue growth
