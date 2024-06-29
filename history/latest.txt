@@ -1,1 +1,1 @@
-031493	2024-06-29T12:29:36	build(store): fix incorrect default
+031494	2024-06-29T12:49:46	ci(api): drop deprecated option alias
