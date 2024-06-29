@@ -1,1 +1,1 @@
-031500	2024-06-29T16:47:02	fix(store): document error codes
+031501	2024-06-29T17:11:53	ci(deps): make shutdown idempotent
