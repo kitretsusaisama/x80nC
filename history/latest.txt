@@ -1,1 +1,1 @@
-031495	2024-06-29T13:13:49	style(cli): add retry backoff to client
+031496	2024-06-29T14:08:31	feat(deps): verify checksum before write
