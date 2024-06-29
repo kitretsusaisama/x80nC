@@ -1,1 +1,1 @@
-031496	2024-06-29T14:08:31	feat(deps): verify checksum before write
+031497	2024-06-29T14:38:11	docs(cli): add structured log fields
