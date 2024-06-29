@@ -1,1 +1,1 @@
-031492	2024-06-29T12:21:56	ci(config): add guard for stale cursor
+031493	2024-06-29T12:29:36	build(store): fix incorrect default
