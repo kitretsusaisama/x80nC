@@ -1,0 +1,3 @@
+2024-07-01T10:36:41 ci(ui)
+ci(ui): make shutdown idempotent
+synthetic commit 31520/60000
