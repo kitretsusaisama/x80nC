@@ -1,1 +1,1 @@
-031562	2024-07-01T16:49:09	feat(build): align naming with spec
+031563	2024-07-01T17:01:03	refactor(deps): surface parse errors early
