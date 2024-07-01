@@ -1,1 +1,1 @@
-031554	2024-07-01T15:56:59	test(store): collapse duplicate helpers
+031555	2024-07-01T16:00:03	perf(core): shorten critical section
