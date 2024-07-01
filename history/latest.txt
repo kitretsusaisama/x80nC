@@ -1,1 +1,1 @@
-031525	2024-07-01T11:29:36	docs(core): simplify state machine
+031526	2024-07-01T11:38:02	feat(runtime): add structured log fields
