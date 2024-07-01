@@ -1,1 +1,1 @@
-031536	2024-07-01T13:08:28	ci(api): guard against empty payload
+031537	2024-07-01T13:24:15	feat(core): avoid double close
