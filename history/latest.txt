@@ -1,1 +1,1 @@
-031532	2024-07-01T12:24:17	refactor(core): fix race in init order
+031533	2024-07-01T12:35:27	chore(docs): drop deprecated option alias
