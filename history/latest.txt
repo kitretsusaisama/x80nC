@@ -1,1 +1,1 @@
-031547	2024-07-01T14:46:18	feat(deps): cache resolved config
+031548	2024-07-01T14:57:56	perf(store): verify checksum before write
