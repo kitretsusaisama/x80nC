@@ -1,1 +1,1 @@
-031537	2024-07-01T13:24:15	feat(core): avoid double close
+031538	2024-07-01T13:31:24	style(cli): add schema version field
