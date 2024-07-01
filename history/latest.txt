@@ -1,1 +1,1 @@
-031574	2024-07-01T18:32:49	docs(cli): add guard for stale cursor
+031575	2024-07-01T18:46:21	style(api): document error codes
