@@ -1,1 +1,1 @@
-031583	2024-07-01T19:59:44	refactor(build): fix off-by-one in pagination
+031584	2024-07-01T20:07:33	chore(docs): avoid double close
