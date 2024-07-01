@@ -1,1 +1,1 @@
-031529	2024-07-01T11:51:14	ci(config): add timeout to outbound call
+031530	2024-07-01T11:56:52	chore(build): shorten critical section
