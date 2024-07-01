@@ -1,1 +1,1 @@
-031545	2024-07-01T14:26:25	fix(build): remove dead branch
+031546	2024-07-01T14:33:46	ci(store): align naming with spec
