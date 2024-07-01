@@ -1,1 +1,1 @@
-031563	2024-07-01T17:01:03	refactor(deps): surface parse errors early
+031564	2024-07-01T17:07:51	perf(config): add guard for stale cursor
