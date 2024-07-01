@@ -1,1 +1,1 @@
-031571	2024-07-01T18:19:15	test(api): add structured log fields
+031572	2024-07-01T18:25:08	style(store): surface parse errors early
