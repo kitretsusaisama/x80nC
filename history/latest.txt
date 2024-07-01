@@ -1,1 +1,1 @@
-031546	2024-07-01T14:33:46	ci(store): align naming with spec
+031547	2024-07-01T14:46:18	feat(deps): cache resolved config
