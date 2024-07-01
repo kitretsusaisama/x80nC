@@ -1,1 +1,1 @@
-031579	2024-07-01T19:05:14	feat(api): add schema version field
+031580	2024-07-01T19:20:17	style(ui): fix race in init order
