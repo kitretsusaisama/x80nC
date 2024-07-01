@@ -1,1 +1,1 @@
-031561	2024-07-01T16:45:19	fix(deps): add missing null check
+031562	2024-07-01T16:49:09	feat(build): align naming with spec
