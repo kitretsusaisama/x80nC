@@ -1,1 +1,1 @@
-031552	2024-07-01T15:34:52	ci(config): batch writes before flush
+031553	2024-07-01T15:46:25	chore(cli): avoid double close
