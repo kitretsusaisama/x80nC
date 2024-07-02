@@ -1,1 +1,1 @@
-031590	2024-07-02T13:01:12	feat(deps): add schema version field
+031591	2024-07-02T13:11:24	ci(runtime): add integration fixture
