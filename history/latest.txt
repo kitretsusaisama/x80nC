@@ -1,1 +1,1 @@
-031592	2024-07-02T13:15:29	feat(cli): align naming with spec
+031593	2024-07-02T13:16:16	docs(build): add retry backoff to client
