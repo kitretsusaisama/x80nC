@@ -1,1 +1,1 @@
-031595	2024-07-02T13:35:28	test(docs): fix race in init order
+031596	2024-07-02T13:50:15	feat(core): add missing null check
