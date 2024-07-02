@@ -1,1 +1,1 @@
-031615	2024-07-02T16:30:20	test(cli): fix off-by-one in pagination
+031616	2024-07-02T16:42:45	refactor(api): add structured log fields
