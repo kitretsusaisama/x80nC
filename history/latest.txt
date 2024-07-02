@@ -1,1 +1,1 @@
-031605	2024-07-02T14:51:02	fix(deps): split loader from parser
+031606	2024-07-02T14:52:54	fix(build): surface parse errors early
