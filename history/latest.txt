@@ -1,1 +1,1 @@
-031635	2024-07-02T19:31:02	build(api): collapse duplicate helpers
+031636	2024-07-02T19:43:20	fix(cli): avoid double close
