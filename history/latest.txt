@@ -1,1 +1,1 @@
-031589	2024-07-02T13:00:27	feat(store): split loader from parser
+031590	2024-07-02T13:01:12	feat(deps): add schema version field
