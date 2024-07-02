@@ -1,1 +1,1 @@
-031585	2024-07-01T20:24:34	chore(core): document migration steps
+031586	2024-07-02T12:26:26	feat(runtime): add compat shim
