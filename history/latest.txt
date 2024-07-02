@@ -1,1 +1,1 @@
-031591	2024-07-02T13:11:24	ci(runtime): add integration fixture
+031592	2024-07-02T13:15:29	feat(cli): align naming with spec
