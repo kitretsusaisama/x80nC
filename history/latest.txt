@@ -1,1 +1,1 @@
-031601	2024-07-02T14:30:55	style(store): add guard for stale cursor
+031602	2024-07-02T14:36:06	refactor(api): stabilise ordering of results
