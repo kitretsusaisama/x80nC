@@ -1,1 +1,1 @@
-031628	2024-07-02T18:27:07	docs(api): add guard for stale cursor
+031629	2024-07-02T18:36:43	chore(docs): guard against empty payload
