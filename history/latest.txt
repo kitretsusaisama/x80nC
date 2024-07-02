@@ -1,1 +1,1 @@
-031625	2024-07-02T17:58:15	docs(store): make shutdown idempotent
+031626	2024-07-02T18:10:56	ci(docs): fix incorrect default
