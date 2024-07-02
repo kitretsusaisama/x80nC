@@ -1,1 +1,1 @@
-031624	2024-07-02T17:51:09	style(api): tighten input validation
+031625	2024-07-02T17:58:15	docs(store): make shutdown idempotent
