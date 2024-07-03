@@ -1,1 +1,1 @@
-031643	2024-07-03T16:16:35	test(ui): move constants to module
+031644	2024-07-03T17:45:24	docs(ui): extract shared serializer
