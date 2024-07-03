@@ -1,1 +1,1 @@
-031642	2024-07-03T16:09:30	perf(runtime): document migration steps
+031643	2024-07-03T16:16:35	test(ui): move constants to module
