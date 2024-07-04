@@ -1,1 +1,1 @@
-031648	2024-07-04T14:38:02	fix(deps): replace magic number with constant
+031649	2024-07-04T14:50:32	docs(cli): add schema version field
