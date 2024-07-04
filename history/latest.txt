@@ -1,1 +1,1 @@
-031646	2024-07-04T13:21:39	refactor(api): document error codes
+031647	2024-07-04T14:14:40	feat(store): avoid double close
