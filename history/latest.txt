@@ -1,1 +1,1 @@
-031653	2024-07-04T16:49:05	test(cli): document migration steps
+031654	2024-07-04T17:38:00	chore(store): split loader from parser
