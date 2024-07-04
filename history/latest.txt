@@ -1,1 +1,1 @@
-031647	2024-07-04T14:14:40	feat(store): avoid double close
+031648	2024-07-04T14:38:02	fix(deps): replace magic number with constant
