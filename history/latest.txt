@@ -1,1 +1,1 @@
-031663	2024-07-05T17:41:54	perf(config): make shutdown idempotent
+031664	2024-07-05T18:23:43	refactor(cli): add compat shim
