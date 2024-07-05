@@ -1,1 +1,1 @@
-031659	2024-07-05T12:02:05	refactor(docs): simplify state machine
+031660	2024-07-05T12:53:15	fix(ui): move constants to module
