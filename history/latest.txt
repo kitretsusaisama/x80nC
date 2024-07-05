@@ -1,1 +1,1 @@
-031657	2024-07-04T18:54:49	build(api): add integration fixture
+031658	2024-07-05T11:04:01	chore(api): batch writes before flush
