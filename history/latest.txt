@@ -1,1 +1,1 @@
-031658	2024-07-05T11:04:01	chore(api): batch writes before flush
+031659	2024-07-05T12:02:05	refactor(docs): simplify state machine
