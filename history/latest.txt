@@ -1,1 +1,1 @@
-031664	2024-07-05T18:23:43	refactor(cli): add compat shim
+031665	2024-07-05T19:45:53	refactor(config): harden path normalisation
