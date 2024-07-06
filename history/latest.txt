@@ -1,1 +1,1 @@
-031690	2024-07-06T17:15:04	fix(cli): make shutdown idempotent
+031691	2024-07-06T17:35:08	refactor(runtime): add missing null check
