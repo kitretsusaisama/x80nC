@@ -1,1 +1,1 @@
-031668	2024-07-06T10:19:10	build(store): replace magic number with constant
+031669	2024-07-06T10:47:29	docs(docs): verify checksum before write
