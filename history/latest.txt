@@ -1,1 +1,1 @@
-031684	2024-07-06T15:34:48	docs(docs): fix incorrect default
+031685	2024-07-06T16:01:15	fix(build): split loader from parser
