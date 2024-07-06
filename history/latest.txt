@@ -1,1 +1,1 @@
-031687	2024-07-06T16:20:03	chore(docs): collapse duplicate helpers
+031688	2024-07-06T16:29:52	perf(core): surface parse errors early
