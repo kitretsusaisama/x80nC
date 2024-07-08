@@ -1,1 +1,1 @@
-031705	2024-07-08T15:36:02	test(deps): fix race in init order
+031706	2024-07-08T16:37:52	style(store): add compat shim
