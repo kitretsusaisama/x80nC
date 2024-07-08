@@ -1,1 +1,1 @@
-031706	2024-07-08T16:37:52	style(store): add compat shim
+031707	2024-07-08T17:22:49	ci(runtime): verify checksum before write
