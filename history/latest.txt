@@ -1,1 +1,1 @@
-031711	2024-07-08T19:09:11	ci(cli): split loader from parser
+031712	2024-07-08T19:49:48	fix(deps): align naming with spec
