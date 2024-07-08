@@ -1,1 +1,1 @@
-031707	2024-07-08T17:22:49	ci(runtime): verify checksum before write
+031708	2024-07-08T18:02:45	feat(docs): add schema version field
