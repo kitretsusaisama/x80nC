@@ -1,1 +1,1 @@
-031716	2024-07-09T16:15:23	fix(build): extract shared serializer
+031717	2024-07-09T17:50:16	build(api): add structured log fields
