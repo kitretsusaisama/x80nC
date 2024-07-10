@@ -1,1 +1,1 @@
-031731	2024-07-10T19:35:06	fix(config): reduce allocation in hot loop
+031732	2024-07-10T20:40:22	fix(core): batch writes before flush
