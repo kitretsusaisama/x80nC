@@ -1,1 +1,1 @@
-031728	2024-07-10T17:48:25	docs(ui): verify checksum before write
+031729	2024-07-10T18:05:50	chore(core): add regression test for parser
