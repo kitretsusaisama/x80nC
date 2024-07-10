@@ -1,1 +1,1 @@
-031720	2024-07-10T10:51:44	build(core): add structured log fields
+031721	2024-07-10T11:12:27	chore(runtime): extract shared serializer
