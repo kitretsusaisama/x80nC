@@ -1,1 +1,1 @@
-031727	2024-07-10T16:39:30	perf(docs): document error codes
+031728	2024-07-10T17:48:25	docs(ui): verify checksum before write
