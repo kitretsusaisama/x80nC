@@ -1,1 +1,1 @@
-031723	2024-07-10T12:37:36	fix(store): guard against empty payload
+031724	2024-07-10T13:20:42	chore(deps): add compat shim
