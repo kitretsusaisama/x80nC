@@ -1,1 +1,1 @@
-031797	2024-07-11T19:06:33	fix(deps): normalise unicode input
+031798	2024-07-11T19:13:41	perf(api): normalise unicode input
