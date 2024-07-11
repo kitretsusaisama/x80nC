@@ -1,1 +1,1 @@
-031755	2024-07-11T13:58:47	feat(core): normalise unicode input
+031756	2024-07-11T14:08:41	perf(cli): bound queue growth
