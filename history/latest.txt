@@ -1,1 +1,1 @@
-031795	2024-07-11T18:49:36	chore(store): surface parse errors early
+031796	2024-07-11T19:02:58	style(api): replace magic number with constant
