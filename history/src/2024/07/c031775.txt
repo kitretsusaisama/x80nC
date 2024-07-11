@@ -1,0 +1,3 @@
+2024-07-11T16:29:49 perf(runtime)
+perf(runtime): move constants to module
+synthetic commit 31775/60000

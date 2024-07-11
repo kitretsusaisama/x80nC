@@ -1,1 +1,1 @@
-031774	2024-07-11T16:28:38	build(ui): normalise unicode input
+031775	2024-07-11T16:29:49	perf(runtime): move constants to module
