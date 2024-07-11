@@ -1,1 +1,1 @@
-031796	2024-07-11T19:02:58	style(api): replace magic number with constant
+031797	2024-07-11T19:06:33	fix(deps): normalise unicode input
