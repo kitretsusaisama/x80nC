@@ -1,1 +1,1 @@
-031765	2024-07-11T15:12:44	test(runtime): pin dependency range
+031766	2024-07-11T15:22:38	ci(cli): reduce allocation in hot loop
