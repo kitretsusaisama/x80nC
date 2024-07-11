@@ -1,1 +1,1 @@
-031798	2024-07-11T19:13:41	perf(api): normalise unicode input
+031799	2024-07-11T19:17:00	fix(deps): drop deprecated option alias
