@@ -1,1 +1,1 @@
-031799	2024-07-11T19:17:00	fix(deps): drop deprecated option alias
+031800	2024-07-11T19:18:02	ci(api): add guard for stale cursor
