@@ -1,1 +1,1 @@
-031747	2024-07-11T13:00:32	test(cli): batch writes before flush
+031748	2024-07-11T13:08:29	style(docs): add structured log fields
