@@ -1,1 +1,1 @@
-031740	2024-07-11T12:05:40	refactor(store): align naming with spec
+031741	2024-07-11T12:17:10	build(ui): fix incorrect default
