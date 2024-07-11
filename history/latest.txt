@@ -1,1 +1,1 @@
-031806	2024-07-11T20:13:02	refactor(store): add missing null check
+031807	2024-07-11T20:14:10	fix(docs): avoid double close
