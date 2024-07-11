@@ -1,1 +1,1 @@
-031800	2024-07-11T19:18:02	ci(api): add guard for stale cursor
+031801	2024-07-11T19:27:01	test(store): simplify state machine
