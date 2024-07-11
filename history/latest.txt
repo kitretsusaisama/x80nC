@@ -1,1 +1,1 @@
-031794	2024-07-11T18:38:03	feat(deps): remove dead branch
+031795	2024-07-11T18:49:36	chore(store): surface parse errors early
