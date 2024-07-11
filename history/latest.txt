@@ -1,1 +1,1 @@
-031750	2024-07-11T13:20:32	chore(api): document migration steps
+031751	2024-07-11T13:31:30	build(core): add guard for stale cursor
