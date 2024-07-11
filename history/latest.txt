@@ -1,1 +1,1 @@
-031742	2024-07-11T12:28:41	build(deps): cache resolved config
+031743	2024-07-11T12:38:50	test(deps): reduce allocation in hot loop
