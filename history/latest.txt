@@ -1,1 +1,1 @@
-031739	2024-07-11T12:00:50	feat(config): add schema version field
+031740	2024-07-11T12:05:40	refactor(store): align naming with spec
