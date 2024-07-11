@@ -1,1 +1,1 @@
-031807	2024-07-11T20:14:10	fix(docs): avoid double close
+031808	2024-07-11T20:23:23	build(store): verify checksum before write
