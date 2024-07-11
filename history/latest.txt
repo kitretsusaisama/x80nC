@@ -1,1 +1,1 @@
-031760	2024-07-11T14:47:33	chore(config): fix race in init order
+031761	2024-07-11T14:52:50	style(core): add structured log fields
