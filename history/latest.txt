@@ -1,1 +1,1 @@
-031768	2024-07-11T15:44:56	perf(deps): guard against empty payload
+031769	2024-07-11T15:56:01	perf(store): reduce allocation in hot loop
