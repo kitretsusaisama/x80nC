@@ -1,1 +1,1 @@
-031771	2024-07-11T16:06:43	feat(docs): make shutdown idempotent
+031772	2024-07-11T16:11:38	style(config): batch writes before flush
