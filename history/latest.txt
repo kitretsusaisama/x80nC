@@ -1,1 +1,1 @@
-031789	2024-07-11T18:00:53	chore(core): guard against empty payload
+031790	2024-07-11T18:11:19	feat(runtime): collapse duplicate helpers
