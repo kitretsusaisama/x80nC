@@ -1,1 +1,1 @@
-031811	2024-07-12T14:33:09	docs(config): add guard for stale cursor
+031812	2024-07-12T15:07:11	docs(runtime): extract shared serializer
