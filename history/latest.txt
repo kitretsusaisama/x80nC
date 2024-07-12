@@ -1,1 +1,1 @@
-031812	2024-07-12T15:07:11	docs(runtime): extract shared serializer
+031813	2024-07-12T15:39:21	chore(core): shorten critical section
