@@ -1,1 +1,1 @@
-031819	2024-07-12T17:35:14	fix(build): add bench for sort path
+031820	2024-07-13T09:03:14	chore(docs): add retry backoff to client
