@@ -1,1 +1,1 @@
-031835	2024-07-14T15:54:54	refactor(store): align naming with spec
+031836	2024-07-14T16:08:58	feat(deps): add structured log fields
