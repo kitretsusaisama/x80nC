@@ -1,1 +1,1 @@
-031832	2024-07-14T13:58:43	test(api): add compat shim
+031833	2024-07-14T14:34:31	feat(store): surface parse errors early
