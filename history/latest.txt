@@ -1,1 +1,1 @@
-031828	2024-07-14T09:00:42	test(docs): stabilise ordering of results
+031829	2024-07-14T10:58:28	ci(store): extract shared serializer
