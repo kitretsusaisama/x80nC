@@ -1,1 +1,1 @@
-031836	2024-07-14T16:08:58	feat(deps): add structured log fields
+031837	2024-07-14T18:00:38	perf(core): batch writes before flush
