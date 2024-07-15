@@ -1,1 +1,1 @@
-031840	2024-07-15T09:01:42	docs(store): align naming with spec
+031841	2024-07-15T13:06:43	chore(store): surface parse errors early
