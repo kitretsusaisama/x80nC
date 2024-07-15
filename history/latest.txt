@@ -1,1 +1,1 @@
-031842	2024-07-15T14:53:16	refactor(api): make shutdown idempotent
+031843	2024-07-15T15:43:34	ci(cli): drop deprecated option alias
