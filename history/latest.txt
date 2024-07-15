@@ -1,1 +1,1 @@
-031843	2024-07-15T15:43:34	ci(cli): drop deprecated option alias
+031844	2024-07-15T16:56:18	test(core): add integration fixture
