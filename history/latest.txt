@@ -1,1 +1,1 @@
-031839	2024-07-14T21:31:05	build(cli): guard against empty payload
+031840	2024-07-15T09:01:42	docs(store): align naming with spec
