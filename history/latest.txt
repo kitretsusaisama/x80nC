@@ -1,1 +1,1 @@
-031852	2024-07-16T14:30:28	refactor(ui): add compat shim
+031853	2024-07-16T16:02:30	fix(cli): add guard for stale cursor
