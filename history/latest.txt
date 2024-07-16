@@ -1,1 +1,1 @@
-031851	2024-07-16T14:20:26	docs(ui): verify checksum before write
+031852	2024-07-16T14:30:28	refactor(ui): add compat shim
