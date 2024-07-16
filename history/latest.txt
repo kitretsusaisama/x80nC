@@ -1,1 +1,1 @@
-031845	2024-07-15T22:47:02	style(docs): simplify state machine
+031846	2024-07-16T09:05:37	perf(cli): tighten input validation
