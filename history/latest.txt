@@ -1,1 +1,1 @@
-031849	2024-07-16T12:26:22	fix(build): add regression test for parser
+031850	2024-07-16T13:05:43	test(store): move constants to module
