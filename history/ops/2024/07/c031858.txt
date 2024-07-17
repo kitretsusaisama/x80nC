@@ -1,0 +1,3 @@
+2024-07-17T11:54:12 build(cli)
+build(cli): reduce allocation in hot loop
+synthetic commit 31858/60000
