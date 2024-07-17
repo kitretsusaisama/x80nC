@@ -1,1 +1,1 @@
-031858	2024-07-17T11:54:12	build(cli): reduce allocation in hot loop
+031859	2024-07-17T12:46:56	feat(store): reduce allocation in hot loop
