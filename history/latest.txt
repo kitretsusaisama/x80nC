@@ -1,1 +1,1 @@
-031859	2024-07-17T12:46:56	feat(store): reduce allocation in hot loop
+031860	2024-07-17T15:46:55	docs(core): tighten input validation
