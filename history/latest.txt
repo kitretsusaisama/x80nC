@@ -1,1 +1,1 @@
-031874	2024-07-18T14:30:55	fix(core): pin dependency range
+031875	2024-07-18T14:42:28	fix(api): align naming with spec
