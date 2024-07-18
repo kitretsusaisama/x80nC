@@ -1,1 +1,1 @@
-031890	2024-07-18T16:06:06	style(docs): drop deprecated option alias
+031891	2024-07-18T16:13:19	ci(cli): pin dependency range
