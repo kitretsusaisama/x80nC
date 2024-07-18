@@ -1,1 +1,1 @@
-031906	2024-07-18T17:55:43	ci(config): reduce allocation in hot loop
+031907	2024-07-18T18:06:02	refactor(api): drop deprecated option alias
