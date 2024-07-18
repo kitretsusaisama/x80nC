@@ -1,1 +1,1 @@
-031873	2024-07-18T14:26:53	test(build): add guard for stale cursor
+031874	2024-07-18T14:30:55	fix(core): pin dependency range
