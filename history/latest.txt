@@ -1,1 +1,1 @@
-031891	2024-07-18T16:13:19	ci(cli): pin dependency range
+031892	2024-07-18T16:24:25	chore(runtime): move constants to module
