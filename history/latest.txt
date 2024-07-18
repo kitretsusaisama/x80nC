@@ -1,1 +1,1 @@
-031889	2024-07-18T16:00:43	style(api): batch writes before flush
+031890	2024-07-18T16:06:06	style(docs): drop deprecated option alias
