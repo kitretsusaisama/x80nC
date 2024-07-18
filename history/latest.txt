@@ -1,1 +1,1 @@
-031877	2024-07-18T14:53:35	fix(ui): guard against empty payload
+031878	2024-07-18T14:54:41	chore(api): reduce allocation in hot loop

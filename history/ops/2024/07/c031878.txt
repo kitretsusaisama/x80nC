@@ -1,0 +1,3 @@
+2024-07-18T14:54:41 chore(api)
+chore(api): reduce allocation in hot loop
+synthetic commit 31878/60000
