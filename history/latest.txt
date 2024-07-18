@@ -1,1 +1,1 @@
-031899	2024-07-18T17:06:54	fix(deps): remove dead branch
+031900	2024-07-18T17:07:49	feat(runtime): surface parse errors early
