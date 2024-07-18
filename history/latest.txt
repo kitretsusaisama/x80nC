@@ -1,1 +1,1 @@
-031872	2024-07-18T14:16:04	chore(build): normalise unicode input
+031873	2024-07-18T14:26:53	test(build): add guard for stale cursor
