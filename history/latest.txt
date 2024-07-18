@@ -1,1 +1,1 @@
-031870	2024-07-18T14:06:30	ci(store): fix incorrect default
+031871	2024-07-18T14:13:55	style(store): move constants to module
