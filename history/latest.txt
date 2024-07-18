@@ -1,1 +1,1 @@
-031900	2024-07-18T17:07:49	feat(runtime): surface parse errors early
+031901	2024-07-18T17:18:13	perf(config): align naming with spec
