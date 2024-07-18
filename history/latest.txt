@@ -1,1 +1,1 @@
-031880	2024-07-18T15:03:34	docs(ui): stabilise ordering of results
+031881	2024-07-18T15:13:28	style(ui): add retry backoff to client
