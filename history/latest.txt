@@ -1,1 +1,1 @@
-031923	2024-07-19T12:26:50	fix(runtime): drop deprecated option alias
+031924	2024-07-19T12:36:14	ci(cli): add integration fixture
