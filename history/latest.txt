@@ -1,1 +1,1 @@
-031916	2024-07-19T10:39:28	feat(build): extract shared serializer
+031917	2024-07-19T10:43:44	build(build): avoid double close
