@@ -1,1 +1,1 @@
-031934	2024-07-19T15:13:59	fix(config): add integration fixture
+031935	2024-07-19T15:46:24	style(core): batch writes before flush
