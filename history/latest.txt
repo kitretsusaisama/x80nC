@@ -1,1 +1,1 @@
-031940	2024-07-19T17:10:15	style(cli): collapse duplicate helpers
+031941	2024-07-19T17:39:09	refactor(api): verify checksum before write
