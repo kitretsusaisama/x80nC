@@ -1,1 +1,1 @@
-031917	2024-07-19T10:43:44	build(build): avoid double close
+031918	2024-07-19T10:46:46	test(build): make shutdown idempotent
