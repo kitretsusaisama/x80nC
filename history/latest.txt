@@ -1,1 +1,1 @@
-031924	2024-07-19T12:36:14	ci(cli): add integration fixture
+031925	2024-07-19T12:44:32	test(store): add schema version field
