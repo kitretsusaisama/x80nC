@@ -1,1 +1,1 @@
-031933	2024-07-19T15:06:54	build(docs): add guard for stale cursor
+031934	2024-07-19T15:13:59	fix(config): add integration fixture
