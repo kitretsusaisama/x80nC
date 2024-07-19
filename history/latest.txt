@@ -1,1 +1,1 @@
-031931	2024-07-19T14:26:54	docs(config): shorten critical section
+031932	2024-07-19T14:48:18	build(runtime): surface parse errors early
