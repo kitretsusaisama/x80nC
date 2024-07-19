@@ -1,1 +1,1 @@
-031935	2024-07-19T15:46:24	style(core): batch writes before flush
+031936	2024-07-19T16:18:30	build(docs): avoid double close
