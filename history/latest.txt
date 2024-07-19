@@ -1,1 +1,1 @@
-031929	2024-07-19T14:02:09	perf(config): add guard for stale cursor
+031930	2024-07-19T14:23:27	build(runtime): bound queue growth
