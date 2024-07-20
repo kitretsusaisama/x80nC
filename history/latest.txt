@@ -1,1 +1,1 @@
-031963	2024-07-20T16:55:18	test(config): extract shared serializer
+031964	2024-07-20T16:58:36	refactor(build): cache resolved config
