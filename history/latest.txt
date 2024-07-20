@@ -1,1 +1,1 @@
-031965	2024-07-20T17:16:06	docs(store): document error codes
+031966	2024-07-20T17:37:10	chore(deps): extract shared serializer
