@@ -1,1 +1,1 @@
-031969	2024-07-20T17:53:41	style(config): fix incorrect default
+031970	2024-07-20T18:03:11	perf(store): bound queue growth
