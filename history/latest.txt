@@ -1,1 +1,1 @@
-031954	2024-07-20T14:43:59	refactor(runtime): reduce allocation in hot loop
+031955	2024-07-20T15:09:21	fix(core): surface parse errors early
