@@ -1,1 +1,1 @@
-031973	2024-07-20T18:50:07	perf(docs): avoid double close
+031974	2024-07-20T19:06:07	build(ui): collapse duplicate helpers
