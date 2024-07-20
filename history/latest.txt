@@ -1,1 +1,1 @@
-031977	2024-07-20T20:10:03	fix(api): add guard for stale cursor
+031978	2024-07-20T20:21:31	ci(runtime): guard against empty payload
