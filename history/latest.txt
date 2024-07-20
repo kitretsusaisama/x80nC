@@ -1,1 +1,1 @@
-031945	2024-07-19T19:04:44	style(build): fix off-by-one in pagination
+031946	2024-07-20T12:53:57	feat(cli): fix incorrect default
