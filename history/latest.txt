@@ -1,1 +1,1 @@
-031953	2024-07-20T14:18:03	fix(docs): replace magic number with constant
+031954	2024-07-20T14:43:59	refactor(runtime): reduce allocation in hot loop
