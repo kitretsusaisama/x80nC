@@ -1,1 +1,1 @@
-031972	2024-07-20T18:25:59	refactor(ui): document error codes
+031973	2024-07-20T18:50:07	perf(docs): avoid double close
