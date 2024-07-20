@@ -1,1 +1,1 @@
-031976	2024-07-20T19:52:33	build(deps): tighten input validation
+031977	2024-07-20T20:10:03	fix(api): add guard for stale cursor
