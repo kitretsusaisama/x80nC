@@ -1,1 +1,1 @@
-031966	2024-07-20T17:37:10	chore(deps): extract shared serializer
+031967	2024-07-20T17:47:50	ci(deps): verify checksum before write
