@@ -1,1 +1,1 @@
-031962	2024-07-20T16:33:34	refactor(store): normalise unicode input
+031963	2024-07-20T16:55:18	test(config): extract shared serializer
