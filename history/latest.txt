@@ -1,1 +1,1 @@
-031952	2024-07-20T14:10:30	refactor(build): fix incorrect default
+031953	2024-07-20T14:18:03	fix(docs): replace magic number with constant
