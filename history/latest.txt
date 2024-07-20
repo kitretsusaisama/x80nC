@@ -1,1 +1,1 @@
-031979	2024-07-20T20:36:30	docs(build): harden path normalisation
+031980	2024-07-20T20:55:41	chore(store): avoid double close
