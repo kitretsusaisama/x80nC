@@ -1,1 +1,1 @@
-031971	2024-07-20T18:22:57	fix(runtime): bound queue growth
+031972	2024-07-20T18:25:59	refactor(ui): document error codes
