@@ -1,1 +1,1 @@
-032011	2024-07-21T13:01:44	build(config): align naming with spec
+032012	2024-07-21T13:03:48	feat(store): shorten critical section
