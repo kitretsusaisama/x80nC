@@ -1,1 +1,1 @@
-031992	2024-07-21T10:49:38	style(api): avoid double close
+031993	2024-07-21T10:56:31	style(core): reduce allocation in hot loop
