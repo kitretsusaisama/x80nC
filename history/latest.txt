@@ -1,1 +1,1 @@
-032042	2024-07-21T16:05:50	feat(store): align naming with spec
+032043	2024-07-21T16:06:47	build(config): fix off-by-one in pagination
