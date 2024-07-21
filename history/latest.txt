@@ -1,1 +1,1 @@
-032043	2024-07-21T16:06:47	build(config): fix off-by-one in pagination
+032044	2024-07-21T16:12:04	ci(ui): document migration steps
