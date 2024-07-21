@@ -1,1 +1,1 @@
-032028	2024-07-21T14:43:32	style(config): collapse duplicate helpers
+032029	2024-07-21T14:47:59	chore(config): extract shared serializer
