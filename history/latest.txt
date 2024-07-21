@@ -1,1 +1,1 @@
-031999	2024-07-21T11:46:16	docs(cli): reduce allocation in hot loop
+032000	2024-07-21T11:55:18	style(docs): extract shared serializer
