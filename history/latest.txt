@@ -1,1 +1,1 @@
-032000	2024-07-21T11:55:18	style(docs): extract shared serializer
+032001	2024-07-21T12:00:22	build(core): fix off-by-one in pagination
