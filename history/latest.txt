@@ -1,1 +1,1 @@
-032048	2024-07-21T16:33:58	refactor(store): document migration steps
+032049	2024-07-21T16:39:40	refactor(cli): move constants to module
