@@ -1,1 +1,1 @@
-032046	2024-07-21T16:21:59	docs(config): bound queue growth
+032047	2024-07-21T16:23:16	build(api): fix incorrect default
