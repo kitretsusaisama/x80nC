@@ -1,1 +1,1 @@
-031988	2024-07-21T10:31:03	perf(cli): remove dead branch
+031989	2024-07-21T10:35:46	feat(deps): tighten input validation
