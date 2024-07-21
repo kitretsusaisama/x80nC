@@ -1,1 +1,1 @@
-031983	2024-07-21T10:04:44	feat(docs): add schema version field
+031984	2024-07-21T10:09:19	ci(core): collapse duplicate helpers
