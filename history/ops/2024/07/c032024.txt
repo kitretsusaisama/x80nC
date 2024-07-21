@@ -1,0 +1,3 @@
+2024-07-21T14:16:52 ci(build)
+ci(build): move constants to module
+synthetic commit 32024/60000

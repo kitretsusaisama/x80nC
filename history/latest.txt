@@ -1,1 +1,1 @@
-032023	2024-07-21T14:09:30	build(ui): split loader from parser
+032024	2024-07-21T14:16:52	ci(build): move constants to module
