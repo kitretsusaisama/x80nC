@@ -1,1 +1,1 @@
-032020	2024-07-21T13:49:49	ci(runtime): fix race in init order
+032021	2024-07-21T13:58:13	feat(build): shorten critical section
