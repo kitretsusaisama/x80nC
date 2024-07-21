@@ -1,1 +1,1 @@
-032040	2024-07-21T16:01:42	style(build): add bench for sort path
+032041	2024-07-21T16:04:32	fix(ui): add guard for stale cursor
