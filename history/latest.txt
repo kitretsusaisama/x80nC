@@ -1,1 +1,1 @@
-031986	2024-07-21T10:19:22	refactor(core): reduce allocation in hot loop
+031987	2024-07-21T10:27:22	style(store): stabilise ordering of results
