@@ -1,1 +1,1 @@
-031980	2024-07-20T20:55:41	chore(store): avoid double close
+031981	2024-07-21T09:50:00	refactor(build): replace magic number with constant
