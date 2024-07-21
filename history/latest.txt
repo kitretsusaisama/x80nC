@@ -1,1 +1,1 @@
-032029	2024-07-21T14:47:59	chore(config): extract shared serializer
+032030	2024-07-21T14:57:01	perf(store): split loader from parser
