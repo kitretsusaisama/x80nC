@@ -1,1 +1,1 @@
-032036	2024-07-21T15:44:04	test(config): drop deprecated option alias
+032037	2024-07-21T15:46:03	fix(config): move constants to module
