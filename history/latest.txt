@@ -1,1 +1,1 @@
-031993	2024-07-21T10:56:31	style(core): reduce allocation in hot loop
+031994	2024-07-21T11:03:34	ci(runtime): align naming with spec
