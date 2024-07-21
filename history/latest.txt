@@ -1,1 +1,1 @@
-032010	2024-07-21T12:54:24	feat(api): guard against empty payload
+032011	2024-07-21T13:01:44	build(config): align naming with spec
