@@ -1,1 +1,1 @@
-032006	2024-07-21T12:34:02	docs(cli): bound queue growth
+032007	2024-07-21T12:38:02	build(docs): fix incorrect default
