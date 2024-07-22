@@ -1,1 +1,1 @@
-032059	2024-07-22T10:25:54	style(core): add compat shim
+032060	2024-07-22T12:04:53	feat(build): pin dependency range
