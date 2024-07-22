@@ -1,1 +1,1 @@
-032063	2024-07-22T15:20:18	fix(deps): align naming with spec
+032064	2024-07-22T17:31:31	refactor(cli): extract shared serializer
