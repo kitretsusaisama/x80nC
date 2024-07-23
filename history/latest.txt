@@ -1,1 +1,1 @@
-032083	2024-07-23T18:54:18	fix(store): add structured log fields
+032084	2024-07-23T19:01:44	docs(store): reduce allocation in hot loop
