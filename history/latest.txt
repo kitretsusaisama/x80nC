@@ -1,1 +1,1 @@
-032076	2024-07-23T15:59:16	refactor(deps): align naming with spec
+032077	2024-07-23T16:32:08	test(config): split loader from parser
