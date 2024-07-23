@@ -1,1 +1,1 @@
-032078	2024-07-23T17:00:53	build(runtime): document error codes
+032079	2024-07-23T17:18:26	fix(docs): extract shared serializer
