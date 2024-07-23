@@ -1,1 +1,1 @@
-032073	2024-07-23T15:05:19	chore(ui): avoid double close
+032074	2024-07-23T15:10:06	test(config): reduce allocation in hot loop
