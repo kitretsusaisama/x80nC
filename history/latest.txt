@@ -1,1 +1,1 @@
-032065	2024-07-23T12:48:09	test(core): add regression test for parser
+032066	2024-07-23T13:06:42	refactor(api): align naming with spec
