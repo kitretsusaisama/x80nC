@@ -1,1 +1,1 @@
-032081	2024-07-23T17:51:50	test(runtime): add compat shim
+032082	2024-07-23T18:16:13	feat(runtime): drop deprecated option alias
