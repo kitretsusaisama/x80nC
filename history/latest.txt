@@ -1,1 +1,1 @@
-032066	2024-07-23T13:06:42	refactor(api): align naming with spec
+032067	2024-07-23T13:10:36	fix(docs): verify checksum before write
