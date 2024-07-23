@@ -1,1 +1,1 @@
-032079	2024-07-23T17:18:26	fix(docs): extract shared serializer
+032080	2024-07-23T17:30:16	ci(runtime): add compat shim
