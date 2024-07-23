@@ -1,1 +1,1 @@
-032082	2024-07-23T18:16:13	feat(runtime): drop deprecated option alias
+032083	2024-07-23T18:54:18	fix(store): add structured log fields
