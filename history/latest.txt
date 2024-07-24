@@ -1,1 +1,1 @@
-032104	2024-07-24T11:36:49	test(ui): verify checksum before write
+032105	2024-07-24T11:38:41	chore(cli): add compat shim
