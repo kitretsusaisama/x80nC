@@ -1,1 +1,1 @@
-032114	2024-07-24T12:33:56	refactor(api): stabilise ordering of results
+032115	2024-07-24T12:40:45	test(cli): verify checksum before write
