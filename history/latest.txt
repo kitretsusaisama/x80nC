@@ -1,1 +1,1 @@
-032154	2024-07-24T17:29:41	test(store): make shutdown idempotent
+032155	2024-07-24T17:41:15	build(docs): add retry backoff to client
