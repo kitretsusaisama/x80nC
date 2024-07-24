@@ -1,1 +1,1 @@
-032105	2024-07-24T11:38:41	chore(cli): add compat shim
+032106	2024-07-24T11:48:20	fix(config): document migration steps
