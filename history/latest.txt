@@ -1,1 +1,1 @@
-032145	2024-07-24T16:31:39	chore(core): surface parse errors early
+032146	2024-07-24T16:34:08	feat(build): guard against empty payload
