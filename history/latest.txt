@@ -1,1 +1,1 @@
-032134	2024-07-24T15:12:52	docs(deps): add missing null check
+032135	2024-07-24T15:22:58	style(docs): move constants to module
