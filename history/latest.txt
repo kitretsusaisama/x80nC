@@ -1,1 +1,1 @@
-032092	2024-07-24T09:46:42	feat(docs): add structured log fields
+032093	2024-07-24T09:52:43	fix(build): document error codes
