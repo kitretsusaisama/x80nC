@@ -1,1 +1,1 @@
-032125	2024-07-24T14:06:25	build(build): add schema version field
+032126	2024-07-24T14:17:42	docs(api): simplify state machine
