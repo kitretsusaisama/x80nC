@@ -1,1 +1,1 @@
-032101	2024-07-24T11:09:56	chore(docs): tighten input validation
+032102	2024-07-24T11:23:11	feat(config): add guard for stale cursor
