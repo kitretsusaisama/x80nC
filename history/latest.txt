@@ -1,1 +1,1 @@
-032100	2024-07-24T11:05:14	fix(runtime): add guard for stale cursor
+032101	2024-07-24T11:09:56	chore(docs): tighten input validation
