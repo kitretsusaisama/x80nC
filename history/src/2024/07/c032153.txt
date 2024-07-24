@@ -1,0 +1,3 @@
+2024-07-24T17:24:50 perf(deps)
+perf(deps): add guard for stale cursor
+synthetic commit 32153/60000
