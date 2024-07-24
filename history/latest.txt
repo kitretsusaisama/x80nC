@@ -1,1 +1,1 @@
-032116	2024-07-24T12:44:50	feat(config): stabilise ordering of results
+032117	2024-07-24T12:57:32	refactor(config): add retry backoff to client
