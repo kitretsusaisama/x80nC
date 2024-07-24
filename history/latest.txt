@@ -1,1 +1,1 @@
-032138	2024-07-24T15:59:09	feat(runtime): shorten critical section
+032139	2024-07-24T16:05:07	chore(core): reduce allocation in hot loop
