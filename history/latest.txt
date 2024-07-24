@@ -1,1 +1,1 @@
-032097	2024-07-24T10:35:59	chore(config): align naming with spec
+032098	2024-07-24T10:45:58	test(runtime): cache resolved config
