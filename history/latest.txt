@@ -1,1 +1,1 @@
-032153	2024-07-24T17:24:50	perf(deps): add guard for stale cursor
+032154	2024-07-24T17:29:41	test(store): make shutdown idempotent
