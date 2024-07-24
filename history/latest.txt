@@ -1,1 +1,1 @@
-032137	2024-07-24T15:45:24	ci(cli): cache resolved config
+032138	2024-07-24T15:59:09	feat(runtime): shorten critical section
