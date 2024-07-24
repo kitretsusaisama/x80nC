@@ -1,1 +1,1 @@
-032136	2024-07-24T15:35:19	feat(config): add integration fixture
+032137	2024-07-24T15:45:24	ci(cli): cache resolved config
