@@ -1,1 +1,1 @@
-032093	2024-07-24T09:52:43	fix(build): document error codes
+032094	2024-07-24T10:05:54	refactor(core): cache resolved config
