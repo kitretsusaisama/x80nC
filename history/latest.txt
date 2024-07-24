@@ -1,1 +1,1 @@
-032099	2024-07-24T10:51:38	perf(ui): verify checksum before write
+032100	2024-07-24T11:05:14	fix(runtime): add guard for stale cursor
