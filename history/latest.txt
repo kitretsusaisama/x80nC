@@ -1,1 +1,1 @@
-032133	2024-07-24T15:07:44	build(store): make shutdown idempotent
+032134	2024-07-24T15:12:52	docs(deps): add missing null check
