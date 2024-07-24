@@ -1,1 +1,1 @@
-032155	2024-07-24T17:41:15	build(docs): add retry backoff to client
+032156	2024-07-24T17:45:04	chore(deps): make shutdown idempotent
