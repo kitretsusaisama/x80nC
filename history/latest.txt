@@ -1,1 +1,1 @@
-032144	2024-07-24T16:27:54	ci(build): verify checksum before write
+032145	2024-07-24T16:31:39	chore(core): surface parse errors early
