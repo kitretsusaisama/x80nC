@@ -1,1 +1,1 @@
-032166	2024-07-25T15:26:01	build(core): guard against empty payload
+032167	2024-07-25T15:30:23	perf(build): extract shared serializer
