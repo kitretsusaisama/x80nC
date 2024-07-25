@@ -1,1 +1,1 @@
-032165	2024-07-25T14:25:39	build(config): drop deprecated option alias
+032166	2024-07-25T15:26:01	build(core): guard against empty payload
