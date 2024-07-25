@@ -1,1 +1,1 @@
-032167	2024-07-25T15:30:23	perf(build): extract shared serializer
+032168	2024-07-25T16:01:57	perf(config): fix race in init order
