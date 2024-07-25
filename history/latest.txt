@@ -1,1 +1,1 @@
-032162	2024-07-25T13:05:46	docs(ui): simplify state machine
+032163	2024-07-25T13:30:26	fix(runtime): cache resolved config
