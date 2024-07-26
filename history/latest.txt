@@ -1,1 +1,1 @@
-032189	2024-07-26T16:02:56	feat(deps): cache resolved config
+032190	2024-07-26T16:13:43	ci(core): simplify state machine
