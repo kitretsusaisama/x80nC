@@ -1,1 +1,1 @@
-032181	2024-07-26T14:44:08	chore(config): avoid double close
+032182	2024-07-26T14:52:55	refactor(ui): cache resolved config
