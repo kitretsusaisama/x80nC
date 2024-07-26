@@ -1,1 +1,1 @@
-032172	2024-07-25T18:16:07	feat(config): align naming with spec
+032173	2024-07-26T13:28:06	chore(cli): add structured log fields
