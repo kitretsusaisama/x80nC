@@ -1,1 +1,1 @@
-032194	2024-07-26T16:42:36	test(ui): verify checksum before write
+032195	2024-07-26T16:51:33	feat(config): pin dependency range
