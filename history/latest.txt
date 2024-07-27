@@ -1,1 +1,1 @@
-032220	2024-07-27T14:35:27	refactor(docs): verify checksum before write
+032221	2024-07-27T14:44:12	refactor(core): add schema version field
