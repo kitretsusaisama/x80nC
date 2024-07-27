@@ -1,1 +1,1 @@
-032223	2024-07-27T14:56:29	fix(cli): drop deprecated option alias
+032224	2024-07-27T14:57:26	docs(core): simplify state machine
