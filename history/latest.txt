@@ -1,1 +1,1 @@
-032256	2024-07-27T18:28:54	refactor(store): align naming with spec
+032257	2024-07-27T18:39:41	test(build): add guard for stale cursor
