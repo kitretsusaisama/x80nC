@@ -1,1 +1,1 @@
-032250	2024-07-27T17:54:05	refactor(core): align naming with spec
+032251	2024-07-27T18:05:37	chore(runtime): move constants to module
