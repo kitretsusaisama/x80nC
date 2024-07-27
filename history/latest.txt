@@ -1,1 +1,1 @@
-032204	2024-07-27T12:24:00	style(cli): cache resolved config
+032205	2024-07-27T12:35:22	style(config): avoid double close
