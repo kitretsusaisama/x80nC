@@ -1,1 +1,1 @@
-032244	2024-07-27T17:03:48	feat(deps): add guard for stale cursor
+032245	2024-07-27T17:15:19	test(core): batch writes before flush
