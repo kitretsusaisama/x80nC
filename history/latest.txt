@@ -1,1 +1,1 @@
-032222	2024-07-27T14:54:04	style(api): bound queue growth
+032223	2024-07-27T14:56:29	fix(cli): drop deprecated option alias
