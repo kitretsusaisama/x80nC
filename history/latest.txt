@@ -1,1 +1,1 @@
-032254	2024-07-27T18:15:25	build(cli): document migration steps
+032255	2024-07-27T18:17:01	build(core): fix race in init order
