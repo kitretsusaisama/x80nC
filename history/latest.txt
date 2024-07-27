@@ -1,1 +1,1 @@
-032213	2024-07-27T13:32:10	perf(config): bound queue growth
+032214	2024-07-27T13:36:21	refactor(deps): fix incorrect default
