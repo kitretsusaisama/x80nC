@@ -1,1 +1,1 @@
-032260	2024-07-27T18:52:07	docs(store): add integration fixture
+032261	2024-07-27T19:05:05	test(deps): add schema version field
