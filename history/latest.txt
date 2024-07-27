@@ -1,1 +1,1 @@
-032245	2024-07-27T17:15:19	test(core): batch writes before flush
+032246	2024-07-27T17:22:54	ci(deps): add integration fixture
