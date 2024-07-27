@@ -1,1 +1,1 @@
-032200	2024-07-26T17:40:13	chore(core): normalise unicode input
+032201	2024-07-27T12:07:04	docs(deps): tighten input validation
