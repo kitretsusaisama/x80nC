@@ -1,1 +1,1 @@
-032233	2024-07-27T16:02:04	chore(build): normalise unicode input
+032234	2024-07-27T16:08:11	style(cli): batch writes before flush
