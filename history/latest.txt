@@ -1,1 +1,1 @@
-032278	2024-07-28T15:57:07	refactor(runtime): guard against empty payload
+032279	2024-07-28T16:26:21	feat(docs): extract shared serializer
