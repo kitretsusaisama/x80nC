@@ -1,1 +1,1 @@
-032287	2024-07-28T18:56:51	chore(ui): batch writes before flush
+032288	2024-07-28T19:19:39	refactor(config): tighten input validation
