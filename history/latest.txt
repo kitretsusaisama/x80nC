@@ -1,1 +1,1 @@
-032269	2024-07-28T13:12:58	perf(runtime): shorten critical section
+032270	2024-07-28T13:45:34	perf(deps): drop deprecated option alias
