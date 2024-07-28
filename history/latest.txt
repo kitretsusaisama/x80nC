@@ -1,1 +1,1 @@
-032276	2024-07-28T15:49:23	refactor(docs): extract shared serializer
+032277	2024-07-28T15:54:24	refactor(core): add structured log fields
