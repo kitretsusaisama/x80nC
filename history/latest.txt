@@ -1,1 +1,1 @@
-032292	2024-07-28T20:30:55	fix(build): add structured log fields
+032293	2024-07-28T20:54:01	fix(api): drop deprecated option alias
