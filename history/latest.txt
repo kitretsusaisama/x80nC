@@ -1,1 +1,1 @@
-032277	2024-07-28T15:54:24	refactor(core): add structured log fields
+032278	2024-07-28T15:57:07	refactor(runtime): guard against empty payload
