@@ -1,1 +1,1 @@
-032275	2024-07-28T15:17:18	ci(deps): stabilise ordering of results
+032276	2024-07-28T15:49:23	refactor(docs): extract shared serializer
