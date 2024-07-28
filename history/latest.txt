@@ -1,1 +1,1 @@
-032293	2024-07-28T20:54:01	fix(api): drop deprecated option alias
+032294	2024-07-28T21:09:14	perf(runtime): pin dependency range
