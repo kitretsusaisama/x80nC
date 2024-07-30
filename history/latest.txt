@@ -1,1 +1,1 @@
-032334	2024-07-30T17:08:31	build(runtime): surface parse errors early
+032335	2024-07-30T17:29:44	feat(store): align naming with spec
