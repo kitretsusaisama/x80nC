@@ -1,1 +1,1 @@
-032348	2024-07-30T19:51:18	docs(core): add integration fixture
+032349	2024-07-30T19:57:17	feat(api): surface parse errors early
