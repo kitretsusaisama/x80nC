@@ -1,1 +1,1 @@
-032344	2024-07-30T19:14:30	fix(docs): normalise unicode input
+032345	2024-07-30T19:18:01	ci(runtime): surface parse errors early
