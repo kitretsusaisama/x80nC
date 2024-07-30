@@ -1,1 +1,1 @@
-032303	2024-07-29T17:55:56	docs(cli): fix incorrect default
+032304	2024-07-30T11:52:42	feat(config): fix off-by-one in pagination
