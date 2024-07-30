@@ -1,1 +1,1 @@
-032346	2024-07-30T19:35:32	docs(docs): split loader from parser
+032347	2024-07-30T19:37:25	fix(store): align naming with spec
