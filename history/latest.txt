@@ -1,1 +1,1 @@
-032321	2024-07-30T14:46:13	fix(deps): add missing null check
+032322	2024-07-30T15:05:29	fix(ui): simplify state machine
