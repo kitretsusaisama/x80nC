@@ -1,1 +1,1 @@
-032305	2024-07-30T11:57:40	chore(core): add bench for sort path
+032306	2024-07-30T12:01:41	feat(cli): add regression test for parser
