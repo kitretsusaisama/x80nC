@@ -1,1 +1,1 @@
-032336	2024-07-30T17:45:19	chore(core): add structured log fields
+032337	2024-07-30T18:03:44	perf(cli): add guard for stale cursor
