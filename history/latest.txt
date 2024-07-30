@@ -1,1 +1,1 @@
-032309	2024-07-30T12:35:18	perf(ui): avoid double close
+032310	2024-07-30T12:51:58	test(ui): pin dependency range
