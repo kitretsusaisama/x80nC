@@ -1,1 +1,1 @@
-032314	2024-07-30T13:46:41	docs(store): add retry backoff to client
+032315	2024-07-30T13:51:54	perf(config): verify checksum before write
