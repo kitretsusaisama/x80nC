@@ -1,0 +1,3 @@
+2024-07-30T20:23:45 test(deps)
+test(deps): drop deprecated option alias
+synthetic commit 32351/60000
