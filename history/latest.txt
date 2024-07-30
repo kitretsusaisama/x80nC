@@ -1,1 +1,1 @@
-032335	2024-07-30T17:29:44	feat(store): align naming with spec
+032336	2024-07-30T17:45:19	chore(core): add structured log fields
