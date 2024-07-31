@@ -1,1 +1,1 @@
-032378	2024-07-31T17:29:09	perf(config): move constants to module
+032379	2024-07-31T17:30:33	build(ui): fix off-by-one in pagination
