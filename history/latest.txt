@@ -1,1 +1,1 @@
-032374	2024-07-31T16:13:52	ci(runtime): add compat shim
+032375	2024-07-31T16:20:26	perf(core): replace magic number with constant
