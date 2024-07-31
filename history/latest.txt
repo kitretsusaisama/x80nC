@@ -1,1 +1,1 @@
-032355	2024-07-31T10:11:14	perf(store): split loader from parser
+032356	2024-07-31T10:35:33	docs(ui): extract shared serializer
