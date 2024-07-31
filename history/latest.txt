@@ -1,1 +1,1 @@
-032371	2024-07-31T15:32:58	fix(deps): add retry backoff to client
+032372	2024-07-31T15:54:40	docs(config): drop deprecated option alias
