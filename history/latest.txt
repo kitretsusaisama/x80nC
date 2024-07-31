@@ -1,1 +1,1 @@
-032362	2024-07-31T12:19:53	style(store): stabilise ordering of results
+032363	2024-07-31T12:30:35	style(store): add guard for stale cursor
