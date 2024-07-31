@@ -1,1 +1,1 @@
-032360	2024-07-31T11:53:10	feat(build): batch writes before flush
+032361	2024-07-31T11:55:20	ci(config): add integration fixture
