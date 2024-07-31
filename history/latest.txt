@@ -1,1 +1,1 @@
-032357	2024-07-31T10:52:57	docs(cli): collapse duplicate helpers
+032358	2024-07-31T11:02:55	feat(ui): add compat shim
