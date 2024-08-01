@@ -1,1 +1,1 @@
-032387	2024-08-01T11:42:56	fix(store): document error codes
+032388	2024-08-01T12:01:48	test(ui): batch writes before flush
