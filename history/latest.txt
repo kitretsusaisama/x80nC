@@ -1,1 +1,1 @@
-032419	2024-08-01T21:02:16	perf(config): add compat shim
+032420	2024-08-01T21:24:44	refactor(core): add compat shim
