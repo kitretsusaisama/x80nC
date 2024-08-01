@@ -1,1 +1,1 @@
-032407	2024-08-01T17:18:48	build(cli): fix incorrect default
+032408	2024-08-01T17:33:20	feat(cli): batch writes before flush
