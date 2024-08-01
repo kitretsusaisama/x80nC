@@ -1,1 +1,1 @@
-032405	2024-08-01T16:29:15	build(cli): reduce allocation in hot loop
+032406	2024-08-01T17:03:21	fix(cli): reduce allocation in hot loop
