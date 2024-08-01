@@ -1,1 +1,1 @@
-032404	2024-08-01T16:22:17	perf(ui): add bench for sort path
+032405	2024-08-01T16:29:15	build(cli): reduce allocation in hot loop
