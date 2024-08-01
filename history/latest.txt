@@ -1,1 +1,1 @@
-032389	2024-08-01T12:06:18	ci(config): document error codes
+032390	2024-08-01T12:40:03	ci(ui): add structured log fields
