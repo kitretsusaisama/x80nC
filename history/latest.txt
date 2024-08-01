@@ -1,1 +1,1 @@
-032395	2024-08-01T14:06:24	style(runtime): align naming with spec
+032396	2024-08-01T14:11:24	perf(api): cache resolved config
