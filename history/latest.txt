@@ -1,1 +1,1 @@
-032421	2024-08-01T21:32:03	feat(runtime): add timeout to outbound call
+032422	2024-08-01T21:58:31	chore(core): drop deprecated option alias
