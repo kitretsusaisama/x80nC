@@ -1,1 +1,1 @@
-032393	2024-08-01T13:39:33	style(api): fix incorrect default
+032394	2024-08-01T13:48:52	refactor(api): add retry backoff to client
