@@ -1,1 +1,1 @@
-032382	2024-08-01T10:49:52	docs(store): document migration steps
+032383	2024-08-01T10:55:07	feat(ui): add schema version field
