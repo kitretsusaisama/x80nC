@@ -1,1 +1,1 @@
-032385	2024-08-01T11:27:27	docs(api): simplify state machine
+032386	2024-08-01T11:29:56	perf(store): document error codes
