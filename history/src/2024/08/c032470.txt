@@ -1,0 +1,3 @@
+2024-08-02T17:23:41 fix(ui)
+fix(ui): move constants to module
+synthetic commit 32470/60000

@@ -1,1 +1,1 @@
-032469	2024-08-02T17:13:21	fix(api): add missing null check
+032470	2024-08-02T17:23:41	fix(ui): move constants to module
