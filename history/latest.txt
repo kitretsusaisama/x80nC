@@ -1,1 +1,1 @@
-032459	2024-08-02T16:11:52	fix(config): drop deprecated option alias
+032460	2024-08-02T16:14:35	test(build): make shutdown idempotent
