@@ -1,1 +1,1 @@
-032431	2024-08-02T12:41:21	style(ui): tighten input validation
+032432	2024-08-02T12:48:42	ci(config): add guard for stale cursor
