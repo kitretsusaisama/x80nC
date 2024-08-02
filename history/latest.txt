@@ -1,1 +1,1 @@
-032447	2024-08-02T14:46:40	feat(runtime): move constants to module
+032448	2024-08-02T14:48:47	refactor(store): add regression test for parser
