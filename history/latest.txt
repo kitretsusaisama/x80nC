@@ -1,1 +1,1 @@
-032424	2024-08-02T11:51:55	feat(api): simplify state machine
+032425	2024-08-02T12:02:05	docs(config): avoid double close
