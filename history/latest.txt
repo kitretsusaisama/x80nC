@@ -1,1 +1,1 @@
-032456	2024-08-02T15:44:05	docs(core): add retry backoff to client
+032457	2024-08-02T15:55:04	fix(config): fix incorrect default
