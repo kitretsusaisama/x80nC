@@ -1,1 +1,1 @@
-032430	2024-08-02T12:34:49	style(deps): surface parse errors early
+032431	2024-08-02T12:41:21	style(ui): tighten input validation
