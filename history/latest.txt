@@ -1,1 +1,1 @@
-032462	2024-08-02T16:26:53	docs(runtime): fix incorrect default
+032463	2024-08-02T16:35:31	test(docs): surface parse errors early
