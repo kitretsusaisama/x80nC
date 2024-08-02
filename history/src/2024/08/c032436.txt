@@ -1,0 +1,3 @@
+2024-08-02T13:26:43 refactor(core)
+refactor(core): fix off-by-one in pagination
+synthetic commit 32436/60000

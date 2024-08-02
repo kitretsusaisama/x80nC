@@ -1,1 +1,1 @@
-032435	2024-08-02T13:14:51	fix(cli): add missing null check
+032436	2024-08-02T13:26:43	refactor(core): fix off-by-one in pagination
