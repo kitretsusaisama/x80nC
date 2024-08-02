@@ -1,1 +1,1 @@
-032428	2024-08-02T12:19:24	style(build): tighten input validation
+032429	2024-08-02T12:29:19	docs(cli): fix off-by-one in pagination
