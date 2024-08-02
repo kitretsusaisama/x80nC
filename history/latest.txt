@@ -1,1 +1,1 @@
-032487	2024-08-02T18:53:59	ci(core): avoid double close
+032488	2024-08-02T19:05:16	feat(config): add compat shim
