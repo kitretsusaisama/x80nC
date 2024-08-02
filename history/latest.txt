@@ -1,1 +1,1 @@
-032449	2024-08-02T14:58:27	style(build): tighten input validation
+032450	2024-08-02T15:08:01	fix(config): add compat shim
