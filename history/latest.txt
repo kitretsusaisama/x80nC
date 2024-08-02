@@ -1,1 +1,1 @@
-032476	2024-08-02T18:07:27	refactor(runtime): batch writes before flush
+032477	2024-08-02T18:14:30	docs(runtime): add schema version field
