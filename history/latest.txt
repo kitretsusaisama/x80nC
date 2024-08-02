@@ -1,1 +1,1 @@
-032463	2024-08-02T16:35:31	test(docs): surface parse errors early
+032464	2024-08-02T16:39:26	perf(ui): guard against empty payload
