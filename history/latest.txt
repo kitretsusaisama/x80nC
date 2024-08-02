@@ -1,1 +1,1 @@
-032488	2024-08-02T19:05:16	feat(config): add compat shim
+032489	2024-08-02T19:06:28	style(build): add missing null check
