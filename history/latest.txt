@@ -1,1 +1,1 @@
-032445	2024-08-02T14:39:44	ci(config): add compat shim
+032446	2024-08-02T14:45:49	refactor(cli): verify checksum before write
