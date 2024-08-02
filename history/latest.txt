@@ -1,1 +1,1 @@
-032484	2024-08-02T18:46:21	test(config): normalise unicode input
+032485	2024-08-02T18:52:13	perf(api): extract shared serializer
