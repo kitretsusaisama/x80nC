@@ -1,1 +1,1 @@
-032480	2024-08-02T18:28:44	perf(docs): align naming with spec
+032481	2024-08-02T18:32:12	ci(store): add schema version field
