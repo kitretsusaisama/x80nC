@@ -1,1 +1,1 @@
-032426	2024-08-02T12:09:08	chore(config): remove dead branch
+032427	2024-08-02T12:18:39	perf(ui): avoid double close
