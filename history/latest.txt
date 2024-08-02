@@ -1,1 +1,1 @@
-032453	2024-08-02T15:25:07	feat(docs): fix incorrect default
+032454	2024-08-02T15:28:08	build(deps): surface parse errors early
