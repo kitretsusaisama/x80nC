@@ -1,1 +1,1 @@
-032427	2024-08-02T12:18:39	perf(ui): avoid double close
+032428	2024-08-02T12:19:24	style(build): tighten input validation
