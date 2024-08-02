@@ -1,1 +1,1 @@
-032490	2024-08-02T19:17:57	fix(deps): clean up unused imports
+032491	2024-08-02T19:28:55	chore(build): drop deprecated option alias
