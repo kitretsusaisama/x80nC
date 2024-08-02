@@ -1,1 +1,1 @@
-032423	2024-08-01T22:16:46	fix(ui): document migration steps
+032424	2024-08-02T11:51:55	feat(api): simplify state machine
