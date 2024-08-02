@@ -1,1 +1,1 @@
-032458	2024-08-02T16:02:18	build(deps): avoid double close
+032459	2024-08-02T16:11:52	fix(config): drop deprecated option alias
