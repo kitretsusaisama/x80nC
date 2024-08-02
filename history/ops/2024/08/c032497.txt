@@ -1,0 +1,3 @@
+2024-08-02T20:06:07 build(core)
+build(core): drop deprecated option alias
+synthetic commit 32497/60000
