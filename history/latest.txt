@@ -1,1 +1,1 @@
-032448	2024-08-02T14:48:47	refactor(store): add regression test for parser
+032449	2024-08-02T14:58:27	style(build): tighten input validation
