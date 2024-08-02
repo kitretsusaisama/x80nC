@@ -1,1 +1,1 @@
-032446	2024-08-02T14:45:49	refactor(cli): verify checksum before write
+032447	2024-08-02T14:46:40	feat(runtime): move constants to module
