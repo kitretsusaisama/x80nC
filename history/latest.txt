@@ -1,1 +1,1 @@
-032455	2024-08-02T15:38:45	test(config): remove dead branch
+032456	2024-08-02T15:44:05	docs(core): add retry backoff to client
