@@ -1,1 +1,1 @@
-032436	2024-08-02T13:26:43	refactor(core): fix off-by-one in pagination
+032437	2024-08-02T13:39:07	build(api): verify checksum before write
