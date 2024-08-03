@@ -1,1 +1,1 @@
-032500	2024-08-03T11:05:11	test(store): add structured log fields
+032501	2024-08-03T11:14:23	style(ui): fix incorrect default
