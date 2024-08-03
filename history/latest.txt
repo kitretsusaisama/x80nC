@@ -1,1 +1,1 @@
-032576	2024-08-03T17:59:00	chore(config): reduce allocation in hot loop
+032577	2024-08-03T18:01:04	style(docs): add compat shim
