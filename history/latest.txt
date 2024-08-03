@@ -1,1 +1,1 @@
-032565	2024-08-03T17:04:24	feat(store): shorten critical section
+032566	2024-08-03T17:12:39	fix(core): bound queue growth
