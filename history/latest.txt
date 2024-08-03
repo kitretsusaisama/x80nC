@@ -1,1 +1,1 @@
-032525	2024-08-03T13:33:34	build(core): tighten input validation
+032526	2024-08-03T13:43:02	chore(runtime): add structured log fields
