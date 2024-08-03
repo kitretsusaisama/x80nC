@@ -1,1 +1,1 @@
-032545	2024-08-03T15:16:14	perf(api): move constants to module
+032546	2024-08-03T15:17:36	perf(ui): cache resolved config
