@@ -1,1 +1,1 @@
-032564	2024-08-03T16:57:51	build(cli): bound queue growth
+032565	2024-08-03T17:04:24	feat(store): shorten critical section
