@@ -1,1 +1,1 @@
-032546	2024-08-03T15:17:36	perf(ui): cache resolved config
+032547	2024-08-03T15:22:16	ci(config): avoid double close
