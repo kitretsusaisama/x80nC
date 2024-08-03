@@ -1,1 +1,1 @@
-032552	2024-08-03T15:58:57	chore(api): batch writes before flush
+032553	2024-08-03T16:00:27	fix(config): add regression test for parser
