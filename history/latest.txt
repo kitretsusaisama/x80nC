@@ -1,1 +1,1 @@
-032558	2024-08-03T16:22:27	refactor(docs): add timeout to outbound call
+032559	2024-08-03T16:27:12	chore(core): move constants to module
