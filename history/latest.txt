@@ -1,1 +1,1 @@
-032521	2024-08-03T13:14:05	perf(config): verify checksum before write
+032522	2024-08-03T13:19:55	style(api): surface parse errors early
