@@ -1,0 +1,3 @@
+2024-08-03T11:48:35 docs(cli)
+docs(cli): add missing null check
+synthetic commit 32506/60000
