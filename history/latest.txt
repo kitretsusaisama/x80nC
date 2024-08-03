@@ -1,1 +1,1 @@
-032575	2024-08-03T17:56:38	docs(api): normalise unicode input
+032576	2024-08-03T17:59:00	chore(config): reduce allocation in hot loop
