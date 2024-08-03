@@ -1,1 +1,1 @@
-032527	2024-08-03T13:45:56	feat(docs): harden path normalisation
+032528	2024-08-03T13:48:18	perf(ui): fix race in init order
