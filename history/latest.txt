@@ -1,1 +1,1 @@
-032555	2024-08-03T16:12:35	build(runtime): avoid double close
+032556	2024-08-03T16:15:19	ci(store): pin dependency range
