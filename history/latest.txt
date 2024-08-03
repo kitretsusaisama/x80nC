@@ -1,1 +1,1 @@
-032561	2024-08-03T16:40:47	style(api): align naming with spec
+032562	2024-08-03T16:49:55	perf(ui): reduce allocation in hot loop
