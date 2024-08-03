@@ -1,1 +1,1 @@
-032536	2024-08-03T14:28:39	ci(build): make shutdown idempotent
+032537	2024-08-03T14:33:00	build(docs): move constants to module
