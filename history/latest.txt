@@ -1,1 +1,1 @@
-032553	2024-08-03T16:00:27	fix(config): add regression test for parser
+032554	2024-08-03T16:06:24	style(ui): make shutdown idempotent
