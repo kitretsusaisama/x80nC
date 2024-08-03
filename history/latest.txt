@@ -1,1 +1,1 @@
-032531	2024-08-03T14:03:41	docs(config): add structured log fields
+032532	2024-08-03T14:06:27	build(deps): make shutdown idempotent
