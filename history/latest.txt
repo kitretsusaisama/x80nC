@@ -1,1 +1,1 @@
-032516	2024-08-03T12:47:00	chore(cli): extract shared serializer
+032517	2024-08-03T12:49:31	ci(cli): add retry backoff to client
