@@ -1,1 +1,1 @@
-032497	2024-08-02T20:06:07	build(core): drop deprecated option alias
+032498	2024-08-03T10:47:28	refactor(core): add timeout to outbound call
