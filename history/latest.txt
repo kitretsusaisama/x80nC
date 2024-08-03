@@ -1,1 +1,1 @@
-032502	2024-08-03T11:21:53	refactor(config): fix off-by-one in pagination
+032503	2024-08-03T11:28:36	ci(store): align naming with spec
