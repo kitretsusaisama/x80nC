@@ -1,1 +1,1 @@
-032556	2024-08-03T16:15:19	ci(store): pin dependency range
+032557	2024-08-03T16:20:09	style(deps): add missing null check
