@@ -1,1 +1,1 @@
-032567	2024-08-03T17:15:40	fix(ui): shorten critical section
+032568	2024-08-03T17:18:03	refactor(ui): stabilise ordering of results
