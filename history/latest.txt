@@ -1,1 +1,1 @@
-032524	2024-08-03T13:29:06	build(config): document error codes
+032525	2024-08-03T13:33:34	build(core): tighten input validation
