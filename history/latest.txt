@@ -1,1 +1,1 @@
-032566	2024-08-03T17:12:39	fix(core): bound queue growth
+032567	2024-08-03T17:15:40	fix(ui): shorten critical section
