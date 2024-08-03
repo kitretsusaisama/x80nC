@@ -1,1 +1,1 @@
-032550	2024-08-03T15:44:08	build(config): split loader from parser
+032551	2024-08-03T15:51:21	ci(runtime): document error codes
