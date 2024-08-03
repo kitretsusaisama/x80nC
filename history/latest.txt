@@ -1,1 +1,1 @@
-032503	2024-08-03T11:28:36	ci(store): align naming with spec
+032504	2024-08-03T11:30:42	perf(build): pin dependency range
