@@ -1,1 +1,1 @@
-032501	2024-08-03T11:14:23	style(ui): fix incorrect default
+032502	2024-08-03T11:21:53	refactor(config): fix off-by-one in pagination
