@@ -1,1 +1,1 @@
-032513	2024-08-03T12:23:58	style(docs): replace magic number with constant
+032514	2024-08-03T12:33:04	test(store): reduce allocation in hot loop
