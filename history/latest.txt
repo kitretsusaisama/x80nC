@@ -1,1 +1,1 @@
-032581	2024-08-04T13:29:30	docs(store): avoid double close
+032582	2024-08-04T15:45:26	test(store): replace magic number with constant
