@@ -1,1 +1,1 @@
-032584	2024-08-04T21:20:45	test(cli): replace magic number with constant
+032585	2024-08-04T21:21:36	refactor(deps): add guard for stale cursor
