@@ -1,1 +1,1 @@
-032616	2024-08-05T14:40:28	feat(ui): add schema version field
+032617	2024-08-05T14:42:32	perf(cli): surface parse errors early
