@@ -1,0 +1,3 @@
+2024-08-05T15:06:00 style(build)
+style(build): reduce allocation in hot loop
+synthetic commit 32622/60000
