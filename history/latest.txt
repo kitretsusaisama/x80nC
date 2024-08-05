@@ -1,1 +1,1 @@
-032615	2024-08-05T14:35:43	docs(config): tighten input validation
+032616	2024-08-05T14:40:28	feat(ui): add schema version field
