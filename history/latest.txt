@@ -1,1 +1,1 @@
-032591	2024-08-05T12:07:34	refactor(config): collapse duplicate helpers
+032592	2024-08-05T12:09:22	fix(store): replace magic number with constant

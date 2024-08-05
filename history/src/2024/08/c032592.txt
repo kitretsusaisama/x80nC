@@ -1,0 +1,3 @@
+2024-08-05T12:09:22 fix(store)
+fix(store): replace magic number with constant
+synthetic commit 32592/60000
