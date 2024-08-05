@@ -1,1 +1,1 @@
-032598	2024-08-05T12:52:54	perf(build): extract shared serializer
+032599	2024-08-05T13:03:37	perf(runtime): add regression test for parser
