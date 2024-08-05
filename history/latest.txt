@@ -1,1 +1,1 @@
-032651	2024-08-05T17:53:46	fix(docs): fix off-by-one in pagination
+032652	2024-08-05T17:58:54	fix(ui): verify checksum before write
