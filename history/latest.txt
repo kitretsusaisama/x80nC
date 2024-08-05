@@ -1,1 +1,1 @@
-032645	2024-08-05T17:25:53	build(build): fix incorrect default
+032646	2024-08-05T17:32:54	docs(cli): add structured log fields
