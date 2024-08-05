@@ -1,1 +1,1 @@
-032650	2024-08-05T17:46:52	feat(config): avoid double close
+032651	2024-08-05T17:53:46	fix(docs): fix off-by-one in pagination
