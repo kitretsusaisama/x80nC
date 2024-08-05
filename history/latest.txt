@@ -1,1 +1,1 @@
-032586	2024-08-05T11:31:02	build(ui): align naming with spec
+032587	2024-08-05T11:37:33	refactor(docs): verify checksum before write
