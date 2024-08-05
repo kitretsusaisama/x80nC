@@ -1,1 +1,1 @@
-032627	2024-08-05T15:39:50	perf(ui): simplify state machine
+032628	2024-08-05T15:48:17	docs(deps): surface parse errors early
