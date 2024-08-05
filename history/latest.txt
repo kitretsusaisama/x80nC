@@ -1,1 +1,1 @@
-032595	2024-08-05T12:39:57	docs(api): add schema version field
+032596	2024-08-05T12:44:38	fix(api): drop deprecated option alias
