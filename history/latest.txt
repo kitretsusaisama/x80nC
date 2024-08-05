@@ -1,1 +1,1 @@
-032607	2024-08-05T13:47:24	refactor(ui): shorten critical section
+032608	2024-08-05T13:57:49	feat(core): add missing null check
