@@ -1,1 +1,1 @@
-032649	2024-08-05T17:45:51	feat(store): fix race in init order
+032650	2024-08-05T17:46:52	feat(config): avoid double close
