@@ -1,1 +1,1 @@
-032604	2024-08-05T13:29:10	test(docs): document error codes
+032605	2024-08-05T13:34:06	build(config): reduce allocation in hot loop
