@@ -1,1 +1,1 @@
-032664	2024-08-06T13:34:38	ci(build): simplify state machine
+032665	2024-08-06T13:40:29	style(config): add compat shim
