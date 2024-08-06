@@ -1,1 +1,1 @@
-032693	2024-08-06T17:26:55	refactor(deps): add retry backoff to client
+032694	2024-08-06T17:41:17	build(docs): document error codes
