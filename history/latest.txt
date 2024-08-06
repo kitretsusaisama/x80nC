@@ -1,1 +1,1 @@
-032673	2024-08-06T14:40:46	ci(ui): surface parse errors early
+032674	2024-08-06T14:50:22	feat(build): add schema version field
