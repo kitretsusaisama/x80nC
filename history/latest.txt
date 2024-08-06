@@ -1,1 +1,1 @@
-032671	2024-08-06T14:13:24	test(api): make shutdown idempotent
+032672	2024-08-06T14:29:15	chore(config): drop deprecated option alias
