@@ -1,1 +1,1 @@
-032703	2024-08-06T19:04:57	style(store): remove dead branch
+032704	2024-08-06T19:22:05	ci(core): add compat shim
