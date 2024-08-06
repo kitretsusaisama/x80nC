@@ -1,1 +1,1 @@
-032665	2024-08-06T13:40:29	style(config): add compat shim
+032666	2024-08-06T13:51:34	docs(cli): tighten input validation
