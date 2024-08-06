@@ -1,1 +1,1 @@
-032686	2024-08-06T16:39:37	ci(config): align naming with spec
+032687	2024-08-06T16:41:04	ci(ui): simplify state machine
