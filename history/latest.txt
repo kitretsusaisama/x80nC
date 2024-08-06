@@ -1,1 +1,1 @@
-032660	2024-08-06T12:36:11	chore(deps): verify checksum before write
+032661	2024-08-06T12:46:05	perf(runtime): surface parse errors early
