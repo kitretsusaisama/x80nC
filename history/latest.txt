@@ -1,1 +1,1 @@
-032711	2024-08-06T20:48:47	perf(deps): reduce allocation in hot loop
+032712	2024-08-06T20:58:30	feat(store): avoid double close

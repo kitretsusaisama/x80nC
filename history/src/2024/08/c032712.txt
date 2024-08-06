@@ -1,0 +1,3 @@
+2024-08-06T20:58:30 feat(store)
+feat(store): avoid double close
+synthetic commit 32712/60000
