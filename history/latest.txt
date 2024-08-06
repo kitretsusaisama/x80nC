@@ -1,1 +1,1 @@
-032680	2024-08-06T15:43:07	docs(cli): move constants to module
+032681	2024-08-06T16:01:02	feat(cli): replace magic number with constant
