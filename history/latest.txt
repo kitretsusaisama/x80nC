@@ -1,1 +1,1 @@
-032666	2024-08-06T13:51:34	docs(cli): tighten input validation
+032667	2024-08-06T13:56:03	style(deps): bound queue growth
