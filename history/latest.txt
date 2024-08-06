@@ -1,1 +1,1 @@
-032674	2024-08-06T14:50:22	feat(build): add schema version field
+032675	2024-08-06T15:05:51	refactor(core): make shutdown idempotent
