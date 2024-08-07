@@ -1,1 +1,1 @@
-032739	2024-08-07T13:34:31	build(core): tighten input validation
+032740	2024-08-07T14:00:54	ci(deps): avoid double close
