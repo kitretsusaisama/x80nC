@@ -1,1 +1,1 @@
-032730	2024-08-07T10:35:19	style(docs): add bench for sort path
+032731	2024-08-07T10:41:59	ci(build): drop deprecated option alias
