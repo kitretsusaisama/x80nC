@@ -1,1 +1,1 @@
-032752	2024-08-07T17:03:42	test(core): fix off-by-one in pagination
+032753	2024-08-07T17:34:53	refactor(store): add missing null check
