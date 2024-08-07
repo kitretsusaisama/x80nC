@@ -1,1 +1,1 @@
-032741	2024-08-07T14:16:12	build(store): add compat shim
+032742	2024-08-07T14:21:27	refactor(config): simplify state machine
