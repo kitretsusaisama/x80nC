@@ -1,1 +1,1 @@
-032736	2024-08-07T12:34:33	chore(ui): verify checksum before write
+032737	2024-08-07T12:55:06	chore(core): cache resolved config
