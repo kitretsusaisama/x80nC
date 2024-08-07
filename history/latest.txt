@@ -1,1 +1,1 @@
-032735	2024-08-07T12:25:02	style(build): surface parse errors early
+032736	2024-08-07T12:34:33	chore(ui): verify checksum before write
