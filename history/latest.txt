@@ -1,1 +1,1 @@
-032760	2024-08-07T20:11:34	fix(docs): tighten input validation
+032761	2024-08-07T20:32:27	perf(config): split loader from parser
