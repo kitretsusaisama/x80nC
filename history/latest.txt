@@ -1,1 +1,1 @@
-032746	2024-08-07T15:45:32	docs(api): extract shared serializer
+032747	2024-08-07T16:09:37	build(docs): pin dependency range
