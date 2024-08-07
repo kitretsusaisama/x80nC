@@ -1,1 +1,1 @@
-032757	2024-08-07T19:03:46	fix(core): fix incorrect default
+032758	2024-08-07T19:18:54	docs(build): reduce allocation in hot loop
