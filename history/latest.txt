@@ -1,1 +1,1 @@
-032732	2024-08-07T11:08:19	chore(deps): add compat shim
+032733	2024-08-07T11:35:26	perf(build): extract shared serializer
