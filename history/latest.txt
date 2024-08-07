@@ -1,1 +1,1 @@
-032755	2024-08-07T18:36:53	test(api): bound queue growth
+032756	2024-08-07T18:41:32	style(core): shorten critical section
