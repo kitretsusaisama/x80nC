@@ -1,1 +1,1 @@
-032737	2024-08-07T12:55:06	chore(core): cache resolved config
+032738	2024-08-07T13:17:45	test(build): surface parse errors early
