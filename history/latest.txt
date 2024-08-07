@@ -1,1 +1,1 @@
-032758	2024-08-07T19:18:54	docs(build): reduce allocation in hot loop
+032759	2024-08-07T19:40:17	feat(cli): add guard for stale cursor
