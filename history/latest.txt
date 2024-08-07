@@ -1,1 +1,1 @@
-032756	2024-08-07T18:41:32	style(core): shorten critical section
+032757	2024-08-07T19:03:46	fix(core): fix incorrect default
