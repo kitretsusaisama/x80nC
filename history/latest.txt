@@ -1,1 +1,1 @@
-032776	2024-08-09T16:44:39	build(cli): avoid double close
+032777	2024-08-09T17:29:03	docs(store): add schema version field
