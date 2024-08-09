@@ -1,1 +1,1 @@
-032775	2024-08-09T15:57:09	perf(docs): verify checksum before write
+032776	2024-08-09T16:44:39	build(cli): avoid double close
