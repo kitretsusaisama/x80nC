@@ -1,1 +1,1 @@
-032772	2024-08-09T14:57:37	docs(runtime): add guard for stale cursor
+032773	2024-08-09T15:21:21	perf(config): extract shared serializer
