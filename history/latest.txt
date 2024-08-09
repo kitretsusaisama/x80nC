@@ -1,1 +1,1 @@
-032779	2024-08-09T18:00:31	perf(runtime): add missing null check
+032780	2024-08-09T18:07:20	perf(ui): document error codes
