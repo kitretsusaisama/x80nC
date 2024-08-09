@@ -1,1 +1,1 @@
-032769	2024-08-09T13:20:37	test(runtime): avoid double close
+032770	2024-08-09T14:01:32	ci(store): add missing null check
