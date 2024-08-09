@@ -1,1 +1,1 @@
-032771	2024-08-09T14:50:24	test(runtime): add bench for sort path
+032772	2024-08-09T14:57:37	docs(runtime): add guard for stale cursor
