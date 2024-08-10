@@ -1,1 +1,1 @@
-032788	2024-08-10T11:05:53	build(store): normalise unicode input
+032789	2024-08-10T11:44:52	fix(ui): tighten input validation
