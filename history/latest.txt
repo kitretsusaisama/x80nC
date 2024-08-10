@@ -1,1 +1,1 @@
-032796	2024-08-10T14:25:06	fix(docs): add schema version field
+032797	2024-08-10T15:04:36	style(config): guard against empty payload
