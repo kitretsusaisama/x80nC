@@ -1,1 +1,1 @@
-032795	2024-08-10T14:02:33	chore(cli): document migration steps
+032796	2024-08-10T14:25:06	fix(docs): add schema version field
