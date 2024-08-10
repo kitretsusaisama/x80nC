@@ -1,1 +1,1 @@
-032797	2024-08-10T15:04:36	style(config): guard against empty payload
+032798	2024-08-10T15:44:42	fix(config): extract shared serializer
