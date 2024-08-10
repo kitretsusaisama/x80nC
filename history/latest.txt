@@ -1,1 +1,1 @@
-032798	2024-08-10T15:44:42	fix(config): extract shared serializer
+032799	2024-08-10T16:23:59	test(api): extract shared serializer
