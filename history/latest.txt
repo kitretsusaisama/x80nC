@@ -1,1 +1,1 @@
-032784	2024-08-09T19:59:34	chore(store): fix off-by-one in pagination
+032785	2024-08-10T09:49:25	docs(config): add compat shim
