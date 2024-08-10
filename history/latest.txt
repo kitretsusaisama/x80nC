@@ -1,1 +1,1 @@
-032801	2024-08-10T17:42:26	build(runtime): tighten input validation
+032802	2024-08-10T18:33:37	chore(cli): add schema version field
