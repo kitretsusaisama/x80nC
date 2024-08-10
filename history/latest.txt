@@ -1,1 +1,1 @@
-032792	2024-08-10T12:54:34	docs(config): add guard for stale cursor
+032793	2024-08-10T12:56:22	chore(cli): bound queue growth
