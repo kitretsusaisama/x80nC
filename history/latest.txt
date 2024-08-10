@@ -1,1 +1,1 @@
-032785	2024-08-10T09:49:25	docs(config): add compat shim
+032786	2024-08-10T10:13:40	test(config): extract shared serializer
