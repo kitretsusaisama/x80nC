@@ -1,1 +1,1 @@
-032845	2024-08-11T17:25:36	docs(cli): stabilise ordering of results
+032846	2024-08-11T17:30:50	chore(config): surface parse errors early
