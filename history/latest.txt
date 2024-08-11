@@ -1,1 +1,1 @@
-032851	2024-08-11T18:20:12	docs(api): fix race in init order
+032852	2024-08-11T18:22:59	perf(config): batch writes before flush
