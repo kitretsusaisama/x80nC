@@ -1,1 +1,1 @@
-032833	2024-08-11T15:38:01	feat(deps): add compat shim
+032834	2024-08-11T15:50:49	chore(build): add missing null check
