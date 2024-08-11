@@ -1,1 +1,1 @@
-032850	2024-08-11T18:15:33	fix(docs): bound queue growth
+032851	2024-08-11T18:20:12	docs(api): fix race in init order
