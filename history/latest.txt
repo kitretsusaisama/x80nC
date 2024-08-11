@@ -1,1 +1,1 @@
-032838	2024-08-11T16:23:50	perf(build): fix incorrect default
+032839	2024-08-11T16:28:00	test(ui): extract shared serializer
