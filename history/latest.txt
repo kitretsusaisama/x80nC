@@ -1,1 +1,1 @@
-032842	2024-08-11T16:54:31	test(config): add compat shim
+032843	2024-08-11T17:08:36	style(deps): fix incorrect default
