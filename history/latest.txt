@@ -1,1 +1,1 @@
-032853	2024-08-11T18:36:15	feat(api): align naming with spec
+032854	2024-08-11T18:38:11	fix(api): pin dependency range
