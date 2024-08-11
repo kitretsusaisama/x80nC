@@ -1,1 +1,1 @@
-032846	2024-08-11T17:30:50	chore(config): surface parse errors early
+032847	2024-08-11T17:32:25	ci(cli): cache resolved config
