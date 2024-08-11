@@ -1,1 +1,1 @@
-032841	2024-08-11T16:36:38	docs(config): move constants to module
+032842	2024-08-11T16:54:31	test(config): add compat shim
