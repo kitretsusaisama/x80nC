@@ -1,1 +1,1 @@
-032852	2024-08-11T18:22:59	perf(config): batch writes before flush
+032853	2024-08-11T18:36:15	feat(api): align naming with spec
