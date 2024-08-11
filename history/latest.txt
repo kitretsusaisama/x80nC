@@ -1,1 +1,1 @@
-032855	2024-08-11T18:40:47	chore(docs): add guard for stale cursor
+032856	2024-08-11T18:49:53	docs(api): reduce allocation in hot loop
