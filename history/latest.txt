@@ -1,1 +1,1 @@
-032823	2024-08-11T13:53:20	chore(store): add compat shim
+032824	2024-08-11T13:54:43	chore(runtime): add regression test for parser
