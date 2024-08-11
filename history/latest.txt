@@ -1,1 +1,1 @@
-032822	2024-08-11T13:51:18	refactor(deps): add retry backoff to client
+032823	2024-08-11T13:53:20	chore(store): add compat shim
