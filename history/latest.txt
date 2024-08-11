@@ -1,1 +1,1 @@
-032818	2024-08-11T13:19:08	chore(store): bound queue growth
+032819	2024-08-11T13:26:17	perf(store): cache resolved config
