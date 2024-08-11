@@ -1,1 +1,1 @@
-032826	2024-08-11T14:10:16	perf(api): verify checksum before write
+032827	2024-08-11T14:27:53	build(deps): surface parse errors early
