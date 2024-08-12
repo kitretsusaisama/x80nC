@@ -1,1 +1,1 @@
-032858	2024-08-12T13:17:23	test(deps): add guard for stale cursor
+032859	2024-08-12T17:46:39	ci(api): pin dependency range
