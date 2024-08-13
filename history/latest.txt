@@ -1,1 +1,1 @@
-032872	2024-08-13T14:19:12	chore(cli): remove dead branch
+032873	2024-08-13T14:35:23	build(cli): cache resolved config
