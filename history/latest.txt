@@ -1,1 +1,1 @@
-032876	2024-08-13T14:59:10	fix(core): fix race in init order
+032877	2024-08-13T14:59:55	style(cli): document migration steps
