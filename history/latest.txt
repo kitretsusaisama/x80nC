@@ -1,1 +1,1 @@
-032891	2024-08-13T19:08:18	docs(runtime): document error codes
+032892	2024-08-13T19:10:22	ci(store): surface parse errors early
