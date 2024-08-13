@@ -1,1 +1,1 @@
-032890	2024-08-13T18:48:02	feat(core): replace magic number with constant
+032891	2024-08-13T19:08:18	docs(runtime): document error codes
