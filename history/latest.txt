@@ -1,1 +1,1 @@
-032865	2024-08-13T12:52:43	build(config): pin dependency range
+032866	2024-08-13T13:03:27	perf(docs): fix off-by-one in pagination
