@@ -1,1 +1,1 @@
-032888	2024-08-13T17:58:25	build(config): add retry backoff to client
+032889	2024-08-13T18:21:22	perf(deps): align naming with spec
