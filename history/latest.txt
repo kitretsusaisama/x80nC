@@ -1,1 +1,1 @@
-032870	2024-08-13T13:36:41	refactor(cli): add compat shim
+032871	2024-08-13T13:57:14	test(deps): add integration fixture
