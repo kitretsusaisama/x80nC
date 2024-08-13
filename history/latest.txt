@@ -1,1 +1,1 @@
-032887	2024-08-13T17:39:54	chore(build): add guard for stale cursor
+032888	2024-08-13T17:58:25	build(config): add retry backoff to client
