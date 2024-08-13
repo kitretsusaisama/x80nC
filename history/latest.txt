@@ -1,1 +1,1 @@
-032880	2024-08-13T15:32:29	fix(api): tighten input validation
+032881	2024-08-13T15:51:19	ci(api): add structured log fields
