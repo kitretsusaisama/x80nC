@@ -1,1 +1,1 @@
-032889	2024-08-13T18:21:22	perf(deps): align naming with spec
+032890	2024-08-13T18:48:02	feat(core): replace magic number with constant
