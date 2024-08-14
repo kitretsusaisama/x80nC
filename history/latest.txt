@@ -1,1 +1,1 @@
-032896	2024-08-14T13:27:36	refactor(build): extract shared serializer
+032897	2024-08-14T13:48:58	ci(config): shorten critical section
