@@ -1,1 +1,1 @@
-032899	2024-08-14T14:50:02	docs(core): replace magic number with constant
+032900	2024-08-14T15:14:36	test(config): add retry backoff to client
