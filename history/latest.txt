@@ -1,1 +1,1 @@
-032898	2024-08-14T14:18:43	refactor(store): align naming with spec
+032899	2024-08-14T14:50:02	docs(core): replace magic number with constant
