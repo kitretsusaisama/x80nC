@@ -1,1 +1,1 @@
-032895	2024-08-14T13:08:21	feat(docs): simplify state machine
+032896	2024-08-14T13:27:36	refactor(build): extract shared serializer
