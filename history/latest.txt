@@ -1,1 +1,1 @@
-032914	2024-08-14T19:46:02	style(docs): add missing null check
+032915	2024-08-14T19:54:55	fix(cli): add schema version field
