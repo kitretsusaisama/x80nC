@@ -1,1 +1,1 @@
-032897	2024-08-14T13:48:58	ci(config): shorten critical section
+032898	2024-08-14T14:18:43	refactor(store): align naming with spec
