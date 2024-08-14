@@ -1,1 +1,1 @@
-032909	2024-08-14T17:56:27	test(store): shorten critical section
+032910	2024-08-14T18:03:07	style(build): simplify state machine
