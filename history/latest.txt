@@ -1,1 +1,1 @@
-032925	2024-08-15T13:25:42	refactor(runtime): surface parse errors early
+032926	2024-08-15T13:52:03	build(cli): fix incorrect default
