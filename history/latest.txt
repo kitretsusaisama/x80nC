@@ -1,1 +1,1 @@
-032921	2024-08-15T12:17:36	docs(core): surface parse errors early
+032922	2024-08-15T12:22:46	refactor(ui): bound queue growth
