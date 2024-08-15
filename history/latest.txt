@@ -1,1 +1,1 @@
-032946	2024-08-15T19:00:14	test(ui): document error codes
+032947	2024-08-15T19:25:00	chore(cli): fix race in init order
