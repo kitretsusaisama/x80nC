@@ -1,1 +1,1 @@
-032924	2024-08-15T13:09:57	ci(ui): add missing null check
+032925	2024-08-15T13:25:42	refactor(runtime): surface parse errors early
