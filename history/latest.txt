@@ -1,1 +1,1 @@
-032938	2024-08-15T16:35:16	feat(build): batch writes before flush
+032939	2024-08-15T16:46:15	docs(build): drop deprecated option alias
