@@ -1,1 +1,1 @@
-032936	2024-08-15T15:50:05	docs(core): replace magic number with constant
+032937	2024-08-15T16:13:21	docs(core): add regression test for parser
