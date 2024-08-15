@@ -1,1 +1,1 @@
-032935	2024-08-15T15:37:15	style(core): document migration steps
+032936	2024-08-15T15:50:05	docs(core): replace magic number with constant
