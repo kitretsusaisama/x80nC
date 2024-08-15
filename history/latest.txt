@@ -1,1 +1,1 @@
-032937	2024-08-15T16:13:21	docs(core): add regression test for parser
+032938	2024-08-15T16:35:16	feat(build): batch writes before flush
