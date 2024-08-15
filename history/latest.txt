@@ -1,1 +1,1 @@
-032920	2024-08-15T11:55:04	perf(core): make shutdown idempotent
+032921	2024-08-15T12:17:36	docs(core): surface parse errors early
