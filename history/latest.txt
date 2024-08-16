@@ -1,1 +1,1 @@
-032981	2024-08-16T19:56:00	feat(api): stabilise ordering of results
+032982	2024-08-16T19:59:33	build(runtime): batch writes before flush
