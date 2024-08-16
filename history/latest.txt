@@ -1,1 +1,1 @@
-032974	2024-08-16T17:53:52	feat(core): document error codes
+032975	2024-08-16T18:04:58	perf(cli): normalise unicode input
