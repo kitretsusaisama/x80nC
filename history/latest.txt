@@ -1,1 +1,1 @@
-032970	2024-08-16T16:52:25	chore(docs): simplify state machine
+032971	2024-08-16T17:09:25	refactor(deps): surface parse errors early
