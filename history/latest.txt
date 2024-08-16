@@ -1,1 +1,1 @@
-032952	2024-08-16T13:00:44	feat(ui): guard against empty payload
+032953	2024-08-16T13:09:33	refactor(ui): pin dependency range
