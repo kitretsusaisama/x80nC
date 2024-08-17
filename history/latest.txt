@@ -1,1 +1,1 @@
-032990	2024-08-17T15:46:56	refactor(build): document migration steps
+032991	2024-08-17T17:31:16	fix(runtime): add structured log fields
