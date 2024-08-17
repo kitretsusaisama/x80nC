@@ -1,1 +1,1 @@
-032986	2024-08-17T11:21:24	chore(docs): fix race in init order
+032987	2024-08-17T13:10:59	ci(build): surface parse errors early
