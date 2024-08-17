@@ -1,1 +1,1 @@
-032991	2024-08-17T17:31:16	fix(runtime): add structured log fields
+032992	2024-08-17T18:38:35	ci(runtime): simplify state machine
