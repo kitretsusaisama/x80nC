@@ -1,1 +1,1 @@
-032989	2024-08-17T15:31:37	fix(runtime): drop deprecated option alias
+032990	2024-08-17T15:46:56	refactor(build): document migration steps
