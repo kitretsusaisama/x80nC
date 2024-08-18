@@ -1,1 +1,1 @@
-033001	2024-08-18T12:42:38	style(build): split loader from parser
+033002	2024-08-18T12:50:15	feat(build): verify checksum before write
