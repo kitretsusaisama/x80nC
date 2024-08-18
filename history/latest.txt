@@ -1,1 +1,1 @@
-033003	2024-08-18T13:26:55	test(ui): move constants to module
+033004	2024-08-18T13:48:22	feat(ui): add missing null check
