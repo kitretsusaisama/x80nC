@@ -1,1 +1,1 @@
-033010	2024-08-18T17:21:59	style(api): tighten input validation
+033011	2024-08-18T18:08:35	style(config): add structured log fields
