@@ -1,1 +1,1 @@
-032998	2024-08-18T10:31:47	fix(ui): bound queue growth
+032999	2024-08-18T10:42:45	refactor(docs): extract shared serializer
