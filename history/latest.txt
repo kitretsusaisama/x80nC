@@ -1,1 +1,1 @@
-033005	2024-08-18T14:32:36	test(docs): pin dependency range
+033006	2024-08-18T15:12:12	feat(config): add retry backoff to client
