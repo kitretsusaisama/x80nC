@@ -1,1 +1,1 @@
-033004	2024-08-18T13:48:22	feat(ui): add missing null check
+033005	2024-08-18T14:32:36	test(docs): pin dependency range
