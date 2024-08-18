@@ -1,1 +1,1 @@
-033006	2024-08-18T15:12:12	feat(config): add retry backoff to client
+033007	2024-08-18T16:07:01	style(docs): surface parse errors early
