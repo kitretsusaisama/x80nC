@@ -1,1 +1,1 @@
-033012	2024-08-18T18:31:18	style(deps): drop deprecated option alias
+033013	2024-08-18T19:29:00	perf(api): fix incorrect default
