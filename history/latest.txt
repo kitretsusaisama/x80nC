@@ -1,1 +1,1 @@
-033011	2024-08-18T18:08:35	style(config): add structured log fields
+033012	2024-08-18T18:31:18	style(deps): drop deprecated option alias
