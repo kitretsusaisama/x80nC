@@ -1,1 +1,1 @@
-033007	2024-08-18T16:07:01	style(docs): surface parse errors early
+033008	2024-08-18T17:15:11	refactor(core): add guard for stale cursor
