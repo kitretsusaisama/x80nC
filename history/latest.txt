@@ -1,1 +1,1 @@
-033021	2024-08-19T21:58:52	chore(api): surface parse errors early
+033022	2024-08-19T22:21:21	docs(docs): reduce allocation in hot loop
