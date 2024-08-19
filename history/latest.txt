@@ -1,1 +1,1 @@
-033015	2024-08-19T15:16:18	build(runtime): avoid double close
+033016	2024-08-19T15:46:18	perf(ui): add structured log fields
