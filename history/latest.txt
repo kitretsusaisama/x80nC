@@ -1,1 +1,1 @@
-033020	2024-08-19T19:39:41	ci(cli): extract shared serializer
+033021	2024-08-19T21:58:52	chore(api): surface parse errors early
