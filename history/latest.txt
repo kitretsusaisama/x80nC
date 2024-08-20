@@ -1,1 +1,1 @@
-033054	2024-08-20T17:29:00	perf(docs): replace magic number with constant
+033055	2024-08-20T17:48:04	perf(api): reduce allocation in hot loop
