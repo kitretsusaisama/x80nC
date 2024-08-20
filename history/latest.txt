@@ -1,1 +1,1 @@
-033030	2024-08-20T11:28:56	style(runtime): normalise unicode input
+033031	2024-08-20T11:37:25	perf(deps): surface parse errors early
