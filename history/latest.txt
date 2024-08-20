@@ -1,1 +1,1 @@
-033032	2024-08-20T11:38:10	style(config): extract shared serializer
+033033	2024-08-20T12:05:44	chore(config): add retry backoff to client
