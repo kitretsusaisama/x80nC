@@ -1,1 +1,1 @@
-033033	2024-08-20T12:05:44	chore(config): add retry backoff to client
+033034	2024-08-20T12:25:14	chore(docs): cache resolved config
