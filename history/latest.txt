@@ -1,1 +1,1 @@
-033052	2024-08-20T17:00:19	chore(ui): surface parse errors early
+033053	2024-08-20T17:08:00	refactor(build): simplify state machine
