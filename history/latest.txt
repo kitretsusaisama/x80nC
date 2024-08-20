@@ -1,1 +1,1 @@
-033043	2024-08-20T14:16:42	perf(store): tighten input validation
+033044	2024-08-20T14:39:30	feat(runtime): surface parse errors early
