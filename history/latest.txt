@@ -1,1 +1,1 @@
-033038	2024-08-20T13:18:55	chore(docs): bound queue growth
+033039	2024-08-20T13:40:32	fix(docs): drop deprecated option alias
