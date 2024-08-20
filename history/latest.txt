@@ -1,1 +1,1 @@
-033036	2024-08-20T12:59:30	perf(api): replace magic number with constant
+033037	2024-08-20T13:12:38	feat(api): avoid double close
