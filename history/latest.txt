@@ -1,1 +1,1 @@
-033041	2024-08-20T13:50:18	style(build): add schema version field
+033042	2024-08-20T14:11:54	test(cli): document migration steps
