@@ -1,1 +1,1 @@
-033025	2024-08-20T10:30:17	chore(store): shorten critical section
+033026	2024-08-20T10:42:23	style(cli): simplify state machine
