@@ -1,1 +1,1 @@
-033040	2024-08-20T13:49:33	chore(docs): fix race in init order
+033041	2024-08-20T13:50:18	style(build): add schema version field
