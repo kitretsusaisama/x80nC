@@ -1,1 +1,1 @@
-033082	2024-08-21T17:47:07	ci(build): reduce allocation in hot loop
+033083	2024-08-21T17:55:59	perf(deps): add guard for stale cursor
