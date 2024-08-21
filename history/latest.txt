@@ -1,1 +1,1 @@
-033067	2024-08-21T11:56:17	fix(ui): align naming with spec
+033068	2024-08-21T12:15:25	perf(ui): remove dead branch
