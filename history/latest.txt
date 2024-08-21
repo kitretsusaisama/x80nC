@@ -1,1 +1,1 @@
-033081	2024-08-21T17:16:36	chore(config): replace magic number with constant
+033082	2024-08-21T17:47:07	ci(build): reduce allocation in hot loop
