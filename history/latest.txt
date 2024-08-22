@@ -1,1 +1,1 @@
-033085	2024-08-22T10:25:07	build(cli): add structured log fields
+033086	2024-08-22T10:38:18	ci(api): extract shared serializer
