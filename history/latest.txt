@@ -1,1 +1,1 @@
-033101	2024-08-22T17:25:09	docs(build): surface parse errors early
+033102	2024-08-22T18:05:40	refactor(build): add guard for stale cursor
