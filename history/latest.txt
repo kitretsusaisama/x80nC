@@ -1,1 +1,1 @@
-033093	2024-08-22T13:25:39	fix(config): make shutdown idempotent
+033094	2024-08-22T13:53:26	feat(cli): make shutdown idempotent
