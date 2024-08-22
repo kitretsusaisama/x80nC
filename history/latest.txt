@@ -1,1 +1,1 @@
-033084	2024-08-21T18:36:55	refactor(build): add guard for stale cursor
+033085	2024-08-22T10:25:07	build(cli): add structured log fields
