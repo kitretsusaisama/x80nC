@@ -1,1 +1,1 @@
-033107	2024-08-22T21:03:45	fix(cli): move constants to module
+033108	2024-08-22T21:37:19	refactor(cli): normalise unicode input
