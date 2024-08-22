@@ -1,1 +1,1 @@
-033094	2024-08-22T13:53:26	feat(cli): make shutdown idempotent
+033095	2024-08-22T14:24:42	style(cli): pin dependency range
