@@ -1,1 +1,1 @@
-033100	2024-08-22T16:44:55	feat(cli): add integration fixture
+033101	2024-08-22T17:25:09	docs(build): surface parse errors early
