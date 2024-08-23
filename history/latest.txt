@@ -1,1 +1,1 @@
-033109	2024-08-23T13:05:39	fix(api): cache resolved config
+033110	2024-08-23T15:12:33	chore(core): pin dependency range
