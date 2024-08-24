@@ -1,1 +1,1 @@
-033116	2024-08-24T12:40:16	docs(cli): add compat shim
+033117	2024-08-24T12:56:54	chore(build): fix incorrect default
