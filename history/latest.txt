@@ -1,1 +1,1 @@
-033115	2024-08-24T12:25:56	ci(config): batch writes before flush
+033116	2024-08-24T12:40:16	docs(cli): add compat shim
