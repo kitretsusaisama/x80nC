@@ -1,1 +1,1 @@
-033123	2024-08-24T15:34:04	ci(build): add guard for stale cursor
+033124	2024-08-24T16:04:37	fix(build): add regression test for parser
