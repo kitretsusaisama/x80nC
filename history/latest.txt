@@ -1,1 +1,1 @@
-033152	2024-08-25T19:59:25	refactor(build): split loader from parser
+033153	2024-08-25T20:30:49	fix(docs): add integration fixture
