@@ -1,1 +1,1 @@
-033131	2024-08-25T11:47:12	ci(deps): add structured log fields
+033132	2024-08-25T11:53:28	perf(cli): add integration fixture
