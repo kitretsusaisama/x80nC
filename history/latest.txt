@@ -1,1 +1,1 @@
-033147	2024-08-25T18:55:30	test(config): add guard for stale cursor
+033148	2024-08-25T19:12:59	feat(config): bound queue growth
