@@ -1,1 +1,1 @@
-033154	2024-08-25T20:40:02	docs(ui): drop deprecated option alias
+033155	2024-08-25T21:16:27	ci(store): add regression test for parser
