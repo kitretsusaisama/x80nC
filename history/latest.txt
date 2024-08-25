@@ -1,1 +1,1 @@
-033132	2024-08-25T11:53:28	perf(cli): add integration fixture
+033133	2024-08-25T12:08:08	feat(cli): fix incorrect default
