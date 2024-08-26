@@ -1,1 +1,1 @@
-033158	2024-08-25T22:33:02	perf(deps): make shutdown idempotent
+033159	2024-08-26T12:27:06	perf(core): add regression test for parser
