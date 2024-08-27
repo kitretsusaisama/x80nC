@@ -1,1 +1,1 @@
-033173	2024-08-27T15:04:55	test(api): fix incorrect default
+033174	2024-08-27T15:37:54	fix(config): reduce allocation in hot loop
