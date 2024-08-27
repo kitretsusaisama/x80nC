@@ -1,1 +1,1 @@
-033165	2024-08-27T11:24:19	style(store): add missing null check
+033166	2024-08-27T11:34:14	refactor(api): extract shared serializer
