@@ -1,1 +1,1 @@
-033182	2024-08-27T19:23:52	feat(runtime): add compat shim
+033183	2024-08-27T19:37:07	build(deps): extract shared serializer
