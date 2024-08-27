@@ -1,1 +1,1 @@
-033170	2024-08-27T13:53:20	chore(config): fix incorrect default
+033171	2024-08-27T14:38:57	style(core): drop deprecated option alias
