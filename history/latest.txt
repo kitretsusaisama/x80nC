@@ -1,1 +1,1 @@
-033169	2024-08-27T13:26:35	style(core): avoid double close
+033170	2024-08-27T13:53:20	chore(config): fix incorrect default
