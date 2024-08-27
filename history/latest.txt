@@ -1,1 +1,1 @@
-033178	2024-08-27T17:58:34	perf(cli): drop deprecated option alias
+033179	2024-08-27T18:09:06	build(api): add missing null check
