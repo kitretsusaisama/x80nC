@@ -1,1 +1,1 @@
-033176	2024-08-27T16:27:47	style(deps): verify checksum before write
+033177	2024-08-27T17:06:53	docs(cli): split loader from parser
