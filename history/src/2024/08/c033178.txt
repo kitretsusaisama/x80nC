@@ -1,0 +1,3 @@
+2024-08-27T17:58:34 perf(cli)
+perf(cli): drop deprecated option alias
+synthetic commit 33178/60000

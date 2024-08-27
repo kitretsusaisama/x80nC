@@ -1,1 +1,1 @@
-033177	2024-08-27T17:06:53	docs(cli): split loader from parser
+033178	2024-08-27T17:58:34	perf(cli): drop deprecated option alias
