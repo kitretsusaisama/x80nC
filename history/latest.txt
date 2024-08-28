@@ -1,1 +1,1 @@
-033210	2024-08-28T16:40:01	refactor(api): drop deprecated option alias
+033211	2024-08-28T16:51:55	chore(build): fix race in init order
