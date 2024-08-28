@@ -1,1 +1,1 @@
-033208	2024-08-28T16:10:37	style(build): add compat shim
+033209	2024-08-28T16:30:01	chore(build): verify checksum before write
