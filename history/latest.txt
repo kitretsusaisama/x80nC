@@ -1,1 +1,1 @@
-033207	2024-08-28T15:51:08	ci(ui): avoid double close
+033208	2024-08-28T16:10:37	style(build): add compat shim
