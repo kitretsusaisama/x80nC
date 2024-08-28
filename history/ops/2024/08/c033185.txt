@@ -1,0 +1,3 @@
+2024-08-28T11:16:14 ci(config)
+ci(config): make shutdown idempotent
+synthetic commit 33185/60000
