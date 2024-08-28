@@ -1,1 +1,1 @@
-033205	2024-08-28T15:29:57	test(docs): simplify state machine
+033206	2024-08-28T15:43:13	perf(runtime): align naming with spec
