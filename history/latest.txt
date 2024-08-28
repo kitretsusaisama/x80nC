@@ -1,1 +1,1 @@
-033194	2024-08-28T13:15:42	fix(deps): align naming with spec
+033195	2024-08-28T13:31:39	feat(ui): fix off-by-one in pagination
