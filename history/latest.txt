@@ -1,1 +1,1 @@
-033191	2024-08-28T12:28:57	feat(deps): add structured log fields
+033192	2024-08-28T12:39:48	chore(config): add guard for stale cursor
