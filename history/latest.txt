@@ -1,1 +1,1 @@
-033216	2024-08-28T17:32:10	ci(store): add guard for stale cursor
+033217	2024-08-28T17:54:57	chore(store): add retry backoff to client
