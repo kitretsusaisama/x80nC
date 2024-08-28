@@ -1,1 +1,1 @@
-033215	2024-08-28T17:26:26	test(deps): harden path normalisation
+033216	2024-08-28T17:32:10	ci(store): add guard for stale cursor
