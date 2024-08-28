@@ -1,1 +1,1 @@
-033209	2024-08-28T16:30:01	chore(build): verify checksum before write
+033210	2024-08-28T16:40:01	refactor(api): drop deprecated option alias
