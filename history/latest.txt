@@ -1,1 +1,1 @@
-033197	2024-08-28T14:02:34	test(core): fix incorrect default
+033198	2024-08-28T14:08:42	chore(docs): reduce allocation in hot loop
