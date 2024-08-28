@@ -1,1 +1,1 @@
-033223	2024-08-28T19:02:25	style(cli): stabilise ordering of results
+033224	2024-08-28T19:20:27	fix(store): avoid double close
