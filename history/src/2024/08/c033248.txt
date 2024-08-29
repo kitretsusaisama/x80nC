@@ -1,0 +1,3 @@
+2024-08-29T16:38:23 style(core)
+style(core): add missing null check
+synthetic commit 33248/60000
