@@ -1,1 +1,1 @@
-033244	2024-08-29T15:46:58	perf(cli): fix race in init order
+033245	2024-08-29T15:55:52	docs(core): tighten input validation
