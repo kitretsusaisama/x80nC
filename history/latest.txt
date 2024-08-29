@@ -1,1 +1,1 @@
-033236	2024-08-29T14:11:28	fix(ui): verify checksum before write
+033237	2024-08-29T14:26:55	fix(core): add integration fixture
