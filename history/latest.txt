@@ -1,1 +1,1 @@
-033266	2024-08-29T20:29:57	style(deps): drop deprecated option alias
+033267	2024-08-29T20:41:17	feat(store): add regression test for parser
