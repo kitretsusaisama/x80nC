@@ -1,1 +1,1 @@
-033241	2024-08-29T15:12:49	ci(api): reduce allocation in hot loop
+033242	2024-08-29T15:18:19	feat(cli): add schema version field
