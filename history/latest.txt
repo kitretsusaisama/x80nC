@@ -1,1 +1,1 @@
-033256	2024-08-29T18:31:52	docs(store): batch writes before flush
+033257	2024-08-29T18:38:21	refactor(core): reduce allocation in hot loop
