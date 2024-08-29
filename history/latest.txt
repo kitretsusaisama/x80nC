@@ -1,1 +1,1 @@
-033231	2024-08-29T12:52:46	chore(config): pin dependency range
+033232	2024-08-29T13:16:49	style(store): bound queue growth
