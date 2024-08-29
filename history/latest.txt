@@ -1,1 +1,1 @@
-033265	2024-08-29T20:26:14	ci(deps): fix race in init order
+033266	2024-08-29T20:29:57	style(deps): drop deprecated option alias
