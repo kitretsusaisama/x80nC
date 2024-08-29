@@ -1,0 +1,3 @@
+2024-08-29T15:12:49 ci(api)
+ci(api): reduce allocation in hot loop
+synthetic commit 33241/60000
