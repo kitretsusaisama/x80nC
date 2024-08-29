@@ -1,1 +1,1 @@
-033243	2024-08-29T15:24:03	style(store): add bench for sort path
+033244	2024-08-29T15:46:58	perf(cli): fix race in init order

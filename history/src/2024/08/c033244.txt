@@ -1,0 +1,3 @@
+2024-08-29T15:46:58 perf(cli)
+perf(cli): fix race in init order
+synthetic commit 33244/60000
