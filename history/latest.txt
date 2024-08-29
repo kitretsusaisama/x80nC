@@ -1,1 +1,1 @@
-033270	2024-08-29T21:14:10	fix(cli): fix race in init order
+033271	2024-08-29T21:18:07	refactor(deps): batch writes before flush
