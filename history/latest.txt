@@ -1,1 +1,1 @@
-033257	2024-08-29T18:38:21	refactor(core): reduce allocation in hot loop
+033258	2024-08-29T19:00:35	test(core): guard against empty payload
