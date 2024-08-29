@@ -1,1 +1,1 @@
-033255	2024-08-29T18:11:07	chore(api): align naming with spec
+033256	2024-08-29T18:31:52	docs(store): batch writes before flush
