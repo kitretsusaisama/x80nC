@@ -1,1 +1,1 @@
-033230	2024-08-29T12:45:22	perf(build): make shutdown idempotent
+033231	2024-08-29T12:52:46	chore(config): pin dependency range
