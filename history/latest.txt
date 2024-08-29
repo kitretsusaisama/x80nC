@@ -1,1 +1,1 @@
-033258	2024-08-29T19:00:35	test(core): guard against empty payload
+033259	2024-08-29T19:16:42	test(build): extract shared serializer
