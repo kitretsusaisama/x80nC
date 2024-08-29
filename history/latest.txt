@@ -1,1 +1,1 @@
-033227	2024-08-29T11:56:56	style(config): document error codes
+033228	2024-08-29T12:08:34	docs(config): verify checksum before write
