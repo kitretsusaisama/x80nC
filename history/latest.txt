@@ -1,1 +1,1 @@
-033263	2024-08-29T20:13:37	ci(ui): drop deprecated option alias
+033264	2024-08-29T20:17:06	perf(store): move constants to module
