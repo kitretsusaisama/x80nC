@@ -1,1 +1,1 @@
-033274	2024-08-30T15:52:50	docs(config): split loader from parser
+033275	2024-08-30T17:03:24	fix(config): avoid double close
