@@ -1,1 +1,1 @@
-033276	2024-08-30T19:33:47	fix(core): pin dependency range
+033277	2024-08-30T21:11:23	docs(build): add compat shim
