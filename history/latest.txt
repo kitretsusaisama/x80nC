@@ -1,1 +1,1 @@
-033275	2024-08-30T17:03:24	fix(config): avoid double close
+033276	2024-08-30T19:33:47	fix(core): pin dependency range
