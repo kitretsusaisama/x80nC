@@ -1,0 +1,3 @@
+2024-08-31T13:25:26 docs(build)
+docs(build): surface parse errors early
+synthetic commit 33280/60000
