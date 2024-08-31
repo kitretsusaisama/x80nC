@@ -1,1 +1,1 @@
-033287	2024-08-31T19:59:36	perf(build): batch writes before flush
+033288	2024-08-31T20:54:52	fix(store): move constants to module
