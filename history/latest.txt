@@ -1,1 +1,1 @@
-033280	2024-08-31T13:25:26	docs(build): surface parse errors early
+033281	2024-08-31T14:12:01	build(cli): replace magic number with constant
