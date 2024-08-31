@@ -1,1 +1,1 @@
-033282	2024-08-31T15:10:09	feat(core): surface parse errors early
+033283	2024-08-31T15:45:04	docs(api): avoid double close
