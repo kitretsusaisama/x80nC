@@ -1,1 +1,1 @@
-033281	2024-08-31T14:12:01	build(cli): replace magic number with constant
+033282	2024-08-31T15:10:09	feat(core): surface parse errors early
