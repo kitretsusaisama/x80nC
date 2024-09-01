@@ -1,1 +1,1 @@
-033292	2024-09-01T16:51:30	chore(api): add guard for stale cursor
+033293	2024-09-01T19:06:14	ci(store): replace magic number with constant
