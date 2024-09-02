@@ -1,1 +1,1 @@
-033341	2024-09-02T18:12:04	test(api): add compat shim
+033342	2024-09-02T18:15:45	perf(build): add guard for stale cursor
