@@ -1,1 +1,1 @@
-033311	2024-09-02T12:36:51	chore(cli): split loader from parser
+033312	2024-09-02T12:52:15	fix(docs): extract shared serializer
