@@ -1,1 +1,1 @@
-033297	2024-09-02T09:24:25	ci(ui): shorten critical section
+033298	2024-09-02T09:41:06	perf(core): remove dead branch
