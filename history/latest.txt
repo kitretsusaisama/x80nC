@@ -1,1 +1,1 @@
-033360	2024-09-02T20:35:48	perf(api): clean up unused imports
+033361	2024-09-02T20:41:41	docs(cli): surface parse errors early
