@@ -1,1 +1,1 @@
-033330	2024-09-02T16:15:13	test(config): avoid double close
+033331	2024-09-02T16:19:44	perf(build): shorten critical section
