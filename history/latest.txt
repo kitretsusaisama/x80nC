@@ -1,1 +1,1 @@
-033326	2024-09-02T15:38:22	fix(docs): make shutdown idempotent
+033327	2024-09-02T15:46:09	test(build): add missing null check
