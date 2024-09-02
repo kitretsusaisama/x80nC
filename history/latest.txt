@@ -1,1 +1,1 @@
-033357	2024-09-02T20:16:59	build(api): add compat shim
+033358	2024-09-02T20:20:56	docs(store): replace magic number with constant
