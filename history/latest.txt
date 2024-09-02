@@ -1,1 +1,1 @@
-033301	2024-09-02T10:14:15	docs(deps): verify checksum before write
+033302	2024-09-02T10:32:11	fix(runtime): add guard for stale cursor
