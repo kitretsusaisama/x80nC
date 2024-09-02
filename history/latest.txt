@@ -1,1 +1,1 @@
-033329	2024-09-02T16:07:37	feat(core): align naming with spec
+033330	2024-09-02T16:15:13	test(config): avoid double close
