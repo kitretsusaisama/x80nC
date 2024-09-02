@@ -1,1 +1,1 @@
-033349	2024-09-02T18:50:39	ci(deps): batch writes before flush
+033350	2024-09-02T18:56:08	perf(store): document error codes
