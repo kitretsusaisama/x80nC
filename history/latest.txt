@@ -1,1 +1,1 @@
-033304	2024-09-02T11:00:45	chore(ui): pin dependency range
+033305	2024-09-02T11:18:54	ci(build): replace magic number with constant
