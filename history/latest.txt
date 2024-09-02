@@ -1,1 +1,1 @@
-033355	2024-09-02T19:47:35	test(store): surface parse errors early
+033356	2024-09-02T19:58:31	feat(core): fix off-by-one in pagination
