@@ -1,1 +1,1 @@
-033313	2024-09-02T12:53:35	perf(runtime): make shutdown idempotent
+033314	2024-09-02T13:07:04	perf(cli): document error codes
