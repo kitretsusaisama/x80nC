@@ -1,1 +1,1 @@
-033332	2024-09-02T16:29:37	ci(runtime): shorten critical section
+033333	2024-09-02T16:44:21	chore(cli): align naming with spec
