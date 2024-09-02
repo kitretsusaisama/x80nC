@@ -1,1 +1,1 @@
-033309	2024-09-02T12:12:24	test(config): harden path normalisation
+033310	2024-09-02T12:20:54	refactor(docs): add guard for stale cursor
