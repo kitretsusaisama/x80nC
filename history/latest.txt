@@ -1,1 +1,1 @@
-033397	2024-09-03T17:48:00	fix(deps): reduce allocation in hot loop
+033398	2024-09-03T18:05:32	feat(core): batch writes before flush
