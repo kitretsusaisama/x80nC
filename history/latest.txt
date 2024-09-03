@@ -1,1 +1,1 @@
-033410	2024-09-03T20:52:00	fix(ui): surface parse errors early
+033411	2024-09-03T20:59:55	refactor(deps): add compat shim
