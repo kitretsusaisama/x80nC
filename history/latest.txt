@@ -1,1 +1,1 @@
-033388	2024-09-03T16:26:25	perf(config): split loader from parser
+033389	2024-09-03T16:39:14	ci(ui): normalise unicode input
