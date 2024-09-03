@@ -1,1 +1,1 @@
-033392	2024-09-03T16:55:33	test(cli): reduce allocation in hot loop
+033393	2024-09-03T17:13:40	docs(deps): drop deprecated option alias
