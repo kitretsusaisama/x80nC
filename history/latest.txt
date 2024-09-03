@@ -1,1 +1,1 @@
-033396	2024-09-03T17:35:29	perf(config): replace magic number with constant
+033397	2024-09-03T17:48:00	fix(deps): reduce allocation in hot loop
