@@ -1,1 +1,1 @@
-033394	2024-09-03T17:14:25	fix(cli): collapse duplicate helpers
+033395	2024-09-03T17:18:09	perf(api): add structured log fields
