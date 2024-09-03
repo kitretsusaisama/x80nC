@@ -1,1 +1,1 @@
-033361	2024-09-02T20:41:41	docs(cli): surface parse errors early
+033362	2024-09-03T11:46:18	style(store): simplify state machine
