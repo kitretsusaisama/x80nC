@@ -1,1 +1,1 @@
-033362	2024-09-03T11:46:18	style(store): simplify state machine
+033363	2024-09-03T11:54:49	feat(config): tighten input validation
