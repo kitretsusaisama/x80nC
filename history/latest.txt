@@ -1,1 +1,1 @@
-033383	2024-09-03T15:29:14	ci(ui): surface parse errors early
+033384	2024-09-03T15:45:00	fix(store): add structured log fields
