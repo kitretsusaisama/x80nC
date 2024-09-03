@@ -1,1 +1,1 @@
-033381	2024-09-03T15:09:10	refactor(deps): document migration steps
+033382	2024-09-03T15:28:29	chore(cli): surface parse errors early
