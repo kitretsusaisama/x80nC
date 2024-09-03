@@ -1,1 +1,1 @@
-033393	2024-09-03T17:13:40	docs(deps): drop deprecated option alias
+033394	2024-09-03T17:14:25	fix(cli): collapse duplicate helpers
