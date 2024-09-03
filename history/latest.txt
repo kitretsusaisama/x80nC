@@ -1,1 +1,1 @@
-033411	2024-09-03T20:59:55	refactor(deps): add compat shim
+033412	2024-09-03T21:14:04	perf(api): simplify state machine
