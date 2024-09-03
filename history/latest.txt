@@ -1,1 +1,1 @@
-033371	2024-09-03T13:51:01	style(cli): normalise unicode input
+033372	2024-09-03T13:51:46	fix(api): drop deprecated option alias
