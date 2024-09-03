@@ -1,1 +1,1 @@
-033363	2024-09-03T11:54:49	feat(config): tighten input validation
+033364	2024-09-03T12:14:47	test(store): extract shared serializer
