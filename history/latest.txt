@@ -1,1 +1,1 @@
-033432	2024-09-04T12:56:57	perf(cli): guard against empty payload
+033433	2024-09-04T13:27:04	refactor(docs): simplify state machine
