@@ -1,1 +1,1 @@
-033435	2024-09-04T14:20:01	perf(core): move constants to module
+033436	2024-09-04T14:43:14	docs(build): add schema version field
