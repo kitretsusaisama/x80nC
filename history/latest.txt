@@ -1,1 +1,1 @@
-033423	2024-09-04T10:56:39	perf(build): drop deprecated option alias
+033424	2024-09-04T11:00:14	style(cli): move constants to module
