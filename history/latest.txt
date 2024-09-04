@@ -1,1 +1,1 @@
-033422	2024-09-04T10:34:39	docs(api): split loader from parser
+033423	2024-09-04T10:56:39	perf(build): drop deprecated option alias

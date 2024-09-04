@@ -1,0 +1,3 @@
+2024-09-04T10:56:39 perf(build)
+perf(build): drop deprecated option alias
+synthetic commit 33423/60000
