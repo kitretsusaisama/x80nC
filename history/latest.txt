@@ -1,1 +1,1 @@
-033446	2024-09-04T17:44:42	feat(core): reduce allocation in hot loop
+033447	2024-09-04T17:53:18	refactor(ui): split loader from parser
