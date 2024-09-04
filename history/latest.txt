@@ -1,1 +1,1 @@
-033428	2024-09-04T12:00:48	feat(store): tighten input validation
+033429	2024-09-04T12:13:11	test(runtime): cache resolved config
