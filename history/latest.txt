@@ -1,1 +1,1 @@
-033444	2024-09-04T17:00:55	refactor(build): surface parse errors early
+033445	2024-09-04T17:16:56	chore(build): fix race in init order
