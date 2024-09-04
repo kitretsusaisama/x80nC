@@ -1,1 +1,1 @@
-033433	2024-09-04T13:27:04	refactor(docs): simplify state machine
+033434	2024-09-04T13:51:17	style(store): tighten input validation
