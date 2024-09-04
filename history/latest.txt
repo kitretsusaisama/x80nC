@@ -1,1 +1,1 @@
-033431	2024-09-04T12:48:17	fix(core): surface parse errors early
+033432	2024-09-04T12:56:57	perf(cli): guard against empty payload

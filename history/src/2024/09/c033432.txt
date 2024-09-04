@@ -1,0 +1,3 @@
+2024-09-04T12:56:57 perf(cli)
+perf(cli): guard against empty payload
+synthetic commit 33432/60000
