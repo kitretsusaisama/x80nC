@@ -1,1 +1,1 @@
-033443	2024-09-04T16:51:54	refactor(docs): document error codes
+033444	2024-09-04T17:00:55	refactor(build): surface parse errors early
