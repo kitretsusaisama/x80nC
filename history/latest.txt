@@ -1,1 +1,1 @@
-033434	2024-09-04T13:51:17	style(store): tighten input validation
+033435	2024-09-04T14:20:01	perf(core): move constants to module
