@@ -1,1 +1,1 @@
-033437	2024-09-04T15:01:37	chore(build): verify checksum before write
+033438	2024-09-04T15:24:06	fix(core): add integration fixture
