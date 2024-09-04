@@ -1,1 +1,1 @@
-033429	2024-09-04T12:13:11	test(runtime): cache resolved config
+033430	2024-09-04T12:18:55	fix(store): reduce allocation in hot loop
