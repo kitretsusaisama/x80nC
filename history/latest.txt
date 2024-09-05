@@ -1,1 +1,1 @@
-033453	2024-09-05T11:33:09	chore(deps): remove dead branch
+033454	2024-09-05T13:07:53	fix(config): add missing null check
