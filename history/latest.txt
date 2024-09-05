@@ -1,1 +1,1 @@
-033454	2024-09-05T13:07:53	fix(config): add missing null check
+033455	2024-09-05T15:46:15	ci(cli): document error codes
