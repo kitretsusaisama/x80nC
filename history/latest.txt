@@ -1,1 +1,1 @@
-033469	2024-09-06T17:24:42	build(build): shorten critical section
+033470	2024-09-06T17:50:15	docs(ui): reduce allocation in hot loop
