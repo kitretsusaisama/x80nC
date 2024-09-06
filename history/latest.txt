@@ -1,1 +1,1 @@
-033461	2024-09-06T11:04:36	feat(core): tighten input validation
+033462	2024-09-06T11:58:15	test(cli): replace magic number with constant
