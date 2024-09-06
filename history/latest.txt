@@ -1,1 +1,1 @@
-033465	2024-09-06T14:48:52	ci(ui): align naming with spec
+033466	2024-09-06T15:53:29	feat(store): guard against empty payload
