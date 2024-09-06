@@ -1,1 +1,1 @@
-033470	2024-09-06T17:50:15	docs(ui): reduce allocation in hot loop
+033471	2024-09-06T17:51:00	chore(cli): guard against empty payload
