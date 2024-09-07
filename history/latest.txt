@@ -1,1 +1,1 @@
-033473	2024-09-07T12:07:02	chore(deps): collapse duplicate helpers
+033474	2024-09-07T13:08:30	feat(core): simplify state machine
