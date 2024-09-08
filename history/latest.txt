@@ -1,1 +1,1 @@
-033484	2024-09-08T16:08:56	build(runtime): bound queue growth
+033485	2024-09-08T17:07:42	build(runtime): extract shared serializer
