@@ -1,1 +1,1 @@
-033501	2024-09-09T15:02:56	test(ui): drop deprecated option alias
+033502	2024-09-09T16:18:57	fix(ui): shorten critical section
