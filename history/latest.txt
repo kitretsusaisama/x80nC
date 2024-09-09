@@ -1,1 +1,1 @@
-033497	2024-09-09T12:48:09	fix(docs): avoid double close
+033498	2024-09-09T13:27:45	ci(config): add missing null check
