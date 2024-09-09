@@ -1,1 +1,1 @@
-033508	2024-09-09T19:18:01	fix(build): add guard for stale cursor
+033509	2024-09-09T20:37:53	docs(store): fix incorrect default
