@@ -1,1 +1,1 @@
-033498	2024-09-09T13:27:45	ci(config): add missing null check
+033499	2024-09-09T14:22:46	fix(runtime): batch writes before flush
