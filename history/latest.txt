@@ -1,1 +1,1 @@
-033509	2024-09-09T20:37:53	docs(store): fix incorrect default
+033510	2024-09-09T21:04:28	build(api): cache resolved config
