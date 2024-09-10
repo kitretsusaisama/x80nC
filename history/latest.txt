@@ -1,1 +1,1 @@
-033512	2024-09-10T13:15:50	build(config): simplify state machine
+033513	2024-09-10T15:39:56	feat(store): document migration steps
