@@ -1,1 +1,1 @@
-033592	2024-09-11T21:25:48	chore(docs): align naming with spec
+033593	2024-09-11T21:32:05	docs(store): replace magic number with constant
