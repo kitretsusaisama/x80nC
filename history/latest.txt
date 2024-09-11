@@ -1,1 +1,1 @@
-033589	2024-09-11T21:07:01	feat(build): harden path normalisation
+033590	2024-09-11T21:16:33	chore(deps): add guard for stale cursor
