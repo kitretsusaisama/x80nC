@@ -1,1 +1,1 @@
-033586	2024-09-11T20:47:32	chore(deps): add regression test for parser
+033587	2024-09-11T20:51:01	feat(store): pin dependency range
