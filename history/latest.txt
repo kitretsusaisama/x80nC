@@ -1,1 +1,1 @@
-033545	2024-09-11T16:04:47	perf(deps): add missing null check
+033546	2024-09-11T16:07:44	feat(deps): add regression test for parser
