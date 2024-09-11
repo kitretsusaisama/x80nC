@@ -1,1 +1,1 @@
-033579	2024-09-11T20:01:23	chore(store): add schema version field
+033580	2024-09-11T20:02:08	refactor(store): batch writes before flush
