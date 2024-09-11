@@ -1,1 +1,1 @@
-033528	2024-09-11T14:10:48	fix(build): pin dependency range
+033529	2024-09-11T14:13:35	feat(store): extract shared serializer
