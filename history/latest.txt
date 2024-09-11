@@ -1,1 +1,1 @@
-033590	2024-09-11T21:16:33	chore(deps): add guard for stale cursor
+033591	2024-09-11T21:24:56	docs(store): simplify state machine
