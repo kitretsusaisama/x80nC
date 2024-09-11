@@ -1,1 +1,1 @@
-033516	2024-09-10T21:50:55	perf(store): fix off-by-one in pagination
+033517	2024-09-11T13:01:26	perf(store): pin dependency range
