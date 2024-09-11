@@ -1,1 +1,1 @@
-033583	2024-09-11T20:19:04	build(core): tighten input validation
+033584	2024-09-11T20:30:19	style(cli): simplify state machine
