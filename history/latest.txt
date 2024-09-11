@@ -1,1 +1,1 @@
-033574	2024-09-11T19:27:06	style(core): reduce allocation in hot loop
+033575	2024-09-11T19:27:51	style(docs): shorten critical section
