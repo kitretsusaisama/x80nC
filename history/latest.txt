@@ -1,1 +1,1 @@
-033573	2024-09-11T19:24:59	ci(runtime): pin dependency range
+033574	2024-09-11T19:27:06	style(core): reduce allocation in hot loop
