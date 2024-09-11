@@ -1,1 +1,1 @@
-033582	2024-09-11T20:14:07	chore(api): add timeout to outbound call
+033583	2024-09-11T20:19:04	build(core): tighten input validation
