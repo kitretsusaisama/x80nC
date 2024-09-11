@@ -1,1 +1,1 @@
-033563	2024-09-11T18:07:56	perf(api): add compat shim
+033564	2024-09-11T18:16:37	fix(deps): avoid double close
