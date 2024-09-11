@@ -1,1 +1,1 @@
-033536	2024-09-11T15:05:55	test(cli): add missing null check
+033537	2024-09-11T15:17:56	test(store): shorten critical section
