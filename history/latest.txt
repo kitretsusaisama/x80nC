@@ -1,1 +1,1 @@
-033524	2024-09-11T13:40:49	style(core): simplify state machine
+033525	2024-09-11T13:48:28	chore(ui): add guard for stale cursor
