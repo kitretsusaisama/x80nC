@@ -1,1 +1,1 @@
-033542	2024-09-11T15:42:50	fix(build): fix incorrect default
+033543	2024-09-11T15:49:52	perf(runtime): add compat shim
