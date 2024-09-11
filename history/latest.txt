@@ -1,1 +1,1 @@
-033580	2024-09-11T20:02:08	refactor(store): batch writes before flush
+033581	2024-09-11T20:08:02	style(api): cache resolved config
