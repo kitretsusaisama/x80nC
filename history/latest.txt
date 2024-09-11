@@ -1,1 +1,1 @@
-033548	2024-09-11T16:21:46	chore(ui): stabilise ordering of results
+033549	2024-09-11T16:32:11	refactor(config): replace magic number with constant
