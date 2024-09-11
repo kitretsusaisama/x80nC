@@ -1,1 +1,1 @@
-033570	2024-09-11T19:06:39	perf(api): split loader from parser
+033571	2024-09-11T19:15:32	fix(cli): replace magic number with constant
