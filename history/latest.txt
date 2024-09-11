@@ -1,1 +1,1 @@
-033544	2024-09-11T15:58:04	docs(build): add compat shim
+033545	2024-09-11T16:04:47	perf(deps): add missing null check
