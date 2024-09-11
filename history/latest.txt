@@ -1,1 +1,1 @@
-033517	2024-09-11T13:01:26	perf(store): pin dependency range
+033518	2024-09-11T13:02:59	refactor(ui): add guard for stale cursor
