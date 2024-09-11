@@ -1,1 +1,1 @@
-033562	2024-09-11T17:57:53	docs(cli): fix off-by-one in pagination
+033563	2024-09-11T18:07:56	perf(api): add compat shim
