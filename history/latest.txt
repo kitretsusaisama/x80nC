@@ -1,1 +1,1 @@
-033571	2024-09-11T19:15:32	fix(cli): replace magic number with constant
+033572	2024-09-11T19:16:31	ci(runtime): document error codes
