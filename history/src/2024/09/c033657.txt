@@ -1,0 +1,3 @@
+2024-09-12T18:57:56 refactor(api)
+refactor(api): add missing null check
+synthetic commit 33657/60000
