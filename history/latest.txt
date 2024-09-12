@@ -1,1 +1,1 @@
-033609	2024-09-12T12:37:43	build(store): align naming with spec
+033610	2024-09-12T12:43:51	ci(core): drop deprecated option alias
