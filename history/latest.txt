@@ -1,1 +1,1 @@
-033647	2024-09-12T17:34:12	feat(api): shorten critical section
+033648	2024-09-12T17:38:01	fix(runtime): replace magic number with constant
