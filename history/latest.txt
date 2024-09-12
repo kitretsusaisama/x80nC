@@ -1,1 +1,1 @@
-033651	2024-09-12T17:52:47	test(store): avoid double close
+033652	2024-09-12T17:58:55	chore(api): simplify state machine
