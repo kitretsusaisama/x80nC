@@ -1,1 +1,1 @@
-033594	2024-09-11T21:38:32	docs(docs): surface parse errors early
+033595	2024-09-12T10:32:23	feat(build): add missing null check
