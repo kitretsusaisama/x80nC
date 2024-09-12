@@ -1,1 +1,1 @@
-033649	2024-09-12T17:43:39	style(cli): drop deprecated option alias
+033650	2024-09-12T17:50:59	docs(runtime): add missing null check
