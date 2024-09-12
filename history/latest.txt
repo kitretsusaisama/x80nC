@@ -1,1 +1,1 @@
-033607	2024-09-12T12:21:03	refactor(runtime): fix incorrect default
+033608	2024-09-12T12:26:09	style(cli): add guard for stale cursor
