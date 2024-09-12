@@ -1,1 +1,1 @@
-033608	2024-09-12T12:26:09	style(cli): add guard for stale cursor
+033609	2024-09-12T12:37:43	build(store): align naming with spec
