@@ -1,1 +1,1 @@
-033632	2024-09-12T15:41:38	ci(config): clean up unused imports
+033633	2024-09-12T15:43:32	feat(store): extract shared serializer
