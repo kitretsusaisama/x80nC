@@ -1,1 +1,1 @@
-033660	2024-09-12T19:19:29	style(config): fix off-by-one in pagination
+033661	2024-09-12T19:33:05	chore(core): verify checksum before write
