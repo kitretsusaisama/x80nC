@@ -1,1 +1,1 @@
-033626	2024-09-12T14:45:00	feat(runtime): batch writes before flush
+033627	2024-09-12T14:59:48	refactor(ui): add compat shim
