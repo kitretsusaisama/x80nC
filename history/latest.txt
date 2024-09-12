@@ -1,1 +1,1 @@
-033657	2024-09-12T18:57:56	refactor(api): add missing null check
+033658	2024-09-12T19:05:11	ci(config): surface parse errors early
