@@ -1,1 +1,1 @@
-033634	2024-09-12T15:50:32	perf(core): surface parse errors early
+033635	2024-09-12T15:52:09	test(api): add compat shim
