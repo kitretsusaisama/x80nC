@@ -1,1 +1,1 @@
-033633	2024-09-12T15:43:32	feat(store): extract shared serializer
+033634	2024-09-12T15:50:32	perf(core): surface parse errors early
