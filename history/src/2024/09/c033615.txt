@@ -1,0 +1,3 @@
+2024-09-12T13:19:24 fix(api)
+fix(api): add missing null check
+synthetic commit 33615/60000

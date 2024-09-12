@@ -1,1 +1,1 @@
-033614	2024-09-12T13:13:21	docs(runtime): replace magic number with constant
+033615	2024-09-12T13:19:24	fix(api): add missing null check
