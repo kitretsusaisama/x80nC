@@ -1,1 +1,1 @@
-033686	2024-09-13T15:10:02	ci(store): simplify state machine
+033687	2024-09-13T15:20:22	perf(runtime): document migration steps
