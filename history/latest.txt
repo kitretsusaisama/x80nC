@@ -1,1 +1,1 @@
-033678	2024-09-13T13:48:42	docs(docs): add timeout to outbound call
+033679	2024-09-13T14:05:13	feat(core): avoid double close
