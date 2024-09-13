@@ -1,1 +1,1 @@
-033680	2024-09-13T14:12:34	build(api): drop deprecated option alias
+033681	2024-09-13T14:14:48	build(ui): add compat shim
