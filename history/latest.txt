@@ -1,1 +1,1 @@
-033665	2024-09-13T11:36:13	build(cli): stabilise ordering of results
+033666	2024-09-13T11:45:05	style(core): surface parse errors early
