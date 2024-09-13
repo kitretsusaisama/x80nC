@@ -1,0 +1,3 @@
+2024-09-13T19:33:49 feat(cli)
+feat(cli): guard against empty payload
+synthetic commit 33711/60000
