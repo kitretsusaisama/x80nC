@@ -1,1 +1,1 @@
-033674	2024-09-13T12:58:54	fix(store): shorten critical section
+033675	2024-09-13T13:16:48	refactor(core): reduce allocation in hot loop
