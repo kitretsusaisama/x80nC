@@ -1,1 +1,1 @@
-033668	2024-09-13T12:03:25	test(cli): document migration steps
+033669	2024-09-13T12:09:43	chore(cli): surface parse errors early
