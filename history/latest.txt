@@ -1,1 +1,1 @@
-033700	2024-09-13T17:43:15	build(store): fix incorrect default
+033701	2024-09-13T17:57:47	style(store): verify checksum before write
