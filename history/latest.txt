@@ -1,1 +1,1 @@
-033669	2024-09-13T12:09:43	chore(cli): surface parse errors early
+033670	2024-09-13T12:27:30	build(runtime): fix race in init order
