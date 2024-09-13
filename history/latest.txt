@@ -1,1 +1,1 @@
-033707	2024-09-13T18:54:39	perf(core): add structured log fields
+033708	2024-09-13T19:09:06	chore(config): shorten critical section
