@@ -1,1 +1,1 @@
-033670	2024-09-13T12:27:30	build(runtime): fix race in init order
+033671	2024-09-13T12:43:22	style(docs): guard against empty payload
