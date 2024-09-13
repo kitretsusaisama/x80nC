@@ -1,1 +1,1 @@
-033703	2024-09-13T18:18:50	style(docs): document error codes
+033704	2024-09-13T18:32:18	refactor(config): add schema version field
