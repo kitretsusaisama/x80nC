@@ -1,1 +1,1 @@
-033720	2024-09-14T18:29:46	ci(config): surface parse errors early
+033721	2024-09-14T18:33:58	fix(runtime): extract shared serializer
