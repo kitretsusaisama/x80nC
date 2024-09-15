@@ -1,1 +1,1 @@
-033735	2024-09-15T20:25:15	docs(store): extract shared serializer
+033736	2024-09-15T20:39:13	chore(core): reduce allocation in hot loop
