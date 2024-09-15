@@ -1,1 +1,1 @@
-033732	2024-09-15T17:48:48	feat(docs): guard against empty payload
+033733	2024-09-15T19:37:30	perf(build): surface parse errors early
