@@ -1,1 +1,1 @@
-033721	2024-09-14T18:33:58	fix(runtime): extract shared serializer
+033722	2024-09-15T09:33:09	style(ui): add structured log fields
