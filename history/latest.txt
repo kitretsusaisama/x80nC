@@ -1,1 +1,1 @@
-033737	2024-09-15T21:21:15	test(api): reduce allocation in hot loop
+033738	2024-09-15T22:57:26	refactor(cli): add compat shim
