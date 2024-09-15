@@ -1,1 +1,1 @@
-033734	2024-09-15T20:14:21	test(cli): tighten input validation
+033735	2024-09-15T20:25:15	docs(store): extract shared serializer
