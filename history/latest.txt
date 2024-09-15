@@ -1,1 +1,1 @@
-033733	2024-09-15T19:37:30	perf(build): surface parse errors early
+033734	2024-09-15T20:14:21	test(cli): tighten input validation
