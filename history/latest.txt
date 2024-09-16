@@ -1,1 +1,1 @@
-033738	2024-09-15T22:57:26	refactor(cli): add compat shim
+033739	2024-09-16T10:07:24	perf(build): replace magic number with constant
