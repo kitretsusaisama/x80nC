@@ -1,1 +1,1 @@
-033750	2024-09-16T17:36:31	docs(cli): verify checksum before write
+033751	2024-09-16T18:07:59	perf(store): shorten critical section
