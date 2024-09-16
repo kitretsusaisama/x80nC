@@ -1,1 +1,1 @@
-033743	2024-09-16T12:22:55	perf(deps): fix race in init order
+033744	2024-09-16T12:37:54	test(cli): document error codes
