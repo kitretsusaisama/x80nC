@@ -1,1 +1,1 @@
-033742	2024-09-16T11:46:06	feat(config): add structured log fields
+033743	2024-09-16T12:22:55	perf(deps): fix race in init order
