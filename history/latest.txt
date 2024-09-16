@@ -1,1 +1,1 @@
-033744	2024-09-16T12:37:54	test(cli): document error codes
+033745	2024-09-16T13:04:10	feat(config): replace magic number with constant
