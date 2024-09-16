@@ -1,1 +1,1 @@
-033751	2024-09-16T18:07:59	perf(store): shorten critical section
+033752	2024-09-16T18:58:42	style(build): document error codes
