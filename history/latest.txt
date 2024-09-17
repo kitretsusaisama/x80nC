@@ -1,1 +1,1 @@
-033756	2024-09-17T19:26:53	chore(config): add missing null check
+033757	2024-09-17T21:27:54	build(build): align naming with spec
