@@ -1,1 +1,1 @@
-033775	2024-09-18T15:21:21	ci(runtime): replace magic number with constant
+033776	2024-09-18T15:23:58	chore(build): add schema version field
