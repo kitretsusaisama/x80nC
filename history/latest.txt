@@ -1,1 +1,1 @@
-033803	2024-09-18T19:03:32	style(docs): bound queue growth
+033804	2024-09-18T19:06:26	fix(config): align naming with spec
