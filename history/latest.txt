@@ -1,1 +1,1 @@
-033763	2024-09-18T13:24:46	test(deps): add guard for stale cursor
+033764	2024-09-18T13:38:46	chore(api): guard against empty payload
