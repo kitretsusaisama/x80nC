@@ -1,1 +1,1 @@
-033780	2024-09-18T15:56:00	feat(deps): avoid double close
+033781	2024-09-18T16:07:34	perf(core): extract shared serializer
