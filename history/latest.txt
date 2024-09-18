@@ -1,1 +1,1 @@
-033784	2024-09-18T16:33:54	test(config): make shutdown idempotent
+033785	2024-09-18T16:39:29	build(runtime): extract shared serializer
