@@ -1,1 +1,1 @@
-033804	2024-09-18T19:06:26	fix(config): align naming with spec
+033805	2024-09-18T19:12:37	test(config): extract shared serializer
