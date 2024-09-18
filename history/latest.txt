@@ -1,1 +1,1 @@
-033783	2024-09-18T16:28:29	ci(build): avoid double close
+033784	2024-09-18T16:33:54	test(config): make shutdown idempotent
