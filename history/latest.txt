@@ -1,1 +1,1 @@
-033799	2024-09-18T18:34:37	feat(core): simplify state machine
+033800	2024-09-18T18:43:08	fix(docs): drop deprecated option alias
