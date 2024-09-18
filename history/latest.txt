@@ -1,1 +1,1 @@
-033770	2024-09-18T14:30:55	perf(config): make shutdown idempotent
+033771	2024-09-18T14:46:58	docs(cli): add missing null check
