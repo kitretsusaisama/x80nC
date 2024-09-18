@@ -1,1 +1,1 @@
-033766	2024-09-18T14:02:18	build(config): add timeout to outbound call
+033767	2024-09-18T14:17:03	feat(ui): extract shared serializer
