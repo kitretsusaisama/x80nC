@@ -1,1 +1,1 @@
-033769	2024-09-18T14:23:21	perf(core): extract shared serializer
+033770	2024-09-18T14:30:55	perf(config): make shutdown idempotent
