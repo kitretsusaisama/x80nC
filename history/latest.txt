@@ -1,1 +1,1 @@
-033773	2024-09-18T14:55:48	chore(cli): add retry backoff to client
+033774	2024-09-18T15:09:44	fix(deps): simplify state machine
