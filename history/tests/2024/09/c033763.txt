@@ -1,0 +1,3 @@
+2024-09-18T13:24:46 test(deps)
+test(deps): add guard for stale cursor
+synthetic commit 33763/60000
