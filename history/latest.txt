@@ -1,1 +1,1 @@
-033776	2024-09-18T15:23:58	chore(build): add schema version field
+033777	2024-09-18T15:26:38	fix(api): cache resolved config
