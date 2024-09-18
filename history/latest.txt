@@ -1,1 +1,1 @@
-033768	2024-09-18T14:20:09	refactor(store): verify checksum before write
+033769	2024-09-18T14:23:21	perf(core): extract shared serializer
