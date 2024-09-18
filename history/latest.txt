@@ -1,1 +1,1 @@
-033767	2024-09-18T14:17:03	feat(ui): extract shared serializer
+033768	2024-09-18T14:20:09	refactor(store): verify checksum before write
