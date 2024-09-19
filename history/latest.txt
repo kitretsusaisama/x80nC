@@ -1,1 +1,1 @@
-033810	2024-09-19T11:21:04	style(runtime): surface parse errors early
+033811	2024-09-19T11:32:05	perf(runtime): add missing null check
