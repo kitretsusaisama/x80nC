@@ -1,1 +1,1 @@
-033806	2024-09-19T10:17:14	chore(cli): drop deprecated option alias
+033807	2024-09-19T10:36:44	refactor(ui): shorten critical section
