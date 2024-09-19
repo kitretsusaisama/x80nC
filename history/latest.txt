@@ -1,1 +1,1 @@
-033830	2024-09-19T15:24:00	docs(cli): batch writes before flush
+033831	2024-09-19T15:39:33	perf(ui): add structured log fields
