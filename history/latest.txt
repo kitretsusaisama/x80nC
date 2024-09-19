@@ -1,1 +1,1 @@
-033824	2024-09-19T14:03:48	build(core): bound queue growth
+033825	2024-09-19T14:09:33	style(api): shorten critical section
