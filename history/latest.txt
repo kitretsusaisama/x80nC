@@ -1,1 +1,1 @@
-033848	2024-09-19T18:18:29	perf(api): shorten critical section
+033849	2024-09-19T18:36:27	docs(store): surface parse errors early
