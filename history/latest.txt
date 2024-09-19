@@ -1,1 +1,1 @@
-033825	2024-09-19T14:09:33	style(api): shorten critical section
+033826	2024-09-19T14:24:10	build(api): reduce allocation in hot loop
