@@ -1,1 +1,1 @@
-033849	2024-09-19T18:36:27	docs(store): surface parse errors early
+033850	2024-09-19T18:39:39	test(config): fix race in init order
