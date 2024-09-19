@@ -1,1 +1,1 @@
-033845	2024-09-19T17:45:46	fix(store): guard against empty payload
+033846	2024-09-19T17:55:32	chore(cli): batch writes before flush
