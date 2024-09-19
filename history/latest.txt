@@ -1,1 +1,1 @@
-033820	2024-09-19T13:14:07	perf(docs): add compat shim
+033821	2024-09-19T13:32:54	ci(deps): add schema version field
