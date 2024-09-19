@@ -1,1 +1,1 @@
-033831	2024-09-19T15:39:33	perf(ui): add structured log fields
+033832	2024-09-19T15:44:35	perf(cli): collapse duplicate helpers
