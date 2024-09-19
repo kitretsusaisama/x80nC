@@ -1,1 +1,1 @@
-033856	2024-09-19T19:54:32	ci(runtime): replace magic number with constant
+033857	2024-09-19T20:05:32	perf(config): shorten critical section
