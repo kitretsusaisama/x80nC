@@ -1,1 +1,1 @@
-033855	2024-09-19T19:33:52	ci(store): document error codes
+033856	2024-09-19T19:54:32	ci(runtime): replace magic number with constant
