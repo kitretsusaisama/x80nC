@@ -1,1 +1,1 @@
-033817	2024-09-19T12:20:26	test(store): document migration steps
+033818	2024-09-19T12:41:01	feat(docs): add regression test for parser
