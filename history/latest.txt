@@ -1,1 +1,1 @@
-033805	2024-09-18T19:12:37	test(config): extract shared serializer
+033806	2024-09-19T10:17:14	chore(cli): drop deprecated option alias
