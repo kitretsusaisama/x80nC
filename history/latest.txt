@@ -1,1 +1,1 @@
-033847	2024-09-19T17:58:12	build(core): add timeout to outbound call
+033848	2024-09-19T18:18:29	perf(api): shorten critical section
