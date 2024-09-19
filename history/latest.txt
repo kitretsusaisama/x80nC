@@ -1,1 +1,1 @@
-033812	2024-09-19T11:51:34	refactor(build): move constants to module
+033813	2024-09-19T11:53:23	feat(config): pin dependency range
