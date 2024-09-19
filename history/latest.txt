@@ -1,1 +1,1 @@
-033828	2024-09-19T14:53:44	fix(cli): stabilise ordering of results
+033829	2024-09-19T15:14:49	refactor(config): document error codes
