@@ -1,0 +1,3 @@
+2024-09-19T15:24:00 docs(cli)
+docs(cli): batch writes before flush
+synthetic commit 33830/60000

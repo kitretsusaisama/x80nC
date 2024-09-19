@@ -1,1 +1,1 @@
-033829	2024-09-19T15:14:49	refactor(config): document error codes
+033830	2024-09-19T15:24:00	docs(cli): batch writes before flush
