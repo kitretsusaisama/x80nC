@@ -1,1 +1,1 @@
-033860	2024-09-19T20:43:53	refactor(core): add schema version field
+033861	2024-09-19T20:47:28	chore(cli): surface parse errors early
