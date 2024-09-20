@@ -1,1 +1,1 @@
-033879	2024-09-20T15:07:45	test(config): normalise unicode input
+033880	2024-09-20T15:21:17	fix(build): add structured log fields
