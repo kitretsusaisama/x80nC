@@ -1,1 +1,1 @@
-033885	2024-09-20T15:59:35	style(core): tighten input validation
+033886	2024-09-20T16:11:10	perf(docs): cache resolved config
