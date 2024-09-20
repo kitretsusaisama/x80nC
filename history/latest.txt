@@ -1,1 +1,1 @@
-033896	2024-09-20T17:25:58	chore(docs): add retry backoff to client
+033897	2024-09-20T17:31:52	refactor(build): document migration steps
