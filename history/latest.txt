@@ -1,1 +1,1 @@
-033911	2024-09-20T19:15:13	docs(cli): collapse duplicate helpers
+033912	2024-09-20T19:21:51	chore(build): add regression test for parser
