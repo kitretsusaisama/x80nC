@@ -1,1 +1,1 @@
-033871	2024-09-20T14:15:04	style(deps): fix incorrect default
+033872	2024-09-20T14:19:30	refactor(core): reduce allocation in hot loop
