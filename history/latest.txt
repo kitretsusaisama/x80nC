@@ -1,1 +1,1 @@
-033874	2024-09-20T14:27:57	refactor(store): document migration steps
+033875	2024-09-20T14:35:33	style(runtime): add guard for stale cursor
