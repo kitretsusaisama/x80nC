@@ -1,1 +1,1 @@
-033883	2024-09-20T15:45:13	ci(cli): remove dead branch
+033884	2024-09-20T15:58:21	refactor(core): add schema version field
