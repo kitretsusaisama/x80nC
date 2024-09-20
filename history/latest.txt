@@ -1,1 +1,1 @@
-033902	2024-09-20T18:10:57	docs(api): verify checksum before write
+033903	2024-09-20T18:12:41	chore(core): fix incorrect default
