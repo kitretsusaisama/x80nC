@@ -1,1 +1,1 @@
-033887	2024-09-20T16:24:10	feat(ui): reduce allocation in hot loop
+033888	2024-09-20T16:31:05	fix(core): document error codes
