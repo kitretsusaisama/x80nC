@@ -1,1 +1,1 @@
-033875	2024-09-20T14:35:33	style(runtime): add guard for stale cursor
+033876	2024-09-20T14:41:19	refactor(runtime): add integration fixture
