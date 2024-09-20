@@ -1,1 +1,1 @@
-033906	2024-09-20T18:34:41	feat(docs): split loader from parser
+033907	2024-09-20T18:41:57	ci(docs): reduce allocation in hot loop
