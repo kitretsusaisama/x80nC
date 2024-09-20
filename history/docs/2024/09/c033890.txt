@@ -1,0 +1,3 @@
+2024-09-20T16:40:00 docs(ui)
+docs(ui): add missing null check
+synthetic commit 33890/60000

@@ -1,1 +1,1 @@
-033889	2024-09-20T16:35:45	perf(core): avoid double close
+033890	2024-09-20T16:40:00	docs(ui): add missing null check
