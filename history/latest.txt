@@ -1,1 +1,1 @@
-033900	2024-09-20T17:53:09	perf(docs): guard against empty payload
+033901	2024-09-20T17:57:05	chore(api): reduce allocation in hot loop
