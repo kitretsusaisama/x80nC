@@ -1,1 +1,1 @@
-033880	2024-09-20T15:21:17	fix(build): add structured log fields
+033881	2024-09-20T15:25:48	fix(cli): simplify state machine
