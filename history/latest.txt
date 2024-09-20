@@ -1,1 +1,1 @@
-033872	2024-09-20T14:19:30	refactor(core): reduce allocation in hot loop
+033873	2024-09-20T14:23:13	chore(deps): batch writes before flush
