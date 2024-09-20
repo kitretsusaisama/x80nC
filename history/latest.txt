@@ -1,1 +1,1 @@
-033913	2024-09-20T19:35:17	fix(config): remove dead branch
+033914	2024-09-20T19:46:52	test(store): add guard for stale cursor
