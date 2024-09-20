@@ -1,1 +1,1 @@
-033898	2024-09-20T17:38:47	perf(build): collapse duplicate helpers
+033899	2024-09-20T17:41:43	chore(runtime): simplify state machine
