@@ -1,1 +1,1 @@
-033895	2024-09-20T17:20:12	feat(store): fix incorrect default
+033896	2024-09-20T17:25:58	chore(docs): add retry backoff to client
