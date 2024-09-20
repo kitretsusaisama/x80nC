@@ -1,1 +1,1 @@
-033916	2024-09-20T19:49:54	perf(runtime): add regression test for parser
+033917	2024-09-20T19:58:26	feat(cli): add structured log fields
