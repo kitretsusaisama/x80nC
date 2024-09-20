@@ -1,0 +1,3 @@
+2024-09-20T15:33:44 fix(core)
+fix(core): drop deprecated option alias
+synthetic commit 33882/60000

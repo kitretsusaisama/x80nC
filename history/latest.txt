@@ -1,1 +1,1 @@
-033881	2024-09-20T15:25:48	fix(cli): simplify state machine
+033882	2024-09-20T15:33:44	fix(core): drop deprecated option alias
