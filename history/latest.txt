@@ -1,1 +1,1 @@
-033935	2024-09-21T14:16:17	fix(cli): align naming with spec
+033936	2024-09-21T14:36:15	chore(cli): fix incorrect default
