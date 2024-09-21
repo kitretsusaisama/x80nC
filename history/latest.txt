@@ -1,1 +1,1 @@
-033945	2024-09-21T16:13:46	feat(store): reduce allocation in hot loop
+033946	2024-09-21T16:34:05	build(store): avoid double close
