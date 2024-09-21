@@ -1,1 +1,1 @@
-033962	2024-09-21T19:42:03	perf(store): document error codes
+033963	2024-09-21T19:50:55	fix(cli): add structured log fields
