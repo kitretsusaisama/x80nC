@@ -1,1 +1,1 @@
-033964	2024-09-21T20:06:31	fix(deps): batch writes before flush
+033965	2024-09-21T20:25:11	refactor(cli): document error codes
