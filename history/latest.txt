@@ -1,1 +1,1 @@
-033940	2024-09-21T15:24:54	fix(core): move constants to module
+033941	2024-09-21T15:27:05	refactor(cli): replace magic number with constant
