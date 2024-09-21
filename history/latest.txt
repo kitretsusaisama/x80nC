@@ -1,1 +1,1 @@
-033946	2024-09-21T16:34:05	build(store): avoid double close
+033947	2024-09-21T16:36:33	feat(store): cache resolved config
