@@ -1,1 +1,1 @@
-033923	2024-09-21T12:22:52	chore(store): document error codes
+033924	2024-09-21T12:23:37	fix(deps): add schema version field
