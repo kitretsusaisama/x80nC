@@ -1,1 +1,1 @@
-033957	2024-09-21T19:04:12	perf(api): collapse duplicate helpers
+033958	2024-09-21T19:06:26	feat(ui): surface parse errors early
