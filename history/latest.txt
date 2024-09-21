@@ -1,1 +1,1 @@
-033950	2024-09-21T17:25:54	feat(cli): harden path normalisation
+033951	2024-09-21T17:46:45	ci(store): surface parse errors early
