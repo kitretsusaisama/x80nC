@@ -1,1 +1,1 @@
-033944	2024-09-21T16:13:01	ci(config): document migration steps
+033945	2024-09-21T16:13:46	feat(store): reduce allocation in hot loop
