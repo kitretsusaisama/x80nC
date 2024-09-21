@@ -1,1 +1,1 @@
-033934	2024-09-21T14:02:14	feat(store): add structured log fields
+033935	2024-09-21T14:16:17	fix(cli): align naming with spec
