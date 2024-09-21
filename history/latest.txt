@@ -1,1 +1,1 @@
-033955	2024-09-21T18:30:20	build(deps): split loader from parser
+033956	2024-09-21T18:43:36	perf(runtime): add schema version field
