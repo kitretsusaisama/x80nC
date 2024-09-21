@@ -1,1 +1,1 @@
-033965	2024-09-21T20:25:11	refactor(cli): document error codes
+033966	2024-09-21T20:37:31	build(ui): add missing null check
