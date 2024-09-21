@@ -1,1 +1,1 @@
-033968	2024-09-21T20:52:43	fix(core): remove dead branch
+033969	2024-09-21T20:57:22	build(core): pin dependency range
