@@ -1,1 +1,1 @@
-033936	2024-09-21T14:36:15	chore(cli): fix incorrect default
+033937	2024-09-21T14:52:11	refactor(core): fix race in init order
