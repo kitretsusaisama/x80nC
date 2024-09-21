@@ -1,1 +1,1 @@
-033930	2024-09-21T13:23:34	ci(cli): add integration fixture
+033931	2024-09-21T13:41:06	feat(core): replace magic number with constant
