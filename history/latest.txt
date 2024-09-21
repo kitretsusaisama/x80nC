@@ -1,1 +1,1 @@
-033924	2024-09-21T12:23:37	fix(deps): add schema version field
+033925	2024-09-21T12:25:06	feat(api): fix race in init order
