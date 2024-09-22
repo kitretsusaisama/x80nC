@@ -1,1 +1,1 @@
-033970	2024-09-21T21:16:06	docs(api): harden path normalisation
+033971	2024-09-22T11:38:25	perf(ui): split loader from parser
