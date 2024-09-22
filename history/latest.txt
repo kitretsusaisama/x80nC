@@ -1,1 +1,1 @@
-033974	2024-09-22T17:36:38	docs(build): stabilise ordering of results
+033975	2024-09-22T18:46:47	docs(cli): batch writes before flush
