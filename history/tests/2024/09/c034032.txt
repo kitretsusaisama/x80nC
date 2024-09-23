@@ -1,0 +1,3 @@
+2024-09-23T17:55:53 test(build)
+test(build): drop deprecated option alias
+synthetic commit 34032/60000

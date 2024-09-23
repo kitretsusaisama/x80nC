@@ -1,1 +1,1 @@
-034031	2024-09-23T17:42:35	perf(docs): document error codes
+034032	2024-09-23T17:55:53	test(build): drop deprecated option alias
