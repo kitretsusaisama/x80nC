@@ -1,1 +1,1 @@
-034016	2024-09-23T15:45:20	fix(deps): add bench for sort path
+034017	2024-09-23T15:48:51	style(cli): add integration fixture
