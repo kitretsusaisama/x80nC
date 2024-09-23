@@ -1,1 +1,1 @@
-033979	2024-09-23T10:26:12	ci(cli): stabilise ordering of results
+033980	2024-09-23T10:37:22	ci(core): add schema version field
