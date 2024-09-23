@@ -1,1 +1,1 @@
-034029	2024-09-23T17:33:59	chore(config): surface parse errors early
+034030	2024-09-23T17:35:34	perf(api): batch writes before flush
