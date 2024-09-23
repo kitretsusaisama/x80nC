@@ -1,1 +1,1 @@
-034043	2024-09-23T19:40:32	refactor(config): replace magic number with constant
+034044	2024-09-23T19:42:15	docs(cli): avoid double close
