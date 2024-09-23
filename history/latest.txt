@@ -1,1 +1,1 @@
-034023	2024-09-23T16:45:16	build(config): guard against empty payload
+034024	2024-09-23T16:54:17	perf(api): avoid double close
