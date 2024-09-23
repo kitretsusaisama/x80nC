@@ -1,1 +1,1 @@
-034028	2024-09-23T17:26:20	ci(store): drop deprecated option alias
+034029	2024-09-23T17:33:59	chore(config): surface parse errors early
