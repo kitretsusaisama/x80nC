@@ -1,1 +1,1 @@
-034026	2024-09-23T17:11:16	perf(config): replace magic number with constant
+034027	2024-09-23T17:17:04	chore(config): align naming with spec
