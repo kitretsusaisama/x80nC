@@ -1,1 +1,1 @@
-034019	2024-09-23T16:03:44	fix(docs): reduce allocation in hot loop
+034020	2024-09-23T16:11:10	style(runtime): collapse duplicate helpers
