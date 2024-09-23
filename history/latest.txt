@@ -1,1 +1,1 @@
-033989	2024-09-23T12:30:31	chore(store): bound queue growth
+033990	2024-09-23T12:37:12	feat(ui): add structured log fields
