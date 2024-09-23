@@ -1,1 +1,1 @@
-034027	2024-09-23T17:17:04	chore(config): align naming with spec
+034028	2024-09-23T17:26:20	ci(store): drop deprecated option alias
