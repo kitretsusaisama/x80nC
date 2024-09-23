@@ -1,1 +1,1 @@
-034009	2024-09-23T15:04:30	chore(ui): avoid double close
+034010	2024-09-23T15:11:02	refactor(runtime): add guard for stale cursor
