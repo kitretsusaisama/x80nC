@@ -1,1 +1,1 @@
-034055	2024-09-24T13:07:22	refactor(store): add compat shim
+034056	2024-09-24T13:11:06	ci(api): surface parse errors early
