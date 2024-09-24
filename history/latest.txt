@@ -1,1 +1,1 @@
-034099	2024-09-24T19:22:47	refactor(build): tighten input validation
+034100	2024-09-24T19:32:23	fix(build): reduce allocation in hot loop
