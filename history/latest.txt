@@ -1,1 +1,1 @@
-034076	2024-09-24T15:45:54	build(ui): batch writes before flush
+034077	2024-09-24T15:54:26	fix(core): drop deprecated option alias
