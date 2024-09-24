@@ -1,1 +1,1 @@
-034073	2024-09-24T15:14:55	docs(cli): harden path normalisation
+034074	2024-09-24T15:25:55	chore(docs): make shutdown idempotent
