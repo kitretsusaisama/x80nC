@@ -1,0 +1,3 @@
+2024-09-24T15:13:50 fix(docs)
+fix(docs): reduce allocation in hot loop
+synthetic commit 34072/60000
