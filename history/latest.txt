@@ -1,1 +1,1 @@
-034069	2024-09-24T14:49:25	chore(build): pin dependency range
+034070	2024-09-24T14:53:41	refactor(build): simplify state machine
