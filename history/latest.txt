@@ -1,1 +1,1 @@
-034065	2024-09-24T14:27:30	style(build): document error codes
+034066	2024-09-24T14:28:23	fix(api): extract shared serializer
