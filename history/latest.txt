@@ -1,1 +1,1 @@
-034097	2024-09-24T19:05:24	feat(store): align naming with spec
+034098	2024-09-24T19:19:04	build(config): fix off-by-one in pagination
