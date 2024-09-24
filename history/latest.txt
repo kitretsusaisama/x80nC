@@ -1,1 +1,1 @@
-034090	2024-09-24T17:52:35	build(core): batch writes before flush
+034091	2024-09-24T17:59:21	feat(cli): bound queue growth
