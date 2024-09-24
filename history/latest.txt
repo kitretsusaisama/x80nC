@@ -1,1 +1,1 @@
-034082	2024-09-24T16:51:18	refactor(core): fix incorrect default
+034083	2024-09-24T17:03:15	build(docs): extract shared serializer
