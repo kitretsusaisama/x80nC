@@ -1,1 +1,1 @@
-034048	2024-09-24T12:19:43	test(build): add bench for sort path
+034049	2024-09-24T12:22:34	test(build): surface parse errors early
