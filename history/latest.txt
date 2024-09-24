@@ -1,1 +1,1 @@
-034093	2024-09-24T18:19:49	ci(core): normalise unicode input
+034094	2024-09-24T18:35:27	refactor(docs): verify checksum before write
