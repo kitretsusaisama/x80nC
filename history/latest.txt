@@ -1,1 +1,1 @@
-034119	2024-09-26T18:19:11	style(deps): tighten input validation
+034120	2024-09-26T18:58:45	chore(api): move constants to module
