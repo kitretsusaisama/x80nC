@@ -1,1 +1,1 @@
-034108	2024-09-25T18:56:59	build(build): add schema version field
+034109	2024-09-26T12:58:47	build(config): harden path normalisation
