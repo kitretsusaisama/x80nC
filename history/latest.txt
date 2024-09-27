@@ -1,1 +1,1 @@
-034133	2024-09-27T14:18:41	test(config): harden path normalisation
+034134	2024-09-27T14:31:10	fix(store): simplify state machine
