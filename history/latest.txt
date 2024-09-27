@@ -1,1 +1,1 @@
-034139	2024-09-27T15:30:36	test(config): document migration steps
+034140	2024-09-27T15:57:08	feat(store): replace magic number with constant
