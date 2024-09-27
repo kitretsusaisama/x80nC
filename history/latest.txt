@@ -1,1 +1,1 @@
-034140	2024-09-27T15:57:08	feat(store): replace magic number with constant
+034141	2024-09-27T15:59:09	style(store): bound queue growth
