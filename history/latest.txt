@@ -1,1 +1,1 @@
-034148	2024-09-28T11:15:48	chore(build): shorten critical section
+034149	2024-09-28T14:01:42	ci(config): replace magic number with constant
