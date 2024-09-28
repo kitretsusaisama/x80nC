@@ -1,1 +1,1 @@
-034152	2024-09-28T19:13:13	chore(store): add compat shim
+034153	2024-09-28T22:42:54	ci(deps): add missing null check
