@@ -1,1 +1,1 @@
-034167	2024-09-29T12:59:16	docs(build): surface parse errors early
+034168	2024-09-29T13:05:31	refactor(runtime): add missing null check
