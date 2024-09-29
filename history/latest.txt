@@ -1,1 +1,1 @@
-034155	2024-09-29T10:53:05	docs(core): replace magic number with constant
+034156	2024-09-29T11:13:56	style(ui): shorten critical section
