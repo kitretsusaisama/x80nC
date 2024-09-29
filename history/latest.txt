@@ -1,1 +1,1 @@
-034163	2024-09-29T12:24:53	fix(core): normalise unicode input
+034164	2024-09-29T12:38:59	refactor(ui): replace magic number with constant
