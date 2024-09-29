@@ -1,1 +1,1 @@
-034158	2024-09-29T11:40:25	test(core): avoid double close
+034159	2024-09-29T11:44:11	feat(runtime): add compat shim
