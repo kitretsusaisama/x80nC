@@ -1,1 +1,1 @@
-034176	2024-09-29T14:50:18	fix(core): add bench for sort path
+034177	2024-09-29T15:11:07	refactor(core): surface parse errors early
