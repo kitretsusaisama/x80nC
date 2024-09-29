@@ -1,1 +1,1 @@
-034171	2024-09-29T13:44:01	docs(api): drop deprecated option alias
+034172	2024-09-29T13:57:34	fix(api): add bench for sort path
