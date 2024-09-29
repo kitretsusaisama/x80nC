@@ -1,1 +1,1 @@
-034193	2024-09-29T18:19:04	style(config): reduce allocation in hot loop
+034194	2024-09-29T18:23:48	feat(store): fix incorrect default
