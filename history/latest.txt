@@ -1,1 +1,1 @@
-034177	2024-09-29T15:11:07	refactor(core): surface parse errors early
+034178	2024-09-29T15:24:54	test(store): add guard for stale cursor
