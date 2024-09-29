@@ -1,1 +1,1 @@
-034172	2024-09-29T13:57:34	fix(api): add bench for sort path
+034173	2024-09-29T14:15:56	docs(store): surface parse errors early
