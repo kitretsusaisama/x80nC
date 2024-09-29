@@ -1,1 +1,1 @@
-034166	2024-09-29T12:57:46	chore(runtime): cache resolved config
+034167	2024-09-29T12:59:16	docs(build): surface parse errors early
