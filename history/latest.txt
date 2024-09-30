@@ -1,1 +1,1 @@
-034211	2024-09-30T14:01:51	ci(config): guard against empty payload
+034212	2024-09-30T14:06:05	perf(ui): surface parse errors early
