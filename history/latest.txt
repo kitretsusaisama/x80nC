@@ -1,1 +1,1 @@
-034213	2024-09-30T14:29:03	feat(core): stabilise ordering of results
+034214	2024-09-30T14:37:55	build(deps): make shutdown idempotent
