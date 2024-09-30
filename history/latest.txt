@@ -1,1 +1,1 @@
-034241	2024-09-30T21:51:49	perf(ui): pin dependency range
+034242	2024-09-30T22:09:07	refactor(store): move constants to module
