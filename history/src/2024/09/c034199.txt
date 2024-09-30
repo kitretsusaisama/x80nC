@@ -1,0 +1,3 @@
+2024-09-30T10:39:58 feat(api)
+feat(api): batch writes before flush
+synthetic commit 34199/60000
