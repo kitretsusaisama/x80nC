@@ -1,1 +1,1 @@
-034225	2024-09-30T17:08:41	docs(deps): drop deprecated option alias
+034226	2024-09-30T17:22:01	fix(config): remove dead branch
