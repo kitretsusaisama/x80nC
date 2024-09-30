@@ -1,1 +1,1 @@
-034204	2024-09-30T12:11:49	style(cli): remove dead branch
+034205	2024-09-30T12:24:45	chore(deps): avoid double close
