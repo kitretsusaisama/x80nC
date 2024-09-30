@@ -1,1 +1,1 @@
-034236	2024-09-30T20:24:28	feat(core): shorten critical section
+034237	2024-09-30T20:39:46	refactor(runtime): make shutdown idempotent
