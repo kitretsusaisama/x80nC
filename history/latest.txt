@@ -1,1 +1,1 @@
-034224	2024-09-30T17:00:08	refactor(runtime): make shutdown idempotent
+034225	2024-09-30T17:08:41	docs(deps): drop deprecated option alias
