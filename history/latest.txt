@@ -1,1 +1,1 @@
-034234	2024-09-30T19:40:21	ci(deps): fix incorrect default
+034235	2024-09-30T19:55:17	chore(docs): make shutdown idempotent
