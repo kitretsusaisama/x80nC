@@ -1,1 +1,1 @@
-034233	2024-09-30T19:23:35	style(store): add integration fixture
+034234	2024-09-30T19:40:21	ci(deps): fix incorrect default
