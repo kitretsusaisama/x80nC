@@ -1,1 +1,1 @@
-034199	2024-09-30T10:39:58	feat(api): batch writes before flush
+034200	2024-09-30T11:03:50	style(cli): add compat shim
