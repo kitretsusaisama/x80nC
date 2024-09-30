@@ -1,1 +1,1 @@
-034206	2024-09-30T12:29:04	fix(ui): document error codes
+034207	2024-09-30T12:45:25	ci(core): add compat shim
