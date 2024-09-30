@@ -1,1 +1,1 @@
-034230	2024-09-30T18:36:42	fix(api): simplify state machine
+034231	2024-09-30T18:56:23	style(build): tighten input validation
