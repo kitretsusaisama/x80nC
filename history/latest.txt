@@ -1,1 +1,1 @@
-034235	2024-09-30T19:55:17	chore(docs): make shutdown idempotent
+034236	2024-09-30T20:24:28	feat(core): shorten critical section
