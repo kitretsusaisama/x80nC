@@ -1,1 +1,1 @@
-034219	2024-09-30T15:51:15	docs(store): replace magic number with constant
+034220	2024-09-30T15:58:17	style(ui): align naming with spec
