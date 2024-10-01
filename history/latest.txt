@@ -1,1 +1,1 @@
-034244	2024-10-01T10:12:26	build(ui): pin dependency range
+034245	2024-10-01T11:08:53	test(ui): normalise unicode input
