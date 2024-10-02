@@ -1,1 +1,1 @@
-034261	2024-10-02T17:59:59	style(store): reduce allocation in hot loop
+034262	2024-10-02T18:04:45	feat(docs): add regression test for parser
