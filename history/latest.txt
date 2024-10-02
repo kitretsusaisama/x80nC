@@ -1,1 +1,1 @@
-034263	2024-10-02T18:17:34	feat(core): add timeout to outbound call
+034264	2024-10-02T18:31:50	perf(core): drop deprecated option alias
