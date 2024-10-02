@@ -1,1 +1,1 @@
-034258	2024-10-02T16:14:08	perf(core): add guard for stale cursor
+034259	2024-10-02T16:50:54	feat(docs): fix off-by-one in pagination
