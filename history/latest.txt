@@ -1,1 +1,1 @@
-034250	2024-10-02T11:59:45	style(docs): collapse duplicate helpers
+034251	2024-10-02T12:53:24	test(runtime): extract shared serializer
