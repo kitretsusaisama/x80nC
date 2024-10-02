@@ -1,1 +1,1 @@
-034257	2024-10-02T15:32:56	ci(ui): simplify state machine
+034258	2024-10-02T16:14:08	perf(core): add guard for stale cursor
