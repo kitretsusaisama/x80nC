@@ -1,0 +1,3 @@
+2024-10-02T18:17:34 feat(core)
+feat(core): add timeout to outbound call
+synthetic commit 34263/60000
