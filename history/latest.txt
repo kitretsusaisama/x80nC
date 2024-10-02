@@ -1,1 +1,1 @@
-034254	2024-10-02T14:33:24	test(deps): normalise unicode input
+034255	2024-10-02T14:39:16	fix(core): add retry backoff to client
