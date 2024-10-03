@@ -1,1 +1,1 @@
-034266	2024-10-03T13:51:10	ci(deps): simplify state machine
+034267	2024-10-03T14:50:50	test(cli): align naming with spec
