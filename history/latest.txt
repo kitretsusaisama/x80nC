@@ -1,1 +1,1 @@
-034264	2024-10-02T18:31:50	perf(core): drop deprecated option alias
+034265	2024-10-03T13:25:14	chore(docs): split loader from parser
