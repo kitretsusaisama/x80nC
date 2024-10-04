@@ -1,1 +1,1 @@
-034287	2024-10-04T18:05:32	docs(deps): add compat shim
+034288	2024-10-04T18:10:35	style(runtime): add structured log fields
