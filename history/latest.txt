@@ -1,1 +1,1 @@
-034275	2024-10-04T13:58:08	feat(cli): add schema version field
+034276	2024-10-04T14:22:44	docs(cli): normalise unicode input
