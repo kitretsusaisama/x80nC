@@ -1,1 +1,1 @@
-034296	2024-10-04T20:24:33	feat(runtime): add structured log fields
+034297	2024-10-04T20:39:52	fix(core): add compat shim
