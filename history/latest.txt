@@ -1,1 +1,1 @@
-034274	2024-10-04T13:25:48	test(store): remove dead branch
+034275	2024-10-04T13:58:08	feat(cli): add schema version field
