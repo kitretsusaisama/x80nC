@@ -1,1 +1,1 @@
-034300	2024-10-04T21:26:35	fix(docs): document error codes
+034301	2024-10-04T21:41:46	test(docs): add structured log fields
