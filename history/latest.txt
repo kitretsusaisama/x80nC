@@ -1,1 +1,1 @@
-034299	2024-10-04T20:58:23	ci(api): add guard for stale cursor
+034300	2024-10-04T21:26:35	fix(docs): document error codes
