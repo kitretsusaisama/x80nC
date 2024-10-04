@@ -1,1 +1,1 @@
-034272	2024-10-04T12:50:15	feat(build): collapse duplicate helpers
+034273	2024-10-04T13:13:58	ci(store): verify checksum before write
