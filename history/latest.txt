@@ -1,1 +1,1 @@
-034308	2024-10-05T15:02:42	chore(runtime): verify checksum before write
+034309	2024-10-05T15:08:32	refactor(runtime): align naming with spec
