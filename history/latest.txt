@@ -1,1 +1,1 @@
-034309	2024-10-05T15:08:32	refactor(runtime): align naming with spec
+034310	2024-10-05T15:24:46	build(core): pin dependency range
