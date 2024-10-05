@@ -1,0 +1,3 @@
+2024-10-05T15:59:17 perf(core)
+perf(core): split loader from parser
+synthetic commit 34311/60000
