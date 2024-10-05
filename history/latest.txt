@@ -1,1 +1,1 @@
-034307	2024-10-05T14:29:06	feat(deps): pin dependency range
+034308	2024-10-05T15:02:42	chore(runtime): verify checksum before write
