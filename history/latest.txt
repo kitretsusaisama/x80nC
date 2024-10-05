@@ -1,1 +1,1 @@
-034311	2024-10-05T15:59:17	perf(core): split loader from parser
+034312	2024-10-05T16:48:39	feat(store): cache resolved config
