@@ -1,1 +1,1 @@
-034306	2024-10-05T14:12:15	perf(core): batch writes before flush
+034307	2024-10-05T14:29:06	feat(deps): pin dependency range
