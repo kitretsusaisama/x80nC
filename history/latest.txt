@@ -1,1 +1,1 @@
-034305	2024-10-05T14:04:08	style(cli): add guard for stale cursor
+034306	2024-10-05T14:12:15	perf(core): batch writes before flush
