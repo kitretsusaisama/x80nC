@@ -1,1 +1,1 @@
-034313	2024-10-05T17:29:47	docs(core): verify checksum before write
+034314	2024-10-05T18:11:58	refactor(runtime): reduce allocation in hot loop
