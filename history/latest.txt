@@ -1,1 +1,1 @@
-034312	2024-10-05T16:48:39	feat(store): cache resolved config
+034313	2024-10-05T17:29:47	docs(core): verify checksum before write
