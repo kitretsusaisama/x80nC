@@ -1,1 +1,1 @@
-034334	2024-10-06T13:20:32	chore(config): reduce allocation in hot loop
+034335	2024-10-06T13:34:21	feat(api): align naming with spec
