@@ -1,1 +1,1 @@
-034318	2024-10-06T09:41:39	style(api): add integration fixture
+034319	2024-10-06T09:56:19	refactor(runtime): add guard for stale cursor

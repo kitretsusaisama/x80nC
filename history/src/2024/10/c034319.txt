@@ -1,0 +1,3 @@
+2024-10-06T09:56:19 refactor(runtime)
+refactor(runtime): add guard for stale cursor
+synthetic commit 34319/60000
