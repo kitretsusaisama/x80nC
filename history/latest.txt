@@ -1,1 +1,1 @@
-034347	2024-10-06T16:38:50	ci(core): split loader from parser
+034348	2024-10-06T16:40:54	refactor(config): verify checksum before write
