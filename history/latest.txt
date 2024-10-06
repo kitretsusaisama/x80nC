@@ -1,1 +1,1 @@
-034362	2024-10-06T20:25:00	fix(api): pin dependency range
+034363	2024-10-06T20:33:20	docs(config): surface parse errors early
