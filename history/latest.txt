@@ -1,1 +1,1 @@
-034351	2024-10-06T17:32:19	style(core): split loader from parser
+034352	2024-10-06T17:45:46	perf(runtime): drop deprecated option alias
