@@ -1,0 +1,3 @@
+2024-10-06T16:30:07 chore(cli)
+chore(cli): add regression test for parser
+synthetic commit 34346/60000
