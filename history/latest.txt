@@ -1,1 +1,1 @@
-034352	2024-10-06T17:45:46	perf(runtime): drop deprecated option alias
+034353	2024-10-06T18:04:40	ci(api): batch writes before flush
