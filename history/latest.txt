@@ -1,1 +1,1 @@
-034343	2024-10-06T16:08:52	build(config): add regression test for parser
+034344	2024-10-06T16:17:30	feat(cli): add structured log fields
