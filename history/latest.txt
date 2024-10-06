@@ -1,1 +1,1 @@
-034361	2024-10-06T19:58:45	test(ui): move constants to module
+034362	2024-10-06T20:25:00	fix(api): pin dependency range
