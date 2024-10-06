@@ -1,1 +1,1 @@
-034333	2024-10-06T13:15:04	docs(ui): add regression test for parser
+034334	2024-10-06T13:20:32	chore(config): reduce allocation in hot loop
