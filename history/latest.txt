@@ -1,1 +1,1 @@
-034336	2024-10-06T14:01:55	fix(cli): align naming with spec
+034337	2024-10-06T14:14:50	perf(core): normalise unicode input
