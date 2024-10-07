@@ -1,1 +1,1 @@
-034414	2024-10-07T18:21:10	feat(build): split loader from parser
+034415	2024-10-07T18:29:55	feat(core): pin dependency range
