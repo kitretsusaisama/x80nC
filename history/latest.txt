@@ -1,1 +1,1 @@
-034376	2024-10-07T11:05:09	ci(cli): extract shared serializer
+034377	2024-10-07T11:19:32	refactor(store): align naming with spec
