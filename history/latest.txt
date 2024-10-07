@@ -1,1 +1,1 @@
-034371	2024-10-07T10:07:06	docs(config): shorten critical section
+034372	2024-10-07T10:18:30	refactor(ui): add compat shim
