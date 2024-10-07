@@ -1,1 +1,1 @@
-034390	2024-10-07T14:00:46	build(ui): document error codes
+034391	2024-10-07T14:12:50	docs(deps): verify checksum before write
