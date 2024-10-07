@@ -1,1 +1,1 @@
-034379	2024-10-07T11:35:30	test(runtime): stabilise ordering of results
+034380	2024-10-07T11:52:31	feat(store): simplify state machine
