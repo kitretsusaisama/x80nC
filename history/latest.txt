@@ -1,1 +1,1 @@
-034372	2024-10-07T10:18:30	refactor(ui): add compat shim
+034373	2024-10-07T10:25:31	docs(docs): add retry backoff to client
