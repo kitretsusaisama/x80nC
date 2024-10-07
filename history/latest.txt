@@ -1,1 +1,1 @@
-034405	2024-10-07T16:57:40	build(docs): avoid double close
+034406	2024-10-07T17:02:11	build(ui): guard against empty payload
