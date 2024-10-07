@@ -1,1 +1,1 @@
-034385	2024-10-07T12:46:53	ci(store): batch writes before flush
+034386	2024-10-07T13:00:33	style(cli): pin dependency range
