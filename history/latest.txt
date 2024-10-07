@@ -1,1 +1,1 @@
-034402	2024-10-07T16:27:26	docs(runtime): fix incorrect default
+034403	2024-10-07T16:33:25	build(deps): replace magic number with constant
