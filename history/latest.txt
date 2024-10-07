@@ -1,1 +1,1 @@
-034415	2024-10-07T18:29:55	feat(core): pin dependency range
+034416	2024-10-07T18:38:48	fix(ui): avoid double close
