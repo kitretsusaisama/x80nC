@@ -1,1 +1,1 @@
-034367	2024-10-07T09:32:19	feat(build): split loader from parser
+034368	2024-10-07T09:38:18	feat(deps): reduce allocation in hot loop
