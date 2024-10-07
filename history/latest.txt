@@ -1,1 +1,1 @@
-034380	2024-10-07T11:52:31	feat(store): simplify state machine
+034381	2024-10-07T11:58:18	chore(store): make shutdown idempotent
