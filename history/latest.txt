@@ -1,1 +1,1 @@
-034401	2024-10-07T16:22:58	fix(config): batch writes before flush
+034402	2024-10-07T16:27:26	docs(runtime): fix incorrect default
