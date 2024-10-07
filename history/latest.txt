@@ -1,1 +1,1 @@
-034398	2024-10-07T15:23:52	fix(core): move constants to module
+034399	2024-10-07T15:43:51	style(config): align naming with spec
