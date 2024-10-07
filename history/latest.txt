@@ -1,1 +1,1 @@
-034420	2024-10-07T19:17:31	docs(deps): harden path normalisation
+034421	2024-10-07T19:22:11	feat(runtime): verify checksum before write
