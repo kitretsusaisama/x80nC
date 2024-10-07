@@ -1,1 +1,1 @@
-034392	2024-10-07T14:20:13	docs(docs): clean up unused imports
+034393	2024-10-07T14:27:25	refactor(store): add guard for stale cursor
