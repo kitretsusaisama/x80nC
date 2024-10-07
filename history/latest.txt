@@ -1,1 +1,1 @@
-034397	2024-10-07T15:13:00	ci(core): document error codes
+034398	2024-10-07T15:23:52	fix(core): move constants to module
