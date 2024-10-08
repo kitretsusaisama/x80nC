@@ -1,1 +1,1 @@
-034438	2024-10-08T17:00:26	refactor(cli): stabilise ordering of results
+034439	2024-10-08T17:05:54	style(core): make shutdown idempotent
