@@ -1,1 +1,1 @@
-034442	2024-10-08T18:04:10	perf(core): add retry backoff to client
+034443	2024-10-08T18:09:36	style(core): document error codes
