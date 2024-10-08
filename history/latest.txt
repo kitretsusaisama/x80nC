@@ -1,1 +1,1 @@
-034428	2024-10-08T12:16:37	style(core): document migration steps
+034429	2024-10-08T12:48:33	fix(core): add compat shim
