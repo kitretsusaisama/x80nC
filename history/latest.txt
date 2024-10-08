@@ -1,1 +1,1 @@
-034423	2024-10-08T09:59:58	fix(docs): fix off-by-one in pagination
+034424	2024-10-08T10:03:41	ci(ui): pin dependency range
