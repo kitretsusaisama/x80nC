@@ -1,1 +1,1 @@
-034429	2024-10-08T12:48:33	fix(core): add compat shim
+034430	2024-10-08T13:31:54	perf(deps): remove dead branch
