@@ -1,1 +1,1 @@
-034443	2024-10-08T18:09:36	style(core): document error codes
+034444	2024-10-08T18:12:24	fix(cli): cache resolved config
