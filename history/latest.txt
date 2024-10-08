@@ -1,1 +1,1 @@
-034435	2024-10-08T15:24:00	perf(config): document error codes
+034436	2024-10-08T15:39:07	refactor(core): shorten critical section
