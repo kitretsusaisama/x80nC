@@ -1,1 +1,1 @@
-034433	2024-10-08T14:17:00	perf(deps): pin dependency range
+034434	2024-10-08T14:52:31	feat(core): extract shared serializer
