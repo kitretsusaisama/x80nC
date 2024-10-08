@@ -1,1 +1,1 @@
-034446	2024-10-08T19:01:13	refactor(core): add bench for sort path
+034447	2024-10-08T19:07:21	perf(cli): add integration fixture
