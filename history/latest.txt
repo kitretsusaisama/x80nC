@@ -1,1 +1,1 @@
-034469	2024-10-09T14:01:59	chore(docs): replace magic number with constant
+034470	2024-10-09T14:15:07	perf(ui): document error codes
