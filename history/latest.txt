@@ -1,1 +1,1 @@
-034461	2024-10-09T13:14:08	feat(docs): add guard for stale cursor
+034462	2024-10-09T13:18:05	feat(deps): simplify state machine
