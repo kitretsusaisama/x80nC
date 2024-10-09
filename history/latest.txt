@@ -1,1 +1,1 @@
-034454	2024-10-09T11:41:51	feat(core): add timeout to outbound call
+034455	2024-10-09T11:59:58	refactor(core): add missing null check
