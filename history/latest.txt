@@ -1,1 +1,1 @@
-034489	2024-10-09T17:36:23	ci(cli): add guard for stale cursor
+034490	2024-10-09T17:51:00	style(ui): avoid double close
