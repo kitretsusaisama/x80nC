@@ -1,1 +1,1 @@
-034464	2024-10-09T13:30:57	style(api): add guard for stale cursor
+034465	2024-10-09T13:42:37	test(cli): avoid double close
