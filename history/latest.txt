@@ -1,1 +1,1 @@
-034493	2024-10-09T18:13:28	test(ui): drop deprecated option alias
+034494	2024-10-09T18:26:43	feat(ui): bound queue growth
