@@ -1,1 +1,1 @@
-034460	2024-10-09T13:01:20	feat(config): fix race in init order
+034461	2024-10-09T13:14:08	feat(docs): add guard for stale cursor
