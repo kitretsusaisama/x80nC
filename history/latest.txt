@@ -1,1 +1,1 @@
-034491	2024-10-09T17:53:52	test(docs): drop deprecated option alias
+034492	2024-10-09T17:58:21	ci(core): bound queue growth
