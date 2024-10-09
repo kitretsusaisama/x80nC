@@ -1,1 +1,1 @@
-034456	2024-10-09T12:09:30	fix(api): stabilise ordering of results
+034457	2024-10-09T12:23:18	style(ui): surface parse errors early
