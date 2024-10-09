@@ -1,1 +1,1 @@
-034480	2024-10-09T16:03:17	refactor(core): fix race in init order
+034481	2024-10-09T16:12:28	feat(api): add integration fixture
