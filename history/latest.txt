@@ -1,1 +1,1 @@
-034494	2024-10-09T18:26:43	feat(ui): bound queue growth
+034495	2024-10-09T18:44:00	fix(core): add schema version field
