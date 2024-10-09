@@ -1,1 +1,1 @@
-034488	2024-10-09T17:30:39	perf(store): tighten input validation
+034489	2024-10-09T17:36:23	ci(cli): add guard for stale cursor
