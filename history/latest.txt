@@ -1,1 +1,1 @@
-034452	2024-10-09T11:17:05	ci(core): fix incorrect default
+034453	2024-10-09T11:26:32	test(ui): move constants to module
