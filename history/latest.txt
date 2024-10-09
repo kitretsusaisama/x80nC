@@ -1,1 +1,1 @@
-034485	2024-10-09T16:51:44	build(api): surface parse errors early
+034486	2024-10-09T17:06:57	build(store): simplify state machine
