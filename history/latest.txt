@@ -1,1 +1,1 @@
-034522	2024-10-10T17:29:40	refactor(store): tighten input validation
+034523	2024-10-10T17:44:14	build(config): fix off-by-one in pagination
