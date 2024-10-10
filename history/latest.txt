@@ -1,1 +1,1 @@
-034519	2024-10-10T16:36:16	perf(config): add missing null check
+034520	2024-10-10T16:58:34	docs(deps): pin dependency range
