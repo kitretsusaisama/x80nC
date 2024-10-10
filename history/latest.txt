@@ -1,1 +1,1 @@
-034520	2024-10-10T16:58:34	docs(deps): pin dependency range
+034521	2024-10-10T17:03:53	chore(store): verify checksum before write
