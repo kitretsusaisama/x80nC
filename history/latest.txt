@@ -1,1 +1,1 @@
-034504	2024-10-10T12:58:44	feat(cli): surface parse errors early
+034505	2024-10-10T13:24:48	docs(deps): replace magic number with constant
