@@ -1,1 +1,1 @@
-034510	2024-10-10T14:22:16	docs(store): avoid double close
+034511	2024-10-10T14:23:53	chore(store): add guard for stale cursor
