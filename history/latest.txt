@@ -1,1 +1,1 @@
-034507	2024-10-10T13:42:43	perf(runtime): batch writes before flush
+034508	2024-10-10T14:07:23	fix(store): add retry backoff to client
