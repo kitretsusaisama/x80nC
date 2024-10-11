@@ -1,1 +1,1 @@
-034580	2024-10-11T16:26:01	refactor(config): batch writes before flush
+034581	2024-10-11T16:36:11	chore(cli): drop deprecated option alias
