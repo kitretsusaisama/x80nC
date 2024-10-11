@@ -1,1 +1,1 @@
-034582	2024-10-11T16:38:16	refactor(config): surface parse errors early
+034583	2024-10-11T16:42:12	test(ui): bound queue growth
