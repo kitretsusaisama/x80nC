@@ -1,1 +1,1 @@
-034570	2024-10-11T15:15:37	style(docs): avoid double close
+034571	2024-10-11T15:25:27	build(config): reduce allocation in hot loop
