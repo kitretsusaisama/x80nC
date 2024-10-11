@@ -1,1 +1,1 @@
-034576	2024-10-11T16:00:03	build(api): align naming with spec
+034577	2024-10-11T16:02:43	build(config): drop deprecated option alias
