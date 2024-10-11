@@ -1,1 +1,1 @@
-034581	2024-10-11T16:36:11	chore(cli): drop deprecated option alias
+034582	2024-10-11T16:38:16	refactor(config): surface parse errors early
