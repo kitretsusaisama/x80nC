@@ -1,1 +1,1 @@
-034528	2024-10-11T11:01:35	ci(deps): fix off-by-one in pagination
+034529	2024-10-11T11:03:08	chore(runtime): cache resolved config
