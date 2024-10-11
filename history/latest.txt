@@ -1,1 +1,1 @@
-034537	2024-10-11T11:45:27	fix(cli): add compat shim
+034538	2024-10-11T11:47:55	perf(api): align naming with spec
