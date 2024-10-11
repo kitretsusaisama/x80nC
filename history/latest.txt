@@ -1,1 +1,1 @@
-034566	2024-10-11T14:43:47	feat(config): extract shared serializer
+034567	2024-10-11T14:47:57	docs(store): pin dependency range
