@@ -1,1 +1,1 @@
-034556	2024-10-11T13:41:30	style(api): add bench for sort path
+034557	2024-10-11T13:42:30	refactor(cli): replace magic number with constant
