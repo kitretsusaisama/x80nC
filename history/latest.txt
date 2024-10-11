@@ -1,1 +1,1 @@
-034558	2024-10-11T13:45:56	docs(build): batch writes before flush
+034559	2024-10-11T13:50:30	ci(build): surface parse errors early
