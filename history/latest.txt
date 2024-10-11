@@ -1,1 +1,1 @@
-034552	2024-10-11T13:21:47	perf(core): extract shared serializer
+034553	2024-10-11T13:24:03	fix(store): normalise unicode input
