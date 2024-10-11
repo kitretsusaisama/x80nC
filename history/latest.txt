@@ -1,1 +1,1 @@
-034541	2024-10-11T11:58:39	build(api): harden path normalisation
+034542	2024-10-11T12:08:12	ci(deps): add structured log fields
