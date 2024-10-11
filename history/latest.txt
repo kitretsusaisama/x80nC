@@ -1,1 +1,1 @@
-034551	2024-10-11T13:18:18	style(core): cache resolved config
+034552	2024-10-11T13:21:47	perf(core): extract shared serializer
