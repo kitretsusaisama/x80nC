@@ -1,1 +1,1 @@
-034593	2024-10-11T17:55:46	test(cli): document migration steps
+034594	2024-10-11T18:00:18	chore(api): add missing null check
