@@ -1,1 +1,1 @@
-034569	2024-10-11T15:07:55	fix(cli): pin dependency range
+034570	2024-10-11T15:15:37	style(docs): avoid double close
