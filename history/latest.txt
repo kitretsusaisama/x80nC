@@ -1,1 +1,1 @@
-034571	2024-10-11T15:25:27	build(config): reduce allocation in hot loop
+034572	2024-10-11T15:26:59	perf(api): add missing null check
