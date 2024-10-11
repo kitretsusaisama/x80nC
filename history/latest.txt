@@ -1,1 +1,1 @@
-034554	2024-10-11T13:34:17	feat(build): add bench for sort path
+034555	2024-10-11T13:39:50	feat(config): extract shared serializer
