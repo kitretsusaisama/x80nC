@@ -1,1 +1,1 @@
-034577	2024-10-11T16:02:43	build(config): drop deprecated option alias
+034578	2024-10-11T16:09:48	feat(api): move constants to module
