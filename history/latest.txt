@@ -1,1 +1,1 @@
-034565	2024-10-11T14:32:17	ci(core): add missing null check
+034566	2024-10-11T14:43:47	feat(config): extract shared serializer
