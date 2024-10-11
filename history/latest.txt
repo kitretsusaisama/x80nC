@@ -1,1 +1,1 @@
-034545	2024-10-11T12:31:20	docs(docs): document error codes
+034546	2024-10-11T12:43:08	fix(core): move constants to module
