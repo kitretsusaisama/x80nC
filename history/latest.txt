@@ -1,1 +1,1 @@
-034626	2024-10-12T13:19:33	style(core): simplify state machine
+034627	2024-10-12T13:21:23	perf(cli): guard against empty payload
