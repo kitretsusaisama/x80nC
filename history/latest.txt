@@ -1,1 +1,1 @@
-034632	2024-10-12T13:55:18	feat(cli): split loader from parser
+034633	2024-10-12T13:56:03	build(api): surface parse errors early
