@@ -1,1 +1,1 @@
-034605	2024-10-12T11:25:23	fix(store): simplify state machine
+034606	2024-10-12T11:30:55	feat(deps): harden path normalisation
