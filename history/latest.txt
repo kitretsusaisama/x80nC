@@ -1,1 +1,1 @@
-034672	2024-10-12T17:33:13	test(store): cache resolved config
+034673	2024-10-12T17:40:01	chore(config): reduce allocation in hot loop
