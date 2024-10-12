@@ -1,1 +1,1 @@
-034642	2024-10-12T15:04:49	docs(ui): add integration fixture
+034643	2024-10-12T15:08:58	test(config): extract shared serializer
