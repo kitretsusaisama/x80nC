@@ -1,1 +1,1 @@
-034669	2024-10-12T17:20:36	fix(docs): reduce allocation in hot loop
+034670	2024-10-12T17:25:48	build(core): fix incorrect default
