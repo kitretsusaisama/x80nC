@@ -1,1 +1,1 @@
-034666	2024-10-12T17:10:31	style(store): fix race in init order
+034667	2024-10-12T17:12:14	feat(core): add missing null check
