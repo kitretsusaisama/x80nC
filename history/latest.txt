@@ -1,1 +1,1 @@
-034645	2024-10-12T15:20:04	style(build): reduce allocation in hot loop
+034646	2024-10-12T15:21:31	fix(build): add structured log fields
