@@ -1,1 +1,1 @@
-034619	2024-10-12T12:36:37	docs(build): bound queue growth
+034620	2024-10-12T12:46:35	feat(api): add missing null check
