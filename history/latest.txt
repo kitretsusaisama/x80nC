@@ -1,1 +1,1 @@
-034634	2024-10-12T14:04:50	test(api): shorten critical section
+034635	2024-10-12T14:13:48	refactor(ui): drop deprecated option alias
