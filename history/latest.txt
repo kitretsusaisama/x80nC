@@ -1,1 +1,1 @@
-034614	2024-10-12T12:09:28	fix(deps): harden path normalisation
+034615	2024-10-12T12:12:47	feat(docs): add missing null check
