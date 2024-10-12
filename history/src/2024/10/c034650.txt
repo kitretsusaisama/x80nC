@@ -1,0 +1,3 @@
+2024-10-12T15:38:47 fix(cli)
+fix(cli): avoid double close
+synthetic commit 34650/60000

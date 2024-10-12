@@ -1,1 +1,1 @@
-034649	2024-10-12T15:35:40	feat(api): avoid double close
+034650	2024-10-12T15:38:47	fix(cli): avoid double close
