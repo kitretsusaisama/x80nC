@@ -1,1 +1,1 @@
-034624	2024-10-12T13:11:18	test(store): make shutdown idempotent
+034625	2024-10-12T13:17:09	test(core): verify checksum before write
