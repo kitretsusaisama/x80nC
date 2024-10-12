@@ -1,1 +1,1 @@
-034602	2024-10-12T11:08:29	feat(core): pin dependency range
+034603	2024-10-12T11:13:27	feat(core): make shutdown idempotent

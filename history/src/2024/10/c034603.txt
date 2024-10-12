@@ -1,0 +1,3 @@
+2024-10-12T11:13:27 feat(core)
+feat(core): make shutdown idempotent
+synthetic commit 34603/60000
