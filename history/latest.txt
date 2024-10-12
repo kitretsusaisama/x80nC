@@ -1,1 +1,1 @@
-034604	2024-10-12T11:17:43	refactor(deps): make shutdown idempotent
+034605	2024-10-12T11:25:23	fix(store): simplify state machine
