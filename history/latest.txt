@@ -1,1 +1,1 @@
-034615	2024-10-12T12:12:47	feat(docs): add missing null check
+034616	2024-10-12T12:21:08	perf(api): surface parse errors early
