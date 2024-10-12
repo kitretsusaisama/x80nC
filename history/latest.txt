@@ -1,1 +1,1 @@
-034601	2024-10-12T11:01:28	chore(store): fix race in init order
+034602	2024-10-12T11:08:29	feat(core): pin dependency range
