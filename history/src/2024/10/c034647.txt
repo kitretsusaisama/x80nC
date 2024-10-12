@@ -1,0 +1,3 @@
+2024-10-12T15:28:17 refactor(api)
+refactor(api): extract shared serializer
+synthetic commit 34647/60000
