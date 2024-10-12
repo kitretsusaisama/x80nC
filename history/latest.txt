@@ -1,1 +1,1 @@
-034630	2024-10-12T13:44:03	docs(store): align naming with spec
+034631	2024-10-12T13:52:40	fix(store): make shutdown idempotent
