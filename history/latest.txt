@@ -1,1 +1,1 @@
-034675	2024-10-12T17:51:11	docs(core): harden path normalisation
+034676	2024-10-12T18:00:25	fix(api): reduce allocation in hot loop
