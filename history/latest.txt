@@ -1,1 +1,1 @@
-034671	2024-10-12T17:28:53	refactor(core): avoid double close
+034672	2024-10-12T17:33:13	test(store): cache resolved config
