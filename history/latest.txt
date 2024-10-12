@@ -1,1 +1,1 @@
-034644	2024-10-12T15:17:21	ci(cli): add compat shim
+034645	2024-10-12T15:20:04	style(build): reduce allocation in hot loop
