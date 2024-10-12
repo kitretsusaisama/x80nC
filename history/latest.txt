@@ -1,1 +1,1 @@
-034616	2024-10-12T12:21:08	perf(api): surface parse errors early
+034617	2024-10-12T12:27:17	test(runtime): shorten critical section
