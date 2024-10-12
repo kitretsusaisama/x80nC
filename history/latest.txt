@@ -1,1 +1,1 @@
-034643	2024-10-12T15:08:58	test(config): extract shared serializer
+034644	2024-10-12T15:17:21	ci(cli): add compat shim
