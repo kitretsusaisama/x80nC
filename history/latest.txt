@@ -1,1 +1,1 @@
-034659	2024-10-12T16:27:17	test(core): guard against empty payload
+034660	2024-10-12T16:37:12	test(core): drop deprecated option alias
