@@ -1,1 +1,1 @@
-034660	2024-10-12T16:37:12	test(core): drop deprecated option alias
+034661	2024-10-12T16:40:34	fix(docs): split loader from parser
