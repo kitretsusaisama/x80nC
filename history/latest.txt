@@ -1,1 +1,1 @@
-034647	2024-10-12T15:28:17	refactor(api): extract shared serializer
+034648	2024-10-12T15:30:09	ci(core): simplify state machine
