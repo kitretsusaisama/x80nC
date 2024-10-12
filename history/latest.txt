@@ -1,1 +1,1 @@
-034673	2024-10-12T17:40:01	chore(config): reduce allocation in hot loop
+034674	2024-10-12T17:45:11	chore(config): cache resolved config
