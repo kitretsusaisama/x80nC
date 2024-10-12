@@ -1,0 +1,3 @@
+2024-10-12T11:39:17 fix(deps)
+fix(deps): bound queue growth
+synthetic commit 34608/60000
