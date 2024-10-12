@@ -1,1 +1,1 @@
-034668	2024-10-12T17:13:15	test(deps): move constants to module
+034669	2024-10-12T17:20:36	fix(docs): reduce allocation in hot loop
