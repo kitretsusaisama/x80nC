@@ -1,0 +1,3 @@
+2024-10-13T16:56:43 test(cli)
+test(cli): avoid double close
+synthetic commit 34708/60000
