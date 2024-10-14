@@ -1,1 +1,1 @@
-034726	2024-10-13T21:50:33	fix(ui): avoid double close
+034727	2024-10-14T12:02:18	test(config): replace magic number with constant
