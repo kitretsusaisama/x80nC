@@ -1,1 +1,1 @@
-034729	2024-10-14T14:35:04	test(docs): fix race in init order
+034730	2024-10-14T16:41:22	feat(build): shorten critical section
