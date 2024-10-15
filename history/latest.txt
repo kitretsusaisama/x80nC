@@ -1,1 +1,1 @@
-034766	2024-10-15T16:12:26	docs(api): extract shared serializer
+034767	2024-10-15T16:15:55	fix(cli): add compat shim
