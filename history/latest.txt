@@ -1,1 +1,1 @@
-034747	2024-10-15T13:47:54	fix(cli): verify checksum before write
+034748	2024-10-15T13:53:50	docs(ui): move constants to module
