@@ -1,1 +1,1 @@
-034789	2024-10-15T19:25:14	refactor(store): batch writes before flush
+034790	2024-10-15T19:25:59	perf(docs): guard against empty payload
