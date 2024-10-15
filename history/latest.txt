@@ -1,1 +1,1 @@
-034787	2024-10-15T19:14:25	fix(deps): collapse duplicate helpers
+034788	2024-10-15T19:21:12	feat(config): add structured log fields
