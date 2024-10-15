@@ -1,1 +1,1 @@
-034737	2024-10-15T12:34:59	chore(core): stabilise ordering of results
+034738	2024-10-15T12:45:44	feat(core): surface parse errors early
