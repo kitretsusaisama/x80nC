@@ -1,1 +1,1 @@
-034734	2024-10-15T12:19:13	chore(deps): add missing null check
+034735	2024-10-15T12:25:30	perf(core): reduce allocation in hot loop
