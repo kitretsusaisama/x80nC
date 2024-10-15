@@ -1,1 +1,1 @@
-034794	2024-10-15T20:05:29	fix(store): add guard for stale cursor
+034795	2024-10-15T20:13:02	refactor(core): avoid double close
