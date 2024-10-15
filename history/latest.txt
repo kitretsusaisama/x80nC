@@ -1,1 +1,1 @@
-034757	2024-10-15T14:51:38	perf(ui): verify checksum before write
+034758	2024-10-15T15:03:23	fix(api): add retry backoff to client
