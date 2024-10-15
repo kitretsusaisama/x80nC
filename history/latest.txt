@@ -1,1 +1,1 @@
-034751	2024-10-15T14:12:24	docs(docs): add missing null check
+034752	2024-10-15T14:19:37	feat(config): add schema version field
