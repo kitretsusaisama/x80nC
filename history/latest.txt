@@ -1,1 +1,1 @@
-034769	2024-10-15T16:31:19	refactor(ui): add schema version field
+034770	2024-10-15T16:43:40	style(api): add retry backoff to client
