@@ -1,1 +1,1 @@
-034739	2024-10-15T12:46:57	perf(runtime): add missing null check
+034740	2024-10-15T12:50:09	build(cli): add guard for stale cursor
