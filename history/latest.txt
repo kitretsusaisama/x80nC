@@ -1,1 +1,1 @@
-034741	2024-10-15T12:54:52	chore(docs): align naming with spec
+034742	2024-10-15T12:57:51	refactor(build): add compat shim
