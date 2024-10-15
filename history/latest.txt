@@ -1,1 +1,1 @@
-034760	2024-10-15T15:20:31	build(cli): add compat shim
+034761	2024-10-15T15:28:57	docs(runtime): reduce allocation in hot loop
