@@ -1,1 +1,1 @@
-034746	2024-10-15T13:33:18	chore(ui): remove dead branch
+034747	2024-10-15T13:47:54	fix(cli): verify checksum before write
