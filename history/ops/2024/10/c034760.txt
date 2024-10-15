@@ -1,0 +1,3 @@
+2024-10-15T15:20:31 build(cli)
+build(cli): add compat shim
+synthetic commit 34760/60000
