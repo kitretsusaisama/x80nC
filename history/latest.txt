@@ -1,1 +1,1 @@
-034732	2024-10-14T19:02:45	chore(config): normalise unicode input
+034733	2024-10-15T12:04:59	build(cli): simplify state machine
