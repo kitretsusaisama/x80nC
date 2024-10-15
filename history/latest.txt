@@ -1,1 +1,1 @@
-034750	2024-10-15T14:06:58	fix(docs): fix race in init order
+034751	2024-10-15T14:12:24	docs(docs): add missing null check
