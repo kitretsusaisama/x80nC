@@ -1,1 +1,1 @@
-034793	2024-10-15T20:04:44	test(build): collapse duplicate helpers
+034794	2024-10-15T20:05:29	fix(store): add guard for stale cursor
