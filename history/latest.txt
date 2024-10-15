@@ -1,1 +1,1 @@
-034795	2024-10-15T20:13:02	refactor(core): avoid double close
+034796	2024-10-15T20:20:03	chore(cli): fix incorrect default
