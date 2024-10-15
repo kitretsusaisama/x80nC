@@ -1,1 +1,1 @@
-034755	2024-10-15T14:41:24	feat(store): fix race in init order
+034756	2024-10-15T14:46:33	build(store): make shutdown idempotent
