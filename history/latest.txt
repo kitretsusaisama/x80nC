@@ -1,1 +1,1 @@
-034781	2024-10-15T18:07:45	refactor(cli): document error codes
+034782	2024-10-15T18:21:51	chore(core): drop deprecated option alias
