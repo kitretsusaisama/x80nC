@@ -1,1 +1,1 @@
-034774	2024-10-15T17:18:31	style(ui): shorten critical section
+034775	2024-10-15T17:27:32	docs(cli): split loader from parser
