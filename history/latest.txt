@@ -1,1 +1,1 @@
-034752	2024-10-15T14:19:37	feat(config): add schema version field
+034753	2024-10-15T14:27:59	perf(build): normalise unicode input
