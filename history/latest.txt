@@ -1,1 +1,1 @@
-034756	2024-10-15T14:46:33	build(store): make shutdown idempotent
+034757	2024-10-15T14:51:38	perf(ui): verify checksum before write
