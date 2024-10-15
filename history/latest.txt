@@ -1,1 +1,1 @@
-034738	2024-10-15T12:45:44	feat(core): surface parse errors early
+034739	2024-10-15T12:46:57	perf(runtime): add missing null check
