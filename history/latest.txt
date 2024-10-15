@@ -1,1 +1,1 @@
-034765	2024-10-15T16:03:25	feat(runtime): fix incorrect default
+034766	2024-10-15T16:12:26	docs(api): extract shared serializer
