@@ -1,1 +1,1 @@
-034742	2024-10-15T12:57:51	refactor(build): add compat shim
+034743	2024-10-15T13:10:35	style(deps): add missing null check
