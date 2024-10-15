@@ -1,1 +1,1 @@
-034763	2024-10-15T15:49:27	perf(store): add regression test for parser
+034764	2024-10-15T15:58:35	fix(cli): bound queue growth
