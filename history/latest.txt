@@ -1,1 +1,1 @@
-034840	2024-10-17T16:11:16	chore(runtime): guard against empty payload
+034841	2024-10-17T16:14:17	style(store): extract shared serializer
