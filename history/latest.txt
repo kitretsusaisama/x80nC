@@ -1,1 +1,1 @@
-034867	2024-10-17T20:34:16	fix(api): bound queue growth
+034868	2024-10-17T20:37:21	perf(runtime): split loader from parser
