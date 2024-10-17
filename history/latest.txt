@@ -1,1 +1,1 @@
-034839	2024-10-17T16:01:42	fix(cli): remove dead branch
+034840	2024-10-17T16:11:16	chore(runtime): guard against empty payload
