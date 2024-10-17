@@ -1,1 +1,1 @@
-034878	2024-10-17T22:01:51	build(store): add schema version field
+034879	2024-10-17T22:04:40	build(docs): add structured log fields
