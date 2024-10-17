@@ -1,1 +1,1 @@
-034865	2024-10-17T20:16:32	docs(api): move constants to module
+034866	2024-10-17T20:32:02	chore(ui): add missing null check
