@@ -1,1 +1,1 @@
-034871	2024-10-17T21:04:14	feat(core): align naming with spec
+034872	2024-10-17T21:10:22	style(ui): add timeout to outbound call
