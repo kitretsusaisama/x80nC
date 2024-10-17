@@ -1,1 +1,1 @@
-034873	2024-10-17T21:16:04	docs(cli): extract shared serializer
+034874	2024-10-17T21:32:01	style(config): fix race in init order
