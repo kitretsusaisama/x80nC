@@ -1,0 +1,3 @@
+2024-10-17T11:07:02 docs(ui)
+docs(ui): replace magic number with constant
+synthetic commit 34810/60000
