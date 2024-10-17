@@ -1,1 +1,1 @@
-034848	2024-10-17T17:14:45	chore(config): add timeout to outbound call
+034849	2024-10-17T17:29:34	perf(cli): align naming with spec
