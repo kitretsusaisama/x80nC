@@ -1,1 +1,1 @@
-034844	2024-10-17T16:40:18	ci(cli): guard against empty payload
+034845	2024-10-17T16:53:44	perf(runtime): add integration fixture
