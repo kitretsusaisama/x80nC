@@ -1,1 +1,1 @@
-034810	2024-10-17T11:07:02	docs(ui): replace magic number with constant
+034811	2024-10-17T11:17:49	feat(ui): stabilise ordering of results
