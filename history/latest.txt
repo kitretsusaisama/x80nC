@@ -1,1 +1,1 @@
-034880	2024-10-17T22:18:14	style(config): verify checksum before write
+034881	2024-10-17T22:34:54	refactor(store): document migration steps
