@@ -1,1 +1,1 @@
-034872	2024-10-17T21:10:22	style(ui): add timeout to outbound call
+034873	2024-10-17T21:16:04	docs(cli): extract shared serializer
