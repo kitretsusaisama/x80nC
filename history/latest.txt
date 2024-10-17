@@ -1,1 +1,1 @@
-034815	2024-10-17T12:10:17	feat(deps): clean up unused imports
+034816	2024-10-17T12:18:23	chore(config): surface parse errors early
