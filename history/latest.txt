@@ -1,1 +1,1 @@
-034877	2024-10-17T22:01:06	test(core): guard against empty payload
+034878	2024-10-17T22:01:51	build(store): add schema version field
