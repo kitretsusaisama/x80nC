@@ -1,1 +1,1 @@
-034861	2024-10-17T19:44:28	docs(runtime): verify checksum before write
+034862	2024-10-17T19:57:42	style(ui): collapse duplicate helpers
