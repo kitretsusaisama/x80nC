@@ -1,1 +1,1 @@
-034874	2024-10-17T21:32:01	style(config): fix race in init order
+034875	2024-10-17T21:47:17	docs(api): cache resolved config
