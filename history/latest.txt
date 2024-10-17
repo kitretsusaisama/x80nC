@@ -1,1 +1,1 @@
-034857	2024-10-17T18:57:51	refactor(config): add missing null check
+034858	2024-10-17T19:12:31	feat(docs): guard against empty payload
