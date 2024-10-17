@@ -1,1 +1,1 @@
-034804	2024-10-17T09:57:06	test(config): fix race in init order
+034805	2024-10-17T10:14:28	test(ui): add guard for stale cursor
