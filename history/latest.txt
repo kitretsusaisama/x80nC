@@ -1,1 +1,1 @@
-034843	2024-10-17T16:24:22	refactor(store): add bench for sort path
+034844	2024-10-17T16:40:18	ci(cli): guard against empty payload
