@@ -1,1 +1,1 @@
-034808	2024-10-17T10:50:13	refactor(config): document migration steps
+034809	2024-10-17T10:52:45	chore(config): verify checksum before write
