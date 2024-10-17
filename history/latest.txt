@@ -1,1 +1,1 @@
-034856	2024-10-17T18:44:29	perf(cli): add guard for stale cursor
+034857	2024-10-17T18:57:51	refactor(config): add missing null check
