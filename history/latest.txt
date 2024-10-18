@@ -1,1 +1,1 @@
-034943	2024-10-18T18:43:54	test(store): tighten input validation
+034944	2024-10-18T18:44:53	chore(store): add compat shim
