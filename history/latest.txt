@@ -1,1 +1,1 @@
-034891	2024-10-18T12:08:25	feat(build): remove dead branch
+034892	2024-10-18T12:19:53	docs(core): surface parse errors early
