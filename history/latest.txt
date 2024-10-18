@@ -1,1 +1,1 @@
-034908	2024-10-18T14:14:26	docs(build): fix off-by-one in pagination
+034909	2024-10-18T14:24:57	chore(cli): fix incorrect default
