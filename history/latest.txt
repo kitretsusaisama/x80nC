@@ -1,1 +1,1 @@
-034917	2024-10-18T15:17:48	perf(deps): fix race in init order
+034918	2024-10-18T15:20:24	docs(store): extract shared serializer
