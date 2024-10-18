@@ -1,0 +1,3 @@
+2024-10-18T13:54:57 chore(ui)
+chore(ui): make shutdown idempotent
+synthetic commit 34905/60000

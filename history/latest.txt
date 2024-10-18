@@ -1,1 +1,1 @@
-034904	2024-10-18T13:51:12	style(api): add compat shim
+034905	2024-10-18T13:54:57	chore(ui): make shutdown idempotent
