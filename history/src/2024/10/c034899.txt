@@ -1,0 +1,3 @@
+2024-10-18T13:12:28 refactor(config)
+refactor(config): guard against empty payload
+synthetic commit 34899/60000

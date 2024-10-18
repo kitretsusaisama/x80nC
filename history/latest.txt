@@ -1,1 +1,1 @@
-034898	2024-10-18T13:01:26	chore(runtime): reduce allocation in hot loop
+034899	2024-10-18T13:12:28	refactor(config): guard against empty payload
