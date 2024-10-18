@@ -1,1 +1,1 @@
-034882	2024-10-17T22:46:02	fix(cli): make shutdown idempotent
+034883	2024-10-18T11:14:56	feat(ui): add integration fixture
