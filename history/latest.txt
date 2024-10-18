@@ -1,1 +1,1 @@
-034936	2024-10-18T17:55:01	fix(store): replace magic number with constant
+034937	2024-10-18T18:07:52	feat(core): add timeout to outbound call
