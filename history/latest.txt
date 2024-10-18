@@ -1,1 +1,1 @@
-034897	2024-10-18T12:49:04	ci(cli): split loader from parser
+034898	2024-10-18T13:01:26	chore(runtime): reduce allocation in hot loop
