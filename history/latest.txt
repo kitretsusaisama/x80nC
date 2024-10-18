@@ -1,1 +1,1 @@
-034913	2024-10-18T14:54:38	feat(docs): add missing null check
+034914	2024-10-18T15:05:22	style(runtime): guard against empty payload
