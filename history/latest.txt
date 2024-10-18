@@ -1,1 +1,1 @@
-034910	2024-10-18T14:33:31	style(docs): add structured log fields
+034911	2024-10-18T14:41:42	fix(cli): replace magic number with constant
