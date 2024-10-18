@@ -1,1 +1,1 @@
-034937	2024-10-18T18:07:52	feat(core): add timeout to outbound call
+034938	2024-10-18T18:08:40	test(config): add retry backoff to client
