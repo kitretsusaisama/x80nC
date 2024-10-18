@@ -1,1 +1,1 @@
-034922	2024-10-18T15:50:48	style(store): avoid double close
+034923	2024-10-18T15:51:52	chore(store): extract shared serializer
