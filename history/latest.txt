@@ -1,1 +1,1 @@
-034944	2024-10-18T18:44:53	chore(store): add compat shim
+034945	2024-10-18T18:58:20	perf(runtime): extract shared serializer
