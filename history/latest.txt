@@ -1,1 +1,1 @@
-034918	2024-10-18T15:20:24	docs(store): extract shared serializer
+034919	2024-10-18T15:33:50	fix(runtime): add schema version field
