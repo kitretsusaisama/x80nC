@@ -1,1 +1,1 @@
-034902	2024-10-18T13:43:39	test(ui): fix off-by-one in pagination
+034903	2024-10-18T13:49:22	docs(core): move constants to module
