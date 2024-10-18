@@ -1,1 +1,1 @@
-034885	2024-10-18T11:28:56	ci(build): simplify state machine
+034886	2024-10-18T11:38:56	feat(config): add guard for stale cursor
