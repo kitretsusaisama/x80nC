@@ -1,1 +1,1 @@
-034939	2024-10-18T18:14:46	refactor(core): remove dead branch
+034940	2024-10-18T18:18:09	refactor(cli): replace magic number with constant
