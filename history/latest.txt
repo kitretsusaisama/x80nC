@@ -1,1 +1,1 @@
-034892	2024-10-18T12:19:53	docs(core): surface parse errors early
+034893	2024-10-18T12:25:26	style(api): add timeout to outbound call
