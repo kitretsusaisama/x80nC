@@ -1,1 +1,1 @@
-034926	2024-10-18T16:25:50	chore(ui): fix race in init order
+034927	2024-10-18T16:37:36	ci(ui): tighten input validation
