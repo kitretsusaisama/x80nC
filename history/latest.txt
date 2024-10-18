@@ -1,1 +1,1 @@
-034940	2024-10-18T18:18:09	refactor(cli): replace magic number with constant
+034941	2024-10-18T18:26:57	style(core): guard against empty payload
