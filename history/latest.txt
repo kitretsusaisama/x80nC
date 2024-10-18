@@ -1,1 +1,1 @@
-034912	2024-10-18T14:50:37	perf(config): align naming with spec
+034913	2024-10-18T14:54:38	feat(docs): add missing null check
