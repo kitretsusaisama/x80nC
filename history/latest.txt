@@ -1,1 +1,1 @@
-034959	2024-10-19T16:09:27	chore(deps): document error codes
+034960	2024-10-19T16:13:46	chore(cli): fix race in init order
