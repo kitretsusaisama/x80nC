@@ -1,1 +1,1 @@
-034948	2024-10-19T13:33:22	ci(core): split loader from parser
+034949	2024-10-19T13:36:38	chore(deps): move constants to module
