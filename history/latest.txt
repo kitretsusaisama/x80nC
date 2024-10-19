@@ -1,1 +1,1 @@
-034976	2024-10-19T19:34:36	fix(docs): document migration steps
+034977	2024-10-19T19:46:44	style(cli): add missing null check
