@@ -1,1 +1,1 @@
-034962	2024-10-19T16:47:59	docs(cli): avoid double close
+034963	2024-10-19T16:59:04	perf(store): make shutdown idempotent
