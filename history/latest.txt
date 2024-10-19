@@ -1,1 +1,1 @@
-034953	2024-10-19T14:43:40	test(build): fix off-by-one in pagination
+034954	2024-10-19T15:04:51	feat(docs): extract shared serializer
