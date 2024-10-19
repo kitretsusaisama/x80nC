@@ -1,1 +1,1 @@
-034969	2024-10-19T18:13:52	test(core): add retry backoff to client
+034970	2024-10-19T18:24:32	docs(docs): add schema version field
