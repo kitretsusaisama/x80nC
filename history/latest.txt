@@ -1,1 +1,1 @@
-034971	2024-10-19T18:26:22	feat(ui): add retry backoff to client
+034972	2024-10-19T18:32:03	style(runtime): extract shared serializer
