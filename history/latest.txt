@@ -1,1 +1,1 @@
-034954	2024-10-19T15:04:51	feat(docs): extract shared serializer
+034955	2024-10-19T15:15:39	feat(cli): add missing null check
