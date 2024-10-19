@@ -1,1 +1,1 @@
-034949	2024-10-19T13:36:38	chore(deps): move constants to module
+034950	2024-10-19T13:58:19	fix(deps): document error codes
