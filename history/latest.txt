@@ -1,1 +1,1 @@
-034986	2024-10-19T22:18:38	chore(cli): document error codes
+034987	2024-10-19T22:44:05	docs(runtime): replace magic number with constant
