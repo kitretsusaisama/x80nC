@@ -1,1 +1,1 @@
-034957	2024-10-19T15:42:26	ci(ui): shorten critical section
+034958	2024-10-19T15:52:37	fix(cli): split loader from parser
