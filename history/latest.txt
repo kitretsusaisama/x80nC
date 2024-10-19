@@ -1,1 +1,1 @@
-034960	2024-10-19T16:13:46	chore(cli): fix race in init order
+034961	2024-10-19T16:38:12	perf(store): drop deprecated option alias
