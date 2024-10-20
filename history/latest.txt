@@ -1,1 +1,1 @@
-035001	2024-10-20T13:19:08	build(store): document error codes
+035002	2024-10-20T13:29:46	perf(cli): add retry backoff to client
