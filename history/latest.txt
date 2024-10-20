@@ -1,1 +1,1 @@
-035009	2024-10-20T14:53:50	refactor(cli): surface parse errors early
+035010	2024-10-20T15:00:27	ci(store): harden path normalisation
