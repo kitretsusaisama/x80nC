@@ -1,1 +1,1 @@
-035019	2024-10-20T16:56:05	docs(cli): guard against empty payload
+035020	2024-10-20T17:16:49	docs(config): avoid double close
