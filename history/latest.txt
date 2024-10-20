@@ -1,1 +1,1 @@
-035008	2024-10-20T14:32:51	test(deps): verify checksum before write
+035009	2024-10-20T14:53:50	refactor(cli): surface parse errors early
