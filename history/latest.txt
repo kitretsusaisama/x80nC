@@ -1,1 +1,1 @@
-034995	2024-10-20T12:07:11	style(cli): add guard for stale cursor
+034996	2024-10-20T12:22:20	fix(api): cache resolved config
