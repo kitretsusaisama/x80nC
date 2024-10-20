@@ -1,1 +1,1 @@
-035006	2024-10-20T14:08:18	ci(store): batch writes before flush
+035007	2024-10-20T14:15:04	docs(ui): shorten critical section
