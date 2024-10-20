@@ -1,1 +1,1 @@
-034991	2024-10-20T11:26:14	perf(cli): add structured log fields
+034992	2024-10-20T11:34:18	build(store): add guard for stale cursor
