@@ -1,1 +1,1 @@
-035004	2024-10-20T13:54:12	perf(store): move constants to module
+035005	2024-10-20T13:57:47	build(build): add guard for stale cursor
