@@ -1,1 +1,1 @@
-035005	2024-10-20T13:57:47	build(build): add guard for stale cursor
+035006	2024-10-20T14:08:18	ci(store): batch writes before flush
