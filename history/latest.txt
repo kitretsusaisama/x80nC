@@ -1,1 +1,1 @@
-035020	2024-10-20T17:16:49	docs(config): avoid double close
+035021	2024-10-20T17:37:23	fix(ui): add regression test for parser
