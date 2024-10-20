@@ -1,1 +1,1 @@
-034990	2024-10-19T22:57:05	build(deps): make shutdown idempotent
+034991	2024-10-20T11:26:14	perf(cli): add structured log fields
