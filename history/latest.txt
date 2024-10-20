@@ -1,1 +1,1 @@
-035028	2024-10-20T18:42:09	style(config): document migration steps
+035029	2024-10-20T18:51:12	docs(config): add schema version field
