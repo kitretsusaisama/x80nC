@@ -1,1 +1,1 @@
-034994	2024-10-20T12:03:06	perf(runtime): verify checksum before write
+034995	2024-10-20T12:07:11	style(cli): add guard for stale cursor
