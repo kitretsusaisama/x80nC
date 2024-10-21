@@ -1,1 +1,1 @@
-035067	2024-10-21T15:12:38	ci(api): tighten input validation
+035068	2024-10-21T15:16:57	feat(store): extract shared serializer
