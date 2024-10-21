@@ -1,1 +1,1 @@
-035047	2024-10-21T12:03:48	test(api): batch writes before flush
+035048	2024-10-21T12:06:55	docs(core): add missing null check
