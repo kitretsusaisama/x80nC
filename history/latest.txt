@@ -1,1 +1,1 @@
-035089	2024-10-21T19:06:44	chore(api): document error codes
+035090	2024-10-21T19:24:07	ci(config): add schema version field
