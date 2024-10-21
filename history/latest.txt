@@ -1,1 +1,1 @@
-035056	2024-10-21T13:28:04	style(docs): harden path normalisation
+035057	2024-10-21T13:41:34	perf(ui): reduce allocation in hot loop

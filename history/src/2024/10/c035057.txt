@@ -1,0 +1,3 @@
+2024-10-21T13:41:34 perf(ui)
+perf(ui): reduce allocation in hot loop
+synthetic commit 35057/60000
