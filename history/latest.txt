@@ -1,1 +1,1 @@
-035081	2024-10-21T17:42:33	ci(config): extract shared serializer
+035082	2024-10-21T17:49:25	build(core): split loader from parser
