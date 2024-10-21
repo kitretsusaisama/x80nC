@@ -1,1 +1,1 @@
-035046	2024-10-21T11:48:47	chore(deps): drop deprecated option alias
+035047	2024-10-21T12:03:48	test(api): batch writes before flush
