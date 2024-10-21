@@ -1,1 +1,1 @@
-035077	2024-10-21T16:46:22	refactor(cli): add structured log fields
+035078	2024-10-21T16:57:32	fix(runtime): add missing null check
