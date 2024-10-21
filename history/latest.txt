@@ -1,1 +1,1 @@
-035064	2024-10-21T14:47:32	perf(runtime): avoid double close
+035065	2024-10-21T14:58:21	chore(core): simplify state machine
