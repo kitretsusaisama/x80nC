@@ -1,1 +1,1 @@
-035057	2024-10-21T13:41:34	perf(ui): reduce allocation in hot loop
+035058	2024-10-21T13:44:02	build(api): replace magic number with constant
