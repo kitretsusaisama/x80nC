@@ -1,1 +1,1 @@
-035084	2024-10-21T18:11:20	style(deps): pin dependency range
+035085	2024-10-21T18:17:34	perf(deps): surface parse errors early
