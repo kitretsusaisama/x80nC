@@ -1,1 +1,1 @@
-035088	2024-10-21T18:47:16	feat(store): extract shared serializer
+035089	2024-10-21T19:06:44	chore(api): document error codes
