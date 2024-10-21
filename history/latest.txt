@@ -1,1 +1,1 @@
-035078	2024-10-21T16:57:32	fix(runtime): add missing null check
+035079	2024-10-21T17:09:56	feat(core): make shutdown idempotent
