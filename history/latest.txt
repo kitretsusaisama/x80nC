@@ -1,1 +1,1 @@
-035065	2024-10-21T14:58:21	chore(core): simplify state machine
+035066	2024-10-21T15:08:02	chore(api): make shutdown idempotent
