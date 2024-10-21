@@ -1,1 +1,1 @@
-035087	2024-10-21T18:44:51	ci(cli): add guard for stale cursor
+035088	2024-10-21T18:47:16	feat(store): extract shared serializer
