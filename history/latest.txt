@@ -1,1 +1,1 @@
-035045	2024-10-21T11:37:25	docs(build): normalise unicode input
+035046	2024-10-21T11:48:47	chore(deps): drop deprecated option alias
