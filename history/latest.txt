@@ -1,1 +1,1 @@
-035099	2024-10-21T21:02:50	style(core): verify checksum before write
+035100	2024-10-21T21:15:15	build(store): add compat shim
