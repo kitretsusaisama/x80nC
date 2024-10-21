@@ -1,1 +1,1 @@
-035062	2024-10-21T14:27:44	docs(config): remove dead branch
+035063	2024-10-21T14:34:55	docs(core): extract shared serializer
