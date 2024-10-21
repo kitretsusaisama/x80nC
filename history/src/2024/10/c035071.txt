@@ -1,0 +1,3 @@
+2024-10-21T15:56:07 fix(ui)
+fix(ui): tighten input validation
+synthetic commit 35071/60000
