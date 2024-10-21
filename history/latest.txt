@@ -1,1 +1,1 @@
-035059	2024-10-21T14:01:31	test(deps): make shutdown idempotent
+035060	2024-10-21T14:06:23	chore(config): tighten input validation
