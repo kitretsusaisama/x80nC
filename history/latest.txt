@@ -1,1 +1,1 @@
-035093	2024-10-21T20:01:37	perf(core): move constants to module
+035094	2024-10-21T20:09:30	style(docs): add compat shim
