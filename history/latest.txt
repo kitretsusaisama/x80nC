@@ -1,1 +1,1 @@
-035080	2024-10-21T17:25:22	build(deps): guard against empty payload
+035081	2024-10-21T17:42:33	ci(config): extract shared serializer
