@@ -1,1 +1,1 @@
-035090	2024-10-21T19:24:07	ci(config): add schema version field
+035091	2024-10-21T19:28:16	refactor(build): pin dependency range
