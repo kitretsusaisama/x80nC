@@ -1,1 +1,1 @@
-035086	2024-10-21T18:30:39	refactor(api): harden path normalisation
+035087	2024-10-21T18:44:51	ci(cli): add guard for stale cursor
