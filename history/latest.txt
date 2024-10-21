@@ -1,1 +1,1 @@
-035091	2024-10-21T19:28:16	refactor(build): pin dependency range
+035092	2024-10-21T19:45:35	refactor(build): add missing null check
