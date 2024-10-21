@@ -1,1 +1,1 @@
-035066	2024-10-21T15:08:02	chore(api): make shutdown idempotent
+035067	2024-10-21T15:12:38	ci(api): tighten input validation
