@@ -1,1 +1,1 @@
-035119	2024-10-22T16:52:33	style(deps): bound queue growth
+035120	2024-10-22T17:06:23	perf(api): align naming with spec
