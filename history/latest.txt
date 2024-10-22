@@ -1,1 +1,1 @@
-035125	2024-10-22T18:21:35	docs(build): avoid double close
+035126	2024-10-22T18:42:05	fix(core): stabilise ordering of results
