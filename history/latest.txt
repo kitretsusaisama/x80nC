@@ -1,1 +1,1 @@
-035130	2024-10-22T20:10:45	perf(docs): add schema version field
+035131	2024-10-22T20:51:20	docs(runtime): extract shared serializer
