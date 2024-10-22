@@ -1,1 +1,1 @@
-035101	2024-10-21T21:24:32	build(api): split loader from parser
+035102	2024-10-22T11:35:29	feat(api): verify checksum before write
