@@ -1,1 +1,1 @@
-035106	2024-10-22T12:35:17	style(build): drop deprecated option alias
+035107	2024-10-22T12:57:12	feat(store): move constants to module
