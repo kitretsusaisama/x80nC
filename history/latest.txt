@@ -1,1 +1,1 @@
-035117	2024-10-22T16:25:53	refactor(docs): drop deprecated option alias
+035118	2024-10-22T16:46:56	perf(ui): tighten input validation
