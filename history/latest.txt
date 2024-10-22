@@ -1,1 +1,1 @@
-035121	2024-10-22T17:42:51	refactor(docs): batch writes before flush
+035122	2024-10-22T18:02:19	perf(cli): reduce allocation in hot loop
