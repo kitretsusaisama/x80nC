@@ -1,1 +1,1 @@
-035131	2024-10-22T20:51:20	docs(runtime): extract shared serializer
+035132	2024-10-23T09:14:42	ci(deps): pin dependency range
