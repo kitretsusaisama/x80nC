@@ -1,1 +1,1 @@
-035140	2024-10-24T12:03:12	docs(runtime): add guard for stale cursor
+035141	2024-10-24T12:04:23	build(ui): surface parse errors early
