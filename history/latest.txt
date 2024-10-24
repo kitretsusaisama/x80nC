@@ -1,1 +1,1 @@
-035168	2024-10-24T16:52:27	ci(runtime): split loader from parser
+035169	2024-10-24T17:04:07	feat(build): add compat shim
