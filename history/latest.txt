@@ -1,1 +1,1 @@
-035145	2024-10-24T12:33:53	build(deps): add schema version field
+035146	2024-10-24T12:45:45	perf(build): document migration steps
