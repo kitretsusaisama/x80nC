@@ -1,1 +1,1 @@
-035147	2024-10-24T12:52:35	style(build): make shutdown idempotent
+035148	2024-10-24T13:04:06	build(cli): simplify state machine
