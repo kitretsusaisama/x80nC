@@ -1,1 +1,1 @@
-035182	2024-10-24T19:03:32	fix(api): document error codes
+035183	2024-10-24T19:06:48	perf(docs): avoid double close
