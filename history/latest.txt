@@ -1,1 +1,1 @@
-035151	2024-10-24T13:37:18	build(cli): avoid double close
+035152	2024-10-24T13:51:26	perf(cli): simplify state machine
