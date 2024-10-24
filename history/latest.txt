@@ -1,1 +1,1 @@
-035175	2024-10-24T17:42:47	chore(cli): guard against empty payload
+035176	2024-10-24T17:58:42	ci(store): add compat shim
