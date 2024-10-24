@@ -1,1 +1,1 @@
-035163	2024-10-24T15:47:12	style(cli): add schema version field
+035164	2024-10-24T16:01:03	docs(ui): add regression test for parser
