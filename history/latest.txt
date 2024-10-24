@@ -1,1 +1,1 @@
-035179	2024-10-24T18:29:00	fix(runtime): align naming with spec
+035180	2024-10-24T18:34:02	perf(core): add schema version field
