@@ -1,1 +1,1 @@
-035154	2024-10-24T14:05:53	refactor(store): add schema version field
+035155	2024-10-24T14:17:15	feat(deps): align naming with spec
