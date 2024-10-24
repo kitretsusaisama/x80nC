@@ -1,1 +1,1 @@
-035181	2024-10-24T18:46:46	build(runtime): pin dependency range
+035182	2024-10-24T19:03:32	fix(api): document error codes
