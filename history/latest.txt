@@ -1,1 +1,1 @@
-035148	2024-10-24T13:04:06	build(cli): simplify state machine
+035149	2024-10-24T13:08:21	ci(store): split loader from parser
