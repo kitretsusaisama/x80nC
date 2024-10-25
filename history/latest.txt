@@ -1,1 +1,1 @@
-035210	2024-10-25T19:04:07	fix(core): cache resolved config
+035211	2024-10-25T19:35:52	chore(cli): add missing null check
