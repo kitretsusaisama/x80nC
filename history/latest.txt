@@ -1,1 +1,1 @@
-035207	2024-10-25T18:24:02	feat(ui): document error codes
+035208	2024-10-25T18:36:24	ci(store): add regression test for parser
