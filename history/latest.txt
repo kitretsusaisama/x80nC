@@ -1,1 +1,1 @@
-035212	2024-10-25T19:48:28	build(store): shorten critical section
+035213	2024-10-25T20:09:12	perf(config): harden path normalisation
