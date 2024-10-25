@@ -1,1 +1,1 @@
-035191	2024-10-25T13:00:04	docs(cli): batch writes before flush
+035192	2024-10-25T13:18:24	fix(docs): cache resolved config
