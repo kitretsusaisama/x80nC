@@ -1,1 +1,1 @@
-035201	2024-10-25T16:12:04	fix(runtime): stabilise ordering of results
+035202	2024-10-25T16:41:14	test(store): extract shared serializer
