@@ -1,1 +1,1 @@
-035205	2024-10-25T17:49:28	docs(build): shorten critical section
+035206	2024-10-25T18:08:39	build(cli): drop deprecated option alias
