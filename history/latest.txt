@@ -1,1 +1,1 @@
-035206	2024-10-25T18:08:39	build(cli): drop deprecated option alias
+035207	2024-10-25T18:24:02	feat(ui): document error codes
