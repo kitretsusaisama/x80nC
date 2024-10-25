@@ -1,1 +1,1 @@
-035198	2024-10-25T15:03:35	perf(build): move constants to module
+035199	2024-10-25T15:23:41	style(cli): move constants to module
