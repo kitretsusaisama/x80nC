@@ -1,1 +1,1 @@
-035199	2024-10-25T15:23:41	style(cli): move constants to module
+035200	2024-10-25T15:35:47	refactor(deps): add structured log fields
