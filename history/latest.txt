@@ -1,1 +1,1 @@
-035192	2024-10-25T13:18:24	fix(docs): cache resolved config
+035193	2024-10-25T13:39:36	style(cli): fix incorrect default
