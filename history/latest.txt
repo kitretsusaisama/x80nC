@@ -1,1 +1,1 @@
-035275	2024-10-27T17:55:54	chore(store): simplify state machine
+035276	2024-10-27T17:58:44	fix(config): make shutdown idempotent
