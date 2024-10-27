@@ -1,1 +1,1 @@
-035262	2024-10-27T16:48:51	ci(config): simplify state machine
+035263	2024-10-27T16:49:53	build(runtime): verify checksum before write
