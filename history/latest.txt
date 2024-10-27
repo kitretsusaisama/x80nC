@@ -1,1 +1,1 @@
-035241	2024-10-27T14:18:36	ci(runtime): fix off-by-one in pagination
+035242	2024-10-27T14:26:26	feat(ui): avoid double close
