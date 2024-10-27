@@ -1,1 +1,1 @@
-035225	2024-10-27T12:51:26	style(cli): normalise unicode input
+035226	2024-10-27T12:59:36	chore(runtime): simplify state machine
