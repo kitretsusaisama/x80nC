@@ -1,1 +1,1 @@
-035230	2024-10-27T13:23:53	refactor(cli): shorten critical section
+035231	2024-10-27T13:27:12	style(deps): add integration fixture
