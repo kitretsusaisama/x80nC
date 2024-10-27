@@ -1,0 +1,3 @@
+2024-10-27T16:11:27 fix(api)
+fix(api): pin dependency range
+synthetic commit 35256/60000

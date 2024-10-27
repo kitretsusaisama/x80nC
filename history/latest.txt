@@ -1,1 +1,1 @@
-035255	2024-10-27T16:02:35	fix(docs): add timeout to outbound call
+035256	2024-10-27T16:11:27	fix(api): pin dependency range
