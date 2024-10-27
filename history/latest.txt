@@ -1,1 +1,1 @@
-035276	2024-10-27T17:58:44	fix(config): make shutdown idempotent
+035277	2024-10-27T18:09:01	perf(core): pin dependency range
