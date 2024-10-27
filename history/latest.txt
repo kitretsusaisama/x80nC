@@ -1,1 +1,1 @@
-035226	2024-10-27T12:59:36	chore(runtime): simplify state machine
+035227	2024-10-27T13:10:16	perf(store): split loader from parser
