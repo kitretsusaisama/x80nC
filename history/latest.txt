@@ -1,1 +1,1 @@
-035233	2024-10-27T13:32:05	ci(ui): move constants to module
+035234	2024-10-27T13:41:56	test(deps): add regression test for parser
