@@ -1,1 +1,1 @@
-035280	2024-10-27T18:30:14	docs(config): normalise unicode input
+035281	2024-10-27T18:32:25	ci(store): add integration fixture
