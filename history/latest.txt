@@ -1,1 +1,1 @@
-035249	2024-10-27T15:13:11	build(api): move constants to module
+035250	2024-10-27T15:24:09	chore(config): extract shared serializer
