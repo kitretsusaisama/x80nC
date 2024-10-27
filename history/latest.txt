@@ -1,1 +1,1 @@
-035270	2024-10-27T17:31:58	style(config): stabilise ordering of results
+035271	2024-10-27T17:40:55	refactor(ui): guard against empty payload
