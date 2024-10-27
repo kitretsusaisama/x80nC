@@ -1,1 +1,1 @@
-035277	2024-10-27T18:09:01	perf(core): pin dependency range
+035278	2024-10-27T18:14:50	chore(build): surface parse errors early
