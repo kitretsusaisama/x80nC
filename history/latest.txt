@@ -1,1 +1,1 @@
-035250	2024-10-27T15:24:09	chore(config): extract shared serializer
+035251	2024-10-27T15:28:42	feat(deps): add retry backoff to client
