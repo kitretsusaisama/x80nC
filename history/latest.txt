@@ -1,1 +1,1 @@
-035232	2024-10-27T13:28:44	docs(docs): fix off-by-one in pagination
+035233	2024-10-27T13:32:05	ci(ui): move constants to module
