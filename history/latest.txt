@@ -1,1 +1,1 @@
-035251	2024-10-27T15:28:42	feat(deps): add retry backoff to client
+035252	2024-10-27T15:36:21	feat(config): extract shared serializer
