@@ -1,1 +1,1 @@
-035220	2024-10-26T17:40:38	ci(cli): move constants to module
+035221	2024-10-27T12:28:18	docs(api): surface parse errors early
