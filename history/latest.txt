@@ -1,1 +1,1 @@
-035257	2024-10-27T16:17:07	test(build): bound queue growth
+035258	2024-10-27T16:26:07	feat(cli): fix race in init order
