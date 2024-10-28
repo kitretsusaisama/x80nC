@@ -1,1 +1,1 @@
-035287	2024-10-28T12:23:44	fix(config): add structured log fields
+035288	2024-10-28T13:18:02	perf(cli): simplify state machine

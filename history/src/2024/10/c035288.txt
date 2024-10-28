@@ -1,0 +1,3 @@
+2024-10-28T13:18:02 perf(cli)
+perf(cli): simplify state machine
+synthetic commit 35288/60000
