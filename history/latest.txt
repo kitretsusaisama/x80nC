@@ -1,1 +1,1 @@
-035284	2024-10-28T11:41:20	perf(ui): avoid double close
+035285	2024-10-28T11:47:26	chore(runtime): cache resolved config
