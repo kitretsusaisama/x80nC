@@ -1,1 +1,1 @@
-035286	2024-10-28T11:53:18	feat(core): add missing null check
+035287	2024-10-28T12:23:44	fix(config): add structured log fields
