@@ -1,1 +1,1 @@
-035285	2024-10-28T11:47:26	chore(runtime): cache resolved config
+035286	2024-10-28T11:53:18	feat(core): add missing null check
