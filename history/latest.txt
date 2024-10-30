@@ -1,1 +1,1 @@
-035310	2024-10-30T15:12:31	perf(store): add structured log fields
+035311	2024-10-30T16:35:56	feat(build): reduce allocation in hot loop
