@@ -1,1 +1,1 @@
-035314	2024-10-31T13:57:09	feat(config): add regression test for parser
+035315	2024-10-31T14:01:28	refactor(core): surface parse errors early
