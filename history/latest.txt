@@ -1,1 +1,1 @@
-035322	2024-10-31T17:46:49	build(core): harden path normalisation
+035323	2024-10-31T18:27:36	style(core): add missing null check
