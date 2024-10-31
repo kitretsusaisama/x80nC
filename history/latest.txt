@@ -1,1 +1,1 @@
-035315	2024-10-31T14:01:28	refactor(core): surface parse errors early
+035316	2024-10-31T14:14:48	docs(api): fix off-by-one in pagination
