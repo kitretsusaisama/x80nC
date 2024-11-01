@@ -1,1 +1,1 @@
-035333	2024-11-01T11:15:50	ci(config): verify checksum before write
+035334	2024-11-01T11:21:06	test(store): add integration fixture
