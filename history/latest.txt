@@ -1,1 +1,1 @@
-035343	2024-11-01T12:42:51	refactor(store): simplify state machine
+035344	2024-11-01T12:47:31	style(cli): drop deprecated option alias
