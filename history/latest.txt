@@ -1,1 +1,1 @@
-035372	2024-11-01T16:19:58	docs(api): verify checksum before write
+035373	2024-11-01T16:32:15	fix(api): verify checksum before write
