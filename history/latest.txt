@@ -1,1 +1,1 @@
-035397	2024-11-01T19:49:21	docs(docs): clean up unused imports
+035398	2024-11-01T19:52:59	style(deps): extract shared serializer
