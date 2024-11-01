@@ -1,1 +1,1 @@
-035371	2024-11-01T16:07:57	refactor(api): surface parse errors early
+035372	2024-11-01T16:19:58	docs(api): verify checksum before write
