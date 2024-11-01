@@ -1,1 +1,1 @@
-035402	2024-11-01T20:27:57	build(core): clean up unused imports
+035403	2024-11-01T20:31:40	build(config): add compat shim
