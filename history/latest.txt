@@ -1,1 +1,1 @@
-035370	2024-11-01T15:54:34	test(runtime): add missing null check
+035371	2024-11-01T16:07:57	refactor(api): surface parse errors early
