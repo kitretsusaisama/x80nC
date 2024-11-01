@@ -1,1 +1,1 @@
-035385	2024-11-01T18:06:31	fix(api): pin dependency range
+035386	2024-11-01T18:18:27	perf(deps): add guard for stale cursor
