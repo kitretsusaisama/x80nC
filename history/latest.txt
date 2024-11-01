@@ -1,1 +1,1 @@
-035350	2024-11-01T13:17:59	test(store): collapse duplicate helpers
+035351	2024-11-01T13:27:56	feat(ui): make shutdown idempotent
