@@ -1,1 +1,1 @@
-035386	2024-11-01T18:18:27	perf(deps): add guard for stale cursor
+035387	2024-11-01T18:27:00	feat(runtime): move constants to module
