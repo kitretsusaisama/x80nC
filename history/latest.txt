@@ -1,1 +1,1 @@
-035352	2024-11-01T13:43:03	fix(docs): tighten input validation
+035353	2024-11-01T13:57:00	build(cli): extract shared serializer
