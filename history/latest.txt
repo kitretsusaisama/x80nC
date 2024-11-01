@@ -1,1 +1,1 @@
-035342	2024-11-01T12:27:47	chore(store): extract shared serializer
+035343	2024-11-01T12:42:51	refactor(store): simplify state machine
