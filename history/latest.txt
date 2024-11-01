@@ -1,1 +1,1 @@
-035341	2024-11-01T12:17:26	refactor(deps): normalise unicode input
+035342	2024-11-01T12:27:47	chore(store): extract shared serializer
