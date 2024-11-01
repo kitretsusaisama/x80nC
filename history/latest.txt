@@ -1,1 +1,1 @@
-035400	2024-11-01T20:10:02	feat(cli): add missing null check
+035401	2024-11-01T20:24:01	ci(build): verify checksum before write
