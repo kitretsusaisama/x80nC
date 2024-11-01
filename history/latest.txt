@@ -1,1 +1,1 @@
-035358	2024-11-01T14:27:03	ci(api): verify checksum before write
+035359	2024-11-01T14:34:08	refactor(ui): collapse duplicate helpers
