@@ -1,1 +1,1 @@
-035368	2024-11-01T15:32:08	refactor(ui): split loader from parser
+035369	2024-11-01T15:47:15	chore(runtime): add integration fixture
