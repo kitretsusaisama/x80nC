@@ -1,1 +1,1 @@
-035387	2024-11-01T18:27:00	feat(runtime): move constants to module
+035388	2024-11-01T18:41:07	chore(runtime): make shutdown idempotent
