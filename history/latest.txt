@@ -1,1 +1,1 @@
-035399	2024-11-01T20:04:30	docs(docs): split loader from parser
+035400	2024-11-01T20:10:02	feat(cli): add missing null check
