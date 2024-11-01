@@ -1,1 +1,1 @@
-035348	2024-11-01T13:13:17	style(config): document error codes
+035349	2024-11-01T13:14:56	ci(store): add guard for stale cursor
