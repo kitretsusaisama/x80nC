@@ -1,1 +1,1 @@
-035325	2024-10-31T18:58:49	perf(ui): add timeout to outbound call
+035326	2024-11-01T10:10:18	perf(api): split loader from parser
