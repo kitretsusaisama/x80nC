@@ -1,1 +1,1 @@
-035388	2024-11-01T18:41:07	chore(runtime): make shutdown idempotent
+035389	2024-11-01T18:45:46	docs(runtime): align naming with spec
