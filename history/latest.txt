@@ -1,1 +1,1 @@
-035403	2024-11-01T20:31:40	build(config): add compat shim
+035404	2024-11-02T12:00:46	build(api): move constants to module
