@@ -1,1 +1,1 @@
-035405	2024-11-02T12:57:05	docs(cli): batch writes before flush
+035406	2024-11-02T14:26:43	refactor(ui): extract shared serializer
