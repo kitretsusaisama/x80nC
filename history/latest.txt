@@ -1,1 +1,1 @@
-035453	2024-11-03T15:46:08	style(core): align naming with spec
+035454	2024-11-03T15:54:24	test(config): add structured log fields
