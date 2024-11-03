@@ -1,1 +1,1 @@
-035423	2024-11-03T11:23:59	test(docs): add schema version field
+035424	2024-11-03T11:31:07	docs(ui): extract shared serializer
