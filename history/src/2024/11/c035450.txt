@@ -1,0 +1,3 @@
+2024-11-03T15:21:54 feat(ui)
+feat(ui): add guard for stale cursor
+synthetic commit 35450/60000

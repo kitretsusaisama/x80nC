@@ -1,1 +1,1 @@
-035449	2024-11-03T15:06:15	feat(docs): harden path normalisation
+035450	2024-11-03T15:21:54	feat(ui): add guard for stale cursor
