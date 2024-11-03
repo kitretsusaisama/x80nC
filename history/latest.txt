@@ -1,1 +1,1 @@
-035431	2024-11-03T12:38:30	ci(ui): document migration steps
+035432	2024-11-03T12:42:08	docs(ui): make shutdown idempotent
