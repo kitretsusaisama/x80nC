@@ -1,1 +1,1 @@
-035429	2024-11-03T12:18:15	chore(store): cache resolved config
+035430	2024-11-03T12:32:36	refactor(runtime): add compat shim
