@@ -1,1 +1,1 @@
-035473	2024-11-03T17:58:33	fix(build): clean up unused imports
+035474	2024-11-03T18:10:55	perf(docs): document error codes
