@@ -1,1 +1,1 @@
-035451	2024-11-03T15:24:01	style(core): document error codes
+035452	2024-11-03T15:31:47	style(config): move constants to module
