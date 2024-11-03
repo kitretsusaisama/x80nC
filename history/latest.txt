@@ -1,1 +1,1 @@
-035438	2024-11-03T13:25:53	feat(config): reduce allocation in hot loop
+035439	2024-11-03T13:36:26	docs(ui): fix off-by-one in pagination
