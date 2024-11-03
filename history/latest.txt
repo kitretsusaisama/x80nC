@@ -1,1 +1,1 @@
-035440	2024-11-03T13:43:52	feat(runtime): document migration steps
+035441	2024-11-03T13:47:35	perf(store): document error codes
