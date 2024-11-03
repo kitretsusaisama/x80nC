@@ -1,1 +1,1 @@
-035470	2024-11-03T17:33:33	build(ui): add schema version field
+035471	2024-11-03T17:46:33	perf(config): extract shared serializer
