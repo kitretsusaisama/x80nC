@@ -1,1 +1,1 @@
-035434	2024-11-03T12:58:11	feat(cli): add structured log fields
+035435	2024-11-03T13:05:08	fix(build): replace magic number with constant
