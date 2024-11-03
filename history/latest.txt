@@ -1,1 +1,1 @@
-035465	2024-11-03T16:53:58	fix(build): replace magic number with constant
+035466	2024-11-03T17:05:59	ci(config): document error codes
