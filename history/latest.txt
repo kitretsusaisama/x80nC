@@ -1,1 +1,1 @@
-035422	2024-11-03T11:18:35	ci(cli): move constants to module
+035423	2024-11-03T11:23:59	test(docs): add schema version field
