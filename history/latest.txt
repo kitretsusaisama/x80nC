@@ -1,1 +1,1 @@
-035456	2024-11-03T15:56:26	refactor(docs): move constants to module
+035457	2024-11-03T15:59:48	perf(core): surface parse errors early
