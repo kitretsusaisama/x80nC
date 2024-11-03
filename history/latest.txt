@@ -1,1 +1,1 @@
-035463	2024-11-03T16:39:47	test(cli): bound queue growth
+035464	2024-11-03T16:52:36	perf(cli): add integration fixture
