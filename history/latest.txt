@@ -1,1 +1,1 @@
-035460	2024-11-03T16:06:43	feat(cli): add integration fixture
+035461	2024-11-03T16:21:51	chore(api): reduce allocation in hot loop
