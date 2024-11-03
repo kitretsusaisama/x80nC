@@ -1,1 +1,1 @@
-035447	2024-11-03T14:51:46	perf(docs): align naming with spec
+035448	2024-11-03T14:53:42	docs(cli): extract shared serializer
