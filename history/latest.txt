@@ -1,1 +1,1 @@
-035418	2024-11-03T10:39:08	build(core): add bench for sort path
+035419	2024-11-03T10:48:16	refactor(store): guard against empty payload
