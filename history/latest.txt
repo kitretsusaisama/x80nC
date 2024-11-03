@@ -1,1 +1,1 @@
-035474	2024-11-03T18:10:55	perf(docs): document error codes
+035475	2024-11-03T18:26:26	feat(cli): add retry backoff to client
