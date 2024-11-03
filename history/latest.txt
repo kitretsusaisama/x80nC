@@ -1,1 +1,1 @@
-035433	2024-11-03T12:55:22	perf(build): align naming with spec
+035434	2024-11-03T12:58:11	feat(cli): add structured log fields
