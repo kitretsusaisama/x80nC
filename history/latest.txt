@@ -1,1 +1,1 @@
-035420	2024-11-03T11:01:54	ci(store): fix race in init order
+035421	2024-11-03T11:05:35	refactor(build): add schema version field
