@@ -1,1 +1,1 @@
-035480	2024-11-04T11:46:34	test(config): replace magic number with constant
+035481	2024-11-04T12:42:41	feat(core): shorten critical section
