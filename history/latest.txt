@@ -1,1 +1,1 @@
-035479	2024-11-03T19:07:16	build(core): fix race in init order
+035480	2024-11-04T11:46:34	test(config): replace magic number with constant
