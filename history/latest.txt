@@ -1,1 +1,1 @@
-035496	2024-11-05T18:18:11	build(build): stabilise ordering of results
+035497	2024-11-05T19:21:13	docs(core): make shutdown idempotent
