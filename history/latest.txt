@@ -1,1 +1,1 @@
-035489	2024-11-05T11:58:36	perf(runtime): simplify state machine
+035490	2024-11-05T13:00:05	ci(core): batch writes before flush
