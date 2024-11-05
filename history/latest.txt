@@ -1,1 +1,1 @@
-035488	2024-11-05T11:11:47	fix(cli): fix race in init order
+035489	2024-11-05T11:58:36	perf(runtime): simplify state machine
