@@ -1,1 +1,1 @@
-035497	2024-11-05T19:21:13	docs(core): make shutdown idempotent
+035498	2024-11-05T20:01:00	refactor(cli): add integration fixture
