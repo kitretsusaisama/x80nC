@@ -1,1 +1,1 @@
-035493	2024-11-05T15:57:12	perf(api): add timeout to outbound call
+035494	2024-11-05T17:37:26	style(config): avoid double close
