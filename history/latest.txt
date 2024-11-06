@@ -1,1 +1,1 @@
-035500	2024-11-06T14:03:20	docs(store): fix incorrect default
+035501	2024-11-06T14:31:19	build(store): reduce allocation in hot loop
