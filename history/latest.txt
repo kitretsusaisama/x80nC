@@ -1,1 +1,1 @@
-035507	2024-11-06T17:00:01	fix(deps): add compat shim
+035508	2024-11-06T17:07:24	feat(cli): add integration fixture
