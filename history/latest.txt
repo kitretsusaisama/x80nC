@@ -1,1 +1,1 @@
-035504	2024-11-06T15:28:55	ci(runtime): make shutdown idempotent
+035505	2024-11-06T15:33:27	build(runtime): add compat shim
