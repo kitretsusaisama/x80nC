@@ -1,0 +1,3 @@
+2024-11-06T17:00:01 fix(deps)
+fix(deps): add compat shim
+synthetic commit 35507/60000
