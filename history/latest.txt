@@ -1,1 +1,1 @@
-035498	2024-11-05T20:01:00	refactor(cli): add integration fixture
+035499	2024-11-06T13:19:50	feat(ui): replace magic number with constant
