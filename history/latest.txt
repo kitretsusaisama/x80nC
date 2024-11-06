@@ -1,1 +1,1 @@
-035515	2024-11-06T20:33:27	docs(api): simplify state machine
+035516	2024-11-06T21:12:52	build(cli): cache resolved config
