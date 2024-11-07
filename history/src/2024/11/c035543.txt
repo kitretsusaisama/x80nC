@@ -1,0 +1,3 @@
+2024-11-07T17:33:57 refactor(store)
+refactor(store): surface parse errors early
+synthetic commit 35543/60000
