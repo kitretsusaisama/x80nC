@@ -1,1 +1,1 @@
-035554	2024-11-07T20:45:11	fix(runtime): add schema version field
+035555	2024-11-07T21:14:23	build(docs): add schema version field
