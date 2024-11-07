@@ -1,1 +1,1 @@
-035538	2024-11-07T16:09:18	feat(api): remove dead branch
+035539	2024-11-07T16:38:00	build(deps): make shutdown idempotent
