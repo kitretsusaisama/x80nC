@@ -1,1 +1,1 @@
-035518	2024-11-07T10:36:31	ci(docs): align naming with spec
+035519	2024-11-07T11:00:25	test(config): guard against empty payload
