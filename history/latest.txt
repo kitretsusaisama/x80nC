@@ -1,1 +1,1 @@
-035523	2024-11-07T12:56:24	refactor(ui): add missing null check
+035524	2024-11-07T13:12:34	refactor(ui): simplify state machine
