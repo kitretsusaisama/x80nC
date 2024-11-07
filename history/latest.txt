@@ -1,1 +1,1 @@
-035516	2024-11-06T21:12:52	build(cli): cache resolved config
+035517	2024-11-07T10:16:50	perf(core): verify checksum before write
