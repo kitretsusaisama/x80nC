@@ -1,1 +1,1 @@
-035556	2024-11-07T21:37:59	feat(cli): clean up unused imports
+035557	2024-11-07T22:04:06	perf(cli): drop deprecated option alias
