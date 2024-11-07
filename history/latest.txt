@@ -1,1 +1,1 @@
-035532	2024-11-07T14:50:58	perf(ui): add missing null check
+035533	2024-11-07T15:15:51	style(api): avoid double close
