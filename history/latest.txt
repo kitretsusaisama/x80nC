@@ -1,1 +1,1 @@
-035534	2024-11-07T15:38:24	ci(store): tighten input validation
+035535	2024-11-07T15:40:04	feat(store): add compat shim
