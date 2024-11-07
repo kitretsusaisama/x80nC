@@ -1,1 +1,1 @@
-035547	2024-11-07T18:31:03	build(ui): avoid double close
+035548	2024-11-07T18:59:28	ci(cli): reduce allocation in hot loop
