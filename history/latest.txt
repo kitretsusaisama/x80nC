@@ -1,1 +1,1 @@
-035533	2024-11-07T15:15:51	style(api): avoid double close
+035534	2024-11-07T15:38:24	ci(store): tighten input validation
