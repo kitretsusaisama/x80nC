@@ -1,1 +1,1 @@
-035535	2024-11-07T15:40:04	feat(store): add compat shim
+035536	2024-11-07T15:49:57	feat(runtime): verify checksum before write
