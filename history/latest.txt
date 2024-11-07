@@ -1,1 +1,1 @@
-035524	2024-11-07T13:12:34	refactor(ui): simplify state machine
+035525	2024-11-07T13:28:02	chore(ui): add compat shim
