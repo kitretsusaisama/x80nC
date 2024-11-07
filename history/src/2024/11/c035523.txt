@@ -1,0 +1,3 @@
+2024-11-07T12:56:24 refactor(ui)
+refactor(ui): add missing null check
+synthetic commit 35523/60000
