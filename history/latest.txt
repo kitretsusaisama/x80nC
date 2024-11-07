@@ -1,1 +1,1 @@
-035517	2024-11-07T10:16:50	perf(core): verify checksum before write
+035518	2024-11-07T10:36:31	ci(docs): align naming with spec
