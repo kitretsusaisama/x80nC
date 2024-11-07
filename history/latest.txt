@@ -1,1 +1,1 @@
-035546	2024-11-07T18:03:34	feat(api): add compat shim
+035547	2024-11-07T18:31:03	build(ui): avoid double close
