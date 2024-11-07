@@ -1,1 +1,1 @@
-035543	2024-11-07T17:33:57	refactor(store): surface parse errors early
+035544	2024-11-07T17:45:16	perf(deps): simplify state machine
