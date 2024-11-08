@@ -1,1 +1,1 @@
-035557	2024-11-07T22:04:06	perf(cli): drop deprecated option alias
+035558	2024-11-08T09:47:30	style(core): make shutdown idempotent
