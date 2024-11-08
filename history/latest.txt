@@ -1,1 +1,1 @@
-035592	2024-11-08T19:08:55	style(api): normalise unicode input
+035593	2024-11-08T19:40:59	style(config): add compat shim
