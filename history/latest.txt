@@ -1,1 +1,1 @@
-035577	2024-11-08T14:51:42	perf(cli): batch writes before flush
+035578	2024-11-08T15:19:17	refactor(core): add structured log fields
