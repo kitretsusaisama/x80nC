@@ -1,1 +1,1 @@
-035565	2024-11-08T11:44:52	feat(api): simplify state machine
+035566	2024-11-08T12:05:35	build(config): make shutdown idempotent
