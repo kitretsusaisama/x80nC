@@ -1,1 +1,1 @@
-035560	2024-11-08T10:02:34	fix(docs): stabilise ordering of results
+035561	2024-11-08T10:15:10	refactor(cli): add guard for stale cursor
