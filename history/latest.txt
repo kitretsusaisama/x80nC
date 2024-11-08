@@ -1,1 +1,1 @@
-035586	2024-11-08T17:32:06	test(docs): align naming with spec
+035587	2024-11-08T17:37:52	style(ui): batch writes before flush
