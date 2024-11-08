@@ -1,1 +1,1 @@
-035585	2024-11-08T17:06:11	perf(config): reduce allocation in hot loop
+035586	2024-11-08T17:32:06	test(docs): align naming with spec
