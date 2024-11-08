@@ -1,1 +1,1 @@
-035574	2024-11-08T13:53:50	docs(ui): add compat shim
+035575	2024-11-08T14:07:03	build(build): extract shared serializer
