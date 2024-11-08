@@ -1,1 +1,1 @@
-035562	2024-11-08T10:36:23	chore(ui): add guard for stale cursor
+035563	2024-11-08T10:47:53	chore(docs): fix race in init order
