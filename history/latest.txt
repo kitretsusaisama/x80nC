@@ -1,1 +1,1 @@
-035564	2024-11-08T11:19:10	chore(store): fix off-by-one in pagination
+035565	2024-11-08T11:44:52	feat(api): simplify state machine
