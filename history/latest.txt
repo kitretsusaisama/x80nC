@@ -1,1 +1,1 @@
-035590	2024-11-08T18:34:06	style(api): harden path normalisation
+035591	2024-11-08T18:36:51	build(store): add missing null check
