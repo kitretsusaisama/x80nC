@@ -1,1 +1,1 @@
-035584	2024-11-08T16:40:04	build(cli): drop deprecated option alias
+035585	2024-11-08T17:06:11	perf(config): reduce allocation in hot loop
