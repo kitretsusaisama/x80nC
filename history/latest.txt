@@ -1,1 +1,1 @@
-035575	2024-11-08T14:07:03	build(build): extract shared serializer
+035576	2024-11-08T14:19:40	perf(ui): move constants to module

@@ -1,0 +1,3 @@
+2024-11-08T14:19:40 perf(ui)
+perf(ui): move constants to module
+synthetic commit 35576/60000
