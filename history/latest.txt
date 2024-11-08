@@ -1,1 +1,1 @@
-035587	2024-11-08T17:37:52	style(ui): batch writes before flush
+035588	2024-11-08T17:56:01	test(api): add compat shim
