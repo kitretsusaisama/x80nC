@@ -1,0 +1,3 @@
+2024-11-09T13:13:31 fix(core)
+fix(core): bound queue growth
+synthetic commit 35598/60000
