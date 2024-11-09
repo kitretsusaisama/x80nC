@@ -1,0 +1,3 @@
+2024-11-09T15:38:52 fix(core)
+fix(core): add regression test for parser
+synthetic commit 35608/60000
