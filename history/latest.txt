@@ -1,1 +1,1 @@
-035595	2024-11-09T12:05:41	fix(api): extract shared serializer
+035596	2024-11-09T12:19:01	ci(docs): add integration fixture
