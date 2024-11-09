@@ -1,1 +1,1 @@
-035617	2024-11-09T19:13:46	chore(cli): drop deprecated option alias
+035618	2024-11-09T19:25:23	feat(build): split loader from parser
