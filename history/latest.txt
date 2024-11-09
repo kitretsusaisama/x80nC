@@ -1,1 +1,1 @@
-035599	2024-11-09T13:37:16	style(api): extract shared serializer
+035600	2024-11-09T13:54:09	docs(core): avoid double close
