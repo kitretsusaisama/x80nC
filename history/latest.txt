@@ -1,1 +1,1 @@
-035600	2024-11-09T13:54:09	docs(core): avoid double close
+035601	2024-11-09T14:04:50	chore(ui): pin dependency range
