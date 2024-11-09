@@ -1,1 +1,1 @@
-035619	2024-11-09T19:38:31	test(deps): avoid double close
+035620	2024-11-09T19:47:50	chore(docs): tighten input validation
