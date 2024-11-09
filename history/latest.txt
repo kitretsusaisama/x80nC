@@ -1,1 +1,1 @@
-035606	2024-11-09T15:15:38	chore(build): avoid double close
+035607	2024-11-09T15:27:46	build(deps): add missing null check
