@@ -1,1 +1,1 @@
-035630	2024-11-10T11:12:35	refactor(cli): move constants to module
+035631	2024-11-10T15:36:46	docs(docs): add retry backoff to client
