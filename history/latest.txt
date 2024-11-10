@@ -1,1 +1,1 @@
-035629	2024-11-10T10:48:03	build(ui): fix off-by-one in pagination
+035630	2024-11-10T11:12:35	refactor(cli): move constants to module
