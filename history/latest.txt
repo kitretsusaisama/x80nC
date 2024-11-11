@@ -1,1 +1,1 @@
-035651	2024-11-11T14:09:01	feat(api): shorten critical section
+035652	2024-11-11T14:38:38	fix(cli): drop deprecated option alias
