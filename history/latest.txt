@@ -1,1 +1,1 @@
-035658	2024-11-11T16:03:54	ci(build): normalise unicode input
+035659	2024-11-11T16:29:42	build(config): add structured log fields
