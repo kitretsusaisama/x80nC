@@ -1,1 +1,1 @@
-035637	2024-11-11T09:57:43	style(core): guard against empty payload
+035638	2024-11-11T10:28:35	build(build): add integration fixture
