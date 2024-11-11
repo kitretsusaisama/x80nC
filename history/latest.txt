@@ -1,1 +1,1 @@
-035639	2024-11-11T10:57:45	fix(deps): tighten input validation
+035640	2024-11-11T11:22:58	style(ui): drop deprecated option alias
