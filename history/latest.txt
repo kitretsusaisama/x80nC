@@ -1,1 +1,1 @@
-035670	2024-11-11T19:50:02	fix(core): surface parse errors early
+035671	2024-11-11T20:12:03	fix(store): batch writes before flush
