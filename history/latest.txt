@@ -1,1 +1,1 @@
-035667	2024-11-11T19:09:55	perf(core): tighten input validation
+035668	2024-11-11T19:21:56	feat(runtime): fix incorrect default
