@@ -1,1 +1,1 @@
-035646	2024-11-11T13:02:50	build(cli): simplify state machine
+035647	2024-11-11T13:08:08	chore(docs): add missing null check
