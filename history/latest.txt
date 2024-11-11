@@ -1,1 +1,1 @@
-035649	2024-11-11T13:38:23	refactor(build): batch writes before flush
+035650	2024-11-11T14:06:53	docs(deps): align naming with spec
