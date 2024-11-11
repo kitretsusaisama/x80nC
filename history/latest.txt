@@ -1,1 +1,1 @@
-035644	2024-11-11T12:12:33	build(core): normalise unicode input
+035645	2024-11-11T12:43:48	refactor(build): move constants to module
