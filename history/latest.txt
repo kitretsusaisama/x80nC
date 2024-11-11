@@ -1,1 +1,1 @@
-035671	2024-11-11T20:12:03	fix(store): batch writes before flush
+035672	2024-11-11T20:14:03	ci(runtime): add integration fixture
