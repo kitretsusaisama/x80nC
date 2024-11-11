@@ -1,1 +1,1 @@
-035635	2024-11-11T09:47:11	fix(runtime): avoid double close
+035636	2024-11-11T09:54:56	fix(docs): guard against empty payload
