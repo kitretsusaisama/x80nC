@@ -1,1 +1,1 @@
-035636	2024-11-11T09:54:56	fix(docs): guard against empty payload
+035637	2024-11-11T09:57:43	style(core): guard against empty payload
