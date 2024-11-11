@@ -1,1 +1,1 @@
-035648	2024-11-11T13:10:06	style(config): surface parse errors early
+035649	2024-11-11T13:38:23	refactor(build): batch writes before flush
