@@ -1,1 +1,1 @@
-035655	2024-11-11T15:30:31	fix(core): clean up unused imports
+035656	2024-11-11T15:36:42	fix(ui): add structured log fields
