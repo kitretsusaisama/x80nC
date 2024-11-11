@@ -1,1 +1,1 @@
-035645	2024-11-11T12:43:48	refactor(build): move constants to module
+035646	2024-11-11T13:02:50	build(cli): simplify state machine
