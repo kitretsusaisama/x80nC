@@ -1,1 +1,1 @@
-035638	2024-11-11T10:28:35	build(build): add integration fixture
+035639	2024-11-11T10:57:45	fix(deps): tighten input validation
