@@ -1,1 +1,1 @@
-035642	2024-11-11T11:42:32	docs(deps): add regression test for parser
+035643	2024-11-11T12:07:14	perf(config): move constants to module
