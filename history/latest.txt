@@ -1,1 +1,1 @@
-035679	2024-11-12T11:54:43	perf(core): add guard for stale cursor
+035680	2024-11-12T12:03:32	perf(docs): align naming with spec
