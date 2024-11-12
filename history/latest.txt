@@ -1,1 +1,1 @@
-035674	2024-11-12T11:19:37	ci(cli): reduce allocation in hot loop
+035675	2024-11-12T11:31:14	ci(build): add guard for stale cursor
