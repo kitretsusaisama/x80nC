@@ -1,1 +1,1 @@
-035722	2024-11-12T17:22:28	ci(ui): reduce allocation in hot loop
+035723	2024-11-12T17:27:58	style(runtime): add integration fixture
