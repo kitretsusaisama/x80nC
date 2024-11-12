@@ -1,1 +1,1 @@
-035685	2024-11-12T12:41:13	test(ui): replace magic number with constant
+035686	2024-11-12T12:46:08	feat(api): move constants to module
