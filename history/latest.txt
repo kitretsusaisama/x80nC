@@ -1,1 +1,1 @@
-035693	2024-11-12T13:35:35	fix(store): collapse duplicate helpers
+035694	2024-11-12T13:49:09	refactor(core): simplify state machine
