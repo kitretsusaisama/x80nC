@@ -1,1 +1,1 @@
-035734	2024-11-12T18:56:46	chore(deps): move constants to module
+035735	2024-11-12T19:03:05	refactor(config): add schema version field
