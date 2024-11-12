@@ -1,0 +1,3 @@
+2024-11-12T11:19:37 ci(cli)
+ci(cli): reduce allocation in hot loop
+synthetic commit 35674/60000

@@ -1,1 +1,1 @@
-035673	2024-11-11T20:41:44	refactor(runtime): add compat shim
+035674	2024-11-12T11:19:37	ci(cli): reduce allocation in hot loop
