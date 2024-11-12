@@ -1,1 +1,1 @@
-035682	2024-11-12T12:19:23	chore(build): harden path normalisation
+035683	2024-11-12T12:31:58	perf(api): extract shared serializer
