@@ -1,1 +1,1 @@
-035695	2024-11-12T13:54:27	chore(config): harden path normalisation
+035696	2024-11-12T14:06:29	fix(runtime): add compat shim
