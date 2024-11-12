@@ -1,1 +1,1 @@
-035676	2024-11-12T11:32:56	perf(build): avoid double close
+035677	2024-11-12T11:35:07	refactor(build): add compat shim
