@@ -1,1 +1,1 @@
-035675	2024-11-12T11:31:14	ci(build): add guard for stale cursor
+035676	2024-11-12T11:32:56	perf(build): avoid double close
