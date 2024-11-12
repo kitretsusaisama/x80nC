@@ -1,1 +1,1 @@
-035702	2024-11-12T14:52:57	fix(store): add regression test for parser
+035703	2024-11-12T15:05:57	style(docs): tighten input validation
