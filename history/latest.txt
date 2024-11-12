@@ -1,1 +1,1 @@
-035735	2024-11-12T19:03:05	refactor(config): add schema version field
+035736	2024-11-12T19:05:01	docs(config): add missing null check
