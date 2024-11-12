@@ -1,1 +1,1 @@
-035687	2024-11-12T12:49:54	chore(config): normalise unicode input
+035688	2024-11-12T13:00:24	test(deps): add compat shim
