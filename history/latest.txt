@@ -1,1 +1,1 @@
-035723	2024-11-12T17:27:58	style(runtime): add integration fixture
+035724	2024-11-12T17:29:46	ci(runtime): surface parse errors early
