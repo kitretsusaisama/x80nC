@@ -1,1 +1,1 @@
-035709	2024-11-12T15:47:07	ci(ui): normalise unicode input
+035710	2024-11-12T15:48:13	docs(ui): add guard for stale cursor
