@@ -1,1 +1,1 @@
-035701	2024-11-12T14:52:12	test(core): make shutdown idempotent
+035702	2024-11-12T14:52:57	fix(store): add regression test for parser
