@@ -1,1 +1,1 @@
-035729	2024-11-12T18:17:41	chore(runtime): document migration steps
+035730	2024-11-12T18:21:36	build(config): extract shared serializer
