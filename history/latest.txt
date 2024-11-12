@@ -1,1 +1,1 @@
-035743	2024-11-12T20:09:29	docs(ui): pin dependency range
+035744	2024-11-12T20:18:29	test(docs): make shutdown idempotent
