@@ -1,1 +1,1 @@
-035732	2024-11-12T18:35:22	build(build): add guard for stale cursor
+035733	2024-11-12T18:44:49	test(config): tighten input validation
