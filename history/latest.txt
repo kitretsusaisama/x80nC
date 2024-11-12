@@ -1,1 +1,1 @@
-035703	2024-11-12T15:05:57	style(docs): tighten input validation
+035704	2024-11-12T15:09:39	build(store): shorten critical section
