@@ -1,1 +1,1 @@
-035700	2024-11-12T14:38:27	style(docs): extract shared serializer
+035701	2024-11-12T14:52:12	test(core): make shutdown idempotent
