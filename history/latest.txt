@@ -1,1 +1,1 @@
-035756	2024-11-13T12:51:08	build(deps): add compat shim
+035757	2024-11-13T12:55:31	docs(core): batch writes before flush
