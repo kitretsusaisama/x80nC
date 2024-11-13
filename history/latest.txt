@@ -1,1 +1,1 @@
-035786	2024-11-13T17:07:18	ci(cli): document error codes
+035787	2024-11-13T17:09:00	feat(config): add guard for stale cursor
