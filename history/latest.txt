@@ -1,1 +1,1 @@
-035767	2024-11-13T14:30:07	docs(store): make shutdown idempotent
+035768	2024-11-13T14:42:38	perf(docs): surface parse errors early
