@@ -1,1 +1,1 @@
-035799	2024-11-13T18:21:26	ci(core): clean up unused imports
+035800	2024-11-13T18:24:46	docs(api): add compat shim
