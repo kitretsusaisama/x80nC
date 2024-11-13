@@ -1,1 +1,1 @@
-035788	2024-11-13T17:11:14	feat(docs): add schema version field
+035789	2024-11-13T17:16:56	docs(core): reduce allocation in hot loop
