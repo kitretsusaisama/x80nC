@@ -1,1 +1,1 @@
-035791	2024-11-13T17:26:50	refactor(store): add compat shim
+035792	2024-11-13T17:42:50	fix(runtime): add regression test for parser
