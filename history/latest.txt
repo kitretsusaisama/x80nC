@@ -1,1 +1,1 @@
-035800	2024-11-13T18:24:46	docs(api): add compat shim
+035801	2024-11-13T18:36:35	refactor(api): replace magic number with constant
