@@ -1,1 +1,1 @@
-035754	2024-11-13T12:30:14	ci(core): add missing null check
+035755	2024-11-13T12:36:52	build(cli): add guard for stale cursor
