@@ -1,1 +1,1 @@
-035801	2024-11-13T18:36:35	refactor(api): replace magic number with constant
+035802	2024-11-13T18:51:03	feat(store): guard against empty payload
