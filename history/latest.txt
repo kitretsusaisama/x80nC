@@ -1,1 +1,1 @@
-035752	2024-11-12T21:24:45	chore(config): harden path normalisation
+035753	2024-11-13T12:14:22	feat(core): pin dependency range
