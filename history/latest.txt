@@ -1,1 +1,1 @@
-035790	2024-11-13T17:20:14	fix(docs): align naming with spec
+035791	2024-11-13T17:26:50	refactor(store): add compat shim
