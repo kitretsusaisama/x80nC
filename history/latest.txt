@@ -1,1 +1,1 @@
-035794	2024-11-13T17:48:52	test(build): pin dependency range
+035795	2024-11-13T17:51:43	ci(deps): shorten critical section
