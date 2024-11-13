@@ -1,1 +1,1 @@
-035768	2024-11-13T14:42:38	perf(docs): surface parse errors early
+035769	2024-11-13T14:46:52	chore(runtime): align naming with spec
