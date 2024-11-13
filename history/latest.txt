@@ -1,1 +1,1 @@
-035782	2024-11-13T16:32:10	perf(store): add retry backoff to client
+035783	2024-11-13T16:35:11	docs(cli): cache resolved config
