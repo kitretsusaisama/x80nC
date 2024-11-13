@@ -1,1 +1,1 @@
-035770	2024-11-13T14:54:33	perf(api): add retry backoff to client
+035771	2024-11-13T14:57:51	fix(api): add guard for stale cursor
