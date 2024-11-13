@@ -1,1 +1,1 @@
-035755	2024-11-13T12:36:52	build(cli): add guard for stale cursor
+035756	2024-11-13T12:51:08	build(deps): add compat shim
