@@ -1,1 +1,1 @@
-035765	2024-11-13T14:17:52	docs(build): add regression test for parser
+035766	2024-11-13T14:23:41	test(docs): verify checksum before write
