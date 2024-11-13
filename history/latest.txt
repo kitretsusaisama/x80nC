@@ -1,1 +1,1 @@
-035780	2024-11-13T16:12:29	perf(deps): simplify state machine
+035781	2024-11-13T16:16:26	fix(cli): add compat shim
