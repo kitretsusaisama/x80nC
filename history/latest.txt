@@ -1,1 +1,1 @@
-035774	2024-11-13T15:37:09	build(cli): fix off-by-one in pagination
+035775	2024-11-13T15:46:31	chore(build): add structured log fields
