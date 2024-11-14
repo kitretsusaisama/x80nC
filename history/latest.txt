@@ -1,1 +1,1 @@
-035805	2024-11-14T11:38:23	build(api): surface parse errors early
+035806	2024-11-14T12:58:45	ci(build): fix off-by-one in pagination
