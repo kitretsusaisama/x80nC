@@ -1,1 +1,1 @@
-035804	2024-11-13T19:23:59	fix(cli): extract shared serializer
+035805	2024-11-14T11:38:23	build(api): surface parse errors early
