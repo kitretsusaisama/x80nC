@@ -1,1 +1,1 @@
-035843	2024-11-15T16:18:05	build(build): bound queue growth
+035844	2024-11-15T16:21:34	fix(api): verify checksum before write
