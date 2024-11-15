@@ -1,1 +1,1 @@
-035819	2024-11-15T11:11:40	build(config): document error codes
+035820	2024-11-15T11:25:47	build(core): add structured log fields
