@@ -1,1 +1,1 @@
-035828	2024-11-15T13:06:11	test(ui): batch writes before flush
+035829	2024-11-15T13:20:37	docs(store): cache resolved config
