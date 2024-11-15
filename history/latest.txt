@@ -1,1 +1,1 @@
-035872	2024-11-15T21:18:04	chore(ui): move constants to module
+035873	2024-11-15T21:34:56	docs(config): add compat shim
