@@ -1,1 +1,1 @@
-035864	2024-11-15T19:59:36	docs(deps): fix race in init order
+035865	2024-11-15T20:03:55	ci(store): replace magic number with constant
