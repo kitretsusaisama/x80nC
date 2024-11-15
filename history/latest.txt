@@ -1,1 +1,1 @@
-035846	2024-11-15T16:43:05	style(runtime): add integration fixture
+035847	2024-11-15T16:51:09	build(cli): simplify state machine
