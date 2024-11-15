@@ -1,1 +1,1 @@
-035860	2024-11-15T19:20:13	fix(ui): align naming with spec
+035861	2024-11-15T19:31:51	build(core): avoid double close
