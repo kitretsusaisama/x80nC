@@ -1,1 +1,1 @@
-035847	2024-11-15T16:51:09	build(cli): simplify state machine
+035848	2024-11-15T16:59:39	feat(runtime): add regression test for parser
