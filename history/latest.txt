@@ -1,1 +1,1 @@
-035822	2024-11-15T11:59:49	perf(cli): avoid double close
+035823	2024-11-15T12:07:29	build(ui): harden path normalisation
