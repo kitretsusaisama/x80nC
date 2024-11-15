@@ -1,1 +1,1 @@
-035871	2024-11-15T21:09:13	style(ui): fix incorrect default
+035872	2024-11-15T21:18:04	chore(ui): move constants to module
