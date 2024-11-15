@@ -1,1 +1,1 @@
-035850	2024-11-15T17:05:11	build(store): harden path normalisation
+035851	2024-11-15T17:23:46	build(config): pin dependency range
