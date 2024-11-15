@@ -1,1 +1,1 @@
-035865	2024-11-15T20:03:55	ci(store): replace magic number with constant
+035866	2024-11-15T20:11:57	chore(config): add regression test for parser
