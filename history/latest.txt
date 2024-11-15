@@ -1,1 +1,1 @@
-035873	2024-11-15T21:34:56	docs(config): add compat shim
+035874	2024-11-15T21:46:12	build(config): add regression test for parser
