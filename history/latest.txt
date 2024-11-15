@@ -1,1 +1,1 @@
-035862	2024-11-15T19:39:44	test(deps): make shutdown idempotent
+035863	2024-11-15T19:55:56	ci(api): document error codes
