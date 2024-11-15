@@ -1,1 +1,1 @@
-035820	2024-11-15T11:25:47	build(core): add structured log fields
+035821	2024-11-15T11:38:19	fix(cli): remove dead branch
