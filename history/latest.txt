@@ -1,1 +1,1 @@
-035859	2024-11-15T19:01:31	test(docs): add missing null check
+035860	2024-11-15T19:20:13	fix(ui): align naming with spec
