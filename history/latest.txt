@@ -1,1 +1,1 @@
-035866	2024-11-15T20:11:57	chore(config): add regression test for parser
+035867	2024-11-15T20:24:07	chore(core): normalise unicode input
