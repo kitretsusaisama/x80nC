@@ -1,1 +1,1 @@
-035827	2024-11-15T12:58:33	fix(store): shorten critical section
+035828	2024-11-15T13:06:11	test(ui): batch writes before flush
