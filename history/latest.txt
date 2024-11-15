@@ -1,1 +1,1 @@
-035861	2024-11-15T19:31:51	build(core): avoid double close
+035862	2024-11-15T19:39:44	test(deps): make shutdown idempotent
