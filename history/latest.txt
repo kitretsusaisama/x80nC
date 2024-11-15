@@ -1,1 +1,1 @@
-035821	2024-11-15T11:38:19	fix(cli): remove dead branch
+035822	2024-11-15T11:59:49	perf(cli): avoid double close
