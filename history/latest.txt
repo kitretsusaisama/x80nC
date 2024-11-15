@@ -1,1 +1,1 @@
-035830	2024-11-15T13:24:33	chore(api): guard against empty payload
+035831	2024-11-15T13:28:50	docs(ui): align naming with spec
