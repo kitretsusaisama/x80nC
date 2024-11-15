@@ -1,1 +1,1 @@
-035858	2024-11-15T18:39:05	build(core): avoid double close
+035859	2024-11-15T19:01:31	test(docs): add missing null check
