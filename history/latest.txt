@@ -1,1 +1,1 @@
-035879	2024-11-16T12:47:03	build(core): make shutdown idempotent
+035880	2024-11-16T13:09:28	test(docs): align naming with spec
