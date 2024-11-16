@@ -1,1 +1,1 @@
-035887	2024-11-16T15:23:17	fix(store): verify checksum before write
+035888	2024-11-16T15:50:57	docs(cli): guard against empty payload
