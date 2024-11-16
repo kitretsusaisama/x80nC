@@ -1,1 +1,1 @@
-035889	2024-11-16T15:57:10	docs(runtime): document migration steps
+035890	2024-11-16T16:16:35	style(docs): add guard for stale cursor
