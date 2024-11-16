@@ -1,1 +1,1 @@
-035886	2024-11-16T14:54:07	test(deps): add schema version field
+035887	2024-11-16T15:23:17	fix(store): verify checksum before write
