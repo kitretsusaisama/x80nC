@@ -1,1 +1,1 @@
-035917	2024-11-17T19:30:56	chore(ui): make shutdown idempotent
+035918	2024-11-17T20:17:10	test(store): align naming with spec
