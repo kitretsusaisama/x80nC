@@ -1,1 +1,1 @@
-035918	2024-11-17T20:17:10	test(store): align naming with spec
+035919	2024-11-17T21:13:10	test(build): replace magic number with constant
