@@ -1,1 +1,1 @@
-035906	2024-11-17T13:05:17	style(api): cache resolved config
+035907	2024-11-17T13:58:33	fix(config): fix off-by-one in pagination
