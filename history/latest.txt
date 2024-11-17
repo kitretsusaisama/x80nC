@@ -1,1 +1,1 @@
-035916	2024-11-17T18:59:41	fix(runtime): add regression test for parser
+035917	2024-11-17T19:30:56	chore(ui): make shutdown idempotent
