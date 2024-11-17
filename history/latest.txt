@@ -1,1 +1,1 @@
-035910	2024-11-17T14:19:43	docs(store): shorten critical section
+035911	2024-11-17T15:15:14	ci(deps): avoid double close
