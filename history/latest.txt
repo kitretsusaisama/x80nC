@@ -1,1 +1,1 @@
-035909	2024-11-17T14:01:52	fix(ui): verify checksum before write
+035910	2024-11-17T14:19:43	docs(store): shorten critical section
