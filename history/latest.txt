@@ -1,1 +1,1 @@
-035912	2024-11-17T15:56:28	perf(core): move constants to module
+035913	2024-11-17T16:38:31	style(runtime): document error codes
