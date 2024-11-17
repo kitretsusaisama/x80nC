@@ -1,1 +1,1 @@
-035911	2024-11-17T15:15:14	ci(deps): avoid double close
+035912	2024-11-17T15:56:28	perf(core): move constants to module
