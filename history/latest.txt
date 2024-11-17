@@ -1,1 +1,1 @@
-035919	2024-11-17T21:13:10	test(build): replace magic number with constant
+035920	2024-11-17T21:26:18	test(core): document error codes
