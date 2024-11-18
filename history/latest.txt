@@ -1,1 +1,1 @@
-035922	2024-11-18T13:15:37	build(core): remove dead branch
+035923	2024-11-18T15:17:13	ci(cli): add missing null check
