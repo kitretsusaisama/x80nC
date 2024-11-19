@@ -1,1 +1,1 @@
-035939	2024-11-19T14:00:00	build(deps): add guard for stale cursor
+035940	2024-11-19T14:08:31	refactor(store): add regression test for parser
