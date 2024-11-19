@@ -1,1 +1,1 @@
-035946	2024-11-19T14:51:09	refactor(config): avoid double close
+035947	2024-11-19T14:53:20	style(api): cache resolved config
