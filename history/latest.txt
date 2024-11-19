@@ -1,1 +1,1 @@
-035951	2024-11-19T15:33:43	chore(store): guard against empty payload
+035952	2024-11-19T15:42:21	test(api): add guard for stale cursor
