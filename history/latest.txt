@@ -1,1 +1,1 @@
-035937	2024-11-19T13:30:13	test(deps): cache resolved config
+035938	2024-11-19T13:46:32	chore(deps): make shutdown idempotent
