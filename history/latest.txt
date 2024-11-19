@@ -1,1 +1,1 @@
-035957	2024-11-19T16:32:38	build(ui): avoid double close
+035958	2024-11-19T16:40:24	chore(store): batch writes before flush
