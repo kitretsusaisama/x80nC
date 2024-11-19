@@ -1,1 +1,1 @@
-035948	2024-11-19T14:57:45	style(build): move constants to module
+035949	2024-11-19T15:07:38	style(cli): normalise unicode input
