@@ -1,1 +1,1 @@
-035985	2024-11-19T20:48:38	perf(config): document migration steps
+035986	2024-11-19T20:53:39	refactor(cli): pin dependency range
