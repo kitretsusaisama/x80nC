@@ -1,1 +1,1 @@
-035929	2024-11-19T12:09:22	style(config): drop deprecated option alias
+035930	2024-11-19T12:13:30	feat(core): stabilise ordering of results
