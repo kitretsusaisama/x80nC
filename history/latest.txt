@@ -1,1 +1,1 @@
-035976	2024-11-19T19:49:33	docs(config): add compat shim
+035977	2024-11-19T19:51:19	ci(store): stabilise ordering of results
