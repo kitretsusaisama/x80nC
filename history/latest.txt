@@ -1,1 +1,1 @@
-035972	2024-11-19T19:07:11	chore(store): add missing null check
+035973	2024-11-19T19:11:26	fix(build): shorten critical section
