@@ -1,1 +1,1 @@
-035927	2024-11-18T20:52:01	ci(docs): fix incorrect default
+035928	2024-11-19T11:57:59	test(store): add guard for stale cursor
