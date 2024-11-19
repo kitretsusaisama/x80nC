@@ -1,1 +1,1 @@
-035928	2024-11-19T11:57:59	test(store): add guard for stale cursor
+035929	2024-11-19T12:09:22	style(config): drop deprecated option alias
