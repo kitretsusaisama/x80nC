@@ -1,1 +1,1 @@
-035986	2024-11-19T20:53:39	refactor(cli): pin dependency range
+035987	2024-11-19T21:05:21	perf(runtime): make shutdown idempotent
