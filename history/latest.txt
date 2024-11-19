@@ -1,1 +1,1 @@
-035950	2024-11-19T15:19:10	test(cli): make shutdown idempotent
+035951	2024-11-19T15:33:43	chore(store): guard against empty payload
