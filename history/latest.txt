@@ -1,1 +1,1 @@
-035990	2024-11-20T14:14:50	fix(core): add guard for stale cursor
+035991	2024-11-20T16:39:15	chore(config): guard against empty payload
