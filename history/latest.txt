@@ -1,1 +1,1 @@
-035993	2024-11-20T18:44:18	build(core): add guard for stale cursor
+035994	2024-11-20T22:17:58	chore(store): stabilise ordering of results
