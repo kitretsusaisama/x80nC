@@ -1,1 +1,1 @@
-036000	2024-11-21T12:47:56	perf(ui): add missing null check
+036001	2024-11-21T13:04:14	test(cli): add regression test for parser
