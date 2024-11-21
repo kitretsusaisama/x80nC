@@ -1,1 +1,1 @@
-035995	2024-11-21T11:40:13	docs(core): tighten input validation
+035996	2024-11-21T12:04:22	ci(store): stabilise ordering of results
