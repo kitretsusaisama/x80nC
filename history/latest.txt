@@ -1,1 +1,1 @@
-036015	2024-11-21T16:22:33	ci(api): extract shared serializer
+036016	2024-11-21T16:49:55	feat(core): fix incorrect default
