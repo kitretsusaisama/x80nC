@@ -1,1 +1,1 @@
-036014	2024-11-21T15:55:59	perf(api): add missing null check
+036015	2024-11-21T16:22:33	ci(api): extract shared serializer
