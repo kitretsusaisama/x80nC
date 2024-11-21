@@ -1,1 +1,1 @@
-036007	2024-11-21T14:10:00	docs(cli): document error codes
+036008	2024-11-21T14:29:34	ci(api): move constants to module
