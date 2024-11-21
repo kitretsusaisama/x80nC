@@ -1,1 +1,1 @@
-036027	2024-11-21T19:23:02	test(store): add structured log fields
+036028	2024-11-21T19:40:09	build(cli): fix race in init order
