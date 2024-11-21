@@ -1,1 +1,1 @@
-036033	2024-11-21T20:50:02	feat(runtime): add bench for sort path
+036034	2024-11-21T20:50:47	test(cli): drop deprecated option alias
