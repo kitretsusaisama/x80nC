@@ -1,1 +1,1 @@
-036022	2024-11-21T18:10:00	ci(store): extract shared serializer
+036023	2024-11-21T18:24:43	style(deps): bound queue growth
