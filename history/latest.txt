@@ -1,1 +1,1 @@
-036024	2024-11-21T18:28:21	feat(core): document migration steps
+036025	2024-11-21T18:53:21	perf(api): guard against empty payload
