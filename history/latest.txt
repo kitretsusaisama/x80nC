@@ -1,1 +1,1 @@
-036012	2024-11-21T15:15:42	test(docs): add schema version field
+036013	2024-11-21T15:42:38	test(docs): surface parse errors early
