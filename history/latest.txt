@@ -1,1 +1,1 @@
-036028	2024-11-21T19:40:09	build(cli): fix race in init order
+036029	2024-11-21T20:03:12	feat(cli): add compat shim
