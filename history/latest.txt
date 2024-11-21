@@ -1,1 +1,1 @@
-036034	2024-11-21T20:50:47	test(cli): drop deprecated option alias
+036035	2024-11-21T21:05:26	style(store): simplify state machine
