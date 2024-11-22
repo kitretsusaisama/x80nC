@@ -1,1 +1,1 @@
-036043	2024-11-22T15:19:45	style(store): guard against empty payload
+036044	2024-11-22T15:29:25	ci(store): make shutdown idempotent
