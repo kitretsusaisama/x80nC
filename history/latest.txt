@@ -1,1 +1,1 @@
-036038	2024-11-21T22:10:23	build(docs): harden path normalisation
+036039	2024-11-22T12:46:02	feat(store): extract shared serializer
