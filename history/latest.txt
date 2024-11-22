@@ -1,1 +1,1 @@
-036040	2024-11-22T13:56:47	build(docs): verify checksum before write
+036041	2024-11-22T14:12:45	ci(ui): reduce allocation in hot loop
