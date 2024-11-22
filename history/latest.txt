@@ -1,1 +1,1 @@
-036041	2024-11-22T14:12:45	ci(ui): reduce allocation in hot loop
+036042	2024-11-22T14:35:08	perf(core): add integration fixture
