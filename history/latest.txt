@@ -1,1 +1,1 @@
-036055	2024-11-23T15:40:46	fix(cli): verify checksum before write
+036056	2024-11-23T15:53:46	docs(store): extract shared serializer
