@@ -1,1 +1,1 @@
-036050	2024-11-23T12:32:56	build(ui): document migration steps
+036051	2024-11-23T13:03:21	build(runtime): split loader from parser
