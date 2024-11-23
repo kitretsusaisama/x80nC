@@ -1,0 +1,3 @@
+2024-11-23T15:40:46 fix(cli)
+fix(cli): verify checksum before write
+synthetic commit 36055/60000

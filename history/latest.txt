@@ -1,1 +1,1 @@
-036054	2024-11-23T14:49:54	fix(docs): clean up unused imports
+036055	2024-11-23T15:40:46	fix(cli): verify checksum before write
