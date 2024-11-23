@@ -1,1 +1,1 @@
-036052	2024-11-23T13:38:11	refactor(core): bound queue growth
+036053	2024-11-23T14:28:48	feat(api): add schema version field
