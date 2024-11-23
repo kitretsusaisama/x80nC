@@ -1,1 +1,1 @@
-036056	2024-11-23T15:53:46	docs(store): extract shared serializer
+036057	2024-11-23T17:01:22	ci(deps): split loader from parser
