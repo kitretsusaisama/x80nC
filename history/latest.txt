@@ -1,1 +1,1 @@
-036085	2024-11-24T18:01:46	build(config): add guard for stale cursor
+036086	2024-11-24T18:08:03	perf(docs): add regression test for parser
