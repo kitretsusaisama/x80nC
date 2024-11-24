@@ -1,1 +1,1 @@
-036070	2024-11-24T14:54:22	perf(core): add timeout to outbound call
+036071	2024-11-24T14:57:12	feat(api): shorten critical section
