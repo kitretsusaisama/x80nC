@@ -1,1 +1,1 @@
-036076	2024-11-24T15:58:21	style(runtime): fix off-by-one in pagination
+036077	2024-11-24T16:12:08	ci(runtime): extract shared serializer
