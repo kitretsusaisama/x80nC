@@ -1,1 +1,1 @@
-036074	2024-11-24T15:30:20	perf(deps): fix race in init order
+036075	2024-11-24T15:38:47	fix(config): align naming with spec
