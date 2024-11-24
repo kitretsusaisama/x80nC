@@ -1,1 +1,1 @@
-036090	2024-11-24T18:40:22	refactor(build): avoid double close
+036091	2024-11-24T18:45:44	ci(build): drop deprecated option alias
