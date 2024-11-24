@@ -1,1 +1,1 @@
-036091	2024-11-24T18:45:44	ci(build): drop deprecated option alias
+036092	2024-11-24T18:54:28	ci(store): add structured log fields
