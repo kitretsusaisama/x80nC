@@ -1,1 +1,1 @@
-036073	2024-11-24T15:26:29	feat(store): make shutdown idempotent
+036074	2024-11-24T15:30:20	perf(deps): fix race in init order
