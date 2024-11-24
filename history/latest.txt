@@ -1,1 +1,1 @@
-036096	2024-11-24T19:52:47	refactor(cli): reduce allocation in hot loop
+036097	2024-11-24T20:11:13	chore(ui): add retry backoff to client
