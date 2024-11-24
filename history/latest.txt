@@ -1,1 +1,1 @@
-036060	2024-11-24T13:27:19	chore(cli): harden path normalisation
+036061	2024-11-24T13:34:51	test(cli): document migration steps
