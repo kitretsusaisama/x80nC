@@ -1,1 +1,1 @@
-036081	2024-11-24T17:09:41	ci(ui): document migration steps
+036082	2024-11-24T17:17:36	chore(docs): extract shared serializer
