@@ -1,1 +1,1 @@
-036082	2024-11-24T17:17:36	chore(docs): extract shared serializer
+036083	2024-11-24T17:37:17	build(config): replace magic number with constant
