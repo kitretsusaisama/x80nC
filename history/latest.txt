@@ -1,1 +1,1 @@
-036064	2024-11-24T14:00:15	feat(deps): fix incorrect default
+036065	2024-11-24T14:06:52	feat(api): add schema version field
