@@ -1,1 +1,1 @@
-036072	2024-11-24T15:10:28	style(deps): verify checksum before write
+036073	2024-11-24T15:26:29	feat(store): make shutdown idempotent
