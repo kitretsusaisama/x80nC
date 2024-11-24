@@ -1,1 +1,1 @@
-036088	2024-11-24T18:24:29	refactor(deps): extract shared serializer
+036089	2024-11-24T18:25:52	chore(docs): guard against empty payload
