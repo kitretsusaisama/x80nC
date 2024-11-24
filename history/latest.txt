@@ -1,1 +1,1 @@
-036063	2024-11-24T13:47:17	perf(build): add structured log fields
+036064	2024-11-24T14:00:15	feat(deps): fix incorrect default
