@@ -1,1 +1,1 @@
-036093	2024-11-24T19:00:55	perf(runtime): fix race in init order
+036094	2024-11-24T19:20:38	refactor(deps): reduce allocation in hot loop
