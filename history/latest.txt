@@ -1,1 +1,1 @@
-036100	2024-11-24T20:51:24	refactor(store): move constants to module
+036101	2024-11-24T21:08:46	perf(ui): add missing null check
