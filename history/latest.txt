@@ -1,1 +1,1 @@
-036086	2024-11-24T18:08:03	perf(docs): add regression test for parser
+036087	2024-11-24T18:15:51	docs(ui): normalise unicode input
