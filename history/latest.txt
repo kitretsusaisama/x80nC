@@ -1,1 +1,1 @@
-036097	2024-11-24T20:11:13	chore(ui): add retry backoff to client
+036098	2024-11-24T20:23:37	ci(ui): add integration fixture
