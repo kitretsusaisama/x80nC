@@ -1,1 +1,1 @@
-036099	2024-11-24T20:35:28	feat(core): add integration fixture
+036100	2024-11-24T20:51:24	refactor(store): move constants to module
