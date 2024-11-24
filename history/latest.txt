@@ -1,1 +1,1 @@
-036101	2024-11-24T21:08:46	perf(ui): add missing null check
+036102	2024-11-24T21:19:22	chore(deps): align naming with spec
