@@ -1,1 +1,1 @@
-036130	2024-11-25T20:53:11	feat(store): shorten critical section
+036131	2024-11-25T21:13:56	feat(deps): fix race in init order
