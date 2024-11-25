@@ -1,1 +1,1 @@
-036120	2024-11-25T17:21:47	perf(config): simplify state machine
+036121	2024-11-25T17:34:11	style(runtime): add missing null check
