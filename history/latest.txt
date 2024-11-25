@@ -1,1 +1,1 @@
-036125	2024-11-25T19:00:07	test(store): pin dependency range
+036126	2024-11-25T19:29:18	docs(store): add missing null check
