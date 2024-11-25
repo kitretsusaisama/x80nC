@@ -1,1 +1,1 @@
-036107	2024-11-25T13:43:59	ci(docs): guard against empty payload
+036108	2024-11-25T14:08:25	style(cli): pin dependency range
