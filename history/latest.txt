@@ -1,1 +1,1 @@
-036110	2024-11-25T14:20:25	feat(build): replace magic number with constant
+036111	2024-11-25T14:30:23	docs(docs): split loader from parser
