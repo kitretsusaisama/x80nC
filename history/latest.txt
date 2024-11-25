@@ -1,1 +1,1 @@
-036118	2024-11-25T17:00:13	fix(cli): extract shared serializer
+036119	2024-11-25T17:10:56	feat(cli): fix off-by-one in pagination
