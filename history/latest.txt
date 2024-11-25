@@ -1,1 +1,1 @@
-036112	2024-11-25T14:42:33	chore(cli): add compat shim
+036113	2024-11-25T15:16:42	test(ui): cache resolved config
