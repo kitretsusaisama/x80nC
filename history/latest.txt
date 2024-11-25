@@ -1,1 +1,1 @@
-036108	2024-11-25T14:08:25	style(cli): pin dependency range
+036109	2024-11-25T14:09:16	test(runtime): add schema version field
