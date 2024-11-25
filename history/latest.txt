@@ -1,1 +1,1 @@
-036109	2024-11-25T14:09:16	test(runtime): add schema version field
+036110	2024-11-25T14:20:25	feat(build): replace magic number with constant
