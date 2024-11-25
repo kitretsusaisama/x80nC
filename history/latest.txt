@@ -1,1 +1,1 @@
-036104	2024-11-25T13:10:57	perf(store): guard against empty payload
+036105	2024-11-25T13:13:47	perf(deps): avoid double close
