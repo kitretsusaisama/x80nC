@@ -1,1 +1,1 @@
-036182	2024-11-26T15:25:50	chore(api): normalise unicode input
+036183	2024-11-26T15:32:13	ci(build): drop deprecated option alias
