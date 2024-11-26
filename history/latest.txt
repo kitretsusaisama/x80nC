@@ -1,1 +1,1 @@
-036178	2024-11-26T15:14:51	test(api): harden path normalisation
+036179	2024-11-26T15:16:49	chore(deps): drop deprecated option alias
