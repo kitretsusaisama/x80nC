@@ -1,1 +1,1 @@
-036162	2024-11-26T14:12:05	build(cli): add compat shim
+036163	2024-11-26T14:12:50	feat(cli): pin dependency range
