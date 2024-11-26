@@ -1,1 +1,1 @@
-036169	2024-11-26T14:38:43	chore(config): shorten critical section
+036170	2024-11-26T14:45:25	ci(core): guard against empty payload
