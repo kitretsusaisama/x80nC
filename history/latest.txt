@@ -1,1 +1,1 @@
-036209	2024-11-26T17:18:12	chore(core): add retry backoff to client
+036210	2024-11-26T17:21:47	style(cli): verify checksum before write
