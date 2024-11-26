@@ -1,0 +1,3 @@
+2024-11-26T17:11:35 perf(ui)
+perf(ui): add missing null check
+synthetic commit 36208/60000
