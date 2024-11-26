@@ -1,1 +1,1 @@
-036147	2024-11-26T13:17:13	feat(ui): remove dead branch
+036148	2024-11-26T13:23:26	build(build): drop deprecated option alias
