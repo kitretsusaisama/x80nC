@@ -1,1 +1,1 @@
-036197	2024-11-26T16:32:13	build(api): reduce allocation in hot loop
+036198	2024-11-26T16:38:07	docs(docs): align naming with spec
