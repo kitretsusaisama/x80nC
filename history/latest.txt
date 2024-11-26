@@ -1,1 +1,1 @@
-036171	2024-11-26T14:50:37	refactor(core): stabilise ordering of results
+036172	2024-11-26T14:56:40	refactor(runtime): make shutdown idempotent
