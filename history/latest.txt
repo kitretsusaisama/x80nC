@@ -1,1 +1,1 @@
-036186	2024-11-26T15:43:51	ci(deps): simplify state machine
+036187	2024-11-26T15:49:53	refactor(api): align naming with spec
