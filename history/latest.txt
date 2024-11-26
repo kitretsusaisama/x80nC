@@ -1,1 +1,1 @@
-036157	2024-11-26T13:51:38	style(core): tighten input validation
+036158	2024-11-26T13:57:54	perf(config): add missing null check
