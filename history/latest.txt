@@ -1,1 +1,1 @@
-036199	2024-11-26T16:39:52	style(config): extract shared serializer
+036200	2024-11-26T16:44:29	perf(runtime): make shutdown idempotent
