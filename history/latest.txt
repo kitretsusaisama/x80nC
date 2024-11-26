@@ -1,1 +1,1 @@
-036206	2024-11-26T17:05:38	style(ui): guard against empty payload
+036207	2024-11-26T17:10:05	perf(build): batch writes before flush
