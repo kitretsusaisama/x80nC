@@ -1,1 +1,1 @@
-036153	2024-11-26T13:42:28	docs(runtime): add missing null check
+036154	2024-11-26T13:44:07	chore(ui): add structured log fields
