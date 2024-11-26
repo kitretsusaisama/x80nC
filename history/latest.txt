@@ -1,1 +1,1 @@
-036205	2024-11-26T16:59:33	docs(ui): add missing null check
+036206	2024-11-26T17:05:38	style(ui): guard against empty payload
