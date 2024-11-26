@@ -1,1 +1,1 @@
-036196	2024-11-26T16:31:28	build(ui): batch writes before flush
+036197	2024-11-26T16:32:13	build(api): reduce allocation in hot loop
