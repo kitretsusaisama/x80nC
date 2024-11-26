@@ -1,1 +1,1 @@
-036172	2024-11-26T14:56:40	refactor(runtime): make shutdown idempotent
+036173	2024-11-26T14:59:24	docs(deps): shorten critical section
