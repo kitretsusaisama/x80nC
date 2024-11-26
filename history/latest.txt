@@ -1,1 +1,1 @@
-036173	2024-11-26T14:59:24	docs(deps): shorten critical section
+036174	2024-11-26T15:00:22	fix(api): cache resolved config
