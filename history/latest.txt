@@ -1,1 +1,1 @@
-036271	2024-11-27T20:00:26	perf(config): tighten input validation
+036272	2024-11-27T20:03:31	ci(cli): add missing null check
