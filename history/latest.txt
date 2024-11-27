@@ -1,1 +1,1 @@
-036261	2024-11-27T18:31:39	style(api): remove dead branch
+036262	2024-11-27T18:33:03	feat(docs): extract shared serializer
