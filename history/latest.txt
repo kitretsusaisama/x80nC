@@ -1,1 +1,1 @@
-036258	2024-11-27T18:14:19	docs(ui): fix race in init order
+036259	2024-11-27T18:24:46	ci(docs): add schema version field
