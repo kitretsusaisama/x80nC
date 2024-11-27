@@ -1,1 +1,1 @@
-036229	2024-11-27T14:17:42	docs(api): bound queue growth
+036230	2024-11-27T14:28:46	docs(core): replace magic number with constant
