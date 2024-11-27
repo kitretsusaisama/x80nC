@@ -1,1 +1,1 @@
-036226	2024-11-27T14:02:19	chore(cli): document error codes
+036227	2024-11-27T14:13:54	fix(cli): add retry backoff to client
