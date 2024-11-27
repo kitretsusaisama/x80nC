@@ -1,1 +1,1 @@
-036259	2024-11-27T18:24:46	ci(docs): add schema version field
+036260	2024-11-27T18:29:57	chore(cli): add structured log fields
