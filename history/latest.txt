@@ -1,1 +1,1 @@
-036223	2024-11-27T13:33:00	chore(ui): add compat shim
+036224	2024-11-27T13:34:41	perf(build): replace magic number with constant
