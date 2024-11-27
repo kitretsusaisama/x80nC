@@ -1,1 +1,1 @@
-036235	2024-11-27T14:58:22	build(deps): avoid double close
+036236	2024-11-27T15:14:07	fix(ui): replace magic number with constant
