@@ -1,1 +1,1 @@
-036245	2024-11-27T16:27:20	feat(cli): fix off-by-one in pagination
+036246	2024-11-27T16:35:46	perf(core): simplify state machine
