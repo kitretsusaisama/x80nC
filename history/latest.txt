@@ -1,1 +1,1 @@
-036275	2024-11-27T20:42:23	test(cli): fix incorrect default
+036276	2024-11-27T20:46:58	build(deps): add compat shim
