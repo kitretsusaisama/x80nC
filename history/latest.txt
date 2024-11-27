@@ -1,1 +1,1 @@
-036233	2024-11-27T14:42:51	ci(docs): pin dependency range
+036234	2024-11-27T14:46:04	perf(api): drop deprecated option alias
