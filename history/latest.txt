@@ -1,1 +1,1 @@
-036262	2024-11-27T18:33:03	feat(docs): extract shared serializer
+036263	2024-11-27T18:39:31	perf(ui): drop deprecated option alias
