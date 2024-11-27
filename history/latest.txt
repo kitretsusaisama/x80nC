@@ -1,1 +1,1 @@
-036230	2024-11-27T14:28:46	docs(core): replace magic number with constant
+036231	2024-11-27T14:35:27	feat(config): split loader from parser
