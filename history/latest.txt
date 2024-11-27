@@ -1,1 +1,1 @@
-036272	2024-11-27T20:03:31	ci(cli): add missing null check
+036273	2024-11-27T20:12:47	fix(docs): verify checksum before write
