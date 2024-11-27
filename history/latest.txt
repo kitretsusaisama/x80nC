@@ -1,1 +1,1 @@
-036221	2024-11-27T13:18:00	docs(deps): tighten input validation
+036222	2024-11-27T13:30:19	feat(runtime): add compat shim
