@@ -1,1 +1,1 @@
-036231	2024-11-27T14:35:27	feat(config): split loader from parser
+036232	2024-11-27T14:39:00	chore(runtime): verify checksum before write
