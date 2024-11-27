@@ -1,1 +1,1 @@
-036216	2024-11-27T12:29:17	ci(docs): document error codes
+036217	2024-11-27T12:35:17	style(build): make shutdown idempotent
