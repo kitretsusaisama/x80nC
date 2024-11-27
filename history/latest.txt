@@ -1,1 +1,1 @@
-036252	2024-11-27T17:36:36	feat(build): drop deprecated option alias
+036253	2024-11-27T17:37:58	feat(store): stabilise ordering of results
