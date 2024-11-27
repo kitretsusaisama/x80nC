@@ -1,1 +1,1 @@
-036239	2024-11-27T15:38:27	style(runtime): pin dependency range
+036240	2024-11-27T15:44:31	feat(store): bound queue growth
