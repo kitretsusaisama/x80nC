@@ -1,1 +1,1 @@
-036251	2024-11-27T17:27:58	fix(deps): split loader from parser
+036252	2024-11-27T17:36:36	feat(build): drop deprecated option alias
