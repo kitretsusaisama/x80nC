@@ -1,1 +1,1 @@
-036243	2024-11-27T16:02:31	ci(config): normalise unicode input
+036244	2024-11-27T16:15:34	ci(config): add guard for stale cursor
