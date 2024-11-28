@@ -1,1 +1,1 @@
-036281	2024-11-28T11:22:21	refactor(cli): split loader from parser
+036282	2024-11-28T11:24:48	refactor(cli): surface parse errors early
