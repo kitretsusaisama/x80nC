@@ -1,1 +1,1 @@
-036304	2024-11-28T14:09:01	ci(deps): avoid double close
+036305	2024-11-28T14:13:40	feat(core): add schema version field
