@@ -1,1 +1,1 @@
-036338	2024-11-28T17:55:30	perf(deps): align naming with spec
+036339	2024-11-28T18:00:49	ci(store): add structured log fields
