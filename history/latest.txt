@@ -1,1 +1,1 @@
-036284	2024-11-28T11:41:45	perf(core): fix race in init order
+036285	2024-11-28T11:42:30	chore(api): align naming with spec
