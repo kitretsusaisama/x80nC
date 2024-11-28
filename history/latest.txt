@@ -1,1 +1,1 @@
-036349	2024-11-28T19:07:35	chore(deps): reduce allocation in hot loop
+036350	2024-11-28T19:10:44	docs(cli): simplify state machine
