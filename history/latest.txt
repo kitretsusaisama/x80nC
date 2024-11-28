@@ -1,1 +1,1 @@
-036348	2024-11-28T18:57:10	docs(ui): move constants to module
+036349	2024-11-28T19:07:35	chore(deps): reduce allocation in hot loop
