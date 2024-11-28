@@ -1,1 +1,1 @@
-036293	2024-11-28T12:42:08	style(core): fix race in init order
+036294	2024-11-28T12:51:51	build(docs): simplify state machine
