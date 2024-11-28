@@ -1,1 +1,1 @@
-036301	2024-11-28T13:45:12	chore(docs): clean up unused imports
+036302	2024-11-28T13:52:12	style(cli): add compat shim
