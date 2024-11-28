@@ -1,1 +1,1 @@
-036282	2024-11-28T11:24:48	refactor(cli): surface parse errors early
+036283	2024-11-28T11:32:33	ci(build): make shutdown idempotent
