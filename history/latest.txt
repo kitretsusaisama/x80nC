@@ -1,1 +1,1 @@
-036315	2024-11-28T15:10:22	chore(ui): add guard for stale cursor
+036316	2024-11-28T15:14:19	test(store): extract shared serializer
