@@ -1,1 +1,1 @@
-036336	2024-11-28T17:36:33	feat(store): add guard for stale cursor
+036337	2024-11-28T17:44:41	style(build): add compat shim
