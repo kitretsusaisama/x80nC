@@ -1,1 +1,1 @@
-036353	2024-11-28T19:28:55	refactor(config): add structured log fields
+036354	2024-11-28T19:37:53	chore(store): verify checksum before write
