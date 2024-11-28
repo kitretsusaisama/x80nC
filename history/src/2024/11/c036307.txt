@@ -1,0 +1,3 @@
+2024-11-28T14:19:43 fix(docs)
+fix(docs): verify checksum before write
+synthetic commit 36307/60000
