@@ -1,1 +1,1 @@
-036280	2024-11-27T21:19:05	perf(docs): simplify state machine
+036281	2024-11-28T11:22:21	refactor(cli): split loader from parser
