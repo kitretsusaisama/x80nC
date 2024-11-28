@@ -1,1 +1,1 @@
-036328	2024-11-28T16:40:33	ci(config): verify checksum before write
+036329	2024-11-28T16:48:30	build(build): reduce allocation in hot loop
