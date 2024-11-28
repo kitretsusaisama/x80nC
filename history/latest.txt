@@ -1,1 +1,1 @@
-036347	2024-11-28T18:44:54	build(store): avoid double close
+036348	2024-11-28T18:57:10	docs(ui): move constants to module
