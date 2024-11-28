@@ -1,1 +1,1 @@
-036314	2024-11-28T15:07:48	docs(config): clean up unused imports
+036315	2024-11-28T15:10:22	chore(ui): add guard for stale cursor
