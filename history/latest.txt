@@ -1,1 +1,1 @@
-036343	2024-11-28T18:26:54	test(ui): remove dead branch
+036344	2024-11-28T18:28:03	fix(build): avoid double close
