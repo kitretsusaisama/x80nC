@@ -1,1 +1,1 @@
-036291	2024-11-28T12:29:32	test(config): drop deprecated option alias
+036292	2024-11-28T12:38:58	perf(ui): verify checksum before write
