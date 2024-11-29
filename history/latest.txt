@@ -1,1 +1,1 @@
-036358	2024-11-29T14:52:06	build(deps): verify checksum before write
+036359	2024-11-29T15:03:46	feat(ui): tighten input validation
