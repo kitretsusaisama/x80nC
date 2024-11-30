@@ -1,1 +1,1 @@
-036397	2024-11-30T14:21:08	fix(cli): fix race in init order
+036398	2024-11-30T14:39:12	docs(ui): shorten critical section
