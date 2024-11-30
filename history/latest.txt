@@ -1,1 +1,1 @@
-036374	2024-11-30T11:23:24	chore(cli): split loader from parser
+036375	2024-11-30T11:39:09	feat(build): reduce allocation in hot loop
