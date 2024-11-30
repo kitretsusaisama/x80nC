@@ -1,1 +1,1 @@
-036409	2024-11-30T16:39:42	feat(core): align naming with spec
+036410	2024-11-30T16:42:19	refactor(core): drop deprecated option alias
