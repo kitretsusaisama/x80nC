@@ -1,1 +1,1 @@
-036426	2024-11-30T19:25:30	fix(build): normalise unicode input
+036427	2024-11-30T19:40:07	perf(deps): reduce allocation in hot loop
