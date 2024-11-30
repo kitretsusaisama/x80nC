@@ -1,1 +1,1 @@
-036396	2024-11-30T14:06:49	fix(deps): fix race in init order
+036397	2024-11-30T14:21:08	fix(cli): fix race in init order
