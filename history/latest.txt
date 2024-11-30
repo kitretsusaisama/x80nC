@@ -1,1 +1,1 @@
-036372	2024-11-30T11:05:57	chore(deps): simplify state machine
+036373	2024-11-30T11:22:02	docs(store): add compat shim
