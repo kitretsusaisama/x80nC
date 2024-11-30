@@ -1,1 +1,1 @@
-036430	2024-11-30T20:12:05	refactor(cli): avoid double close
+036431	2024-11-30T20:15:37	refactor(ui): move constants to module
