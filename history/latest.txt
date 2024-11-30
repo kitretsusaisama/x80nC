@@ -1,1 +1,1 @@
-036367	2024-11-30T10:17:46	fix(core): replace magic number with constant
+036368	2024-11-30T10:24:00	feat(runtime): document migration steps
