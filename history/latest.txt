@@ -1,1 +1,1 @@
-036389	2024-11-30T13:04:14	fix(config): remove dead branch
+036390	2024-11-30T13:06:39	style(build): add guard for stale cursor
