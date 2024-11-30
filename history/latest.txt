@@ -1,1 +1,1 @@
-036429	2024-11-30T20:04:21	docs(api): normalise unicode input
+036430	2024-11-30T20:12:05	refactor(cli): avoid double close
