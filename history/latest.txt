@@ -1,1 +1,1 @@
-036386	2024-11-30T12:38:17	test(config): shorten critical section
+036387	2024-11-30T12:41:18	perf(docs): add schema version field
