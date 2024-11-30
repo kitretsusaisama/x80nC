@@ -1,1 +1,1 @@
-036370	2024-11-30T10:47:32	chore(cli): shorten critical section
+036371	2024-11-30T10:52:21	style(runtime): add structured log fields
