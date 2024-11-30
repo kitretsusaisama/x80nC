@@ -1,1 +1,1 @@
-036364	2024-11-30T10:04:20	docs(core): simplify state machine
+036365	2024-11-30T10:12:42	fix(store): simplify state machine
