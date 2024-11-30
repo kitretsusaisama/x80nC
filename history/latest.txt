@@ -1,1 +1,1 @@
-036376	2024-11-30T11:47:44	style(store): reduce allocation in hot loop
+036377	2024-11-30T11:53:27	refactor(core): fix off-by-one in pagination
