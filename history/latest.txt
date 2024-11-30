@@ -1,1 +1,1 @@
-036410	2024-11-30T16:42:19	refactor(core): drop deprecated option alias
+036411	2024-11-30T16:57:28	chore(store): add missing null check
