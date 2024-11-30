@@ -1,1 +1,1 @@
-036425	2024-11-30T19:18:04	style(api): extract shared serializer
+036426	2024-11-30T19:25:30	fix(build): normalise unicode input
