@@ -1,1 +1,1 @@
-036422	2024-11-30T18:50:11	chore(core): shorten critical section
+036423	2024-11-30T19:07:19	chore(runtime): reduce allocation in hot loop
