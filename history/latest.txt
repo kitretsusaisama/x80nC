@@ -1,1 +1,1 @@
-036417	2024-11-30T18:03:19	refactor(config): make shutdown idempotent
+036418	2024-11-30T18:10:45	fix(runtime): align naming with spec
