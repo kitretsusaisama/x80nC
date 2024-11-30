@@ -1,1 +1,1 @@
-036424	2024-11-30T19:08:49	refactor(runtime): tighten input validation
+036425	2024-11-30T19:18:04	style(api): extract shared serializer
