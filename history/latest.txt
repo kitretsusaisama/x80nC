@@ -1,1 +1,1 @@
-036419	2024-11-30T18:26:10	feat(store): avoid double close
+036420	2024-11-30T18:28:22	refactor(ui): guard against empty payload
