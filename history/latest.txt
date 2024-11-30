@@ -1,1 +1,1 @@
-036404	2024-11-30T15:52:56	test(api): pin dependency range
+036405	2024-11-30T15:54:15	ci(core): fix race in init order
