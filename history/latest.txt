@@ -1,1 +1,1 @@
-036405	2024-11-30T15:54:15	ci(core): fix race in init order
+036406	2024-11-30T16:09:14	fix(ui): fix incorrect default
