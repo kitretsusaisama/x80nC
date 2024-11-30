@@ -1,1 +1,1 @@
-036365	2024-11-30T10:12:42	fix(store): simplify state machine
+036366	2024-11-30T10:16:24	fix(core): add compat shim
