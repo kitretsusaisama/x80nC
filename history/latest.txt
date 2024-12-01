@@ -1,1 +1,1 @@
-036442	2024-12-01T16:41:29	test(config): fix off-by-one in pagination
+036443	2024-12-01T17:30:53	refactor(api): add guard for stale cursor
