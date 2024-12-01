@@ -1,1 +1,1 @@
-036433	2024-11-30T20:42:00	refactor(docs): batch writes before flush
+036434	2024-12-01T12:59:30	ci(deps): fix race in init order
