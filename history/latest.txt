@@ -1,1 +1,1 @@
-036434	2024-12-01T12:59:30	ci(deps): fix race in init order
+036435	2024-12-01T13:02:57	docs(ui): add integration fixture
