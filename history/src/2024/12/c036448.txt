@@ -1,0 +1,3 @@
+2024-12-01T20:07:44 fix(cli)
+fix(cli): reduce allocation in hot loop
+synthetic commit 36448/60000
