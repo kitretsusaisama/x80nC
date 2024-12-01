@@ -1,1 +1,1 @@
-036438	2024-12-01T15:14:47	feat(core): pin dependency range
+036439	2024-12-01T15:27:15	fix(store): add retry backoff to client
