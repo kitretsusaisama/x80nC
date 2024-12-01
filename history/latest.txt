@@ -1,1 +1,1 @@
-036444	2024-12-01T18:10:36	style(api): add integration fixture
+036445	2024-12-01T18:55:25	style(cli): batch writes before flush
