@@ -1,1 +1,1 @@
-036449	2024-12-01T20:32:55	chore(build): harden path normalisation
+036450	2024-12-01T21:08:22	fix(core): simplify state machine
