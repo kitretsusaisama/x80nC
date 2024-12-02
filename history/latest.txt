@@ -1,1 +1,1 @@
-036518	2024-12-02T19:12:05	chore(cli): replace magic number with constant
+036519	2024-12-02T19:27:43	perf(api): reduce allocation in hot loop
