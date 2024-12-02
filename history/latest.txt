@@ -1,1 +1,1 @@
-036486	2024-12-02T14:37:00	ci(ui): add missing null check
+036487	2024-12-02T14:37:45	docs(docs): extract shared serializer
