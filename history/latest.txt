@@ -1,1 +1,1 @@
-036468	2024-12-02T11:48:01	refactor(build): tighten input validation
+036469	2024-12-02T12:01:34	refactor(core): add timeout to outbound call
