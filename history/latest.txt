@@ -1,1 +1,1 @@
-036459	2024-12-02T10:17:15	ci(build): add missing null check
+036460	2024-12-02T10:20:26	perf(runtime): document error codes
