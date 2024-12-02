@@ -1,1 +1,1 @@
-036454	2024-12-01T22:42:22	fix(cli): add timeout to outbound call
+036455	2024-12-02T09:54:28	chore(build): drop deprecated option alias
