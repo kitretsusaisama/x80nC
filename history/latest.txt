@@ -1,1 +1,1 @@
-036467	2024-12-02T11:38:41	perf(api): document error codes
+036468	2024-12-02T11:48:01	refactor(build): tighten input validation
