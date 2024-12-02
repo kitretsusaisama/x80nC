@@ -1,1 +1,1 @@
-036474	2024-12-02T12:55:39	style(build): tighten input validation
+036475	2024-12-02T13:06:14	fix(build): simplify state machine
