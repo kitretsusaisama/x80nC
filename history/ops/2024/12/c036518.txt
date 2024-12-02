@@ -1,0 +1,3 @@
+2024-12-02T19:12:05 chore(cli)
+chore(cli): replace magic number with constant
+synthetic commit 36518/60000
