@@ -1,1 +1,1 @@
-036472	2024-12-02T12:29:15	docs(config): fix race in init order
+036473	2024-12-02T12:45:07	feat(api): add structured log fields
