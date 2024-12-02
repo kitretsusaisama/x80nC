@@ -1,1 +1,1 @@
-036481	2024-12-02T13:48:33	perf(config): fix incorrect default
+036482	2024-12-02T13:53:01	refactor(core): document error codes
