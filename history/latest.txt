@@ -1,1 +1,1 @@
-036503	2024-12-02T17:07:20	refactor(config): avoid double close
+036504	2024-12-02T17:13:36	style(cli): verify checksum before write
