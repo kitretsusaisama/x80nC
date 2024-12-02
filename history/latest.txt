@@ -1,1 +1,1 @@
-036491	2024-12-02T15:24:21	test(docs): replace magic number with constant
+036492	2024-12-02T15:35:48	ci(cli): drop deprecated option alias
