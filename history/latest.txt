@@ -1,1 +1,1 @@
-036455	2024-12-02T09:54:28	chore(build): drop deprecated option alias
+036456	2024-12-02T09:55:13	fix(cli): stabilise ordering of results
