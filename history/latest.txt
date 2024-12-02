@@ -1,1 +1,1 @@
-036469	2024-12-02T12:01:34	refactor(core): add timeout to outbound call
+036470	2024-12-02T12:04:10	chore(config): shorten critical section
