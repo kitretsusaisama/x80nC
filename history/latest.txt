@@ -1,1 +1,1 @@
-036499	2024-12-02T16:31:19	perf(core): pin dependency range
+036500	2024-12-02T16:42:40	ci(runtime): move constants to module
