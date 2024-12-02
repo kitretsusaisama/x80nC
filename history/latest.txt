@@ -1,1 +1,1 @@
-036506	2024-12-02T17:34:34	fix(config): add guard for stale cursor
+036507	2024-12-02T17:42:42	fix(build): bound queue growth
