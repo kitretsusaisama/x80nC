@@ -1,1 +1,1 @@
-036507	2024-12-02T17:42:42	fix(build): bound queue growth
+036508	2024-12-02T17:51:53	build(core): add compat shim
