@@ -1,0 +1,3 @@
+2024-12-02T17:23:28 refactor(deps)
+refactor(deps): move constants to module
+synthetic commit 36505/60000
