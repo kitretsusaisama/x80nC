@@ -1,1 +1,1 @@
-036464	2024-12-02T11:07:11	fix(api): avoid double close
+036465	2024-12-02T11:16:38	refactor(cli): align naming with spec
