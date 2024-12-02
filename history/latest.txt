@@ -1,1 +1,1 @@
-036496	2024-12-02T16:11:14	docs(cli): bound queue growth
+036497	2024-12-02T16:27:03	refactor(store): add integration fixture
