@@ -1,1 +1,1 @@
-036494	2024-12-02T15:45:21	ci(ui): fix race in init order
+036495	2024-12-02T15:58:39	docs(build): guard against empty payload
