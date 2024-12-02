@@ -1,1 +1,1 @@
-036501	2024-12-02T16:48:13	ci(store): add missing null check
+036502	2024-12-02T17:00:29	feat(runtime): drop deprecated option alias
