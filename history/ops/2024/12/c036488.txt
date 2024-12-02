@@ -1,0 +1,3 @@
+2024-12-02T14:51:10 ci(runtime)
+ci(runtime): make shutdown idempotent
+synthetic commit 36488/60000
