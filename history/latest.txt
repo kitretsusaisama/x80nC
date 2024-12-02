@@ -1,1 +1,1 @@
-036490	2024-12-02T15:09:49	fix(store): add integration fixture
+036491	2024-12-02T15:24:21	test(docs): replace magic number with constant
