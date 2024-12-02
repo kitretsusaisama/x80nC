@@ -1,0 +1,3 @@
+2024-12-02T11:07:11 fix(api)
+fix(api): avoid double close
+synthetic commit 36464/60000
