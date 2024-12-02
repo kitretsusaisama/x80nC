@@ -1,1 +1,1 @@
-036471	2024-12-02T12:16:32	ci(docs): add bench for sort path
+036472	2024-12-02T12:29:15	docs(config): fix race in init order
