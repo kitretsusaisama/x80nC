@@ -1,1 +1,1 @@
-036510	2024-12-02T18:02:10	build(build): avoid double close
+036511	2024-12-02T18:12:35	perf(docs): extract shared serializer
