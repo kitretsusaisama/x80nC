@@ -1,1 +1,1 @@
-036530	2024-12-03T12:09:50	ci(deps): bound queue growth
+036531	2024-12-03T12:31:06	feat(core): move constants to module
