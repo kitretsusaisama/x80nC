@@ -1,1 +1,1 @@
-036523	2024-12-03T09:20:17	perf(docs): replace magic number with constant
+036524	2024-12-03T09:46:38	chore(core): add integration fixture
