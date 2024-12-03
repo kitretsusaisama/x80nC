@@ -1,1 +1,1 @@
-036544	2024-12-03T17:20:19	test(ui): tighten input validation
+036545	2024-12-03T17:39:34	test(ui): add schema version field
