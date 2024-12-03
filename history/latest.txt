@@ -1,1 +1,1 @@
-036557	2024-12-03T20:25:13	build(build): reduce allocation in hot loop
+036558	2024-12-03T20:57:12	perf(docs): surface parse errors early

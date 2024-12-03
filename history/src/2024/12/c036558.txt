@@ -1,0 +1,3 @@
+2024-12-03T20:57:12 perf(docs)
+perf(docs): surface parse errors early
+synthetic commit 36558/60000
