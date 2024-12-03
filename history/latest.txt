@@ -1,1 +1,1 @@
-036533	2024-12-03T12:40:04	test(deps): add compat shim
+036534	2024-12-03T13:13:19	refactor(config): tighten input validation
