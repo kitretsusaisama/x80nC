@@ -1,1 +1,1 @@
-036547	2024-12-03T18:04:04	build(core): add structured log fields
+036548	2024-12-03T18:07:35	docs(config): add retry backoff to client
