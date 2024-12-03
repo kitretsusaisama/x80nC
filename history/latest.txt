@@ -1,1 +1,1 @@
-036531	2024-12-03T12:31:06	feat(core): move constants to module
+036532	2024-12-03T12:37:10	docs(api): replace magic number with constant
