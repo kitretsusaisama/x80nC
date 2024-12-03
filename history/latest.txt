@@ -1,1 +1,1 @@
-036549	2024-12-03T18:40:14	style(store): make shutdown idempotent
+036550	2024-12-03T19:12:28	docs(cli): add compat shim
