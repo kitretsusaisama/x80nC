@@ -1,1 +1,1 @@
-036537	2024-12-03T14:31:36	fix(deps): document migration steps
+036538	2024-12-03T15:00:27	test(docs): add schema version field
