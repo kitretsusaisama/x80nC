@@ -1,1 +1,1 @@
-036546	2024-12-03T17:56:19	ci(api): clean up unused imports
+036547	2024-12-03T18:04:04	build(core): add structured log fields
