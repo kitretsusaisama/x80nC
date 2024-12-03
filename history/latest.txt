@@ -1,1 +1,1 @@
-036534	2024-12-03T13:13:19	refactor(config): tighten input validation
+036535	2024-12-03T13:41:47	style(store): guard against empty payload
