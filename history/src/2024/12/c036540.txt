@@ -1,0 +1,3 @@
+2024-12-03T15:23:23 perf(api)
+perf(api): normalise unicode input
+synthetic commit 36540/60000
