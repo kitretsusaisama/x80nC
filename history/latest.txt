@@ -1,1 +1,1 @@
-036566	2024-12-04T17:42:08	perf(config): guard against empty payload
+036567	2024-12-04T19:34:48	perf(docs): fix incorrect default
