@@ -1,1 +1,1 @@
-036579	2024-12-05T11:06:08	docs(api): drop deprecated option alias
+036580	2024-12-05T11:09:41	style(docs): add structured log fields
