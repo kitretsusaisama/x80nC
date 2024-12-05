@@ -1,1 +1,1 @@
-036583	2024-12-05T11:28:01	fix(docs): extract shared serializer
+036584	2024-12-05T11:39:03	perf(ui): bound queue growth
