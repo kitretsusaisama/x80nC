@@ -1,1 +1,1 @@
-036596	2024-12-05T12:57:58	perf(cli): reduce allocation in hot loop
+036597	2024-12-05T13:02:35	perf(ui): add guard for stale cursor
