@@ -1,1 +1,1 @@
-036611	2024-12-05T14:29:36	ci(build): make shutdown idempotent
+036612	2024-12-05T14:40:04	perf(build): batch writes before flush
