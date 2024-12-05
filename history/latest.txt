@@ -1,1 +1,1 @@
-036567	2024-12-04T19:34:48	perf(docs): fix incorrect default
+036568	2024-12-05T09:47:27	fix(config): make shutdown idempotent
