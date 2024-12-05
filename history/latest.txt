@@ -1,1 +1,1 @@
-036594	2024-12-05T12:39:15	feat(docs): guard against empty payload
+036595	2024-12-05T12:45:35	perf(store): stabilise ordering of results
