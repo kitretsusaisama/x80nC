@@ -1,1 +1,1 @@
-036637	2024-12-05T17:25:47	fix(config): avoid double close
+036638	2024-12-05T17:29:25	refactor(build): normalise unicode input
