@@ -1,1 +1,1 @@
-036599	2024-12-05T13:12:34	docs(core): guard against empty payload
+036600	2024-12-05T13:23:49	chore(cli): add integration fixture
