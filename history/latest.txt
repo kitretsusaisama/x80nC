@@ -1,1 +1,1 @@
-036568	2024-12-05T09:47:27	fix(config): make shutdown idempotent
+036569	2024-12-05T09:52:46	fix(store): add retry backoff to client
