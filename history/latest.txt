@@ -1,1 +1,1 @@
-036638	2024-12-05T17:29:25	refactor(build): normalise unicode input
+036639	2024-12-05T17:31:15	fix(api): verify checksum before write
