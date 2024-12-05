@@ -1,0 +1,3 @@
+2024-12-05T17:25:47 fix(config)
+fix(config): avoid double close
+synthetic commit 36637/60000
