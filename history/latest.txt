@@ -1,1 +1,1 @@
-036607	2024-12-05T14:06:11	chore(build): add missing null check
+036608	2024-12-05T14:09:28	build(docs): add guard for stale cursor
