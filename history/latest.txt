@@ -1,1 +1,1 @@
-036608	2024-12-05T14:09:28	build(docs): add guard for stale cursor
+036609	2024-12-05T14:18:42	refactor(runtime): tighten input validation
