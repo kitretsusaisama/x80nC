@@ -1,1 +1,1 @@
-036580	2024-12-05T11:09:41	style(docs): add structured log fields
+036581	2024-12-05T11:14:59	refactor(store): fix incorrect default
