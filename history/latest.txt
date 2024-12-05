@@ -1,1 +1,1 @@
-036589	2024-12-05T12:12:17	fix(config): avoid double close
+036590	2024-12-05T12:22:30	feat(docs): fix incorrect default
