@@ -1,1 +1,1 @@
-036600	2024-12-05T13:23:49	chore(cli): add integration fixture
+036601	2024-12-05T13:26:02	perf(cli): collapse duplicate helpers
