@@ -1,1 +1,1 @@
-036614	2024-12-05T14:53:31	fix(config): simplify state machine
+036615	2024-12-05T15:04:26	perf(store): fix incorrect default
