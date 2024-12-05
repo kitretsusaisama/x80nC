@@ -1,1 +1,1 @@
-036615	2024-12-05T15:04:26	perf(store): fix incorrect default
+036616	2024-12-05T15:08:58	feat(runtime): drop deprecated option alias
