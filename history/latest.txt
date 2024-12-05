@@ -1,1 +1,1 @@
-036610	2024-12-05T14:27:33	test(api): drop deprecated option alias
+036611	2024-12-05T14:29:36	ci(build): make shutdown idempotent
