@@ -1,1 +1,1 @@
-036569	2024-12-05T09:52:46	fix(store): add retry backoff to client
+036570	2024-12-05T10:04:10	ci(cli): align naming with spec
