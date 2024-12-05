@@ -1,1 +1,1 @@
-036576	2024-12-05T10:44:22	fix(docs): fix incorrect default
+036577	2024-12-05T10:51:12	style(cli): extract shared serializer
