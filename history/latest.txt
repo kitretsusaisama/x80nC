@@ -1,1 +1,1 @@
-036625	2024-12-05T16:18:46	chore(cli): add integration fixture
+036626	2024-12-05T16:19:57	ci(cli): fix incorrect default
