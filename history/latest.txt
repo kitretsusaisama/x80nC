@@ -1,1 +1,1 @@
-036573	2024-12-05T10:19:42	test(config): split loader from parser
+036574	2024-12-05T10:25:01	chore(build): cache resolved config
