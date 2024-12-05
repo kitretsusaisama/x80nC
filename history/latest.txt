@@ -1,1 +1,1 @@
-036574	2024-12-05T10:25:01	chore(build): cache resolved config
+036575	2024-12-05T10:36:59	refactor(config): replace magic number with constant
