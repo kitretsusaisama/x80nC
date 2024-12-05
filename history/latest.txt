@@ -1,1 +1,1 @@
-036585	2024-12-05T11:40:16	refactor(api): align naming with spec
+036586	2024-12-05T11:52:08	refactor(config): batch writes before flush
