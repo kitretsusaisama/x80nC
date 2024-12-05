@@ -1,1 +1,1 @@
-036597	2024-12-05T13:02:35	perf(ui): add guard for stale cursor
+036598	2024-12-05T13:10:07	build(cli): drop deprecated option alias
