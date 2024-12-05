@@ -1,1 +1,1 @@
-036598	2024-12-05T13:10:07	build(cli): drop deprecated option alias
+036599	2024-12-05T13:12:34	docs(core): guard against empty payload
