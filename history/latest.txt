@@ -1,1 +1,1 @@
-036635	2024-12-05T17:17:08	refactor(api): surface parse errors early
+036636	2024-12-05T17:23:52	style(deps): extract shared serializer
