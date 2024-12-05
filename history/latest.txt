@@ -1,1 +1,1 @@
-036578	2024-12-05T11:02:44	feat(docs): reduce allocation in hot loop
+036579	2024-12-05T11:06:08	docs(api): drop deprecated option alias
