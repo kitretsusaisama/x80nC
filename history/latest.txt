@@ -1,1 +1,1 @@
-036621	2024-12-05T15:47:00	style(ui): pin dependency range
+036622	2024-12-05T15:55:16	refactor(api): make shutdown idempotent
