@@ -1,1 +1,1 @@
-036662	2024-12-06T17:57:24	feat(config): guard against empty payload
+036663	2024-12-06T18:22:47	ci(ui): add compat shim
