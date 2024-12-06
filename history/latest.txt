@@ -1,1 +1,1 @@
-036646	2024-12-06T14:10:49	chore(cli): drop deprecated option alias
+036647	2024-12-06T14:36:25	chore(build): avoid double close
