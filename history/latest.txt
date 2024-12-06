@@ -1,1 +1,1 @@
-036645	2024-12-06T13:54:57	perf(cli): harden path normalisation
+036646	2024-12-06T14:10:49	chore(cli): drop deprecated option alias
