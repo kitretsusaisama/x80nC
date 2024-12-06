@@ -1,1 +1,1 @@
-036650	2024-12-06T15:21:54	style(store): shorten critical section
+036651	2024-12-06T15:27:01	ci(store): fix incorrect default
