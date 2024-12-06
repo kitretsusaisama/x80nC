@@ -1,1 +1,1 @@
-036640	2024-12-06T12:22:40	test(core): replace magic number with constant
+036641	2024-12-06T12:29:10	perf(ui): reduce allocation in hot loop
