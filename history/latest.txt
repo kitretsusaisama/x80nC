@@ -1,1 +1,1 @@
-036644	2024-12-06T13:45:24	docs(core): avoid double close
+036645	2024-12-06T13:54:57	perf(cli): harden path normalisation
