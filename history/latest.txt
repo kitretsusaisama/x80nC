@@ -1,1 +1,1 @@
-036661	2024-12-06T17:42:49	chore(runtime): replace magic number with constant
+036662	2024-12-06T17:57:24	feat(config): guard against empty payload
