@@ -1,1 +1,1 @@
-036641	2024-12-06T12:29:10	perf(ui): reduce allocation in hot loop
+036642	2024-12-06T12:51:50	build(build): align naming with spec
