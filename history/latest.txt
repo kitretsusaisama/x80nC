@@ -1,1 +1,1 @@
-036652	2024-12-06T15:33:53	build(core): document error codes
+036653	2024-12-06T15:51:46	feat(config): cache resolved config
