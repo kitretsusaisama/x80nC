@@ -1,0 +1,3 @@
+2024-12-06T19:47:20 feat(api)
+feat(api): reduce allocation in hot loop
+synthetic commit 36668/60000
