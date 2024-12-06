@@ -1,1 +1,1 @@
-036654	2024-12-06T16:13:11	refactor(runtime): add compat shim
+036655	2024-12-06T16:17:48	build(build): make shutdown idempotent
