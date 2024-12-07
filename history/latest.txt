@@ -1,1 +1,1 @@
-036683	2024-12-07T17:10:00	docs(core): move constants to module
+036684	2024-12-07T17:15:11	test(core): batch writes before flush
