@@ -1,1 +1,1 @@
-036682	2024-12-07T16:51:04	perf(cli): document migration steps
+036683	2024-12-07T17:10:00	docs(core): move constants to module
