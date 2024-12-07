@@ -1,1 +1,1 @@
-036673	2024-12-07T12:08:02	perf(cli): simplify state machine
+036674	2024-12-07T12:52:00	chore(core): add guard for stale cursor
