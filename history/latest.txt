@@ -1,1 +1,1 @@
-036674	2024-12-07T12:52:00	chore(core): add guard for stale cursor
+036675	2024-12-07T13:35:59	style(build): add schema version field
