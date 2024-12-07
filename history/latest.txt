@@ -1,1 +1,1 @@
-036679	2024-12-07T15:30:51	test(core): replace magic number with constant
+036680	2024-12-07T15:53:09	docs(config): add schema version field
