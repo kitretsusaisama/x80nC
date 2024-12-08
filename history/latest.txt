@@ -1,1 +1,1 @@
-036718	2024-12-08T15:15:07	feat(build): fix incorrect default
+036719	2024-12-08T15:26:12	feat(cli): replace magic number with constant
