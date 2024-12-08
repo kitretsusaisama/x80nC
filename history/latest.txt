@@ -1,1 +1,1 @@
-036712	2024-12-08T14:13:09	build(ui): document migration steps
+036713	2024-12-08T14:29:29	refactor(cli): align naming with spec
