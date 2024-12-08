@@ -1,1 +1,1 @@
-036731	2024-12-08T17:23:31	docs(store): surface parse errors early
+036732	2024-12-08T17:38:39	perf(deps): normalise unicode input
