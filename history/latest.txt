@@ -1,1 +1,1 @@
-036704	2024-12-08T13:10:23	refactor(build): pin dependency range
+036705	2024-12-08T13:26:35	fix(cli): reduce allocation in hot loop
