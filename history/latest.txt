@@ -1,1 +1,1 @@
-036728	2024-12-08T16:56:14	ci(docs): verify checksum before write
+036729	2024-12-08T17:02:32	ci(api): avoid double close
