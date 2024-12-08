@@ -1,1 +1,1 @@
-036725	2024-12-08T16:32:30	docs(build): harden path normalisation
+036726	2024-12-08T16:47:39	refactor(config): verify checksum before write
