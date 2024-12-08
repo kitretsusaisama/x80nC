@@ -1,1 +1,1 @@
-036705	2024-12-08T13:26:35	fix(cli): reduce allocation in hot loop
+036706	2024-12-08T13:34:10	style(cli): guard against empty payload
