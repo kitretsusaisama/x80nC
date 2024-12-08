@@ -1,1 +1,1 @@
-036715	2024-12-08T14:51:48	refactor(cli): fix off-by-one in pagination
+036716	2024-12-08T14:55:19	docs(ui): simplify state machine
