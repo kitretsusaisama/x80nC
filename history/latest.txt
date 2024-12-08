@@ -1,1 +1,1 @@
-036706	2024-12-08T13:34:10	style(cli): guard against empty payload
+036707	2024-12-08T13:39:11	chore(build): verify checksum before write
