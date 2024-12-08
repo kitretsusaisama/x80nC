@@ -1,1 +1,1 @@
-036746	2024-12-08T19:37:00	fix(build): add retry backoff to client
+036747	2024-12-08T19:47:24	refactor(docs): make shutdown idempotent
