@@ -1,1 +1,1 @@
-036707	2024-12-08T13:39:11	chore(build): verify checksum before write
+036708	2024-12-08T13:42:23	test(config): normalise unicode input
