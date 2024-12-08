@@ -1,1 +1,1 @@
-036716	2024-12-08T14:55:19	docs(ui): simplify state machine
+036717	2024-12-08T14:58:05	test(core): reduce allocation in hot loop
