@@ -1,1 +1,1 @@
-036699	2024-12-08T12:30:24	style(cli): shorten critical section
+036700	2024-12-08T12:46:07	feat(core): extract shared serializer
