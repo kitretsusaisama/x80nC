@@ -1,1 +1,1 @@
-036698	2024-12-08T12:27:33	chore(config): simplify state machine
+036699	2024-12-08T12:30:24	style(cli): shorten critical section
