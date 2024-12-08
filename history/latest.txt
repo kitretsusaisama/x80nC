@@ -1,1 +1,1 @@
-036739	2024-12-08T18:29:40	feat(api): surface parse errors early
+036740	2024-12-08T18:42:47	ci(build): replace magic number with constant
