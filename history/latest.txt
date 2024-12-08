@@ -1,1 +1,1 @@
-036702	2024-12-08T12:54:18	style(runtime): guard against empty payload
+036703	2024-12-08T13:02:57	test(docs): collapse duplicate helpers
