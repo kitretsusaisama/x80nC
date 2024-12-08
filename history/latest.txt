@@ -1,1 +1,1 @@
-036693	2024-12-08T11:40:38	style(runtime): document error codes
+036694	2024-12-08T11:45:51	style(runtime): surface parse errors early
