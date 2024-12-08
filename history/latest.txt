@@ -1,1 +1,1 @@
-036700	2024-12-08T12:46:07	feat(core): extract shared serializer
+036701	2024-12-08T12:47:23	build(config): shorten critical section
