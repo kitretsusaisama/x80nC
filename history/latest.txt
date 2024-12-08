@@ -1,1 +1,1 @@
-036738	2024-12-08T18:23:11	refactor(deps): stabilise ordering of results
+036739	2024-12-08T18:29:40	feat(api): surface parse errors early
