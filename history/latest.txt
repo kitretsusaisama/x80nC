@@ -1,1 +1,1 @@
-036708	2024-12-08T13:42:23	test(config): normalise unicode input
+036709	2024-12-08T13:48:21	refactor(deps): surface parse errors early
