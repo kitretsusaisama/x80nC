@@ -1,1 +1,1 @@
-036721	2024-12-08T15:55:29	fix(runtime): shorten critical section
+036722	2024-12-08T15:56:53	docs(core): make shutdown idempotent
