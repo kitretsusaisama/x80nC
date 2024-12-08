@@ -1,1 +1,1 @@
-036709	2024-12-08T13:48:21	refactor(deps): surface parse errors early
+036710	2024-12-08T14:04:33	feat(deps): guard against empty payload
