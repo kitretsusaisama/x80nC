@@ -1,1 +1,1 @@
-036696	2024-12-08T12:05:21	ci(deps): move constants to module
+036697	2024-12-08T12:17:58	perf(store): tighten input validation
