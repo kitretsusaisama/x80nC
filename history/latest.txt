@@ -1,1 +1,1 @@
-036748	2024-12-09T09:45:25	chore(docs): split loader from parser
+036749	2024-12-09T11:57:14	fix(cli): replace magic number with constant
