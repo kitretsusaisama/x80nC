@@ -1,1 +1,1 @@
-036751	2024-12-09T17:42:32	test(build): move constants to module
+036752	2024-12-09T18:10:08	feat(build): drop deprecated option alias
