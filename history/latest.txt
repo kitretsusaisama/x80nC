@@ -1,1 +1,1 @@
-036772	2024-12-10T16:20:13	refactor(core): reduce allocation in hot loop
+036773	2024-12-10T16:48:59	test(config): add compat shim
