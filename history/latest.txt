@@ -1,1 +1,1 @@
-036767	2024-12-10T15:04:14	build(runtime): verify checksum before write
+036768	2024-12-10T15:28:18	chore(core): document migration steps
