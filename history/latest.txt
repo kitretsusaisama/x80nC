@@ -1,1 +1,1 @@
-036774	2024-12-10T17:16:59	perf(docs): normalise unicode input
+036775	2024-12-10T17:31:28	feat(ui): fix incorrect default
