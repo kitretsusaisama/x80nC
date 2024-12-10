@@ -1,1 +1,1 @@
-036758	2024-12-10T12:45:28	ci(ui): guard against empty payload
+036759	2024-12-10T13:15:08	style(store): simplify state machine
