@@ -1,1 +1,1 @@
-036766	2024-12-10T14:54:48	chore(cli): cache resolved config
+036767	2024-12-10T15:04:14	build(runtime): verify checksum before write
