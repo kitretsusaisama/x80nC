@@ -1,1 +1,1 @@
-036771	2024-12-10T16:17:36	ci(deps): shorten critical section
+036772	2024-12-10T16:20:13	refactor(core): reduce allocation in hot loop
