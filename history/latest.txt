@@ -1,1 +1,1 @@
-036762	2024-12-10T13:44:25	docs(docs): fix race in init order
+036763	2024-12-10T14:14:10	perf(runtime): cache resolved config
