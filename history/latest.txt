@@ -1,1 +1,1 @@
-036770	2024-12-10T16:03:50	build(core): add timeout to outbound call
+036771	2024-12-10T16:17:36	ci(deps): shorten critical section
