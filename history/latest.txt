@@ -1,1 +1,1 @@
-036782	2024-12-11T09:08:15	refactor(api): replace magic number with constant
+036783	2024-12-11T10:45:58	refactor(docs): collapse duplicate helpers
