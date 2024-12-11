@@ -1,1 +1,1 @@
-036786	2024-12-11T15:51:01	refactor(ui): add compat shim
+036787	2024-12-11T19:26:03	chore(ui): harden path normalisation
