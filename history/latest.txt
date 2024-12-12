@@ -1,1 +1,1 @@
-036795	2024-12-12T13:56:26	docs(cli): replace magic number with constant
+036796	2024-12-12T14:36:16	refactor(deps): shorten critical section
