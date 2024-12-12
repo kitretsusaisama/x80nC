@@ -1,1 +1,1 @@
-036809	2024-12-12T18:21:35	feat(core): replace magic number with constant
+036810	2024-12-12T18:48:05	style(store): make shutdown idempotent
