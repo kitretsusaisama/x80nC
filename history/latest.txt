@@ -1,1 +1,1 @@
-036802	2024-12-12T16:23:37	docs(ui): shorten critical section
+036803	2024-12-12T16:35:00	refactor(deps): add compat shim
