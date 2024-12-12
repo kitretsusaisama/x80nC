@@ -1,0 +1,3 @@
+2024-12-12T13:24:15 feat(api)
+feat(api): verify checksum before write
+synthetic commit 36793/60000
