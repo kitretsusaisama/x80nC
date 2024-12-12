@@ -1,1 +1,1 @@
-036805	2024-12-12T16:51:18	perf(config): replace magic number with constant
+036806	2024-12-12T17:21:47	fix(runtime): move constants to module
