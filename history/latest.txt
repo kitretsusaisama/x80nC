@@ -1,1 +1,1 @@
-036807	2024-12-12T17:33:17	test(api): batch writes before flush
+036808	2024-12-12T17:55:52	docs(api): bound queue growth
