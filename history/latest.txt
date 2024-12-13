@@ -1,1 +1,1 @@
-036817	2024-12-13T15:43:58	refactor(deps): extract shared serializer
+036818	2024-12-13T16:53:00	docs(config): split loader from parser
