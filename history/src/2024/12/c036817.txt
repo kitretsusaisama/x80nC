@@ -1,0 +1,3 @@
+2024-12-13T15:43:58 refactor(deps)
+refactor(deps): extract shared serializer
+synthetic commit 36817/60000
