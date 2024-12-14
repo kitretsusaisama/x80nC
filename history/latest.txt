@@ -1,1 +1,1 @@
-036821	2024-12-14T09:55:33	ci(ui): add structured log fields
+036822	2024-12-14T10:08:31	perf(api): split loader from parser
