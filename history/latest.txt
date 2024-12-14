@@ -1,1 +1,1 @@
-036894	2024-12-14T20:35:37	refactor(config): move constants to module
+036895	2024-12-14T20:40:20	chore(ui): drop deprecated option alias
