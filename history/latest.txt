@@ -1,1 +1,1 @@
-036858	2024-12-14T14:42:25	feat(store): cache resolved config
+036859	2024-12-14T14:44:05	perf(runtime): reduce allocation in hot loop
