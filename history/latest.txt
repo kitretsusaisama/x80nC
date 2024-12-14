@@ -1,1 +1,1 @@
-036820	2024-12-14T09:48:08	fix(api): fix off-by-one in pagination
+036821	2024-12-14T09:55:33	ci(ui): add structured log fields
