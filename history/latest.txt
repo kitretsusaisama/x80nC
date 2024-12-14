@@ -1,1 +1,1 @@
-036884	2024-12-14T18:45:54	test(deps): pin dependency range
+036885	2024-12-14T18:52:05	perf(core): move constants to module
