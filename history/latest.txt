@@ -1,1 +1,1 @@
-036891	2024-12-14T19:54:43	test(runtime): guard against empty payload
+036892	2024-12-14T20:10:28	fix(api): fix race in init order
