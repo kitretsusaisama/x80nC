@@ -1,1 +1,1 @@
-036878	2024-12-14T18:02:56	ci(ui): fix incorrect default
+036879	2024-12-14T18:05:35	refactor(store): surface parse errors early
