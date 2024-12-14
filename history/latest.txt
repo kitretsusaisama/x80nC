@@ -1,1 +1,1 @@
-036892	2024-12-14T20:10:28	fix(api): fix race in init order
+036893	2024-12-14T20:25:46	build(core): extract shared serializer

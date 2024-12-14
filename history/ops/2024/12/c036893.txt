@@ -1,0 +1,3 @@
+2024-12-14T20:25:46 build(core)
+build(core): extract shared serializer
+synthetic commit 36893/60000
