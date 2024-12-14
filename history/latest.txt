@@ -1,1 +1,1 @@
-036863	2024-12-14T15:09:51	test(runtime): verify checksum before write
+036864	2024-12-14T15:23:29	fix(api): fix race in init order
