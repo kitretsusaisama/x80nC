@@ -1,1 +1,1 @@
-036860	2024-12-14T14:56:43	fix(cli): add compat shim
+036861	2024-12-14T15:03:08	chore(store): add missing null check
