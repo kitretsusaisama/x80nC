@@ -1,1 +1,1 @@
-036824	2024-12-14T10:19:35	refactor(cli): document error codes
+036825	2024-12-14T10:22:39	refactor(deps): move constants to module
