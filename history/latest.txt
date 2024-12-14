@@ -1,1 +1,1 @@
-036872	2024-12-14T17:10:58	perf(ui): document migration steps
+036873	2024-12-14T17:24:44	test(build): replace magic number with constant
