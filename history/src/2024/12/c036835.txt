@@ -1,0 +1,3 @@
+2024-12-14T11:55:02 feat(build)
+feat(build): batch writes before flush
+synthetic commit 36835/60000
