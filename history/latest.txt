@@ -1,1 +1,1 @@
-036831	2024-12-14T11:24:37	perf(api): replace magic number with constant
+036832	2024-12-14T11:28:51	perf(config): drop deprecated option alias
