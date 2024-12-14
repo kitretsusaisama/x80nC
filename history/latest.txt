@@ -1,1 +1,1 @@
-036828	2024-12-14T10:49:26	test(store): document error codes
+036829	2024-12-14T11:06:34	feat(cli): move constants to module
