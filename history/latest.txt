@@ -1,1 +1,1 @@
-036873	2024-12-14T17:24:44	test(build): replace magic number with constant
+036874	2024-12-14T17:40:26	style(api): reduce allocation in hot loop
