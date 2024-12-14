@@ -1,1 +1,1 @@
-036886	2024-12-14T19:05:00	style(build): surface parse errors early
+036887	2024-12-14T19:20:57	fix(core): avoid double close

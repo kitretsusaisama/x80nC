@@ -1,0 +1,3 @@
+2024-12-14T19:20:57 fix(core)
+fix(core): avoid double close
+synthetic commit 36887/60000
