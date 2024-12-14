@@ -1,1 +1,1 @@
-036880	2024-12-14T18:22:10	style(deps): add regression test for parser
+036881	2024-12-14T18:28:06	style(runtime): reduce allocation in hot loop
