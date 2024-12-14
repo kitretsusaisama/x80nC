@@ -1,1 +1,1 @@
-036840	2024-12-14T12:33:51	perf(runtime): remove dead branch
+036841	2024-12-14T12:39:52	perf(api): make shutdown idempotent
