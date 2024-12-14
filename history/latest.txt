@@ -1,1 +1,1 @@
-036853	2024-12-14T14:04:57	build(config): add structured log fields
+036854	2024-12-14T14:07:33	fix(build): add integration fixture
