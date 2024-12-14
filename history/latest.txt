@@ -1,1 +1,1 @@
-036852	2024-12-14T13:59:28	perf(build): batch writes before flush
+036853	2024-12-14T14:04:57	build(config): add structured log fields
