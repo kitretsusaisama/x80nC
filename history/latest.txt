@@ -1,1 +1,1 @@
-036833	2024-12-14T11:32:51	ci(runtime): make shutdown idempotent
+036834	2024-12-14T11:40:01	refactor(core): move constants to module
