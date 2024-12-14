@@ -1,1 +1,1 @@
-036826	2024-12-14T10:29:54	build(deps): normalise unicode input
+036827	2024-12-14T10:41:40	test(config): surface parse errors early
