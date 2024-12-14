@@ -1,1 +1,1 @@
-036838	2024-12-14T12:20:12	test(build): bound queue growth
+036839	2024-12-14T12:23:44	refactor(config): fix race in init order
