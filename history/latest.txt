@@ -1,1 +1,1 @@
-036823	2024-12-14T10:11:11	chore(docs): tighten input validation
+036824	2024-12-14T10:19:35	refactor(cli): document error codes
