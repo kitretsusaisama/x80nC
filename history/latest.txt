@@ -1,1 +1,1 @@
-036905	2024-12-15T14:26:04	build(store): fix incorrect default
+036906	2024-12-15T16:13:29	chore(deps): avoid double close
