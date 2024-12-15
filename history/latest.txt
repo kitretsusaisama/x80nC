@@ -1,1 +1,1 @@
-036906	2024-12-15T16:13:29	chore(deps): avoid double close
+036907	2024-12-15T18:16:22	test(config): simplify state machine
