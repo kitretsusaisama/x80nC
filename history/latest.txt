@@ -1,1 +1,1 @@
-036907	2024-12-15T18:16:22	test(config): simplify state machine
+036908	2024-12-15T18:23:52	ci(deps): fix incorrect default
