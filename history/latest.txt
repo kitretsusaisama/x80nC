@@ -1,1 +1,1 @@
-036921	2024-12-16T14:54:14	perf(runtime): shorten critical section
+036922	2024-12-16T15:13:07	build(core): document error codes
