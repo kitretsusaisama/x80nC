@@ -1,1 +1,1 @@
-036943	2024-12-16T19:28:18	chore(core): add structured log fields
+036944	2024-12-16T19:33:22	test(config): add compat shim
