@@ -1,1 +1,1 @@
-036958	2024-12-16T21:52:38	feat(docs): fix race in init order
+036959	2024-12-16T22:05:04	ci(api): move constants to module
