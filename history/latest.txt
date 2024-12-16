@@ -1,1 +1,1 @@
-036950	2024-12-16T20:30:22	ci(config): avoid double close
+036951	2024-12-16T20:49:58	feat(config): guard against empty payload
