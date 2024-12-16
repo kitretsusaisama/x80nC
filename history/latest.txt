@@ -1,1 +1,1 @@
-036920	2024-12-16T14:46:26	perf(docs): batch writes before flush
+036921	2024-12-16T14:54:14	perf(runtime): shorten critical section
