@@ -1,1 +1,1 @@
-036952	2024-12-16T21:03:22	ci(docs): add guard for stale cursor
+036953	2024-12-16T21:14:25	style(deps): add schema version field
