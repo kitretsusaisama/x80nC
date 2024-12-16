@@ -1,1 +1,1 @@
-036930	2024-12-16T16:32:04	feat(docs): surface parse errors early
+036931	2024-12-16T16:43:41	docs(runtime): cache resolved config
