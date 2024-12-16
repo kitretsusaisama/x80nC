@@ -1,1 +1,1 @@
-036942	2024-12-16T19:17:41	fix(store): make shutdown idempotent
+036943	2024-12-16T19:28:18	chore(core): add structured log fields
