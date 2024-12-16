@@ -1,1 +1,1 @@
-036911	2024-12-16T13:35:36	docs(config): align naming with spec
+036912	2024-12-16T13:47:24	docs(config): add timeout to outbound call
