@@ -1,1 +1,1 @@
-036934	2024-12-16T17:22:52	perf(cli): split loader from parser
+036935	2024-12-16T17:42:17	fix(runtime): cache resolved config
