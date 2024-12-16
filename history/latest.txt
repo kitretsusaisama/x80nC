@@ -1,1 +1,1 @@
-036941	2024-12-16T19:10:04	test(cli): align naming with spec
+036942	2024-12-16T19:17:41	fix(store): make shutdown idempotent
