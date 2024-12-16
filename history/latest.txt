@@ -1,1 +1,1 @@
-036936	2024-12-16T17:50:16	chore(api): batch writes before flush
+036937	2024-12-16T18:08:08	feat(api): reduce allocation in hot loop
