@@ -1,1 +1,1 @@
-036923	2024-12-16T15:18:26	perf(config): add missing null check
+036924	2024-12-16T15:36:43	build(core): normalise unicode input
