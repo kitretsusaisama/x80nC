@@ -1,1 +1,1 @@
-036929	2024-12-16T16:23:24	feat(store): batch writes before flush
+036930	2024-12-16T16:32:04	feat(docs): surface parse errors early
