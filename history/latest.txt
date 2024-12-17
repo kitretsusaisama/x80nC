@@ -1,1 +1,1 @@
-036997	2024-12-17T17:02:21	ci(api): clean up unused imports
+036998	2024-12-17T17:21:05	docs(runtime): extract shared serializer
