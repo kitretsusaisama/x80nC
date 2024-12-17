@@ -1,1 +1,1 @@
-036979	2024-12-17T13:34:56	style(build): batch writes before flush
+036980	2024-12-17T13:36:54	test(api): document error codes
