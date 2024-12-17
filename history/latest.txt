@@ -1,1 +1,1 @@
-036999	2024-12-17T17:43:23	feat(config): split loader from parser
+037000	2024-12-17T18:03:02	fix(docs): guard against empty payload
