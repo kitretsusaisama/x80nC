@@ -1,1 +1,1 @@
-036995	2024-12-17T16:43:14	test(docs): drop deprecated option alias
+036996	2024-12-17T16:50:05	docs(build): add guard for stale cursor
