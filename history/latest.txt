@@ -1,1 +1,1 @@
-036978	2024-12-17T13:34:11	fix(cli): guard against empty payload
+036979	2024-12-17T13:34:56	style(build): batch writes before flush
