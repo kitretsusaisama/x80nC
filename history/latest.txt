@@ -1,1 +1,1 @@
-036974	2024-12-17T12:37:21	fix(build): add integration fixture
+036975	2024-12-17T12:42:10	test(api): verify checksum before write
