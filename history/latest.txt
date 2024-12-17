@@ -1,1 +1,1 @@
-036967	2024-12-17T11:26:23	test(runtime): extract shared serializer
+036968	2024-12-17T11:35:10	refactor(runtime): align naming with spec
