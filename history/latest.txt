@@ -1,1 +1,1 @@
-036972	2024-12-17T12:19:56	feat(build): make shutdown idempotent
+036973	2024-12-17T12:28:22	feat(ui): batch writes before flush
