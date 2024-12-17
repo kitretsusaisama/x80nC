@@ -1,1 +1,1 @@
-036973	2024-12-17T12:28:22	feat(ui): batch writes before flush
+036974	2024-12-17T12:37:21	fix(build): add integration fixture
