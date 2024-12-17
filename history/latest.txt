@@ -1,1 +1,1 @@
-036976	2024-12-17T13:01:32	feat(cli): reduce allocation in hot loop
+036977	2024-12-17T13:22:07	refactor(config): move constants to module
