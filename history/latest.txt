@@ -1,1 +1,1 @@
-036988	2024-12-17T15:17:27	perf(build): add structured log fields
+036989	2024-12-17T15:28:12	ci(deps): reduce allocation in hot loop
