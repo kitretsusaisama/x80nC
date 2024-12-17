@@ -1,1 +1,1 @@
-036992	2024-12-17T16:00:47	build(deps): fix incorrect default
+036993	2024-12-17T16:04:18	feat(cli): avoid double close

@@ -1,0 +1,3 @@
+2024-12-17T16:04:18 feat(cli)
+feat(cli): avoid double close
+synthetic commit 36993/60000
