@@ -1,1 +1,1 @@
-037044	2024-12-18T16:38:59	docs(docs): avoid double close
+037045	2024-12-18T16:56:55	docs(runtime): add compat shim
