@@ -1,1 +1,1 @@
-037048	2024-12-18T17:23:25	perf(docs): fix race in init order
+037049	2024-12-18T17:24:18	chore(deps): make shutdown idempotent
