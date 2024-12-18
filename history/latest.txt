@@ -1,1 +1,1 @@
-037011	2024-12-18T11:25:46	perf(store): bound queue growth
+037012	2024-12-18T11:28:52	ci(api): shorten critical section
