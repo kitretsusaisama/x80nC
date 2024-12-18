@@ -1,1 +1,1 @@
-037010	2024-12-18T11:18:01	refactor(cli): extract shared serializer
+037011	2024-12-18T11:25:46	perf(store): bound queue growth
