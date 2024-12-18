@@ -1,1 +1,1 @@
-037051	2024-12-18T17:54:33	fix(ui): tighten input validation
+037052	2024-12-18T18:05:25	chore(core): add missing null check
