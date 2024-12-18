@@ -1,0 +1,3 @@
+2024-12-18T13:25:50 refactor(cli)
+refactor(cli): replace magic number with constant
+synthetic commit 37028/60000

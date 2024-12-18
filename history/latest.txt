@@ -1,1 +1,1 @@
-037027	2024-12-18T13:17:51	style(config): stabilise ordering of results
+037028	2024-12-18T13:25:50	refactor(cli): replace magic number with constant
