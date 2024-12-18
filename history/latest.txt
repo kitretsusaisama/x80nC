@@ -1,1 +1,1 @@
-037030	2024-12-18T13:49:31	build(docs): verify checksum before write
+037031	2024-12-18T13:51:01	fix(api): fix incorrect default
