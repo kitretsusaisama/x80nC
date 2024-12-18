@@ -1,1 +1,1 @@
-037052	2024-12-18T18:05:25	chore(core): add missing null check
+037053	2024-12-18T18:23:45	style(core): pin dependency range
