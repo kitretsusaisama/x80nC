@@ -1,1 +1,1 @@
-037035	2024-12-18T14:33:39	test(core): bound queue growth
+037036	2024-12-18T14:44:39	feat(deps): add structured log fields
