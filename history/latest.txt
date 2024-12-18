@@ -1,1 +1,1 @@
-037007	2024-12-18T10:35:30	chore(ui): simplify state machine
+037008	2024-12-18T10:47:06	ci(runtime): cache resolved config
