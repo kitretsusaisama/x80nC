@@ -1,1 +1,1 @@
-037036	2024-12-18T14:44:39	feat(deps): add structured log fields
+037037	2024-12-18T15:01:28	chore(cli): fix off-by-one in pagination

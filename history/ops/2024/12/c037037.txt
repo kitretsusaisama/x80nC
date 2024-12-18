@@ -1,0 +1,3 @@
+2024-12-18T15:01:28 chore(cli)
+chore(cli): fix off-by-one in pagination
+synthetic commit 37037/60000
