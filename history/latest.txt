@@ -1,1 +1,1 @@
-037006	2024-12-18T10:33:53	fix(runtime): add structured log fields
+037007	2024-12-18T10:35:30	chore(ui): simplify state machine
