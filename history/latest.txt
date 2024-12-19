@@ -1,1 +1,1 @@
-037061	2024-12-19T11:23:27	feat(ui): collapse duplicate helpers
+037062	2024-12-19T14:21:54	perf(cli): surface parse errors early
