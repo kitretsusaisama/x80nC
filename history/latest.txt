@@ -1,1 +1,1 @@
-037064	2024-12-19T15:38:51	docs(config): pin dependency range
+037065	2024-12-19T16:34:18	style(core): fix off-by-one in pagination
