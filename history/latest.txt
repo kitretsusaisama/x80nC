@@ -1,1 +1,1 @@
-037067	2024-12-20T13:02:11	feat(config): reduce allocation in hot loop
+037068	2024-12-20T15:04:43	refactor(store): add integration fixture
