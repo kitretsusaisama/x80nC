@@ -1,1 +1,1 @@
-037072	2024-12-20T20:35:53	style(docs): cache resolved config
+037073	2024-12-20T20:56:58	refactor(store): batch writes before flush
