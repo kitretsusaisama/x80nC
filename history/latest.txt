@@ -1,1 +1,1 @@
-037077	2024-12-21T14:41:43	build(cli): align naming with spec
+037078	2024-12-21T14:57:26	refactor(api): pin dependency range
