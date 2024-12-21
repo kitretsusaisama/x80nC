@@ -1,1 +1,1 @@
-037079	2024-12-21T15:58:40	fix(deps): collapse duplicate helpers
+037080	2024-12-21T16:17:16	test(docs): verify checksum before write
