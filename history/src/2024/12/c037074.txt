@@ -1,0 +1,3 @@
+2024-12-21T12:49:00 fix(build)
+fix(build): normalise unicode input
+synthetic commit 37074/60000
