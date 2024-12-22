@@ -1,1 +1,1 @@
-037088	2024-12-22T14:01:38	feat(docs): tighten input validation
+037089	2024-12-22T15:35:41	refactor(cli): extract shared serializer

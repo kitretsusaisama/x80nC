@@ -1,0 +1,3 @@
+2024-12-22T15:35:41 refactor(cli)
+refactor(cli): extract shared serializer
+synthetic commit 37089/60000
