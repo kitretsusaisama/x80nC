@@ -1,1 +1,1 @@
-037086	2024-12-22T13:14:24	style(api): reduce allocation in hot loop
+037087	2024-12-22T13:33:01	test(core): avoid double close
