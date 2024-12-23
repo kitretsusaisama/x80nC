@@ -1,1 +1,1 @@
-037101	2024-12-23T14:46:15	style(store): avoid double close
+037102	2024-12-23T15:34:03	build(store): tighten input validation
