@@ -1,1 +1,1 @@
-037112	2024-12-23T21:14:17	chore(docs): split loader from parser
+037113	2024-12-23T21:57:38	fix(docs): simplify state machine
