@@ -1,1 +1,1 @@
-037108	2024-12-23T18:32:55	refactor(docs): pin dependency range
+037109	2024-12-23T19:15:50	style(cli): avoid double close
