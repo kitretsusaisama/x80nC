@@ -1,0 +1,3 @@
+2024-12-23T13:46:18 fix(cli)
+fix(cli): collapse duplicate helpers
+synthetic commit 37099/60000
