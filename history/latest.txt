@@ -1,1 +1,1 @@
-037100	2024-12-23T14:21:15	perf(runtime): add compat shim
+037101	2024-12-23T14:46:15	style(store): avoid double close
