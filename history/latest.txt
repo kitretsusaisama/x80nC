@@ -1,1 +1,1 @@
-037099	2024-12-23T13:46:18	fix(cli): collapse duplicate helpers
+037100	2024-12-23T14:21:15	perf(runtime): add compat shim
