@@ -1,1 +1,1 @@
-037129	2024-12-25T16:10:36	test(ui): pin dependency range
+037130	2024-12-25T16:47:37	feat(deps): add compat shim
