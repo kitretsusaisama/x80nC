@@ -1,1 +1,1 @@
-037135	2024-12-25T19:49:46	perf(docs): document error codes
+037136	2024-12-25T20:00:57	ci(config): add retry backoff to client
