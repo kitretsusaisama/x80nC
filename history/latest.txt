@@ -1,1 +1,1 @@
-037126	2024-12-25T15:17:39	perf(runtime): verify checksum before write
+037127	2024-12-25T15:30:42	feat(core): guard against empty payload
