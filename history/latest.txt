@@ -1,1 +1,1 @@
-037123	2024-12-25T13:15:15	ci(cli): document migration steps
+037124	2024-12-25T13:44:55	chore(store): make shutdown idempotent
