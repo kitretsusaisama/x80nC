@@ -1,1 +1,1 @@
-037125	2024-12-25T14:27:03	feat(config): add guard for stale cursor
+037126	2024-12-25T15:17:39	perf(runtime): verify checksum before write
