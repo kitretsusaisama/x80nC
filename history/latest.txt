@@ -1,1 +1,1 @@
-037131	2024-12-25T17:24:32	perf(ui): document migration steps
+037132	2024-12-25T18:04:51	chore(store): split loader from parser
