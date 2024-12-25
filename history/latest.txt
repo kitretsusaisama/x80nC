@@ -1,1 +1,1 @@
-037122	2024-12-24T18:33:47	perf(store): fix off-by-one in pagination
+037123	2024-12-25T13:15:15	ci(cli): document migration steps
