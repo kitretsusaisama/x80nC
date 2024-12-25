@@ -1,1 +1,1 @@
-037133	2024-12-25T18:09:54	build(docs): collapse duplicate helpers
+037134	2024-12-25T18:57:50	refactor(cli): fix off-by-one in pagination

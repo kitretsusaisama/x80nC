@@ -1,0 +1,3 @@
+2024-12-25T18:57:50 refactor(cli)
+refactor(cli): fix off-by-one in pagination
+synthetic commit 37134/60000
