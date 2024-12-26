@@ -1,1 +1,1 @@
-037140	2024-12-26T15:41:40	build(cli): pin dependency range
+037141	2024-12-26T16:06:24	test(deps): add guard for stale cursor
