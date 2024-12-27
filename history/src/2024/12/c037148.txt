@@ -1,0 +1,3 @@
+2024-12-27T14:46:50 perf(build)
+perf(build): avoid double close
+synthetic commit 37148/60000
