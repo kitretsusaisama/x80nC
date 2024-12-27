@@ -1,1 +1,1 @@
-037145	2024-12-27T13:14:46	build(deps): normalise unicode input
+037146	2024-12-27T13:41:26	docs(config): add guard for stale cursor
