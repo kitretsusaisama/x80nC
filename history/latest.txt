@@ -1,1 +1,1 @@
-037154	2024-12-27T18:36:22	chore(deps): add regression test for parser
+037155	2024-12-27T18:58:21	chore(docs): move constants to module
