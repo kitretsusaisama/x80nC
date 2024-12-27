@@ -1,1 +1,1 @@
-037151	2024-12-27T16:20:18	build(docs): reduce allocation in hot loop
+037152	2024-12-27T17:14:56	feat(api): shorten critical section
