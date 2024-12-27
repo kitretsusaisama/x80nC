@@ -1,1 +1,1 @@
-037146	2024-12-27T13:41:26	docs(config): add guard for stale cursor
+037147	2024-12-27T14:09:26	refactor(api): fix incorrect default
