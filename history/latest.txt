@@ -1,1 +1,1 @@
-037148	2024-12-27T14:46:50	perf(build): avoid double close
+037149	2024-12-27T15:36:14	docs(build): batch writes before flush
