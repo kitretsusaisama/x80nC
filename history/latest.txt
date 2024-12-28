@@ -1,1 +1,1 @@
-037157	2024-12-28T13:23:43	build(cli): split loader from parser
+037158	2024-12-28T14:05:28	chore(cli): add regression test for parser
