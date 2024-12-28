@@ -1,1 +1,1 @@
-037161	2024-12-28T18:32:40	fix(deps): surface parse errors early
+037162	2024-12-28T22:42:12	perf(docs): collapse duplicate helpers
