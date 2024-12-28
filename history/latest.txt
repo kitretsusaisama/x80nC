@@ -1,1 +1,1 @@
-037160	2024-12-28T16:18:08	fix(api): document error codes
+037161	2024-12-28T18:32:40	fix(deps): surface parse errors early
