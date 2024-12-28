@@ -1,1 +1,1 @@
-037159	2024-12-28T15:01:04	ci(config): add missing null check
+037160	2024-12-28T16:18:08	fix(api): document error codes
