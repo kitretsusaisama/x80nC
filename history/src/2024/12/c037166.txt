@@ -1,0 +1,3 @@
+2024-12-29T10:42:58 perf(cli)
+perf(cli): add guard for stale cursor
+synthetic commit 37166/60000

@@ -1,1 +1,1 @@
-037165	2024-12-29T10:37:37	style(core): move constants to module
+037166	2024-12-29T10:42:58	perf(cli): add guard for stale cursor
