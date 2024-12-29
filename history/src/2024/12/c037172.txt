@@ -1,0 +1,3 @@
+2024-12-29T13:33:07 feat(config)
+feat(config): add missing null check
+synthetic commit 37172/60000

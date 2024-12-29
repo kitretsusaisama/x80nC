@@ -1,1 +1,1 @@
-037171	2024-12-29T13:25:51	style(store): verify checksum before write
+037172	2024-12-29T13:33:07	feat(config): add missing null check
