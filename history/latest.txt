@@ -1,1 +1,1 @@
-037174	2024-12-29T15:04:02	ci(config): add retry backoff to client
+037175	2024-12-29T15:55:44	docs(cli): fix incorrect default
