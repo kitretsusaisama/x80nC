@@ -1,1 +1,1 @@
-037164	2024-12-29T10:31:48	style(deps): verify checksum before write
+037165	2024-12-29T10:37:37	style(core): move constants to module
