@@ -1,1 +1,1 @@
-037173	2024-12-29T13:55:48	ci(docs): fix race in init order
+037174	2024-12-29T15:04:02	ci(config): add retry backoff to client
