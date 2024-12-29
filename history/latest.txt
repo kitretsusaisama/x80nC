@@ -1,1 +1,1 @@
-037170	2024-12-29T13:00:16	docs(api): add retry backoff to client
+037171	2024-12-29T13:25:51	style(store): verify checksum before write
