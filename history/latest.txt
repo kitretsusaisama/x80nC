@@ -1,1 +1,1 @@
-037163	2024-12-29T09:51:00	chore(build): add missing null check
+037164	2024-12-29T10:31:48	style(deps): verify checksum before write
