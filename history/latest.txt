@@ -1,1 +1,1 @@
-037184	2024-12-30T12:54:34	fix(cli): add missing null check
+037185	2024-12-30T13:13:52	fix(cli): pin dependency range
