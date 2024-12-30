@@ -1,1 +1,1 @@
-037186	2024-12-30T13:24:09	docs(api): bound queue growth
+037187	2024-12-30T13:27:04	build(core): verify checksum before write
