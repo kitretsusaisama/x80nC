@@ -1,1 +1,1 @@
-037199	2024-12-30T15:38:18	chore(api): verify checksum before write
+037200	2024-12-30T15:46:40	fix(core): add guard for stale cursor
