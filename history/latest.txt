@@ -1,1 +1,1 @@
-037204	2024-12-30T16:23:42	refactor(ui): drop deprecated option alias
+037205	2024-12-30T16:34:04	perf(api): surface parse errors early
