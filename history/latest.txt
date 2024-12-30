@@ -1,1 +1,1 @@
-037189	2024-12-30T13:45:45	feat(config): avoid double close
+037190	2024-12-30T13:55:21	chore(runtime): add guard for stale cursor
