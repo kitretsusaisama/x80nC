@@ -1,1 +1,1 @@
-037218	2024-12-30T19:05:08	style(build): pin dependency range
+037219	2024-12-30T19:10:11	style(api): surface parse errors early
