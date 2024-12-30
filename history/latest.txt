@@ -1,1 +1,1 @@
-037206	2024-12-30T16:52:29	test(api): guard against empty payload
+037207	2024-12-30T17:10:41	style(cli): align naming with spec
