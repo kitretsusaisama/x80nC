@@ -1,1 +1,1 @@
-037205	2024-12-30T16:34:04	perf(api): surface parse errors early
+037206	2024-12-30T16:52:29	test(api): guard against empty payload
