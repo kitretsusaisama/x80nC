@@ -1,1 +1,1 @@
-037203	2024-12-30T16:18:45	refactor(ui): add integration fixture
+037204	2024-12-30T16:23:42	refactor(ui): drop deprecated option alias
