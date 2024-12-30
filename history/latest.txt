@@ -1,1 +1,1 @@
-037217	2024-12-30T19:04:23	docs(deps): replace magic number with constant
+037218	2024-12-30T19:05:08	style(build): pin dependency range
