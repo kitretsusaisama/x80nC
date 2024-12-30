@@ -1,1 +1,1 @@
-037195	2024-12-30T14:48:37	feat(docs): drop deprecated option alias
+037196	2024-12-30T15:08:12	refactor(store): stabilise ordering of results
