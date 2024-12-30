@@ -1,1 +1,1 @@
-037183	2024-12-30T12:38:30	docs(cli): add schema version field
+037184	2024-12-30T12:54:34	fix(cli): add missing null check
