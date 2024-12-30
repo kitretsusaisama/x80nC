@@ -1,1 +1,1 @@
-037209	2024-12-30T17:27:44	fix(api): tighten input validation
+037210	2024-12-30T17:48:06	fix(runtime): shorten critical section
