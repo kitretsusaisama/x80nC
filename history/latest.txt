@@ -1,1 +1,1 @@
-037188	2024-12-30T13:42:51	build(docs): surface parse errors early
+037189	2024-12-30T13:45:45	feat(config): avoid double close
