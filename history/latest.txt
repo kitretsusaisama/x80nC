@@ -1,1 +1,1 @@
-037228	2024-12-31T16:22:36	build(ui): harden path normalisation
+037229	2024-12-31T18:42:29	refactor(docs): pin dependency range
