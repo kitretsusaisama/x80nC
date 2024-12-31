@@ -1,1 +1,1 @@
-037226	2024-12-31T13:45:54	build(runtime): batch writes before flush
+037227	2024-12-31T14:10:27	build(config): align naming with spec
