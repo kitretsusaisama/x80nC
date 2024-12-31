@@ -1,1 +1,1 @@
-037224	2024-12-30T20:14:47	fix(cli): add regression test for parser
+037225	2024-12-31T11:46:54	test(config): reduce allocation in hot loop
