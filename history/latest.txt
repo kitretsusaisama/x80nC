@@ -1,1 +1,1 @@
-037232	2025-01-01T12:36:53	style(runtime): add regression test for parser
+037233	2025-01-01T12:46:56	perf(store): align naming with spec
