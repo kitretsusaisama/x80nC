@@ -1,1 +1,1 @@
-037230	2024-12-31T19:40:48	style(ui): add bench for sort path
+037231	2025-01-01T12:03:06	perf(ui): surface parse errors early
