@@ -1,1 +1,1 @@
-037231	2025-01-01T12:03:06	perf(ui): surface parse errors early
+037232	2025-01-01T12:36:53	style(runtime): add regression test for parser
