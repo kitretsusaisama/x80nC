@@ -1,1 +1,1 @@
-037234	2025-01-01T12:55:15	perf(ui): split loader from parser
+037235	2025-01-01T13:26:39	chore(runtime): simplify state machine
