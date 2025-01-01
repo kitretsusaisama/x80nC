@@ -1,1 +1,1 @@
-037239	2025-01-01T14:31:05	perf(cli): fix off-by-one in pagination
+037240	2025-01-01T15:02:21	fix(runtime): split loader from parser
