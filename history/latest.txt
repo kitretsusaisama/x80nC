@@ -1,1 +1,1 @@
-037242	2025-01-01T15:59:47	test(build): tighten input validation
+037243	2025-01-01T16:35:33	test(runtime): drop deprecated option alias
