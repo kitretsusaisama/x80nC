@@ -1,1 +1,1 @@
-037233	2025-01-01T12:46:56	perf(store): align naming with spec
+037234	2025-01-01T12:55:15	perf(ui): split loader from parser
