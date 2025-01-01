@@ -1,1 +1,1 @@
-037246	2025-01-01T17:30:39	docs(ui): add retry backoff to client
+037247	2025-01-01T18:06:19	refactor(build): add guard for stale cursor
