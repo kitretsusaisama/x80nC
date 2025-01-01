@@ -1,1 +1,1 @@
-037243	2025-01-01T16:35:33	test(runtime): drop deprecated option alias
+037244	2025-01-01T16:49:31	docs(cli): batch writes before flush
