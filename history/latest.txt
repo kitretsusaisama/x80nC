@@ -1,1 +1,1 @@
-037258	2025-01-02T14:34:09	feat(store): add integration fixture
+037259	2025-01-02T14:53:35	perf(store): shorten critical section
