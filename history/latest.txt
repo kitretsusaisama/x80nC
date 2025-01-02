@@ -1,1 +1,1 @@
-037253	2025-01-02T11:19:35	build(deps): batch writes before flush
+037254	2025-01-02T12:01:41	test(deps): align naming with spec
