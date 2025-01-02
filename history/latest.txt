@@ -1,1 +1,1 @@
-037254	2025-01-02T12:01:41	test(deps): align naming with spec
+037255	2025-01-02T12:38:57	chore(deps): fix race in init order
