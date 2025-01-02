@@ -1,1 +1,1 @@
-037262	2025-01-02T16:38:46	refactor(cli): add guard for stale cursor
+037263	2025-01-02T17:31:57	feat(runtime): add compat shim
