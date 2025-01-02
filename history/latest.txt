@@ -1,1 +1,1 @@
-037255	2025-01-02T12:38:57	chore(deps): fix race in init order
+037256	2025-01-02T13:28:30	style(core): simplify state machine
