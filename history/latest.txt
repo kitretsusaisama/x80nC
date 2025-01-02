@@ -1,1 +1,1 @@
-037261	2025-01-02T16:06:34	refactor(store): reduce allocation in hot loop
+037262	2025-01-02T16:38:46	refactor(cli): add guard for stale cursor
