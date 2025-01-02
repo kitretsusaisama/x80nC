@@ -1,1 +1,1 @@
-037256	2025-01-02T13:28:30	style(core): simplify state machine
+037257	2025-01-02T13:45:13	docs(cli): bound queue growth
