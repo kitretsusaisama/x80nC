@@ -1,1 +1,1 @@
-037251	2025-01-02T10:28:12	chore(ui): align naming with spec
+037252	2025-01-02T10:36:23	refactor(core): fix race in init order
