@@ -1,1 +1,1 @@
-037267	2025-01-02T19:08:13	fix(config): harden path normalisation
+037268	2025-01-02T19:50:50	refactor(docs): fix off-by-one in pagination
