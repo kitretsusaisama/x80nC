@@ -1,1 +1,1 @@
-037265	2025-01-02T18:25:58	refactor(cli): collapse duplicate helpers
+037266	2025-01-02T18:33:49	ci(build): fix race in init order
