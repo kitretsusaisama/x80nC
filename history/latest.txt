@@ -1,1 +1,1 @@
-037259	2025-01-02T14:53:35	perf(store): shorten critical section
+037260	2025-01-02T15:14:28	docs(store): batch writes before flush
