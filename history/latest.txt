@@ -1,1 +1,1 @@
-037257	2025-01-02T13:45:13	docs(cli): bound queue growth
+037258	2025-01-02T14:34:09	feat(store): add integration fixture
