@@ -1,1 +1,1 @@
-037286	2025-01-03T11:21:27	docs(deps): add retry backoff to client
+037287	2025-01-03T11:33:32	perf(core): move constants to module
