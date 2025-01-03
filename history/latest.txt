@@ -1,1 +1,1 @@
-037278	2025-01-03T10:16:36	ci(ui): split loader from parser
+037279	2025-01-03T10:19:23	feat(store): reduce allocation in hot loop
