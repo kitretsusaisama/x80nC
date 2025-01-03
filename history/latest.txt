@@ -1,1 +1,1 @@
-037287	2025-01-03T11:33:32	perf(core): move constants to module
+037288	2025-01-03T11:36:02	build(runtime): replace magic number with constant
