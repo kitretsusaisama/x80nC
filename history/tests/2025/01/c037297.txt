@@ -1,0 +1,3 @@
+2025-01-03T12:47:48 test(core)
+test(core): fix off-by-one in pagination
+synthetic commit 37297/60000
