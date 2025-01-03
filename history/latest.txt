@@ -1,1 +1,1 @@
-037311	2025-01-03T14:54:16	docs(deps): make shutdown idempotent
+037312	2025-01-03T15:07:30	ci(deps): surface parse errors early
