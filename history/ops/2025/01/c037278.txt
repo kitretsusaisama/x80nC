@@ -1,0 +1,3 @@
+2025-01-03T10:16:36 ci(ui)
+ci(ui): split loader from parser
+synthetic commit 37278/60000

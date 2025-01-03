@@ -1,1 +1,1 @@
-037277	2025-01-03T10:05:24	refactor(docs): avoid double close
+037278	2025-01-03T10:16:36	ci(ui): split loader from parser
