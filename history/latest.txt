@@ -1,1 +1,1 @@
-037331	2025-01-03T17:50:58	feat(api): shorten critical section
+037332	2025-01-03T17:58:56	perf(config): reduce allocation in hot loop
