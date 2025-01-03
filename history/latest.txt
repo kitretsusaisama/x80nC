@@ -1,1 +1,1 @@
-037321	2025-01-03T16:03:45	ci(build): pin dependency range
+037322	2025-01-03T16:18:38	ci(build): avoid double close
