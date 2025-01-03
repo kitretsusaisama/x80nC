@@ -1,1 +1,1 @@
-037295	2025-01-03T12:37:28	perf(config): batch writes before flush
+037296	2025-01-03T12:40:24	docs(deps): collapse duplicate helpers
