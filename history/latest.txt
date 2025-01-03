@@ -1,1 +1,1 @@
-037328	2025-01-03T17:22:01	refactor(build): add compat shim
+037329	2025-01-03T17:29:06	build(deps): fix race in init order
