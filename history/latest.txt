@@ -1,1 +1,1 @@
-037290	2025-01-03T12:02:55	build(api): add compat shim
+037291	2025-01-03T12:14:23	build(store): add missing null check
