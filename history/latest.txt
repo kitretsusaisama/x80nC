@@ -1,1 +1,1 @@
-037323	2025-01-03T16:26:21	build(deps): replace magic number with constant
+037324	2025-01-03T16:35:27	perf(store): cache resolved config
