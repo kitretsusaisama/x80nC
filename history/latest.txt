@@ -1,1 +1,1 @@
-037294	2025-01-03T12:29:46	perf(api): tighten input validation
+037295	2025-01-03T12:37:28	perf(config): batch writes before flush
