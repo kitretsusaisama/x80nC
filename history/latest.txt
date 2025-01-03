@@ -1,1 +1,1 @@
-037322	2025-01-03T16:18:38	ci(build): avoid double close
+037323	2025-01-03T16:26:21	build(deps): replace magic number with constant
