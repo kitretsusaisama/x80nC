@@ -1,1 +1,1 @@
-037275	2025-01-03T09:33:12	ci(cli): collapse duplicate helpers
+037276	2025-01-03T09:47:52	perf(ui): fix incorrect default
