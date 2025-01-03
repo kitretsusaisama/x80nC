@@ -1,1 +1,1 @@
-037276	2025-01-03T09:47:52	perf(ui): fix incorrect default
+037277	2025-01-03T10:05:24	refactor(docs): avoid double close
