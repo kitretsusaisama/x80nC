@@ -1,1 +1,1 @@
-037317	2025-01-03T15:28:27	ci(deps): shorten critical section
+037318	2025-01-03T15:40:42	docs(build): guard against empty payload
