@@ -1,1 +1,1 @@
-037315	2025-01-03T15:19:32	feat(runtime): replace magic number with constant
+037316	2025-01-03T15:21:55	ci(runtime): move constants to module
