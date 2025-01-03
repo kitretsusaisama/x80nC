@@ -1,1 +1,1 @@
-037329	2025-01-03T17:29:06	build(deps): fix race in init order
+037330	2025-01-03T17:42:31	chore(ui): verify checksum before write
