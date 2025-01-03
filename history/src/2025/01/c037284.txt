@@ -1,0 +1,3 @@
+2025-01-03T11:02:14 style(config)
+style(config): add guard for stale cursor
+synthetic commit 37284/60000
