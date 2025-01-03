@@ -1,1 +1,1 @@
-037285	2025-01-03T11:15:15	feat(core): fix incorrect default
+037286	2025-01-03T11:21:27	docs(deps): add retry backoff to client
