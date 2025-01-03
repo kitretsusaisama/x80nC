@@ -1,1 +1,1 @@
-037288	2025-01-03T11:36:02	build(runtime): replace magic number with constant
+037289	2025-01-03T11:47:03	test(build): document error codes
