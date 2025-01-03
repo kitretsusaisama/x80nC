@@ -1,1 +1,1 @@
-037279	2025-01-03T10:19:23	feat(store): reduce allocation in hot loop
+037280	2025-01-03T10:21:27	docs(store): add missing null check
