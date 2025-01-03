@@ -1,1 +1,1 @@
-037327	2025-01-03T17:08:16	chore(deps): add regression test for parser
+037328	2025-01-03T17:22:01	refactor(build): add compat shim
