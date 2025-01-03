@@ -1,1 +1,1 @@
-037314	2025-01-03T15:17:04	fix(ui): split loader from parser
+037315	2025-01-03T15:19:32	feat(runtime): replace magic number with constant
