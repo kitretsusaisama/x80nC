@@ -1,1 +1,1 @@
-037305	2025-01-03T14:15:36	refactor(deps): document migration steps
+037306	2025-01-03T14:18:05	chore(cli): add retry backoff to client
