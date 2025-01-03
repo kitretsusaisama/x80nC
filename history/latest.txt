@@ -1,1 +1,1 @@
-037284	2025-01-03T11:02:14	style(config): add guard for stale cursor
+037285	2025-01-03T11:15:15	feat(core): fix incorrect default
