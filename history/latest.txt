@@ -1,1 +1,1 @@
-037291	2025-01-03T12:14:23	build(store): add missing null check
+037292	2025-01-03T12:16:02	test(api): collapse duplicate helpers
