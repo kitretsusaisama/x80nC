@@ -1,1 +1,1 @@
-037298	2025-01-03T12:58:48	test(cli): move constants to module
+037299	2025-01-03T13:00:27	build(core): bound queue growth
