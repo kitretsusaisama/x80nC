@@ -1,1 +1,1 @@
-037338	2025-01-04T19:00:50	chore(cli): pin dependency range
+037339	2025-01-04T21:25:49	docs(ui): fix race in init order
