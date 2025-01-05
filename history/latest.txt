@@ -1,1 +1,1 @@
-037400	2025-01-05T20:43:19	docs(runtime): add compat shim
+037401	2025-01-05T20:59:56	ci(build): add regression test for parser
