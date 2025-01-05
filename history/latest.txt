@@ -1,1 +1,1 @@
-037384	2025-01-05T18:28:54	fix(core): replace magic number with constant
+037385	2025-01-05T18:39:10	docs(ui): stabilise ordering of results
