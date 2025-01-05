@@ -1,1 +1,1 @@
-037353	2025-01-05T14:01:40	fix(docs): fix incorrect default
+037354	2025-01-05T14:12:37	perf(config): harden path normalisation
