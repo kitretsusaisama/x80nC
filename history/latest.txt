@@ -1,1 +1,1 @@
-037374	2025-01-05T16:51:11	feat(docs): guard against empty payload
+037375	2025-01-05T16:56:33	docs(deps): fix incorrect default
