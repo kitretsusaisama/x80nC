@@ -1,0 +1,3 @@
+2025-01-05T12:06:48 feat(config)
+feat(config): add structured log fields
+synthetic commit 37342/60000
