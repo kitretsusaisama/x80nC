@@ -1,1 +1,1 @@
-037357	2025-01-05T14:37:31	fix(ui): drop deprecated option alias
+037358	2025-01-05T14:46:08	refactor(config): add guard for stale cursor
