@@ -1,1 +1,1 @@
-037368	2025-01-05T16:12:41	style(api): remove dead branch
+037369	2025-01-05T16:18:12	fix(store): verify checksum before write

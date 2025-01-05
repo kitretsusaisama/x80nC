@@ -1,0 +1,3 @@
+2025-01-05T16:18:12 fix(store)
+fix(store): verify checksum before write
+synthetic commit 37369/60000
