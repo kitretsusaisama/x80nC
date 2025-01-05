@@ -1,1 +1,1 @@
-037402	2025-01-05T21:13:25	style(docs): add retry backoff to client
+037403	2025-01-05T21:25:42	style(cli): document error codes
