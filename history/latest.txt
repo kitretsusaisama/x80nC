@@ -1,1 +1,1 @@
-037349	2025-01-05T13:27:22	style(build): shorten critical section
+037350	2025-01-05T13:34:04	perf(config): move constants to module
