@@ -1,1 +1,1 @@
-037363	2025-01-05T15:30:42	refactor(cli): verify checksum before write
+037364	2025-01-05T15:41:53	perf(deps): add compat shim
