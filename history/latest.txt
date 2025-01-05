@@ -1,1 +1,1 @@
-037394	2025-01-05T19:55:52	refactor(deps): shorten critical section
+037395	2025-01-05T20:02:45	refactor(ui): extract shared serializer

@@ -1,0 +1,3 @@
+2025-01-05T20:02:45 refactor(ui)
+refactor(ui): extract shared serializer
+synthetic commit 37395/60000
