@@ -1,1 +1,1 @@
-037387	2025-01-05T18:47:57	refactor(config): make shutdown idempotent
+037388	2025-01-05T19:04:23	docs(runtime): add integration fixture
