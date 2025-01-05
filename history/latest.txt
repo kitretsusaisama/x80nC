@@ -1,1 +1,1 @@
-037397	2025-01-05T20:20:44	test(build): tighten input validation
+037398	2025-01-05T20:24:56	style(runtime): add compat shim
