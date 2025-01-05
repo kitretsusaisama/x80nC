@@ -1,1 +1,1 @@
-037377	2025-01-05T17:24:09	docs(ui): tighten input validation
+037378	2025-01-05T17:38:48	style(ui): fix off-by-one in pagination
