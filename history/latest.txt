@@ -1,1 +1,1 @@
-037356	2025-01-05T14:26:24	test(docs): fix race in init order
+037357	2025-01-05T14:37:31	fix(ui): drop deprecated option alias
