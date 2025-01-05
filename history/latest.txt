@@ -1,1 +1,1 @@
-037376	2025-01-05T17:06:08	ci(config): reduce allocation in hot loop
+037377	2025-01-05T17:24:09	docs(ui): tighten input validation
