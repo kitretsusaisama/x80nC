@@ -1,1 +1,1 @@
-037342	2025-01-05T12:06:48	feat(config): add structured log fields
+037343	2025-01-05T12:20:49	ci(core): fix off-by-one in pagination
