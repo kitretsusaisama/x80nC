@@ -1,1 +1,1 @@
-037386	2025-01-05T18:40:49	perf(build): bound queue growth
+037387	2025-01-05T18:47:57	refactor(config): make shutdown idempotent
