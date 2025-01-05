@@ -1,1 +1,1 @@
-037399	2025-01-05T20:36:01	ci(runtime): drop deprecated option alias
+037400	2025-01-05T20:43:19	docs(runtime): add compat shim
