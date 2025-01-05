@@ -1,0 +1,3 @@
+2025-01-05T15:48:32 perf(api)
+perf(api): simplify state machine
+synthetic commit 37365/60000
