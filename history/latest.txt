@@ -1,1 +1,1 @@
-037383	2025-01-05T18:18:45	fix(cli): bound queue growth
+037384	2025-01-05T18:28:54	fix(core): replace magic number with constant
