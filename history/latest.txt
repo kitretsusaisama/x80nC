@@ -1,1 +1,1 @@
-037393	2025-01-05T19:50:26	build(docs): split loader from parser
+037394	2025-01-05T19:55:52	refactor(deps): shorten critical section
