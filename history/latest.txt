@@ -1,1 +1,1 @@
-037382	2025-01-05T18:07:11	fix(ui): add retry backoff to client
+037383	2025-01-05T18:18:45	fix(cli): bound queue growth
