@@ -1,1 +1,1 @@
-037378	2025-01-05T17:38:48	style(ui): fix off-by-one in pagination
+037379	2025-01-05T17:49:45	chore(ui): batch writes before flush
