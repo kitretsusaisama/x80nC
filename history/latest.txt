@@ -1,1 +1,1 @@
-037372	2025-01-05T16:43:44	style(runtime): remove dead branch
+037373	2025-01-05T16:47:01	style(docs): add compat shim
