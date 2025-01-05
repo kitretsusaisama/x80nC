@@ -1,1 +1,1 @@
-037401	2025-01-05T20:59:56	ci(build): add regression test for parser
+037402	2025-01-05T21:13:25	style(docs): add retry backoff to client
