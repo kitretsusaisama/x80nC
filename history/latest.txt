@@ -1,1 +1,1 @@
-037395	2025-01-05T20:02:45	refactor(ui): extract shared serializer
+037396	2025-01-05T20:18:50	refactor(cli): add regression test for parser
