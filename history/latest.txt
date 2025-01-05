@@ -1,1 +1,1 @@
-037391	2025-01-05T19:20:45	chore(api): add regression test for parser
+037392	2025-01-05T19:37:03	ci(docs): move constants to module
