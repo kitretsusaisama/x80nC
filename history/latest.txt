@@ -1,1 +1,1 @@
-037360	2025-01-05T15:06:16	style(cli): move constants to module
+037361	2025-01-05T15:11:40	style(cli): simplify state machine
