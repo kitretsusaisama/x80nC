@@ -1,1 +1,1 @@
-037398	2025-01-05T20:24:56	style(runtime): add compat shim
+037399	2025-01-05T20:36:01	ci(runtime): drop deprecated option alias
