@@ -1,1 +1,1 @@
-037369	2025-01-05T16:18:12	fix(store): verify checksum before write
+037370	2025-01-05T16:25:18	ci(runtime): surface parse errors early
