@@ -1,1 +1,1 @@
-037409	2025-01-06T13:14:23	refactor(store): split loader from parser
+037410	2025-01-06T13:20:19	chore(runtime): pin dependency range
