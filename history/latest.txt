@@ -1,1 +1,1 @@
-037420	2025-01-06T14:25:52	chore(cli): add structured log fields
+037421	2025-01-06T14:32:40	docs(docs): extract shared serializer
