@@ -1,1 +1,1 @@
-037406	2025-01-06T12:46:48	perf(cli): tighten input validation
+037407	2025-01-06T12:59:32	test(ui): surface parse errors early
