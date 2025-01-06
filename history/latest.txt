@@ -1,1 +1,1 @@
-037441	2025-01-06T17:20:45	perf(api): batch writes before flush
+037442	2025-01-06T17:34:05	chore(build): make shutdown idempotent
