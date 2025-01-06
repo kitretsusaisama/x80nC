@@ -1,1 +1,1 @@
-037419	2025-01-06T14:13:27	docs(runtime): document error codes
+037420	2025-01-06T14:25:52	chore(cli): add structured log fields
