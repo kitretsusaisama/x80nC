@@ -1,1 +1,1 @@
-037405	2025-01-06T12:46:03	ci(build): pin dependency range
+037406	2025-01-06T12:46:48	perf(cli): tighten input validation
