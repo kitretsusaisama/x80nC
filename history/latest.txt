@@ -1,1 +1,1 @@
-037426	2025-01-06T14:55:02	test(api): make shutdown idempotent
+037427	2025-01-06T15:07:38	docs(config): verify checksum before write
