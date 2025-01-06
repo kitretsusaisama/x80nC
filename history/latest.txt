@@ -1,1 +1,1 @@
-037421	2025-01-06T14:32:40	docs(docs): extract shared serializer
+037422	2025-01-06T14:43:09	docs(runtime): add guard for stale cursor
