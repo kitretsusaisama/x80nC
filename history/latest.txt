@@ -1,1 +1,1 @@
-037424	2025-01-06T14:47:41	build(build): add integration fixture
+037425	2025-01-06T14:54:17	perf(store): add structured log fields
