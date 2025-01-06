@@ -1,1 +1,1 @@
-037415	2025-01-06T13:43:29	perf(core): batch writes before flush
+037416	2025-01-06T13:49:31	feat(cli): surface parse errors early
