@@ -1,1 +1,1 @@
-037416	2025-01-06T13:49:31	feat(cli): surface parse errors early
+037417	2025-01-06T14:00:54	perf(core): pin dependency range
