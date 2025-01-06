@@ -1,1 +1,1 @@
-037440	2025-01-06T17:09:47	refactor(cli): make shutdown idempotent
+037441	2025-01-06T17:20:45	perf(api): batch writes before flush
