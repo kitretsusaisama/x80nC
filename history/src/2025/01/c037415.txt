@@ -1,0 +1,3 @@
+2025-01-06T13:43:29 perf(core)
+perf(core): batch writes before flush
+synthetic commit 37415/60000

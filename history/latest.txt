@@ -1,1 +1,1 @@
-037414	2025-01-06T13:38:45	perf(build): add retry backoff to client
+037415	2025-01-06T13:43:29	perf(core): batch writes before flush
