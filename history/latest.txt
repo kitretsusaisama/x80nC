@@ -1,1 +1,1 @@
-037453	2025-01-07T12:48:17	feat(cli): document error codes
+037454	2025-01-07T13:01:20	docs(config): add guard for stale cursor
