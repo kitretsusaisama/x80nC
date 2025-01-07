@@ -1,1 +1,1 @@
-037492	2025-01-07T18:20:23	refactor(deps): align naming with spec
+037493	2025-01-07T18:24:47	ci(build): surface parse errors early
