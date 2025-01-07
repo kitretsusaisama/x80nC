@@ -1,1 +1,1 @@
-037466	2025-01-07T14:28:57	style(api): fix race in init order
+037467	2025-01-07T14:44:14	feat(runtime): make shutdown idempotent
