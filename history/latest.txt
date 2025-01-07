@@ -1,1 +1,1 @@
-037490	2025-01-07T18:00:50	perf(store): remove dead branch
+037491	2025-01-07T18:08:06	feat(cli): shorten critical section
