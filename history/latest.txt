@@ -1,1 +1,1 @@
-037479	2025-01-07T16:12:13	fix(runtime): add integration fixture
+037480	2025-01-07T16:27:48	style(core): make shutdown idempotent
