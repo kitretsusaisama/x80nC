@@ -1,1 +1,1 @@
-037455	2025-01-07T13:17:20	style(cli): normalise unicode input
+037456	2025-01-07T13:20:51	style(store): tighten input validation
