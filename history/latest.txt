@@ -1,1 +1,1 @@
-037473	2025-01-07T15:35:35	test(store): add schema version field
+037474	2025-01-07T15:40:12	build(build): add guard for stale cursor
