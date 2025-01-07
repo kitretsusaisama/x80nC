@@ -1,1 +1,1 @@
-037465	2025-01-07T14:27:09	style(deps): document error codes
+037466	2025-01-07T14:28:57	style(api): fix race in init order
