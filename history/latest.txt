@@ -1,1 +1,1 @@
-037497	2025-01-07T19:06:53	style(api): align naming with spec
+037498	2025-01-07T19:15:56	test(api): verify checksum before write
