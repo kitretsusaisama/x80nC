@@ -1,1 +1,1 @@
-037471	2025-01-07T15:13:24	ci(ui): extract shared serializer
+037472	2025-01-07T15:21:14	refactor(build): batch writes before flush
