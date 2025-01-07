@@ -1,1 +1,1 @@
-037452	2025-01-07T12:45:49	fix(core): clean up unused imports
+037453	2025-01-07T12:48:17	feat(cli): document error codes
