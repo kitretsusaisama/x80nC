@@ -1,1 +1,1 @@
-037456	2025-01-07T13:20:51	style(store): tighten input validation
+037457	2025-01-07T13:22:26	test(core): extract shared serializer
