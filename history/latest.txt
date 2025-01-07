@@ -1,1 +1,1 @@
-037502	2025-01-07T19:52:36	docs(cli): add missing null check
+037503	2025-01-07T20:09:25	feat(config): batch writes before flush
