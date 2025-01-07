@@ -1,1 +1,1 @@
-037488	2025-01-07T17:41:29	test(api): add compat shim
+037489	2025-01-07T17:50:22	chore(deps): split loader from parser
