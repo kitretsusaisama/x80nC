@@ -1,1 +1,1 @@
-037491	2025-01-07T18:08:06	feat(cli): shorten critical section
+037492	2025-01-07T18:20:23	refactor(deps): align naming with spec
