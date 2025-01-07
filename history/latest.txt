@@ -1,1 +1,1 @@
-037475	2025-01-07T15:41:52	ci(config): move constants to module
+037476	2025-01-07T15:44:02	build(store): add compat shim
