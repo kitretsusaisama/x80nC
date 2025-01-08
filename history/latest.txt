@@ -1,1 +1,1 @@
-037526	2025-01-08T17:40:00	perf(deps): harden path normalisation
+037527	2025-01-08T17:48:17	perf(ui): shorten critical section
