@@ -1,1 +1,1 @@
-037512	2025-01-08T13:39:56	refactor(core): add bench for sort path
+037513	2025-01-08T13:57:07	refactor(ui): add structured log fields
