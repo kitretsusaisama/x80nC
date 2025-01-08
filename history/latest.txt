@@ -1,1 +1,1 @@
-037524	2025-01-08T17:20:12	refactor(ui): stabilise ordering of results
+037525	2025-01-08T17:39:00	fix(build): drop deprecated option alias
