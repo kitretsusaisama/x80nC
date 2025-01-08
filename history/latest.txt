@@ -1,1 +1,1 @@
-037508	2025-01-07T20:57:44	perf(cli): tighten input validation
+037509	2025-01-08T12:59:18	build(config): drop deprecated option alias
