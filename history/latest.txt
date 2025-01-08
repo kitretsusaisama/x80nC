@@ -1,1 +1,1 @@
-037511	2025-01-08T13:31:16	build(api): surface parse errors early
+037512	2025-01-08T13:39:56	refactor(core): add bench for sort path
