@@ -1,1 +1,1 @@
-037513	2025-01-08T13:57:07	refactor(ui): add structured log fields
+037514	2025-01-08T13:59:56	build(core): add schema version field
