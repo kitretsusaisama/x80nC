@@ -1,1 +1,1 @@
-037510	2025-01-08T13:04:29	ci(store): stabilise ordering of results
+037511	2025-01-08T13:31:16	build(api): surface parse errors early
