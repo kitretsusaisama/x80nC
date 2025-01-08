@@ -1,1 +1,1 @@
-037514	2025-01-08T13:59:56	build(core): add schema version field
+037515	2025-01-08T14:05:01	style(api): batch writes before flush
