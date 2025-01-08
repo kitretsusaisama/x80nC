@@ -1,1 +1,1 @@
-037525	2025-01-08T17:39:00	fix(build): drop deprecated option alias
+037526	2025-01-08T17:40:00	perf(deps): harden path normalisation
