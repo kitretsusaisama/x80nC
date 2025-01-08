@@ -1,1 +1,1 @@
-037509	2025-01-08T12:59:18	build(config): drop deprecated option alias
+037510	2025-01-08T13:04:29	ci(store): stabilise ordering of results
