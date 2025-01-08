@@ -1,1 +1,1 @@
-037516	2025-01-08T14:24:22	chore(core): fix incorrect default
+037517	2025-01-08T14:53:30	build(cli): reduce allocation in hot loop
