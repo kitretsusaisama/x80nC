@@ -1,1 +1,1 @@
-037566	2025-01-09T15:47:26	docs(store): add timeout to outbound call
+037567	2025-01-09T16:04:11	build(build): extract shared serializer
