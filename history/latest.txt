@@ -1,1 +1,1 @@
-037564	2025-01-09T15:18:12	test(ui): replace magic number with constant
+037565	2025-01-09T15:35:21	chore(store): extract shared serializer
