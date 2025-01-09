@@ -1,1 +1,1 @@
-037592	2025-01-09T20:33:02	ci(core): tighten input validation
+037593	2025-01-09T20:52:56	ci(ui): make shutdown idempotent
