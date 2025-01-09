@@ -1,1 +1,1 @@
-037549	2025-01-09T13:09:48	style(config): split loader from parser
+037550	2025-01-09T13:12:15	feat(cli): add schema version field
