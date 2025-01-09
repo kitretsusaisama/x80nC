@@ -1,1 +1,1 @@
-037572	2025-01-09T16:55:29	style(config): tighten input validation
+037573	2025-01-09T16:57:40	fix(api): pin dependency range
