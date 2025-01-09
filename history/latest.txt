@@ -1,1 +1,1 @@
-037587	2025-01-09T19:39:18	docs(cli): move constants to module
+037588	2025-01-09T19:45:24	style(config): fix off-by-one in pagination
