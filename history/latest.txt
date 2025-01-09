@@ -1,1 +1,1 @@
-037580	2025-01-09T18:26:59	build(cli): add integration fixture
+037581	2025-01-09T18:35:15	chore(ui): move constants to module

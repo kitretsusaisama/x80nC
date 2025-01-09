@@ -1,0 +1,3 @@
+2025-01-09T18:35:15 chore(ui)
+chore(ui): move constants to module
+synthetic commit 37581/60000
