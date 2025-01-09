@@ -1,1 +1,1 @@
-037531	2025-01-09T09:39:10	style(cli): collapse duplicate helpers
+037532	2025-01-09T09:54:08	docs(store): avoid double close
