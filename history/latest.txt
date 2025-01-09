@@ -1,1 +1,1 @@
-037535	2025-01-09T10:17:22	fix(config): document migration steps
+037536	2025-01-09T10:34:55	perf(ui): reduce allocation in hot loop
