@@ -1,1 +1,1 @@
-037552	2025-01-09T13:34:39	fix(deps): normalise unicode input
+037553	2025-01-09T13:36:12	fix(config): add missing null check

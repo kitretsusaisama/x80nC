@@ -1,0 +1,3 @@
+2025-01-09T13:36:12 fix(config)
+fix(config): add missing null check
+synthetic commit 37553/60000
