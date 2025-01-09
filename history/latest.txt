@@ -1,1 +1,1 @@
-037546	2025-01-09T12:51:05	perf(cli): move constants to module
+037547	2025-01-09T12:57:31	ci(core): cache resolved config
