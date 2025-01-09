@@ -1,1 +1,1 @@
-037560	2025-01-09T14:29:36	style(config): align naming with spec
+037561	2025-01-09T14:32:11	chore(ui): reduce allocation in hot loop
