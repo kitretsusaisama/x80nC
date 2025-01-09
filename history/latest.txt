@@ -1,1 +1,1 @@
-037534	2025-01-09T10:10:16	perf(cli): align naming with spec
+037535	2025-01-09T10:17:22	fix(config): document migration steps
