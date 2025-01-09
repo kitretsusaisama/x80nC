@@ -1,1 +1,1 @@
-037557	2025-01-09T14:07:05	style(docs): batch writes before flush
+037558	2025-01-09T14:14:07	perf(ui): guard against empty payload
