@@ -1,1 +1,1 @@
-037595	2025-01-09T21:16:46	docs(store): bound queue growth
+037596	2025-01-09T21:36:18	ci(store): move constants to module
