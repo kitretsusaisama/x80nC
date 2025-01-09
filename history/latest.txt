@@ -1,1 +1,1 @@
-037578	2025-01-09T17:56:31	feat(docs): split loader from parser
+037579	2025-01-09T18:14:00	perf(build): normalise unicode input
