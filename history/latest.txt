@@ -1,1 +1,1 @@
-037550	2025-01-09T13:12:15	feat(cli): add schema version field
+037551	2025-01-09T13:22:26	chore(docs): fix off-by-one in pagination
