@@ -1,1 +1,1 @@
-037530	2025-01-09T09:37:13	style(ui): extract shared serializer
+037531	2025-01-09T09:39:10	style(cli): collapse duplicate helpers
