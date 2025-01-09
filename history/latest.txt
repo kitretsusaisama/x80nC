@@ -1,1 +1,1 @@
-037563	2025-01-09T14:59:16	build(build): fix race in init order
+037564	2025-01-09T15:18:12	test(ui): replace magic number with constant
