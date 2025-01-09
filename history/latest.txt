@@ -1,1 +1,1 @@
-037539	2025-01-09T11:08:20	build(core): reduce allocation in hot loop
+037540	2025-01-09T11:27:21	test(deps): cache resolved config
