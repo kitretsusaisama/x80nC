@@ -1,1 +1,1 @@
-037554	2025-01-09T13:44:31	feat(cli): document migration steps
+037555	2025-01-09T13:51:49	perf(docs): surface parse errors early
