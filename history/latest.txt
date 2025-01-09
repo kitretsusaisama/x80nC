@@ -1,1 +1,1 @@
-037591	2025-01-09T20:23:46	build(runtime): document migration steps
+037592	2025-01-09T20:33:02	ci(core): tighten input validation
