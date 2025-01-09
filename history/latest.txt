@@ -1,1 +1,1 @@
-037589	2025-01-09T20:03:46	refactor(ui): remove dead branch
+037590	2025-01-09T20:21:14	feat(api): batch writes before flush
