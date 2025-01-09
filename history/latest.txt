@@ -1,1 +1,1 @@
-037556	2025-01-09T13:55:04	feat(cli): tighten input validation
+037557	2025-01-09T14:07:05	style(docs): batch writes before flush
