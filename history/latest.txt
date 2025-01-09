@@ -1,1 +1,1 @@
-037568	2025-01-09T16:13:56	style(api): align naming with spec
+037569	2025-01-09T16:23:46	refactor(ui): simplify state machine
