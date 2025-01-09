@@ -1,1 +1,1 @@
-037555	2025-01-09T13:51:49	perf(docs): surface parse errors early
+037556	2025-01-09T13:55:04	feat(cli): tighten input validation
