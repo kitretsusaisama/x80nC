@@ -1,1 +1,1 @@
-037569	2025-01-09T16:23:46	refactor(ui): simplify state machine
+037570	2025-01-09T16:29:24	perf(deps): batch writes before flush
