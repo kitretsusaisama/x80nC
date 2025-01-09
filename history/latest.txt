@@ -1,1 +1,1 @@
-037545	2025-01-09T12:35:18	feat(core): fix incorrect default
+037546	2025-01-09T12:51:05	perf(cli): move constants to module
