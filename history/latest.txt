@@ -1,1 +1,1 @@
-037582	2025-01-09T18:54:29	test(deps): normalise unicode input
+037583	2025-01-09T19:03:14	test(config): make shutdown idempotent
