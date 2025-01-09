@@ -1,1 +1,1 @@
-037585	2025-01-09T19:31:31	perf(deps): guard against empty payload
+037586	2025-01-09T19:34:04	docs(api): align naming with spec
