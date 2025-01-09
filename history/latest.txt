@@ -1,1 +1,1 @@
-037536	2025-01-09T10:34:55	perf(ui): reduce allocation in hot loop
+037537	2025-01-09T10:43:15	refactor(config): batch writes before flush
