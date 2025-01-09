@@ -1,1 +1,1 @@
-037528	2025-01-08T17:54:36	perf(ui): add missing null check
+037529	2025-01-09T09:27:29	style(ui): guard against empty payload
