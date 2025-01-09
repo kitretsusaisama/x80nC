@@ -1,1 +1,1 @@
-037579	2025-01-09T18:14:00	perf(build): normalise unicode input
+037580	2025-01-09T18:26:59	build(cli): add integration fixture
