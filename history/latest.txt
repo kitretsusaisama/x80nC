@@ -1,1 +1,1 @@
-037553	2025-01-09T13:36:12	fix(config): add missing null check
+037554	2025-01-09T13:44:31	feat(cli): document migration steps
