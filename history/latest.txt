@@ -1,1 +1,1 @@
-037529	2025-01-09T09:27:29	style(ui): guard against empty payload
+037530	2025-01-09T09:37:13	style(ui): extract shared serializer

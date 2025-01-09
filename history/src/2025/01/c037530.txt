@@ -1,0 +1,3 @@
+2025-01-09T09:37:13 style(ui)
+style(ui): extract shared serializer
+synthetic commit 37530/60000
