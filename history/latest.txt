@@ -1,1 +1,1 @@
-037604	2025-01-10T17:24:42	ci(config): fix off-by-one in pagination
+037605	2025-01-10T18:15:06	style(store): normalise unicode input
