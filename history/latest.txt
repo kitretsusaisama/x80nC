@@ -1,1 +1,1 @@
-037605	2025-01-10T18:15:06	style(store): normalise unicode input
+037606	2025-01-10T18:38:33	fix(config): surface parse errors early
