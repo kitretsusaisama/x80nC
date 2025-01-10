@@ -1,1 +1,1 @@
-037603	2025-01-10T16:04:09	ci(build): tighten input validation
+037604	2025-01-10T17:24:42	ci(config): fix off-by-one in pagination
