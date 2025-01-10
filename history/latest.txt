@@ -1,1 +1,1 @@
-037602	2025-01-10T14:57:57	docs(store): document migration steps
+037603	2025-01-10T16:04:09	ci(build): tighten input validation
