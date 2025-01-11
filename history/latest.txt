@@ -1,1 +1,1 @@
-037609	2025-01-10T21:32:00	feat(build): document migration steps
+037610	2025-01-11T10:20:51	perf(config): add retry backoff to client
