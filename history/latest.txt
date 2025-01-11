@@ -1,1 +1,1 @@
-037614	2025-01-11T19:05:07	docs(ui): add schema version field
+037615	2025-01-11T20:52:19	refactor(store): guard against empty payload
