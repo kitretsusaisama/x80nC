@@ -1,1 +1,1 @@
-037632	2025-01-12T15:28:30	fix(build): extract shared serializer
+037633	2025-01-12T15:29:40	build(store): add schema version field
