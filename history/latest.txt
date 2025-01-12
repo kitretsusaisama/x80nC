@@ -1,1 +1,1 @@
-037630	2025-01-12T15:12:00	refactor(store): fix incorrect default
+037631	2025-01-12T15:19:53	docs(cli): add retry backoff to client
