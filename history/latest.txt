@@ -1,1 +1,1 @@
-037673	2025-01-12T20:56:50	build(core): normalise unicode input
+037674	2025-01-12T21:03:11	test(cli): batch writes before flush
