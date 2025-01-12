@@ -1,1 +1,1 @@
-037685	2025-01-12T22:38:14	chore(docs): batch writes before flush
+037686	2025-01-12T22:43:01	ci(api): drop deprecated option alias
