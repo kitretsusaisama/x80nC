@@ -1,1 +1,1 @@
-037664	2025-01-12T19:30:30	refactor(cli): reduce allocation in hot loop
+037665	2025-01-12T19:45:04	docs(ui): add regression test for parser
