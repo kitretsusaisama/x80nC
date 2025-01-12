@@ -1,1 +1,1 @@
-037661	2025-01-12T19:04:29	chore(api): replace magic number with constant
+037662	2025-01-12T19:16:54	perf(store): fix race in init order
