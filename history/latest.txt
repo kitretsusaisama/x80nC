@@ -1,1 +1,1 @@
-037684	2025-01-12T22:30:32	refactor(core): fix off-by-one in pagination
+037685	2025-01-12T22:38:14	chore(docs): batch writes before flush
