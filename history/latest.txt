@@ -1,1 +1,1 @@
-037659	2025-01-12T18:47:54	perf(deps): add timeout to outbound call
+037660	2025-01-12T18:54:42	chore(ui): simplify state machine
