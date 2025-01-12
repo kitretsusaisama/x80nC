@@ -1,1 +1,1 @@
-037669	2025-01-12T20:20:25	ci(api): avoid double close
+037670	2025-01-12T20:34:57	docs(runtime): shorten critical section
