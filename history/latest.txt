@@ -1,1 +1,1 @@
-037645	2025-01-12T17:13:16	fix(store): verify checksum before write
+037646	2025-01-12T17:16:40	build(deps): bound queue growth
