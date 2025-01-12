@@ -1,1 +1,1 @@
-037648	2025-01-12T17:35:01	perf(docs): pin dependency range
+037649	2025-01-12T17:42:16	ci(build): reduce allocation in hot loop
