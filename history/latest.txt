@@ -1,1 +1,1 @@
-037643	2025-01-12T17:00:33	refactor(config): add guard for stale cursor
+037644	2025-01-12T17:01:18	chore(cli): split loader from parser
