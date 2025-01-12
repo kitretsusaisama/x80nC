@@ -1,1 +1,1 @@
-037620	2025-01-12T13:44:03	ci(ui): guard against empty payload
+037621	2025-01-12T13:57:20	refactor(core): simplify state machine
