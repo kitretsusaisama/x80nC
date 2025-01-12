@@ -1,1 +1,1 @@
-037680	2025-01-12T22:00:10	docs(cli): pin dependency range
+037681	2025-01-12T22:12:01	fix(store): fix incorrect default
