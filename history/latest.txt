@@ -1,1 +1,1 @@
-037652	2025-01-12T18:03:30	perf(deps): shorten critical section
+037653	2025-01-12T18:12:56	build(core): add regression test for parser
