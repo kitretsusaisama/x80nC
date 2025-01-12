@@ -1,1 +1,1 @@
-037662	2025-01-12T19:16:54	perf(store): fix race in init order
+037663	2025-01-12T19:23:41	refactor(store): document migration steps
