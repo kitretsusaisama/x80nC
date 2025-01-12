@@ -1,1 +1,1 @@
-037631	2025-01-12T15:19:53	docs(cli): add retry backoff to client
+037632	2025-01-12T15:28:30	fix(build): extract shared serializer
