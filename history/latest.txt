@@ -1,1 +1,1 @@
-037638	2025-01-12T16:14:27	build(ui): document error codes
+037639	2025-01-12T16:20:29	chore(ui): add missing null check
