@@ -1,1 +1,1 @@
-037619	2025-01-12T13:35:22	ci(core): collapse duplicate helpers
+037620	2025-01-12T13:44:03	ci(ui): guard against empty payload
