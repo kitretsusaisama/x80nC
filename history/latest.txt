@@ -1,1 +1,1 @@
-037633	2025-01-12T15:29:40	build(store): add schema version field
+037634	2025-01-12T15:39:08	refactor(core): add compat shim
