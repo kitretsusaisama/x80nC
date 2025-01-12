@@ -1,1 +1,1 @@
-037678	2025-01-12T21:34:08	test(build): shorten critical section
+037679	2025-01-12T21:47:41	style(core): add schema version field
