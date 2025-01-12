@@ -1,1 +1,1 @@
-037654	2025-01-12T18:25:03	perf(runtime): add compat shim
+037655	2025-01-12T18:28:11	build(runtime): add guard for stale cursor
