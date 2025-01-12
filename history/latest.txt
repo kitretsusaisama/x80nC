@@ -1,1 +1,1 @@
-037655	2025-01-12T18:28:11	build(runtime): add guard for stale cursor
+037656	2025-01-12T18:29:14	ci(docs): document error codes
