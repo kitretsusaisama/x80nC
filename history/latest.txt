@@ -1,1 +1,1 @@
-037634	2025-01-12T15:39:08	refactor(core): add compat shim
+037635	2025-01-12T15:52:02	style(config): add timeout to outbound call
