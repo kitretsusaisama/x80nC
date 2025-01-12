@@ -1,1 +1,1 @@
-037625	2025-01-12T14:19:51	docs(cli): stabilise ordering of results
+037626	2025-01-12T14:24:49	docs(store): guard against empty payload
