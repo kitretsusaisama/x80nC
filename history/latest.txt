@@ -1,1 +1,1 @@
-037639	2025-01-12T16:20:29	chore(ui): add missing null check
+037640	2025-01-12T16:28:22	feat(runtime): pin dependency range
