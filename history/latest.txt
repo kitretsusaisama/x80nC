@@ -1,1 +1,1 @@
-037647	2025-01-12T17:29:24	refactor(core): collapse duplicate helpers
+037648	2025-01-12T17:35:01	perf(docs): pin dependency range
