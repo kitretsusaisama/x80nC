@@ -1,1 +1,1 @@
-037621	2025-01-12T13:57:20	refactor(core): simplify state machine
+037622	2025-01-12T14:01:36	docs(store): drop deprecated option alias
