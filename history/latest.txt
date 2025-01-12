@@ -1,1 +1,1 @@
-037629	2025-01-12T15:04:49	style(config): clean up unused imports
+037630	2025-01-12T15:12:00	refactor(store): fix incorrect default
