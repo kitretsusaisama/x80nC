@@ -1,1 +1,1 @@
-037644	2025-01-12T17:01:18	chore(cli): split loader from parser
+037645	2025-01-12T17:13:16	fix(store): verify checksum before write
