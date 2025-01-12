@@ -1,1 +1,1 @@
-037682	2025-01-12T22:13:22	feat(docs): add compat shim
+037683	2025-01-12T22:18:01	fix(config): harden path normalisation
