@@ -1,1 +1,1 @@
-037667	2025-01-12T20:03:55	build(config): document migration steps
+037668	2025-01-12T20:14:00	refactor(store): add schema version field
