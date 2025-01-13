@@ -1,1 +1,1 @@
-037699	2025-01-13T15:14:13	build(docs): bound queue growth
+037700	2025-01-13T15:17:05	style(store): fix race in init order
