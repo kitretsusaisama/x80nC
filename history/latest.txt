@@ -1,1 +1,1 @@
-037709	2025-01-13T17:29:38	style(docs): reduce allocation in hot loop
+037710	2025-01-13T17:44:22	fix(core): simplify state machine
