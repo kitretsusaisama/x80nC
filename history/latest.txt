@@ -1,1 +1,1 @@
-037691	2025-01-13T13:11:33	test(core): bound queue growth
+037692	2025-01-13T13:35:06	ci(ui): split loader from parser
