@@ -1,1 +1,1 @@
-037689	2025-01-13T13:03:30	ci(core): reduce allocation in hot loop
+037690	2025-01-13T13:06:48	ci(core): split loader from parser
