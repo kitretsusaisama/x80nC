@@ -1,1 +1,1 @@
-037688	2025-01-13T12:49:11	test(ui): fix off-by-one in pagination
+037689	2025-01-13T13:03:30	ci(core): reduce allocation in hot loop
