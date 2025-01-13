@@ -1,1 +1,1 @@
-037705	2025-01-13T16:44:42	refactor(deps): tighten input validation
+037706	2025-01-13T16:59:20	feat(core): replace magic number with constant
