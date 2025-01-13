@@ -1,1 +1,1 @@
-037708	2025-01-13T17:05:25	feat(core): fix off-by-one in pagination
+037709	2025-01-13T17:29:38	style(docs): reduce allocation in hot loop
