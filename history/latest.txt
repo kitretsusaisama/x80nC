@@ -1,1 +1,1 @@
-037700	2025-01-13T15:17:05	style(store): fix race in init order
+037701	2025-01-13T15:24:27	fix(ui): fix incorrect default
