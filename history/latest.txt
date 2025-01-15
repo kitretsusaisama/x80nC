@@ -1,1 +1,1 @@
-037773	2025-01-15T18:51:11	fix(deps): add missing null check
+037774	2025-01-15T19:05:50	style(docs): add integration fixture
