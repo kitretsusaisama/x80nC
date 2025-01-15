@@ -1,1 +1,1 @@
-037784	2025-01-15T20:26:05	feat(runtime): batch writes before flush
+037785	2025-01-15T20:42:29	perf(store): add guard for stale cursor
