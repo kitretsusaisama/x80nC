@@ -1,1 +1,1 @@
-037766	2025-01-15T17:38:08	build(build): add bench for sort path
+037767	2025-01-15T17:47:58	perf(config): reduce allocation in hot loop
