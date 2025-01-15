@@ -1,1 +1,1 @@
-037761	2025-01-15T16:52:04	refactor(cli): document migration steps
+037762	2025-01-15T16:58:21	perf(ui): make shutdown idempotent
