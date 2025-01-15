@@ -1,1 +1,1 @@
-037753	2025-01-15T15:32:02	chore(deps): add guard for stale cursor
+037754	2025-01-15T15:40:16	chore(build): pin dependency range
