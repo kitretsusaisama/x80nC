@@ -1,1 +1,1 @@
-037774	2025-01-15T19:05:50	style(docs): add integration fixture
+037775	2025-01-15T19:07:26	fix(config): drop deprecated option alias
