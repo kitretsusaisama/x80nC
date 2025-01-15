@@ -1,1 +1,1 @@
-037775	2025-01-15T19:07:26	fix(config): drop deprecated option alias
+037776	2025-01-15T19:15:30	test(docs): guard against empty payload
