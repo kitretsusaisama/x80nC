@@ -1,1 +1,1 @@
-037797	2025-01-15T22:05:09	docs(core): guard against empty payload
+037798	2025-01-15T22:14:34	docs(deps): simplify state machine
