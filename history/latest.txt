@@ -1,1 +1,1 @@
-037781	2025-01-15T19:47:29	test(deps): cache resolved config
+037782	2025-01-15T19:52:32	feat(store): shorten critical section
