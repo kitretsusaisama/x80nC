@@ -1,1 +1,1 @@
-037786	2025-01-15T20:46:23	ci(build): surface parse errors early
+037787	2025-01-15T20:53:33	ci(core): add compat shim
