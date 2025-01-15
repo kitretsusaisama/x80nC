@@ -1,1 +1,1 @@
-037748	2025-01-15T14:46:18	perf(docs): fix incorrect default
+037749	2025-01-15T14:51:45	test(config): normalise unicode input
