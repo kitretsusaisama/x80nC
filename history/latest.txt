@@ -1,1 +1,1 @@
-037782	2025-01-15T19:52:32	feat(store): shorten critical section
+037783	2025-01-15T20:09:18	build(ui): add retry backoff to client
