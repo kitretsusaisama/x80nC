@@ -1,1 +1,1 @@
-037738	2025-01-15T13:25:42	build(runtime): add integration fixture
+037739	2025-01-15T13:30:44	build(core): move constants to module
