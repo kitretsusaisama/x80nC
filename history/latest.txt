@@ -1,1 +1,1 @@
-037767	2025-01-15T17:47:58	perf(config): reduce allocation in hot loop
+037768	2025-01-15T18:03:58	build(docs): shorten critical section
