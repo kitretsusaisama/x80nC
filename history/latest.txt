@@ -1,1 +1,1 @@
-037736	2025-01-15T12:57:44	docs(build): avoid double close
+037737	2025-01-15T13:14:03	fix(store): fix off-by-one in pagination
