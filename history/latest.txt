@@ -1,1 +1,1 @@
-037783	2025-01-15T20:09:18	build(ui): add retry backoff to client
+037784	2025-01-15T20:26:05	feat(runtime): batch writes before flush
