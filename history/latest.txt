@@ -1,1 +1,1 @@
-037762	2025-01-15T16:58:21	perf(ui): make shutdown idempotent
+037763	2025-01-15T17:12:17	docs(ui): add integration fixture
