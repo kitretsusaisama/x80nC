@@ -1,1 +1,1 @@
-037791	2025-01-15T21:23:06	docs(config): add schema version field
+037792	2025-01-15T21:29:00	feat(config): add structured log fields
