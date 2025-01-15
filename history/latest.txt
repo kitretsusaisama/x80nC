@@ -1,1 +1,1 @@
-037727	2025-01-15T11:30:14	style(ui): bound queue growth
+037728	2025-01-15T11:43:42	docs(ui): add guard for stale cursor
