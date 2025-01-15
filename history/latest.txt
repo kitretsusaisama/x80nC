@@ -1,1 +1,1 @@
-037728	2025-01-15T11:43:42	docs(ui): add guard for stale cursor
+037729	2025-01-15T11:51:16	chore(core): shorten critical section
