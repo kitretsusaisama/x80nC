@@ -1,1 +1,1 @@
-037751	2025-01-15T15:17:07	docs(build): shorten critical section
+037752	2025-01-15T15:24:56	test(api): extract shared serializer
