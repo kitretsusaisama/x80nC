@@ -1,1 +1,1 @@
-037798	2025-01-15T22:14:34	docs(deps): simplify state machine
+037799	2025-01-15T22:21:45	refactor(core): add guard for stale cursor
