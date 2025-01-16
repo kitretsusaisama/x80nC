@@ -1,1 +1,1 @@
-037800	2025-01-16T10:25:09	chore(build): simplify state machine
+037801	2025-01-16T10:25:54	perf(ui): add guard for stale cursor
