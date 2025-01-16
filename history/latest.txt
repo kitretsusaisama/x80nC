@@ -1,1 +1,1 @@
-037807	2025-01-16T17:39:30	fix(cli): make shutdown idempotent
+037808	2025-01-16T18:59:23	chore(api): pin dependency range
