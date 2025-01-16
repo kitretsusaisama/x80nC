@@ -1,0 +1,3 @@
+2025-01-16T10:40:42 refactor(docs)
+refactor(docs): add retry backoff to client
+synthetic commit 37802/60000

@@ -1,1 +1,1 @@
-037801	2025-01-16T10:25:54	perf(ui): add guard for stale cursor
+037802	2025-01-16T10:40:42	refactor(docs): add retry backoff to client
