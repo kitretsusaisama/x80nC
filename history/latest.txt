@@ -1,1 +1,1 @@
-037808	2025-01-16T18:59:23	chore(api): pin dependency range
+037809	2025-01-17T10:03:12	fix(build): add retry backoff to client
