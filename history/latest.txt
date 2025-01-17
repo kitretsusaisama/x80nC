@@ -1,1 +1,1 @@
-037821	2025-01-17T19:57:43	style(deps): reduce allocation in hot loop
+037822	2025-01-17T20:23:35	ci(build): replace magic number with constant
