@@ -1,1 +1,1 @@
-037813	2025-01-17T14:01:24	ci(ui): extract shared serializer
+037814	2025-01-17T14:02:47	ci(api): drop deprecated option alias
