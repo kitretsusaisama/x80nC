@@ -1,1 +1,1 @@
-037823	2025-01-17T21:26:58	chore(cli): clean up unused imports
+037824	2025-01-17T22:39:00	ci(cli): simplify state machine
