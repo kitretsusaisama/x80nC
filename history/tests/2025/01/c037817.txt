@@ -1,0 +1,3 @@
+2025-01-17T16:04:13 test(cli)
+test(cli): fix off-by-one in pagination
+synthetic commit 37817/60000
