@@ -1,1 +1,1 @@
-037818	2025-01-17T17:05:04	build(config): add structured log fields
+037819	2025-01-17T17:24:46	feat(core): fix race in init order
