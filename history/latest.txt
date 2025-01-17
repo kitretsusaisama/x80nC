@@ -1,1 +1,1 @@
-037820	2025-01-17T18:43:06	feat(cli): add integration fixture
+037821	2025-01-17T19:57:43	style(deps): reduce allocation in hot loop
