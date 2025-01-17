@@ -1,1 +1,1 @@
-037809	2025-01-17T10:03:12	fix(build): add retry backoff to client
+037810	2025-01-17T11:19:56	perf(core): add compat shim
