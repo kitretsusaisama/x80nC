@@ -1,1 +1,1 @@
-037824	2025-01-17T22:39:00	ci(cli): simplify state machine
+037825	2025-01-17T22:43:11	chore(store): add guard for stale cursor
