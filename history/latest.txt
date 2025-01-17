@@ -1,1 +1,1 @@
-037817	2025-01-17T16:04:13	test(cli): fix off-by-one in pagination
+037818	2025-01-17T17:05:04	build(config): add structured log fields
