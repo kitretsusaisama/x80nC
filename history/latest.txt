@@ -1,1 +1,1 @@
-037810	2025-01-17T11:19:56	perf(core): add compat shim
+037811	2025-01-17T12:35:47	refactor(store): make shutdown idempotent
