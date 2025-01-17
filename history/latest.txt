@@ -1,1 +1,1 @@
-037819	2025-01-17T17:24:46	feat(core): fix race in init order
+037820	2025-01-17T18:43:06	feat(cli): add integration fixture
