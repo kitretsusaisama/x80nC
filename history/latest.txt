@@ -1,1 +1,1 @@
-037814	2025-01-17T14:02:47	ci(api): drop deprecated option alias
+037815	2025-01-17T15:08:27	fix(api): split loader from parser
