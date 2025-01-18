@@ -1,1 +1,1 @@
-037826	2025-01-18T09:13:46	refactor(deps): add schema version field
+037827	2025-01-18T14:14:59	ci(build): add retry backoff to client
