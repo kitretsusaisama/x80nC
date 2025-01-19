@@ -1,1 +1,1 @@
-037846	2025-01-19T17:53:33	chore(api): batch writes before flush
+037847	2025-01-19T18:04:34	perf(store): move constants to module
