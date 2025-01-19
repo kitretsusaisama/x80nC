@@ -1,1 +1,1 @@
-037844	2025-01-19T17:13:19	test(config): harden path normalisation
+037845	2025-01-19T17:25:52	ci(docs): extract shared serializer
