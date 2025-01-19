@@ -1,1 +1,1 @@
-037847	2025-01-19T18:04:34	perf(store): move constants to module
+037848	2025-01-19T18:44:03	style(core): verify checksum before write
