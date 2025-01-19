@@ -1,1 +1,1 @@
-037845	2025-01-19T17:25:52	ci(docs): extract shared serializer
+037846	2025-01-19T17:53:33	chore(api): batch writes before flush
