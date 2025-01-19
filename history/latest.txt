@@ -1,1 +1,1 @@
-037840	2025-01-19T15:11:23	perf(runtime): add structured log fields
+037841	2025-01-19T15:20:17	test(store): extract shared serializer
