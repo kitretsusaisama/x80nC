@@ -1,1 +1,1 @@
-037839	2025-01-19T14:30:12	build(api): tighten input validation
+037840	2025-01-19T15:11:23	perf(runtime): add structured log fields
