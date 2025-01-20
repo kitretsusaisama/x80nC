@@ -1,1 +1,1 @@
-037869	2025-01-20T14:08:41	refactor(api): pin dependency range
+037870	2025-01-20T14:19:54	feat(build): add structured log fields
