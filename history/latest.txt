@@ -1,1 +1,1 @@
-037901	2025-01-20T18:19:31	perf(api): add structured log fields
+037902	2025-01-20T18:32:45	perf(api): align naming with spec
