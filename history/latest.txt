@@ -1,1 +1,1 @@
-037886	2025-01-20T16:23:31	test(store): add retry backoff to client
+037887	2025-01-20T16:26:50	build(build): add schema version field
