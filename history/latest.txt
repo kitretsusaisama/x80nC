@@ -1,1 +1,1 @@
-037871	2025-01-20T14:26:25	chore(config): add integration fixture
+037872	2025-01-20T14:38:09	style(store): verify checksum before write
