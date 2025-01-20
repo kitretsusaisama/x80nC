@@ -1,1 +1,1 @@
-037910	2025-01-20T19:29:23	fix(store): fix incorrect default
+037911	2025-01-20T19:44:31	refactor(docs): drop deprecated option alias
