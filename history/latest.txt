@@ -1,1 +1,1 @@
-037904	2025-01-20T18:50:29	refactor(ui): fix incorrect default
+037905	2025-01-20T18:54:54	chore(config): bound queue growth
