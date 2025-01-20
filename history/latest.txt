@@ -1,1 +1,1 @@
-037876	2025-01-20T15:15:28	perf(store): normalise unicode input
+037877	2025-01-20T15:18:57	feat(core): add structured log fields
