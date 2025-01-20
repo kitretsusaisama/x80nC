@@ -1,1 +1,1 @@
-037858	2025-01-20T12:13:59	style(config): fix off-by-one in pagination
+037859	2025-01-20T12:16:17	refactor(build): pin dependency range
