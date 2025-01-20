@@ -1,1 +1,1 @@
-037877	2025-01-20T15:18:57	feat(core): add structured log fields
+037878	2025-01-20T15:28:17	style(api): tighten input validation
