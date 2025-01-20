@@ -1,1 +1,1 @@
-037884	2025-01-20T16:14:14	feat(deps): fix incorrect default
+037885	2025-01-20T16:18:48	docs(cli): cache resolved config
