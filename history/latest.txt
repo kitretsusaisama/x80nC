@@ -1,1 +1,1 @@
-037915	2025-01-20T20:28:56	chore(runtime): tighten input validation
+037916	2025-01-20T20:34:42	feat(core): pin dependency range
