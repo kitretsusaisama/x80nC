@@ -1,1 +1,1 @@
-037872	2025-01-20T14:38:09	style(store): verify checksum before write
+037873	2025-01-20T14:46:41	test(config): harden path normalisation
