@@ -1,1 +1,1 @@
-037878	2025-01-20T15:28:17	style(api): tighten input validation
+037879	2025-01-20T15:33:40	refactor(build): pin dependency range
