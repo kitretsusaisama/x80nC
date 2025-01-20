@@ -1,1 +1,1 @@
-037867	2025-01-20T13:47:18	feat(build): align naming with spec
+037868	2025-01-20T13:59:01	refactor(store): add missing null check
