@@ -1,1 +1,1 @@
-037907	2025-01-20T19:08:53	perf(config): clean up unused imports
+037908	2025-01-20T19:15:47	chore(docs): add compat shim
