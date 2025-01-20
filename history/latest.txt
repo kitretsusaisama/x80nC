@@ -1,1 +1,1 @@
-037900	2025-01-20T18:04:18	build(cli): stabilise ordering of results
+037901	2025-01-20T18:19:31	perf(api): add structured log fields
