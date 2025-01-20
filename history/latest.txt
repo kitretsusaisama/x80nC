@@ -1,1 +1,1 @@
-037863	2025-01-20T12:56:40	docs(deps): add retry backoff to client
+037864	2025-01-20T13:12:20	feat(config): add missing null check
