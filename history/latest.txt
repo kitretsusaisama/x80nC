@@ -1,1 +1,1 @@
-037894	2025-01-20T17:09:43	fix(store): add missing null check
+037895	2025-01-20T17:24:36	fix(runtime): extract shared serializer
