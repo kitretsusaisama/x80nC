@@ -1,1 +1,1 @@
-037898	2025-01-20T17:43:15	build(build): pin dependency range
+037899	2025-01-20T17:58:49	refactor(store): align naming with spec
