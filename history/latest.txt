@@ -1,1 +1,1 @@
-037860	2025-01-20T12:23:57	style(cli): add integration fixture
+037861	2025-01-20T12:35:45	build(cli): fix off-by-one in pagination
