@@ -1,1 +1,1 @@
-037951	2025-01-21T15:48:52	fix(api): add regression test for parser
+037952	2025-01-21T16:00:21	ci(cli): split loader from parser
