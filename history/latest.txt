@@ -1,1 +1,1 @@
-037945	2025-01-21T15:12:24	refactor(deps): add regression test for parser
+037946	2025-01-21T15:20:54	style(ui): add integration fixture
