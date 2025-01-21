@@ -1,1 +1,1 @@
-037956	2025-01-21T16:38:16	style(core): document migration steps
+037957	2025-01-21T16:49:17	feat(build): verify checksum before write
