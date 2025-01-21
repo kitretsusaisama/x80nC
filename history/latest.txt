@@ -1,1 +1,1 @@
-037938	2025-01-21T14:31:12	build(core): reduce allocation in hot loop
+037939	2025-01-21T14:36:08	style(build): add retry backoff to client
