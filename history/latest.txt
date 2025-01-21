@@ -1,1 +1,1 @@
-037960	2025-01-21T17:11:30	test(config): add missing null check
+037961	2025-01-21T17:23:55	style(runtime): tighten input validation
