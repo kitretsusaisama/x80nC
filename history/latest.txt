@@ -1,1 +1,1 @@
-037946	2025-01-21T15:20:54	style(ui): add integration fixture
+037947	2025-01-21T15:24:31	chore(config): reduce allocation in hot loop
