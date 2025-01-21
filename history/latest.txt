@@ -1,1 +1,1 @@
-037955	2025-01-21T16:26:59	ci(store): move constants to module
+037956	2025-01-21T16:38:16	style(core): document migration steps
