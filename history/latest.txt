@@ -1,1 +1,1 @@
-037933	2025-01-21T14:06:11	feat(ui): add timeout to outbound call
+037934	2025-01-21T14:15:42	perf(store): cache resolved config
