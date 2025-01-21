@@ -1,1 +1,1 @@
-037941	2025-01-21T14:44:18	perf(config): split loader from parser
+037942	2025-01-21T14:55:36	ci(build): drop deprecated option alias
