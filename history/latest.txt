@@ -1,1 +1,1 @@
-037957	2025-01-21T16:49:17	feat(build): verify checksum before write
+037958	2025-01-21T16:59:45	chore(runtime): guard against empty payload
