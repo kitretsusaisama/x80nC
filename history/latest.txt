@@ -1,1 +1,1 @@
-037961	2025-01-21T17:23:55	style(runtime): tighten input validation
+037962	2025-01-21T17:34:56	docs(core): add guard for stale cursor
