@@ -1,1 +1,1 @@
-037958	2025-01-21T16:59:45	chore(runtime): guard against empty payload
+037959	2025-01-21T17:04:16	build(build): surface parse errors early
