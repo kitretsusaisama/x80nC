@@ -1,1 +1,1 @@
-037919	2025-01-21T12:53:50	chore(ui): fix race in init order
+037920	2025-01-21T13:05:28	feat(docs): guard against empty payload
