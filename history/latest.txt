@@ -1,1 +1,1 @@
-037954	2025-01-21T16:19:09	ci(docs): fix incorrect default
+037955	2025-01-21T16:26:59	ci(store): move constants to module
