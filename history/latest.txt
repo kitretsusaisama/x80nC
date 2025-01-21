@@ -1,1 +1,1 @@
-037916	2025-01-20T20:34:42	feat(core): pin dependency range
+037917	2025-01-21T12:39:34	refactor(cli): split loader from parser
