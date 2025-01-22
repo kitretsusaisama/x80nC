@@ -1,1 +1,1 @@
-037963	2025-01-21T17:39:23	docs(build): make shutdown idempotent
+037964	2025-01-22T09:25:09	perf(runtime): extract shared serializer
