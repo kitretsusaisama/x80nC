@@ -1,1 +1,1 @@
-037967	2025-01-22T16:46:15	feat(runtime): align naming with spec
+037968	2025-01-22T18:47:39	test(ui): add guard for stale cursor
