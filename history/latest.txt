@@ -1,1 +1,1 @@
-038000	2025-01-23T15:15:44	fix(ui): add compat shim
+038001	2025-01-23T15:25:36	refactor(core): stabilise ordering of results
