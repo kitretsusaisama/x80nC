@@ -1,1 +1,1 @@
-038025	2025-01-23T19:01:21	build(store): document migration steps
+038026	2025-01-23T19:08:24	test(cli): add integration fixture
