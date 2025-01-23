@@ -1,1 +1,1 @@
-037970	2025-01-23T11:08:07	test(core): fix race in init order
+037971	2025-01-23T11:23:06	build(ui): document migration steps
