@@ -1,1 +1,1 @@
-038007	2025-01-23T16:08:17	style(build): simplify state machine
+038008	2025-01-23T16:23:52	chore(store): split loader from parser
