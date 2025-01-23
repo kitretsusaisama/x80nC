@@ -1,1 +1,1 @@
-037990	2025-01-23T14:03:46	fix(build): reduce allocation in hot loop
+037991	2025-01-23T14:19:40	docs(core): bound queue growth
