@@ -1,1 +1,1 @@
-038012	2025-01-23T16:54:46	docs(ui): verify checksum before write
+038013	2025-01-23T17:02:10	test(config): normalise unicode input
