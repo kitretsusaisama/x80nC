@@ -1,0 +1,3 @@
+2025-01-23T19:20:58 fix(ui)
+fix(ui): batch writes before flush
+synthetic commit 38027/60000

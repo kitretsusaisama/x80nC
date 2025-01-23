@@ -1,1 +1,1 @@
-038026	2025-01-23T19:08:24	test(cli): add integration fixture
+038027	2025-01-23T19:20:58	fix(ui): batch writes before flush
