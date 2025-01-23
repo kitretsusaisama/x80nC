@@ -1,1 +1,1 @@
-037975	2025-01-23T12:06:39	style(deps): make shutdown idempotent
+037976	2025-01-23T12:10:37	ci(cli): split loader from parser
