@@ -1,1 +1,1 @@
-037999	2025-01-23T15:08:53	refactor(ui): add integration fixture
+038000	2025-01-23T15:15:44	fix(ui): add compat shim
