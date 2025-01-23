@@ -1,1 +1,1 @@
-037983	2025-01-23T13:08:31	docs(docs): add structured log fields
+037984	2025-01-23T13:16:12	build(store): replace magic number with constant
