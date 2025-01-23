@@ -1,1 +1,1 @@
-038036	2025-01-23T20:53:47	fix(store): verify checksum before write
+038037	2025-01-23T21:02:59	chore(config): add retry backoff to client
