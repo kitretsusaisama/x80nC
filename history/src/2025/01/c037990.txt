@@ -1,0 +1,3 @@
+2025-01-23T14:03:46 fix(build)
+fix(build): reduce allocation in hot loop
+synthetic commit 37990/60000

@@ -1,1 +1,1 @@
-037989	2025-01-23T13:57:25	docs(build): fix off-by-one in pagination
+037990	2025-01-23T14:03:46	fix(build): reduce allocation in hot loop
