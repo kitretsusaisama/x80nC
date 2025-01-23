@@ -1,1 +1,1 @@
-037994	2025-01-23T14:38:42	fix(ui): cache resolved config
+037995	2025-01-23T14:52:05	refactor(ui): add timeout to outbound call
