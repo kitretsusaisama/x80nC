@@ -1,1 +1,1 @@
-038031	2025-01-23T19:55:26	fix(docs): add structured log fields
+038032	2025-01-23T20:09:12	ci(api): avoid double close
