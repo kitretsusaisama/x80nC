@@ -1,1 +1,1 @@
-038014	2025-01-23T17:09:20	style(cli): shorten critical section
+038015	2025-01-23T17:18:06	refactor(store): replace magic number with constant
