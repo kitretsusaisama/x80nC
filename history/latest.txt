@@ -1,1 +1,1 @@
-037978	2025-01-23T12:30:04	style(api): remove dead branch
+037979	2025-01-23T12:34:49	build(store): reduce allocation in hot loop
