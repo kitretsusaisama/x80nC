@@ -1,1 +1,1 @@
-037993	2025-01-23T14:28:15	docs(build): tighten input validation
+037994	2025-01-23T14:38:42	fix(ui): cache resolved config
