@@ -1,1 +1,1 @@
-038003	2025-01-23T15:38:08	refactor(ui): remove dead branch
+038004	2025-01-23T15:50:41	ci(cli): add guard for stale cursor
