@@ -1,1 +1,1 @@
-037996	2025-01-23T14:58:40	build(docs): add structured log fields
+037997	2025-01-23T15:02:11	build(store): verify checksum before write
