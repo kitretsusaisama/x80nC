@@ -1,1 +1,1 @@
-038029	2025-01-23T19:38:03	test(store): collapse duplicate helpers
+038030	2025-01-23T19:54:17	perf(config): extract shared serializer
