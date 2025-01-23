@@ -1,1 +1,1 @@
-037974	2025-01-23T11:53:47	refactor(config): batch writes before flush
+037975	2025-01-23T12:06:39	style(deps): make shutdown idempotent
