@@ -1,1 +1,1 @@
-038008	2025-01-23T16:23:52	chore(store): split loader from parser
+038009	2025-01-23T16:29:11	refactor(ui): replace magic number with constant
