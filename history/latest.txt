@@ -1,1 +1,1 @@
-038006	2025-01-23T16:04:25	feat(deps): split loader from parser
+038007	2025-01-23T16:08:17	style(build): simplify state machine
