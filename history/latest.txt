@@ -1,1 +1,1 @@
-038030	2025-01-23T19:54:17	perf(config): extract shared serializer
+038031	2025-01-23T19:55:26	fix(docs): add structured log fields
