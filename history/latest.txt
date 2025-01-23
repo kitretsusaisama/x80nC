@@ -1,1 +1,1 @@
-038015	2025-01-23T17:18:06	refactor(store): replace magic number with constant
+038016	2025-01-23T17:33:26	fix(deps): add guard for stale cursor
