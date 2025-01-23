@@ -1,1 +1,1 @@
-038032	2025-01-23T20:09:12	ci(api): avoid double close
+038033	2025-01-23T20:24:46	fix(core): cache resolved config
