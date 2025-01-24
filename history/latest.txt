@@ -1,1 +1,1 @@
-038052	2025-01-24T16:34:37	style(cli): clean up unused imports
+038053	2025-01-24T16:50:49	style(deps): add guard for stale cursor
