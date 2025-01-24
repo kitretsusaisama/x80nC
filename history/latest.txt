@@ -1,1 +1,1 @@
-038053	2025-01-24T16:50:49	style(deps): add guard for stale cursor
+038054	2025-01-24T17:37:24	perf(ui): split loader from parser
