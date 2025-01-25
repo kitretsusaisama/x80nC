@@ -1,1 +1,1 @@
-038084	2025-01-25T19:59:10	feat(config): simplify state machine
+038085	2025-01-25T20:14:24	style(ui): extract shared serializer
