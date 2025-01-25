@@ -1,1 +1,1 @@
-038074	2025-01-25T15:29:53	chore(core): verify checksum before write
+038075	2025-01-25T16:06:11	ci(docs): harden path normalisation
