@@ -1,1 +1,1 @@
-038057	2025-01-25T09:39:39	test(ui): replace magic number with constant
+038058	2025-01-25T09:47:50	style(cli): add structured log fields
