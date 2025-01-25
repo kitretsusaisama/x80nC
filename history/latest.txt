@@ -1,1 +1,1 @@
-038085	2025-01-25T20:14:24	style(ui): extract shared serializer
+038086	2025-01-25T20:37:19	docs(api): add structured log fields
