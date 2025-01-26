@@ -1,1 +1,1 @@
-038088	2025-01-25T21:12:58	docs(runtime): add guard for stale cursor
+038089	2025-01-26T09:38:44	fix(runtime): batch writes before flush
