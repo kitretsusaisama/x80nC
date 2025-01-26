@@ -1,1 +1,1 @@
-038094	2025-01-26T11:58:06	perf(cli): document error codes
+038095	2025-01-26T12:25:52	feat(build): add missing null check
