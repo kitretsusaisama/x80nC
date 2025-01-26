@@ -1,1 +1,1 @@
-038089	2025-01-26T09:38:44	fix(runtime): batch writes before flush
+038090	2025-01-26T10:17:55	style(build): surface parse errors early
