@@ -1,1 +1,1 @@
-038098	2025-01-26T14:07:57	style(docs): shorten critical section
+038099	2025-01-26T14:47:23	fix(build): guard against empty payload
