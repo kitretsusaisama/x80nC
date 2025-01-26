@@ -1,1 +1,1 @@
-038093	2025-01-26T11:38:50	test(store): add retry backoff to client
+038094	2025-01-26T11:58:06	perf(cli): document error codes
