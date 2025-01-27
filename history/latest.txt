@@ -1,1 +1,1 @@
-038147	2025-01-27T17:59:59	fix(config): add regression test for parser
+038148	2025-01-27T18:01:07	ci(docs): reduce allocation in hot loop
