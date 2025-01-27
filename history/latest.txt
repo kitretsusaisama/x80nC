@@ -1,1 +1,1 @@
-038149	2025-01-27T18:12:59	feat(runtime): add regression test for parser
+038150	2025-01-27T18:27:06	chore(runtime): add guard for stale cursor
