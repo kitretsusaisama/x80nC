@@ -1,1 +1,1 @@
-038159	2025-01-27T20:08:11	style(deps): document migration steps
+038160	2025-01-27T20:15:24	build(cli): simplify state machine
