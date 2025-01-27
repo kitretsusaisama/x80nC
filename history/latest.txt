@@ -1,1 +1,1 @@
-038143	2025-01-27T17:20:04	style(store): fix race in init order
+038144	2025-01-27T17:29:20	build(runtime): simplify state machine
