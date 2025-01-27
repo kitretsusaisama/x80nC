@@ -1,1 +1,1 @@
-038141	2025-01-27T16:56:10	docs(deps): fix race in init order
+038142	2025-01-27T17:07:39	chore(build): add structured log fields
