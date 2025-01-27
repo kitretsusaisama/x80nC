@@ -1,1 +1,1 @@
-038114	2025-01-27T12:24:57	refactor(config): move constants to module
+038115	2025-01-27T12:38:28	feat(core): surface parse errors early
