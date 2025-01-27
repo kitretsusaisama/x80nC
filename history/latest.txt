@@ -1,1 +1,1 @@
-038146	2025-01-27T17:46:43	feat(api): extract shared serializer
+038147	2025-01-27T17:59:59	fix(config): add regression test for parser
