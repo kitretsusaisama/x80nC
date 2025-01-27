@@ -1,1 +1,1 @@
-038156	2025-01-27T19:50:15	refactor(config): split loader from parser
+038157	2025-01-27T19:51:14	test(cli): simplify state machine
