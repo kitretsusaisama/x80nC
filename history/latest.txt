@@ -1,1 +1,1 @@
-038121	2025-01-27T13:33:30	refactor(cli): replace magic number with constant
+038122	2025-01-27T13:45:20	feat(docs): fix off-by-one in pagination
