@@ -1,1 +1,1 @@
-038134	2025-01-27T15:55:35	perf(core): harden path normalisation
+038135	2025-01-27T16:04:44	feat(build): pin dependency range
