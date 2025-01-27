@@ -1,1 +1,1 @@
-038123	2025-01-27T13:46:05	refactor(ui): harden path normalisation
+038124	2025-01-27T14:04:13	fix(cli): document error codes
