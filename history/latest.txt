@@ -1,1 +1,1 @@
-038152	2025-01-27T18:54:21	fix(config): surface parse errors early
+038153	2025-01-27T19:08:37	fix(runtime): fix race in init order
