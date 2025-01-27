@@ -1,1 +1,1 @@
-038130	2025-01-27T15:12:30	feat(deps): add retry backoff to client
+038131	2025-01-27T15:19:51	ci(cli): reduce allocation in hot loop
