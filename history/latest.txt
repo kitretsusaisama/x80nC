@@ -1,1 +1,1 @@
-038129	2025-01-27T14:54:35	build(deps): batch writes before flush
+038130	2025-01-27T15:12:30	feat(deps): add retry backoff to client
