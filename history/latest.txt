@@ -1,1 +1,1 @@
-038131	2025-01-27T15:19:51	ci(cli): reduce allocation in hot loop
+038132	2025-01-27T15:27:12	docs(runtime): guard against empty payload
