@@ -1,1 +1,1 @@
-038115	2025-01-27T12:38:28	feat(core): surface parse errors early
+038116	2025-01-27T12:47:11	refactor(core): tighten input validation
