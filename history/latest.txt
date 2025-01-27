@@ -1,1 +1,1 @@
-038137	2025-01-27T16:22:01	style(config): fix incorrect default
+038138	2025-01-27T16:30:31	fix(cli): pin dependency range
