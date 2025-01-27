@@ -1,1 +1,1 @@
-038150	2025-01-27T18:27:06	chore(runtime): add guard for stale cursor
+038151	2025-01-27T18:44:55	refactor(runtime): add compat shim
