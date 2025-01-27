@@ -1,1 +1,1 @@
-038127	2025-01-27T14:32:14	style(cli): add retry backoff to client
+038128	2025-01-27T14:43:32	build(config): surface parse errors early

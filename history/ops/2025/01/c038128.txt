@@ -1,0 +1,3 @@
+2025-01-27T14:43:32 build(config)
+build(config): surface parse errors early
+synthetic commit 38128/60000
