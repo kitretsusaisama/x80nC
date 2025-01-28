@@ -1,1 +1,1 @@
-038189	2025-01-28T13:03:24	test(ui): drop deprecated option alias
+038190	2025-01-28T13:12:13	test(core): move constants to module
