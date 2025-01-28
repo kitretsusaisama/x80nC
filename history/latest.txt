@@ -1,1 +1,1 @@
-038181	2025-01-28T11:51:19	fix(build): add schema version field
+038182	2025-01-28T11:53:05	docs(api): add guard for stale cursor
