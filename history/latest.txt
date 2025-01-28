@@ -1,1 +1,1 @@
-038205	2025-01-28T15:54:38	style(runtime): document error codes
+038206	2025-01-28T15:58:39	chore(docs): add regression test for parser
