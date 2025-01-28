@@ -1,1 +1,1 @@
-038192	2025-01-28T13:36:10	ci(cli): add compat shim
+038193	2025-01-28T13:42:42	refactor(cli): verify checksum before write
