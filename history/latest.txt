@@ -1,1 +1,1 @@
-038182	2025-01-28T11:53:05	docs(api): add guard for stale cursor
+038183	2025-01-28T12:10:59	build(deps): bound queue growth
