@@ -1,1 +1,1 @@
-038213	2025-01-28T17:00:41	ci(cli): align naming with spec
+038214	2025-01-28T17:03:12	docs(docs): guard against empty payload
