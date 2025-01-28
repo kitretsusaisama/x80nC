@@ -1,1 +1,1 @@
-038197	2025-01-28T14:16:43	build(ui): guard against empty payload
+038198	2025-01-28T14:36:01	fix(config): surface parse errors early
