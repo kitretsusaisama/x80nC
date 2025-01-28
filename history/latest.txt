@@ -1,1 +1,1 @@
-038194	2025-01-28T13:55:07	fix(docs): fix incorrect default
+038195	2025-01-28T13:57:41	refactor(api): add structured log fields
