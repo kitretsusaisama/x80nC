@@ -1,1 +1,1 @@
-038177	2025-01-28T11:03:35	docs(store): shorten critical section
+038178	2025-01-28T11:09:08	refactor(store): add integration fixture
