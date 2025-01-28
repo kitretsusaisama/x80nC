@@ -1,1 +1,1 @@
-038190	2025-01-28T13:12:13	test(core): move constants to module
+038191	2025-01-28T13:24:46	perf(core): drop deprecated option alias
