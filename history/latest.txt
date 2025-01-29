@@ -1,1 +1,1 @@
-038223	2025-01-29T17:56:16	perf(runtime): surface parse errors early
+038224	2025-01-29T18:29:04	refactor(build): tighten input validation
