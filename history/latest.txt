@@ -1,1 +1,1 @@
-038222	2025-01-29T17:01:48	build(config): add timeout to outbound call
+038223	2025-01-29T17:56:16	perf(runtime): surface parse errors early
