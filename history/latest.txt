@@ -1,1 +1,1 @@
-038239	2025-01-30T13:22:11	docs(store): guard against empty payload
+038240	2025-01-30T13:36:33	fix(core): make shutdown idempotent
