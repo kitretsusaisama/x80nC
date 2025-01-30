@@ -1,1 +1,1 @@
-038242	2025-01-30T13:52:24	refactor(runtime): add guard for stale cursor
+038243	2025-01-30T14:05:30	test(config): shorten critical section
