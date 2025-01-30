@@ -1,1 +1,1 @@
-038263	2025-01-30T17:39:42	docs(store): add regression test for parser
+038264	2025-01-30T17:58:21	build(ui): add regression test for parser
