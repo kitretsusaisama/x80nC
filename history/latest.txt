@@ -1,1 +1,1 @@
-038246	2025-01-30T14:31:21	refactor(docs): clean up unused imports
+038247	2025-01-30T14:39:41	refactor(api): surface parse errors early
