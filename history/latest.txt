@@ -1,1 +1,1 @@
-038285	2025-01-30T21:14:24	style(ui): avoid double close
+038286	2025-01-30T21:16:12	refactor(config): add guard for stale cursor
