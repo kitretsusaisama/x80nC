@@ -1,1 +1,1 @@
-038282	2025-01-30T20:49:01	fix(config): harden path normalisation
+038283	2025-01-30T21:02:21	ci(docs): surface parse errors early
