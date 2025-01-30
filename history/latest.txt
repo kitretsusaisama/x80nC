@@ -1,1 +1,1 @@
-038288	2025-01-30T21:27:13	feat(docs): fix off-by-one in pagination
+038289	2025-01-30T21:44:11	feat(cli): simplify state machine
