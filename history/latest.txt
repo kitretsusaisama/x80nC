@@ -1,1 +1,1 @@
-038286	2025-01-30T21:16:12	refactor(config): add guard for stale cursor
+038287	2025-01-30T21:25:39	style(core): fix race in init order
