@@ -1,1 +1,1 @@
-038272	2025-01-30T19:03:46	refactor(store): shorten critical section
+038273	2025-01-30T19:17:49	docs(docs): add schema version field
