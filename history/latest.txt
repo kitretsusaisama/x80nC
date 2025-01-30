@@ -1,1 +1,1 @@
-038241	2025-01-30T13:47:53	docs(core): add regression test for parser
+038242	2025-01-30T13:52:24	refactor(runtime): add guard for stale cursor
