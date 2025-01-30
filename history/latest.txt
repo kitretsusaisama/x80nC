@@ -1,1 +1,1 @@
-038228	2025-01-30T10:46:56	feat(docs): normalise unicode input
+038229	2025-01-30T11:06:13	perf(ui): add guard for stale cursor
