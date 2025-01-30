@@ -1,1 +1,1 @@
-038250	2025-01-30T15:05:35	chore(cli): drop deprecated option alias
+038251	2025-01-30T15:19:30	refactor(deps): split loader from parser
