@@ -1,1 +1,1 @@
-038267	2025-01-30T18:19:32	perf(core): batch writes before flush
+038268	2025-01-30T18:28:51	ci(cli): fix race in init order

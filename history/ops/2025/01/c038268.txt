@@ -1,0 +1,3 @@
+2025-01-30T18:28:51 ci(cli)
+ci(cli): fix race in init order
+synthetic commit 38268/60000
