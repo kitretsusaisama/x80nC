@@ -1,1 +1,1 @@
-038262	2025-01-30T17:36:02	docs(runtime): extract shared serializer
+038263	2025-01-30T17:39:42	docs(store): add regression test for parser
