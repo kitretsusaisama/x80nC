@@ -1,1 +1,1 @@
-038271	2025-01-30T18:46:18	chore(runtime): harden path normalisation
+038272	2025-01-30T19:03:46	refactor(store): shorten critical section
