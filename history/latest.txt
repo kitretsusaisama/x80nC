@@ -1,1 +1,1 @@
-038261	2025-01-30T17:23:48	chore(store): bound queue growth
+038262	2025-01-30T17:36:02	docs(runtime): extract shared serializer
