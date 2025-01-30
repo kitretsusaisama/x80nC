@@ -1,1 +1,1 @@
-038249	2025-01-30T14:55:25	docs(cli): clean up unused imports
+038250	2025-01-30T15:05:35	chore(cli): drop deprecated option alias
