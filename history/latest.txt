@@ -1,1 +1,1 @@
-038256	2025-01-30T16:27:20	perf(deps): tighten input validation
+038257	2025-01-30T16:39:45	fix(runtime): guard against empty payload
