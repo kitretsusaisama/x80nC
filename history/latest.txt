@@ -1,1 +1,1 @@
-038227	2025-01-30T10:35:31	feat(config): replace magic number with constant
+038228	2025-01-30T10:46:56	feat(docs): normalise unicode input
