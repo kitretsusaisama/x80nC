@@ -1,0 +1,3 @@
+2025-01-30T12:48:01 style(core)
+style(core): move constants to module
+synthetic commit 38237/60000
