@@ -1,1 +1,1 @@
-038226	2025-01-30T10:33:51	build(deps): add bench for sort path
+038227	2025-01-30T10:35:31	feat(config): replace magic number with constant
