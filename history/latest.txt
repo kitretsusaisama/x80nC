@@ -1,1 +1,1 @@
-038238	2025-01-30T13:06:10	test(core): stabilise ordering of results
+038239	2025-01-30T13:22:11	docs(store): guard against empty payload
