@@ -1,1 +1,1 @@
-038255	2025-01-30T16:07:14	fix(runtime): add schema version field
+038256	2025-01-30T16:27:20	perf(deps): tighten input validation
