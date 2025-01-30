@@ -1,0 +1,3 @@
+2025-01-30T14:19:09 style(cli)
+style(cli): extract shared serializer
+synthetic commit 38244/60000

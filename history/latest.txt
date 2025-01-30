@@ -1,1 +1,1 @@
-038243	2025-01-30T14:05:30	test(config): shorten critical section
+038244	2025-01-30T14:19:09	style(cli): extract shared serializer
