@@ -1,1 +1,1 @@
-038229	2025-01-30T11:06:13	perf(ui): add guard for stale cursor
+038230	2025-01-30T11:09:37	build(ui): cache resolved config
