@@ -1,1 +1,1 @@
-038300	2025-01-31T17:08:03	ci(runtime): move constants to module
+038301	2025-01-31T18:04:36	style(ui): replace magic number with constant
