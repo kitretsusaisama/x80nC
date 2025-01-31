@@ -1,1 +1,1 @@
-038295	2025-01-31T14:06:50	ci(runtime): move constants to module
+038296	2025-01-31T15:32:45	fix(core): make shutdown idempotent
