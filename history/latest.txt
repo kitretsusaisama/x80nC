@@ -1,1 +1,1 @@
-038293	2025-01-31T12:14:49	fix(docs): collapse duplicate helpers
+038294	2025-01-31T13:24:00	fix(api): make shutdown idempotent
