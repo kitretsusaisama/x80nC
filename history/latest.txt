@@ -1,1 +1,1 @@
-038289	2025-01-30T21:44:11	feat(cli): simplify state machine
+038290	2025-01-31T09:56:50	perf(cli): batch writes before flush
