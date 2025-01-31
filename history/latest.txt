@@ -1,1 +1,1 @@
-038299	2025-01-31T16:31:21	fix(store): bound queue growth
+038300	2025-01-31T17:08:03	ci(runtime): move constants to module
