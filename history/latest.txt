@@ -1,1 +1,1 @@
-038290	2025-01-31T09:56:50	perf(cli): batch writes before flush
+038291	2025-01-31T10:25:00	chore(core): add missing null check
