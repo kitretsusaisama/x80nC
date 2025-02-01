@@ -1,1 +1,1 @@
-038349	2025-02-01T18:46:36	build(core): add timeout to outbound call
+038350	2025-02-01T18:47:21	refactor(config): add schema version field
