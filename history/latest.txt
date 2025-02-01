@@ -1,1 +1,1 @@
-038309	2025-02-01T12:27:00	fix(core): bound queue growth
+038310	2025-02-01T12:35:41	chore(ui): move constants to module
