@@ -1,1 +1,1 @@
-038357	2025-02-01T20:14:20	perf(ui): add integration fixture
+038358	2025-02-01T20:27:38	refactor(core): extract shared serializer
