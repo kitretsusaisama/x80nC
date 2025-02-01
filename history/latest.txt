@@ -1,1 +1,1 @@
-038342	2025-02-01T17:22:27	test(core): add missing null check
+038343	2025-02-01T17:37:27	feat(deps): pin dependency range
