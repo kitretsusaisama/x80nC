@@ -1,1 +1,1 @@
-038318	2025-02-01T13:32:28	build(core): add retry backoff to client
+038319	2025-02-01T13:46:10	chore(build): reduce allocation in hot loop
