@@ -1,1 +1,1 @@
-038311	2025-02-01T12:42:36	feat(runtime): cache resolved config
+038312	2025-02-01T12:49:36	fix(ui): verify checksum before write
