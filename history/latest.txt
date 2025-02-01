@@ -1,1 +1,1 @@
-038320	2025-02-01T13:55:51	build(build): add schema version field
+038321	2025-02-01T14:04:42	build(store): align naming with spec
