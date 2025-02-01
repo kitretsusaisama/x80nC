@@ -1,1 +1,1 @@
-038347	2025-02-01T18:24:33	ci(config): stabilise ordering of results
+038348	2025-02-01T18:30:54	perf(api): extract shared serializer
