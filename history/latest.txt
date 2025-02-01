@@ -1,1 +1,1 @@
-038339	2025-02-01T16:39:54	feat(store): avoid double close
+038340	2025-02-01T16:52:27	docs(build): add integration fixture
