@@ -1,1 +1,1 @@
-038348	2025-02-01T18:30:54	perf(api): extract shared serializer
+038349	2025-02-01T18:46:36	build(core): add timeout to outbound call
