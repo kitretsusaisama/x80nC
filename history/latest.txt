@@ -1,1 +1,1 @@
-038324	2025-02-01T14:44:16	refactor(api): batch writes before flush
+038325	2025-02-01T14:53:56	ci(docs): document error codes
