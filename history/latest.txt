@@ -1,1 +1,1 @@
-038328	2025-02-01T15:08:38	feat(docs): replace magic number with constant
+038329	2025-02-01T15:11:16	test(docs): fix race in init order
