@@ -1,1 +1,1 @@
-038304	2025-01-31T19:58:51	docs(runtime): fix incorrect default
+038305	2025-02-01T11:44:31	chore(config): add guard for stale cursor
