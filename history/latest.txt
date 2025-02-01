@@ -1,1 +1,1 @@
-038321	2025-02-01T14:04:42	build(store): align naming with spec
+038322	2025-02-01T14:20:36	fix(build): fix incorrect default
