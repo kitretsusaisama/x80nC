@@ -1,1 +1,1 @@
-038358	2025-02-01T20:27:38	refactor(core): extract shared serializer
+038359	2025-02-01T20:32:22	chore(store): replace magic number with constant
