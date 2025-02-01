@@ -1,1 +1,1 @@
-038363	2025-02-01T21:17:44	refactor(config): fix incorrect default
+038364	2025-02-01T21:36:13	docs(build): add retry backoff to client
