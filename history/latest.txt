@@ -1,1 +1,1 @@
-038336	2025-02-01T16:20:35	perf(runtime): avoid double close
+038337	2025-02-01T16:30:15	fix(config): batch writes before flush
