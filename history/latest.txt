@@ -1,1 +1,1 @@
-038404	2025-02-02T16:06:50	refactor(ui): surface parse errors early
+038405	2025-02-02T16:17:49	build(store): add integration fixture
