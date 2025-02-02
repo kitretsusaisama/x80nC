@@ -1,1 +1,1 @@
-038422	2025-02-02T18:46:18	fix(api): harden path normalisation
+038423	2025-02-02T19:01:13	build(core): shorten critical section
