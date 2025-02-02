@@ -1,1 +1,1 @@
-038434	2025-02-02T20:46:29	style(cli): guard against empty payload
+038435	2025-02-02T20:53:43	feat(runtime): batch writes before flush
