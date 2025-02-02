@@ -1,1 +1,1 @@
-038433	2025-02-02T20:33:42	ci(config): add bench for sort path
+038434	2025-02-02T20:46:29	style(cli): guard against empty payload
