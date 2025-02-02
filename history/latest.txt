@@ -1,1 +1,1 @@
-038436	2025-02-02T20:59:22	style(ui): make shutdown idempotent
+038437	2025-02-02T21:01:38	test(store): add missing null check
