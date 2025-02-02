@@ -1,1 +1,1 @@
-038418	2025-02-02T18:15:18	style(cli): reduce allocation in hot loop
+038419	2025-02-02T18:17:37	docs(store): batch writes before flush
