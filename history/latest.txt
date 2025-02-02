@@ -1,1 +1,1 @@
-038377	2025-02-02T12:11:04	ci(config): harden path normalisation
+038378	2025-02-02T12:23:27	docs(cli): add retry backoff to client
