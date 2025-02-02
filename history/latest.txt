@@ -1,1 +1,1 @@
-038412	2025-02-02T17:21:51	ci(deps): bound queue growth
+038413	2025-02-02T17:24:06	perf(runtime): surface parse errors early
