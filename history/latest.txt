@@ -1,1 +1,1 @@
-038409	2025-02-02T17:03:00	build(config): surface parse errors early
+038410	2025-02-02T17:05:34	build(deps): add structured log fields
