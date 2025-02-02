@@ -1,1 +1,1 @@
-038403	2025-02-02T16:04:38	ci(store): guard against empty payload
+038404	2025-02-02T16:06:50	refactor(ui): surface parse errors early
