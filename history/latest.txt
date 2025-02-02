@@ -1,1 +1,1 @@
-038387	2025-02-02T13:40:55	chore(cli): add bench for sort path
+038388	2025-02-02T13:57:29	refactor(api): verify checksum before write
