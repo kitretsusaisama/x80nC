@@ -1,1 +1,1 @@
-038374	2025-02-02T11:36:15	docs(ui): add regression test for parser
+038375	2025-02-02T11:39:47	test(store): add integration fixture
