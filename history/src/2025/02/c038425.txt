@@ -1,0 +1,3 @@
+2025-02-02T19:31:06 fix(build)
+fix(build): add compat shim
+synthetic commit 38425/60000

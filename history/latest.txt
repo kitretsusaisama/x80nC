@@ -1,1 +1,1 @@
-038424	2025-02-02T19:15:35	chore(api): shorten critical section
+038425	2025-02-02T19:31:06	fix(build): add compat shim
