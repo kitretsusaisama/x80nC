@@ -1,0 +1,3 @@
+2025-02-02T15:53:47 refactor(core)
+refactor(core): replace magic number with constant
+synthetic commit 38400/60000

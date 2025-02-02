@@ -1,1 +1,1 @@
-038399	2025-02-02T15:49:30	ci(deps): add regression test for parser
+038400	2025-02-02T15:53:47	refactor(core): replace magic number with constant
