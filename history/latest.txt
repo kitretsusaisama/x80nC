@@ -1,1 +1,1 @@
-038414	2025-02-02T17:27:34	feat(ui): avoid double close
+038415	2025-02-02T17:40:19	style(deps): tighten input validation
