@@ -1,1 +1,1 @@
-038401	2025-02-02T15:56:00	perf(docs): extract shared serializer
+038402	2025-02-02T16:01:20	chore(runtime): drop deprecated option alias
