@@ -1,1 +1,1 @@
-038396	2025-02-02T15:03:31	build(cli): pin dependency range
+038397	2025-02-02T15:19:21	docs(config): avoid double close
