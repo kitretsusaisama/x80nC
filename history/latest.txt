@@ -1,1 +1,1 @@
-038371	2025-02-02T11:22:52	test(docs): pin dependency range
+038372	2025-02-02T11:29:10	fix(docs): add regression test for parser
