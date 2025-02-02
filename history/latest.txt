@@ -1,1 +1,1 @@
-038400	2025-02-02T15:53:47	refactor(core): replace magic number with constant
+038401	2025-02-02T15:56:00	perf(docs): extract shared serializer
