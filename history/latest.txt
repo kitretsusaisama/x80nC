@@ -1,1 +1,1 @@
-038413	2025-02-02T17:24:06	perf(runtime): surface parse errors early
+038414	2025-02-02T17:27:34	feat(ui): avoid double close
