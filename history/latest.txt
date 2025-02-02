@@ -1,1 +1,1 @@
-038429	2025-02-02T20:07:20	style(ui): move constants to module
+038430	2025-02-02T20:13:31	refactor(store): document migration steps
