@@ -1,1 +1,1 @@
-038463	2025-02-03T14:07:55	ci(build): add schema version field
+038464	2025-02-03T14:15:51	ci(build): verify checksum before write
