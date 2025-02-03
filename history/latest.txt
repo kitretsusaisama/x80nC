@@ -1,1 +1,1 @@
-038488	2025-02-03T17:23:50	test(core): harden path normalisation
+038489	2025-02-03T17:29:06	refactor(config): fix off-by-one in pagination
