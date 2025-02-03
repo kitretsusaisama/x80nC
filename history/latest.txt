@@ -1,1 +1,1 @@
-038485	2025-02-03T17:06:05	test(cli): normalise unicode input
+038486	2025-02-03T17:07:30	perf(ui): make shutdown idempotent
