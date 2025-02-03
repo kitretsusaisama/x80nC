@@ -1,1 +1,1 @@
-038469	2025-02-03T14:46:34	refactor(deps): split loader from parser
+038470	2025-02-03T14:55:49	fix(build): align naming with spec
