@@ -1,1 +1,1 @@
-038496	2025-02-03T18:21:28	chore(cli): drop deprecated option alias
+038497	2025-02-03T18:26:11	style(cli): add structured log fields
