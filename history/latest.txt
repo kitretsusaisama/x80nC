@@ -1,1 +1,1 @@
-038493	2025-02-03T18:04:50	style(deps): pin dependency range
+038494	2025-02-03T18:16:59	chore(build): add compat shim
