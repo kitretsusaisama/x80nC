@@ -1,1 +1,1 @@
-038448	2025-02-03T12:38:41	chore(deps): harden path normalisation
+038449	2025-02-03T12:51:16	refactor(docs): add guard for stale cursor
