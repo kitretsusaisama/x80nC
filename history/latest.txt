@@ -1,1 +1,1 @@
-038498	2025-02-03T18:27:57	style(deps): collapse duplicate helpers
+038499	2025-02-03T18:33:08	ci(store): surface parse errors early
