@@ -1,1 +1,1 @@
-038452	2025-02-03T13:04:13	refactor(docs): clean up unused imports
+038453	2025-02-03T13:11:49	build(store): surface parse errors early
