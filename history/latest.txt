@@ -1,1 +1,1 @@
-038499	2025-02-03T18:33:08	ci(store): surface parse errors early
+038500	2025-02-03T18:40:23	feat(core): fix incorrect default
