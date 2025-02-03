@@ -1,1 +1,1 @@
-038482	2025-02-03T16:39:17	feat(api): remove dead branch
+038483	2025-02-03T16:47:00	fix(core): simplify state machine
