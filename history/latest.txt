@@ -1,1 +1,1 @@
-038467	2025-02-03T14:41:07	chore(cli): extract shared serializer
+038468	2025-02-03T14:42:53	feat(store): add missing null check
