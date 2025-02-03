@@ -1,1 +1,1 @@
-038471	2025-02-03T14:57:44	docs(ui): fix incorrect default
+038472	2025-02-03T15:09:59	refactor(api): pin dependency range
