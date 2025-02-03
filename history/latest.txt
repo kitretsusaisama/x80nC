@@ -1,1 +1,1 @@
-038466	2025-02-03T14:29:04	fix(docs): add bench for sort path
+038467	2025-02-03T14:41:07	chore(cli): extract shared serializer
