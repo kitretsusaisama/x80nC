@@ -1,1 +1,1 @@
-038441	2025-02-03T11:49:56	style(ui): move constants to module
+038442	2025-02-03T11:52:17	refactor(api): align naming with spec
