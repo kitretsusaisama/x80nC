@@ -1,1 +1,1 @@
-038483	2025-02-03T16:47:00	fix(core): simplify state machine
+038484	2025-02-03T16:59:26	refactor(ui): tighten input validation
