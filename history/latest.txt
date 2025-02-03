@@ -1,1 +1,1 @@
-038472	2025-02-03T15:09:59	refactor(api): pin dependency range
+038473	2025-02-03T15:19:05	style(deps): surface parse errors early
