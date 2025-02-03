@@ -1,1 +1,1 @@
-038447	2025-02-03T12:29:56	chore(api): drop deprecated option alias
+038448	2025-02-03T12:38:41	chore(deps): harden path normalisation
