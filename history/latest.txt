@@ -1,1 +1,1 @@
-038495	2025-02-03T18:18:19	ci(api): add retry backoff to client
+038496	2025-02-03T18:21:28	chore(cli): drop deprecated option alias
