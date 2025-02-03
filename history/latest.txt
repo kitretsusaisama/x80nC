@@ -1,1 +1,1 @@
-038484	2025-02-03T16:59:26	refactor(ui): tighten input validation
+038485	2025-02-03T17:06:05	test(cli): normalise unicode input
