@@ -1,1 +1,1 @@
-038515	2025-02-04T16:09:03	refactor(store): add structured log fields
+038516	2025-02-04T16:58:33	chore(docs): avoid double close
