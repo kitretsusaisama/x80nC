@@ -1,1 +1,1 @@
-038504	2025-02-04T10:06:47	chore(config): add guard for stale cursor
+038505	2025-02-04T10:25:18	feat(api): simplify state machine
