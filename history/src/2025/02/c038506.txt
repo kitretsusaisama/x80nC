@@ -1,0 +1,3 @@
+2025-02-04T11:07:18 fix(core)
+fix(core): avoid double close
+synthetic commit 38506/60000

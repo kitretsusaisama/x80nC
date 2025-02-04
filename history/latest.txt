@@ -1,1 +1,1 @@
-038505	2025-02-04T10:25:18	feat(api): simplify state machine
+038506	2025-02-04T11:07:18	fix(core): avoid double close
