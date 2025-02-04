@@ -1,1 +1,1 @@
-038516	2025-02-04T16:58:33	chore(docs): avoid double close
+038517	2025-02-04T17:41:45	fix(config): add structured log fields
