@@ -1,1 +1,1 @@
-038509	2025-02-04T12:13:04	fix(deps): reduce allocation in hot loop
+038510	2025-02-04T13:10:28	chore(core): guard against empty payload
