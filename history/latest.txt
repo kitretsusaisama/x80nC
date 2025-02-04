@@ -1,1 +1,1 @@
-038513	2025-02-04T14:45:23	ci(ui): shorten critical section
+038514	2025-02-04T15:22:16	refactor(docs): surface parse errors early
