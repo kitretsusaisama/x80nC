@@ -1,1 +1,1 @@
-038511	2025-02-04T14:07:46	chore(api): replace magic number with constant
+038512	2025-02-04T14:32:35	build(docs): add missing null check
