@@ -1,1 +1,1 @@
-038503	2025-02-04T09:29:10	refactor(deps): move constants to module
+038504	2025-02-04T10:06:47	chore(config): add guard for stale cursor
