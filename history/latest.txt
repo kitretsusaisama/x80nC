@@ -1,1 +1,1 @@
-038508	2025-02-04T12:01:35	test(core): document error codes
+038509	2025-02-04T12:13:04	fix(deps): reduce allocation in hot loop
