@@ -1,1 +1,1 @@
-038524	2025-02-05T16:28:34	feat(cli): extract shared serializer
+038525	2025-02-05T17:06:01	style(cli): document migration steps
