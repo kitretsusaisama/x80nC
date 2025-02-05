@@ -1,1 +1,1 @@
-038523	2025-02-05T15:48:12	style(cli): add missing null check
+038524	2025-02-05T16:28:34	feat(cli): extract shared serializer
