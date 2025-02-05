@@ -1,1 +1,1 @@
-038521	2025-02-05T10:47:14	style(store): document error codes
+038522	2025-02-05T13:33:00	ci(ui): batch writes before flush
