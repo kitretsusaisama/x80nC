@@ -1,1 +1,1 @@
-038525	2025-02-05T17:06:01	style(cli): document migration steps
+038526	2025-02-05T17:30:45	perf(cli): harden path normalisation
