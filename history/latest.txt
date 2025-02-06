@@ -1,1 +1,1 @@
-038595	2025-02-06T19:48:20	feat(deps): document migration steps
+038596	2025-02-06T20:01:28	test(runtime): simplify state machine
