@@ -1,1 +1,1 @@
-038552	2025-02-06T13:58:47	chore(core): stabilise ordering of results
+038553	2025-02-06T14:02:26	ci(ui): split loader from parser
