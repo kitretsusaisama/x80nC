@@ -1,1 +1,1 @@
-038570	2025-02-06T16:08:04	test(core): remove dead branch
+038571	2025-02-06T16:13:57	perf(config): add missing null check
