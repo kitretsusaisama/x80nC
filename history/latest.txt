@@ -1,1 +1,1 @@
-038567	2025-02-06T15:51:10	ci(ui): extract shared serializer
+038568	2025-02-06T15:57:23	test(cli): remove dead branch
