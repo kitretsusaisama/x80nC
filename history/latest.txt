@@ -1,1 +1,1 @@
-038566	2025-02-06T15:49:09	style(build): add integration fixture
+038567	2025-02-06T15:51:10	ci(ui): extract shared serializer
