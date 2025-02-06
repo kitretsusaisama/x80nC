@@ -1,1 +1,1 @@
-038546	2025-02-06T13:20:37	ci(api): batch writes before flush
+038547	2025-02-06T13:29:21	refactor(config): extract shared serializer
