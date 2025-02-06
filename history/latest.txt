@@ -1,1 +1,1 @@
-038579	2025-02-06T17:05:18	ci(runtime): simplify state machine
+038580	2025-02-06T17:20:21	test(runtime): cache resolved config
