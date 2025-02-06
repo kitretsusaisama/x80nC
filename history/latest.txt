@@ -1,1 +1,1 @@
-038587	2025-02-06T18:32:03	fix(ui): align naming with spec
+038588	2025-02-06T18:44:09	feat(store): move constants to module
