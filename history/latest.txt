@@ -1,1 +1,1 @@
-038532	2025-02-06T11:19:49	refactor(docs): reduce allocation in hot loop
+038533	2025-02-06T11:26:01	refactor(core): shorten critical section
