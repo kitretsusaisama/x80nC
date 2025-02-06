@@ -1,1 +1,1 @@
-038591	2025-02-06T19:10:58	chore(ui): add bench for sort path
+038592	2025-02-06T19:21:46	test(store): extract shared serializer
