@@ -1,1 +1,1 @@
-038592	2025-02-06T19:21:46	test(store): extract shared serializer
+038593	2025-02-06T19:34:12	refactor(docs): surface parse errors early
