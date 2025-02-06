@@ -1,1 +1,1 @@
-038549	2025-02-06T13:34:06	ci(runtime): add integration fixture
+038550	2025-02-06T13:47:14	style(ui): move constants to module
