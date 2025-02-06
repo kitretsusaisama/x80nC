@@ -1,1 +1,1 @@
-038539	2025-02-06T12:32:57	docs(docs): avoid double close
+038540	2025-02-06T12:48:28	test(config): move constants to module
