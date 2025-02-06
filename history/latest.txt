@@ -1,1 +1,1 @@
-038531	2025-02-06T11:07:58	chore(core): verify checksum before write
+038532	2025-02-06T11:19:49	refactor(docs): reduce allocation in hot loop
