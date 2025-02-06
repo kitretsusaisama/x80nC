@@ -1,1 +1,1 @@
-038573	2025-02-06T16:34:03	chore(core): shorten critical section
+038574	2025-02-06T16:40:02	feat(api): tighten input validation
