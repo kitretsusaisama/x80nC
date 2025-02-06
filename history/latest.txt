@@ -1,1 +1,1 @@
-038577	2025-02-06T16:48:35	chore(api): surface parse errors early
+038578	2025-02-06T16:54:03	perf(store): add schema version field
