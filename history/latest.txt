@@ -1,1 +1,1 @@
-038574	2025-02-06T16:40:02	feat(api): tighten input validation
+038575	2025-02-06T16:45:43	style(runtime): add guard for stale cursor
