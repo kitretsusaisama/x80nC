@@ -1,1 +1,1 @@
-038537	2025-02-06T12:05:43	docs(ui): normalise unicode input
+038538	2025-02-06T12:19:18	perf(store): add guard for stale cursor
