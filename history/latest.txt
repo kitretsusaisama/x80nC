@@ -1,1 +1,1 @@
-038543	2025-02-06T13:09:02	chore(runtime): add missing null check
+038544	2025-02-06T13:17:30	fix(build): add structured log fields

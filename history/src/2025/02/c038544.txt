@@ -1,0 +1,3 @@
+2025-02-06T13:17:30 fix(build)
+fix(build): add structured log fields
+synthetic commit 38544/60000
