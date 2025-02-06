@@ -1,1 +1,1 @@
-038538	2025-02-06T12:19:18	perf(store): add guard for stale cursor
+038539	2025-02-06T12:32:57	docs(docs): avoid double close
