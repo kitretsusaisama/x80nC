@@ -1,1 +1,1 @@
-038563	2025-02-06T15:19:18	chore(deps): surface parse errors early
+038564	2025-02-06T15:20:57	chore(api): normalise unicode input
