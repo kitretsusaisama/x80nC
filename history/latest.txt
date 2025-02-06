@@ -1,1 +1,1 @@
-038582	2025-02-06T17:49:11	test(docs): fix race in init order
+038583	2025-02-06T17:52:04	refactor(store): bound queue growth
