@@ -1,1 +1,1 @@
-038526	2025-02-05T17:30:45	perf(cli): harden path normalisation
+038527	2025-02-06T10:18:11	perf(deps): avoid double close
