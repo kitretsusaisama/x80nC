@@ -1,1 +1,1 @@
-038578	2025-02-06T16:54:03	perf(store): add schema version field
+038579	2025-02-06T17:05:18	ci(runtime): simplify state machine
