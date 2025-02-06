@@ -1,1 +1,1 @@
-038555	2025-02-06T14:11:13	chore(core): fix off-by-one in pagination
+038556	2025-02-06T14:26:03	docs(docs): document error codes
