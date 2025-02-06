@@ -1,1 +1,1 @@
-038530	2025-02-06T10:53:19	perf(config): fix off-by-one in pagination
+038531	2025-02-06T11:07:58	chore(core): verify checksum before write
