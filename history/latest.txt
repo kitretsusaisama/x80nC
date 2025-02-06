@@ -1,1 +1,1 @@
-038557	2025-02-06T14:34:44	refactor(docs): add regression test for parser
+038558	2025-02-06T14:40:17	ci(ui): collapse duplicate helpers
