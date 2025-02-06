@@ -1,1 +1,1 @@
-038556	2025-02-06T14:26:03	docs(docs): document error codes
+038557	2025-02-06T14:34:44	refactor(docs): add regression test for parser
