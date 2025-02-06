@@ -1,1 +1,1 @@
-038600	2025-02-06T20:39:05	docs(config): add timeout to outbound call
+038601	2025-02-06T20:52:43	docs(core): batch writes before flush
