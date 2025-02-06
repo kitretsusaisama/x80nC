@@ -1,1 +1,1 @@
-038560	2025-02-06T14:52:23	style(config): add regression test for parser
+038561	2025-02-06T15:00:22	ci(config): document migration steps
