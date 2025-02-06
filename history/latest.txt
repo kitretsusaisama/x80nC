@@ -1,1 +1,1 @@
-038535	2025-02-06T11:41:02	build(config): align naming with spec
+038536	2025-02-06T11:50:55	docs(core): fix off-by-one in pagination
