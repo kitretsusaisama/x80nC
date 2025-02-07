@@ -1,1 +1,1 @@
-038607	2025-02-07T14:45:09	chore(config): split loader from parser
+038608	2025-02-07T16:13:54	test(docs): pin dependency range
