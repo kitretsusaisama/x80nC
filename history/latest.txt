@@ -1,1 +1,1 @@
-038624	2025-02-08T19:21:52	fix(cli): clean up unused imports
+038625	2025-02-08T19:27:37	ci(ui): drop deprecated option alias
