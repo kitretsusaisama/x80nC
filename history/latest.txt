@@ -1,1 +1,1 @@
-038617	2025-02-08T12:41:22	refactor(config): tighten input validation
+038618	2025-02-08T13:47:20	fix(ui): make shutdown idempotent
