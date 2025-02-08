@@ -1,1 +1,1 @@
-038620	2025-02-08T14:51:02	chore(store): fix race in init order
+038621	2025-02-08T15:48:53	build(config): verify checksum before write
