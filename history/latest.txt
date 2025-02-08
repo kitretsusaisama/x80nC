@@ -1,1 +1,1 @@
-038621	2025-02-08T15:48:53	build(config): verify checksum before write
+038622	2025-02-08T17:02:22	ci(ui): align naming with spec
