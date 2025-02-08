@@ -1,1 +1,1 @@
-038612	2025-02-08T09:31:26	fix(store): add bench for sort path
+038613	2025-02-08T10:14:18	chore(deps): document migration steps
