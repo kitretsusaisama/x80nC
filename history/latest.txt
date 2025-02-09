@@ -1,1 +1,1 @@
-038631	2025-02-09T09:58:00	style(core): add bench for sort path
+038632	2025-02-09T10:09:59	perf(cli): pin dependency range
