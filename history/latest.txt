@@ -1,1 +1,1 @@
-038636	2025-02-09T11:47:49	style(deps): harden path normalisation
+038637	2025-02-09T12:17:05	test(docs): align naming with spec
