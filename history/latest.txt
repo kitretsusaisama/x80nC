@@ -1,1 +1,1 @@
-038677	2025-02-09T21:41:18	feat(core): batch writes before flush
+038678	2025-02-09T21:55:56	test(cli): add regression test for parser
