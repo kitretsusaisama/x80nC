@@ -1,1 +1,1 @@
-038656	2025-02-09T16:49:01	refactor(api): make shutdown idempotent
+038657	2025-02-09T17:14:59	fix(ui): reduce allocation in hot loop

@@ -1,0 +1,3 @@
+2025-02-09T17:14:59 fix(ui)
+fix(ui): reduce allocation in hot loop
+synthetic commit 38657/60000
