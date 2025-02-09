@@ -1,1 +1,1 @@
-038658	2025-02-09T17:27:56	ci(store): make shutdown idempotent
+038659	2025-02-09T17:33:27	test(docs): extract shared serializer
