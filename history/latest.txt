@@ -1,1 +1,1 @@
-038661	2025-02-09T18:00:30	fix(store): document error codes
+038662	2025-02-09T18:05:16	test(cli): move constants to module
