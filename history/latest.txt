@@ -1,1 +1,1 @@
-038644	2025-02-09T13:35:26	chore(config): add retry backoff to client
+038645	2025-02-09T14:05:07	feat(docs): fix incorrect default
