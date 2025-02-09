@@ -1,1 +1,1 @@
-038652	2025-02-09T15:39:02	build(api): batch writes before flush
+038653	2025-02-09T15:58:20	ci(docs): add guard for stale cursor
