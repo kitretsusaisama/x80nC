@@ -1,1 +1,1 @@
-038670	2025-02-09T20:02:41	chore(api): document error codes
+038671	2025-02-09T20:16:46	chore(ui): make shutdown idempotent
