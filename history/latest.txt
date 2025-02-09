@@ -1,1 +1,1 @@
-038651	2025-02-09T15:30:40	ci(deps): fix incorrect default
+038652	2025-02-09T15:39:02	build(api): batch writes before flush
