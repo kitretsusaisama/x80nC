@@ -1,1 +1,1 @@
-038654	2025-02-09T16:05:54	ci(docs): add guard for stale cursor
+038655	2025-02-09T16:32:36	perf(deps): drop deprecated option alias
