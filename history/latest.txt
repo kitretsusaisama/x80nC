@@ -1,1 +1,1 @@
-038637	2025-02-09T12:17:05	test(docs): align naming with spec
+038638	2025-02-09T12:22:26	build(ui): add guard for stale cursor
