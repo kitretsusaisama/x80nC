@@ -1,1 +1,1 @@
-038657	2025-02-09T17:14:59	fix(ui): reduce allocation in hot loop
+038658	2025-02-09T17:27:56	ci(store): make shutdown idempotent
