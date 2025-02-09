@@ -1,1 +1,1 @@
-038643	2025-02-09T13:22:30	refactor(cli): bound queue growth
+038644	2025-02-09T13:35:26	chore(config): add retry backoff to client
