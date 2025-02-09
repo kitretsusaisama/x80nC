@@ -1,1 +1,1 @@
-038676	2025-02-09T21:23:03	style(store): pin dependency range
+038677	2025-02-09T21:41:18	feat(core): batch writes before flush
