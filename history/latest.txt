@@ -1,1 +1,1 @@
-038671	2025-02-09T20:16:46	chore(ui): make shutdown idempotent
+038672	2025-02-09T20:28:44	test(deps): batch writes before flush
