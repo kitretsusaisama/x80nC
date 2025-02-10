@@ -1,1 +1,1 @@
-038695	2025-02-10T22:40:06	perf(ui): make shutdown idempotent
+038696	2025-02-10T22:49:07	feat(core): add guard for stale cursor
