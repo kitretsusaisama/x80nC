@@ -1,1 +1,1 @@
-038686	2025-02-10T15:39:16	docs(runtime): document migration steps
+038687	2025-02-10T16:45:35	fix(docs): drop deprecated option alias
