@@ -1,1 +1,1 @@
-038696	2025-02-10T22:49:07	feat(core): add guard for stale cursor
+038697	2025-02-10T22:59:07	docs(ui): add retry backoff to client
