@@ -1,1 +1,1 @@
-038690	2025-02-10T19:14:48	style(build): fix incorrect default
+038691	2025-02-10T20:12:16	refactor(deps): avoid double close
