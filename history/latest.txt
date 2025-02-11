@@ -1,1 +1,1 @@
-038699	2025-02-11T14:39:53	test(api): add missing null check
+038700	2025-02-11T15:29:40	chore(core): surface parse errors early
