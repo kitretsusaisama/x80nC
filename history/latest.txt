@@ -1,1 +1,1 @@
-038702	2025-02-11T18:16:58	docs(core): document error codes
+038703	2025-02-11T19:29:40	perf(config): move constants to module
