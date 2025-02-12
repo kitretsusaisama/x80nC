@@ -1,1 +1,1 @@
-038729	2025-02-12T18:10:09	fix(store): fix off-by-one in pagination
+038730	2025-02-12T18:32:52	test(docs): add structured log fields
