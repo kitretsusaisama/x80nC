@@ -1,1 +1,1 @@
-038715	2025-02-12T13:46:23	feat(build): move constants to module
+038716	2025-02-12T14:01:04	build(docs): add schema version field
