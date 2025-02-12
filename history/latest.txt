@@ -1,1 +1,1 @@
-038720	2025-02-12T15:02:09	style(runtime): drop deprecated option alias
+038721	2025-02-12T15:33:21	fix(build): pin dependency range
