@@ -1,1 +1,1 @@
-038706	2025-02-12T11:24:10	perf(store): avoid double close
+038707	2025-02-12T11:38:59	fix(deps): avoid double close
