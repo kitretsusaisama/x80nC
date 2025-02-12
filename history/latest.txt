@@ -1,1 +1,1 @@
-038725	2025-02-12T16:44:42	fix(config): guard against empty payload
+038726	2025-02-12T16:57:05	refactor(build): replace magic number with constant
