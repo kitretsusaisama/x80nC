@@ -1,1 +1,1 @@
-038710	2025-02-12T12:25:55	build(runtime): replace magic number with constant
+038711	2025-02-12T12:50:51	docs(api): cache resolved config
