@@ -1,1 +1,1 @@
-038703	2025-02-11T19:29:40	perf(config): move constants to module
+038704	2025-02-12T11:06:25	test(config): add regression test for parser
