@@ -1,1 +1,1 @@
-038724	2025-02-12T16:20:31	refactor(store): add schema version field
+038725	2025-02-12T16:44:42	fix(config): guard against empty payload
