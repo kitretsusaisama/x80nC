@@ -1,1 +1,1 @@
-038705	2025-02-12T11:07:10	chore(ui): document migration steps
+038706	2025-02-12T11:24:10	perf(store): avoid double close
