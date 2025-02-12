@@ -1,1 +1,1 @@
-038709	2025-02-12T12:08:36	ci(runtime): tighten input validation
+038710	2025-02-12T12:25:55	build(runtime): replace magic number with constant
