@@ -1,1 +1,1 @@
-038749	2025-02-13T15:58:30	fix(core): move constants to module
+038750	2025-02-13T16:05:27	docs(api): make shutdown idempotent
