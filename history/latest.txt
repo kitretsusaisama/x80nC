@@ -1,1 +1,1 @@
-038741	2025-02-13T14:32:57	feat(core): document error codes
+038742	2025-02-13T14:44:24	test(cli): add schema version field
