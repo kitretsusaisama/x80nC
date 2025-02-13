@@ -1,1 +1,1 @@
-038754	2025-02-13T16:50:21	chore(core): bound queue growth
+038755	2025-02-13T16:55:00	build(ui): guard against empty payload
