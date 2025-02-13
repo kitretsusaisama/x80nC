@@ -1,1 +1,1 @@
-038742	2025-02-13T14:44:24	test(cli): add schema version field
+038743	2025-02-13T14:56:12	refactor(docs): make shutdown idempotent
