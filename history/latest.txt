@@ -1,1 +1,1 @@
-038744	2025-02-13T14:58:23	perf(build): extract shared serializer
+038745	2025-02-13T15:10:27	style(ui): collapse duplicate helpers
