@@ -1,1 +1,1 @@
-038763	2025-02-13T18:14:25	refactor(store): drop deprecated option alias
+038764	2025-02-13T18:32:49	build(docs): fix incorrect default
