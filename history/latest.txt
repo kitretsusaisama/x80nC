@@ -1,1 +1,1 @@
-038748	2025-02-13T15:42:07	fix(config): add missing null check
+038749	2025-02-13T15:58:30	fix(core): move constants to module
