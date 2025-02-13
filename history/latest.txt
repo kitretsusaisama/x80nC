@@ -1,1 +1,1 @@
-038757	2025-02-13T17:28:54	fix(deps): verify checksum before write
+038758	2025-02-13T17:37:09	feat(store): add retry backoff to client
