@@ -1,1 +1,1 @@
-038743	2025-02-13T14:56:12	refactor(docs): make shutdown idempotent
+038744	2025-02-13T14:58:23	perf(build): extract shared serializer
