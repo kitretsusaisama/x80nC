@@ -1,1 +1,1 @@
-038731	2025-02-12T19:01:43	ci(deps): batch writes before flush
+038732	2025-02-13T13:16:47	test(cli): add missing null check
