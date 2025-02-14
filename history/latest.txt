@@ -1,1 +1,1 @@
-038766	2025-02-13T18:57:43	test(deps): clean up unused imports
+038767	2025-02-14T11:09:24	test(docs): add retry backoff to client
