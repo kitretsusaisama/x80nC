@@ -1,1 +1,1 @@
-038771	2025-02-14T17:54:44	test(api): add regression test for parser
+038772	2025-02-14T18:14:27	ci(cli): add guard for stale cursor
