@@ -1,1 +1,1 @@
-038769	2025-02-14T13:57:47	test(build): cache resolved config
+038770	2025-02-14T15:26:28	feat(ui): make shutdown idempotent
