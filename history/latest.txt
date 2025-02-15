@@ -1,1 +1,1 @@
-038795	2025-02-15T15:26:04	test(ui): fix off-by-one in pagination
+038796	2025-02-15T15:29:46	docs(runtime): tighten input validation
