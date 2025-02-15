@@ -1,1 +1,1 @@
-038807	2025-02-15T18:24:32	docs(cli): pin dependency range
+038808	2025-02-15T18:34:36	refactor(store): fix off-by-one in pagination
