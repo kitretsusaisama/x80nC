@@ -1,1 +1,1 @@
-038802	2025-02-15T17:01:37	perf(config): avoid double close
+038803	2025-02-15T17:05:10	feat(cli): add integration fixture
