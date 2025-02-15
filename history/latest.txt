@@ -1,1 +1,1 @@
-038777	2025-02-15T10:31:19	docs(cli): fix off-by-one in pagination
+038778	2025-02-15T10:45:39	chore(build): tighten input validation
