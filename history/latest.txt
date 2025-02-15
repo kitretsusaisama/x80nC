@@ -1,1 +1,1 @@
-038789	2025-02-15T13:54:36	ci(ui): document migration steps
+038790	2025-02-15T14:15:45	test(config): add regression test for parser
