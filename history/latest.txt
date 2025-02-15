@@ -1,1 +1,1 @@
-038776	2025-02-15T10:30:34	ci(docs): document error codes
+038777	2025-02-15T10:31:19	docs(cli): fix off-by-one in pagination
