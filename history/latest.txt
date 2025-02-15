@@ -1,1 +1,1 @@
-038800	2025-02-15T16:30:45	test(store): pin dependency range
+038801	2025-02-15T16:44:08	build(build): move constants to module
