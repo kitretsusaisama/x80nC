@@ -1,1 +1,1 @@
-038784	2025-02-15T12:15:48	chore(store): add retry backoff to client
+038785	2025-02-15T12:28:05	refactor(store): make shutdown idempotent
