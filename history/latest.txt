@@ -1,1 +1,1 @@
-038782	2025-02-15T11:42:44	fix(store): guard against empty payload
+038783	2025-02-15T11:48:06	refactor(api): add missing null check
