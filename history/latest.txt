@@ -1,1 +1,1 @@
-038796	2025-02-15T15:29:46	docs(runtime): tighten input validation
+038797	2025-02-15T15:33:17	fix(cli): add structured log fields
