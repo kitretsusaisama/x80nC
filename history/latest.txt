@@ -1,1 +1,1 @@
-038808	2025-02-15T18:34:36	refactor(store): fix off-by-one in pagination
+038809	2025-02-15T18:47:27	perf(deps): verify checksum before write
