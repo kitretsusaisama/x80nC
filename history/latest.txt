@@ -1,1 +1,1 @@
-038823	2025-02-16T22:12:17	build(core): reduce allocation in hot loop
+038824	2025-02-16T22:40:16	refactor(store): add compat shim
