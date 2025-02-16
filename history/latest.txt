@@ -1,1 +1,1 @@
-038822	2025-02-16T21:41:16	docs(core): add missing null check
+038823	2025-02-16T22:12:17	build(core): reduce allocation in hot loop
