@@ -1,1 +1,1 @@
-038818	2025-02-16T18:15:16	fix(store): split loader from parser
+038819	2025-02-16T18:36:17	chore(deps): align naming with spec
