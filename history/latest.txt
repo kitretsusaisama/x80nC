@@ -1,1 +1,1 @@
-038820	2025-02-16T20:04:09	ci(core): document error codes
+038821	2025-02-16T21:24:10	fix(config): batch writes before flush
