@@ -1,1 +1,1 @@
-038814	2025-02-16T13:56:54	style(build): document error codes
+038815	2025-02-16T15:26:10	fix(config): drop deprecated option alias
