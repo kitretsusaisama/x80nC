@@ -1,1 +1,1 @@
-038821	2025-02-16T21:24:10	fix(config): batch writes before flush
+038822	2025-02-16T21:41:16	docs(core): add missing null check
