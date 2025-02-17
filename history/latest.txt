@@ -1,1 +1,1 @@
-038824	2025-02-16T22:40:16	refactor(store): add compat shim
+038825	2025-02-17T13:26:40	test(store): surface parse errors early
