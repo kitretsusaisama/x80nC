@@ -1,0 +1,3 @@
+2025-02-17T14:49:55 fix(core)
+fix(core): fix race in init order
+synthetic commit 38828/60000
