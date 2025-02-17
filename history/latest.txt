@@ -1,1 +1,1 @@
-038834	2025-02-17T16:31:17	perf(store): make shutdown idempotent
+038835	2025-02-17T16:44:36	fix(docs): document migration steps
