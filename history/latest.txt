@@ -1,1 +1,1 @@
-038832	2025-02-17T16:02:53	ci(config): shorten critical section
+038833	2025-02-17T16:11:51	perf(runtime): add compat shim
