@@ -1,1 +1,1 @@
-038845	2025-02-17T20:13:25	perf(ui): harden path normalisation
+038846	2025-02-17T20:20:42	test(cli): batch writes before flush
