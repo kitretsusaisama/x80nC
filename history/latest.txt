@@ -1,1 +1,1 @@
-038842	2025-02-17T18:57:37	docs(core): align naming with spec
+038843	2025-02-17T19:22:54	refactor(core): normalise unicode input
