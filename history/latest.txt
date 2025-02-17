@@ -1,1 +1,1 @@
-038843	2025-02-17T19:22:54	refactor(core): normalise unicode input
+038844	2025-02-17T19:45:19	test(ui): pin dependency range
