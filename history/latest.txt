@@ -1,1 +1,1 @@
-038825	2025-02-17T13:26:40	test(store): surface parse errors early
+038826	2025-02-17T13:50:47	perf(runtime): fix incorrect default
