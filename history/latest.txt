@@ -1,1 +1,1 @@
-038833	2025-02-17T16:11:51	perf(runtime): add compat shim
+038834	2025-02-17T16:31:17	perf(store): make shutdown idempotent
