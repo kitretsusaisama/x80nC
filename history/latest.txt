@@ -1,1 +1,1 @@
-038830	2025-02-17T15:29:48	fix(cli): cache resolved config
+038831	2025-02-17T15:45:06	perf(core): document migration steps
