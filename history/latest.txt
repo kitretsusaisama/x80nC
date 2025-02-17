@@ -1,1 +1,1 @@
-038829	2025-02-17T15:20:16	perf(ui): align naming with spec
+038830	2025-02-17T15:29:48	fix(cli): cache resolved config
