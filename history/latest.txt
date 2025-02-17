@@ -1,1 +1,1 @@
-038846	2025-02-17T20:20:42	test(cli): batch writes before flush
+038847	2025-02-17T20:37:27	refactor(cli): shorten critical section
