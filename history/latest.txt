@@ -1,1 +1,1 @@
-038828	2025-02-17T14:49:55	fix(core): fix race in init order
+038829	2025-02-17T15:20:16	perf(ui): align naming with spec
