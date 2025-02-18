@@ -1,1 +1,1 @@
-038870	2025-02-18T13:51:45	docs(config): stabilise ordering of results
+038871	2025-02-18T13:59:34	chore(cli): drop deprecated option alias
