@@ -1,1 +1,1 @@
-038858	2025-02-18T10:55:06	refactor(deps): fix incorrect default
+038859	2025-02-18T11:06:54	chore(api): avoid double close
