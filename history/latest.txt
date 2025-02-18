@@ -1,1 +1,1 @@
-038865	2025-02-18T12:30:38	fix(runtime): bound queue growth
+038866	2025-02-18T12:43:01	perf(config): add structured log fields
