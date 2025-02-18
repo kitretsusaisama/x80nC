@@ -1,1 +1,1 @@
-038889	2025-02-18T18:30:42	build(runtime): add schema version field
+038890	2025-02-18T18:51:01	perf(deps): batch writes before flush
