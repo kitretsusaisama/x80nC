@@ -1,1 +1,1 @@
-038878	2025-02-18T15:36:10	test(config): reduce allocation in hot loop
+038879	2025-02-18T15:55:52	perf(docs): simplify state machine
