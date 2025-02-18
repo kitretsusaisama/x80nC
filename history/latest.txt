@@ -1,1 +1,1 @@
-038894	2025-02-18T19:50:40	feat(docs): replace magic number with constant
+038895	2025-02-18T20:01:04	chore(store): stabilise ordering of results
