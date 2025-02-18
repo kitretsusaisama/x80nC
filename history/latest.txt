@@ -1,1 +1,1 @@
-038897	2025-02-18T20:08:34	feat(deps): bound queue growth
+038898	2025-02-18T20:27:48	fix(docs): avoid double close
