@@ -1,1 +1,1 @@
-038904	2025-02-18T21:37:29	refactor(docs): avoid double close
+038905	2025-02-18T22:03:01	feat(cli): add missing null check
