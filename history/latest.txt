@@ -1,1 +1,1 @@
-038886	2025-02-18T17:29:29	fix(config): fix incorrect default
+038887	2025-02-18T17:50:07	test(core): add integration fixture
