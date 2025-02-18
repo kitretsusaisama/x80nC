@@ -1,1 +1,1 @@
-038854	2025-02-18T09:56:10	refactor(runtime): batch writes before flush
+038855	2025-02-18T10:07:16	chore(core): add structured log fields
