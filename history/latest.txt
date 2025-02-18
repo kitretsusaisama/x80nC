@@ -1,1 +1,1 @@
-038874	2025-02-18T14:52:35	fix(build): add structured log fields
+038875	2025-02-18T14:59:49	perf(deps): batch writes before flush
