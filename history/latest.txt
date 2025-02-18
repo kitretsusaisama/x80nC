@@ -1,1 +1,1 @@
-038880	2025-02-18T16:21:52	style(build): cache resolved config
+038881	2025-02-18T16:44:15	test(cli): pin dependency range
