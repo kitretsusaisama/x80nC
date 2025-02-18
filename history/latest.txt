@@ -1,1 +1,1 @@
-038868	2025-02-18T13:11:03	perf(api): fix incorrect default
+038869	2025-02-18T13:35:05	perf(deps): cache resolved config
