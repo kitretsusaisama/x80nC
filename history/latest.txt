@@ -1,1 +1,1 @@
-038861	2025-02-18T11:29:58	perf(core): stabilise ordering of results
+038862	2025-02-18T11:41:40	style(store): verify checksum before write
