@@ -1,1 +1,1 @@
-038855	2025-02-18T10:07:16	chore(core): add structured log fields
+038856	2025-02-18T10:20:18	chore(core): add regression test for parser
