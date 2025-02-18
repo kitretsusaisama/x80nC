@@ -1,1 +1,1 @@
-038887	2025-02-18T17:50:07	test(core): add integration fixture
+038888	2025-02-18T18:16:14	docs(deps): batch writes before flush
