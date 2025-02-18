@@ -1,1 +1,1 @@
-038906	2025-02-18T22:10:35	perf(cli): clean up unused imports
+038907	2025-02-18T22:17:29	feat(config): add guard for stale cursor
