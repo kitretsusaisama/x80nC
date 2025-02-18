@@ -1,1 +1,1 @@
-038903	2025-02-18T21:10:27	chore(core): add compat shim
+038904	2025-02-18T21:37:29	refactor(docs): avoid double close
