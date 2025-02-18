@@ -1,1 +1,1 @@
-038902	2025-02-18T20:57:21	perf(deps): collapse duplicate helpers
+038903	2025-02-18T21:10:27	chore(core): add compat shim
