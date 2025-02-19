@@ -1,1 +1,1 @@
-038970	2025-02-19T15:45:58	docs(ui): add compat shim
+038971	2025-02-19T15:56:12	fix(ui): simplify state machine
