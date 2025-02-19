@@ -1,1 +1,1 @@
-038913	2025-02-19T10:38:51	build(config): split loader from parser
+038914	2025-02-19T10:47:23	style(deps): extract shared serializer
