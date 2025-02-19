@@ -1,1 +1,1 @@
-038915	2025-02-19T10:56:19	style(deps): surface parse errors early
+038916	2025-02-19T11:04:43	test(ui): fix race in init order
