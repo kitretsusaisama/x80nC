@@ -1,1 +1,1 @@
-038947	2025-02-19T13:43:30	build(runtime): add guard for stale cursor
+038948	2025-02-19T13:47:45	chore(config): move constants to module
