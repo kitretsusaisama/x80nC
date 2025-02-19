@@ -1,1 +1,1 @@
-038959	2025-02-19T14:38:05	chore(docs): align naming with spec
+038960	2025-02-19T14:47:25	chore(api): reduce allocation in hot loop
