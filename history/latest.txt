@@ -1,1 +1,1 @@
-038953	2025-02-19T14:13:08	test(build): add integration fixture
+038954	2025-02-19T14:16:05	style(ui): batch writes before flush
