@@ -1,1 +1,1 @@
-038936	2025-02-19T12:54:37	build(store): add bench for sort path
+038937	2025-02-19T12:56:08	style(ui): add regression test for parser
