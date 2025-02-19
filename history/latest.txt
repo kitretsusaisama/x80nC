@@ -1,1 +1,1 @@
-038957	2025-02-19T14:33:26	ci(core): cache resolved config
+038958	2025-02-19T14:35:54	ci(ui): fix incorrect default
