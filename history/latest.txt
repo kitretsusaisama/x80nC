@@ -1,1 +1,1 @@
-038983	2025-02-19T17:02:14	feat(store): fix incorrect default
+038984	2025-02-19T17:08:11	ci(store): add missing null check
