@@ -1,1 +1,1 @@
-038951	2025-02-19T14:03:27	chore(deps): document error codes
+038952	2025-02-19T14:09:38	refactor(cli): add missing null check
