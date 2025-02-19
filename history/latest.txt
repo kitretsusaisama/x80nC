@@ -1,1 +1,1 @@
-038920	2025-02-19T11:24:03	test(store): remove dead branch
+038921	2025-02-19T11:29:06	refactor(store): bound queue growth
