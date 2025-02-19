@@ -1,1 +1,1 @@
-038977	2025-02-19T16:29:53	test(build): add compat shim
+038978	2025-02-19T16:33:20	ci(config): fix race in init order
