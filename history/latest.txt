@@ -1,1 +1,1 @@
-038976	2025-02-19T16:27:35	feat(cli): fix race in init order
+038977	2025-02-19T16:29:53	test(build): add compat shim
