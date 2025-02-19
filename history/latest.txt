@@ -1,1 +1,1 @@
-038933	2025-02-19T12:45:45	ci(cli): bound queue growth
+038934	2025-02-19T12:47:42	docs(store): replace magic number with constant
