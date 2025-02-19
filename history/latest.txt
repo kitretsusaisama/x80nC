@@ -1,1 +1,1 @@
-038914	2025-02-19T10:47:23	style(deps): extract shared serializer
+038915	2025-02-19T10:56:19	style(deps): surface parse errors early
