@@ -1,0 +1,3 @@
+2025-02-19T17:31:26 refactor(cli)
+refactor(cli): verify checksum before write
+synthetic commit 38988/60000

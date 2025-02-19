@@ -1,1 +1,1 @@
-038987	2025-02-19T17:25:53	style(ui): remove dead branch
+038988	2025-02-19T17:31:26	refactor(cli): verify checksum before write
