@@ -1,1 +1,1 @@
-038944	2025-02-19T13:24:47	feat(config): replace magic number with constant
+038945	2025-02-19T13:33:45	docs(build): add retry backoff to client
