@@ -1,1 +1,1 @@
-038934	2025-02-19T12:47:42	docs(store): replace magic number with constant
+038935	2025-02-19T12:52:43	feat(store): add integration fixture
