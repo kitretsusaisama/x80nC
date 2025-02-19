@@ -1,1 +1,1 @@
-038911	2025-02-19T10:24:34	test(config): document error codes
+038912	2025-02-19T10:29:59	feat(core): make shutdown idempotent
