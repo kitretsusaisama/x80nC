@@ -1,1 +1,1 @@
-038927	2025-02-19T12:04:47	fix(deps): cache resolved config
+038928	2025-02-19T12:06:08	refactor(config): align naming with spec
