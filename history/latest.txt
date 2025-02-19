@@ -1,1 +1,1 @@
-038938	2025-02-19T13:04:20	build(core): make shutdown idempotent
+038939	2025-02-19T13:06:00	ci(cli): document migration steps
