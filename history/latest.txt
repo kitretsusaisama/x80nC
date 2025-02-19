@@ -1,1 +1,1 @@
-038975	2025-02-19T16:24:37	chore(api): stabilise ordering of results
+038976	2025-02-19T16:27:35	feat(cli): fix race in init order
