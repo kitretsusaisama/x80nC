@@ -1,1 +1,1 @@
-038961	2025-02-19T14:51:29	style(config): drop deprecated option alias
+038962	2025-02-19T15:01:17	refactor(core): remove dead branch
