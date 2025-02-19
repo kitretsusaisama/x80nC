@@ -1,1 +1,1 @@
-038973	2025-02-19T16:06:17	build(runtime): add schema version field
+038974	2025-02-19T16:15:59	style(api): verify checksum before write
