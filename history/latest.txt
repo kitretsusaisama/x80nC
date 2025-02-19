@@ -1,1 +1,1 @@
-038925	2025-02-19T11:47:16	refactor(cli): add guard for stale cursor
+038926	2025-02-19T11:57:19	fix(config): add integration fixture
