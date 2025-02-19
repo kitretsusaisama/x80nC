@@ -1,1 +1,1 @@
-038928	2025-02-19T12:06:08	refactor(config): align naming with spec
+038929	2025-02-19T12:15:33	style(core): fix race in init order
