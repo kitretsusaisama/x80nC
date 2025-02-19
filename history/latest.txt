@@ -1,1 +1,1 @@
-038984	2025-02-19T17:08:11	ci(store): add missing null check
+038985	2025-02-19T17:17:59	refactor(runtime): simplify state machine
