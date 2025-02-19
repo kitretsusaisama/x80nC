@@ -1,1 +1,1 @@
-038930	2025-02-19T12:19:35	style(cli): cache resolved config
+038931	2025-02-19T12:28:03	feat(runtime): bound queue growth
