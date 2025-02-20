@@ -1,1 +1,1 @@
-039013	2025-02-20T13:34:10	chore(core): add integration fixture
+039014	2025-02-20T13:46:30	feat(docs): verify checksum before write
