@@ -1,1 +1,1 @@
-039057	2025-02-20T18:52:39	feat(deps): drop deprecated option alias
+039058	2025-02-20T18:57:49	style(api): stabilise ordering of results
