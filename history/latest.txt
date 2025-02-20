@@ -1,1 +1,1 @@
-039029	2025-02-20T15:41:20	test(cli): cache resolved config
+039030	2025-02-20T15:48:47	build(store): reduce allocation in hot loop
