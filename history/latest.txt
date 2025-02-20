@@ -1,1 +1,1 @@
-039059	2025-02-20T19:05:24	refactor(core): verify checksum before write
+039060	2025-02-20T19:09:38	fix(runtime): collapse duplicate helpers
