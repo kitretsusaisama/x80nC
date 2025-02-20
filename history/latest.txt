@@ -1,1 +1,1 @@
-039062	2025-02-20T19:17:18	docs(deps): batch writes before flush
+039063	2025-02-20T19:20:57	feat(store): simplify state machine
