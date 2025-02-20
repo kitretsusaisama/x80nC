@@ -1,1 +1,1 @@
-039031	2025-02-20T15:57:57	build(store): avoid double close
+039032	2025-02-20T16:07:00	chore(config): add timeout to outbound call
