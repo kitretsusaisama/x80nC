@@ -1,1 +1,1 @@
-039014	2025-02-20T13:46:30	feat(docs): verify checksum before write
+039015	2025-02-20T13:49:27	test(runtime): extract shared serializer
