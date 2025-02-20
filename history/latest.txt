@@ -1,1 +1,1 @@
-039055	2025-02-20T18:40:57	fix(cli): normalise unicode input
+039056	2025-02-20T18:50:44	docs(build): tighten input validation
