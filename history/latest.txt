@@ -1,1 +1,1 @@
-039027	2025-02-20T15:27:47	style(build): guard against empty payload
+039028	2025-02-20T15:30:55	fix(core): fix off-by-one in pagination
