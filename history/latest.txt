@@ -1,1 +1,1 @@
-038991	2025-02-20T10:43:19	docs(core): replace magic number with constant
+038992	2025-02-20T10:55:29	test(cli): fix race in init order
