@@ -1,1 +1,1 @@
-038996	2025-02-20T11:29:43	fix(runtime): make shutdown idempotent
+038997	2025-02-20T11:32:43	perf(cli): align naming with spec
