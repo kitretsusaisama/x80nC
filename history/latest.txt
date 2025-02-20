@@ -1,1 +1,1 @@
-038988	2025-02-19T17:31:26	refactor(cli): verify checksum before write
+038989	2025-02-20T10:28:12	style(build): collapse duplicate helpers
