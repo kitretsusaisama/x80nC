@@ -1,1 +1,1 @@
-038995	2025-02-20T11:23:54	style(store): fix off-by-one in pagination
+038996	2025-02-20T11:29:43	fix(runtime): make shutdown idempotent
