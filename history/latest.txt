@@ -1,1 +1,1 @@
-039008	2025-02-20T12:57:38	docs(docs): clean up unused imports
+039009	2025-02-20T12:59:50	perf(runtime): add guard for stale cursor
