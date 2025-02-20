@@ -1,1 +1,1 @@
-039019	2025-02-20T14:15:10	ci(deps): cache resolved config
+039020	2025-02-20T14:25:13	refactor(store): extract shared serializer
