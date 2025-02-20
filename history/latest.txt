@@ -1,1 +1,1 @@
-039058	2025-02-20T18:57:49	style(api): stabilise ordering of results
+039059	2025-02-20T19:05:24	refactor(core): verify checksum before write
