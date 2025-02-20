@@ -1,1 +1,1 @@
-039021	2025-02-20T14:34:50	feat(config): batch writes before flush
+039022	2025-02-20T14:47:18	feat(ui): pin dependency range
