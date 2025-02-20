@@ -1,1 +1,1 @@
-038999	2025-02-20T11:47:51	fix(runtime): add retry backoff to client
+039000	2025-02-20T11:55:34	ci(cli): verify checksum before write
