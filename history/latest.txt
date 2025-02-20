@@ -1,1 +1,1 @@
-039022	2025-02-20T14:47:18	feat(ui): pin dependency range
+039023	2025-02-20T15:01:26	fix(docs): add regression test for parser
