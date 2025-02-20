@@ -1,1 +1,1 @@
-039047	2025-02-20T17:31:44	docs(docs): split loader from parser
+039048	2025-02-20T17:32:59	test(docs): add structured log fields
