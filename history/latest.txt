@@ -1,1 +1,1 @@
-039025	2025-02-20T15:13:39	style(runtime): document migration steps
+039026	2025-02-20T15:21:06	test(config): drop deprecated option alias
