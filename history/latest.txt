@@ -1,1 +1,1 @@
-039002	2025-02-20T12:06:37	chore(api): add structured log fields
+039003	2025-02-20T12:14:41	refactor(api): add guard for stale cursor
