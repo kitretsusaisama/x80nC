@@ -1,1 +1,1 @@
-039009	2025-02-20T12:59:50	perf(runtime): add guard for stale cursor
+039010	2025-02-20T13:09:47	fix(store): document migration steps
