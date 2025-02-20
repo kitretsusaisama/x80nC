@@ -1,1 +1,1 @@
-039040	2025-02-20T16:50:24	docs(cli): avoid double close
+039041	2025-02-20T17:00:03	perf(api): add schema version field
