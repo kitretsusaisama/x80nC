@@ -1,1 +1,1 @@
-039063	2025-02-20T19:20:57	feat(store): simplify state machine
+039064	2025-02-20T19:31:10	test(build): fix incorrect default
