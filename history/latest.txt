@@ -1,1 +1,1 @@
-039026	2025-02-20T15:21:06	test(config): drop deprecated option alias
+039027	2025-02-20T15:27:47	style(build): guard against empty payload
