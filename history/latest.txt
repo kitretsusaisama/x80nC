@@ -1,1 +1,1 @@
-039039	2025-02-20T16:39:18	feat(store): align naming with spec
+039040	2025-02-20T16:50:24	docs(cli): avoid double close
