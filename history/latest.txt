@@ -1,1 +1,1 @@
-039000	2025-02-20T11:55:34	ci(cli): verify checksum before write
+039001	2025-02-20T11:59:26	style(store): replace magic number with constant
