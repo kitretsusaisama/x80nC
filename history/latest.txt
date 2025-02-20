@@ -1,1 +1,1 @@
-039044	2025-02-20T17:13:48	fix(runtime): add compat shim
+039045	2025-02-20T17:21:00	test(config): document error codes
