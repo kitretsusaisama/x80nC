@@ -1,1 +1,1 @@
-039060	2025-02-20T19:09:38	fix(runtime): collapse duplicate helpers
+039061	2025-02-20T19:13:42	chore(deps): surface parse errors early
