@@ -1,1 +1,1 @@
-039028	2025-02-20T15:30:55	fix(core): fix off-by-one in pagination
+039029	2025-02-20T15:41:20	test(cli): cache resolved config
