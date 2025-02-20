@@ -1,1 +1,1 @@
-039033	2025-02-20T16:09:27	style(cli): split loader from parser
+039034	2025-02-20T16:14:53	feat(store): verify checksum before write
