@@ -1,1 +1,1 @@
-038989	2025-02-20T10:28:12	style(build): collapse duplicate helpers
+038990	2025-02-20T10:33:20	style(api): add guard for stale cursor
