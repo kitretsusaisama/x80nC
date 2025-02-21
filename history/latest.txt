@@ -1,1 +1,1 @@
-039071	2025-02-21T12:25:03	fix(core): add integration fixture
+039072	2025-02-21T12:26:31	build(core): add regression test for parser
