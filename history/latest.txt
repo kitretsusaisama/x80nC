@@ -1,1 +1,1 @@
-039101	2025-02-21T17:20:24	feat(config): add retry backoff to client
+039102	2025-02-21T17:36:21	style(cli): extract shared serializer
