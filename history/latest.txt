@@ -1,1 +1,1 @@
-039106	2025-02-21T18:15:45	docs(docs): fix incorrect default
+039107	2025-02-21T18:32:36	test(config): add missing null check
