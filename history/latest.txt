@@ -1,1 +1,1 @@
-039107	2025-02-21T18:32:36	test(config): add missing null check
+039108	2025-02-21T18:39:26	fix(deps): add structured log fields
