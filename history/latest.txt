@@ -1,1 +1,1 @@
-039094	2025-02-21T16:23:23	test(deps): clean up unused imports
+039095	2025-02-21T16:25:30	perf(api): add structured log fields
