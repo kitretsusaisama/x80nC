@@ -1,1 +1,1 @@
-039110	2025-02-21T19:11:06	fix(core): document error codes
+039111	2025-02-21T19:23:48	fix(core): reduce allocation in hot loop
