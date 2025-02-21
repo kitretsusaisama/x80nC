@@ -1,1 +1,1 @@
-039092	2025-02-21T16:02:53	build(cli): shorten critical section
+039093	2025-02-21T16:19:37	test(store): fix race in init order
