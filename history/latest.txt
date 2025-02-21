@@ -1,1 +1,1 @@
-039083	2025-02-21T14:04:18	style(config): drop deprecated option alias
+039084	2025-02-21T14:13:47	test(deps): normalise unicode input
