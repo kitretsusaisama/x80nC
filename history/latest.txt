@@ -1,1 +1,1 @@
-039080	2025-02-21T13:23:03	refactor(core): verify checksum before write
+039081	2025-02-21T13:42:43	perf(store): move constants to module
