@@ -1,1 +1,1 @@
-039076	2025-02-21T12:51:41	refactor(cli): add schema version field
+039077	2025-02-21T13:00:39	ci(deps): tighten input validation
