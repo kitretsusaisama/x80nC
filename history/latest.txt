@@ -1,1 +1,1 @@
-039086	2025-02-21T14:37:08	perf(cli): add bench for sort path
+039087	2025-02-21T14:53:25	perf(cli): drop deprecated option alias
