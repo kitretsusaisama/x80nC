@@ -1,1 +1,1 @@
-039112	2025-02-21T19:38:04	refactor(deps): surface parse errors early
+039113	2025-02-21T19:54:55	feat(runtime): tighten input validation
