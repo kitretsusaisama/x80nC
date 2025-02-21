@@ -1,1 +1,1 @@
-039070	2025-02-21T12:23:39	docs(docs): add compat shim
+039071	2025-02-21T12:25:03	fix(core): add integration fixture
