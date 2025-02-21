@@ -1,1 +1,1 @@
-039089	2025-02-21T15:25:22	refactor(runtime): verify checksum before write
+039090	2025-02-21T15:42:41	perf(cli): document migration steps
