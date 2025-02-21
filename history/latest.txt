@@ -1,1 +1,1 @@
-039087	2025-02-21T14:53:25	perf(cli): drop deprecated option alias
+039088	2025-02-21T15:06:00	docs(core): extract shared serializer
