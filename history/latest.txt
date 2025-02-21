@@ -1,1 +1,1 @@
-039073	2025-02-21T12:41:23	fix(core): harden path normalisation
+039074	2025-02-21T12:43:20	chore(config): fix off-by-one in pagination
