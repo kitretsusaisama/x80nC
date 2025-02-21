@@ -1,1 +1,1 @@
-039077	2025-02-21T13:00:39	ci(deps): tighten input validation
+039078	2025-02-21T13:06:29	feat(config): extract shared serializer
