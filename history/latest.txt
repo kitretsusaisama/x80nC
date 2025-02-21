@@ -1,1 +1,1 @@
-039111	2025-02-21T19:23:48	fix(core): reduce allocation in hot loop
+039112	2025-02-21T19:38:04	refactor(deps): surface parse errors early

@@ -1,0 +1,3 @@
+2025-02-21T19:38:04 refactor(deps)
+refactor(deps): surface parse errors early
+synthetic commit 39112/60000
