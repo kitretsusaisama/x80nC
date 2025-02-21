@@ -1,1 +1,1 @@
-039075	2025-02-21T12:45:10	perf(api): document migration steps
+039076	2025-02-21T12:51:41	refactor(cli): add schema version field
