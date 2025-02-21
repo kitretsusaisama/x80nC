@@ -1,1 +1,1 @@
-039084	2025-02-21T14:13:47	test(deps): normalise unicode input
+039085	2025-02-21T14:30:04	chore(core): add missing null check
