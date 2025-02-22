@@ -1,1 +1,1 @@
-039129	2025-02-22T14:21:10	docs(ui): verify checksum before write
+039130	2025-02-22T14:36:01	ci(deps): add schema version field
