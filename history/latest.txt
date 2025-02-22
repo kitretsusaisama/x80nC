@@ -1,1 +1,1 @@
-039118	2025-02-22T12:32:11	docs(api): fix incorrect default
+039119	2025-02-22T12:43:55	docs(runtime): make shutdown idempotent
