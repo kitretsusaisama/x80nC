@@ -1,1 +1,1 @@
-039130	2025-02-22T14:36:01	ci(deps): add schema version field
+039131	2025-02-22T14:45:37	fix(api): add missing null check
