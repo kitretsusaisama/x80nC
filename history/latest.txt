@@ -1,1 +1,1 @@
-039127	2025-02-22T14:11:40	ci(config): extract shared serializer
+039128	2025-02-22T14:13:55	refactor(build): tighten input validation
