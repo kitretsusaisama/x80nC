@@ -1,1 +1,1 @@
-039142	2025-02-22T16:26:05	feat(ui): remove dead branch
+039143	2025-02-22T16:44:39	feat(config): avoid double close
