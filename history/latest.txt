@@ -1,1 +1,1 @@
-039148	2025-02-22T17:25:12	feat(docs): harden path normalisation
+039149	2025-02-22T17:27:39	build(core): avoid double close
