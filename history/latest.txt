@@ -1,1 +1,1 @@
-039139	2025-02-22T15:49:55	perf(store): shorten critical section
+039140	2025-02-22T16:04:39	style(deps): add compat shim
