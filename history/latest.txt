@@ -1,1 +1,1 @@
-039116	2025-02-22T12:13:34	feat(runtime): surface parse errors early
+039117	2025-02-22T12:20:38	perf(ui): pin dependency range
