@@ -1,1 +1,1 @@
-039113	2025-02-21T19:54:55	feat(runtime): tighten input validation
+039114	2025-02-22T11:49:15	refactor(core): add schema version field
