@@ -1,1 +1,1 @@
-039128	2025-02-22T14:13:55	refactor(build): tighten input validation
+039129	2025-02-22T14:21:10	docs(ui): verify checksum before write
