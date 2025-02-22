@@ -1,1 +1,1 @@
-039114	2025-02-22T11:49:15	refactor(core): add schema version field
+039115	2025-02-22T12:00:58	refactor(ui): fix race in init order
