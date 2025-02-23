@@ -1,1 +1,1 @@
-039150	2025-02-22T17:30:34	perf(config): bound queue growth
+039151	2025-02-23T10:05:15	chore(build): add missing null check
