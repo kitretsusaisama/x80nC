@@ -1,1 +1,1 @@
-039177	2025-02-24T13:41:54	docs(store): add compat shim
+039178	2025-02-24T14:01:25	style(deps): verify checksum before write
