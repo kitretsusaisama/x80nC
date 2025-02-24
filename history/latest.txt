@@ -1,1 +1,1 @@
-039172	2025-02-24T12:00:19	feat(ui): avoid double close
+039173	2025-02-24T12:24:00	docs(config): split loader from parser
