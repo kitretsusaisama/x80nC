@@ -1,1 +1,1 @@
-039180	2025-02-24T14:35:02	docs(store): document migration steps
+039181	2025-02-24T14:45:16	fix(api): guard against empty payload
