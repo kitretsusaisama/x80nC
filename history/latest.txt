@@ -1,1 +1,1 @@
-039167	2025-02-24T11:11:37	ci(ui): shorten critical section
+039168	2025-02-24T11:32:40	perf(core): add missing null check
