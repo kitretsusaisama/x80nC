@@ -1,0 +1,3 @@
+2025-02-24T19:48:44 test(core)
+test(core): avoid double close
+synthetic commit 39200/60000
