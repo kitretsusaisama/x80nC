@@ -1,1 +1,1 @@
-039181	2025-02-24T14:45:16	fix(api): guard against empty payload
+039182	2025-02-24T15:08:37	feat(docs): batch writes before flush
