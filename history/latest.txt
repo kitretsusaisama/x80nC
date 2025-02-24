@@ -1,1 +1,1 @@
-039158	2025-02-24T09:22:45	chore(ui): surface parse errors early
+039159	2025-02-24T09:38:03	build(docs): avoid double close
