@@ -1,0 +1,3 @@
+2025-02-24T15:42:56 ci(cli)
+ci(cli): move constants to module
+synthetic commit 39185/60000
