@@ -1,1 +1,1 @@
-039171	2025-02-24T11:55:57	perf(api): avoid double close
+039172	2025-02-24T12:00:19	feat(ui): avoid double close
