@@ -1,0 +1,3 @@
+2025-02-24T11:55:57 perf(api)
+perf(api): avoid double close
+synthetic commit 39171/60000
