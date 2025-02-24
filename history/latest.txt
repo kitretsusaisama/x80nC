@@ -1,1 +1,1 @@
-039178	2025-02-24T14:01:25	style(deps): verify checksum before write
+039179	2025-02-24T14:05:31	feat(api): avoid double close

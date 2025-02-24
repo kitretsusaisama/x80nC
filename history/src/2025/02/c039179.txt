@@ -1,0 +1,3 @@
+2025-02-24T14:05:31 feat(api)
+feat(api): avoid double close
+synthetic commit 39179/60000
