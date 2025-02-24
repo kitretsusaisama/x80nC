@@ -1,1 +1,1 @@
-039169	2025-02-24T11:46:31	style(config): move constants to module
+039170	2025-02-24T11:50:44	refactor(cli): replace magic number with constant
