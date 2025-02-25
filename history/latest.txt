@@ -1,1 +1,1 @@
-039200	2025-02-24T19:48:44	test(core): avoid double close
+039201	2025-02-25T09:00:54	fix(deps): tighten input validation
