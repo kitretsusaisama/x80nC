@@ -1,1 +1,1 @@
-039217	2025-02-26T21:24:42	fix(deps): replace magic number with constant
+039218	2025-02-26T21:43:44	build(deps): add compat shim
