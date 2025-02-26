@@ -1,1 +1,1 @@
-039211	2025-02-26T14:53:20	feat(core): add guard for stale cursor
+039212	2025-02-26T15:05:43	perf(runtime): shorten critical section
