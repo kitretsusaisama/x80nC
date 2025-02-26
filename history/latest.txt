@@ -1,1 +1,1 @@
-039212	2025-02-26T15:05:43	perf(runtime): shorten critical section
+039213	2025-02-26T17:13:14	feat(store): pin dependency range
