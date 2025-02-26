@@ -1,1 +1,1 @@
-039210	2025-02-26T13:06:23	refactor(runtime): avoid double close
+039211	2025-02-26T14:53:20	feat(core): add guard for stale cursor
