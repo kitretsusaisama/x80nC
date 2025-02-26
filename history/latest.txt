@@ -1,1 +1,1 @@
-039209	2025-02-26T11:09:50	build(docs): guard against empty payload
+039210	2025-02-26T13:06:23	refactor(runtime): avoid double close
