@@ -1,1 +1,1 @@
-039234	2025-02-27T15:16:12	fix(docs): clean up unused imports
+039235	2025-02-27T15:52:18	refactor(core): document error codes
