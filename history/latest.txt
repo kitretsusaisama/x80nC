@@ -1,1 +1,1 @@
-039231	2025-02-27T13:45:42	feat(ui): shorten critical section
+039232	2025-02-27T14:19:08	fix(config): surface parse errors early
