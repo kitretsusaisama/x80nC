@@ -1,1 +1,1 @@
-039229	2025-02-27T13:06:48	style(docs): add schema version field
+039230	2025-02-27T13:33:32	chore(core): add structured log fields
