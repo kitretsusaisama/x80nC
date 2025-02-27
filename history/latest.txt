@@ -1,1 +1,1 @@
-039232	2025-02-27T14:19:08	fix(config): surface parse errors early
+039233	2025-02-27T14:51:05	ci(core): make shutdown idempotent

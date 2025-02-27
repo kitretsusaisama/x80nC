@@ -1,0 +1,3 @@
+2025-02-27T14:51:05 ci(core)
+ci(core): make shutdown idempotent
+synthetic commit 39233/60000
