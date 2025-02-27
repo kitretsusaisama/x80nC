@@ -1,1 +1,1 @@
-039244	2025-02-27T18:26:48	style(api): collapse duplicate helpers
+039245	2025-02-27T18:35:00	refactor(config): tighten input validation
