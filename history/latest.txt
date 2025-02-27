@@ -1,1 +1,1 @@
-039240	2025-02-27T17:10:45	build(deps): document error codes
+039241	2025-02-27T17:26:15	feat(runtime): replace magic number with constant
