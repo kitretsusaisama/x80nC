@@ -1,1 +1,1 @@
-039218	2025-02-26T21:43:44	build(deps): add compat shim
+039219	2025-02-27T10:34:06	fix(store): fix off-by-one in pagination
