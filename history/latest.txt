@@ -1,1 +1,1 @@
-039246	2025-02-27T18:59:32	test(docs): add bench for sort path
+039247	2025-02-27T19:09:02	refactor(core): simplify state machine
