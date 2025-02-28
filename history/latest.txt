@@ -1,1 +1,1 @@
-039267	2025-02-28T15:16:37	test(build): add structured log fields
+039268	2025-02-28T15:18:33	ci(api): simplify state machine
