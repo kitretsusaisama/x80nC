@@ -1,1 +1,1 @@
-039257	2025-02-28T13:50:36	test(deps): make shutdown idempotent
+039258	2025-02-28T14:03:32	perf(deps): document error codes
