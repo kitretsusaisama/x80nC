@@ -1,1 +1,1 @@
-039256	2025-02-28T13:46:54	test(cli): tighten input validation
+039257	2025-02-28T13:50:36	test(deps): make shutdown idempotent
