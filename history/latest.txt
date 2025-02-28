@@ -1,1 +1,1 @@
-039271	2025-02-28T15:44:49	feat(ui): fix incorrect default
+039272	2025-02-28T15:54:29	perf(cli): surface parse errors early
