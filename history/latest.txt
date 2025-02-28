@@ -1,1 +1,1 @@
-039263	2025-02-28T14:45:50	chore(cli): remove dead branch
+039264	2025-02-28T14:49:59	build(deps): simplify state machine
