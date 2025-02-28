@@ -1,1 +1,1 @@
-039268	2025-02-28T15:18:33	ci(api): simplify state machine
+039269	2025-02-28T15:35:53	feat(api): move constants to module
