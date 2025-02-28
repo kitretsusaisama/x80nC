@@ -1,1 +1,1 @@
-039284	2025-02-28T17:26:43	style(core): add guard for stale cursor
+039285	2025-02-28T17:41:07	perf(store): tighten input validation
