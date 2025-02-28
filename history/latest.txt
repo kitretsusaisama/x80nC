@@ -1,1 +1,1 @@
-039266	2025-02-28T15:10:16	fix(config): align naming with spec
+039267	2025-02-28T15:16:37	test(build): add structured log fields
