@@ -1,1 +1,1 @@
-039280	2025-02-28T16:52:03	style(api): document migration steps
+039281	2025-02-28T17:00:27	feat(core): reduce allocation in hot loop
