@@ -1,1 +1,1 @@
-039250	2025-02-28T12:35:59	test(cli): bound queue growth
+039251	2025-02-28T12:45:37	build(core): fix off-by-one in pagination
