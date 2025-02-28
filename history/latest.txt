@@ -1,1 +1,1 @@
-039287	2025-02-28T17:46:55	ci(store): batch writes before flush
+039288	2025-02-28T18:03:16	ci(core): avoid double close
