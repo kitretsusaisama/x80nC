@@ -1,1 +1,1 @@
-039285	2025-02-28T17:41:07	perf(store): tighten input validation
+039286	2025-02-28T17:43:53	build(build): reduce allocation in hot loop
