@@ -1,1 +1,1 @@
-039272	2025-02-28T15:54:29	perf(cli): surface parse errors early
+039273	2025-02-28T16:04:56	chore(core): guard against empty payload
