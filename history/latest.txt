@@ -1,1 +1,1 @@
-039265	2025-02-28T14:53:15	refactor(store): clean up unused imports
+039266	2025-02-28T15:10:16	fix(config): align naming with spec
