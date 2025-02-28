@@ -1,1 +1,1 @@
-039273	2025-02-28T16:04:56	chore(core): guard against empty payload
+039274	2025-02-28T16:16:22	ci(core): bound queue growth
