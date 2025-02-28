@@ -1,1 +1,1 @@
-039277	2025-02-28T16:29:24	fix(build): fix incorrect default
+039278	2025-02-28T16:33:29	perf(deps): normalise unicode input
