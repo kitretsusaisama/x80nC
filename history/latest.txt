@@ -1,1 +1,1 @@
-039254	2025-02-28T13:32:22	test(cli): fix off-by-one in pagination
+039255	2025-02-28T13:44:58	chore(cli): split loader from parser
