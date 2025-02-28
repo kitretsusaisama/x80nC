@@ -1,1 +1,1 @@
-039281	2025-02-28T17:00:27	feat(core): reduce allocation in hot loop
+039282	2025-02-28T17:12:51	test(api): add schema version field
