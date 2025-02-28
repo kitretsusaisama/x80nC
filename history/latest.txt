@@ -1,1 +1,1 @@
-039283	2025-02-28T17:15:26	docs(config): reduce allocation in hot loop
+039284	2025-02-28T17:26:43	style(core): add guard for stale cursor
