@@ -1,1 +1,1 @@
-039310	2025-03-01T17:37:14	ci(core): add missing null check
+039311	2025-03-01T17:45:30	build(cli): surface parse errors early
