@@ -1,1 +1,1 @@
-039292	2025-03-01T13:19:46	perf(ui): avoid double close
+039293	2025-03-01T13:21:42	chore(build): normalise unicode input
