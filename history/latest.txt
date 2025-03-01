@@ -1,1 +1,1 @@
-039302	2025-03-01T15:18:20	style(api): avoid double close
+039303	2025-03-01T15:46:01	build(cli): fix incorrect default
