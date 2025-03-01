@@ -1,1 +1,1 @@
-039312	2025-03-01T18:00:42	ci(config): guard against empty payload
+039313	2025-03-01T18:06:40	refactor(ui): document error codes
