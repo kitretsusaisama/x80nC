@@ -1,1 +1,1 @@
-039291	2025-03-01T12:54:20	fix(api): normalise unicode input
+039292	2025-03-01T13:19:46	perf(ui): avoid double close
