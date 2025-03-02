@@ -1,1 +1,1 @@
-039321	2025-03-02T14:08:52	refactor(docs): document migration steps
+039322	2025-03-02T15:01:48	feat(deps): simplify state machine
