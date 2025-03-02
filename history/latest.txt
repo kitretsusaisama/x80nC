@@ -1,1 +1,1 @@
-039328	2025-03-02T19:32:34	docs(store): fix incorrect default
+039329	2025-03-02T20:29:09	perf(cli): shorten critical section
