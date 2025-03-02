@@ -1,1 +1,1 @@
-039329	2025-03-02T20:29:09	perf(cli): shorten critical section
+039330	2025-03-02T20:55:23	docs(core): split loader from parser
