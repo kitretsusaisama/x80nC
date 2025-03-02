@@ -1,1 +1,1 @@
-039319	2025-03-01T19:58:29	style(core): document migration steps
+039320	2025-03-02T12:40:49	perf(deps): add schema version field
