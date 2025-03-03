@@ -1,1 +1,1 @@
-039338	2025-03-03T12:48:12	build(core): add bench for sort path
+039339	2025-03-03T13:16:03	style(build): pin dependency range
