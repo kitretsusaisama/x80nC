@@ -1,1 +1,1 @@
-039343	2025-03-03T14:41:18	chore(ui): avoid double close
+039344	2025-03-03T15:00:43	feat(build): extract shared serializer
