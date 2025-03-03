@@ -1,1 +1,1 @@
-039341	2025-03-03T13:53:44	docs(api): document error codes
+039342	2025-03-03T14:36:33	ci(ui): surface parse errors early
