@@ -1,1 +1,1 @@
-039348	2025-03-03T16:37:56	feat(api): verify checksum before write
+039349	2025-03-03T17:13:45	build(store): surface parse errors early
