@@ -1,1 +1,1 @@
-039345	2025-03-03T15:16:41	docs(docs): cache resolved config
+039346	2025-03-03T15:59:34	docs(cli): add regression test for parser
