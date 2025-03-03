@@ -1,1 +1,1 @@
-039335	2025-03-03T12:13:13	feat(config): extract shared serializer
+039336	2025-03-03T12:17:17	perf(config): verify checksum before write
