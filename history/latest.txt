@@ -1,1 +1,1 @@
-039334	2025-03-03T12:03:53	docs(docs): add guard for stale cursor
+039335	2025-03-03T12:13:13	feat(config): extract shared serializer
