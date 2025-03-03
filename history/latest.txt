@@ -1,1 +1,1 @@
-039342	2025-03-03T14:36:33	ci(ui): surface parse errors early
+039343	2025-03-03T14:41:18	chore(ui): avoid double close
