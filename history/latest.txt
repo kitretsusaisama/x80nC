@@ -1,1 +1,1 @@
-039358	2025-03-03T20:37:36	style(docs): collapse duplicate helpers
+039359	2025-03-04T10:03:13	build(docs): add guard for stale cursor
