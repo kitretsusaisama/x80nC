@@ -1,1 +1,1 @@
-039380	2025-03-04T14:13:30	perf(store): add guard for stale cursor
+039381	2025-03-04T14:17:21	docs(config): fix incorrect default
