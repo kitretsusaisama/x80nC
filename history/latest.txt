@@ -1,1 +1,1 @@
-039400	2025-03-04T17:53:01	style(config): bound queue growth
+039401	2025-03-04T18:05:31	test(api): avoid double close
