@@ -1,1 +1,1 @@
-039394	2025-03-04T16:46:37	ci(store): make shutdown idempotent
+039395	2025-03-04T17:00:13	fix(build): move constants to module
