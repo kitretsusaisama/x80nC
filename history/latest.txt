@@ -1,1 +1,1 @@
-039375	2025-03-04T13:32:21	refactor(config): add bench for sort path
+039376	2025-03-04T13:33:10	fix(core): batch writes before flush
