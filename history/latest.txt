@@ -1,1 +1,1 @@
-039376	2025-03-04T13:33:10	fix(core): batch writes before flush
+039377	2025-03-04T13:35:26	test(store): add structured log fields

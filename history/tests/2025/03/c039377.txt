@@ -1,0 +1,3 @@
+2025-03-04T13:35:26 test(store)
+test(store): add structured log fields
+synthetic commit 39377/60000
