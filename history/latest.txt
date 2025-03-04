@@ -1,1 +1,1 @@
-039410	2025-03-04T19:25:55	style(docs): fix incorrect default
+039411	2025-03-04T19:34:53	chore(ui): add missing null check
