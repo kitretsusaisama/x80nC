@@ -1,1 +1,1 @@
-039404	2025-03-04T18:21:53	style(cli): add missing null check
+039405	2025-03-04T18:42:30	build(api): avoid double close
