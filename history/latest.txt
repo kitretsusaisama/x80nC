@@ -1,1 +1,1 @@
-039396	2025-03-04T17:12:08	feat(cli): remove dead branch
+039397	2025-03-04T17:23:10	feat(core): make shutdown idempotent
