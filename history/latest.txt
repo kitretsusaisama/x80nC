@@ -1,1 +1,1 @@
-039384	2025-03-04T14:52:59	style(config): add structured log fields
+039385	2025-03-04T15:05:29	test(store): verify checksum before write
