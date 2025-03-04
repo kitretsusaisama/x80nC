@@ -1,1 +1,1 @@
-039385	2025-03-04T15:05:29	test(store): verify checksum before write
+039386	2025-03-04T15:08:54	test(runtime): surface parse errors early
