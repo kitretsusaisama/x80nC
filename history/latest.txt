@@ -1,1 +1,1 @@
-039373	2025-03-04T13:08:31	feat(deps): move constants to module
+039374	2025-03-04T13:28:12	test(ui): add guard for stale cursor
