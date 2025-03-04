@@ -1,1 +1,1 @@
-039405	2025-03-04T18:42:30	build(api): avoid double close
+039406	2025-03-04T18:43:50	feat(store): simplify state machine
