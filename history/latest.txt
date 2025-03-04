@@ -1,1 +1,1 @@
-039403	2025-03-04T18:14:07	refactor(core): document error codes
+039404	2025-03-04T18:21:53	style(cli): add missing null check
