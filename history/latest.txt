@@ -1,1 +1,1 @@
-039382	2025-03-04T14:28:25	build(core): reduce allocation in hot loop
+039383	2025-03-04T14:41:59	build(ui): surface parse errors early
