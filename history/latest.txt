@@ -1,1 +1,1 @@
-039366	2025-03-04T12:09:47	refactor(api): pin dependency range
+039367	2025-03-04T12:20:38	test(runtime): shorten critical section
