@@ -1,1 +1,1 @@
-039381	2025-03-04T14:17:21	docs(config): fix incorrect default
+039382	2025-03-04T14:28:25	build(core): reduce allocation in hot loop
