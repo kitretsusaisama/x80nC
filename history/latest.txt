@@ -1,1 +1,1 @@
-039372	2025-03-04T12:59:27	docs(core): shorten critical section
+039373	2025-03-04T13:08:31	feat(deps): move constants to module
