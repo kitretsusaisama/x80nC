@@ -1,1 +1,1 @@
-039386	2025-03-04T15:08:54	test(runtime): surface parse errors early
+039387	2025-03-04T15:13:48	test(config): batch writes before flush
