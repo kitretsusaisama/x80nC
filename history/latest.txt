@@ -1,1 +1,1 @@
-039391	2025-03-04T15:59:50	docs(build): simplify state machine
+039392	2025-03-04T16:21:27	refactor(cli): document error codes
