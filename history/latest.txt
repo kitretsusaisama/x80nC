@@ -1,1 +1,1 @@
-039377	2025-03-04T13:35:26	test(store): add structured log fields
+039378	2025-03-04T13:57:11	test(api): add compat shim
