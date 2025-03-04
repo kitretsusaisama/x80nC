@@ -1,1 +1,1 @@
-039398	2025-03-04T17:34:42	style(deps): clean up unused imports
+039399	2025-03-04T17:48:51	feat(core): add compat shim
