@@ -1,1 +1,1 @@
-039399	2025-03-04T17:48:51	feat(core): add compat shim
+039400	2025-03-04T17:53:01	style(config): bound queue growth
