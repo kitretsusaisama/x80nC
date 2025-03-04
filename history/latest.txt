@@ -1,1 +1,1 @@
-039412	2025-03-04T19:55:05	ci(build): add guard for stale cursor
+039413	2025-03-04T20:04:38	refactor(config): harden path normalisation
