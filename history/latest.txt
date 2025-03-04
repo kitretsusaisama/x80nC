@@ -1,1 +1,1 @@
-039369	2025-03-04T12:35:22	refactor(config): split loader from parser
+039370	2025-03-04T12:42:58	fix(core): replace magic number with constant
