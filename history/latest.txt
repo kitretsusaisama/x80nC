@@ -1,1 +1,1 @@
-039364	2025-03-04T11:31:46	refactor(deps): add guard for stale cursor
+039365	2025-03-04T11:48:04	build(store): add missing null check
