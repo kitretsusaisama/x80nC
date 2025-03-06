@@ -1,1 +1,1 @@
-039470	2025-03-06T17:46:20	refactor(store): harden path normalisation
+039471	2025-03-06T17:52:03	style(cli): add integration fixture
