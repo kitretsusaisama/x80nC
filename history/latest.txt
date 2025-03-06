@@ -1,1 +1,1 @@
-039474	2025-03-06T18:19:36	test(deps): fix incorrect default
+039475	2025-03-06T18:20:37	docs(cli): add structured log fields
