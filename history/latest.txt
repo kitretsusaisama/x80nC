@@ -1,1 +1,1 @@
-039451	2025-03-06T15:03:26	docs(core): fix off-by-one in pagination
+039452	2025-03-06T15:08:13	style(api): simplify state machine
