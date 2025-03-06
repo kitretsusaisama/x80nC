@@ -1,1 +1,1 @@
-039475	2025-03-06T18:20:37	docs(cli): add structured log fields
+039476	2025-03-06T18:22:37	refactor(build): shorten critical section
