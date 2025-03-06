@@ -1,1 +1,1 @@
-039450	2025-03-06T14:59:52	docs(store): add retry backoff to client
+039451	2025-03-06T15:03:26	docs(core): fix off-by-one in pagination
