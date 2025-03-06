@@ -1,1 +1,1 @@
-039478	2025-03-06T18:41:02	refactor(config): add integration fixture
+039479	2025-03-06T18:48:52	fix(deps): add retry backoff to client
