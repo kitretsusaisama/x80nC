@@ -1,0 +1,3 @@
+2025-03-06T15:35:33 chore(build)
+chore(build): surface parse errors early
+synthetic commit 39455/60000

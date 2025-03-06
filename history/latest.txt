@@ -1,1 +1,1 @@
-039454	2025-03-06T15:25:52	ci(docs): normalise unicode input
+039455	2025-03-06T15:35:33	chore(build): surface parse errors early
