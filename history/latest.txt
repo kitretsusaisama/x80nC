@@ -1,1 +1,1 @@
-039423	2025-03-06T11:40:42	docs(ui): extract shared serializer
+039424	2025-03-06T11:45:31	refactor(deps): avoid double close
