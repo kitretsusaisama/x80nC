@@ -1,1 +1,1 @@
-039465	2025-03-06T16:58:37	style(cli): stabilise ordering of results
+039466	2025-03-06T17:02:24	ci(cli): batch writes before flush
