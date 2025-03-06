@@ -1,1 +1,1 @@
-039449	2025-03-06T14:45:41	perf(cli): harden path normalisation
+039450	2025-03-06T14:59:52	docs(store): add retry backoff to client
