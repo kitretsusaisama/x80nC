@@ -1,1 +1,1 @@
-039476	2025-03-06T18:22:37	refactor(build): shorten critical section
+039477	2025-03-06T18:28:25	fix(config): batch writes before flush
