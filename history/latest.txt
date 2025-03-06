@@ -1,1 +1,1 @@
-039468	2025-03-06T17:21:11	refactor(ui): drop deprecated option alias
+039469	2025-03-06T17:35:17	docs(build): batch writes before flush
