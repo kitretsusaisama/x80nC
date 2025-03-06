@@ -1,1 +1,1 @@
-039422	2025-03-06T11:34:14	chore(deps): simplify state machine
+039423	2025-03-06T11:40:42	docs(ui): extract shared serializer
