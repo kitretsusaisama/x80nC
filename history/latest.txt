@@ -1,1 +1,1 @@
-039439	2025-03-06T13:40:30	docs(cli): batch writes before flush
+039440	2025-03-06T13:43:37	ci(ui): add compat shim
