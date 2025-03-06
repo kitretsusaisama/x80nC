@@ -1,1 +1,1 @@
-039441	2025-03-06T13:53:01	fix(deps): fix race in init order
+039442	2025-03-06T14:03:14	ci(api): fix incorrect default
