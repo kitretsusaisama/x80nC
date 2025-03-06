@@ -1,1 +1,1 @@
-039421	2025-03-06T11:29:34	perf(runtime): add integration fixture
+039422	2025-03-06T11:34:14	chore(deps): simplify state machine
