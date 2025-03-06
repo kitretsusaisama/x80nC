@@ -1,1 +1,1 @@
-039440	2025-03-06T13:43:37	ci(ui): add compat shim
+039441	2025-03-06T13:53:01	fix(deps): fix race in init order
