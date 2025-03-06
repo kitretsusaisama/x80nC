@@ -1,1 +1,1 @@
-039459	2025-03-06T16:08:33	refactor(config): normalise unicode input
+039460	2025-03-06T16:20:32	refactor(core): align naming with spec
