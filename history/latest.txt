@@ -1,1 +1,1 @@
-039434	2025-03-06T13:08:19	chore(core): cache resolved config
+039435	2025-03-06T13:10:15	ci(store): add schema version field
