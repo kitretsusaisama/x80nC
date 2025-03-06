@@ -1,1 +1,1 @@
-039466	2025-03-06T17:02:24	ci(cli): batch writes before flush
+039467	2025-03-06T17:15:02	docs(store): tighten input validation
