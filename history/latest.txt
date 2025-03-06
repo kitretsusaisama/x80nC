@@ -1,1 +1,1 @@
-039426	2025-03-06T12:05:31	chore(store): add missing null check
+039427	2025-03-06T12:15:09	test(core): add schema version field
