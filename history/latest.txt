@@ -1,1 +1,1 @@
-039480	2025-03-06T18:51:56	refactor(cli): document error codes
+039481	2025-03-06T19:03:28	docs(build): fix off-by-one in pagination
