@@ -1,1 +1,1 @@
-039444	2025-03-06T14:11:04	fix(deps): extract shared serializer
+039445	2025-03-06T14:15:50	chore(cli): batch writes before flush
