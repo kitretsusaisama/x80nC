@@ -1,1 +1,1 @@
-039448	2025-03-06T14:36:05	fix(api): pin dependency range
+039449	2025-03-06T14:45:41	perf(cli): harden path normalisation
