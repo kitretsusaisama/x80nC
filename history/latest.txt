@@ -1,1 +1,1 @@
-039467	2025-03-06T17:15:02	docs(store): tighten input validation
+039468	2025-03-06T17:21:11	refactor(ui): drop deprecated option alias
