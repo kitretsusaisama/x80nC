@@ -1,1 +1,1 @@
-039433	2025-03-06T13:05:05	fix(build): normalise unicode input
+039434	2025-03-06T13:08:19	chore(core): cache resolved config
