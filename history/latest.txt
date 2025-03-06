@@ -1,1 +1,1 @@
-039460	2025-03-06T16:20:32	refactor(core): align naming with spec
+039461	2025-03-06T16:22:46	test(runtime): add missing null check
