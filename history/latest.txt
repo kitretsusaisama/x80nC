@@ -1,1 +1,1 @@
-039455	2025-03-06T15:35:33	chore(build): surface parse errors early
+039456	2025-03-06T15:36:56	test(store): add integration fixture
