@@ -1,1 +1,1 @@
-039447	2025-03-06T14:26:54	fix(deps): add missing null check
+039448	2025-03-06T14:36:05	fix(api): pin dependency range
