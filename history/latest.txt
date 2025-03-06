@@ -1,1 +1,1 @@
-039438	2025-03-06T13:26:25	style(deps): surface parse errors early
+039439	2025-03-06T13:40:30	docs(cli): batch writes before flush
