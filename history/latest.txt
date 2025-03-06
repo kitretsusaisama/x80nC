@@ -1,1 +1,1 @@
-039462	2025-03-06T16:36:06	refactor(core): align naming with spec
+039463	2025-03-06T16:41:59	build(core): collapse duplicate helpers
