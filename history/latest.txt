@@ -1,1 +1,1 @@
-039483	2025-03-06T19:30:22	refactor(api): document error codes
+039484	2025-03-06T19:32:06	chore(ui): add missing null check
