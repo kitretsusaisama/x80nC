@@ -1,1 +1,1 @@
-039482	2025-03-06T19:16:43	style(deps): fix incorrect default
+039483	2025-03-06T19:30:22	refactor(api): document error codes
