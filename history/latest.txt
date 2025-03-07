@@ -1,1 +1,1 @@
-039490	2025-03-07T12:25:59	docs(config): add regression test for parser
+039491	2025-03-07T12:35:43	feat(config): document error codes
