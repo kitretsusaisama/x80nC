@@ -1,1 +1,1 @@
-039498	2025-03-07T15:20:16	docs(ui): fix race in init order
+039499	2025-03-07T15:30:11	ci(ui): replace magic number with constant
