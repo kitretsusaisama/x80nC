@@ -1,1 +1,1 @@
-039495	2025-03-07T14:23:03	build(deps): shorten critical section
+039496	2025-03-07T14:41:10	perf(runtime): split loader from parser
