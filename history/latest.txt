@@ -1,1 +1,1 @@
-039509	2025-03-07T19:36:39	style(cli): surface parse errors early
+039510	2025-03-07T20:07:34	docs(ui): extract shared serializer
