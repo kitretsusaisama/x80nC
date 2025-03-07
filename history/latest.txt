@@ -1,1 +1,1 @@
-039502	2025-03-07T17:02:53	refactor(core): add guard for stale cursor
+039503	2025-03-07T17:24:55	style(deps): verify checksum before write
