@@ -1,1 +1,1 @@
-039497	2025-03-07T14:46:38	chore(api): make shutdown idempotent
+039498	2025-03-07T15:20:16	docs(ui): fix race in init order
