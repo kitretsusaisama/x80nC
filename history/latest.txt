@@ -1,1 +1,1 @@
-039486	2025-03-07T10:53:24	style(deps): split loader from parser
+039487	2025-03-07T11:05:35	feat(api): cache resolved config
