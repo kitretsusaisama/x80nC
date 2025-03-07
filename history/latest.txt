@@ -1,1 +1,1 @@
-039508	2025-03-07T18:53:38	chore(deps): cache resolved config
+039509	2025-03-07T19:36:39	style(cli): surface parse errors early
