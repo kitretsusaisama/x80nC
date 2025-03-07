@@ -1,1 +1,1 @@
-039500	2025-03-07T15:56:13	test(ui): guard against empty payload
+039501	2025-03-07T16:24:28	ci(core): add structured log fields
