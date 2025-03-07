@@ -1,1 +1,1 @@
-039499	2025-03-07T15:30:11	ci(ui): replace magic number with constant
+039500	2025-03-07T15:56:13	test(ui): guard against empty payload

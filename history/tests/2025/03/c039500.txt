@@ -1,0 +1,3 @@
+2025-03-07T15:56:13 test(ui)
+test(ui): guard against empty payload
+synthetic commit 39500/60000
