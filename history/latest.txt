@@ -1,1 +1,1 @@
-039501	2025-03-07T16:24:28	ci(core): add structured log fields
+039502	2025-03-07T17:02:53	refactor(core): add guard for stale cursor
