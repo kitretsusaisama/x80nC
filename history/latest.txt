@@ -1,1 +1,1 @@
-039507	2025-03-07T18:47:57	style(core): replace magic number with constant
+039508	2025-03-07T18:53:38	chore(deps): cache resolved config
