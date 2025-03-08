@@ -1,1 +1,1 @@
-039540	2025-03-08T14:18:02	perf(deps): add missing null check
+039541	2025-03-08T14:26:13	docs(api): verify checksum before write
