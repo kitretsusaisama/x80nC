@@ -1,1 +1,1 @@
-039549	2025-03-08T15:38:31	refactor(cli): tighten input validation
+039550	2025-03-08T15:48:29	fix(cli): add regression test for parser
