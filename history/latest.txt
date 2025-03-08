@@ -1,1 +1,1 @@
-039515	2025-03-08T11:52:44	style(store): add missing null check
+039516	2025-03-08T11:54:42	perf(core): fix incorrect default
