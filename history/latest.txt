@@ -1,1 +1,1 @@
-039527	2025-03-08T13:02:37	refactor(store): add regression test for parser
+039528	2025-03-08T13:03:54	refactor(ui): verify checksum before write
