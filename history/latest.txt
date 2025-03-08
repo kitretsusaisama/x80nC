@@ -1,1 +1,1 @@
-039516	2025-03-08T11:54:42	perf(core): fix incorrect default
+039517	2025-03-08T12:01:19	test(deps): tighten input validation
