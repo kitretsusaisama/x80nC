@@ -1,1 +1,1 @@
-039558	2025-03-08T16:43:56	feat(deps): add integration fixture
+039559	2025-03-08T16:54:50	test(store): add schema version field
