@@ -1,1 +1,1 @@
-039544	2025-03-08T14:58:26	fix(ui): tighten input validation
+039545	2025-03-08T15:08:36	chore(config): move constants to module
