@@ -1,1 +1,1 @@
-039546	2025-03-08T15:18:53	build(runtime): remove dead branch
+039547	2025-03-08T15:19:48	refactor(runtime): collapse duplicate helpers
