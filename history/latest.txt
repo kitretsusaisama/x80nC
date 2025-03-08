@@ -1,1 +1,1 @@
-039565	2025-03-08T17:55:14	test(store): shorten critical section
+039566	2025-03-08T18:00:32	fix(core): add structured log fields
