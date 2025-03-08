@@ -1,1 +1,1 @@
-039563	2025-03-08T17:34:31	build(store): batch writes before flush
+039564	2025-03-08T17:43:43	perf(runtime): shorten critical section
