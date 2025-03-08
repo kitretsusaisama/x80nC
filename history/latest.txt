@@ -1,1 +1,1 @@
-039553	2025-03-08T16:04:42	perf(config): add retry backoff to client
+039554	2025-03-08T16:12:22	ci(docs): align naming with spec
