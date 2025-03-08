@@ -1,0 +1,3 @@
+2025-03-08T12:15:00 chore(store)
+chore(store): reduce allocation in hot loop
+synthetic commit 39521/60000

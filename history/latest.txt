@@ -1,1 +1,1 @@
-039520	2025-03-08T12:10:28	test(config): avoid double close
+039521	2025-03-08T12:15:00	chore(store): reduce allocation in hot loop
