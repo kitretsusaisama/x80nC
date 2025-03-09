@@ -1,1 +1,1 @@
-039578	2025-03-09T17:24:01	feat(store): tighten input validation
+039579	2025-03-09T17:51:37	perf(deps): verify checksum before write
