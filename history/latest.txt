@@ -1,1 +1,1 @@
-039566	2025-03-08T18:00:32	fix(core): add structured log fields
+039567	2025-03-09T12:55:37	test(core): align naming with spec
