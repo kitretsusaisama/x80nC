@@ -1,1 +1,1 @@
-039568	2025-03-09T13:27:24	refactor(runtime): align naming with spec
+039569	2025-03-09T13:35:52	refactor(store): document error codes
