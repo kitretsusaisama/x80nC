@@ -1,1 +1,1 @@
-039571	2025-03-09T14:47:15	style(store): stabilise ordering of results
+039572	2025-03-09T15:08:38	fix(core): cache resolved config
