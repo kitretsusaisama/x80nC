@@ -1,1 +1,1 @@
-039576	2025-03-09T17:17:42	test(core): add compat shim
+039577	2025-03-09T17:22:33	ci(cli): add regression test for parser
