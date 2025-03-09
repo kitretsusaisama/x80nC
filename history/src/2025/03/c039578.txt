@@ -1,0 +1,3 @@
+2025-03-09T17:24:01 feat(store)
+feat(store): tighten input validation
+synthetic commit 39578/60000

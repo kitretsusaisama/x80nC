@@ -1,1 +1,1 @@
-039577	2025-03-09T17:22:33	ci(cli): add regression test for parser
+039578	2025-03-09T17:24:01	feat(store): tighten input validation
