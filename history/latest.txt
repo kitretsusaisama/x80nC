@@ -1,1 +1,1 @@
-039572	2025-03-09T15:08:38	fix(core): cache resolved config
+039573	2025-03-09T15:50:55	test(build): fix off-by-one in pagination
