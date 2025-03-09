@@ -1,1 +1,1 @@
-039583	2025-03-09T20:04:19	ci(build): collapse duplicate helpers
+039584	2025-03-09T20:08:20	perf(store): shorten critical section
