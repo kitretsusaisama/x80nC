@@ -1,0 +1,3 @@
+2025-03-10T17:50:22 build(core)
+build(core): avoid double close
+synthetic commit 39596/60000

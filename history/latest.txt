@@ -1,1 +1,1 @@
-039595	2025-03-10T17:21:25	chore(cli): verify checksum before write
+039596	2025-03-10T17:50:22	build(core): avoid double close
