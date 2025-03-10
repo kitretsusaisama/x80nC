@@ -1,1 +1,1 @@
-039602	2025-03-10T20:37:08	chore(store): fix off-by-one in pagination
+039603	2025-03-10T21:51:12	perf(cli): collapse duplicate helpers
