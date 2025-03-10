@@ -1,1 +1,1 @@
-039588	2025-03-10T11:02:26	style(deps): simplify state machine
+039589	2025-03-10T11:33:08	chore(build): add integration fixture
