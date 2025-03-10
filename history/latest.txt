@@ -1,1 +1,1 @@
-039600	2025-03-10T19:18:02	perf(deps): document error codes
+039601	2025-03-10T19:26:13	feat(cli): harden path normalisation

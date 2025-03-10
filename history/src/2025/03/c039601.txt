@@ -1,0 +1,3 @@
+2025-03-10T19:26:13 feat(cli)
+feat(cli): harden path normalisation
+synthetic commit 39601/60000
