@@ -1,1 +1,1 @@
-039596	2025-03-10T17:50:22	build(core): avoid double close
+039597	2025-03-10T17:59:25	chore(docs): add structured log fields
