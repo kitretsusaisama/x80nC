@@ -1,1 +1,1 @@
-039608	2025-03-11T21:36:27	build(cli): verify checksum before write
+039609	2025-03-11T22:52:54	perf(docs): add schema version field
