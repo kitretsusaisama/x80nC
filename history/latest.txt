@@ -1,1 +1,1 @@
-039607	2025-03-11T20:52:44	feat(config): stabilise ordering of results
+039608	2025-03-11T21:36:27	build(cli): verify checksum before write
