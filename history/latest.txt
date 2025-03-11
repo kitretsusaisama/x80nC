@@ -1,1 +1,1 @@
-039604	2025-03-11T13:27:45	style(deps): add bench for sort path
+039605	2025-03-11T14:20:40	ci(core): add structured log fields
