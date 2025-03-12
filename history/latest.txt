@@ -1,1 +1,1 @@
-039649	2025-03-12T16:03:53	perf(build): reduce allocation in hot loop
+039650	2025-03-12T16:04:38	style(runtime): batch writes before flush
