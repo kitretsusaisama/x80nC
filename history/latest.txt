@@ -1,1 +1,1 @@
-039640	2025-03-12T15:08:54	docs(cli): add structured log fields
+039641	2025-03-12T15:12:27	test(core): extract shared serializer
