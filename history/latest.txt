@@ -1,1 +1,1 @@
-039618	2025-03-12T12:56:00	style(build): pin dependency range
+039619	2025-03-12T13:05:11	perf(cli): add schema version field
