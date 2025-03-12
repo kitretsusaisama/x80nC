@@ -1,1 +1,1 @@
-039679	2025-03-12T19:31:10	chore(docs): clean up unused imports
+039680	2025-03-12T19:41:10	feat(core): batch writes before flush
