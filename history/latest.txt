@@ -1,1 +1,1 @@
-039633	2025-03-12T14:39:00	chore(core): add schema version field
+039634	2025-03-12T14:50:24	perf(store): add compat shim
