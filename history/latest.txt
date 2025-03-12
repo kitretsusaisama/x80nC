@@ -1,1 +1,1 @@
-039670	2025-03-12T18:18:15	build(runtime): fix incorrect default
+039671	2025-03-12T18:25:29	docs(docs): guard against empty payload
