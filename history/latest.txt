@@ -1,1 +1,1 @@
-039665	2025-03-12T17:35:51	test(config): normalise unicode input
+039666	2025-03-12T17:45:11	build(deps): bound queue growth
