@@ -1,1 +1,1 @@
-039680	2025-03-12T19:41:10	feat(core): batch writes before flush
+039681	2025-03-12T19:52:33	chore(build): add compat shim
