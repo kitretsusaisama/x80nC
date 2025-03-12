@@ -1,1 +1,1 @@
-039617	2025-03-12T12:44:31	fix(core): simplify state machine
+039618	2025-03-12T12:56:00	style(build): pin dependency range
