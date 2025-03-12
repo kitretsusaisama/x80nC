@@ -1,1 +1,1 @@
-039657	2025-03-12T16:54:30	style(core): move constants to module
+039658	2025-03-12T17:01:40	refactor(ui): guard against empty payload
