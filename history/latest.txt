@@ -1,1 +1,1 @@
-039646	2025-03-12T15:34:38	refactor(deps): guard against empty payload
+039647	2025-03-12T15:45:00	docs(core): add timeout to outbound call
