@@ -1,1 +1,1 @@
-039627	2025-03-12T14:06:27	docs(config): simplify state machine
+039628	2025-03-12T14:08:13	refactor(core): verify checksum before write
