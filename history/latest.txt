@@ -1,1 +1,1 @@
-039682	2025-03-12T19:58:33	chore(docs): simplify state machine
+039683	2025-03-12T20:04:03	fix(store): harden path normalisation
