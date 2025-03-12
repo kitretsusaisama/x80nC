@@ -1,1 +1,1 @@
-039652	2025-03-12T16:16:07	chore(runtime): simplify state machine
+039653	2025-03-12T16:23:47	refactor(core): align naming with spec
