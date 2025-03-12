@@ -1,1 +1,1 @@
-039614	2025-03-12T12:27:41	ci(deps): add structured log fields
+039615	2025-03-12T12:32:28	fix(build): drop deprecated option alias
