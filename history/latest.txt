@@ -1,1 +1,1 @@
-039661	2025-03-12T17:21:16	docs(store): replace magic number with constant
+039662	2025-03-12T17:24:01	docs(docs): document error codes
