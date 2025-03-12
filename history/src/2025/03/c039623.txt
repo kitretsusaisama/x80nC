@@ -1,0 +1,3 @@
+2025-03-12T13:30:33 refactor(ui)
+refactor(ui): add schema version field
+synthetic commit 39623/60000
