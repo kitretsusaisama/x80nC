@@ -1,1 +1,1 @@
-039616	2025-03-12T12:43:46	fix(docs): add guard for stale cursor
+039617	2025-03-12T12:44:31	fix(core): simplify state machine
