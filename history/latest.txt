@@ -1,1 +1,1 @@
-039631	2025-03-12T14:21:20	docs(core): simplify state machine
+039632	2025-03-12T14:27:15	chore(deps): drop deprecated option alias
