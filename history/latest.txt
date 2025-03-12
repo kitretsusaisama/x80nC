@@ -1,1 +1,1 @@
-039673	2025-03-12T18:46:15	refactor(docs): replace magic number with constant
+039674	2025-03-12T18:55:40	docs(cli): add integration fixture
