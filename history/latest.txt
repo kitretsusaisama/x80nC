@@ -1,1 +1,1 @@
-039644	2025-03-12T15:24:12	test(core): harden path normalisation
+039645	2025-03-12T15:24:57	feat(api): reduce allocation in hot loop
