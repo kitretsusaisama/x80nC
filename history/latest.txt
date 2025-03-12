@@ -1,1 +1,1 @@
-039637	2025-03-12T15:02:25	docs(cli): clean up unused imports
+039638	2025-03-12T15:05:01	style(store): document error codes
