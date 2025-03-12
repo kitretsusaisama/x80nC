@@ -1,1 +1,1 @@
-039612	2025-03-12T12:12:54	refactor(api): split loader from parser
+039613	2025-03-12T12:17:30	refactor(runtime): replace magic number with constant
