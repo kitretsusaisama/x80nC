@@ -1,1 +1,1 @@
-039634	2025-03-12T14:50:24	perf(store): add compat shim
+039635	2025-03-12T14:53:20	style(build): guard against empty payload
