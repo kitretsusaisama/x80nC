@@ -1,1 +1,1 @@
-039660	2025-03-12T17:14:28	ci(core): remove dead branch
+039661	2025-03-12T17:21:16	docs(store): replace magic number with constant
