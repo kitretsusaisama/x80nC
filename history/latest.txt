@@ -1,1 +1,1 @@
-039641	2025-03-12T15:12:27	test(core): extract shared serializer
+039642	2025-03-12T15:19:19	build(core): add timeout to outbound call
