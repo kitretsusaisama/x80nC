@@ -1,1 +1,1 @@
-039656	2025-03-12T16:45:03	chore(deps): simplify state machine
+039657	2025-03-12T16:54:30	style(core): move constants to module
