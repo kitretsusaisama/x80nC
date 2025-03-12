@@ -1,1 +1,1 @@
-039639	2025-03-12T15:06:50	chore(api): harden path normalisation
+039640	2025-03-12T15:08:54	docs(cli): add structured log fields
