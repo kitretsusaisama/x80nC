@@ -1,1 +1,1 @@
-039654	2025-03-12T16:31:38	perf(deps): document error codes
+039655	2025-03-12T16:43:07	fix(ui): cache resolved config
