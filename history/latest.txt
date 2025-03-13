@@ -1,1 +1,1 @@
-039713	2025-03-13T14:27:26	docs(store): shorten critical section
+039714	2025-03-13T14:44:08	refactor(api): make shutdown idempotent
