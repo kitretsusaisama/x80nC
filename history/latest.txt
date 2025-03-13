@@ -1,1 +1,1 @@
-039705	2025-03-13T13:09:35	test(deps): clean up unused imports
+039706	2025-03-13T13:12:58	fix(store): surface parse errors early

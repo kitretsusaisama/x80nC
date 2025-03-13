@@ -1,0 +1,3 @@
+2025-03-13T13:12:58 fix(store)
+fix(store): surface parse errors early
+synthetic commit 39706/60000
