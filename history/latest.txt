@@ -1,1 +1,1 @@
-039698	2025-03-13T11:59:53	docs(api): document error codes
+039699	2025-03-13T12:07:36	ci(core): add missing null check
