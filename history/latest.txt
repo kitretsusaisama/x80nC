@@ -1,1 +1,1 @@
-039731	2025-03-13T17:02:48	fix(api): add compat shim
+039732	2025-03-13T17:14:00	style(ui): add missing null check
