@@ -1,1 +1,1 @@
-039720	2025-03-13T15:44:09	fix(cli): bound queue growth
+039721	2025-03-13T15:47:08	refactor(api): simplify state machine
