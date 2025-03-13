@@ -1,1 +1,1 @@
-039691	2025-03-13T10:34:28	chore(runtime): split loader from parser
+039692	2025-03-13T10:44:50	perf(build): shorten critical section
