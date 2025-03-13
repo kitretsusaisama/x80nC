@@ -1,1 +1,1 @@
-039724	2025-03-13T16:12:05	perf(config): tighten input validation
+039725	2025-03-13T16:18:05	docs(core): add retry backoff to client
