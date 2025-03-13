@@ -1,1 +1,1 @@
-039725	2025-03-13T16:18:05	docs(core): add retry backoff to client
+039726	2025-03-13T16:31:35	ci(docs): simplify state machine
