@@ -1,1 +1,1 @@
-039707	2025-03-13T13:29:28	test(api): add guard for stale cursor
+039708	2025-03-13T13:40:12	build(api): avoid double close
