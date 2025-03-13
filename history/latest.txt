@@ -1,1 +1,1 @@
-039703	2025-03-13T12:50:43	chore(core): extract shared serializer
+039704	2025-03-13T12:57:29	refactor(build): fix off-by-one in pagination
