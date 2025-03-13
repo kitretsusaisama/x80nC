@@ -1,1 +1,1 @@
-039717	2025-03-13T15:11:51	docs(build): surface parse errors early
+039718	2025-03-13T15:22:40	perf(docs): add integration fixture
