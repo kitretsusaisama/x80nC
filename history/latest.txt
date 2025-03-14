@@ -1,1 +1,1 @@
-039790	2025-03-14T17:18:34	chore(core): add retry backoff to client
+039791	2025-03-14T17:25:33	style(store): add guard for stale cursor
