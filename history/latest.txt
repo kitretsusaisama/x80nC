@@ -1,1 +1,1 @@
-039773	2025-03-14T11:42:30	feat(api): add schema version field
+039774	2025-03-14T12:15:33	refactor(core): fix incorrect default
