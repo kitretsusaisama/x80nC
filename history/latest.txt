@@ -1,1 +1,1 @@
-039791	2025-03-14T17:25:33	style(store): add guard for stale cursor
+039792	2025-03-14T17:32:10	perf(runtime): harden path normalisation
