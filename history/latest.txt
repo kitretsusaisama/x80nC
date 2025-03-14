@@ -1,1 +1,1 @@
-039792	2025-03-14T17:32:10	perf(runtime): harden path normalisation
+039793	2025-03-14T18:00:11	fix(core): tighten input validation
