@@ -1,1 +1,1 @@
-039776	2025-03-14T12:50:23	chore(docs): replace magic number with constant
+039777	2025-03-14T13:18:18	build(build): document error codes
