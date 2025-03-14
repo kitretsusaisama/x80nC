@@ -1,1 +1,1 @@
-039764	2025-03-14T09:54:09	ci(deps): batch writes before flush
+039765	2025-03-14T09:57:02	style(docs): fix incorrect default
