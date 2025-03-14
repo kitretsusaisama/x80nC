@@ -1,1 +1,1 @@
-039784	2025-03-14T15:06:07	fix(ui): normalise unicode input
+039785	2025-03-14T15:31:32	ci(cli): add regression test for parser
