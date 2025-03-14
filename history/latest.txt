@@ -1,1 +1,1 @@
-039807	2025-03-14T22:05:27	fix(build): cache resolved config
+039808	2025-03-14T22:22:56	build(cli): add structured log fields
