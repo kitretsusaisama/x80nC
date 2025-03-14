@@ -1,1 +1,1 @@
-039805	2025-03-14T21:15:34	feat(core): avoid double close
+039806	2025-03-14T21:33:13	test(ui): reduce allocation in hot loop
