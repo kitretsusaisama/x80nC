@@ -1,1 +1,1 @@
-039765	2025-03-14T09:57:02	style(docs): fix incorrect default
+039766	2025-03-14T10:09:17	feat(config): bound queue growth
