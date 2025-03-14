@@ -1,1 +1,1 @@
-039775	2025-03-14T12:46:35	fix(ui): fix incorrect default
+039776	2025-03-14T12:50:23	chore(docs): replace magic number with constant
