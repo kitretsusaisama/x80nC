@@ -1,1 +1,1 @@
-039802	2025-03-14T20:15:36	chore(store): replace magic number with constant
+039803	2025-03-14T20:40:19	test(build): document migration steps
