@@ -1,1 +1,1 @@
-039806	2025-03-14T21:33:13	test(ui): reduce allocation in hot loop
+039807	2025-03-14T22:05:27	fix(build): cache resolved config
