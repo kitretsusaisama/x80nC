@@ -1,1 +1,1 @@
-039786	2025-03-14T16:00:02	ci(core): fix off-by-one in pagination
+039787	2025-03-14T16:03:33	build(api): batch writes before flush
