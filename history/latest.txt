@@ -1,1 +1,1 @@
-039770	2025-03-14T11:14:19	style(deps): add regression test for parser
+039771	2025-03-14T11:33:09	perf(ui): add structured log fields
