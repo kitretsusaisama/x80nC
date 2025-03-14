@@ -1,1 +1,1 @@
-039804	2025-03-14T21:06:03	ci(deps): stabilise ordering of results
+039805	2025-03-14T21:15:34	feat(core): avoid double close
