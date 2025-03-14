@@ -1,1 +1,1 @@
-039797	2025-03-14T19:17:31	feat(deps): add timeout to outbound call
+039798	2025-03-14T19:32:54	style(config): fix incorrect default
