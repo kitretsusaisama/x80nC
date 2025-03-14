@@ -1,1 +1,1 @@
-039793	2025-03-14T18:00:11	fix(core): tighten input validation
+039794	2025-03-14T18:14:53	chore(deps): add guard for stale cursor
