@@ -1,1 +1,1 @@
-039785	2025-03-14T15:31:32	ci(cli): add regression test for parser
+039786	2025-03-14T16:00:02	ci(core): fix off-by-one in pagination
