@@ -1,1 +1,1 @@
-039782	2025-03-14T14:35:51	build(runtime): harden path normalisation
+039783	2025-03-14T14:51:59	docs(runtime): reduce allocation in hot loop
