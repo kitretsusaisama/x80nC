@@ -1,1 +1,1 @@
-039827	2025-03-15T14:58:49	test(ui): stabilise ordering of results
+039828	2025-03-15T15:17:46	build(store): add missing null check
