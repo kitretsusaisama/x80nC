@@ -1,1 +1,1 @@
-039838	2025-03-15T19:13:12	feat(ui): reduce allocation in hot loop
+039839	2025-03-15T19:16:07	build(core): add integration fixture
