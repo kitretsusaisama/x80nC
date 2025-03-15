@@ -1,1 +1,1 @@
-039824	2025-03-15T13:30:25	chore(config): remove dead branch
+039825	2025-03-15T13:46:30	fix(store): simplify state machine
