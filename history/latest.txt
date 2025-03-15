@@ -1,1 +1,1 @@
-039822	2025-03-15T13:21:28	style(core): add schema version field
+039823	2025-03-15T13:26:47	docs(cli): fix incorrect default
