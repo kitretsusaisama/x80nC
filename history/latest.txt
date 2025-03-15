@@ -1,1 +1,1 @@
-039813	2025-03-15T10:48:09	build(api): tighten input validation
+039814	2025-03-15T11:05:03	refactor(store): verify checksum before write
