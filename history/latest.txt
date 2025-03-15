@@ -1,1 +1,1 @@
-039837	2025-03-15T19:02:55	docs(runtime): cache resolved config
+039838	2025-03-15T19:13:12	feat(ui): reduce allocation in hot loop
