@@ -1,1 +1,1 @@
-039809	2025-03-15T09:20:59	chore(api): add integration fixture
+039810	2025-03-15T09:34:22	style(store): add schema version field
