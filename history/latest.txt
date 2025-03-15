@@ -1,1 +1,1 @@
-039817	2025-03-15T11:59:16	perf(ui): reduce allocation in hot loop
+039818	2025-03-15T12:08:14	test(store): batch writes before flush
