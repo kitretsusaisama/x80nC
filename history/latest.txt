@@ -1,1 +1,1 @@
-039812	2025-03-15T10:14:31	style(build): extract shared serializer
+039813	2025-03-15T10:48:09	build(api): tighten input validation
