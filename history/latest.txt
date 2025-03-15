@@ -1,1 +1,1 @@
-039819	2025-03-15T12:20:16	build(ui): move constants to module
+039820	2025-03-15T12:34:58	chore(core): replace magic number with constant
