@@ -1,1 +1,1 @@
-039825	2025-03-15T13:46:30	fix(store): simplify state machine
+039826	2025-03-15T14:24:32	build(store): avoid double close
