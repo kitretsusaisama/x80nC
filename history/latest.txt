@@ -1,1 +1,1 @@
-039829	2025-03-15T15:47:37	style(api): cache resolved config
+039830	2025-03-15T16:19:44	refactor(store): pin dependency range
