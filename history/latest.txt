@@ -1,1 +1,1 @@
-039816	2025-03-15T11:44:55	build(store): guard against empty payload
+039817	2025-03-15T11:59:16	perf(ui): reduce allocation in hot loop
