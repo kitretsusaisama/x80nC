@@ -1,1 +1,1 @@
-039832	2025-03-15T17:02:25	perf(store): add bench for sort path
+039833	2025-03-15T17:29:56	style(deps): surface parse errors early
