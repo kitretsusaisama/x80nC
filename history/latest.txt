@@ -1,1 +1,1 @@
-039860	2025-03-16T16:00:17	feat(deps): collapse duplicate helpers
+039861	2025-03-16T16:11:40	fix(config): drop deprecated option alias
