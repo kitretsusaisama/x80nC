@@ -1,1 +1,1 @@
-039846	2025-03-16T13:48:22	test(build): remove dead branch
+039847	2025-03-16T13:58:13	ci(deps): surface parse errors early
