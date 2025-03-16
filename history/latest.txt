@@ -1,1 +1,1 @@
-039872	2025-03-16T18:05:39	chore(api): guard against empty payload
+039873	2025-03-16T18:08:12	refactor(config): batch writes before flush
