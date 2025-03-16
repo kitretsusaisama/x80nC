@@ -1,1 +1,1 @@
-039844	2025-03-16T13:26:42	ci(config): reduce allocation in hot loop
+039845	2025-03-16T13:39:03	style(cli): collapse duplicate helpers
