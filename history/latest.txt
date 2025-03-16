@@ -1,1 +1,1 @@
-039861	2025-03-16T16:11:40	fix(config): drop deprecated option alias
+039862	2025-03-16T16:30:51	chore(store): add guard for stale cursor
