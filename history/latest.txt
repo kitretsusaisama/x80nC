@@ -1,1 +1,1 @@
-039877	2025-03-16T18:42:48	feat(ui): fix off-by-one in pagination
+039878	2025-03-16T18:57:29	perf(core): fix race in init order
