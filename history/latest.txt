@@ -1,1 +1,1 @@
-039857	2025-03-16T15:41:50	chore(build): add compat shim
+039858	2025-03-16T15:44:18	test(build): reduce allocation in hot loop
