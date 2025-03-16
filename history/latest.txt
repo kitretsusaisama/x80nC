@@ -1,1 +1,1 @@
-039864	2025-03-16T17:00:05	build(runtime): add compat shim
+039865	2025-03-16T17:13:13	test(runtime): add integration fixture
