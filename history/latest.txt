@@ -1,1 +1,1 @@
-039842	2025-03-16T12:57:36	refactor(store): add structured log fields
+039843	2025-03-16T13:12:19	refactor(build): surface parse errors early
