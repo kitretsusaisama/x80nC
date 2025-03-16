@@ -1,1 +1,1 @@
-039875	2025-03-16T18:32:00	perf(docs): simplify state machine
+039876	2025-03-16T18:39:45	build(api): guard against empty payload
