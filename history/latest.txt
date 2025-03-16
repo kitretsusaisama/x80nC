@@ -1,1 +1,1 @@
-039840	2025-03-15T19:18:52	build(core): simplify state machine
+039841	2025-03-16T12:45:37	perf(config): align naming with spec
