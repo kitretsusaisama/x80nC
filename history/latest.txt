@@ -1,1 +1,1 @@
-039843	2025-03-16T13:12:19	refactor(build): surface parse errors early
+039844	2025-03-16T13:26:42	ci(config): reduce allocation in hot loop
