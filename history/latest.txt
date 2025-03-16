@@ -1,1 +1,1 @@
-039878	2025-03-16T18:57:29	perf(core): fix race in init order
+039879	2025-03-16T19:15:47	refactor(api): collapse duplicate helpers
