@@ -1,1 +1,1 @@
-039858	2025-03-16T15:44:18	test(build): reduce allocation in hot loop
+039859	2025-03-16T15:57:49	fix(config): tighten input validation
