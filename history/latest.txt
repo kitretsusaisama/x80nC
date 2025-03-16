@@ -1,1 +1,1 @@
-039853	2025-03-16T14:55:59	refactor(build): simplify state machine
+039854	2025-03-16T15:00:35	build(runtime): tighten input validation
