@@ -1,1 +1,1 @@
-039855	2025-03-16T15:04:53	perf(ui): extract shared serializer
+039856	2025-03-16T15:24:02	style(store): fix incorrect default
