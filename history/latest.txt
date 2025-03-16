@@ -1,1 +1,1 @@
-039870	2025-03-16T17:46:31	chore(config): verify checksum before write
+039871	2025-03-16T18:03:49	build(cli): extract shared serializer
