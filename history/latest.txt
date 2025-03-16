@@ -1,1 +1,1 @@
-039863	2025-03-16T16:46:59	test(deps): document error codes
+039864	2025-03-16T17:00:05	build(runtime): add compat shim
