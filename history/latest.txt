@@ -1,1 +1,1 @@
-039862	2025-03-16T16:30:51	chore(store): add guard for stale cursor
+039863	2025-03-16T16:46:59	test(deps): document error codes
