@@ -1,1 +1,1 @@
-039935	2025-03-17T19:43:59	chore(build): add missing null check
+039936	2025-03-17T19:56:19	perf(build): add compat shim
