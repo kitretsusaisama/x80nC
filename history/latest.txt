@@ -1,1 +1,1 @@
-039920	2025-03-17T17:53:56	fix(build): document error codes
+039921	2025-03-17T18:03:20	build(build): verify checksum before write
