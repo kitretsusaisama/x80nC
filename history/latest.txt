@@ -1,1 +1,1 @@
-039900	2025-03-17T15:06:32	chore(config): verify checksum before write
+039901	2025-03-17T15:11:37	docs(ui): fix off-by-one in pagination
