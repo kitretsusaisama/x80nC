@@ -1,1 +1,1 @@
-039934	2025-03-17T19:42:25	test(core): document migration steps
+039935	2025-03-17T19:43:59	chore(build): add missing null check
