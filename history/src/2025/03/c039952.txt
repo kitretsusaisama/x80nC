@@ -1,0 +1,3 @@
+2025-03-17T21:42:36 perf(core)
+perf(core): add structured log fields
+synthetic commit 39952/60000

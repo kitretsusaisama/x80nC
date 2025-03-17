@@ -1,1 +1,1 @@
-039951	2025-03-17T21:37:37	perf(build): align naming with spec
+039952	2025-03-17T21:42:36	perf(core): add structured log fields
