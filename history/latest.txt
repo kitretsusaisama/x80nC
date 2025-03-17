@@ -1,1 +1,1 @@
-039919	2025-03-17T17:41:51	feat(deps): verify checksum before write
+039920	2025-03-17T17:53:56	fix(build): document error codes
