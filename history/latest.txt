@@ -1,1 +1,1 @@
-039947	2025-03-17T21:14:49	style(build): add structured log fields
+039948	2025-03-17T21:22:00	perf(api): add schema version field
