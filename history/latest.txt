@@ -1,1 +1,1 @@
-039891	2025-03-17T13:49:05	fix(docs): fix off-by-one in pagination
+039892	2025-03-17T13:54:39	docs(deps): cache resolved config
