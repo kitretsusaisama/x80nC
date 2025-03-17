@@ -1,1 +1,1 @@
-039903	2025-03-17T15:20:46	build(config): cache resolved config
+039904	2025-03-17T15:30:17	build(cli): simplify state machine
