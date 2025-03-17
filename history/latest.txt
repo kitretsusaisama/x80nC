@@ -1,1 +1,1 @@
-039924	2025-03-17T18:16:14	build(config): document migration steps
+039925	2025-03-17T18:24:53	build(docs): split loader from parser
