@@ -1,1 +1,1 @@
-039893	2025-03-17T14:03:43	fix(config): make shutdown idempotent
+039894	2025-03-17T14:13:14	fix(deps): batch writes before flush
