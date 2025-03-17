@@ -1,1 +1,1 @@
-039938	2025-03-17T20:13:02	fix(ui): remove dead branch
+039939	2025-03-17T20:21:41	docs(deps): extract shared serializer
