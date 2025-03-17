@@ -1,1 +1,1 @@
-039922	2025-03-17T18:06:20	perf(build): align naming with spec
+039923	2025-03-17T18:09:46	chore(cli): add guard for stale cursor
