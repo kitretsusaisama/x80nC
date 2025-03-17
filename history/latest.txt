@@ -1,1 +1,1 @@
-039908	2025-03-17T16:05:52	perf(config): simplify state machine
+039909	2025-03-17T16:10:09	perf(api): tighten input validation
