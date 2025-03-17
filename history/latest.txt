@@ -1,1 +1,1 @@
-039904	2025-03-17T15:30:17	build(cli): simplify state machine
+039905	2025-03-17T15:42:22	fix(deps): verify checksum before write
