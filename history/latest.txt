@@ -1,1 +1,1 @@
-039896	2025-03-17T14:27:54	feat(store): add regression test for parser
+039897	2025-03-17T14:31:32	build(api): replace magic number with constant
