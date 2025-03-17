@@ -1,1 +1,1 @@
-039921	2025-03-17T18:03:20	build(build): verify checksum before write
+039922	2025-03-17T18:06:20	perf(build): align naming with spec
