@@ -1,1 +1,1 @@
-039936	2025-03-17T19:56:19	perf(build): add compat shim
+039937	2025-03-17T20:09:51	chore(store): reduce allocation in hot loop
