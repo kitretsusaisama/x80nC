@@ -1,1 +1,1 @@
-039944	2025-03-17T20:50:02	test(cli): split loader from parser
+039945	2025-03-17T20:50:52	chore(core): surface parse errors early
