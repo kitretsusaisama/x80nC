@@ -1,1 +1,1 @@
-039905	2025-03-17T15:42:22	fix(deps): verify checksum before write
+039906	2025-03-17T15:46:26	perf(ui): surface parse errors early
