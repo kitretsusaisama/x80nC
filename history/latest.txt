@@ -1,1 +1,1 @@
-039884	2025-03-17T13:15:03	build(store): tighten input validation
+039885	2025-03-17T13:20:14	chore(core): shorten critical section
