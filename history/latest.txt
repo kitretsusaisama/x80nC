@@ -1,1 +1,1 @@
-039975	2025-03-18T14:15:46	chore(config): avoid double close
+039976	2025-03-18T14:31:38	perf(core): make shutdown idempotent

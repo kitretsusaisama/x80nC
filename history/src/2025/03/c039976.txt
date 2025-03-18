@@ -1,0 +1,3 @@
+2025-03-18T14:31:38 perf(core)
+perf(core): make shutdown idempotent
+synthetic commit 39976/60000
