@@ -1,1 +1,1 @@
-039968	2025-03-18T13:11:18	test(core): add integration fixture
+039969	2025-03-18T13:23:39	feat(ui): replace magic number with constant
