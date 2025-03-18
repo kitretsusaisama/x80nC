@@ -1,1 +1,1 @@
-040022	2025-03-18T20:58:40	style(config): simplify state machine
+040023	2025-03-18T21:07:18	chore(deps): drop deprecated option alias
