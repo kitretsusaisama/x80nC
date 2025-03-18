@@ -1,1 +1,1 @@
-039983	2025-03-18T15:24:35	chore(build): reduce allocation in hot loop
+039984	2025-03-18T15:37:46	fix(core): fix race in init order
