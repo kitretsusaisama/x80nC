@@ -1,1 +1,1 @@
-039978	2025-03-18T14:44:12	perf(config): add missing null check
+039979	2025-03-18T14:57:45	feat(docs): add regression test for parser
