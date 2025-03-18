@@ -1,1 +1,1 @@
-039995	2025-03-18T17:15:17	perf(store): normalise unicode input
+039996	2025-03-18T17:27:23	perf(runtime): tighten input validation
