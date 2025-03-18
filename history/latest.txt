@@ -1,1 +1,1 @@
-040021	2025-03-18T20:55:28	refactor(ui): fix incorrect default
+040022	2025-03-18T20:58:40	style(config): simplify state machine
