@@ -1,1 +1,1 @@
-040007	2025-03-18T19:00:02	build(config): document error codes
+040008	2025-03-18T19:02:52	test(core): avoid double close
