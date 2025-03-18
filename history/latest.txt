@@ -1,1 +1,1 @@
-039999	2025-03-18T17:47:57	perf(runtime): add compat shim
+040000	2025-03-18T17:55:08	perf(runtime): pin dependency range
