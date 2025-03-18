@@ -1,0 +1,3 @@
+2025-03-18T15:24:35 chore(build)
+chore(build): reduce allocation in hot loop
+synthetic commit 39983/60000

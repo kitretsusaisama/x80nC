@@ -1,1 +1,1 @@
-039982	2025-03-18T15:18:57	fix(ui): document error codes
+039983	2025-03-18T15:24:35	chore(build): reduce allocation in hot loop
