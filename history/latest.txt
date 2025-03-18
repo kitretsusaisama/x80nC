@@ -1,1 +1,1 @@
-039969	2025-03-18T13:23:39	feat(ui): replace magic number with constant
+039970	2025-03-18T13:38:27	docs(build): surface parse errors early
