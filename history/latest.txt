@@ -1,1 +1,1 @@
-040005	2025-03-18T18:48:51	test(core): harden path normalisation
+040006	2025-03-18T18:58:30	test(deps): extract shared serializer
