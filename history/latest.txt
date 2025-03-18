@@ -1,1 +1,1 @@
-040020	2025-03-18T20:50:02	feat(ui): fix off-by-one in pagination
+040021	2025-03-18T20:55:28	refactor(ui): fix incorrect default
