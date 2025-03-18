@@ -1,1 +1,1 @@
-039988	2025-03-18T16:15:09	fix(deps): add guard for stale cursor
+039989	2025-03-18T16:22:06	build(build): avoid double close
