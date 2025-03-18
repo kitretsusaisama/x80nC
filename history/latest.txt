@@ -1,1 +1,1 @@
-039991	2025-03-18T16:38:57	fix(config): tighten input validation
+039992	2025-03-18T16:48:50	chore(cli): tighten input validation
