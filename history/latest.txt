@@ -1,1 +1,1 @@
-039997	2025-03-18T17:31:54	build(build): surface parse errors early
+039998	2025-03-18T17:36:25	style(deps): add bench for sort path
