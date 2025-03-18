@@ -1,1 +1,1 @@
-039985	2025-03-18T15:53:24	fix(store): extract shared serializer
+039986	2025-03-18T16:05:35	perf(store): document error codes
