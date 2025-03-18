@@ -1,1 +1,1 @@
-040031	2025-03-18T21:51:59	chore(core): surface parse errors early
+040032	2025-03-18T21:55:03	refactor(store): drop deprecated option alias
