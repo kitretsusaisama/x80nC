@@ -1,1 +1,1 @@
-039976	2025-03-18T14:31:38	perf(core): make shutdown idempotent
+039977	2025-03-18T14:36:27	docs(build): move constants to module
