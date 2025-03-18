@@ -1,1 +1,1 @@
-039974	2025-03-18T14:06:19	build(config): add regression test for parser
+039975	2025-03-18T14:15:46	chore(config): avoid double close
