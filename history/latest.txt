@@ -1,1 +1,1 @@
-040001	2025-03-18T18:10:28	chore(config): simplify state machine
+040002	2025-03-18T18:18:29	chore(cli): avoid double close
