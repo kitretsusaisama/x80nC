@@ -1,0 +1,3 @@
+2025-03-18T15:05:00 feat(core)
+feat(core): verify checksum before write
+synthetic commit 39981/60000
