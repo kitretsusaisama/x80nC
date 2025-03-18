@@ -1,1 +1,1 @@
-040012	2025-03-18T19:46:41	perf(config): fix race in init order
+040013	2025-03-18T19:59:15	refactor(runtime): add guard for stale cursor
