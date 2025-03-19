@@ -1,1 +1,1 @@
-040061	2025-03-19T16:19:08	fix(core): pin dependency range
+040062	2025-03-19T16:34:40	test(cli): stabilise ordering of results
