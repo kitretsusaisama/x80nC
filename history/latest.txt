@@ -1,1 +1,1 @@
-040042	2025-03-19T11:01:18	perf(runtime): normalise unicode input
+040043	2025-03-19T11:09:55	chore(cli): surface parse errors early
