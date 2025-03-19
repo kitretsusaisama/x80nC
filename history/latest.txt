@@ -1,1 +1,1 @@
-040034	2025-03-19T09:08:52	docs(ui): tighten input validation
+040035	2025-03-19T09:19:36	fix(ui): add missing null check
