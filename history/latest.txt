@@ -1,1 +1,1 @@
-040055	2025-03-19T14:32:58	style(api): make shutdown idempotent
+040056	2025-03-19T14:56:02	perf(docs): harden path normalisation
