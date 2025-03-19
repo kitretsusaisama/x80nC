@@ -1,1 +1,1 @@
-040052	2025-03-19T13:57:33	style(ui): move constants to module
+040053	2025-03-19T14:03:43	feat(ui): fix incorrect default
