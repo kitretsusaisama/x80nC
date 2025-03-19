@@ -1,1 +1,1 @@
-040060	2025-03-19T16:00:04	refactor(cli): fix off-by-one in pagination
+040061	2025-03-19T16:19:08	fix(core): pin dependency range
