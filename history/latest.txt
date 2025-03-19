@@ -1,1 +1,1 @@
-040050	2025-03-19T12:56:43	chore(cli): simplify state machine
+040051	2025-03-19T13:22:56	perf(api): shorten critical section
