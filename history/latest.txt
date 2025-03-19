@@ -1,1 +1,1 @@
-040063	2025-03-19T17:04:57	ci(ui): collapse duplicate helpers
+040064	2025-03-19T17:38:57	chore(build): drop deprecated option alias
