@@ -1,1 +1,1 @@
-040071	2025-03-19T20:12:25	perf(ui): harden path normalisation
+040072	2025-03-19T20:22:20	perf(build): extract shared serializer
