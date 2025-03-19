@@ -1,1 +1,1 @@
-040065	2025-03-19T17:52:11	style(runtime): extract shared serializer
+040066	2025-03-19T18:21:31	style(api): simplify state machine
