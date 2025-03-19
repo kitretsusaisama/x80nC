@@ -1,1 +1,1 @@
-040067	2025-03-19T18:45:32	feat(api): add regression test for parser
+040068	2025-03-19T19:06:40	ci(runtime): add schema version field
