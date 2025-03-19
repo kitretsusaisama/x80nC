@@ -1,0 +1,3 @@
+2025-03-19T17:52:11 style(runtime)
+style(runtime): extract shared serializer
+synthetic commit 40065/60000
