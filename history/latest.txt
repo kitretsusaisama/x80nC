@@ -1,1 +1,1 @@
-040041	2025-03-19T10:29:50	fix(docs): harden path normalisation
+040042	2025-03-19T11:01:18	perf(runtime): normalise unicode input
