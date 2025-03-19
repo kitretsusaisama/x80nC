@@ -1,1 +1,1 @@
-040036	2025-03-19T09:37:44	test(cli): add bench for sort path
+040037	2025-03-19T09:43:06	test(store): avoid double close
