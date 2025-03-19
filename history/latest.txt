@@ -1,1 +1,1 @@
-040051	2025-03-19T13:22:56	perf(api): shorten critical section
+040052	2025-03-19T13:57:33	style(ui): move constants to module
