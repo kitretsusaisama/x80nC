@@ -1,1 +1,1 @@
-040069	2025-03-19T19:14:02	build(build): avoid double close
+040070	2025-03-19T19:48:42	build(runtime): verify checksum before write
