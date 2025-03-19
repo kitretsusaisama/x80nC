@@ -1,1 +1,1 @@
-040056	2025-03-19T14:56:02	perf(docs): harden path normalisation
+040057	2025-03-19T14:58:31	style(core): extract shared serializer
