@@ -1,1 +1,1 @@
-040032	2025-03-18T21:55:03	refactor(store): drop deprecated option alias
+040033	2025-03-19T09:02:21	ci(store): replace magic number with constant
