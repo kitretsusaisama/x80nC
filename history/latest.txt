@@ -1,1 +1,1 @@
-040037	2025-03-19T09:43:06	test(store): avoid double close
+040038	2025-03-19T10:01:24	docs(store): add schema version field
