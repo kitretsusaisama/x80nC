@@ -1,1 +1,1 @@
-040039	2025-03-19T10:09:56	docs(store): align naming with spec
+040040	2025-03-19T10:22:25	style(config): avoid double close
