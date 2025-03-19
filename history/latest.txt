@@ -1,1 +1,1 @@
-040033	2025-03-19T09:02:21	ci(store): replace magic number with constant
+040034	2025-03-19T09:08:52	docs(ui): tighten input validation
