@@ -1,1 +1,1 @@
-040058	2025-03-19T15:27:09	style(cli): replace magic number with constant
+040059	2025-03-19T15:41:03	ci(api): add retry backoff to client
