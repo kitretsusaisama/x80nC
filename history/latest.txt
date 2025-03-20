@@ -1,1 +1,1 @@
-040095	2025-03-20T14:16:02	docs(config): add bench for sort path
+040096	2025-03-20T14:17:20	feat(store): make shutdown idempotent
