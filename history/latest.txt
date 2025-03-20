@@ -1,1 +1,1 @@
-040075	2025-03-20T09:51:12	build(runtime): reduce allocation in hot loop
+040076	2025-03-20T10:12:16	chore(core): align naming with spec
