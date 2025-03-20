@@ -1,1 +1,1 @@
-040122	2025-03-20T20:19:23	fix(build): shorten critical section
+040123	2025-03-20T20:21:32	chore(core): move constants to module
