@@ -1,1 +1,1 @@
-040085	2025-03-20T11:30:14	test(docs): document migration steps
+040086	2025-03-20T11:54:56	chore(runtime): move constants to module
