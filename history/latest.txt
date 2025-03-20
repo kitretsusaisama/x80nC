@@ -1,1 +1,1 @@
-040116	2025-03-20T18:45:27	ci(deps): split loader from parser
+040117	2025-03-20T19:03:09	docs(docs): surface parse errors early
