@@ -1,1 +1,1 @@
-040074	2025-03-20T09:44:00	build(runtime): cache resolved config
+040075	2025-03-20T09:51:12	build(runtime): reduce allocation in hot loop
