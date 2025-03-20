@@ -1,1 +1,1 @@
-040087	2025-03-20T12:05:33	style(ui): fix incorrect default
+040088	2025-03-20T12:16:59	feat(config): add schema version field
