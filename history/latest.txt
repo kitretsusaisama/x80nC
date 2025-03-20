@@ -1,1 +1,1 @@
-040098	2025-03-20T14:29:05	style(runtime): shorten critical section
+040099	2025-03-20T14:40:14	fix(store): reduce allocation in hot loop
