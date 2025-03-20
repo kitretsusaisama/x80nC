@@ -1,1 +1,1 @@
-040101	2025-03-20T14:59:30	style(cli): bound queue growth
+040102	2025-03-20T15:12:58	chore(api): shorten critical section
