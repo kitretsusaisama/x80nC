@@ -1,1 +1,1 @@
-040100	2025-03-20T14:41:33	refactor(cli): tighten input validation
+040101	2025-03-20T14:59:30	style(cli): bound queue growth
