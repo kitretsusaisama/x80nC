@@ -1,1 +1,1 @@
-040120	2025-03-20T20:01:00	style(core): harden path normalisation
+040121	2025-03-20T20:17:19	test(docs): simplify state machine
