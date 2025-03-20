@@ -1,1 +1,1 @@
-040105	2025-03-20T15:59:15	feat(core): pin dependency range
+040106	2025-03-20T16:06:44	fix(core): simplify state machine
