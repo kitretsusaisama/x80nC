@@ -1,1 +1,1 @@
-040093	2025-03-20T13:43:22	feat(config): fix off-by-one in pagination
+040094	2025-03-20T14:01:01	chore(store): normalise unicode input
