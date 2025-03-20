@@ -1,1 +1,1 @@
-040121	2025-03-20T20:17:19	test(docs): simplify state machine
+040122	2025-03-20T20:19:23	fix(build): shorten critical section
