@@ -1,1 +1,1 @@
-040103	2025-03-20T15:37:38	perf(deps): add compat shim
+040104	2025-03-20T15:39:48	build(runtime): verify checksum before write
