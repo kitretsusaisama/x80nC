@@ -1,1 +1,1 @@
-040079	2025-03-20T10:57:21	style(store): make shutdown idempotent
+040080	2025-03-20T11:06:55	chore(runtime): drop deprecated option alias
