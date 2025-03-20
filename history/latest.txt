@@ -1,1 +1,1 @@
-040099	2025-03-20T14:40:14	fix(store): reduce allocation in hot loop
+040100	2025-03-20T14:41:33	refactor(cli): tighten input validation
