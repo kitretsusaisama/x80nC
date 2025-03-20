@@ -1,1 +1,1 @@
-040102	2025-03-20T15:12:58	chore(api): shorten critical section
+040103	2025-03-20T15:37:38	perf(deps): add compat shim
