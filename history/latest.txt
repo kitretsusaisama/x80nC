@@ -1,1 +1,1 @@
-040078	2025-03-20T10:52:15	perf(runtime): fix incorrect default
+040079	2025-03-20T10:57:21	style(store): make shutdown idempotent
