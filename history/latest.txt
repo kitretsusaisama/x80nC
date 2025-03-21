@@ -1,1 +1,1 @@
-040127	2025-03-21T20:49:10	docs(store): add guard for stale cursor
+040128	2025-03-21T22:30:16	feat(build): fix race in init order
