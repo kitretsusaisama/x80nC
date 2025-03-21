@@ -1,1 +1,1 @@
-040125	2025-03-21T13:44:15	build(runtime): add missing null check
+040126	2025-03-21T17:42:16	docs(config): shorten critical section
