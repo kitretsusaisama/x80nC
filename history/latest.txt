@@ -1,1 +1,1 @@
-040146	2025-03-22T17:18:43	feat(docs): clean up unused imports
+040147	2025-03-22T17:39:00	fix(ui): avoid double close
