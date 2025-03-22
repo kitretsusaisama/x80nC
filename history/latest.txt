@@ -1,1 +1,1 @@
-040150	2025-03-22T18:35:13	chore(cli): fix incorrect default
+040151	2025-03-22T18:38:16	ci(ui): verify checksum before write
