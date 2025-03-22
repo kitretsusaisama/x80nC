@@ -1,1 +1,1 @@
-040140	2025-03-22T15:40:35	build(build): reduce allocation in hot loop
+040141	2025-03-22T16:09:01	fix(ui): add regression test for parser
