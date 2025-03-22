@@ -1,1 +1,1 @@
-040135	2025-03-22T14:23:11	chore(deps): add timeout to outbound call
+040136	2025-03-22T14:46:23	build(core): add structured log fields
