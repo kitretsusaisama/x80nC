@@ -1,1 +1,1 @@
-040152	2025-03-22T18:52:14	build(ui): document migration steps
+040153	2025-03-22T19:11:46	docs(store): avoid double close
