@@ -1,1 +1,1 @@
-040149	2025-03-22T18:03:34	docs(deps): make shutdown idempotent
+040150	2025-03-22T18:35:13	chore(cli): fix incorrect default
