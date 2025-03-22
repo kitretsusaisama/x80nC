@@ -1,1 +1,1 @@
-040144	2025-03-22T16:41:54	ci(api): make shutdown idempotent
+040145	2025-03-22T16:51:35	feat(ui): batch writes before flush
