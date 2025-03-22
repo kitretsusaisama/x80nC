@@ -1,1 +1,1 @@
-040147	2025-03-22T17:39:00	fix(ui): avoid double close
+040148	2025-03-22T17:42:39	refactor(config): pin dependency range
