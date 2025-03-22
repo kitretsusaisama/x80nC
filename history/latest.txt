@@ -1,1 +1,1 @@
-040142	2025-03-22T16:21:12	fix(store): batch writes before flush
+040143	2025-03-22T16:33:26	docs(store): guard against empty payload
