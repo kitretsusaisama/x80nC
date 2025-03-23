@@ -1,1 +1,1 @@
-040164	2025-03-23T15:23:37	perf(ui): batch writes before flush
+040165	2025-03-23T15:51:15	build(ui): pin dependency range
