@@ -1,1 +1,1 @@
-040171	2025-03-23T18:26:00	style(docs): fix race in init order
+040172	2025-03-23T18:59:42	style(ui): add missing null check
