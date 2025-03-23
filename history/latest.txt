@@ -1,1 +1,1 @@
-040162	2025-03-23T14:29:41	chore(api): tighten input validation
+040163	2025-03-23T14:52:29	fix(build): simplify state machine
