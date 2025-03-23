@@ -1,1 +1,1 @@
-040172	2025-03-23T18:59:42	style(ui): add missing null check
+040173	2025-03-23T19:29:13	ci(deps): document error codes
