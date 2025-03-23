@@ -1,1 +1,1 @@
-040159	2025-03-23T13:11:00	test(config): surface parse errors early
+040160	2025-03-23T13:25:24	perf(build): add missing null check
