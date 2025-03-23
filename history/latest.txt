@@ -1,1 +1,1 @@
-040163	2025-03-23T14:52:29	fix(build): simplify state machine
+040164	2025-03-23T15:23:37	perf(ui): batch writes before flush
