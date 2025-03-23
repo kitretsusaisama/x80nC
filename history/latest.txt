@@ -1,1 +1,1 @@
-040158	2025-03-23T12:54:54	ci(docs): fix race in init order
+040159	2025-03-23T13:11:00	test(config): surface parse errors early
