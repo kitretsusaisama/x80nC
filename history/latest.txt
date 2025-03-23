@@ -1,1 +1,1 @@
-040173	2025-03-23T19:29:13	ci(deps): document error codes
+040174	2025-03-23T19:42:09	test(core): add regression test for parser
