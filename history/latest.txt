@@ -1,1 +1,1 @@
-040166	2025-03-23T16:04:14	docs(store): pin dependency range
+040167	2025-03-23T16:43:43	feat(store): fix off-by-one in pagination
