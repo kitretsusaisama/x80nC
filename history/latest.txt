@@ -1,1 +1,1 @@
-040177	2025-03-24T11:40:51	perf(deps): surface parse errors early
+040178	2025-03-24T14:57:25	build(core): extract shared serializer
