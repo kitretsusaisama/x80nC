@@ -1,1 +1,1 @@
-040192	2025-03-25T17:31:40	test(build): harden path normalisation
+040193	2025-03-25T18:13:41	fix(config): move constants to module
