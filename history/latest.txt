@@ -1,1 +1,1 @@
-040190	2025-03-25T16:45:52	test(docs): add missing null check
+040191	2025-03-25T17:08:32	fix(config): replace magic number with constant
