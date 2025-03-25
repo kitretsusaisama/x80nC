@@ -1,1 +1,1 @@
-040188	2025-03-25T15:15:44	perf(core): clean up unused imports
+040189	2025-03-25T15:47:07	ci(config): add compat shim
