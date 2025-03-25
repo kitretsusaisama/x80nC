@@ -1,1 +1,1 @@
-040186	2025-03-25T14:28:27	chore(docs): extract shared serializer
+040187	2025-03-25T14:39:58	build(store): harden path normalisation
