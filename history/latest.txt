@@ -1,1 +1,1 @@
-040185	2025-03-25T14:17:34	style(ui): add compat shim
+040186	2025-03-25T14:28:27	chore(docs): extract shared serializer
