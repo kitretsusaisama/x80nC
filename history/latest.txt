@@ -1,1 +1,1 @@
-040242	2025-03-26T21:46:59	docs(config): add bench for sort path
+040243	2025-03-26T21:55:29	style(cli): batch writes before flush
