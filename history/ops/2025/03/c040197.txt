@@ -1,0 +1,3 @@
+2025-03-26T13:48:39 chore(cli)
+chore(cli): add missing null check
+synthetic commit 40197/60000

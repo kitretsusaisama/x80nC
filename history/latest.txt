@@ -1,1 +1,1 @@
-040196	2025-03-26T13:39:50	fix(runtime): add regression test for parser
+040197	2025-03-26T13:48:39	chore(cli): add missing null check
