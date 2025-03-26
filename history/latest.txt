@@ -1,1 +1,1 @@
-040236	2025-03-26T20:57:13	refactor(store): add timeout to outbound call
+040237	2025-03-26T20:58:36	feat(config): guard against empty payload
