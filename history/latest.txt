@@ -1,1 +1,1 @@
-040205	2025-03-26T14:58:45	chore(ui): normalise unicode input
+040206	2025-03-26T14:59:51	style(cli): extract shared serializer
