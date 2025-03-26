@@ -1,1 +1,1 @@
-040239	2025-03-26T21:14:52	build(runtime): reduce allocation in hot loop
+040240	2025-03-26T21:30:51	chore(runtime): tighten input validation
