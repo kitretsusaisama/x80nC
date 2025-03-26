@@ -1,1 +1,1 @@
-040209	2025-03-26T15:42:51	style(ui): reduce allocation in hot loop
+040210	2025-03-26T16:00:36	docs(ui): add retry backoff to client
