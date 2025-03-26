@@ -1,1 +1,1 @@
-040207	2025-03-26T15:18:03	feat(docs): document migration steps
+040208	2025-03-26T15:36:59	docs(ui): avoid double close
