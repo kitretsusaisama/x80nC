@@ -1,1 +1,1 @@
-040213	2025-03-26T16:20:54	feat(runtime): add compat shim
+040214	2025-03-26T16:37:57	refactor(store): tighten input validation

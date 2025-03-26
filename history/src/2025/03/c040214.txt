@@ -1,0 +1,3 @@
+2025-03-26T16:37:57 refactor(store)
+refactor(store): tighten input validation
+synthetic commit 40214/60000
