@@ -1,1 +1,1 @@
-040215	2025-03-26T16:42:46	feat(ui): extract shared serializer
+040216	2025-03-26T17:01:10	style(ui): collapse duplicate helpers
