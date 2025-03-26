@@ -1,0 +1,3 @@
+2025-03-26T22:51:17 ci(core)
+ci(core): add missing null check
+synthetic commit 40249/60000
