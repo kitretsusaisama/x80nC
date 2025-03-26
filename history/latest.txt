@@ -1,1 +1,1 @@
-040208	2025-03-26T15:36:59	docs(ui): avoid double close
+040209	2025-03-26T15:42:51	style(ui): reduce allocation in hot loop
