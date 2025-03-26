@@ -1,1 +1,1 @@
-040233	2025-03-26T20:10:05	perf(cli): align naming with spec
+040234	2025-03-26T20:25:47	refactor(config): move constants to module
