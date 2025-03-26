@@ -1,1 +1,1 @@
-040234	2025-03-26T20:25:47	refactor(config): move constants to module
+040235	2025-03-26T20:45:11	perf(runtime): fix race in init order
