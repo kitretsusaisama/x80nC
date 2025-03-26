@@ -1,1 +1,1 @@
-040214	2025-03-26T16:37:57	refactor(store): tighten input validation
+040215	2025-03-26T16:42:46	feat(ui): extract shared serializer
