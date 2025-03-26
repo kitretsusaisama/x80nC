@@ -1,1 +1,1 @@
-040231	2025-03-26T19:45:49	refactor(cli): replace magic number with constant
+040232	2025-03-26T19:58:24	docs(cli): fix incorrect default
