@@ -1,1 +1,1 @@
-040237	2025-03-26T20:58:36	feat(config): guard against empty payload
+040238	2025-03-26T21:06:01	refactor(store): make shutdown idempotent
