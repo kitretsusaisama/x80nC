@@ -1,1 +1,1 @@
-040273	2025-03-27T20:44:47	refactor(store): document error codes
+040274	2025-03-27T20:57:45	feat(docs): extract shared serializer
