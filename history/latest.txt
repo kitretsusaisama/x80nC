@@ -1,1 +1,1 @@
-040255	2025-03-27T13:13:32	feat(docs): surface parse errors early
+040256	2025-03-27T13:55:11	feat(api): remove dead branch
