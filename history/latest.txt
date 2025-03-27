@@ -1,1 +1,1 @@
-040252	2025-03-27T10:54:53	fix(core): document error codes
+040253	2025-03-27T11:28:48	test(core): harden path normalisation
