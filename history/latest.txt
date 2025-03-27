@@ -1,1 +1,1 @@
-040260	2025-03-27T15:51:51	fix(store): fix race in init order
+040261	2025-03-27T16:02:01	feat(deps): verify checksum before write
