@@ -1,1 +1,1 @@
-040251	2025-03-27T10:05:35	test(build): drop deprecated option alias
+040252	2025-03-27T10:54:53	fix(core): document error codes
