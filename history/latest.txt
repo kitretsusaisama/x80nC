@@ -1,1 +1,1 @@
-040249	2025-03-26T22:51:17	ci(core): add missing null check
+040250	2025-03-27T09:44:27	test(docs): verify checksum before write
