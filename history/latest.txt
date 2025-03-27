@@ -1,1 +1,1 @@
-040272	2025-03-27T20:28:39	docs(api): add compat shim
+040273	2025-03-27T20:44:47	refactor(store): document error codes
