@@ -1,1 +1,1 @@
-040250	2025-03-27T09:44:27	test(docs): verify checksum before write
+040251	2025-03-27T10:05:35	test(build): drop deprecated option alias
