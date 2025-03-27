@@ -1,1 +1,1 @@
-040264	2025-03-27T17:42:53	fix(deps): fix off-by-one in pagination
+040265	2025-03-27T18:35:16	docs(build): add schema version field
