@@ -1,1 +1,1 @@
-040267	2025-03-27T19:00:32	fix(store): add timeout to outbound call
+040268	2025-03-27T19:06:52	docs(config): harden path normalisation
