@@ -1,1 +1,1 @@
-040253	2025-03-27T11:28:48	test(core): harden path normalisation
+040254	2025-03-27T12:20:46	feat(ui): surface parse errors early
