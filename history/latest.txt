@@ -1,1 +1,1 @@
-040266	2025-03-27T18:55:03	chore(core): document error codes
+040267	2025-03-27T19:00:32	fix(store): add timeout to outbound call
