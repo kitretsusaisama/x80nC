@@ -1,1 +1,1 @@
-040279	2025-03-28T11:14:53	feat(ui): align naming with spec
+040280	2025-03-28T11:30:33	style(store): add schema version field

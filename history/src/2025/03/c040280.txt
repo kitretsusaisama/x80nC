@@ -1,0 +1,3 @@
+2025-03-28T11:30:33 style(store)
+style(store): add schema version field
+synthetic commit 40280/60000
