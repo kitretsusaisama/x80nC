@@ -1,1 +1,1 @@
-040285	2025-03-28T14:05:06	perf(config): make shutdown idempotent
+040286	2025-03-28T15:00:18	perf(runtime): simplify state machine
