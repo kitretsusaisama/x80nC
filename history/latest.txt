@@ -1,1 +1,1 @@
-040291	2025-03-28T18:10:05	ci(cli): add compat shim
+040292	2025-03-28T18:18:31	docs(runtime): avoid double close
