@@ -1,0 +1,3 @@
+2025-03-28T13:57:58 feat(docs)
+feat(docs): add retry backoff to client
+synthetic commit 40284/60000

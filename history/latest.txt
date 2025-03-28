@@ -1,1 +1,1 @@
-040283	2025-03-28T13:40:02	refactor(api): add bench for sort path
+040284	2025-03-28T13:57:58	feat(docs): add retry backoff to client
