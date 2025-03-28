@@ -1,1 +1,1 @@
-040286	2025-03-28T15:00:18	perf(runtime): simplify state machine
+040287	2025-03-28T15:35:59	build(docs): move constants to module
