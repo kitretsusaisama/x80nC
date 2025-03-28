@@ -1,1 +1,1 @@
-040276	2025-03-27T21:42:49	style(build): extract shared serializer
+040277	2025-03-28T09:44:40	ci(deps): pin dependency range
