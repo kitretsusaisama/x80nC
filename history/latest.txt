@@ -1,1 +1,1 @@
-040298	2025-03-29T12:53:24	style(cli): cache resolved config
+040299	2025-03-29T15:30:36	style(docs): reduce allocation in hot loop
