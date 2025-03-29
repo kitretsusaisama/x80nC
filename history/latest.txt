@@ -1,1 +1,1 @@
-040302	2025-03-29T20:57:44	perf(cli): add regression test for parser
+040303	2025-03-29T21:28:05	style(store): add integration fixture
