@@ -1,1 +1,1 @@
-040301	2025-03-29T19:30:29	test(core): remove dead branch
+040302	2025-03-29T20:57:44	perf(cli): add regression test for parser
