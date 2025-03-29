@@ -1,1 +1,1 @@
-040299	2025-03-29T15:30:36	style(docs): reduce allocation in hot loop
+040300	2025-03-29T18:20:22	feat(docs): document migration steps
