@@ -1,1 +1,1 @@
-040318	2025-03-30T15:52:53	test(api): tighten input validation
+040319	2025-03-30T16:44:57	perf(cli): document error codes
