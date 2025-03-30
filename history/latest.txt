@@ -1,1 +1,1 @@
-040313	2025-03-30T13:42:39	fix(core): add guard for stale cursor
+040314	2025-03-30T14:34:51	test(deps): add compat shim
