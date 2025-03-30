@@ -1,1 +1,1 @@
-040307	2025-03-30T11:03:23	test(api): align naming with spec
+040308	2025-03-30T11:15:47	fix(docs): add missing null check

@@ -1,0 +1,3 @@
+2025-03-30T11:15:47 fix(docs)
+fix(docs): add missing null check
+synthetic commit 40308/60000
