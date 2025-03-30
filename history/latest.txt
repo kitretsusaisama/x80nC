@@ -1,1 +1,1 @@
-040308	2025-03-30T11:15:47	fix(docs): add missing null check
+040309	2025-03-30T11:55:43	style(ui): avoid double close
