@@ -1,1 +1,1 @@
-040311	2025-03-30T12:33:15	fix(runtime): tighten input validation
+040312	2025-03-30T12:46:18	perf(deps): surface parse errors early
