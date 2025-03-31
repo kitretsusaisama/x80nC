@@ -1,1 +1,1 @@
-040329	2025-03-31T14:36:46	test(deps): simplify state machine
+040330	2025-03-31T18:26:58	perf(docs): normalise unicode input
