@@ -1,1 +1,1 @@
-040328	2025-03-31T12:41:24	docs(api): verify checksum before write
+040329	2025-03-31T14:36:46	test(deps): simplify state machine
