@@ -1,1 +1,1 @@
-040331	2025-03-31T21:18:18	feat(core): cache resolved config
+040332	2025-03-31T21:53:13	test(store): move constants to module
