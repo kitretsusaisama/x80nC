@@ -1,1 +1,1 @@
-040395	2025-04-01T16:54:47	build(config): add integration fixture
+040396	2025-04-01T16:56:54	refactor(config): drop deprecated option alias
