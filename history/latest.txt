@@ -1,1 +1,1 @@
-040396	2025-04-01T16:56:54	refactor(config): drop deprecated option alias
+040397	2025-04-01T17:04:42	refactor(cli): add missing null check
