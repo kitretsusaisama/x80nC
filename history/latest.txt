@@ -1,1 +1,1 @@
-040352	2025-04-01T13:44:31	build(docs): add retry backoff to client
+040353	2025-04-01T13:47:04	refactor(deps): verify checksum before write
