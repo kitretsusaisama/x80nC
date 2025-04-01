@@ -1,1 +1,1 @@
-040372	2025-04-01T15:12:18	fix(docs): surface parse errors early
+040373	2025-04-01T15:16:45	build(runtime): add timeout to outbound call
