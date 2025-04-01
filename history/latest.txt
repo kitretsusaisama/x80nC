@@ -1,1 +1,1 @@
-040367	2025-04-01T14:44:52	docs(deps): drop deprecated option alias
+040368	2025-04-01T14:49:18	ci(ui): surface parse errors early
