@@ -1,1 +1,1 @@
-040397	2025-04-01T17:04:42	refactor(cli): add missing null check
+040398	2025-04-01T17:06:47	feat(config): add structured log fields
