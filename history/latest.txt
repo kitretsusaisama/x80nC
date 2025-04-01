@@ -1,1 +1,1 @@
-040344	2025-04-01T13:04:52	build(config): add structured log fields
+040345	2025-04-01T13:09:30	style(runtime): reduce allocation in hot loop
