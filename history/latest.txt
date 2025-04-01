@@ -1,1 +1,1 @@
-040368	2025-04-01T14:49:18	ci(ui): surface parse errors early
+040369	2025-04-01T14:56:09	perf(api): add missing null check
