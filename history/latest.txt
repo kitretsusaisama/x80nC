@@ -1,1 +1,1 @@
-040338	2025-04-01T12:41:43	style(build): align naming with spec
+040339	2025-04-01T12:44:29	ci(runtime): add regression test for parser
