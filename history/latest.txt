@@ -1,1 +1,1 @@
-040366	2025-04-01T14:37:57	style(cli): align naming with spec
+040367	2025-04-01T14:44:52	docs(deps): drop deprecated option alias
