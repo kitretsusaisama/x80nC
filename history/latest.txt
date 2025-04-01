@@ -1,1 +1,1 @@
-040333	2025-04-01T12:10:01	docs(store): document migration steps
+040334	2025-04-01T12:14:10	perf(core): add schema version field
