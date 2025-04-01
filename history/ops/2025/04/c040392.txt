@@ -1,0 +1,3 @@
+2025-04-01T16:37:33 ci(api)
+ci(api): add structured log fields
+synthetic commit 40392/60000
