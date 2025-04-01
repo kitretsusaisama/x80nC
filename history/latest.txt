@@ -1,1 +1,1 @@
-040347	2025-04-01T13:21:02	docs(config): pin dependency range
+040348	2025-04-01T13:27:08	test(deps): add regression test for parser
