@@ -1,1 +1,1 @@
-040385	2025-04-01T16:15:42	ci(deps): pin dependency range
+040386	2025-04-01T16:17:20	feat(runtime): tighten input validation
