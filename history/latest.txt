@@ -1,1 +1,1 @@
-040400	2025-04-01T17:15:56	ci(core): simplify state machine
+040401	2025-04-01T17:22:17	ci(api): drop deprecated option alias
