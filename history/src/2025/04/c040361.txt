@@ -1,0 +1,3 @@
+2025-04-01T14:15:45 refactor(api)
+refactor(api): add guard for stale cursor
+synthetic commit 40361/60000

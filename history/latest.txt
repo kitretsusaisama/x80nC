@@ -1,1 +1,1 @@
-040360	2025-04-01T14:08:13	fix(core): batch writes before flush
+040361	2025-04-01T14:15:45	refactor(api): add guard for stale cursor
