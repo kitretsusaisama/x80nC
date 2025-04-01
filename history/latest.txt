@@ -1,1 +1,1 @@
-040374	2025-04-01T15:23:20	feat(core): add structured log fields
+040375	2025-04-01T15:26:34	test(store): add structured log fields
