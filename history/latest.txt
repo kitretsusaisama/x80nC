@@ -1,1 +1,1 @@
-040373	2025-04-01T15:16:45	build(runtime): add timeout to outbound call
+040374	2025-04-01T15:23:20	feat(core): add structured log fields
