@@ -1,1 +1,1 @@
-040406	2025-04-01T17:40:04	refactor(docs): add regression test for parser
+040407	2025-04-01T17:41:02	ci(cli): add integration fixture
