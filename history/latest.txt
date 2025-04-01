@@ -1,1 +1,1 @@
-040384	2025-04-01T16:12:06	perf(api): add regression test for parser
+040385	2025-04-01T16:15:42	ci(deps): pin dependency range
