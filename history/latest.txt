@@ -1,1 +1,1 @@
-040405	2025-04-01T17:37:29	test(deps): replace magic number with constant
+040406	2025-04-01T17:40:04	refactor(docs): add regression test for parser
