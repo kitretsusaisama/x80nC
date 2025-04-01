@@ -1,1 +1,1 @@
-040376	2025-04-01T15:30:09	test(deps): add missing null check
+040377	2025-04-01T15:36:14	build(deps): replace magic number with constant
