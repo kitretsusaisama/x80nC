@@ -1,1 +1,1 @@
-040370	2025-04-01T15:02:07	fix(core): add timeout to outbound call
+040371	2025-04-01T15:09:43	style(api): pin dependency range
