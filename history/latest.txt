@@ -1,1 +1,1 @@
-040359	2025-04-01T14:04:33	feat(build): add structured log fields
+040360	2025-04-01T14:08:13	fix(core): batch writes before flush
