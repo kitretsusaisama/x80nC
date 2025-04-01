@@ -1,1 +1,1 @@
-040377	2025-04-01T15:36:14	build(deps): replace magic number with constant
+040378	2025-04-01T15:41:44	test(runtime): add schema version field
