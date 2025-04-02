@@ -1,1 +1,1 @@
-040411	2025-04-02T14:08:16	fix(core): add missing null check
+040412	2025-04-02T15:38:42	fix(api): add compat shim
