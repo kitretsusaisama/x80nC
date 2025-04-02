@@ -1,1 +1,1 @@
-040413	2025-04-02T17:00:45	chore(deps): guard against empty payload
+040414	2025-04-02T18:36:47	fix(store): document error codes
