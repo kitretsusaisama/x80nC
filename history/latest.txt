@@ -1,1 +1,1 @@
-040412	2025-04-02T15:38:42	fix(api): add compat shim
+040413	2025-04-02T17:00:45	chore(deps): guard against empty payload
