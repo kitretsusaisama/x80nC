@@ -1,1 +1,1 @@
-040414	2025-04-02T18:36:47	fix(store): document error codes
+040415	2025-04-03T10:04:45	feat(core): verify checksum before write
