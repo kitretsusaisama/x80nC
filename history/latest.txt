@@ -1,1 +1,1 @@
-040419	2025-04-03T12:03:27	test(runtime): drop deprecated option alias
+040420	2025-04-03T12:20:11	build(runtime): move constants to module
