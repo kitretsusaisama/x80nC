@@ -1,1 +1,1 @@
-040423	2025-04-03T14:25:13	chore(deps): fix incorrect default
+040424	2025-04-03T15:24:26	perf(build): add compat shim
