@@ -1,1 +1,1 @@
-040416	2025-04-03T10:48:17	perf(core): fix off-by-one in pagination
+040417	2025-04-03T11:30:41	refactor(api): add retry backoff to client
