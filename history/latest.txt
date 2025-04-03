@@ -1,1 +1,1 @@
-040415	2025-04-03T10:04:45	feat(core): verify checksum before write
+040416	2025-04-03T10:48:17	perf(core): fix off-by-one in pagination
