@@ -1,1 +1,1 @@
-040433	2025-04-04T16:39:27	build(ui): avoid double close
+040434	2025-04-04T18:30:20	build(deps): fix off-by-one in pagination
