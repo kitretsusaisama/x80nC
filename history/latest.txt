@@ -1,1 +1,1 @@
-040432	2025-04-04T16:02:29	fix(core): verify checksum before write
+040433	2025-04-04T16:39:27	build(ui): avoid double close
