@@ -1,1 +1,1 @@
-040429	2025-04-03T18:28:30	build(store): add schema version field
+040430	2025-04-04T12:21:30	refactor(ui): add guard for stale cursor
