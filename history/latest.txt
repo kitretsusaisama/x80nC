@@ -1,1 +1,1 @@
-040465	2025-04-05T15:20:32	chore(cli): add timeout to outbound call
+040466	2025-04-05T15:22:37	ci(build): drop deprecated option alias
