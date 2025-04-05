@@ -1,1 +1,1 @@
-040483	2025-04-05T17:39:27	perf(core): add guard for stale cursor
+040484	2025-04-05T17:40:12	feat(build): add compat shim
