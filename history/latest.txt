@@ -1,1 +1,1 @@
-040467	2025-04-05T15:23:31	feat(config): add guard for stale cursor
+040468	2025-04-05T15:39:23	style(build): avoid double close
