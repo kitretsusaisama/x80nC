@@ -1,0 +1,3 @@
+2025-04-05T16:21:01 style(runtime)
+style(runtime): add guard for stale cursor
+synthetic commit 40473/60000

@@ -1,1 +1,1 @@
-040472	2025-04-05T16:20:16	build(config): fix incorrect default
+040473	2025-04-05T16:21:01	style(runtime): add guard for stale cursor
