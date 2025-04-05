@@ -1,1 +1,1 @@
-040474	2025-04-05T16:36:10	docs(core): add regression test for parser
+040475	2025-04-05T16:53:14	ci(cli): add structured log fields
