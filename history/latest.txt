@@ -1,1 +1,1 @@
-040489	2025-04-05T18:54:58	feat(cli): add timeout to outbound call
+040490	2025-04-05T19:04:04	feat(api): surface parse errors early
