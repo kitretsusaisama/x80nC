@@ -1,1 +1,1 @@
-040449	2025-04-05T12:22:35	style(api): surface parse errors early
+040450	2025-04-05T12:30:37	build(core): cache resolved config
