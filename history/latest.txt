@@ -1,1 +1,1 @@
-040476	2025-04-05T16:56:49	docs(ui): fix off-by-one in pagination
+040477	2025-04-05T17:00:17	feat(deps): normalise unicode input
