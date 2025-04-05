@@ -1,0 +1,3 @@
+2025-04-05T15:54:06 perf(build)
+perf(build): reduce allocation in hot loop
+synthetic commit 40470/60000
