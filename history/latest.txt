@@ -1,1 +1,1 @@
-040442	2025-04-05T11:15:34	build(config): clean up unused imports
+040443	2025-04-05T11:17:07	feat(store): document error codes
