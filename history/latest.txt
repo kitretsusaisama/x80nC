@@ -1,1 +1,1 @@
-040454	2025-04-05T13:32:04	feat(deps): batch writes before flush
+040455	2025-04-05T13:44:39	build(api): simplify state machine
