@@ -1,1 +1,1 @@
-040493	2025-04-05T19:34:06	feat(api): document error codes
+040494	2025-04-05T19:49:01	fix(ui): fix race in init order
