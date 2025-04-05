@@ -1,1 +1,1 @@
-040492	2025-04-05T19:19:17	chore(core): harden path normalisation
+040493	2025-04-05T19:34:06	feat(api): document error codes
