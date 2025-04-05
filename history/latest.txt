@@ -1,1 +1,1 @@
-040477	2025-04-05T17:00:17	feat(deps): normalise unicode input
+040478	2025-04-05T17:07:12	refactor(cli): fix race in init order
