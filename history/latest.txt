@@ -1,1 +1,1 @@
-040435	2025-04-04T22:03:59	test(core): collapse duplicate helpers
+040436	2025-04-05T10:14:52	build(docs): batch writes before flush
