@@ -1,1 +1,1 @@
-040485	2025-04-05T17:57:02	feat(docs): add regression test for parser
+040486	2025-04-05T18:14:39	feat(ui): verify checksum before write
