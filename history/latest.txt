@@ -1,1 +1,1 @@
-040446	2025-04-05T11:58:42	feat(docs): simplify state machine
+040447	2025-04-05T12:01:43	refactor(cli): harden path normalisation
