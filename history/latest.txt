@@ -1,1 +1,1 @@
-040459	2025-04-05T14:16:29	build(runtime): shorten critical section
+040460	2025-04-05T14:23:45	feat(runtime): add integration fixture
