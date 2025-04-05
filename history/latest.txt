@@ -1,1 +1,1 @@
-040452	2025-04-05T13:04:24	docs(deps): add bench for sort path
+040453	2025-04-05T13:18:24	feat(core): add compat shim
