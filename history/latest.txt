@@ -1,1 +1,1 @@
-040440	2025-04-05T10:55:34	perf(core): fix incorrect default
+040441	2025-04-05T11:08:17	chore(docs): reduce allocation in hot loop
