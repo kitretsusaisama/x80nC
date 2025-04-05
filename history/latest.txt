@@ -1,1 +1,1 @@
-040438	2025-04-05T10:38:02	ci(deps): harden path normalisation
+040439	2025-04-05T10:44:42	style(build): verify checksum before write
