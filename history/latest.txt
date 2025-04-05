@@ -1,1 +1,1 @@
-040444	2025-04-05T11:33:07	ci(build): make shutdown idempotent
+040445	2025-04-05T11:45:01	test(config): extract shared serializer
