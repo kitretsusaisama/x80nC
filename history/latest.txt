@@ -1,1 +1,1 @@
-040482	2025-04-05T17:37:45	test(store): fix race in init order
+040483	2025-04-05T17:39:27	perf(core): add guard for stale cursor
