@@ -1,1 +1,1 @@
-040450	2025-04-05T12:30:37	build(core): cache resolved config
+040451	2025-04-05T12:48:05	test(core): fix race in init order
