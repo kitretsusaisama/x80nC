@@ -1,1 +1,1 @@
-040475	2025-04-05T16:53:14	ci(cli): add structured log fields
+040476	2025-04-05T16:56:49	docs(ui): fix off-by-one in pagination
