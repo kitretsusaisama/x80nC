@@ -1,1 +1,1 @@
-040466	2025-04-05T15:22:37	ci(build): drop deprecated option alias
+040467	2025-04-05T15:23:31	feat(config): add guard for stale cursor
