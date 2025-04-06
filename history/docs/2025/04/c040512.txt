@@ -1,0 +1,3 @@
+2025-04-06T19:42:02 docs(ui)
+docs(ui): guard against empty payload
+synthetic commit 40512/60000
