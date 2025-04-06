@@ -1,1 +1,1 @@
-040514	2025-04-06T20:41:19	style(build): avoid double close
+040515	2025-04-06T21:21:52	test(core): add guard for stale cursor
