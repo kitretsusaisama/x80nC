@@ -1,1 +1,1 @@
-040499	2025-04-06T13:43:00	test(build): make shutdown idempotent
+040500	2025-04-06T14:04:07	style(cli): verify checksum before write
