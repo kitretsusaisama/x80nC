@@ -1,1 +1,1 @@
-040497	2025-04-06T13:15:34	chore(core): batch writes before flush
+040498	2025-04-06T13:22:45	build(store): add integration fixture
