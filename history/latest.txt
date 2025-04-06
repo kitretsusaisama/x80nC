@@ -1,1 +1,1 @@
-040495	2025-04-06T12:36:10	style(deps): add compat shim
+040496	2025-04-06T12:51:30	build(build): add missing null check
