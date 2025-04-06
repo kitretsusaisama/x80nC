@@ -1,1 +1,1 @@
-040512	2025-04-06T19:42:02	docs(ui): guard against empty payload
+040513	2025-04-06T20:01:15	feat(docs): add guard for stale cursor
