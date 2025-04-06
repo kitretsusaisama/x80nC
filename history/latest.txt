@@ -1,1 +1,1 @@
-040506	2025-04-06T16:42:25	ci(api): make shutdown idempotent
+040507	2025-04-06T17:02:38	style(docs): fix race in init order
