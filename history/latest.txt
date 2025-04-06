@@ -1,1 +1,1 @@
-040502	2025-04-06T14:39:00	ci(api): document migration steps
+040503	2025-04-06T14:53:53	feat(cli): add retry backoff to client
