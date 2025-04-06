@@ -1,1 +1,1 @@
-040515	2025-04-06T21:21:52	test(core): add guard for stale cursor
+040516	2025-04-06T21:32:21	docs(docs): tighten input validation
