@@ -1,1 +1,1 @@
-040516	2025-04-06T21:32:21	docs(docs): tighten input validation
+040517	2025-04-07T12:10:28	feat(cli): make shutdown idempotent
