@@ -1,1 +1,1 @@
-040522	2025-04-07T19:04:22	docs(build): verify checksum before write
+040523	2025-04-07T19:38:05	build(cli): add guard for stale cursor
