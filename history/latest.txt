@@ -1,1 +1,1 @@
-040519	2025-04-07T14:51:26	fix(store): remove dead branch
+040520	2025-04-07T16:19:30	feat(build): move constants to module
