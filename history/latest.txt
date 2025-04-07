@@ -1,1 +1,1 @@
-040517	2025-04-07T12:10:28	feat(cli): make shutdown idempotent
+040518	2025-04-07T13:14:14	fix(config): reduce allocation in hot loop
