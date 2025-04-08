@@ -1,1 +1,1 @@
-040525	2025-04-08T11:13:22	refactor(build): normalise unicode input
+040526	2025-04-08T15:15:19	perf(build): make shutdown idempotent
