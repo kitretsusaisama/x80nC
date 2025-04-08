@@ -1,0 +1,3 @@
+2025-04-08T21:04:23 test(cli)
+test(cli): guard against empty payload
+synthetic commit 40528/60000
