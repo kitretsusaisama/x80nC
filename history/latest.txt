@@ -1,1 +1,1 @@
-040526	2025-04-08T15:15:19	perf(build): make shutdown idempotent
+040527	2025-04-08T16:59:18	refactor(docs): harden path normalisation
