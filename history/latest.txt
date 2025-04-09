@@ -1,1 +1,1 @@
-040539	2025-04-09T19:16:37	docs(docs): align naming with spec
+040540	2025-04-09T19:37:19	test(core): extract shared serializer
