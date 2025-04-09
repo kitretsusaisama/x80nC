@@ -1,1 +1,1 @@
-040530	2025-04-09T09:12:57	docs(build): simplify state machine
+040531	2025-04-09T10:25:29	build(cli): replace magic number with constant
