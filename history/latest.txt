@@ -1,1 +1,1 @@
-040529	2025-04-08T22:03:36	feat(deps): fix race in init order
+040530	2025-04-09T09:12:57	docs(build): simplify state machine
