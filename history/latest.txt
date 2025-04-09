@@ -1,1 +1,1 @@
-040537	2025-04-09T15:33:40	style(deps): harden path normalisation
+040538	2025-04-09T17:29:43	docs(api): pin dependency range
