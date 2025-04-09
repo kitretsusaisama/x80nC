@@ -1,1 +1,1 @@
-040532	2025-04-09T11:02:52	style(core): add schema version field
+040533	2025-04-09T11:53:58	ci(config): shorten critical section
