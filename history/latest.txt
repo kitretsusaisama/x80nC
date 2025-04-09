@@ -1,1 +1,1 @@
-040533	2025-04-09T11:53:58	ci(config): shorten critical section
+040534	2025-04-09T12:05:56	docs(core): split loader from parser
