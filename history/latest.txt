@@ -1,1 +1,1 @@
-040552	2025-04-10T12:34:12	fix(cli): bound queue growth
+040553	2025-04-10T12:47:38	perf(deps): cache resolved config
