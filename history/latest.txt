@@ -1,1 +1,1 @@
-040570	2025-04-10T15:40:58	build(core): add timeout to outbound call
+040571	2025-04-10T15:50:27	ci(core): replace magic number with constant
