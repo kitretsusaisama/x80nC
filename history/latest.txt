@@ -1,1 +1,1 @@
-040595	2025-04-10T20:13:54	chore(api): simplify state machine
+040596	2025-04-10T20:33:38	feat(docs): add missing null check
