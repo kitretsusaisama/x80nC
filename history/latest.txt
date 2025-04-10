@@ -1,1 +1,1 @@
-040541	2025-04-10T10:09:33	chore(api): replace magic number with constant
+040542	2025-04-10T10:22:35	style(docs): fix race in init order
