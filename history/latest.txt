@@ -1,1 +1,1 @@
-040547	2025-04-10T11:33:34	ci(build): fix race in init order
+040548	2025-04-10T11:54:14	ci(ui): make shutdown idempotent
