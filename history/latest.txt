@@ -1,1 +1,1 @@
-040551	2025-04-10T12:26:50	chore(deps): add schema version field
+040552	2025-04-10T12:34:12	fix(cli): bound queue growth
