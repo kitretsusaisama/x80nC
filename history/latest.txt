@@ -1,1 +1,1 @@
-040579	2025-04-10T17:38:27	perf(deps): drop deprecated option alias
+040580	2025-04-10T17:50:28	build(cli): surface parse errors early

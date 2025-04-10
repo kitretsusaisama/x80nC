@@ -1,0 +1,3 @@
+2025-04-10T17:50:28 build(cli)
+build(cli): surface parse errors early
+synthetic commit 40580/60000
