@@ -1,1 +1,1 @@
-040555	2025-04-10T13:05:25	style(store): drop deprecated option alias
+040556	2025-04-10T13:06:10	ci(api): stabilise ordering of results
