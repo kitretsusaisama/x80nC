@@ -1,1 +1,1 @@
-040542	2025-04-10T10:22:35	style(docs): fix race in init order
+040543	2025-04-10T10:37:04	feat(ui): reduce allocation in hot loop

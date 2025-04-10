@@ -1,0 +1,3 @@
+2025-04-10T10:37:04 feat(ui)
+feat(ui): reduce allocation in hot loop
+synthetic commit 40543/60000
