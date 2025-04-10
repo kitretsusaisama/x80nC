@@ -1,1 +1,1 @@
-040548	2025-04-10T11:54:14	ci(ui): make shutdown idempotent
+040549	2025-04-10T12:11:03	docs(cli): add missing null check
