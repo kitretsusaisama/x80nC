@@ -1,1 +1,1 @@
-040554	2025-04-10T12:55:07	docs(build): document error codes
+040555	2025-04-10T13:05:25	style(store): drop deprecated option alias
