@@ -1,1 +1,1 @@
-040557	2025-04-10T13:22:58	refactor(cli): make shutdown idempotent
+040558	2025-04-10T13:30:08	build(runtime): document migration steps
