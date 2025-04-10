@@ -1,1 +1,1 @@
-040594	2025-04-10T20:00:12	perf(store): document error codes
+040595	2025-04-10T20:13:54	chore(api): simplify state machine
