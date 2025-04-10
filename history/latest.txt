@@ -1,1 +1,1 @@
-040549	2025-04-10T12:11:03	docs(cli): add missing null check
+040550	2025-04-10T12:24:23	style(docs): batch writes before flush
