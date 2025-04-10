@@ -1,1 +1,1 @@
-040599	2025-04-10T21:03:08	fix(cli): document migration steps
+040600	2025-04-10T21:20:01	fix(ui): normalise unicode input
