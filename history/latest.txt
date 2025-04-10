@@ -1,1 +1,1 @@
-040543	2025-04-10T10:37:04	feat(ui): reduce allocation in hot loop
+040544	2025-04-10T10:56:06	style(ui): add compat shim
