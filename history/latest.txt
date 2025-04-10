@@ -1,1 +1,1 @@
-040566	2025-04-10T15:06:23	refactor(core): add compat shim
+040567	2025-04-10T15:25:26	fix(deps): add regression test for parser
