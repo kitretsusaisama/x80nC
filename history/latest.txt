@@ -1,1 +1,1 @@
-040601	2025-04-10T21:37:47	chore(core): fix off-by-one in pagination
+040602	2025-04-10T21:47:16	fix(api): surface parse errors early
