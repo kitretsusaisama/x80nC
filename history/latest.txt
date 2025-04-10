@@ -1,1 +1,1 @@
-040593	2025-04-10T19:50:33	perf(store): add schema version field
+040594	2025-04-10T20:00:12	perf(store): document error codes
