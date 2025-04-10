@@ -1,1 +1,1 @@
-040590	2025-04-10T19:04:30	ci(config): collapse duplicate helpers
+040591	2025-04-10T19:24:39	perf(build): add structured log fields
