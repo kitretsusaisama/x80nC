@@ -1,1 +1,1 @@
-040584	2025-04-10T18:09:37	docs(ui): avoid double close
+040585	2025-04-10T18:27:49	perf(runtime): add regression test for parser
