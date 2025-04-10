@@ -1,1 +1,1 @@
-040544	2025-04-10T10:56:06	style(ui): add compat shim
+040545	2025-04-10T11:02:27	chore(runtime): verify checksum before write
