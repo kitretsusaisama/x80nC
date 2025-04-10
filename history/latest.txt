@@ -1,1 +1,1 @@
-040546	2025-04-10T11:21:59	refactor(deps): tighten input validation
+040547	2025-04-10T11:33:34	ci(build): fix race in init order
