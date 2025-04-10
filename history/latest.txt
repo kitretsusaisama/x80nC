@@ -1,1 +1,1 @@
-040561	2025-04-10T14:16:22	fix(docs): clean up unused imports
+040562	2025-04-10T14:22:13	build(core): replace magic number with constant
