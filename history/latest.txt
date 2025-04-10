@@ -1,1 +1,1 @@
-040562	2025-04-10T14:22:13	build(core): replace magic number with constant
+040563	2025-04-10T14:24:20	style(runtime): add timeout to outbound call
