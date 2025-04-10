@@ -1,1 +1,1 @@
-040583	2025-04-10T18:08:47	ci(config): extract shared serializer
+040584	2025-04-10T18:09:37	docs(ui): avoid double close
