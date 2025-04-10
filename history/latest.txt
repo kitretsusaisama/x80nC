@@ -1,1 +1,1 @@
-040567	2025-04-10T15:25:26	fix(deps): add regression test for parser
+040568	2025-04-10T15:35:01	ci(docs): fix race in init order
