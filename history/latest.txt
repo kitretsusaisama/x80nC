@@ -1,1 +1,1 @@
-040600	2025-04-10T21:20:01	fix(ui): normalise unicode input
+040601	2025-04-10T21:37:47	chore(core): fix off-by-one in pagination
