@@ -1,1 +1,1 @@
-040578	2025-04-10T17:28:07	chore(build): add timeout to outbound call
+040579	2025-04-10T17:38:27	perf(deps): drop deprecated option alias
