@@ -1,1 +1,1 @@
-040565	2025-04-10T15:03:07	test(runtime): add bench for sort path
+040566	2025-04-10T15:06:23	refactor(core): add compat shim
