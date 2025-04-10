@@ -1,1 +1,1 @@
-040559	2025-04-10T13:44:15	style(store): replace magic number with constant
+040560	2025-04-10T14:02:20	feat(core): document migration steps
