@@ -1,1 +1,1 @@
-040556	2025-04-10T13:06:10	ci(api): stabilise ordering of results
+040557	2025-04-10T13:22:58	refactor(cli): make shutdown idempotent
