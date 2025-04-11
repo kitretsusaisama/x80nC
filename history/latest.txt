@@ -1,1 +1,1 @@
-040605	2025-04-11T11:27:28	feat(docs): reduce allocation in hot loop
+040606	2025-04-11T11:45:27	build(api): verify checksum before write
