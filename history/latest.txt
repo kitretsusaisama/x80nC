@@ -1,1 +1,1 @@
-040613	2025-04-11T13:36:03	feat(ui): tighten input validation
+040614	2025-04-11T13:47:41	build(cli): pin dependency range
