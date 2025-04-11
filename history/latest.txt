@@ -1,1 +1,1 @@
-040648	2025-04-11T21:57:13	refactor(api): collapse duplicate helpers
+040649	2025-04-11T22:11:13	perf(build): fix race in init order
