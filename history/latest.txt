@@ -1,1 +1,1 @@
-040614	2025-04-11T13:47:41	build(cli): pin dependency range
+040615	2025-04-11T14:10:12	build(ui): add missing null check
