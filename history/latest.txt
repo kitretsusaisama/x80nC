@@ -1,1 +1,1 @@
-040647	2025-04-11T21:37:29	style(build): simplify state machine
+040648	2025-04-11T21:57:13	refactor(api): collapse duplicate helpers
