@@ -1,1 +1,1 @@
-040628	2025-04-11T16:53:25	ci(runtime): move constants to module
+040629	2025-04-11T17:14:09	refactor(core): add guard for stale cursor
