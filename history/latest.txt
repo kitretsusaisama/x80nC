@@ -1,1 +1,1 @@
-040631	2025-04-11T18:03:27	feat(build): document error codes
+040632	2025-04-11T18:23:30	ci(core): move constants to module
