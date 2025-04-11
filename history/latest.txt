@@ -1,1 +1,1 @@
-040640	2025-04-11T20:11:57	chore(deps): split loader from parser
+040641	2025-04-11T20:13:41	feat(build): align naming with spec
