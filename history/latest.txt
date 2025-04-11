@@ -1,1 +1,1 @@
-040641	2025-04-11T20:13:41	feat(build): align naming with spec
+040642	2025-04-11T20:34:01	docs(core): add timeout to outbound call
