@@ -1,1 +1,1 @@
-040615	2025-04-11T14:10:12	build(ui): add missing null check
+040616	2025-04-11T14:33:05	chore(cli): verify checksum before write
