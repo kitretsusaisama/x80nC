@@ -1,1 +1,1 @@
-040610	2025-04-11T12:36:09	style(store): add schema version field
+040611	2025-04-11T12:47:32	perf(runtime): guard against empty payload
