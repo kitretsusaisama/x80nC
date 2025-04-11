@@ -1,1 +1,1 @@
-040625	2025-04-11T16:12:17	perf(config): verify checksum before write
+040626	2025-04-11T16:36:32	refactor(deps): normalise unicode input
