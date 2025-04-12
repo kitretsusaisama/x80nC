@@ -1,1 +1,1 @@
-040666	2025-04-12T14:45:33	perf(deps): guard against empty payload
+040667	2025-04-12T15:09:08	style(docs): add bench for sort path
