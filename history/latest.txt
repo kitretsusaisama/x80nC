@@ -1,1 +1,1 @@
-040682	2025-04-12T18:18:32	refactor(cli): fix race in init order
+040683	2025-04-12T18:36:31	test(build): document migration steps
