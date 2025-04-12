@@ -1,1 +1,1 @@
-040679	2025-04-12T17:32:43	fix(runtime): guard against empty payload
+040680	2025-04-12T17:40:29	refactor(docs): add missing null check
