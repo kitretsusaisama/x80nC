@@ -1,1 +1,1 @@
-040665	2025-04-12T14:22:58	build(config): add compat shim
+040666	2025-04-12T14:45:33	perf(deps): guard against empty payload
