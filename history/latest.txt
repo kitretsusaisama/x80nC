@@ -1,1 +1,1 @@
-040659	2025-04-12T13:18:37	chore(api): avoid double close
+040660	2025-04-12T13:34:49	test(deps): extract shared serializer
