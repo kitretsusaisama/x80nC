@@ -1,1 +1,1 @@
-040662	2025-04-12T13:56:49	docs(build): shorten critical section
+040663	2025-04-12T14:16:21	test(core): fix off-by-one in pagination
