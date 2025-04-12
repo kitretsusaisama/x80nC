@@ -1,1 +1,1 @@
-040649	2025-04-11T22:11:13	perf(build): fix race in init order
+040650	2025-04-12T11:00:47	perf(build): tighten input validation
