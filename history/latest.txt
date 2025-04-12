@@ -1,1 +1,1 @@
-040676	2025-04-12T16:56:32	refactor(docs): add missing null check
+040677	2025-04-12T17:18:08	chore(core): fix incorrect default
