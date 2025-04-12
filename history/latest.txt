@@ -1,1 +1,1 @@
-040664	2025-04-12T14:18:24	feat(runtime): split loader from parser
+040665	2025-04-12T14:22:58	build(config): add compat shim
