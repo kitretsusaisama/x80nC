@@ -1,1 +1,1 @@
-040650	2025-04-12T11:00:47	perf(build): tighten input validation
+040651	2025-04-12T11:23:15	fix(ui): batch writes before flush
