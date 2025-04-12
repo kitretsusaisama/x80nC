@@ -1,1 +1,1 @@
-040658	2025-04-12T13:01:31	docs(core): add missing null check
+040659	2025-04-12T13:18:37	chore(api): avoid double close
