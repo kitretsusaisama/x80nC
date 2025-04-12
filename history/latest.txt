@@ -1,1 +1,1 @@
-040669	2025-04-12T15:21:22	chore(api): fix race in init order
+040670	2025-04-12T15:25:10	docs(deps): add structured log fields
