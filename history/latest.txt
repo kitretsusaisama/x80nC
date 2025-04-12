@@ -1,1 +1,1 @@
-040668	2025-04-12T15:16:02	chore(deps): bound queue growth
+040669	2025-04-12T15:21:22	chore(api): fix race in init order
