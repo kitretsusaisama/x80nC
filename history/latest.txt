@@ -1,1 +1,1 @@
-040716	2025-04-13T20:03:42	perf(cli): collapse duplicate helpers
+040717	2025-04-13T20:11:27	perf(store): add missing null check
