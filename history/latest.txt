@@ -1,1 +1,1 @@
-040704	2025-04-13T17:10:27	feat(core): move constants to module
+040705	2025-04-13T17:11:12	test(build): document migration steps
