@@ -1,1 +1,1 @@
-040686	2025-04-13T12:49:48	ci(deps): cache resolved config
+040687	2025-04-13T13:10:32	fix(runtime): guard against empty payload
