@@ -1,1 +1,1 @@
-040695	2025-04-13T15:13:02	chore(runtime): extract shared serializer
+040696	2025-04-13T15:17:33	perf(cli): make shutdown idempotent
