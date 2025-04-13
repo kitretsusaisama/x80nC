@@ -1,1 +1,1 @@
-040709	2025-04-13T18:07:23	refactor(config): batch writes before flush
+040710	2025-04-13T18:16:20	perf(config): cache resolved config
