@@ -1,1 +1,1 @@
-040711	2025-04-13T18:26:30	style(store): batch writes before flush
+040712	2025-04-13T18:40:30	feat(api): collapse duplicate helpers
