@@ -1,1 +1,1 @@
-040708	2025-04-13T17:59:57	build(config): document migration steps
+040709	2025-04-13T18:07:23	refactor(config): batch writes before flush
