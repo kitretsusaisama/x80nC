@@ -1,1 +1,1 @@
-040701	2025-04-13T16:44:58	chore(config): add regression test for parser
+040702	2025-04-13T16:57:22	ci(build): drop deprecated option alias
