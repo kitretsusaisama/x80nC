@@ -1,1 +1,1 @@
-040702	2025-04-13T16:57:22	ci(build): drop deprecated option alias
+040703	2025-04-13T17:09:42	build(deps): fix race in init order
