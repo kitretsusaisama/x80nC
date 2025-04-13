@@ -1,1 +1,1 @@
-040710	2025-04-13T18:16:20	perf(config): cache resolved config
+040711	2025-04-13T18:26:30	style(store): batch writes before flush
