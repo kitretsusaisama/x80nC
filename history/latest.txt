@@ -1,1 +1,1 @@
-040696	2025-04-13T15:17:33	perf(cli): make shutdown idempotent
+040697	2025-04-13T15:44:59	refactor(config): add integration fixture
