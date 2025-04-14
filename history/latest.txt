@@ -1,1 +1,1 @@
-040719	2025-04-14T12:09:44	refactor(config): pin dependency range
+040720	2025-04-14T13:56:24	fix(api): extract shared serializer
