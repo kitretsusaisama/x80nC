@@ -1,1 +1,1 @@
-040720	2025-04-14T13:56:24	fix(api): extract shared serializer
+040721	2025-04-14T15:07:30	style(core): make shutdown idempotent
