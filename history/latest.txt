@@ -1,1 +1,1 @@
-040745	2025-04-15T18:32:01	fix(build): document migration steps
+040746	2025-04-15T18:41:19	ci(docs): extract shared serializer
