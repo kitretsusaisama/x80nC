@@ -1,1 +1,1 @@
-040742	2025-04-15T17:49:53	perf(config): drop deprecated option alias
+040743	2025-04-15T17:51:06	fix(ui): add guard for stale cursor
