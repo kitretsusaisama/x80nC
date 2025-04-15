@@ -1,1 +1,1 @@
-040733	2025-04-15T14:41:44	chore(store): add guard for stale cursor
+040734	2025-04-15T15:11:29	test(runtime): add guard for stale cursor
