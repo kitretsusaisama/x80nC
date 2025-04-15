@@ -1,1 +1,1 @@
-040730	2025-04-15T13:37:42	refactor(store): move constants to module
+040731	2025-04-15T13:53:46	chore(config): add schema version field
