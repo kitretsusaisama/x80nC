@@ -1,1 +1,1 @@
-040724	2025-04-14T17:31:17	build(runtime): add guard for stale cursor
+040725	2025-04-15T12:45:33	ci(core): harden path normalisation
