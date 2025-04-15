@@ -1,1 +1,1 @@
-040738	2025-04-15T16:13:42	ci(deps): reduce allocation in hot loop
+040739	2025-04-15T16:39:09	refactor(config): cache resolved config
