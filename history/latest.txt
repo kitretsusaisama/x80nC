@@ -1,1 +1,1 @@
-040739	2025-04-15T16:39:09	refactor(config): cache resolved config
+040740	2025-04-15T16:53:46	test(cli): extract shared serializer
