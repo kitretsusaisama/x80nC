@@ -1,1 +1,1 @@
-040729	2025-04-15T13:24:05	fix(cli): verify checksum before write
+040730	2025-04-15T13:37:42	refactor(store): move constants to module
