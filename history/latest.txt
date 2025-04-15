@@ -1,1 +1,1 @@
-040747	2025-04-15T19:09:07	test(core): cache resolved config
+040748	2025-04-15T19:18:24	ci(core): add schema version field
