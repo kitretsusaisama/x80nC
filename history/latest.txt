@@ -1,1 +1,1 @@
-040736	2025-04-15T15:43:36	fix(deps): shorten critical section
+040737	2025-04-15T15:57:31	refactor(config): bound queue growth
