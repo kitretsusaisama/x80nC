@@ -1,1 +1,1 @@
-040731	2025-04-15T13:53:46	chore(config): add schema version field
+040732	2025-04-15T14:14:38	build(config): drop deprecated option alias
