@@ -1,1 +1,1 @@
-040725	2025-04-15T12:45:33	ci(core): harden path normalisation
+040726	2025-04-15T12:51:07	refactor(build): verify checksum before write
