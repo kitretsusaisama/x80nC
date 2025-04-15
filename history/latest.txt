@@ -1,1 +1,1 @@
-040735	2025-04-15T15:16:03	ci(runtime): add compat shim
+040736	2025-04-15T15:43:36	fix(deps): shorten critical section
