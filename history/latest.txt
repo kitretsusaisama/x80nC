@@ -1,1 +1,1 @@
-040741	2025-04-15T17:20:37	perf(api): fix race in init order
+040742	2025-04-15T17:49:53	perf(config): drop deprecated option alias
