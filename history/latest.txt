@@ -1,1 +1,1 @@
-040762	2025-04-16T14:46:06	feat(cli): add guard for stale cursor
+040763	2025-04-16T14:55:56	docs(api): cache resolved config
