@@ -1,1 +1,1 @@
-040763	2025-04-16T14:55:56	docs(api): cache resolved config
+040764	2025-04-16T15:08:36	build(runtime): add missing null check
