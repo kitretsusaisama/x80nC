@@ -1,1 +1,1 @@
-040767	2025-04-16T15:37:56	docs(api): harden path normalisation
+040768	2025-04-16T15:44:52	fix(store): fix off-by-one in pagination
