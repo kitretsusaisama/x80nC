@@ -1,1 +1,1 @@
-040790	2025-04-16T19:46:03	ci(runtime): extract shared serializer
+040791	2025-04-16T19:52:45	chore(api): document migration steps
