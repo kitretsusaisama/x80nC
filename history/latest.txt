@@ -1,1 +1,1 @@
-040761	2025-04-16T14:41:28	test(config): add structured log fields
+040762	2025-04-16T14:46:06	feat(cli): add guard for stale cursor
