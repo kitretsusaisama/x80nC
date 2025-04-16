@@ -1,1 +1,1 @@
-040760	2025-04-16T14:20:17	docs(ui): stabilise ordering of results
+040761	2025-04-16T14:41:28	test(config): add structured log fields
