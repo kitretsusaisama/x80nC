@@ -1,1 +1,1 @@
-040765	2025-04-16T15:14:42	refactor(build): collapse duplicate helpers
+040766	2025-04-16T15:22:13	build(cli): add integration fixture
