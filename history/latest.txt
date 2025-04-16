@@ -1,1 +1,1 @@
-040789	2025-04-16T19:34:42	refactor(cli): bound queue growth
+040790	2025-04-16T19:46:03	ci(runtime): extract shared serializer
