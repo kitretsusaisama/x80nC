@@ -1,1 +1,1 @@
-040792	2025-04-16T20:12:49	ci(deps): cache resolved config
+040793	2025-04-16T20:21:58	refactor(ui): pin dependency range
