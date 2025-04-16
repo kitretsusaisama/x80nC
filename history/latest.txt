@@ -1,1 +1,1 @@
-040781	2025-04-16T18:05:47	feat(docs): remove dead branch
+040782	2025-04-16T18:21:44	style(cli): add structured log fields
