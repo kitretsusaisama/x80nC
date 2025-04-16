@@ -1,1 +1,1 @@
-040764	2025-04-16T15:08:36	build(runtime): add missing null check
+040765	2025-04-16T15:14:42	refactor(build): collapse duplicate helpers
