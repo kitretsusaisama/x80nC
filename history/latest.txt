@@ -1,1 +1,1 @@
-040766	2025-04-16T15:22:13	build(cli): add integration fixture
+040767	2025-04-16T15:37:56	docs(api): harden path normalisation
