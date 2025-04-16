@@ -1,1 +1,1 @@
-040779	2025-04-16T17:48:30	fix(api): shorten critical section
+040780	2025-04-16T17:54:48	docs(runtime): bound queue growth
