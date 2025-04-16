@@ -1,1 +1,1 @@
-040782	2025-04-16T18:21:44	style(cli): add structured log fields
+040783	2025-04-16T18:41:47	build(ui): bound queue growth
