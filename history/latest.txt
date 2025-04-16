@@ -1,1 +1,1 @@
-040755	2025-04-16T13:12:12	test(docs): avoid double close
+040756	2025-04-16T13:27:20	docs(runtime): add schema version field
