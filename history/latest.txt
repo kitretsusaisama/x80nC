@@ -1,1 +1,1 @@
-040757	2025-04-16T13:29:16	chore(config): stabilise ordering of results
+040758	2025-04-16T13:45:44	style(api): surface parse errors early
