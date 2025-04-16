@@ -1,1 +1,1 @@
-040786	2025-04-16T19:00:35	style(core): remove dead branch
+040787	2025-04-16T19:11:28	docs(cli): cache resolved config
