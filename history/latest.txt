@@ -1,1 +1,1 @@
-040811	2025-04-17T20:27:50	fix(store): remove dead branch
+040812	2025-04-17T21:36:16	docs(api): surface parse errors early
