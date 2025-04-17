@@ -1,1 +1,1 @@
-040806	2025-04-17T17:01:31	chore(build): add retry backoff to client
+040807	2025-04-17T17:25:29	build(core): fix race in init order
