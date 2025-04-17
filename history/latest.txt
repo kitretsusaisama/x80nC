@@ -1,1 +1,1 @@
-040796	2025-04-17T11:03:08	style(cli): add schema version field
+040797	2025-04-17T11:24:25	docs(docs): move constants to module
