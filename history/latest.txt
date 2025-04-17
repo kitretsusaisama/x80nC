@@ -1,1 +1,1 @@
-040804	2025-04-17T15:11:59	perf(core): add retry backoff to client
+040805	2025-04-17T15:53:21	ci(runtime): extract shared serializer
