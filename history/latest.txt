@@ -1,1 +1,1 @@
-040797	2025-04-17T11:24:25	docs(docs): move constants to module
+040798	2025-04-17T11:56:37	ci(ui): guard against empty payload
