@@ -1,0 +1,3 @@
+2025-04-17T15:11:59 perf(core)
+perf(core): add retry backoff to client
+synthetic commit 40804/60000
