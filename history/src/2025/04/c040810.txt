@@ -1,0 +1,3 @@
+2025-04-17T19:58:49 refactor(store)
+refactor(store): guard against empty payload
+synthetic commit 40810/60000

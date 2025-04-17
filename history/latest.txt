@@ -1,1 +1,1 @@
-040809	2025-04-17T19:09:51	ci(api): add missing null check
+040810	2025-04-17T19:58:49	refactor(store): guard against empty payload
