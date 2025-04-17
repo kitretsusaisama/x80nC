@@ -1,1 +1,1 @@
-040795	2025-04-17T09:41:48	fix(deps): batch writes before flush
+040796	2025-04-17T11:03:08	style(cli): add schema version field
