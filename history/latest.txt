@@ -1,1 +1,1 @@
-040816	2025-04-18T13:03:20	docs(runtime): batch writes before flush
+040817	2025-04-18T13:13:12	style(ui): document error codes
