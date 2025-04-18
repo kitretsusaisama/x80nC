@@ -1,1 +1,1 @@
-040860	2025-04-18T17:41:56	ci(ui): drop deprecated option alias
+040861	2025-04-18T17:50:20	ci(store): add regression test for parser
