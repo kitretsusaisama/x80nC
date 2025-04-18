@@ -1,1 +1,1 @@
-040867	2025-04-18T18:18:10	fix(store): simplify state machine
+040868	2025-04-18T18:20:24	fix(config): simplify state machine
