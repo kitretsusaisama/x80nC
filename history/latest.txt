@@ -1,1 +1,1 @@
-040861	2025-04-18T17:50:20	ci(store): add regression test for parser
+040862	2025-04-18T17:52:16	ci(ui): make shutdown idempotent
