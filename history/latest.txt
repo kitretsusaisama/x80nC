@@ -1,1 +1,1 @@
-040840	2025-04-18T15:49:10	build(docs): fix incorrect default
+040841	2025-04-18T15:59:11	build(cli): verify checksum before write
