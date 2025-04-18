@@ -1,1 +1,1 @@
-040830	2025-04-18T14:33:56	fix(ui): collapse duplicate helpers
+040831	2025-04-18T14:44:15	refactor(docs): avoid double close
