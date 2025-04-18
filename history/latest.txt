@@ -1,1 +1,1 @@
-040834	2025-04-18T14:59:53	ci(core): drop deprecated option alias
+040835	2025-04-18T15:08:53	style(build): shorten critical section
