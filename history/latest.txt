@@ -1,1 +1,1 @@
-040859	2025-04-18T17:34:46	style(build): extract shared serializer
+040860	2025-04-18T17:41:56	ci(ui): drop deprecated option alias
