@@ -1,1 +1,1 @@
-040841	2025-04-18T15:59:11	build(cli): verify checksum before write
+040842	2025-04-18T16:02:06	chore(docs): split loader from parser
