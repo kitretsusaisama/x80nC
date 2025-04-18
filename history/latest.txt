@@ -1,1 +1,1 @@
-040848	2025-04-18T16:43:22	fix(cli): replace magic number with constant
+040849	2025-04-18T16:46:14	feat(config): surface parse errors early
