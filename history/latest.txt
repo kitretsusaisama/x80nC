@@ -1,1 +1,1 @@
-040842	2025-04-18T16:02:06	chore(docs): split loader from parser
+040843	2025-04-18T16:04:52	chore(config): replace magic number with constant
