@@ -1,1 +1,1 @@
-040819	2025-04-18T13:27:29	chore(core): pin dependency range
+040820	2025-04-18T13:34:03	refactor(build): move constants to module
