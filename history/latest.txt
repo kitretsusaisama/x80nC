@@ -1,1 +1,1 @@
-040850	2025-04-18T16:46:59	docs(docs): cache resolved config
+040851	2025-04-18T16:53:23	ci(build): extract shared serializer
