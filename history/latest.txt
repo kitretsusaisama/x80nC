@@ -1,1 +1,1 @@
-040876	2025-04-18T19:02:03	ci(cli): extract shared serializer
+040877	2025-04-18T19:02:54	fix(deps): add guard for stale cursor
