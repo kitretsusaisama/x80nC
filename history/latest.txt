@@ -1,1 +1,1 @@
-040828	2025-04-18T14:23:26	perf(deps): make shutdown idempotent
+040829	2025-04-18T14:32:46	chore(deps): add structured log fields
