@@ -1,1 +1,1 @@
-040894	2025-04-19T13:44:04	fix(core): clean up unused imports
+040895	2025-04-19T14:05:37	perf(api): make shutdown idempotent
