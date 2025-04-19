@@ -1,1 +1,1 @@
-040897	2025-04-19T14:51:37	style(config): stabilise ordering of results
+040898	2025-04-19T14:54:05	ci(api): extract shared serializer
