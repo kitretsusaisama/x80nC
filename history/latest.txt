@@ -1,1 +1,1 @@
-040898	2025-04-19T14:54:05	ci(api): extract shared serializer
+040899	2025-04-19T15:07:58	perf(api): surface parse errors early
