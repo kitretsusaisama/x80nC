@@ -1,1 +1,1 @@
-040909	2025-04-19T18:06:12	feat(runtime): verify checksum before write
+040910	2025-04-19T18:19:27	refactor(api): guard against empty payload
