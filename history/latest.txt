@@ -1,1 +1,1 @@
-040901	2025-04-19T15:46:14	build(store): add guard for stale cursor
+040902	2025-04-19T16:25:17	refactor(api): surface parse errors early
