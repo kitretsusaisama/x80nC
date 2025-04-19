@@ -1,1 +1,1 @@
-040902	2025-04-19T16:25:17	refactor(api): surface parse errors early
+040903	2025-04-19T16:36:52	chore(cli): add regression test for parser
