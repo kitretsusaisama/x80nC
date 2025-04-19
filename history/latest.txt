@@ -1,1 +1,1 @@
-040900	2025-04-19T15:42:20	build(docs): remove dead branch
+040901	2025-04-19T15:46:14	build(store): add guard for stale cursor
