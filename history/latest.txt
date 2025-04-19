@@ -1,1 +1,1 @@
-040910	2025-04-19T18:19:27	refactor(api): guard against empty payload
+040911	2025-04-19T18:32:57	feat(ui): add integration fixture
