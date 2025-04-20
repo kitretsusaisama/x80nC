@@ -1,1 +1,1 @@
-040916	2025-04-20T11:34:50	fix(core): extract shared serializer
+040917	2025-04-20T14:23:43	fix(store): pin dependency range
