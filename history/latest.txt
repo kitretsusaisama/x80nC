@@ -1,1 +1,1 @@
-040926	2025-04-21T12:25:49	feat(docs): avoid double close
+040927	2025-04-21T12:50:33	refactor(ui): avoid double close
