@@ -1,1 +1,1 @@
-040943	2025-04-21T17:05:58	fix(deps): add retry backoff to client
+040944	2025-04-21T17:23:30	chore(config): fix incorrect default
