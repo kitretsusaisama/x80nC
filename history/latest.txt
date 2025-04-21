@@ -1,1 +1,1 @@
-040937	2025-04-21T15:27:01	perf(deps): simplify state machine
+040938	2025-04-21T15:49:55	fix(deps): replace magic number with constant
