@@ -1,1 +1,1 @@
-040946	2025-04-21T18:06:48	feat(core): normalise unicode input
+040947	2025-04-21T18:33:50	perf(docs): bound queue growth
