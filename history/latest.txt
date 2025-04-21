@@ -1,1 +1,1 @@
-040922	2025-04-21T11:55:43	build(api): fix race in init order
+040923	2025-04-21T11:57:26	chore(ui): pin dependency range
