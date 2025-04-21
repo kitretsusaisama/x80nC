@@ -1,0 +1,3 @@
+2025-04-21T13:15:24 fix(ui)
+fix(ui): surface parse errors early
+synthetic commit 40929/60000
