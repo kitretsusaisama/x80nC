@@ -1,0 +1,3 @@
+2025-04-21T18:43:59 ci(core)
+ci(core): move constants to module
+synthetic commit 40948/60000

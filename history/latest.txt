@@ -1,1 +1,1 @@
-040947	2025-04-21T18:33:50	perf(docs): bound queue growth
+040948	2025-04-21T18:43:59	ci(core): move constants to module
