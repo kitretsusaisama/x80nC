@@ -1,1 +1,1 @@
-040924	2025-04-21T11:59:47	test(store): verify checksum before write
+040925	2025-04-21T12:07:10	build(core): guard against empty payload
