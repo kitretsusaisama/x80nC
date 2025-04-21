@@ -1,1 +1,1 @@
-040944	2025-04-21T17:23:30	chore(config): fix incorrect default
+040945	2025-04-21T17:49:31	build(core): guard against empty payload
