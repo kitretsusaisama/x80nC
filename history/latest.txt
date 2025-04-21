@@ -1,1 +1,1 @@
-040938	2025-04-21T15:49:55	fix(deps): replace magic number with constant
+040939	2025-04-21T16:06:55	chore(build): add missing null check
