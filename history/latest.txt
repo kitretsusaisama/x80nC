@@ -1,1 +1,1 @@
-040936	2025-04-21T15:05:39	chore(ui): fix incorrect default
+040937	2025-04-21T15:27:01	perf(deps): simplify state machine
