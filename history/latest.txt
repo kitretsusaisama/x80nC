@@ -1,1 +1,1 @@
-040930	2025-04-21T13:37:37	fix(core): add structured log fields
+040931	2025-04-21T13:51:04	fix(docs): simplify state machine
