@@ -1,1 +1,1 @@
-040923	2025-04-21T11:57:26	chore(ui): pin dependency range
+040924	2025-04-21T11:59:47	test(store): verify checksum before write
