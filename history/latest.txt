@@ -1,1 +1,1 @@
-040954	2025-04-21T20:08:57	chore(store): add schema version field
+040955	2025-04-21T20:12:59	docs(core): batch writes before flush
