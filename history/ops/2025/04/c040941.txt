@@ -1,0 +1,3 @@
+2025-04-21T16:22:05 ci(docs)
+ci(docs): make shutdown idempotent
+synthetic commit 40941/60000
