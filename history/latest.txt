@@ -1,1 +1,1 @@
-040964	2025-04-22T15:02:36	fix(build): bound queue growth
+040965	2025-04-22T15:57:14	feat(core): extract shared serializer
