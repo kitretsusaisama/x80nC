@@ -1,1 +1,1 @@
-040974	2025-04-22T20:08:53	test(build): reduce allocation in hot loop
+040975	2025-04-22T21:11:57	perf(deps): split loader from parser
