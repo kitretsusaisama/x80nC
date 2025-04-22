@@ -1,1 +1,1 @@
-040970	2025-04-22T18:42:07	style(runtime): tighten input validation
+040971	2025-04-22T18:49:02	feat(cli): add structured log fields
