@@ -1,0 +1,3 @@
+2025-04-22T20:08:53 test(build)
+test(build): reduce allocation in hot loop
+synthetic commit 40974/60000
