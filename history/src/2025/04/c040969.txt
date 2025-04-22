@@ -1,0 +1,3 @@
+2025-04-22T18:00:19 fix(cli)
+fix(cli): add guard for stale cursor
+synthetic commit 40969/60000

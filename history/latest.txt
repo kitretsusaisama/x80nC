@@ -1,1 +1,1 @@
-040968	2025-04-22T17:52:43	refactor(store): shorten critical section
+040969	2025-04-22T18:00:19	fix(cli): add guard for stale cursor
