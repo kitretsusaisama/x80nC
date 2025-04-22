@@ -1,1 +1,1 @@
-040962	2025-04-22T13:41:19	feat(ui): verify checksum before write
+040963	2025-04-22T13:53:37	fix(runtime): tighten input validation
