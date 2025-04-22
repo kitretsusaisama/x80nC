@@ -1,1 +1,1 @@
-040965	2025-04-22T15:57:14	feat(core): extract shared serializer
+040966	2025-04-22T16:20:55	docs(docs): add schema version field
