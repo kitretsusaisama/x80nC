@@ -1,1 +1,1 @@
-040960	2025-04-22T13:19:06	build(config): add timeout to outbound call
+040961	2025-04-22T13:35:04	docs(build): surface parse errors early
