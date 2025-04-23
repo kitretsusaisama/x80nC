@@ -1,1 +1,1 @@
-040995	2025-04-23T18:40:55	docs(store): add schema version field
+040996	2025-04-23T19:12:58	chore(store): extract shared serializer
