@@ -1,1 +1,1 @@
-040976	2025-04-23T11:10:20	test(deps): harden path normalisation
+040977	2025-04-23T11:42:39	fix(api): avoid double close
