@@ -1,1 +1,1 @@
-040986	2025-04-23T14:47:54	docs(ui): add retry backoff to client
+040987	2025-04-23T15:30:34	feat(config): add schema version field
