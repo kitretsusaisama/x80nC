@@ -1,1 +1,1 @@
-040991	2025-04-23T16:45:25	fix(config): make shutdown idempotent
+040992	2025-04-23T17:22:21	feat(runtime): add guard for stale cursor
