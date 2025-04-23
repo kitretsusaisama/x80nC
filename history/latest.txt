@@ -1,1 +1,1 @@
-040996	2025-04-23T19:12:58	chore(store): extract shared serializer
+040997	2025-04-23T19:30:47	style(core): remove dead branch
