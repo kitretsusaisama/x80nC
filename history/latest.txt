@@ -1,1 +1,1 @@
-040993	2025-04-23T17:55:24	ci(cli): tighten input validation
+040994	2025-04-23T18:12:09	feat(core): guard against empty payload
