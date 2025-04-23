@@ -1,1 +1,1 @@
-040979	2025-04-23T12:22:23	chore(api): add structured log fields
+040980	2025-04-23T12:50:23	feat(docs): add regression test for parser
