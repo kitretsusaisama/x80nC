@@ -1,1 +1,1 @@
-040985	2025-04-23T14:30:00	style(core): add timeout to outbound call
+040986	2025-04-23T14:47:54	docs(ui): add retry backoff to client
