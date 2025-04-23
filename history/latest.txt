@@ -1,1 +1,1 @@
-040998	2025-04-23T19:55:28	fix(docs): harden path normalisation
+040999	2025-04-23T19:56:13	test(cli): shorten critical section
