@@ -1,1 +1,1 @@
-040992	2025-04-23T17:22:21	feat(runtime): add guard for stale cursor
+040993	2025-04-23T17:55:24	ci(cli): tighten input validation
