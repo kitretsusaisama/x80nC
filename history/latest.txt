@@ -1,1 +1,1 @@
-041007	2025-04-24T14:49:05	build(docs): drop deprecated option alias
+041008	2025-04-24T14:54:49	perf(build): verify checksum before write
