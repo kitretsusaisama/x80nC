@@ -1,1 +1,1 @@
-041018	2025-04-24T17:34:21	docs(build): collapse duplicate helpers
+041019	2025-04-24T17:41:19	style(api): extract shared serializer
