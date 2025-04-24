@@ -1,1 +1,1 @@
-041014	2025-04-24T16:32:27	refactor(cli): simplify state machine
+041015	2025-04-24T16:51:30	test(deps): align naming with spec
