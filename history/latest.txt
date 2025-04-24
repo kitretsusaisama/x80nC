@@ -1,1 +1,1 @@
-041008	2025-04-24T14:54:49	perf(build): verify checksum before write
+041009	2025-04-24T14:59:52	build(config): guard against empty payload
