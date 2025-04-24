@@ -1,1 +1,1 @@
-041013	2025-04-24T16:25:12	ci(config): shorten critical section
+041014	2025-04-24T16:32:27	refactor(cli): simplify state machine
