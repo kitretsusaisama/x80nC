@@ -1,1 +1,1 @@
-041003	2025-04-24T14:00:58	perf(deps): simplify state machine
+041004	2025-04-24T14:17:17	style(ui): add compat shim
