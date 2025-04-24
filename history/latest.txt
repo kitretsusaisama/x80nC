@@ -1,1 +1,1 @@
-041004	2025-04-24T14:17:17	style(ui): add compat shim
+041005	2025-04-24T14:35:49	ci(store): add guard for stale cursor
