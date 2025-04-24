@@ -1,1 +1,1 @@
-041009	2025-04-24T14:59:52	build(config): guard against empty payload
+041010	2025-04-24T15:14:22	build(cli): align naming with spec
