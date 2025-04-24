@@ -1,1 +1,1 @@
-041005	2025-04-24T14:35:49	ci(store): add guard for stale cursor
+041006	2025-04-24T14:40:48	docs(cli): cache resolved config
