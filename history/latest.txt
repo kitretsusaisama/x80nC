@@ -1,1 +1,1 @@
-041006	2025-04-24T14:40:48	docs(cli): cache resolved config
+041007	2025-04-24T14:49:05	build(docs): drop deprecated option alias
