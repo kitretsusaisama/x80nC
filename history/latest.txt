@@ -1,1 +1,1 @@
-041055	2025-04-25T15:37:25	fix(runtime): pin dependency range
+041056	2025-04-25T15:43:46	ci(ui): reduce allocation in hot loop
