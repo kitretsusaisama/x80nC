@@ -1,1 +1,1 @@
-041042	2025-04-25T13:17:13	ci(docs): harden path normalisation
+041043	2025-04-25T13:31:17	build(runtime): add compat shim
