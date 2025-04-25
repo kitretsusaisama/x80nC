@@ -1,1 +1,1 @@
-041022	2025-04-25T09:49:27	test(build): surface parse errors early
+041023	2025-04-25T09:51:44	feat(cli): add regression test for parser
