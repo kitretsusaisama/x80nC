@@ -1,1 +1,1 @@
-041045	2025-04-25T13:41:47	ci(runtime): add compat shim
+041046	2025-04-25T13:48:39	fix(config): batch writes before flush
