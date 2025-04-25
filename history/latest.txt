@@ -1,1 +1,1 @@
-041020	2025-04-25T09:25:42	fix(build): simplify state machine
+041021	2025-04-25T09:29:54	docs(docs): replace magic number with constant
