@@ -1,1 +1,1 @@
-041053	2025-04-25T15:13:17	feat(docs): normalise unicode input
+041054	2025-04-25T15:20:59	perf(docs): surface parse errors early
