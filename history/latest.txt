@@ -1,1 +1,1 @@
-041062	2025-04-25T16:45:32	style(ui): add integration fixture
+041063	2025-04-25T16:51:45	chore(deps): batch writes before flush
