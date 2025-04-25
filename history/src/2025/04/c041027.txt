@@ -1,0 +1,3 @@
+2025-04-25T10:26:04 perf(runtime)
+perf(runtime): split loader from parser
+synthetic commit 41027/60000
