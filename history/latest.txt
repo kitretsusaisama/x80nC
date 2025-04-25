@@ -1,1 +1,1 @@
-041056	2025-04-25T15:43:46	ci(ui): reduce allocation in hot loop
+041057	2025-04-25T15:44:41	build(cli): replace magic number with constant
