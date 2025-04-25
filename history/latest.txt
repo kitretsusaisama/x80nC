@@ -1,1 +1,1 @@
-041048	2025-04-25T14:06:55	fix(ui): align naming with spec
+041049	2025-04-25T14:15:06	fix(cli): fix race in init order
