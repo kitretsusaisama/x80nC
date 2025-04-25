@@ -1,1 +1,1 @@
-041031	2025-04-25T11:28:40	style(config): avoid double close
+041032	2025-04-25T11:43:44	ci(api): guard against empty payload
