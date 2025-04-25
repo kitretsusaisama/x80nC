@@ -1,1 +1,1 @@
-041019	2025-04-24T17:41:19	style(api): extract shared serializer
+041020	2025-04-25T09:25:42	fix(build): simplify state machine
