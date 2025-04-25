@@ -1,0 +1,3 @@
+2025-04-25T12:13:26 perf(config)
+perf(config): add guard for stale cursor
+synthetic commit 41035/60000
