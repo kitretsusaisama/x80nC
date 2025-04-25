@@ -1,1 +1,1 @@
-041073	2025-04-25T18:26:03	perf(api): add guard for stale cursor
+041074	2025-04-25T18:44:22	chore(runtime): make shutdown idempotent
