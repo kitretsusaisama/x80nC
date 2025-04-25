@@ -1,1 +1,1 @@
-041050	2025-04-25T14:34:08	build(cli): verify checksum before write
+041051	2025-04-25T14:39:36	ci(cli): normalise unicode input
