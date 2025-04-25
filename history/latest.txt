@@ -1,1 +1,1 @@
-041029	2025-04-25T10:57:59	refactor(config): tighten input validation
+041030	2025-04-25T11:10:58	perf(build): batch writes before flush
