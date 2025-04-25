@@ -1,1 +1,1 @@
-041021	2025-04-25T09:29:54	docs(docs): replace magic number with constant
+041022	2025-04-25T09:49:27	test(build): surface parse errors early
