@@ -1,1 +1,1 @@
-041057	2025-04-25T15:44:41	build(cli): replace magic number with constant
+041058	2025-04-25T15:49:44	perf(docs): document error codes
