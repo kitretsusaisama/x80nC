@@ -1,1 +1,1 @@
-041054	2025-04-25T15:20:59	perf(docs): surface parse errors early
+041055	2025-04-25T15:37:25	fix(runtime): pin dependency range
