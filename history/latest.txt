@@ -1,1 +1,1 @@
-041049	2025-04-25T14:15:06	fix(cli): fix race in init order
+041050	2025-04-25T14:34:08	build(cli): verify checksum before write
