@@ -1,1 +1,1 @@
-041066	2025-04-25T17:16:17	fix(runtime): fix incorrect default
+041067	2025-04-25T17:35:29	fix(deps): add guard for stale cursor
