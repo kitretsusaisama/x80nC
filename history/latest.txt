@@ -1,1 +1,1 @@
-041067	2025-04-25T17:35:29	fix(deps): add guard for stale cursor
+041068	2025-04-25T17:51:46	style(ui): verify checksum before write
