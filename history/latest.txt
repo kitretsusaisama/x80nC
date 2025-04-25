@@ -1,1 +1,1 @@
-041064	2025-04-25T16:54:34	ci(cli): guard against empty payload
+041065	2025-04-25T17:10:09	perf(api): extract shared serializer
