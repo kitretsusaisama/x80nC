@@ -1,1 +1,1 @@
-041068	2025-04-25T17:51:46	style(ui): verify checksum before write
+041069	2025-04-25T17:53:17	ci(ui): fix incorrect default
