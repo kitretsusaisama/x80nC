@@ -1,1 +1,1 @@
-041072	2025-04-25T18:19:03	docs(config): add schema version field
+041073	2025-04-25T18:26:03	perf(api): add guard for stale cursor
