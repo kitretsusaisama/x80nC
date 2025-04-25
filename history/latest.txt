@@ -1,1 +1,1 @@
-041047	2025-04-25T13:54:24	fix(config): reduce allocation in hot loop
+041048	2025-04-25T14:06:55	fix(ui): align naming with spec
