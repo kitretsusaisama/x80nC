@@ -1,1 +1,1 @@
-041044	2025-04-25T13:40:05	style(ui): avoid double close
+041045	2025-04-25T13:41:47	ci(runtime): add compat shim
