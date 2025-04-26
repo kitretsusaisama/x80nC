@@ -1,1 +1,1 @@
-041096	2025-04-26T15:10:50	style(config): replace magic number with constant
+041097	2025-04-26T15:18:00	fix(docs): tighten input validation
