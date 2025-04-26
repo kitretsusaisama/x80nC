@@ -1,1 +1,1 @@
-041081	2025-04-26T11:24:45	docs(build): pin dependency range
+041082	2025-04-26T11:38:13	fix(cli): fix off-by-one in pagination
