@@ -1,1 +1,1 @@
-041086	2025-04-26T12:30:54	ci(runtime): replace magic number with constant
+041087	2025-04-26T12:49:22	chore(cli): add guard for stale cursor
