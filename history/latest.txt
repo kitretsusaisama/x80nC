@@ -1,1 +1,1 @@
-041077	2025-04-26T10:11:08	fix(cli): avoid double close
+041078	2025-04-26T10:36:52	feat(ui): add compat shim
