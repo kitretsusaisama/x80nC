@@ -1,1 +1,1 @@
-041104	2025-04-26T16:51:17	refactor(ui): extract shared serializer
+041105	2025-04-26T16:56:41	fix(store): add compat shim
