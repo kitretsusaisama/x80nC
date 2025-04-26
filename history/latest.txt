@@ -1,1 +1,1 @@
-041084	2025-04-26T12:20:45	style(store): cache resolved config
+041085	2025-04-26T12:22:50	style(api): add compat shim
