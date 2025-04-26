@@ -1,1 +1,1 @@
-041079	2025-04-26T10:44:52	ci(ui): batch writes before flush
+041080	2025-04-26T11:06:47	refactor(docs): pin dependency range
