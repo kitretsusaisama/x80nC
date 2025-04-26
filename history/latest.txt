@@ -1,1 +1,1 @@
-041111	2025-04-26T18:22:19	fix(deps): add missing null check
+041112	2025-04-26T18:36:17	feat(cli): add retry backoff to client
