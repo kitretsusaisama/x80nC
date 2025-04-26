@@ -1,1 +1,1 @@
-041085	2025-04-26T12:22:50	style(api): add compat shim
+041086	2025-04-26T12:30:54	ci(runtime): replace magic number with constant
