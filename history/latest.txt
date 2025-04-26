@@ -1,1 +1,1 @@
-041095	2025-04-26T14:52:08	style(config): add regression test for parser
+041096	2025-04-26T15:10:50	style(config): replace magic number with constant
