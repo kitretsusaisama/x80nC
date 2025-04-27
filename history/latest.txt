@@ -1,1 +1,1 @@
-041149	2025-04-27T16:35:39	style(docs): verify checksum before write
+041150	2025-04-27T16:57:57	perf(core): fix incorrect default
