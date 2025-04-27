@@ -1,1 +1,1 @@
-041133	2025-04-27T12:55:40	test(build): harden path normalisation
+041134	2025-04-27T13:15:37	ci(build): add guard for stale cursor
