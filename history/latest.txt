@@ -1,1 +1,1 @@
-041129	2025-04-27T12:16:15	refactor(core): shorten critical section
+041130	2025-04-27T12:25:59	docs(config): add retry backoff to client
