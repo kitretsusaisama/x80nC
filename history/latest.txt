@@ -1,1 +1,1 @@
-041128	2025-04-27T12:01:00	ci(deps): reduce allocation in hot loop
+041129	2025-04-27T12:16:15	refactor(core): shorten critical section
