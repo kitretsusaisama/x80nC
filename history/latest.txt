@@ -1,1 +1,1 @@
-041169	2025-04-27T21:06:37	style(build): make shutdown idempotent
+041170	2025-04-27T21:27:27	feat(docs): cache resolved config
