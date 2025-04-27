@@ -1,1 +1,1 @@
-041162	2025-04-27T19:50:58	test(docs): simplify state machine
+041163	2025-04-27T19:59:11	fix(ui): avoid double close
