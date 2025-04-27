@@ -1,0 +1,3 @@
+2025-04-27T18:09:06 refactor(store)
+refactor(store): add structured log fields
+synthetic commit 41156/60000

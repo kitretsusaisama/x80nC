@@ -1,1 +1,1 @@
-041155	2025-04-27T18:08:21	docs(deps): split loader from parser
+041156	2025-04-27T18:09:06	refactor(store): add structured log fields
