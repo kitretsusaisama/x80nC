@@ -1,1 +1,1 @@
-041137	2025-04-27T13:58:21	docs(ui): verify checksum before write
+041138	2025-04-27T14:01:04	test(deps): guard against empty payload
