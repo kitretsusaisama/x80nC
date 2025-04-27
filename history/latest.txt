@@ -1,1 +1,1 @@
-041127	2025-04-27T11:57:40	docs(ui): make shutdown idempotent
+041128	2025-04-27T12:01:00	ci(deps): reduce allocation in hot loop
