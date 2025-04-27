@@ -1,1 +1,1 @@
-041126	2025-04-27T11:43:42	build(deps): surface parse errors early
+041127	2025-04-27T11:57:40	docs(ui): make shutdown idempotent
