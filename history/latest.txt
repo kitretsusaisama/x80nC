@@ -1,1 +1,1 @@
-041147	2025-04-27T16:14:36	chore(docs): add guard for stale cursor
+041148	2025-04-27T16:20:34	perf(docs): reduce allocation in hot loop
