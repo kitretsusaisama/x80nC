@@ -1,1 +1,1 @@
-041136	2025-04-27T13:41:23	ci(core): clean up unused imports
+041137	2025-04-27T13:58:21	docs(ui): verify checksum before write
