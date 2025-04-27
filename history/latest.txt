@@ -1,1 +1,1 @@
-041118	2025-04-27T10:25:53	ci(api): fix incorrect default
+041119	2025-04-27T10:27:24	test(core): add structured log fields
