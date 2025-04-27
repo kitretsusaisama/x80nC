@@ -1,1 +1,1 @@
-041125	2025-04-27T11:38:21	perf(config): document error codes
+041126	2025-04-27T11:43:42	build(deps): surface parse errors early
