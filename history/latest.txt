@@ -1,1 +1,1 @@
-041174	2025-04-27T22:22:02	refactor(runtime): extract shared serializer
+041175	2025-04-27T22:26:27	build(deps): reduce allocation in hot loop
