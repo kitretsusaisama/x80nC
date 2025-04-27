@@ -1,1 +1,1 @@
-041115	2025-04-27T09:56:43	refactor(build): verify checksum before write
+041116	2025-04-27T10:04:43	build(core): add timeout to outbound call
