@@ -1,1 +1,1 @@
-041140	2025-04-27T14:38:01	chore(api): add missing null check
+041141	2025-04-27T14:56:29	ci(build): surface parse errors early
