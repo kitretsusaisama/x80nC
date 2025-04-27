@@ -1,1 +1,1 @@
-041173	2025-04-27T21:58:53	test(build): collapse duplicate helpers
+041174	2025-04-27T22:22:02	refactor(runtime): extract shared serializer
