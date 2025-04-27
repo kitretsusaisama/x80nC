@@ -1,1 +1,1 @@
-041151	2025-04-27T17:15:45	chore(build): pin dependency range
+041152	2025-04-27T17:26:43	refactor(docs): fix off-by-one in pagination
