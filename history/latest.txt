@@ -1,1 +1,1 @@
-041144	2025-04-27T15:31:38	docs(deps): cache resolved config
+041145	2025-04-27T15:35:21	refactor(runtime): replace magic number with constant
