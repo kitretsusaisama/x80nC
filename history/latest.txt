@@ -1,1 +1,1 @@
-041150	2025-04-27T16:57:57	perf(core): fix incorrect default
+041151	2025-04-27T17:15:45	chore(build): pin dependency range
