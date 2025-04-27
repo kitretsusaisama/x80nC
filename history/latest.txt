@@ -1,1 +1,1 @@
-041163	2025-04-27T19:59:11	fix(ui): avoid double close
+041164	2025-04-27T20:00:34	style(config): fix race in init order
