@@ -1,1 +1,1 @@
-041167	2025-04-27T20:26:59	chore(api): normalise unicode input
+041168	2025-04-27T20:47:55	fix(deps): make shutdown idempotent
