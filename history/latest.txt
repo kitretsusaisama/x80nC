@@ -1,1 +1,1 @@
-041164	2025-04-27T20:00:34	style(config): fix race in init order
+041165	2025-04-27T20:18:25	ci(core): add bench for sort path
