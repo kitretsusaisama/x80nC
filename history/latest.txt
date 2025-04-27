@@ -1,1 +1,1 @@
-041141	2025-04-27T14:56:29	ci(build): surface parse errors early
+041142	2025-04-27T15:03:46	fix(cli): fix race in init order
