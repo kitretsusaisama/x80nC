@@ -1,1 +1,1 @@
-041175	2025-04-27T22:26:27	build(deps): reduce allocation in hot loop
+041176	2025-04-27T22:39:20	chore(ui): add missing null check
