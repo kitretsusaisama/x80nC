@@ -1,1 +1,1 @@
-041187	2025-04-28T14:57:30	perf(store): guard against empty payload
+041188	2025-04-28T15:22:59	test(docs): add guard for stale cursor
