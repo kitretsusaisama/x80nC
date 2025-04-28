@@ -1,1 +1,1 @@
-041192	2025-04-28T16:28:36	perf(core): simplify state machine
+041193	2025-04-28T16:46:32	build(store): add schema version field
