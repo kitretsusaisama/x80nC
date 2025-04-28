@@ -1,1 +1,1 @@
-041194	2025-04-28T17:06:59	docs(deps): add integration fixture
+041195	2025-04-28T17:23:57	fix(config): tighten input validation
