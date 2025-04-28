@@ -1,1 +1,1 @@
-041198	2025-04-28T18:10:15	docs(store): drop deprecated option alias
+041199	2025-04-28T18:20:23	style(build): fix race in init order
