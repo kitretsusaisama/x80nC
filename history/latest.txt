@@ -1,1 +1,1 @@
-041188	2025-04-28T15:22:59	test(docs): add guard for stale cursor
+041189	2025-04-28T15:46:07	refactor(api): document error codes
