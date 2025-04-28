@@ -1,1 +1,1 @@
-041186	2025-04-28T14:53:48	feat(deps): remove dead branch
+041187	2025-04-28T14:57:30	perf(store): guard against empty payload
