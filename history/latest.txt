@@ -1,1 +1,1 @@
-041180	2025-04-28T13:33:26	feat(ui): simplify state machine
+041181	2025-04-28T13:38:27	docs(deps): harden path normalisation
