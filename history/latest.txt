@@ -1,1 +1,1 @@
-041179	2025-04-28T13:27:03	chore(core): tighten input validation
+041180	2025-04-28T13:33:26	feat(ui): simplify state machine
