@@ -1,1 +1,1 @@
-041189	2025-04-28T15:46:07	refactor(api): document error codes
+041190	2025-04-28T16:10:23	perf(core): tighten input validation
