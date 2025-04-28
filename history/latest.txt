@@ -1,1 +1,1 @@
-041200	2025-04-28T18:29:24	ci(ui): verify checksum before write
+041201	2025-04-28T18:47:57	feat(deps): verify checksum before write
