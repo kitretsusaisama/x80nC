@@ -1,1 +1,1 @@
-041201	2025-04-28T18:47:57	feat(deps): verify checksum before write
+041202	2025-04-29T10:51:38	refactor(ui): replace magic number with constant
