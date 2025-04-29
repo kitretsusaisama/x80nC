@@ -1,1 +1,1 @@
-041208	2025-04-29T17:49:54	build(cli): bound queue growth
+041209	2025-04-29T20:18:08	feat(core): add regression test for parser

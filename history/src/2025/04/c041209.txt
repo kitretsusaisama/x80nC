@@ -1,0 +1,3 @@
+2025-04-29T20:18:08 feat(core)
+feat(core): add regression test for parser
+synthetic commit 41209/60000
