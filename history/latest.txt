@@ -1,1 +1,1 @@
-041202	2025-04-29T10:51:38	refactor(ui): replace magic number with constant
+041203	2025-04-29T11:51:11	docs(cli): add missing null check
