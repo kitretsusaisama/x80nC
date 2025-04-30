@@ -1,1 +1,1 @@
-041220	2025-04-30T16:03:16	style(build): add bench for sort path
+041221	2025-04-30T16:10:28	refactor(config): drop deprecated option alias
