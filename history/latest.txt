@@ -1,1 +1,1 @@
-041225	2025-04-30T17:56:56	chore(core): make shutdown idempotent
+041226	2025-04-30T18:11:36	style(api): avoid double close
