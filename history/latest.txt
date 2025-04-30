@@ -1,1 +1,1 @@
-041226	2025-04-30T18:11:36	style(api): avoid double close
+041227	2025-04-30T18:48:11	test(api): add missing null check
