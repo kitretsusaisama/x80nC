@@ -1,1 +1,1 @@
-041222	2025-04-30T16:44:02	docs(ui): normalise unicode input
+041223	2025-04-30T17:20:59	style(api): avoid double close
