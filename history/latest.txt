@@ -1,1 +1,1 @@
-041231	2025-04-30T19:56:58	build(store): shorten critical section
+041232	2025-04-30T20:10:07	refactor(config): document error codes
