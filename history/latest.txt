@@ -1,1 +1,1 @@
-041230	2025-04-30T19:52:25	style(api): collapse duplicate helpers
+041231	2025-04-30T19:56:58	build(store): shorten critical section
