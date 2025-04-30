@@ -1,1 +1,1 @@
-041214	2025-04-30T14:25:07	refactor(store): fix incorrect default
+041215	2025-04-30T14:32:29	build(api): add missing null check
