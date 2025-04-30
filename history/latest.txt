@@ -1,1 +1,1 @@
-041224	2025-04-30T17:50:58	refactor(cli): cache resolved config
+041225	2025-04-30T17:56:56	chore(core): make shutdown idempotent
