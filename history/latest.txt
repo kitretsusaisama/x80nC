@@ -1,1 +1,1 @@
-041229	2025-04-30T19:32:05	refactor(deps): replace magic number with constant
+041230	2025-04-30T19:52:25	style(api): collapse duplicate helpers
