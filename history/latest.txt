@@ -1,1 +1,1 @@
-041260	2025-05-01T21:44:50	ci(runtime): extract shared serializer
+041261	2025-05-01T22:23:23	test(config): replace magic number with constant
