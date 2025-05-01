@@ -1,1 +1,1 @@
-041250	2025-05-01T18:41:45	refactor(config): add compat shim
+041251	2025-05-01T18:55:25	fix(ui): normalise unicode input
