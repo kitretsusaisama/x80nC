@@ -1,1 +1,1 @@
-041235	2025-05-01T11:52:45	docs(deps): document migration steps
+041236	2025-05-01T12:38:22	ci(deps): add regression test for parser
