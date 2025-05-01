@@ -1,1 +1,1 @@
-041238	2025-05-01T13:23:42	ci(store): add compat shim
+041239	2025-05-01T14:04:27	style(core): harden path normalisation
