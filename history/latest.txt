@@ -1,1 +1,1 @@
-041242	2025-05-01T15:45:03	test(deps): batch writes before flush
+041243	2025-05-01T15:51:12	perf(runtime): normalise unicode input
