@@ -1,1 +1,1 @@
-041237	2025-05-01T13:20:29	fix(build): reduce allocation in hot loop
+041238	2025-05-01T13:23:42	ci(store): add compat shim
