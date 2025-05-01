@@ -1,1 +1,1 @@
-041257	2025-05-01T20:58:28	build(runtime): split loader from parser
+041258	2025-05-01T21:13:58	ci(docs): verify checksum before write
