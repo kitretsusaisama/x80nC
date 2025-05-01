@@ -1,1 +1,1 @@
-041258	2025-05-01T21:13:58	ci(docs): verify checksum before write
+041259	2025-05-01T21:24:19	build(core): fix race in init order
