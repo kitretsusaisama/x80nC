@@ -1,1 +1,1 @@
-041253	2025-05-01T19:31:19	test(api): fix off-by-one in pagination
+041254	2025-05-01T19:34:06	feat(core): add compat shim
