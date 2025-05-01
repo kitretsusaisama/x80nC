@@ -1,1 +1,1 @@
-041236	2025-05-01T12:38:22	ci(deps): add regression test for parser
+041237	2025-05-01T13:20:29	fix(build): reduce allocation in hot loop
