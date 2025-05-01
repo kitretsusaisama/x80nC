@@ -1,1 +1,1 @@
-041249	2025-05-01T18:03:07	feat(ui): drop deprecated option alias
+041250	2025-05-01T18:41:45	refactor(config): add compat shim
