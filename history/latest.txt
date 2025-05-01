@@ -1,1 +1,1 @@
-041259	2025-05-01T21:24:19	build(core): fix race in init order
+041260	2025-05-01T21:44:50	ci(runtime): extract shared serializer
