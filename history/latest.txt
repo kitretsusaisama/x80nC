@@ -1,1 +1,1 @@
-041248	2025-05-01T17:45:41	refactor(docs): bound queue growth
+041249	2025-05-01T18:03:07	feat(ui): drop deprecated option alias
