@@ -1,1 +1,1 @@
-041261	2025-05-01T22:23:23	test(config): replace magic number with constant
+041262	2025-05-02T10:46:08	ci(deps): drop deprecated option alias
