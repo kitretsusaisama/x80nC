@@ -1,1 +1,1 @@
-041268	2025-05-02T12:00:03	docs(docs): add regression test for parser
+041269	2025-05-02T12:18:21	perf(api): guard against empty payload
