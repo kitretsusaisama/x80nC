@@ -1,1 +1,1 @@
-041292	2025-05-02T17:23:17	test(store): split loader from parser
+041293	2025-05-02T17:32:32	chore(config): simplify state machine
