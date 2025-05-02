@@ -1,1 +1,1 @@
-041291	2025-05-02T17:00:42	docs(build): batch writes before flush
+041292	2025-05-02T17:23:17	test(store): split loader from parser
