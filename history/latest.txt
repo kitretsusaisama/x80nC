@@ -1,1 +1,1 @@
-041277	2025-05-02T13:29:11	test(store): simplify state machine
+041278	2025-05-02T13:42:19	style(store): add timeout to outbound call
