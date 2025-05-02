@@ -1,1 +1,1 @@
-041266	2025-05-02T11:30:40	docs(config): batch writes before flush
+041267	2025-05-02T11:47:37	style(deps): reduce allocation in hot loop
