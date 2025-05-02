@@ -1,1 +1,1 @@
-041283	2025-05-02T14:56:34	chore(cli): tighten input validation
+041284	2025-05-02T15:14:46	style(cli): simplify state machine
