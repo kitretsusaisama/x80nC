@@ -1,1 +1,1 @@
-041284	2025-05-02T15:14:46	style(cli): simplify state machine
+041285	2025-05-02T15:33:53	docs(runtime): drop deprecated option alias
