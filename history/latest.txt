@@ -1,1 +1,1 @@
-041281	2025-05-02T14:24:19	test(store): add missing null check
+041282	2025-05-02T14:39:45	refactor(api): guard against empty payload
