@@ -1,1 +1,1 @@
-041269	2025-05-02T12:18:21	perf(api): guard against empty payload
+041270	2025-05-02T12:20:32	chore(cli): fix off-by-one in pagination
