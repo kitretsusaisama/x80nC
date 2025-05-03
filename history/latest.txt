@@ -1,1 +1,1 @@
-041318	2025-05-03T21:48:26	refactor(store): add timeout to outbound call
+041319	2025-05-03T22:05:58	refactor(ui): drop deprecated option alias
