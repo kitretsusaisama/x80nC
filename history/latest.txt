@@ -1,1 +1,1 @@
-041305	2025-05-03T15:37:32	fix(api): drop deprecated option alias
+041306	2025-05-03T16:02:03	test(cli): drop deprecated option alias
