@@ -1,1 +1,1 @@
-041315	2025-05-03T20:41:25	chore(cli): make shutdown idempotent
+041316	2025-05-03T21:00:28	ci(config): align naming with spec
