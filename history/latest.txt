@@ -1,1 +1,1 @@
-041297	2025-05-03T10:38:55	ci(core): split loader from parser
+041298	2025-05-03T11:24:10	build(ui): surface parse errors early
