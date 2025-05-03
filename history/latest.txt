@@ -1,1 +1,1 @@
-041304	2025-05-03T14:42:31	chore(store): align naming with spec
+041305	2025-05-03T15:37:32	fix(api): drop deprecated option alias
