@@ -1,1 +1,1 @@
-041300	2025-05-03T12:24:44	ci(ui): reduce allocation in hot loop
+041301	2025-05-03T12:56:15	build(docs): add structured log fields
