@@ -1,1 +1,1 @@
-041306	2025-05-03T16:02:03	test(cli): drop deprecated option alias
+041307	2025-05-03T16:16:05	test(deps): add guard for stale cursor
