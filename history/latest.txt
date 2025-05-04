@@ -1,1 +1,1 @@
-041361	2025-05-04T20:49:40	style(runtime): pin dependency range
+041362	2025-05-04T21:02:03	build(store): make shutdown idempotent
