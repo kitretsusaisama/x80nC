@@ -1,1 +1,1 @@
-041337	2025-05-04T15:21:22	docs(build): make shutdown idempotent
+041338	2025-05-04T15:44:59	fix(deps): pin dependency range
