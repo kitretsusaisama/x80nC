@@ -1,1 +1,1 @@
-041325	2025-05-04T11:58:36	docs(api): align naming with spec
+041326	2025-05-04T12:21:39	refactor(runtime): drop deprecated option alias
