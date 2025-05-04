@@ -1,1 +1,1 @@
-041342	2025-05-04T16:24:53	docs(config): add retry backoff to client
+041343	2025-05-04T16:32:55	build(config): batch writes before flush
