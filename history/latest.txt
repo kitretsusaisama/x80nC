@@ -1,1 +1,1 @@
-041358	2025-05-04T20:19:29	build(store): bound queue growth
+041359	2025-05-04T20:41:11	fix(runtime): add structured log fields
