@@ -1,1 +1,1 @@
-041359	2025-05-04T20:41:11	fix(runtime): add structured log fields
+041360	2025-05-04T20:43:41	chore(cli): verify checksum before write
