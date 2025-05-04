@@ -1,1 +1,1 @@
-041354	2025-05-04T19:12:48	feat(ui): shorten critical section
+041355	2025-05-04T19:24:30	style(core): reduce allocation in hot loop
