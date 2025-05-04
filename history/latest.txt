@@ -1,1 +1,1 @@
-041328	2025-05-04T12:44:38	chore(core): fix off-by-one in pagination
+041329	2025-05-04T12:59:02	docs(store): split loader from parser
