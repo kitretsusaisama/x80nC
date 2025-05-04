@@ -1,1 +1,1 @@
-041331	2025-05-04T13:44:42	fix(deps): add structured log fields
+041332	2025-05-04T13:49:37	chore(store): add compat shim
