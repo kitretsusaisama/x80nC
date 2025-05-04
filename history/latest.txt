@@ -1,1 +1,1 @@
-041334	2025-05-04T14:20:33	refactor(config): add compat shim
+041335	2025-05-04T14:41:29	docs(cli): avoid double close
