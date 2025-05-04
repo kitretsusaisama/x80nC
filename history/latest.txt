@@ -1,1 +1,1 @@
-041360	2025-05-04T20:43:41	chore(cli): verify checksum before write
+041361	2025-05-04T20:49:40	style(runtime): pin dependency range
