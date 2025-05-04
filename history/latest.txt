@@ -1,1 +1,1 @@
-041339	2025-05-04T15:45:44	perf(core): pin dependency range
+041340	2025-05-04T15:51:49	chore(ui): add guard for stale cursor
