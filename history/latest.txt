@@ -1,1 +1,1 @@
-041333	2025-05-04T14:02:01	ci(cli): add integration fixture
+041334	2025-05-04T14:20:33	refactor(config): add compat shim
