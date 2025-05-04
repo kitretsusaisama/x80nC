@@ -1,1 +1,1 @@
-041330	2025-05-04T13:23:05	chore(store): add retry backoff to client
+041331	2025-05-04T13:44:42	fix(deps): add structured log fields
