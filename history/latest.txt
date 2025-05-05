@@ -1,1 +1,1 @@
-041400	2025-05-05T15:01:14	docs(cli): batch writes before flush
+041401	2025-05-05T15:10:55	build(runtime): surface parse errors early
