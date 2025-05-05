@@ -1,1 +1,1 @@
-041385	2025-05-05T13:07:33	build(store): guard against empty payload
+041386	2025-05-05T13:13:41	perf(core): batch writes before flush
