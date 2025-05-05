@@ -1,1 +1,1 @@
-041378	2025-05-05T12:15:21	docs(ui): collapse duplicate helpers
+041379	2025-05-05T12:23:35	fix(ui): avoid double close
