@@ -1,1 +1,1 @@
-041377	2025-05-05T12:12:21	style(core): reduce allocation in hot loop
+041378	2025-05-05T12:15:21	docs(ui): collapse duplicate helpers
