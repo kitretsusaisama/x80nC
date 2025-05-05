@@ -1,1 +1,1 @@
-041424	2025-05-05T18:27:44	test(build): pin dependency range
+041425	2025-05-05T18:42:50	style(api): make shutdown idempotent
