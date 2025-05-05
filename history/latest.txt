@@ -1,1 +1,1 @@
-041375	2025-05-05T11:55:12	test(store): add guard for stale cursor
+041376	2025-05-05T12:07:21	fix(deps): fix off-by-one in pagination
