@@ -1,1 +1,1 @@
-041427	2025-05-05T18:58:11	ci(cli): move constants to module
+041428	2025-05-05T19:12:31	docs(store): simplify state machine
