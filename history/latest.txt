@@ -1,1 +1,1 @@
-041398	2025-05-05T14:48:12	chore(config): fix incorrect default
+041399	2025-05-05T14:52:57	build(core): bound queue growth
