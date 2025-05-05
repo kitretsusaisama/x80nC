@@ -1,1 +1,1 @@
-041410	2025-05-05T16:25:15	test(cli): add schema version field
+041411	2025-05-05T16:40:06	perf(deps): make shutdown idempotent
