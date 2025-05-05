@@ -1,1 +1,1 @@
-041383	2025-05-05T12:46:21	build(config): align naming with spec
+041384	2025-05-05T12:57:05	refactor(build): bound queue growth
