@@ -1,1 +1,1 @@
-041437	2025-05-05T20:03:51	fix(ui): pin dependency range
+041438	2025-05-05T20:11:44	ci(api): move constants to module
