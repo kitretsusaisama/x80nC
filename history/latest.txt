@@ -1,1 +1,1 @@
-041370	2025-05-05T11:01:09	perf(docs): add compat shim
+041371	2025-05-05T11:12:54	refactor(core): simplify state machine
