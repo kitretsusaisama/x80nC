@@ -1,1 +1,1 @@
-041380	2025-05-05T12:24:20	refactor(api): extract shared serializer
+041381	2025-05-05T12:31:18	test(config): document error codes
