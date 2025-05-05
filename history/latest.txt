@@ -1,1 +1,1 @@
-041373	2025-05-05T11:31:55	test(runtime): reduce allocation in hot loop
+041374	2025-05-05T11:41:33	test(config): surface parse errors early
