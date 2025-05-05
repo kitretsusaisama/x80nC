@@ -1,1 +1,1 @@
-041420	2025-05-05T17:53:53	feat(store): harden path normalisation
+041421	2025-05-05T18:00:15	fix(store): bound queue growth
