@@ -1,1 +1,1 @@
-041381	2025-05-05T12:31:18	test(config): document error codes
+041382	2025-05-05T12:41:19	feat(api): batch writes before flush
