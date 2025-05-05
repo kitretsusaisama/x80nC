@@ -1,1 +1,1 @@
-041386	2025-05-05T13:13:41	perf(core): batch writes before flush
+041387	2025-05-05T13:23:16	test(cli): add schema version field
