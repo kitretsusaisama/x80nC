@@ -1,1 +1,1 @@
-041436	2025-05-05T20:02:57	fix(cli): add schema version field
+041437	2025-05-05T20:03:51	fix(ui): pin dependency range
