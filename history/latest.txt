@@ -1,1 +1,1 @@
-041428	2025-05-05T19:12:31	docs(store): simplify state machine
+041429	2025-05-05T19:22:15	build(ui): fix off-by-one in pagination
