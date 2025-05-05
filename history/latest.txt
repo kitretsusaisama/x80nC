@@ -1,1 +1,1 @@
-041372	2025-05-05T11:18:17	style(core): simplify state machine
+041373	2025-05-05T11:31:55	test(runtime): reduce allocation in hot loop
