@@ -1,1 +1,1 @@
-041362	2025-05-04T21:02:03	build(store): make shutdown idempotent
+041363	2025-05-05T10:06:41	ci(ui): add structured log fields
