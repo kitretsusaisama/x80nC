@@ -1,1 +1,1 @@
-041399	2025-05-05T14:52:57	build(core): bound queue growth
+041400	2025-05-05T15:01:14	docs(cli): batch writes before flush
