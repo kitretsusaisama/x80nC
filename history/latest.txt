@@ -1,1 +1,1 @@
-041374	2025-05-05T11:41:33	test(config): surface parse errors early
+041375	2025-05-05T11:55:12	test(store): add guard for stale cursor
