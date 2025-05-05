@@ -1,1 +1,1 @@
-041418	2025-05-05T17:35:21	docs(core): remove dead branch
+041419	2025-05-05T17:45:36	perf(core): fix race in init order
