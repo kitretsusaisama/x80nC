@@ -1,1 +1,1 @@
-041416	2025-05-05T17:12:25	perf(runtime): bound queue growth
+041417	2025-05-05T17:25:33	docs(cli): shorten critical section
