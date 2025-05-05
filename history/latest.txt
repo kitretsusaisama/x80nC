@@ -1,1 +1,1 @@
-041390	2025-05-05T13:45:02	build(ui): add retry backoff to client
+041391	2025-05-05T13:46:36	feat(deps): bound queue growth
