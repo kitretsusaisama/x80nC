@@ -1,1 +1,1 @@
-041435	2025-05-05T20:01:25	ci(core): replace magic number with constant
+041436	2025-05-05T20:02:57	fix(cli): add schema version field
