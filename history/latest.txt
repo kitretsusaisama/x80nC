@@ -1,1 +1,1 @@
-041396	2025-05-05T14:32:05	build(runtime): add compat shim
+041397	2025-05-05T14:42:24	test(config): replace magic number with constant
