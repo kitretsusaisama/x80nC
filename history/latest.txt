@@ -1,1 +1,1 @@
-041411	2025-05-05T16:40:06	perf(deps): make shutdown idempotent
+041412	2025-05-05T16:43:34	chore(core): simplify state machine
