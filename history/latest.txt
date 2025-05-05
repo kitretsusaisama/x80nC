@@ -1,1 +1,1 @@
-041384	2025-05-05T12:57:05	refactor(build): bound queue growth
+041385	2025-05-05T13:07:33	build(store): guard against empty payload
