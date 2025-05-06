@@ -1,1 +1,1 @@
-041447	2025-05-06T14:43:42	feat(build): document migration steps
+041448	2025-05-06T15:08:04	fix(build): batch writes before flush
