@@ -1,1 +1,1 @@
-041449	2025-05-06T15:23:53	ci(build): cache resolved config
+041450	2025-05-06T16:15:10	fix(core): simplify state machine
