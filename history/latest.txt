@@ -1,1 +1,1 @@
-041450	2025-05-06T16:15:10	fix(core): simplify state machine
+041451	2025-05-06T16:46:21	feat(core): surface parse errors early
