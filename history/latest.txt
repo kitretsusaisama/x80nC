@@ -1,1 +1,1 @@
-041440	2025-05-06T11:46:56	chore(config): shorten critical section
+041441	2025-05-06T12:10:26	fix(deps): guard against empty payload
