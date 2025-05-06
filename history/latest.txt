@@ -1,1 +1,1 @@
-041443	2025-05-06T13:10:45	build(docs): tighten input validation
+041444	2025-05-06T13:17:57	chore(api): add retry backoff to client
