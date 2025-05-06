@@ -1,1 +1,1 @@
-041442	2025-05-06T12:49:55	fix(api): add guard for stale cursor
+041443	2025-05-06T13:10:45	build(docs): tighten input validation
