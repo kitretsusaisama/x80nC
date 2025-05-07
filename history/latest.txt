@@ -1,1 +1,1 @@
-041459	2025-05-07T12:05:04	fix(store): simplify state machine
+041460	2025-05-07T13:23:52	fix(build): bound queue growth
