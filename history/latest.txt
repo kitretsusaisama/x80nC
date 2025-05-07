@@ -1,1 +1,1 @@
-041462	2025-05-07T16:30:03	feat(build): fix off-by-one in pagination
+041463	2025-05-07T17:29:39	chore(cli): extract shared serializer
