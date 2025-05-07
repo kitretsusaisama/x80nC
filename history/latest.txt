@@ -1,1 +1,1 @@
-041463	2025-05-07T17:29:39	chore(cli): extract shared serializer
+041464	2025-05-07T18:49:10	docs(deps): add compat shim
