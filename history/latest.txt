@@ -1,1 +1,1 @@
-041495	2025-05-08T19:49:27	fix(docs): move constants to module
+041496	2025-05-08T20:21:17	feat(ui): move constants to module
