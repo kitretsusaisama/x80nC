@@ -1,1 +1,1 @@
-041469	2025-05-08T11:17:14	docs(ui): make shutdown idempotent
+041470	2025-05-08T11:44:00	perf(core): verify checksum before write
