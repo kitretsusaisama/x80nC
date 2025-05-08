@@ -1,1 +1,1 @@
-041499	2025-05-08T21:02:24	perf(cli): shorten critical section
+041500	2025-05-08T21:14:07	fix(runtime): cache resolved config
