@@ -1,1 +1,1 @@
-041484	2025-05-08T15:49:57	ci(runtime): replace magic number with constant
+041485	2025-05-08T16:11:13	style(runtime): add guard for stale cursor
