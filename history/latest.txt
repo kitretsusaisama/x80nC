@@ -1,1 +1,1 @@
-041486	2025-05-08T16:34:49	refactor(deps): document error codes
+041487	2025-05-08T17:04:36	style(ui): add schema version field
