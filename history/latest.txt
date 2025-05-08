@@ -1,1 +1,1 @@
-041467	2025-05-08T10:49:33	chore(config): collapse duplicate helpers
+041468	2025-05-08T11:05:03	feat(build): move constants to module
