@@ -1,1 +1,1 @@
-041493	2025-05-08T18:46:11	refactor(config): verify checksum before write
+041494	2025-05-08T19:18:40	feat(api): normalise unicode input
