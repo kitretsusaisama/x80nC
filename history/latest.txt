@@ -1,1 +1,1 @@
-041489	2025-05-08T17:37:37	perf(ui): document migration steps
+041490	2025-05-08T17:43:02	perf(ui): add retry backoff to client
