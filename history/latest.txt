@@ -1,1 +1,1 @@
-041473	2025-05-08T12:56:41	fix(api): pin dependency range
+041474	2025-05-08T13:28:38	test(cli): simplify state machine
