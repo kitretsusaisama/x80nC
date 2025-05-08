@@ -1,1 +1,1 @@
-041491	2025-05-08T18:02:01	docs(docs): normalise unicode input
+041492	2025-05-08T18:35:31	refactor(runtime): shorten critical section
