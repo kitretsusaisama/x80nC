@@ -1,1 +1,1 @@
-041496	2025-05-08T20:21:17	feat(ui): move constants to module
+041497	2025-05-08T20:30:51	perf(docs): surface parse errors early
