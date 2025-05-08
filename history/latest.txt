@@ -1,1 +1,1 @@
-041483	2025-05-08T15:42:42	style(deps): tighten input validation
+041484	2025-05-08T15:49:57	ci(runtime): replace magic number with constant
