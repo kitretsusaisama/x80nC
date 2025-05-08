@@ -1,1 +1,1 @@
-041465	2025-05-08T10:19:42	ci(cli): make shutdown idempotent
+041466	2025-05-08T10:31:11	refactor(store): extract shared serializer
