@@ -1,1 +1,1 @@
-041498	2025-05-08T20:34:45	docs(core): extract shared serializer
+041499	2025-05-08T21:02:24	perf(cli): shorten critical section
