@@ -1,1 +1,1 @@
-041481	2025-05-08T15:05:37	chore(build): reduce allocation in hot loop
+041482	2025-05-08T15:36:48	refactor(docs): tighten input validation
