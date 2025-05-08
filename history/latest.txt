@@ -1,1 +1,1 @@
-041470	2025-05-08T11:44:00	perf(core): verify checksum before write
+041471	2025-05-08T12:05:12	chore(api): collapse duplicate helpers
