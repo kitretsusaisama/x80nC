@@ -1,1 +1,1 @@
-041466	2025-05-08T10:31:11	refactor(store): extract shared serializer
+041467	2025-05-08T10:49:33	chore(config): collapse duplicate helpers
