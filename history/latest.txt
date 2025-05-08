@@ -1,1 +1,1 @@
-041487	2025-05-08T17:04:36	style(ui): add schema version field
+041488	2025-05-08T17:35:39	refactor(api): bound queue growth
