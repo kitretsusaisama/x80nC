@@ -1,1 +1,1 @@
-041464	2025-05-07T18:49:10	docs(deps): add compat shim
+041465	2025-05-08T10:19:42	ci(cli): make shutdown idempotent
