@@ -1,1 +1,1 @@
-041510	2025-05-09T15:35:51	style(cli): surface parse errors early
+041511	2025-05-09T16:29:58	ci(cli): split loader from parser
