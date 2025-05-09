@@ -1,1 +1,1 @@
-041509	2025-05-09T14:40:05	ci(deps): make shutdown idempotent
+041510	2025-05-09T15:35:51	style(cli): surface parse errors early
