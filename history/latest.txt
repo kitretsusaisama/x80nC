@@ -1,1 +1,1 @@
-041516	2025-05-10T12:48:15	feat(build): simplify state machine
+041517	2025-05-10T12:54:58	build(core): replace magic number with constant
