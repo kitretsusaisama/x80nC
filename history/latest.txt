@@ -1,1 +1,1 @@
-041527	2025-05-10T17:01:36	feat(ui): simplify state machine
+041528	2025-05-10T17:18:18	fix(config): extract shared serializer
