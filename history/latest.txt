@@ -1,1 +1,1 @@
-041524	2025-05-10T15:21:59	test(cli): shorten critical section
+041525	2025-05-10T16:08:26	style(ui): make shutdown idempotent
