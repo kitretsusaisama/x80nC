@@ -1,1 +1,1 @@
-041525	2025-05-10T16:08:26	style(ui): make shutdown idempotent
+041526	2025-05-10T16:47:00	perf(store): cache resolved config
