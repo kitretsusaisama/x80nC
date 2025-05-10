@@ -1,1 +1,1 @@
-041518	2025-05-10T13:34:27	docs(ui): clean up unused imports
+041519	2025-05-10T14:01:14	fix(ui): pin dependency range
