@@ -1,1 +1,1 @@
-041526	2025-05-10T16:47:00	perf(store): cache resolved config
+041527	2025-05-10T17:01:36	feat(ui): simplify state machine
