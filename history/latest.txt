@@ -1,1 +1,1 @@
-041523	2025-05-10T15:14:02	test(build): bound queue growth
+041524	2025-05-10T15:21:59	test(cli): shorten critical section
