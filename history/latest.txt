@@ -1,1 +1,1 @@
-041528	2025-05-10T17:18:18	fix(config): extract shared serializer
+041529	2025-05-10T17:50:48	style(ui): surface parse errors early
