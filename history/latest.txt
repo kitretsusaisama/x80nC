@@ -1,1 +1,1 @@
-041547	2025-05-11T12:49:43	ci(ui): pin dependency range
+041548	2025-05-11T12:57:06	perf(runtime): simplify state machine
