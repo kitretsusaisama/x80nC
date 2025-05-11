@@ -1,1 +1,1 @@
-041574	2025-05-11T16:55:04	feat(core): tighten input validation
+041575	2025-05-11T16:59:58	perf(runtime): document migration steps
