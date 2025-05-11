@@ -1,1 +1,1 @@
-041538	2025-05-11T11:07:06	feat(api): drop deprecated option alias
+041539	2025-05-11T11:18:17	ci(core): add structured log fields
