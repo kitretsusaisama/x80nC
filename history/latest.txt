@@ -1,1 +1,1 @@
-041531	2025-05-10T19:15:49	build(docs): fix incorrect default
+041532	2025-05-11T10:13:49	fix(core): guard against empty payload
