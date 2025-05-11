@@ -1,1 +1,1 @@
-041545	2025-05-11T12:29:33	docs(config): drop deprecated option alias
+041546	2025-05-11T12:41:51	test(core): add guard for stale cursor
