@@ -1,1 +1,1 @@
-041572	2025-05-11T16:33:26	fix(core): verify checksum before write
+041573	2025-05-11T16:41:04	feat(docs): document migration steps
