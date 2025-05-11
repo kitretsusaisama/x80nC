@@ -1,1 +1,1 @@
-041570	2025-05-11T16:17:56	refactor(api): drop deprecated option alias
+041571	2025-05-11T16:24:51	refactor(runtime): normalise unicode input
