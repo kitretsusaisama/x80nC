@@ -1,1 +1,1 @@
-041565	2025-05-11T15:21:34	ci(api): batch writes before flush
+041566	2025-05-11T15:33:46	test(api): move constants to module
