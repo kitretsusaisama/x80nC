@@ -1,1 +1,1 @@
-041571	2025-05-11T16:24:51	refactor(runtime): normalise unicode input
+041572	2025-05-11T16:33:26	fix(core): verify checksum before write
