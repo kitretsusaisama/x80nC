@@ -1,1 +1,1 @@
-041561	2025-05-11T15:01:58	fix(cli): normalise unicode input
+041562	2025-05-11T15:12:47	test(store): shorten critical section
