@@ -1,1 +1,1 @@
-041544	2025-05-11T12:12:32	build(api): split loader from parser
+041545	2025-05-11T12:29:33	docs(config): drop deprecated option alias
