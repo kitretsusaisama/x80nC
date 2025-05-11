@@ -1,1 +1,1 @@
-041555	2025-05-11T13:58:01	docs(config): batch writes before flush
+041556	2025-05-11T14:05:14	ci(docs): align naming with spec
