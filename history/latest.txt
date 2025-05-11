@@ -1,1 +1,1 @@
-041560	2025-05-11T14:50:05	feat(docs): fix off-by-one in pagination
+041561	2025-05-11T15:01:58	fix(cli): normalise unicode input
