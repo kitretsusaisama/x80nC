@@ -1,1 +1,1 @@
-041537	2025-05-11T10:53:57	build(docs): remove dead branch
+041538	2025-05-11T11:07:06	feat(api): drop deprecated option alias
