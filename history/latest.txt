@@ -1,1 +1,1 @@
-041532	2025-05-11T10:13:49	fix(core): guard against empty payload
+041533	2025-05-11T10:23:43	chore(ui): split loader from parser
