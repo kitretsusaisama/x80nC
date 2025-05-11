@@ -1,1 +1,1 @@
-041557	2025-05-11T14:15:10	build(core): batch writes before flush
+041558	2025-05-11T14:20:42	ci(build): document migration steps
