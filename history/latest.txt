@@ -1,1 +1,1 @@
-041578	2025-05-11T17:25:49	feat(ui): fix race in init order
+041579	2025-05-11T17:31:54	style(core): add retry backoff to client
