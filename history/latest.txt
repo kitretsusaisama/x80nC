@@ -1,1 +1,1 @@
-041552	2025-05-11T13:36:07	perf(core): batch writes before flush
+041553	2025-05-11T13:41:45	docs(build): simplify state machine
