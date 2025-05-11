@@ -1,1 +1,1 @@
-041542	2025-05-11T11:41:58	fix(store): verify checksum before write
+041543	2025-05-11T11:59:15	style(deps): avoid double close
