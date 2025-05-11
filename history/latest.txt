@@ -1,1 +1,1 @@
-041540	2025-05-11T11:25:02	style(build): avoid double close
+041541	2025-05-11T11:26:31	build(core): fix incorrect default
