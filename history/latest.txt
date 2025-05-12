@@ -1,1 +1,1 @@
-041599	2025-05-12T13:45:59	perf(docs): add regression test for parser
+041600	2025-05-12T13:50:47	feat(docs): cache resolved config
