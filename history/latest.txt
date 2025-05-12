@@ -1,1 +1,1 @@
-041608	2025-05-12T14:58:25	feat(docs): drop deprecated option alias
+041609	2025-05-12T15:12:48	style(docs): move constants to module
