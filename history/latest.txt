@@ -1,1 +1,1 @@
-041616	2025-05-12T15:59:26	fix(cli): cache resolved config
+041617	2025-05-12T16:01:42	ci(runtime): make shutdown idempotent
