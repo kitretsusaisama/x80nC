@@ -1,1 +1,1 @@
-041637	2025-05-12T18:57:32	style(store): make shutdown idempotent
+041638	2025-05-12T18:59:27	chore(core): remove dead branch
