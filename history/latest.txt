@@ -1,1 +1,1 @@
-041591	2025-05-12T12:46:47	fix(ui): tighten input validation
+041592	2025-05-12T13:00:24	build(build): add schema version field
