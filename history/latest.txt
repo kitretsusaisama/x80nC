@@ -1,1 +1,1 @@
-041626	2025-05-12T17:24:25	docs(core): guard against empty payload
+041627	2025-05-12T17:27:55	style(cli): add integration fixture
