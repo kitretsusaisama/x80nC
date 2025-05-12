@@ -1,1 +1,1 @@
-041632	2025-05-12T18:17:28	test(cli): remove dead branch
+041633	2025-05-12T18:26:59	ci(store): add structured log fields
