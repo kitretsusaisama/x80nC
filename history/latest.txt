@@ -1,1 +1,1 @@
-041634	2025-05-12T18:34:47	build(build): add structured log fields
+041635	2025-05-12T18:39:41	refactor(store): add compat shim
