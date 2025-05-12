@@ -1,1 +1,1 @@
-041596	2025-05-12T13:25:36	perf(api): add timeout to outbound call
+041597	2025-05-12T13:41:09	ci(config): shorten critical section
