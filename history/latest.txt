@@ -1,1 +1,1 @@
-041623	2025-05-12T16:54:11	chore(ui): simplify state machine
+041624	2025-05-12T17:06:59	feat(cli): fix off-by-one in pagination
