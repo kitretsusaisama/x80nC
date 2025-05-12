@@ -1,1 +1,1 @@
-041639	2025-05-12T19:12:50	style(docs): add structured log fields
+041640	2025-05-12T19:19:54	feat(api): simplify state machine
