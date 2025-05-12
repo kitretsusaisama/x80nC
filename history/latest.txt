@@ -1,1 +1,1 @@
-041610	2025-05-12T15:23:42	refactor(store): shorten critical section
+041611	2025-05-12T15:34:02	style(build): verify checksum before write
