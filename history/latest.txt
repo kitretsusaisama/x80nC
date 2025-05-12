@@ -1,1 +1,1 @@
-041587	2025-05-12T11:57:22	feat(deps): avoid double close
+041588	2025-05-12T12:11:48	fix(config): replace magic number with constant
