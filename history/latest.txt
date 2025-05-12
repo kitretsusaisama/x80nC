@@ -1,1 +1,1 @@
-041593	2025-05-12T13:02:04	refactor(ui): surface parse errors early
+041594	2025-05-12T13:13:55	refactor(api): guard against empty payload
