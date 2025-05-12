@@ -1,1 +1,1 @@
-041609	2025-05-12T15:12:48	style(docs): move constants to module
+041610	2025-05-12T15:23:42	refactor(store): shorten critical section
