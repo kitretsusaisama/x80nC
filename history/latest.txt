@@ -1,1 +1,1 @@
-041622	2025-05-12T16:44:44	perf(deps): add schema version field
+041623	2025-05-12T16:54:11	chore(ui): simplify state machine
