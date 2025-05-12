@@ -1,1 +1,1 @@
-041590	2025-05-12T12:39:35	fix(docs): replace magic number with constant
+041591	2025-05-12T12:46:47	fix(ui): tighten input validation
