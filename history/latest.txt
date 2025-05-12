@@ -1,1 +1,1 @@
-041588	2025-05-12T12:11:48	fix(config): replace magic number with constant
+041589	2025-05-12T12:23:52	ci(ui): document error codes
