@@ -1,1 +1,1 @@
-041582	2025-05-12T11:23:59	perf(api): shorten critical section
+041583	2025-05-12T11:27:43	build(config): verify checksum before write
