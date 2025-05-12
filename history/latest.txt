@@ -1,1 +1,1 @@
-041598	2025-05-12T13:42:26	fix(cli): fix off-by-one in pagination
+041599	2025-05-12T13:45:59	perf(docs): add regression test for parser
