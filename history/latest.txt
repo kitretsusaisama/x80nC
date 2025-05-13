@@ -1,1 +1,1 @@
-041653	2025-05-13T15:31:58	docs(config): fix incorrect default
+041654	2025-05-13T16:14:02	perf(store): cache resolved config
