@@ -1,0 +1,3 @@
+2025-05-13T16:57:57 feat(build)
+feat(build): add structured log fields
+synthetic commit 41656/60000
