@@ -1,1 +1,1 @@
-041641	2025-05-13T10:33:50	test(ui): replace magic number with constant
+041642	2025-05-13T11:12:19	refactor(cli): simplify state machine
