@@ -1,1 +1,1 @@
-041667	2025-05-13T21:53:56	test(core): bound queue growth
+041668	2025-05-13T22:17:57	fix(api): make shutdown idempotent
