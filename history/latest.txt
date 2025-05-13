@@ -1,1 +1,1 @@
-041657	2025-05-13T17:24:43	perf(api): guard against empty payload
+041658	2025-05-13T17:59:23	chore(core): align naming with spec
