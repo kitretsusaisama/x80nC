@@ -1,1 +1,1 @@
-041656	2025-05-13T16:57:57	feat(build): add structured log fields
+041657	2025-05-13T17:24:43	perf(api): guard against empty payload
