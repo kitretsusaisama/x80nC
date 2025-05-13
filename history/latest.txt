@@ -1,1 +1,1 @@
-041660	2025-05-13T19:01:48	refactor(docs): shorten critical section
+041661	2025-05-13T19:06:25	test(cli): drop deprecated option alias
