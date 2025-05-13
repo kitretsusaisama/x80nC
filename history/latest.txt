@@ -1,1 +1,1 @@
-041645	2025-05-13T12:15:42	ci(config): add integration fixture
+041646	2025-05-13T12:48:43	refactor(cli): fix race in init order
