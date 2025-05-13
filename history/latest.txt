@@ -1,1 +1,1 @@
-041658	2025-05-13T17:59:23	chore(core): align naming with spec
+041659	2025-05-13T18:29:34	ci(store): add missing null check
