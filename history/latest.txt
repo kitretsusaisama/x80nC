@@ -1,1 +1,1 @@
-041640	2025-05-12T19:19:54	feat(api): simplify state machine
+041641	2025-05-13T10:33:50	test(ui): replace magic number with constant
