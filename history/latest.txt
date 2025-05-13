@@ -1,1 +1,1 @@
-041646	2025-05-13T12:48:43	refactor(cli): fix race in init order
+041647	2025-05-13T12:53:10	chore(deps): fix race in init order
