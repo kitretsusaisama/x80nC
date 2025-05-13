@@ -1,1 +1,1 @@
-041644	2025-05-13T11:37:21	style(ui): harden path normalisation
+041645	2025-05-13T12:15:42	ci(config): add integration fixture
