@@ -1,0 +1,3 @@
+2025-05-13T20:22:12 refactor(runtime)
+refactor(runtime): batch writes before flush
+synthetic commit 41663/60000
