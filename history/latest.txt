@@ -1,1 +1,1 @@
-041681	2025-05-14T14:16:46	refactor(deps): add guard for stale cursor
+041682	2025-05-14T14:33:34	fix(cli): normalise unicode input
