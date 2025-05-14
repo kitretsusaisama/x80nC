@@ -1,1 +1,1 @@
-041675	2025-05-14T12:05:25	test(ui): replace magic number with constant
+041676	2025-05-14T12:13:11	refactor(api): add timeout to outbound call
