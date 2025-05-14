@@ -1,1 +1,1 @@
-041677	2025-05-14T12:44:56	fix(core): shorten critical section
+041678	2025-05-14T13:14:13	ci(docs): extract shared serializer
