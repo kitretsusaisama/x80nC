@@ -1,1 +1,1 @@
-041682	2025-05-14T14:33:34	fix(cli): normalise unicode input
+041683	2025-05-14T14:40:43	ci(core): add structured log fields
