@@ -1,1 +1,1 @@
-041678	2025-05-14T13:14:13	ci(docs): extract shared serializer
+041679	2025-05-14T13:43:37	refactor(docs): reduce allocation in hot loop
