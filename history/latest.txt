@@ -1,1 +1,1 @@
-041687	2025-05-14T15:50:31	perf(cli): add structured log fields
+041688	2025-05-14T16:07:14	build(config): add regression test for parser
