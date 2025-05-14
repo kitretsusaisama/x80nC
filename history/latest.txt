@@ -1,1 +1,1 @@
-041690	2025-05-14T16:55:23	chore(config): remove dead branch
+041691	2025-05-14T17:00:33	refactor(cli): add guard for stale cursor
