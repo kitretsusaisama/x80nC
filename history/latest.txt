@@ -1,1 +1,1 @@
-041698	2025-05-14T19:06:10	ci(docs): replace magic number with constant
+041699	2025-05-14T19:32:19	feat(core): verify checksum before write
