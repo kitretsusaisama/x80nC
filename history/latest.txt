@@ -1,1 +1,1 @@
-041697	2025-05-14T18:37:23	style(docs): remove dead branch
+041698	2025-05-14T19:06:10	ci(docs): replace magic number with constant
