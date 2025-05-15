@@ -1,1 +1,1 @@
-041717	2025-05-15T16:11:58	chore(api): collapse duplicate helpers
+041718	2025-05-15T16:27:34	perf(api): reduce allocation in hot loop
