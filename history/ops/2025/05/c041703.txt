@@ -1,0 +1,3 @@
+2025-05-15T10:35:24 build(runtime)
+build(runtime): add guard for stale cursor
+synthetic commit 41703/60000
