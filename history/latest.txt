@@ -1,1 +1,1 @@
-041720	2025-05-15T17:26:57	build(config): shorten critical section
+041721	2025-05-15T17:49:57	perf(config): add compat shim
