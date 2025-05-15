@@ -1,1 +1,1 @@
-041703	2025-05-15T10:35:24	build(runtime): add guard for stale cursor
+041704	2025-05-15T10:54:30	build(build): document migration steps
