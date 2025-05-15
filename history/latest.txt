@@ -1,1 +1,1 @@
-041729	2025-05-15T21:47:09	chore(docs): extract shared serializer
+041730	2025-05-15T22:20:11	fix(deps): add timeout to outbound call
