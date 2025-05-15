@@ -1,1 +1,1 @@
-041730	2025-05-15T22:20:11	fix(deps): add timeout to outbound call
+041731	2025-05-15T22:31:05	ci(deps): move constants to module

@@ -1,0 +1,3 @@
+2025-05-15T22:31:05 ci(deps)
+ci(deps): move constants to module
+synthetic commit 41731/60000
