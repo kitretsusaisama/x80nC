@@ -1,1 +1,1 @@
-041709	2025-05-15T12:51:23	build(runtime): make shutdown idempotent
+041710	2025-05-15T13:39:40	perf(runtime): add missing null check
