@@ -1,1 +1,1 @@
-041722	2025-05-15T18:30:13	ci(build): add structured log fields
+041723	2025-05-15T19:06:07	chore(deps): add schema version field
