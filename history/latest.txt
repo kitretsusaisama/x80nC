@@ -1,1 +1,1 @@
-041707	2025-05-15T12:30:20	ci(cli): fix off-by-one in pagination
+041708	2025-05-15T12:47:52	chore(store): add integration fixture
