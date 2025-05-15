@@ -1,1 +1,1 @@
-041713	2025-05-15T15:18:05	feat(docs): pin dependency range
+041714	2025-05-15T15:19:24	refactor(api): add structured log fields
