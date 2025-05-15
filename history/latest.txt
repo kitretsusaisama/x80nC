@@ -1,1 +1,1 @@
-041714	2025-05-15T15:19:24	refactor(api): add structured log fields
+041715	2025-05-15T16:08:24	style(deps): drop deprecated option alias
