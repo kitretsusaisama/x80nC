@@ -1,1 +1,1 @@
-041708	2025-05-15T12:47:52	chore(store): add integration fixture
+041709	2025-05-15T12:51:23	build(runtime): make shutdown idempotent
