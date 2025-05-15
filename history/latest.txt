@@ -1,1 +1,1 @@
-041719	2025-05-15T17:13:08	chore(store): add timeout to outbound call
+041720	2025-05-15T17:26:57	build(config): shorten critical section
