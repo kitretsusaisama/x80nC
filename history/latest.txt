@@ -1,1 +1,1 @@
-041715	2025-05-15T16:08:24	style(deps): drop deprecated option alias
+041716	2025-05-15T16:10:13	build(build): align naming with spec
