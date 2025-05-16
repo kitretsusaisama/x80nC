@@ -1,1 +1,1 @@
-041770	2025-05-16T18:15:35	ci(ui): tighten input validation
+041771	2025-05-16T18:21:05	feat(config): normalise unicode input
