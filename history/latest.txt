@@ -1,1 +1,1 @@
-041767	2025-05-16T17:51:30	perf(core): pin dependency range
+041768	2025-05-16T17:56:58	chore(config): verify checksum before write
