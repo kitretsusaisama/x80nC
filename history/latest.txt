@@ -1,1 +1,1 @@
-041765	2025-05-16T17:32:16	refactor(docs): document migration steps
+041766	2025-05-16T17:47:24	chore(config): bound queue growth
