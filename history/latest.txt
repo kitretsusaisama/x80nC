@@ -1,1 +1,1 @@
-041731	2025-05-15T22:31:05	ci(deps): move constants to module
+041732	2025-05-16T13:20:05	chore(config): add retry backoff to client
