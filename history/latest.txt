@@ -1,1 +1,1 @@
-041773	2025-05-16T18:34:34	feat(deps): split loader from parser
+041774	2025-05-16T18:45:04	chore(build): pin dependency range
