@@ -1,1 +1,1 @@
-041769	2025-05-16T18:00:31	refactor(config): reduce allocation in hot loop
+041770	2025-05-16T18:15:35	ci(ui): tighten input validation
