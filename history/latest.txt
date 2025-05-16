@@ -1,1 +1,1 @@
-041758	2025-05-16T16:36:50	build(build): add regression test for parser
+041759	2025-05-16T16:42:19	style(ui): move constants to module
