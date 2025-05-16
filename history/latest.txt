@@ -1,1 +1,1 @@
-041789	2025-05-16T21:03:49	perf(cli): cache resolved config
+041790	2025-05-16T21:05:12	style(docs): fix race in init order
