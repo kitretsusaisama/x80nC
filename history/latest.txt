@@ -1,1 +1,1 @@
-041790	2025-05-16T21:05:12	style(docs): fix race in init order
+041791	2025-05-16T21:11:47	ci(runtime): move constants to module
