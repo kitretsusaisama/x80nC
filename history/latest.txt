@@ -1,1 +1,1 @@
-041781	2025-05-16T19:41:19	style(docs): drop deprecated option alias
+041782	2025-05-16T19:46:00	build(deps): add missing null check
