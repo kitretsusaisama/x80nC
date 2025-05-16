@@ -1,1 +1,1 @@
-041786	2025-05-16T20:36:19	ci(deps): fix race in init order
+041787	2025-05-16T20:41:43	docs(deps): document migration steps
