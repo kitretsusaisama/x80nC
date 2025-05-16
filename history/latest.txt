@@ -1,1 +1,1 @@
-041784	2025-05-16T20:16:27	docs(build): verify checksum before write
+041785	2025-05-16T20:25:09	style(config): normalise unicode input
