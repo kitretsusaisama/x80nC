@@ -1,1 +1,1 @@
-041782	2025-05-16T19:46:00	build(deps): add missing null check
+041783	2025-05-16T20:00:49	test(ui): shorten critical section
