@@ -1,1 +1,1 @@
-041750	2025-05-16T15:39:46	test(api): add schema version field
+041751	2025-05-16T15:41:40	docs(cli): fix off-by-one in pagination
