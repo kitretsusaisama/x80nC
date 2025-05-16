@@ -1,1 +1,1 @@
-041776	2025-05-16T19:05:32	fix(deps): verify checksum before write
+041777	2025-05-16T19:15:18	chore(core): stabilise ordering of results
