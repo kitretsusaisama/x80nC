@@ -1,1 +1,1 @@
-041772	2025-05-16T18:25:27	style(build): add compat shim
+041773	2025-05-16T18:34:34	feat(deps): split loader from parser
