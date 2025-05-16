@@ -1,1 +1,1 @@
-041757	2025-05-16T16:32:27	build(core): pin dependency range
+041758	2025-05-16T16:36:50	build(build): add regression test for parser
