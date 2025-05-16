@@ -1,1 +1,1 @@
-041771	2025-05-16T18:21:05	feat(config): normalise unicode input
+041772	2025-05-16T18:25:27	style(build): add compat shim
