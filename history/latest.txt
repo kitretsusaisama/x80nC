@@ -1,1 +1,1 @@
-041743	2025-05-16T14:38:07	test(cli): move constants to module
+041744	2025-05-16T14:47:47	build(build): pin dependency range
