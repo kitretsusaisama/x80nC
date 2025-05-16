@@ -1,1 +1,1 @@
-041780	2025-05-16T19:39:03	refactor(store): fix incorrect default
+041781	2025-05-16T19:41:19	style(docs): drop deprecated option alias
