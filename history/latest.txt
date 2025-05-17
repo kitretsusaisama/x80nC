@@ -1,1 +1,1 @@
-041811	2025-05-17T14:07:00	feat(cli): replace magic number with constant
+041812	2025-05-17T14:29:28	style(runtime): verify checksum before write
