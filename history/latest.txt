@@ -1,1 +1,1 @@
-041816	2025-05-17T15:17:46	test(core): document error codes
+041817	2025-05-17T15:30:37	perf(ui): replace magic number with constant
