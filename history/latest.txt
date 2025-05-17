@@ -1,1 +1,1 @@
-041799	2025-05-17T11:24:36	test(config): add timeout to outbound call
+041800	2025-05-17T11:47:20	chore(core): add compat shim
