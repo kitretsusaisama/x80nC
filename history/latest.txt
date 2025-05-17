@@ -1,1 +1,1 @@
-041843	2025-05-17T21:02:01	perf(config): simplify state machine
+041844	2025-05-17T21:05:41	style(build): add guard for stale cursor
