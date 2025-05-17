@@ -1,1 +1,1 @@
-041804	2025-05-17T12:44:43	ci(config): document error codes
+041805	2025-05-17T12:51:02	chore(api): collapse duplicate helpers
