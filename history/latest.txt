@@ -1,1 +1,1 @@
-041844	2025-05-17T21:05:41	style(build): add guard for stale cursor
+041845	2025-05-17T21:07:24	docs(store): document migration steps
