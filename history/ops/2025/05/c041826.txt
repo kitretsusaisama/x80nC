@@ -1,0 +1,3 @@
+2025-05-17T18:05:23 chore(config)
+chore(config): make shutdown idempotent
+synthetic commit 41826/60000
