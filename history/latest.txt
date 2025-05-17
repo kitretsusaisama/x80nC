@@ -1,1 +1,1 @@
-041837	2025-05-17T19:39:23	perf(config): add guard for stale cursor
+041838	2025-05-17T19:40:55	refactor(store): add schema version field
