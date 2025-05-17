@@ -1,1 +1,1 @@
-041821	2025-05-17T16:41:20	chore(store): shorten critical section
+041822	2025-05-17T16:56:30	chore(docs): add guard for stale cursor
