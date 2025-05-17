@@ -1,1 +1,1 @@
-041812	2025-05-17T14:29:28	style(runtime): verify checksum before write
+041813	2025-05-17T14:33:37	test(deps): collapse duplicate helpers
