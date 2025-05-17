@@ -1,1 +1,1 @@
-041822	2025-05-17T16:56:30	chore(docs): add guard for stale cursor
+041823	2025-05-17T17:19:54	style(core): avoid double close
