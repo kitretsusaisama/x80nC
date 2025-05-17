@@ -1,1 +1,1 @@
-041834	2025-05-17T19:17:48	refactor(cli): replace magic number with constant
+041835	2025-05-17T19:29:00	refactor(ui): document error codes
