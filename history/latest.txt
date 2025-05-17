@@ -1,1 +1,1 @@
-041835	2025-05-17T19:29:00	refactor(ui): document error codes
+041836	2025-05-17T19:36:24	refactor(docs): extract shared serializer
