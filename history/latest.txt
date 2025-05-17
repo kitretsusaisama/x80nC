@@ -1,1 +1,1 @@
-041839	2025-05-17T20:05:15	style(build): bound queue growth
+041840	2025-05-17T20:16:35	chore(config): add schema version field
