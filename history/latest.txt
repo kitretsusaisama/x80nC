@@ -1,1 +1,1 @@
-041840	2025-05-17T20:16:35	chore(config): add schema version field
+041841	2025-05-17T20:22:54	test(core): add regression test for parser
