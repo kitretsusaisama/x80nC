@@ -1,1 +1,1 @@
-041815	2025-05-17T15:08:01	fix(build): reduce allocation in hot loop
+041816	2025-05-17T15:17:46	test(core): document error codes
