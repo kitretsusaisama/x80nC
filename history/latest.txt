@@ -1,1 +1,1 @@
-041810	2025-05-17T13:47:17	refactor(deps): add regression test for parser
+041811	2025-05-17T14:07:00	feat(cli): replace magic number with constant
