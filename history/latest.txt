@@ -1,1 +1,1 @@
-041841	2025-05-17T20:22:54	test(core): add regression test for parser
+041842	2025-05-17T20:41:50	fix(core): shorten critical section
