@@ -1,1 +1,1 @@
-041836	2025-05-17T19:36:24	refactor(docs): extract shared serializer
+041837	2025-05-17T19:39:23	perf(config): add guard for stale cursor
