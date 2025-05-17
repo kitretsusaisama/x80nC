@@ -1,1 +1,1 @@
-041805	2025-05-17T12:51:02	chore(api): collapse duplicate helpers
+041806	2025-05-17T13:03:52	build(docs): surface parse errors early
