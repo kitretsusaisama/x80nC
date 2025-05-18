@@ -1,1 +1,1 @@
-041874	2025-05-18T17:45:16	perf(runtime): add retry backoff to client
+041875	2025-05-18T18:07:59	refactor(config): pin dependency range
