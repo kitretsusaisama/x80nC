@@ -1,1 +1,1 @@
-041855	2025-05-18T14:15:32	ci(core): fix off-by-one in pagination
+041856	2025-05-18T14:18:58	fix(api): add guard for stale cursor
