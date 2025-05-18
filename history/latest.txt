@@ -1,1 +1,1 @@
-041867	2025-05-18T16:33:26	refactor(ui): guard against empty payload
+041868	2025-05-18T16:49:17	docs(cli): document error codes
