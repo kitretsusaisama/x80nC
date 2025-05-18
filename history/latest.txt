@@ -1,1 +1,1 @@
-041887	2025-05-18T20:57:32	feat(deps): move constants to module
+041888	2025-05-18T21:12:37	build(core): reduce allocation in hot loop
