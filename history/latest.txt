@@ -1,1 +1,1 @@
-041876	2025-05-18T18:24:54	refactor(build): add guard for stale cursor
+041877	2025-05-18T18:41:42	style(cli): shorten critical section
