@@ -1,1 +1,1 @@
-041860	2025-05-18T14:51:18	chore(deps): move constants to module
+041861	2025-05-18T15:11:20	style(core): add timeout to outbound call
