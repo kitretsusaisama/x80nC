@@ -1,1 +1,1 @@
-041851	2025-05-18T13:18:39	docs(config): document migration steps
+041852	2025-05-18T13:43:02	feat(store): align naming with spec
