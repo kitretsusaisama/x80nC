@@ -1,1 +1,1 @@
-041881	2025-05-18T19:42:46	perf(deps): extract shared serializer
+041882	2025-05-18T19:56:39	fix(store): stabilise ordering of results
