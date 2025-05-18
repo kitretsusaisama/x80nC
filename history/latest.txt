@@ -1,1 +1,1 @@
-041877	2025-05-18T18:41:42	style(cli): shorten critical section
+041878	2025-05-18T19:05:29	ci(config): add compat shim
