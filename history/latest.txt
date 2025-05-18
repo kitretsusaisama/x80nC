@@ -1,1 +1,1 @@
-041886	2025-05-18T20:52:13	style(ui): add schema version field
+041887	2025-05-18T20:57:32	feat(deps): move constants to module
