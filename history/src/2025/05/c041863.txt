@@ -1,0 +1,3 @@
+2025-05-18T15:16:45 fix(core)
+fix(core): surface parse errors early
+synthetic commit 41863/60000

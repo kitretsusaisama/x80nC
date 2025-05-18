@@ -1,1 +1,1 @@
-041862	2025-05-18T15:12:10	perf(deps): clean up unused imports
+041863	2025-05-18T15:16:45	fix(core): surface parse errors early
