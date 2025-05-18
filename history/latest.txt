@@ -1,1 +1,1 @@
-041863	2025-05-18T15:16:45	fix(core): surface parse errors early
+041864	2025-05-18T15:27:51	docs(runtime): bound queue growth
