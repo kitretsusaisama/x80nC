@@ -1,1 +1,1 @@
-041872	2025-05-18T17:33:23	test(runtime): shorten critical section
+041873	2025-05-18T17:36:23	feat(api): simplify state machine
