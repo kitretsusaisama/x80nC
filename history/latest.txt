@@ -1,1 +1,1 @@
-041939	2025-05-19T18:36:33	build(docs): pin dependency range
+041940	2025-05-19T18:39:55	build(docs): add guard for stale cursor
