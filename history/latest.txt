@@ -1,1 +1,1 @@
-041919	2025-05-19T15:55:35	test(build): pin dependency range
+041920	2025-05-19T15:59:12	test(api): add compat shim
