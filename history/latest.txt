@@ -1,1 +1,1 @@
-041923	2025-05-19T16:19:29	perf(core): split loader from parser
+041924	2025-05-19T16:32:45	docs(deps): reduce allocation in hot loop
