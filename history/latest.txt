@@ -1,1 +1,1 @@
-041898	2025-05-19T13:42:56	perf(ui): cache resolved config
+041899	2025-05-19T13:50:45	ci(deps): simplify state machine
