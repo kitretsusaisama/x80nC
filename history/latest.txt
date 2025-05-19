@@ -1,1 +1,1 @@
-041889	2025-05-19T12:27:59	style(docs): align naming with spec
+041890	2025-05-19T12:38:40	refactor(cli): tighten input validation
