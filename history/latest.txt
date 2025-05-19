@@ -1,1 +1,1 @@
-041930	2025-05-19T17:19:36	docs(docs): fix incorrect default
+041931	2025-05-19T17:26:48	perf(ui): simplify state machine
