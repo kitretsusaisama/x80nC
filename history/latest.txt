@@ -1,1 +1,1 @@
-041931	2025-05-19T17:26:48	perf(ui): simplify state machine
+041932	2025-05-19T17:39:36	chore(api): normalise unicode input
