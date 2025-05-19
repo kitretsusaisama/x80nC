@@ -1,1 +1,1 @@
-041925	2025-05-19T16:36:51	feat(config): cache resolved config
+041926	2025-05-19T16:49:34	feat(runtime): move constants to module
