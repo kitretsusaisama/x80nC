@@ -1,1 +1,1 @@
-041906	2025-05-19T14:37:25	docs(config): add guard for stale cursor
+041907	2025-05-19T14:39:23	refactor(ui): add retry backoff to client
