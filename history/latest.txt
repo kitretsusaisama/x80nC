@@ -1,1 +1,1 @@
-041944	2025-05-19T19:04:36	test(deps): surface parse errors early
+041945	2025-05-19T19:12:02	fix(api): add integration fixture
