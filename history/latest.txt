@@ -1,1 +1,1 @@
-041951	2025-05-19T19:44:53	ci(docs): simplify state machine
+041952	2025-05-19T19:56:41	chore(store): avoid double close
