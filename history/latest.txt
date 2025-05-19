@@ -1,1 +1,1 @@
-041907	2025-05-19T14:39:23	refactor(ui): add retry backoff to client
+041908	2025-05-19T14:44:23	perf(runtime): extract shared serializer
