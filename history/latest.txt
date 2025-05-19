@@ -1,1 +1,1 @@
-041920	2025-05-19T15:59:12	test(api): add compat shim
+041921	2025-05-19T16:05:51	test(runtime): surface parse errors early
