@@ -1,1 +1,1 @@
-041929	2025-05-19T17:17:43	build(ui): reduce allocation in hot loop
+041930	2025-05-19T17:19:36	docs(docs): fix incorrect default
