@@ -1,1 +1,1 @@
-041905	2025-05-19T14:32:47	chore(api): shorten critical section
+041906	2025-05-19T14:37:25	docs(config): add guard for stale cursor
