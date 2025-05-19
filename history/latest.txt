@@ -1,1 +1,1 @@
-041911	2025-05-19T14:58:23	feat(store): bound queue growth
+041912	2025-05-19T15:02:04	chore(runtime): move constants to module
