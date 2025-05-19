@@ -1,1 +1,1 @@
-041910	2025-05-19T14:54:28	fix(api): fix incorrect default
+041911	2025-05-19T14:58:23	feat(store): bound queue growth
