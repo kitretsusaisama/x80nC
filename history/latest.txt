@@ -1,1 +1,1 @@
-041936	2025-05-19T18:06:44	ci(build): add compat shim
+041937	2025-05-19T18:12:59	refactor(core): stabilise ordering of results
