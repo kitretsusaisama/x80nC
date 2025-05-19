@@ -1,1 +1,1 @@
-041924	2025-05-19T16:32:45	docs(deps): reduce allocation in hot loop
+041925	2025-05-19T16:36:51	feat(config): cache resolved config
