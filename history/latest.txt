@@ -1,1 +1,1 @@
-041896	2025-05-19T13:27:55	perf(build): simplify state machine
+041897	2025-05-19T13:30:12	test(api): split loader from parser
