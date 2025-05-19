@@ -1,1 +1,1 @@
-041904	2025-05-19T14:28:21	docs(ui): fix race in init order
+041905	2025-05-19T14:32:47	chore(api): shorten critical section
