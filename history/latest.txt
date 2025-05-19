@@ -1,1 +1,1 @@
-041928	2025-05-19T17:08:32	build(deps): surface parse errors early
+041929	2025-05-19T17:17:43	build(ui): reduce allocation in hot loop
