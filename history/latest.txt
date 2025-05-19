@@ -1,1 +1,1 @@
-041935	2025-05-19T17:53:20	chore(core): split loader from parser
+041936	2025-05-19T18:06:44	ci(build): add compat shim
