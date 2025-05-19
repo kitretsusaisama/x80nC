@@ -1,1 +1,1 @@
-041899	2025-05-19T13:50:45	ci(deps): simplify state machine
+041900	2025-05-19T13:59:07	style(docs): drop deprecated option alias
