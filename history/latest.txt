@@ -1,1 +1,1 @@
-041940	2025-05-19T18:39:55	build(docs): add guard for stale cursor
+041941	2025-05-19T18:41:21	docs(runtime): add schema version field
