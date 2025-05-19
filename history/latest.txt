@@ -1,1 +1,1 @@
-041947	2025-05-19T19:26:49	fix(docs): add schema version field
+041948	2025-05-19T19:30:43	chore(store): verify checksum before write
