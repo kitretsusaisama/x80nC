@@ -1,1 +1,1 @@
-041971	2025-05-20T15:25:18	style(docs): add compat shim
+041972	2025-05-20T15:50:16	style(config): verify checksum before write
