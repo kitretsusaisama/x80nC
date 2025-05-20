@@ -1,1 +1,1 @@
-041963	2025-05-20T13:33:39	test(build): add guard for stale cursor
+041964	2025-05-20T13:56:25	test(ui): make shutdown idempotent
