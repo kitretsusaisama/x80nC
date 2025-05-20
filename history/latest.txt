@@ -1,1 +1,1 @@
-041966	2025-05-20T14:29:13	feat(api): add bench for sort path
+041967	2025-05-20T14:38:04	build(build): surface parse errors early
