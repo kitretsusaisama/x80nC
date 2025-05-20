@@ -1,1 +1,1 @@
-041987	2025-05-20T19:03:10	test(runtime): add timeout to outbound call
+041988	2025-05-20T19:22:17	refactor(core): add compat shim
