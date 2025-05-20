@@ -1,1 +1,1 @@
-041974	2025-05-20T16:30:43	perf(store): add schema version field
+041975	2025-05-20T16:36:02	test(cli): add regression test for parser
