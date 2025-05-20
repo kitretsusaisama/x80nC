@@ -1,1 +1,1 @@
-041959	2025-05-20T12:17:14	test(store): add schema version field
+041960	2025-05-20T12:25:31	test(deps): align naming with spec
