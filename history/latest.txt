@@ -1,1 +1,1 @@
-041979	2025-05-20T17:41:03	fix(config): reduce allocation in hot loop
+041980	2025-05-20T17:53:09	style(deps): add bench for sort path
