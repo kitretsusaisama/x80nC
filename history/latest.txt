@@ -1,1 +1,1 @@
-041970	2025-05-20T15:04:48	refactor(cli): guard against empty payload
+041971	2025-05-20T15:25:18	style(docs): add compat shim
