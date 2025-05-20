@@ -1,1 +1,1 @@
-041977	2025-05-20T16:51:03	test(core): add timeout to outbound call
+041978	2025-05-20T17:14:47	perf(docs): batch writes before flush
