@@ -1,1 +1,1 @@
-041960	2025-05-20T12:25:31	test(deps): align naming with spec
+041961	2025-05-20T12:51:27	feat(build): cache resolved config
