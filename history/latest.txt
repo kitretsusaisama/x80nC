@@ -1,1 +1,1 @@
-041978	2025-05-20T17:14:47	perf(docs): batch writes before flush
+041979	2025-05-20T17:41:03	fix(config): reduce allocation in hot loop
