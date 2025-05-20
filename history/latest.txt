@@ -1,1 +1,1 @@
-041988	2025-05-20T19:22:17	refactor(core): add compat shim
+041989	2025-05-20T19:36:33	perf(build): replace magic number with constant
