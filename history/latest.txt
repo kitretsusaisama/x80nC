@@ -1,1 +1,1 @@
-041957	2025-05-20T11:46:29	test(ui): document error codes
+041958	2025-05-20T11:53:14	chore(ui): guard against empty payload
