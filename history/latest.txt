@@ -1,1 +1,1 @@
-041962	2025-05-20T13:11:01	style(ui): add guard for stale cursor
+041963	2025-05-20T13:33:39	test(build): add guard for stale cursor
