@@ -1,1 +1,1 @@
-041961	2025-05-20T12:51:27	feat(build): cache resolved config
+041962	2025-05-20T13:11:01	style(ui): add guard for stale cursor
