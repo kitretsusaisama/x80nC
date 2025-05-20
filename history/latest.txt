@@ -1,1 +1,1 @@
-041964	2025-05-20T13:56:25	test(ui): make shutdown idempotent
+041965	2025-05-20T14:04:03	style(runtime): tighten input validation
