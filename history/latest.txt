@@ -1,1 +1,1 @@
-041982	2025-05-20T18:26:19	test(core): pin dependency range
+041983	2025-05-20T18:40:15	fix(deps): fix off-by-one in pagination
