@@ -1,1 +1,1 @@
-041972	2025-05-20T15:50:16	style(config): verify checksum before write
+041973	2025-05-20T16:16:57	ci(core): add guard for stale cursor
