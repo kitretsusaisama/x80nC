@@ -1,1 +1,1 @@
-042003	2025-05-21T12:00:15	chore(runtime): drop deprecated option alias
+042004	2025-05-21T12:03:47	chore(core): batch writes before flush
