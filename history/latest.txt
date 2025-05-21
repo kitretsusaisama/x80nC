@@ -1,1 +1,1 @@
-042011	2025-05-21T13:40:26	chore(deps): move constants to module
+042012	2025-05-21T13:47:03	refactor(config): document error codes
