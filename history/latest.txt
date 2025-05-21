@@ -1,1 +1,1 @@
-041991	2025-05-21T09:25:10	ci(cli): surface parse errors early
+041992	2025-05-21T09:40:39	feat(docs): batch writes before flush
