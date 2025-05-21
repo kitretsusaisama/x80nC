@@ -1,1 +1,1 @@
-042019	2025-05-21T15:30:00	ci(runtime): move constants to module
+042020	2025-05-21T15:39:59	perf(core): verify checksum before write
