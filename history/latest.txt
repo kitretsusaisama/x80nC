@@ -1,1 +1,1 @@
-042000	2025-05-21T11:28:49	build(docs): shorten critical section
+042001	2025-05-21T11:43:02	perf(deps): bound queue growth
