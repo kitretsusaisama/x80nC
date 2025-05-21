@@ -1,1 +1,1 @@
-042010	2025-05-21T13:25:26	build(core): add missing null check
+042011	2025-05-21T13:40:26	chore(deps): move constants to module
