@@ -1,1 +1,1 @@
-041997	2025-05-21T10:39:13	ci(ui): fix off-by-one in pagination
+041998	2025-05-21T11:04:10	build(runtime): add regression test for parser
