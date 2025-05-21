@@ -1,1 +1,1 @@
-042009	2025-05-21T13:12:40	docs(api): add integration fixture
+042010	2025-05-21T13:25:26	build(core): add missing null check
