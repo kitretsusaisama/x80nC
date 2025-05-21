@@ -1,0 +1,3 @@
+2025-05-21T16:05:33 fix(runtime)
+fix(runtime): make shutdown idempotent
+synthetic commit 42021/60000
