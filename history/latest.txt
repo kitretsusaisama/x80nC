@@ -1,1 +1,1 @@
-042038	2025-05-22T14:11:23	fix(build): fix off-by-one in pagination
+042039	2025-05-22T14:15:41	docs(deps): document error codes
