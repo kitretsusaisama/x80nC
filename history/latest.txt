@@ -1,1 +1,1 @@
-042058	2025-05-22T17:00:10	refactor(api): surface parse errors early
+042059	2025-05-22T17:03:39	style(config): move constants to module
