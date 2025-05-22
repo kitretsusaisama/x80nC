@@ -1,1 +1,1 @@
-042057	2025-05-22T16:52:19	ci(cli): add bench for sort path
+042058	2025-05-22T17:00:10	refactor(api): surface parse errors early
