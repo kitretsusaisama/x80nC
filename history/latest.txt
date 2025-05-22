@@ -1,1 +1,1 @@
-042063	2025-05-22T17:43:03	test(runtime): avoid double close
+042064	2025-05-22T17:55:17	docs(store): move constants to module
