@@ -1,1 +1,1 @@
-042040	2025-05-22T14:27:11	docs(deps): cache resolved config
+042041	2025-05-22T14:39:01	refactor(config): shorten critical section
