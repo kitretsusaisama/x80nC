@@ -1,1 +1,1 @@
-042054	2025-05-22T16:21:46	test(cli): add schema version field
+042055	2025-05-22T16:33:56	feat(core): add integration fixture
