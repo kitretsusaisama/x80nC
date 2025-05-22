@@ -1,1 +1,1 @@
-042068	2025-05-22T18:07:58	chore(ui): shorten critical section
+042069	2025-05-22T18:21:25	build(core): surface parse errors early
