@@ -1,1 +1,1 @@
-042031	2025-05-22T13:10:30	style(deps): simplify state machine
+042032	2025-05-22T13:16:51	chore(core): cache resolved config
