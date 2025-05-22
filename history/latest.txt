@@ -1,1 +1,1 @@
-042064	2025-05-22T17:55:17	docs(store): move constants to module
+042065	2025-05-22T17:56:57	ci(api): replace magic number with constant
