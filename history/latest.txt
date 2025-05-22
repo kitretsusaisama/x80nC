@@ -1,1 +1,1 @@
-042059	2025-05-22T17:03:39	style(config): move constants to module
+042060	2025-05-22T17:06:44	build(cli): add regression test for parser
