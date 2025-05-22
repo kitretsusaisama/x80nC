@@ -1,1 +1,1 @@
-042030	2025-05-21T18:38:09	style(runtime): batch writes before flush
+042031	2025-05-22T13:10:30	style(deps): simplify state machine
