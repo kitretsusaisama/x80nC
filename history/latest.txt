@@ -1,1 +1,1 @@
-042061	2025-05-22T17:21:21	style(deps): fix incorrect default
+042062	2025-05-22T17:33:13	style(runtime): simplify state machine
