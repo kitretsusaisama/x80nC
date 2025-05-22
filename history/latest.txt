@@ -1,1 +1,1 @@
-042066	2025-05-22T18:01:52	feat(api): add missing null check
+042067	2025-05-22T18:04:29	test(config): document error codes
