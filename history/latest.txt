@@ -1,1 +1,1 @@
-042077	2025-05-23T16:55:56	feat(docs): drop deprecated option alias
+042078	2025-05-23T18:28:28	fix(build): bound queue growth
