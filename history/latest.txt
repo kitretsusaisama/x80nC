@@ -1,1 +1,1 @@
-042076	2025-05-23T14:46:06	refactor(api): add timeout to outbound call
+042077	2025-05-23T16:55:56	feat(docs): drop deprecated option alias
