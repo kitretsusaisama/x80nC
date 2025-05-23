@@ -1,1 +1,1 @@
-042074	2025-05-23T11:06:25	test(build): replace magic number with constant
+042075	2025-05-23T11:40:42	refactor(build): fix race in init order
