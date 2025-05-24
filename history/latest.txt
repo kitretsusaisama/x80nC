@@ -1,1 +1,1 @@
-042081	2025-05-24T14:53:32	docs(api): document migration steps
+042082	2025-05-24T16:10:00	fix(build): surface parse errors early
