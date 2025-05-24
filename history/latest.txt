@@ -1,1 +1,1 @@
-042083	2025-05-24T17:05:32	ci(store): collapse duplicate helpers
+042084	2025-05-24T19:02:57	fix(api): fix incorrect default
