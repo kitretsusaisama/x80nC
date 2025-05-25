@@ -1,1 +1,1 @@
-042088	2025-05-25T11:52:00	refactor(cli): shorten critical section
+042089	2025-05-25T15:32:04	feat(docs): add guard for stale cursor
