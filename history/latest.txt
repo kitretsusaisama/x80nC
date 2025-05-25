@@ -1,1 +1,1 @@
-042087	2025-05-25T09:05:29	fix(cli): document error codes
+042088	2025-05-25T11:52:00	refactor(cli): shorten critical section
