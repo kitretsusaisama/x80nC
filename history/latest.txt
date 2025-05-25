@@ -1,1 +1,1 @@
-042086	2025-05-24T20:28:08	style(cli): remove dead branch
+042087	2025-05-25T09:05:29	fix(cli): document error codes
