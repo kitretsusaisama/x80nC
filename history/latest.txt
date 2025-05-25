@@ -1,1 +1,1 @@
-042090	2025-05-25T16:31:37	test(cli): remove dead branch
+042091	2025-05-25T18:54:05	docs(ui): avoid double close
