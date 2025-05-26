@@ -1,1 +1,1 @@
-042097	2025-05-26T13:51:17	refactor(core): add integration fixture
+042098	2025-05-26T14:19:56	perf(store): guard against empty payload
