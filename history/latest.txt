@@ -1,1 +1,1 @@
-042102	2025-05-26T15:42:49	build(store): remove dead branch
+042103	2025-05-26T16:23:09	build(cli): make shutdown idempotent

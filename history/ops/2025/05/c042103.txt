@@ -1,0 +1,3 @@
+2025-05-26T16:23:09 build(cli)
+build(cli): make shutdown idempotent
+synthetic commit 42103/60000
