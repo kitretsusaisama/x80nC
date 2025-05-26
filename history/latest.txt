@@ -1,1 +1,1 @@
-042103	2025-05-26T16:23:09	build(cli): make shutdown idempotent
+042104	2025-05-26T16:51:47	fix(config): batch writes before flush
