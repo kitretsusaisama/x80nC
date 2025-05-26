@@ -1,1 +1,1 @@
-042094	2025-05-26T12:49:36	chore(store): document error codes
+042095	2025-05-26T13:02:21	style(build): add regression test for parser
