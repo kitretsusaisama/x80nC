@@ -1,1 +1,1 @@
-042099	2025-05-26T14:46:52	fix(runtime): add retry backoff to client
+042100	2025-05-26T14:51:39	style(api): batch writes before flush
