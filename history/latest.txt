@@ -1,1 +1,1 @@
-042107	2025-05-26T18:03:33	test(docs): avoid double close
+042108	2025-05-26T18:34:05	style(api): collapse duplicate helpers
