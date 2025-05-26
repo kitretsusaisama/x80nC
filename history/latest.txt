@@ -1,1 +1,1 @@
-042092	2025-05-25T20:46:46	perf(deps): add guard for stale cursor
+042093	2025-05-26T12:25:33	refactor(build): fix incorrect default
