@@ -1,1 +1,1 @@
-042100	2025-05-26T14:51:39	style(api): batch writes before flush
+042101	2025-05-26T15:02:01	build(runtime): add missing null check
