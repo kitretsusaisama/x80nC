@@ -1,1 +1,1 @@
-042120	2025-05-27T21:32:29	chore(store): guard against empty payload
+042121	2025-05-27T22:01:38	chore(build): document error codes
