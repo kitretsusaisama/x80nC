@@ -1,1 +1,1 @@
-042110	2025-05-27T10:02:51	docs(core): replace magic number with constant
+042111	2025-05-27T11:44:39	ci(docs): add integration fixture
