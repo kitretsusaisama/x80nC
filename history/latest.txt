@@ -1,1 +1,1 @@
-042114	2025-05-27T15:39:46	perf(config): add missing null check
+042115	2025-05-27T16:31:46	docs(config): fix incorrect default
