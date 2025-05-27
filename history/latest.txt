@@ -1,1 +1,1 @@
-042109	2025-05-26T18:34:50	build(ui): fix race in init order
+042110	2025-05-27T10:02:51	docs(core): replace magic number with constant
