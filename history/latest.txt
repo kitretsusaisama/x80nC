@@ -1,1 +1,1 @@
-042151	2025-05-28T18:00:42	feat(docs): move constants to module
+042152	2025-05-28T18:26:43	ci(ui): add timeout to outbound call
