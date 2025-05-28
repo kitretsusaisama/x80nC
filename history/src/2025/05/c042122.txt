@@ -1,0 +1,3 @@
+2025-05-28T10:08:17 perf(cli)
+perf(cli): avoid double close
+synthetic commit 42122/60000
