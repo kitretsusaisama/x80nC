@@ -1,1 +1,1 @@
-042143	2025-05-28T16:01:45	chore(config): make shutdown idempotent
+042144	2025-05-28T16:23:45	feat(core): surface parse errors early
