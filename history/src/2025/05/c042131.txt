@@ -1,0 +1,3 @@
+2025-05-28T12:33:52 perf(docs)
+perf(docs): tighten input validation
+synthetic commit 42131/60000

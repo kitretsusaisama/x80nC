@@ -1,1 +1,1 @@
-042130	2025-05-28T12:09:54	perf(api): shorten critical section
+042131	2025-05-28T12:33:52	perf(docs): tighten input validation
