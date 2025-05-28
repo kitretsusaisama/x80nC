@@ -1,1 +1,1 @@
-042136	2025-05-28T14:03:12	test(docs): fix race in init order
+042137	2025-05-28T14:24:34	build(api): add retry backoff to client
