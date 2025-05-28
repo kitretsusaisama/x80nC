@@ -1,0 +1,3 @@
+2025-05-28T12:09:54 perf(api)
+perf(api): shorten critical section
+synthetic commit 42130/60000
