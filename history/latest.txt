@@ -1,1 +1,1 @@
-042127	2025-05-28T11:47:38	chore(config): align naming with spec
+042128	2025-05-28T11:56:54	feat(api): avoid double close
