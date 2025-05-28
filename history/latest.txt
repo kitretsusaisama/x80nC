@@ -1,1 +1,1 @@
-042131	2025-05-28T12:33:52	perf(docs): tighten input validation
+042132	2025-05-28T13:00:30	test(runtime): add schema version field
