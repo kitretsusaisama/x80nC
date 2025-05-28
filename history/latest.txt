@@ -1,1 +1,1 @@
-042146	2025-05-28T16:49:53	fix(config): fix incorrect default
+042147	2025-05-28T17:10:12	build(deps): shorten critical section
