@@ -1,1 +1,1 @@
-042135	2025-05-28T13:59:08	refactor(store): replace magic number with constant
+042136	2025-05-28T14:03:12	test(docs): fix race in init order
