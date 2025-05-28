@@ -1,1 +1,1 @@
-042133	2025-05-28T13:06:48	feat(ui): add guard for stale cursor
+042134	2025-05-28T13:34:47	docs(store): cache resolved config
