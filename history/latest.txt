@@ -1,1 +1,1 @@
-042134	2025-05-28T13:34:47	docs(store): cache resolved config
+042135	2025-05-28T13:59:08	refactor(store): replace magic number with constant
