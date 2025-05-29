@@ -1,1 +1,1 @@
-042154	2025-05-28T19:01:17	style(build): shorten critical section
+042155	2025-05-29T11:34:10	perf(core): add regression test for parser
