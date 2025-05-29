@@ -1,1 +1,1 @@
-042158	2025-05-29T14:46:10	fix(ui): remove dead branch
+042159	2025-05-29T16:14:01	feat(runtime): add compat shim
