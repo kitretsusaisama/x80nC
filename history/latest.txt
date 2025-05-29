@@ -1,1 +1,1 @@
-042160	2025-05-29T17:37:03	docs(store): tighten input validation
+042161	2025-05-29T19:33:06	docs(deps): extract shared serializer
