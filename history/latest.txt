@@ -1,1 +1,1 @@
-042156	2025-05-29T12:15:26	fix(docs): drop deprecated option alias
+042157	2025-05-29T13:25:36	fix(ui): move constants to module
