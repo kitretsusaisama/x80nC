@@ -1,1 +1,1 @@
-042194	2025-05-30T17:07:49	refactor(ui): replace magic number with constant
+042195	2025-05-30T17:16:56	test(api): align naming with spec
