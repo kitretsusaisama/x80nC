@@ -1,1 +1,1 @@
-042174	2025-05-30T13:58:04	refactor(store): drop deprecated option alias
+042175	2025-05-30T14:14:15	test(core): add bench for sort path
