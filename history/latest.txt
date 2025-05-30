@@ -1,1 +1,1 @@
-042181	2025-05-30T15:12:56	chore(runtime): reduce allocation in hot loop
+042182	2025-05-30T15:22:13	chore(core): stabilise ordering of results
