@@ -1,1 +1,1 @@
-042168	2025-05-30T13:10:11	test(runtime): fix race in init order
+042169	2025-05-30T13:11:25	perf(deps): extract shared serializer
