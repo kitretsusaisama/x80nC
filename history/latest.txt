@@ -1,1 +1,1 @@
-042191	2025-05-30T16:45:32	docs(runtime): simplify state machine
+042192	2025-05-30T16:51:05	build(ui): pin dependency range
