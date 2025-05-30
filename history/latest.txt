@@ -1,1 +1,1 @@
-042171	2025-05-30T13:32:18	perf(docs): extract shared serializer
+042172	2025-05-30T13:38:55	perf(cli): guard against empty payload
