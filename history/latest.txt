@@ -1,1 +1,1 @@
-042238	2025-05-31T16:24:35	style(ui): verify checksum before write
+042239	2025-05-31T16:39:24	feat(build): avoid double close
