@@ -1,1 +1,1 @@
-042230	2025-05-31T14:58:04	build(api): add compat shim
+042231	2025-05-31T15:02:43	build(ui): replace magic number with constant
