@@ -1,1 +1,1 @@
-042239	2025-05-31T16:39:24	feat(build): avoid double close
+042240	2025-05-31T16:58:31	test(ui): align naming with spec
