@@ -1,1 +1,1 @@
-042246	2025-05-31T18:09:32	chore(core): fix off-by-one in pagination
+042247	2025-05-31T18:12:03	fix(deps): replace magic number with constant
