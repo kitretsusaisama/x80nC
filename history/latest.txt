@@ -1,1 +1,1 @@
-042221	2025-05-31T13:59:36	fix(store): document error codes
+042222	2025-05-31T14:05:22	feat(docs): normalise unicode input
