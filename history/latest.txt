@@ -1,1 +1,1 @@
-042258	2025-05-31T20:08:38	style(cli): simplify state machine
+042259	2025-05-31T20:16:18	refactor(deps): document migration steps
