@@ -1,1 +1,1 @@
-042265	2025-05-31T21:24:16	fix(config): stabilise ordering of results
+042266	2025-05-31T21:33:12	build(store): tighten input validation
