@@ -1,1 +1,1 @@
-042225	2025-05-31T14:20:29	chore(docs): extract shared serializer
+042226	2025-05-31T14:28:32	test(build): add guard for stale cursor
