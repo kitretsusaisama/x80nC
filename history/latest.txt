@@ -1,1 +1,1 @@
-042232	2025-05-31T15:15:33	build(deps): simplify state machine
+042233	2025-05-31T15:27:40	test(store): fix race in init order
