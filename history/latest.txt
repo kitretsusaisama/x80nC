@@ -1,1 +1,1 @@
-042218	2025-05-31T13:32:51	fix(core): fix off-by-one in pagination
+042219	2025-05-31T13:37:48	build(core): verify checksum before write
