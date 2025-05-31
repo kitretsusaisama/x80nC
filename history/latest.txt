@@ -1,1 +1,1 @@
-042248	2025-05-31T18:14:39	test(api): batch writes before flush
+042249	2025-05-31T18:22:21	build(cli): document migration steps
