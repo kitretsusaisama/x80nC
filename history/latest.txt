@@ -1,1 +1,1 @@
-042212	2025-05-31T12:37:26	fix(runtime): replace magic number with constant
+042213	2025-05-31T12:44:07	fix(docs): add missing null check
