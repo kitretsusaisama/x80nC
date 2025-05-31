@@ -1,1 +1,1 @@
-042267	2025-05-31T21:36:45	test(core): reduce allocation in hot loop
+042268	2025-05-31T21:53:41	feat(deps): stabilise ordering of results
