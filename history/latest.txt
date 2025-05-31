@@ -1,1 +1,1 @@
-042256	2025-05-31T19:38:03	docs(api): surface parse errors early
+042257	2025-05-31T19:49:37	style(runtime): extract shared serializer
