@@ -1,1 +1,1 @@
-042206	2025-05-31T11:43:27	refactor(docs): add timeout to outbound call
+042207	2025-05-31T11:54:36	fix(deps): drop deprecated option alias
