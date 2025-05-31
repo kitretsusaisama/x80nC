@@ -1,1 +1,1 @@
-042255	2025-05-31T19:19:15	feat(deps): add timeout to outbound call
+042256	2025-05-31T19:38:03	docs(api): surface parse errors early
