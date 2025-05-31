@@ -1,1 +1,1 @@
-042229	2025-05-31T14:53:56	style(runtime): harden path normalisation
+042230	2025-05-31T14:58:04	build(api): add compat shim
