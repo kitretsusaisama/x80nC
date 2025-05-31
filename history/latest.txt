@@ -1,1 +1,1 @@
-042214	2025-05-31T12:46:46	refactor(api): pin dependency range
+042215	2025-05-31T12:57:10	refactor(core): collapse duplicate helpers
