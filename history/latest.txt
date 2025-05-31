@@ -1,1 +1,1 @@
-042216	2025-05-31T13:12:36	chore(runtime): avoid double close
+042217	2025-05-31T13:19:45	ci(runtime): add guard for stale cursor
