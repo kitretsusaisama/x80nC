@@ -1,1 +1,1 @@
-042253	2025-05-31T18:58:42	perf(build): split loader from parser
+042254	2025-05-31T19:15:38	perf(runtime): add bench for sort path
