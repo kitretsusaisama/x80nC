@@ -1,1 +1,1 @@
-042205	2025-05-31T11:29:39	docs(ui): add integration fixture
+042206	2025-05-31T11:43:27	refactor(docs): add timeout to outbound call
