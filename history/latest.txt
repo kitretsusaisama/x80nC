@@ -1,1 +1,1 @@
-042234	2025-05-31T15:40:42	style(deps): replace magic number with constant
+042235	2025-05-31T16:00:30	ci(runtime): surface parse errors early
