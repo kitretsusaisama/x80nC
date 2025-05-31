@@ -1,1 +1,1 @@
-042222	2025-05-31T14:05:22	feat(docs): normalise unicode input
+042223	2025-05-31T14:10:46	style(config): add retry backoff to client
