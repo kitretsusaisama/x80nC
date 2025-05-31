@@ -1,1 +1,1 @@
-042261	2025-05-31T20:28:14	build(cli): add timeout to outbound call
+042262	2025-05-31T20:43:30	perf(config): extract shared serializer
