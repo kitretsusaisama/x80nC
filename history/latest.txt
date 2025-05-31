@@ -1,1 +1,1 @@
-042235	2025-05-31T16:00:30	ci(runtime): surface parse errors early
+042236	2025-05-31T16:14:15	chore(api): cache resolved config
