@@ -1,1 +1,1 @@
-042211	2025-05-31T12:34:17	feat(runtime): bound queue growth
+042212	2025-05-31T12:37:26	fix(runtime): replace magic number with constant
