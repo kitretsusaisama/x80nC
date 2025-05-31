@@ -1,1 +1,1 @@
-042263	2025-05-31T20:57:30	test(ui): guard against empty payload
+042264	2025-05-31T21:05:21	test(ui): fix race in init order
