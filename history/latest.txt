@@ -1,1 +1,1 @@
-042219	2025-05-31T13:37:48	build(core): verify checksum before write
+042220	2025-05-31T13:49:10	test(core): add regression test for parser
