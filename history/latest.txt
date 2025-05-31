@@ -1,1 +1,1 @@
-042236	2025-05-31T16:14:15	chore(api): cache resolved config
+042237	2025-05-31T16:21:19	refactor(docs): surface parse errors early
