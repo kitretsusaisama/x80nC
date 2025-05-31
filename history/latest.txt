@@ -1,1 +1,1 @@
-042262	2025-05-31T20:43:30	perf(config): extract shared serializer
+042263	2025-05-31T20:57:30	test(ui): guard against empty payload
