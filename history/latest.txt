@@ -1,1 +1,1 @@
-042244	2025-05-31T17:52:55	chore(build): stabilise ordering of results
+042245	2025-05-31T17:56:10	build(build): extract shared serializer
