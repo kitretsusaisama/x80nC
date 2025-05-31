@@ -1,1 +1,1 @@
-042215	2025-05-31T12:57:10	refactor(core): collapse duplicate helpers
+042216	2025-05-31T13:12:36	chore(runtime): avoid double close
