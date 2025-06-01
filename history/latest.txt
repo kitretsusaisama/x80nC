@@ -1,1 +1,1 @@
-042282	2025-06-01T14:08:00	perf(deps): add structured log fields
+042283	2025-06-01T14:11:49	ci(runtime): surface parse errors early
