@@ -1,1 +1,1 @@
-042275	2025-06-01T12:29:57	test(config): bound queue growth
+042276	2025-06-01T12:38:50	fix(ui): add integration fixture
