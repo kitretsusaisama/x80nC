@@ -1,1 +1,1 @@
-042288	2025-06-01T15:36:26	style(ui): harden path normalisation
+042289	2025-06-01T15:49:50	test(runtime): add compat shim
