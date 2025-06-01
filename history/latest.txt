@@ -1,1 +1,1 @@
-042281	2025-06-01T14:03:33	test(store): add integration fixture
+042282	2025-06-01T14:08:00	perf(deps): add structured log fields
