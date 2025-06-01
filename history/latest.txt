@@ -1,1 +1,1 @@
-042284	2025-06-01T14:33:51	test(build): shorten critical section
+042285	2025-06-01T14:42:25	style(ui): split loader from parser
