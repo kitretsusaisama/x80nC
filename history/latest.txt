@@ -1,1 +1,1 @@
-042297	2025-06-01T17:24:44	feat(deps): drop deprecated option alias
+042298	2025-06-01T17:27:59	docs(docs): batch writes before flush
