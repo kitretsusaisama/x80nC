@@ -1,1 +1,1 @@
-042286	2025-06-01T14:56:22	refactor(build): pin dependency range
+042287	2025-06-01T15:18:08	test(runtime): tighten input validation
