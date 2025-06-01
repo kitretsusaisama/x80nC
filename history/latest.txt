@@ -1,1 +1,1 @@
-042294	2025-06-01T16:53:08	style(api): surface parse errors early
+042295	2025-06-01T17:04:39	perf(config): reduce allocation in hot loop
