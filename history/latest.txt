@@ -1,1 +1,1 @@
-042279	2025-06-01T13:39:25	feat(config): extract shared serializer
+042280	2025-06-01T14:01:10	docs(docs): batch writes before flush
