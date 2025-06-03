@@ -1,0 +1,3 @@
+2025-06-03T18:32:27 docs(cli)
+docs(cli): avoid double close
+synthetic commit 42348/60000

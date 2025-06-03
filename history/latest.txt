@@ -1,1 +1,1 @@
-042347	2025-06-03T18:25:15	test(cli): batch writes before flush
+042348	2025-06-03T18:32:27	docs(cli): avoid double close
