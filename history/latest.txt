@@ -1,1 +1,1 @@
-042350	2025-06-03T18:42:06	test(deps): add regression test for parser
+042351	2025-06-03T18:47:50	feat(cli): guard against empty payload
