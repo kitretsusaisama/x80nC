@@ -1,1 +1,1 @@
-042338	2025-06-03T17:18:47	fix(deps): normalise unicode input
+042339	2025-06-03T17:32:39	refactor(docs): add structured log fields
