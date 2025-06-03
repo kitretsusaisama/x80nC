@@ -1,1 +1,1 @@
-042359	2025-06-03T19:56:16	docs(core): split loader from parser
+042360	2025-06-03T20:05:28	chore(config): add schema version field
