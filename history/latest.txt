@@ -1,1 +1,1 @@
-042323	2025-06-03T15:26:29	ci(cli): bound queue growth
+042324	2025-06-03T15:36:18	perf(config): reduce allocation in hot loop
