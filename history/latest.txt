@@ -1,1 +1,1 @@
-042365	2025-06-03T20:58:46	test(runtime): add structured log fields
+042366	2025-06-03T21:01:31	build(build): add guard for stale cursor
