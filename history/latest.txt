@@ -1,1 +1,1 @@
-042307	2025-06-03T13:21:46	build(ui): fix off-by-one in pagination
+042308	2025-06-03T13:24:37	refactor(core): add structured log fields
