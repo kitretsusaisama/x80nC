@@ -1,1 +1,1 @@
-042352	2025-06-03T18:51:38	perf(config): bound queue growth
+042353	2025-06-03T19:03:48	fix(config): stabilise ordering of results
