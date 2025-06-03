@@ -1,1 +1,1 @@
-042358	2025-06-03T19:43:59	feat(store): reduce allocation in hot loop
+042359	2025-06-03T19:56:16	docs(core): split loader from parser
