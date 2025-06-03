@@ -1,1 +1,1 @@
-042351	2025-06-03T18:47:50	feat(cli): guard against empty payload
+042352	2025-06-03T18:51:38	perf(config): bound queue growth
