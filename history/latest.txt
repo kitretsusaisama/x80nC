@@ -1,1 +1,1 @@
-042342	2025-06-03T18:03:40	refactor(config): split loader from parser
+042343	2025-06-03T18:07:18	build(core): bound queue growth
