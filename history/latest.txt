@@ -1,1 +1,1 @@
-042339	2025-06-03T17:32:39	refactor(docs): add structured log fields
+042340	2025-06-03T17:44:19	style(docs): verify checksum before write
