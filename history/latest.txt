@@ -1,1 +1,1 @@
-042320	2025-06-03T14:55:14	feat(core): verify checksum before write
+042321	2025-06-03T15:09:13	docs(build): add integration fixture
