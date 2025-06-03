@@ -1,1 +1,1 @@
-042318	2025-06-03T14:40:10	chore(deps): cache resolved config
+042319	2025-06-03T14:53:44	docs(cli): extract shared serializer
