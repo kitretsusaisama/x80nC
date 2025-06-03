@@ -1,1 +1,1 @@
-042348	2025-06-03T18:32:27	docs(cli): avoid double close
+042349	2025-06-03T18:40:13	style(docs): add structured log fields
