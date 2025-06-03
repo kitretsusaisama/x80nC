@@ -1,1 +1,1 @@
-042343	2025-06-03T18:07:18	build(core): bound queue growth
+042344	2025-06-03T18:09:33	chore(config): add missing null check
