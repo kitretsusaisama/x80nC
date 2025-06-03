@@ -1,1 +1,1 @@
-042329	2025-06-03T16:21:12	test(store): reduce allocation in hot loop
+042330	2025-06-03T16:31:22	refactor(build): add integration fixture
