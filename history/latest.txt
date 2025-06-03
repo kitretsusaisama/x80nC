@@ -1,1 +1,1 @@
-042364	2025-06-03T20:55:48	docs(cli): add regression test for parser
+042365	2025-06-03T20:58:46	test(runtime): add structured log fields
