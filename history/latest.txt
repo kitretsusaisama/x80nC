@@ -1,1 +1,1 @@
-042341	2025-06-03T17:51:13	refactor(deps): add timeout to outbound call
+042342	2025-06-03T18:03:40	refactor(config): split loader from parser
