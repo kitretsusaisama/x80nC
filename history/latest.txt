@@ -1,1 +1,1 @@
-042312	2025-06-03T13:55:44	feat(core): document error codes
+042313	2025-06-03T13:58:36	style(docs): verify checksum before write
