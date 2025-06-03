@@ -1,1 +1,1 @@
-042357	2025-06-03T19:41:26	test(docs): add guard for stale cursor
+042358	2025-06-03T19:43:59	feat(store): reduce allocation in hot loop
