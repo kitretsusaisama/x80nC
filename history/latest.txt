@@ -1,1 +1,1 @@
-042353	2025-06-03T19:03:48	fix(config): stabilise ordering of results
+042354	2025-06-03T19:10:18	feat(core): add compat shim
