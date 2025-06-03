@@ -1,1 +1,1 @@
-042334	2025-06-03T16:55:48	ci(core): simplify state machine
+042335	2025-06-03T17:01:42	refactor(ui): add compat shim
