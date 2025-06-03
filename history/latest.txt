@@ -1,1 +1,1 @@
-042319	2025-06-03T14:53:44	docs(cli): extract shared serializer
+042320	2025-06-03T14:55:14	feat(core): verify checksum before write
