@@ -1,1 +1,1 @@
-042361	2025-06-03T20:18:40	docs(build): add compat shim
+042362	2025-06-03T20:30:22	perf(docs): cache resolved config
