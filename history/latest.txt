@@ -1,1 +1,1 @@
-042336	2025-06-03T17:10:58	test(config): add timeout to outbound call
+042337	2025-06-03T17:13:18	ci(deps): align naming with spec
