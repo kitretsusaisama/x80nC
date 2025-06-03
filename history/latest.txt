@@ -1,1 +1,1 @@
-042360	2025-06-03T20:05:28	chore(config): add schema version field
+042361	2025-06-03T20:18:40	docs(build): add compat shim
