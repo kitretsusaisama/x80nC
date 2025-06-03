@@ -1,1 +1,1 @@
-042310	2025-06-03T13:33:38	build(config): pin dependency range
+042311	2025-06-03T13:47:45	feat(deps): make shutdown idempotent
