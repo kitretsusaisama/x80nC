@@ -1,1 +1,1 @@
-042324	2025-06-03T15:36:18	perf(config): reduce allocation in hot loop
+042325	2025-06-03T15:50:25	chore(store): add regression test for parser
