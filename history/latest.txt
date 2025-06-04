@@ -1,1 +1,1 @@
-042374	2025-06-04T11:40:48	style(ui): pin dependency range
+042375	2025-06-04T11:44:02	feat(api): fix race in init order
