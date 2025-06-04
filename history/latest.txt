@@ -1,1 +1,1 @@
-042420	2025-06-04T19:31:47	style(deps): document error codes
+042421	2025-06-04T19:47:17	docs(config): add timeout to outbound call
