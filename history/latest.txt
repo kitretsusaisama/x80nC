@@ -1,1 +1,1 @@
-042399	2025-06-04T15:37:35	fix(deps): add compat shim
+042400	2025-06-04T15:49:06	fix(api): stabilise ordering of results
