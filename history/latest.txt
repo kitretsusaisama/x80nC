@@ -1,1 +1,1 @@
-042408	2025-06-04T17:30:19	docs(build): cache resolved config
+042409	2025-06-04T17:36:05	perf(cli): fix off-by-one in pagination
