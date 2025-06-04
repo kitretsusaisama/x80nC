@@ -1,1 +1,1 @@
-042413	2025-06-04T18:13:32	chore(cli): drop deprecated option alias
+042414	2025-06-04T18:18:19	build(api): document error codes
