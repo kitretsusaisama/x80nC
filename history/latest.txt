@@ -1,1 +1,1 @@
-042400	2025-06-04T15:49:06	fix(api): stabilise ordering of results
+042401	2025-06-04T16:04:47	chore(runtime): verify checksum before write
