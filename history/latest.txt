@@ -1,1 +1,1 @@
-042404	2025-06-04T16:45:27	fix(cli): harden path normalisation
+042405	2025-06-04T16:48:59	refactor(docs): verify checksum before write
