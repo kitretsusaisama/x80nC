@@ -1,1 +1,1 @@
-042375	2025-06-04T11:44:02	feat(api): fix race in init order
+042376	2025-06-04T11:59:18	chore(docs): document migration steps
