@@ -1,1 +1,1 @@
-042421	2025-06-04T19:47:17	docs(config): add timeout to outbound call
+042422	2025-06-04T20:03:16	chore(core): cache resolved config
