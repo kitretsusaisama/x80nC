@@ -1,1 +1,1 @@
-042377	2025-06-04T12:03:49	fix(core): fix race in init order
+042378	2025-06-04T12:18:19	feat(ui): stabilise ordering of results
