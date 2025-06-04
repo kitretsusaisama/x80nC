@@ -1,1 +1,1 @@
-042402	2025-06-04T16:12:43	perf(store): drop deprecated option alias
+042403	2025-06-04T16:32:09	chore(deps): add missing null check
