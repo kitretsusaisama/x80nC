@@ -1,1 +1,1 @@
-042393	2025-06-04T14:39:03	ci(runtime): surface parse errors early
+042394	2025-06-04T14:44:46	refactor(store): add missing null check
