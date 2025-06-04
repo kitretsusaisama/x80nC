@@ -1,1 +1,1 @@
-042417	2025-06-04T18:50:40	ci(deps): cache resolved config
+042418	2025-06-04T18:54:30	docs(ui): guard against empty payload
