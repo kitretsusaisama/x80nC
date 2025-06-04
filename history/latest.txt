@@ -1,1 +1,1 @@
-042366	2025-06-03T21:01:31	build(build): add guard for stale cursor
+042367	2025-06-04T10:22:12	perf(cli): add guard for stale cursor
