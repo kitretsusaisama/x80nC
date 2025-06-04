@@ -1,1 +1,1 @@
-042398	2025-06-04T15:33:34	docs(core): add missing null check
+042399	2025-06-04T15:37:35	fix(deps): add compat shim
