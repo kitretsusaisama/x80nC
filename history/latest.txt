@@ -1,1 +1,1 @@
-042376	2025-06-04T11:59:18	chore(docs): document migration steps
+042377	2025-06-04T12:03:49	fix(core): fix race in init order
