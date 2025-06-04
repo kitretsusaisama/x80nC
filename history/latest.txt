@@ -1,1 +1,1 @@
-042372	2025-06-04T11:13:53	test(deps): move constants to module
+042373	2025-06-04T11:28:30	chore(cli): split loader from parser
