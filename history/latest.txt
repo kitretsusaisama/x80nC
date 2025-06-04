@@ -1,1 +1,1 @@
-042407	2025-06-04T17:10:16	chore(config): drop deprecated option alias
+042408	2025-06-04T17:30:19	docs(build): cache resolved config
