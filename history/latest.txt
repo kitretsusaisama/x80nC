@@ -1,1 +1,1 @@
-042386	2025-06-04T13:39:15	style(api): add retry backoff to client
+042387	2025-06-04T13:43:59	docs(cli): add integration fixture
