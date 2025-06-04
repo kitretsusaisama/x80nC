@@ -1,1 +1,1 @@
-042397	2025-06-04T15:17:08	docs(docs): drop deprecated option alias
+042398	2025-06-04T15:33:34	docs(core): add missing null check
