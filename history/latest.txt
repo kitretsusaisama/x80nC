@@ -1,1 +1,1 @@
-042422	2025-06-04T20:03:16	chore(core): cache resolved config
+042423	2025-06-04T20:10:07	feat(store): move constants to module
