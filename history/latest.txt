@@ -1,1 +1,1 @@
-042371	2025-06-04T11:02:56	perf(cli): fix off-by-one in pagination
+042372	2025-06-04T11:13:53	test(deps): move constants to module
