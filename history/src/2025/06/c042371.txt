@@ -1,0 +1,3 @@
+2025-06-04T11:02:56 perf(cli)
+perf(cli): fix off-by-one in pagination
+synthetic commit 42371/60000
