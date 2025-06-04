@@ -1,1 +1,1 @@
-042382	2025-06-04T12:50:34	test(api): reduce allocation in hot loop
+042383	2025-06-04T13:03:33	test(deps): add schema version field
