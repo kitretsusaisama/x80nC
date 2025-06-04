@@ -1,1 +1,1 @@
-042394	2025-06-04T14:44:46	refactor(store): add missing null check
+042395	2025-06-04T15:02:36	perf(core): add missing null check
