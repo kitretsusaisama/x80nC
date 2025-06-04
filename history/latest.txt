@@ -1,1 +1,1 @@
-042424	2025-06-04T20:30:36	fix(store): harden path normalisation
+042425	2025-06-04T20:34:15	build(config): guard against empty payload
