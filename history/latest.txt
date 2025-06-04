@@ -1,1 +1,1 @@
-042373	2025-06-04T11:28:30	chore(cli): split loader from parser
+042374	2025-06-04T11:40:48	style(ui): pin dependency range
