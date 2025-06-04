@@ -1,1 +1,1 @@
-042392	2025-06-04T14:30:24	perf(config): make shutdown idempotent
+042393	2025-06-04T14:39:03	ci(runtime): surface parse errors early
