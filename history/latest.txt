@@ -1,1 +1,1 @@
-042381	2025-06-04T12:46:31	ci(deps): cache resolved config
+042382	2025-06-04T12:50:34	test(api): reduce allocation in hot loop
