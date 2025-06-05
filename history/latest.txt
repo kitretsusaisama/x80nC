@@ -1,1 +1,1 @@
-042429	2025-06-05T14:24:45	refactor(runtime): avoid double close
+042430	2025-06-05T17:30:19	refactor(ui): tighten input validation
