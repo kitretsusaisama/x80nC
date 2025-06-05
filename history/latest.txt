@@ -1,1 +1,1 @@
-042431	2025-06-05T20:34:45	build(config): add schema version field
+042432	2025-06-05T21:31:30	fix(ui): add missing null check
