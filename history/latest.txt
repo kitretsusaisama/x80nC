@@ -1,1 +1,1 @@
-042426	2025-06-04T20:41:40	perf(deps): add retry backoff to client
+042427	2025-06-05T10:00:21	fix(docs): make shutdown idempotent
