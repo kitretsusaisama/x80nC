@@ -1,1 +1,1 @@
-042430	2025-06-05T17:30:19	refactor(ui): tighten input validation
+042431	2025-06-05T20:34:45	build(config): add schema version field
