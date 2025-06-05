@@ -1,1 +1,1 @@
-042427	2025-06-05T10:00:21	fix(docs): make shutdown idempotent
+042428	2025-06-05T12:09:58	perf(ui): guard against empty payload
