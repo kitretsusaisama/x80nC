@@ -1,1 +1,1 @@
-042434	2025-06-06T14:18:21	test(runtime): harden path normalisation
+042435	2025-06-06T15:20:19	style(config): pin dependency range
