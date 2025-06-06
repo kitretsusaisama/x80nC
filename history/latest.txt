@@ -1,1 +1,1 @@
-042432	2025-06-05T21:31:30	fix(ui): add missing null check
+042433	2025-06-06T11:41:12	ci(deps): avoid double close
