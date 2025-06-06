@@ -1,1 +1,1 @@
-042437	2025-06-06T19:04:27	chore(build): extract shared serializer
+042438	2025-06-06T20:27:02	style(core): add regression test for parser
