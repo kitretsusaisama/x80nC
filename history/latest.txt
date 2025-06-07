@@ -1,1 +1,1 @@
-042440	2025-06-06T22:59:39	refactor(ui): guard against empty payload
+042441	2025-06-07T10:33:41	style(runtime): stabilise ordering of results
