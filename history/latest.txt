@@ -1,1 +1,1 @@
-042442	2025-06-07T11:31:52	fix(store): verify checksum before write
+042443	2025-06-07T14:31:08	fix(cli): clean up unused imports
