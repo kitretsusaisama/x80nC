@@ -1,1 +1,1 @@
-042501	2025-06-08T15:18:41	chore(core): harden path normalisation
+042502	2025-06-08T15:22:14	chore(core): guard against empty payload
