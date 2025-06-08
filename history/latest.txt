@@ -1,1 +1,1 @@
-042458	2025-06-08T10:37:07	style(store): remove dead branch
+042459	2025-06-08T10:49:09	fix(cli): add regression test for parser
