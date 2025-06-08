@@ -1,1 +1,1 @@
-042451	2025-06-08T09:31:57	ci(api): surface parse errors early
+042452	2025-06-08T09:35:56	fix(runtime): drop deprecated option alias
