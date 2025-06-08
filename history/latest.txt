@@ -1,1 +1,1 @@
-042464	2025-06-08T11:23:18	refactor(store): replace magic number with constant
+042465	2025-06-08T11:34:39	refactor(ui): extract shared serializer
