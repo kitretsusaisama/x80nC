@@ -1,1 +1,1 @@
-042487	2025-06-08T13:37:58	build(ui): harden path normalisation
+042488	2025-06-08T13:40:09	refactor(config): tighten input validation
