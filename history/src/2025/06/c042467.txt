@@ -1,0 +1,3 @@
+2025-06-08T11:43:24 refactor(api)
+refactor(api): guard against empty payload
+synthetic commit 42467/60000

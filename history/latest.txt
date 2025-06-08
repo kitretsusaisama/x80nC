@@ -1,1 +1,1 @@
-042466	2025-06-08T11:37:34	style(build): pin dependency range
+042467	2025-06-08T11:43:24	refactor(api): guard against empty payload
