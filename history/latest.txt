@@ -1,1 +1,1 @@
-042460	2025-06-08T11:00:36	refactor(ui): split loader from parser
+042461	2025-06-08T11:07:53	docs(deps): reduce allocation in hot loop
