@@ -1,1 +1,1 @@
-042503	2025-06-08T15:33:54	chore(api): add schema version field
+042504	2025-06-08T15:45:40	perf(config): normalise unicode input
