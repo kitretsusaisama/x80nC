@@ -1,1 +1,1 @@
-042456	2025-06-08T10:17:52	build(docs): replace magic number with constant
+042457	2025-06-08T10:28:24	style(api): collapse duplicate helpers
