@@ -1,1 +1,1 @@
-042454	2025-06-08T09:55:13	refactor(runtime): add regression test for parser
+042455	2025-06-08T10:05:12	feat(docs): add guard for stale cursor
