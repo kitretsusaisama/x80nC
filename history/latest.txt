@@ -1,1 +1,1 @@
-042510	2025-06-08T16:36:00	fix(ui): make shutdown idempotent
+042511	2025-06-08T16:41:52	feat(runtime): surface parse errors early
