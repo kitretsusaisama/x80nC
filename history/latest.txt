@@ -1,1 +1,1 @@
-042506	2025-06-08T15:56:09	perf(cli): add structured log fields
+042507	2025-06-08T16:08:29	refactor(deps): fix race in init order
