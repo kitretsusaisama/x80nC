@@ -1,1 +1,1 @@
-042491	2025-06-08T14:08:57	build(store): add bench for sort path
+042492	2025-06-08T14:12:10	build(core): batch writes before flush
