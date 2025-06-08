@@ -1,1 +1,1 @@
-042479	2025-06-08T12:44:33	test(store): replace magic number with constant
+042480	2025-06-08T12:45:18	feat(build): fix off-by-one in pagination
