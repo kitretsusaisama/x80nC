@@ -1,1 +1,1 @@
-042504	2025-06-08T15:45:40	perf(config): normalise unicode input
+042505	2025-06-08T15:48:50	style(runtime): move constants to module
