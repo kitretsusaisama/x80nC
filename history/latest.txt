@@ -1,1 +1,1 @@
-042467	2025-06-08T11:43:24	refactor(api): guard against empty payload
+042468	2025-06-08T11:53:40	refactor(cli): split loader from parser
