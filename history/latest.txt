@@ -1,1 +1,1 @@
-042447	2025-06-08T09:01:20	style(deps): replace magic number with constant
+042448	2025-06-08T09:13:01	perf(build): add guard for stale cursor
