@@ -1,1 +1,1 @@
-042471	2025-06-08T12:01:16	feat(docs): bound queue growth
+042472	2025-06-08T12:02:03	docs(cli): drop deprecated option alias
