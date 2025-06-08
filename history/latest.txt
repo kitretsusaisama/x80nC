@@ -1,1 +1,1 @@
-042508	2025-06-08T16:21:00	chore(config): bound queue growth
+042509	2025-06-08T16:33:30	fix(store): split loader from parser
