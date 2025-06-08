@@ -1,1 +1,1 @@
-042509	2025-06-08T16:33:30	fix(store): split loader from parser
+042510	2025-06-08T16:36:00	fix(ui): make shutdown idempotent
