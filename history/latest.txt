@@ -1,1 +1,1 @@
-042482	2025-06-08T12:56:11	style(cli): extract shared serializer
+042483	2025-06-08T13:05:26	refactor(build): surface parse errors early
