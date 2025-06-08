@@ -1,1 +1,1 @@
-042502	2025-06-08T15:22:14	chore(core): guard against empty payload
+042503	2025-06-08T15:33:54	chore(api): add schema version field
