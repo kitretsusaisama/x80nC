@@ -1,1 +1,1 @@
-042512	2025-06-08T16:53:22	refactor(api): stabilise ordering of results
+042513	2025-06-08T16:57:38	docs(core): verify checksum before write
