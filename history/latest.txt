@@ -1,1 +1,1 @@
-042469	2025-06-08T11:59:42	refactor(runtime): shorten critical section
+042470	2025-06-08T12:00:27	fix(docs): surface parse errors early
