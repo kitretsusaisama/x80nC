@@ -1,1 +1,1 @@
-042496	2025-06-08T14:52:26	feat(config): harden path normalisation
+042497	2025-06-08T14:58:24	fix(cli): fix incorrect default
