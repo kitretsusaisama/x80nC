@@ -1,1 +1,1 @@
-042517	2025-06-08T17:12:06	docs(config): simplify state machine
+042518	2025-06-08T17:17:21	refactor(core): avoid double close
