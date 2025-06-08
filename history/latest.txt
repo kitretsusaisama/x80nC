@@ -1,1 +1,1 @@
-042478	2025-06-08T12:32:34	refactor(deps): add bench for sort path
+042479	2025-06-08T12:44:33	test(store): replace magic number with constant
