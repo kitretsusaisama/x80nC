@@ -1,1 +1,1 @@
-042470	2025-06-08T12:00:27	fix(docs): surface parse errors early
+042471	2025-06-08T12:01:16	feat(docs): bound queue growth
