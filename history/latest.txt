@@ -1,1 +1,1 @@
-042455	2025-06-08T10:05:12	feat(docs): add guard for stale cursor
+042456	2025-06-08T10:17:52	build(docs): replace magic number with constant
