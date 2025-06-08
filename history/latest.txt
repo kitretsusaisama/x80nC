@@ -1,1 +1,1 @@
-042480	2025-06-08T12:45:18	feat(build): fix off-by-one in pagination
+042481	2025-06-08T12:54:43	style(ui): pin dependency range
