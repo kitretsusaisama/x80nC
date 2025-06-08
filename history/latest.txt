@@ -1,1 +1,1 @@
-042507	2025-06-08T16:08:29	refactor(deps): fix race in init order
+042508	2025-06-08T16:21:00	chore(config): bound queue growth
