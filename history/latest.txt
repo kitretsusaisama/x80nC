@@ -1,1 +1,1 @@
-042453	2025-06-08T09:43:16	fix(core): tighten input validation
+042454	2025-06-08T09:55:13	refactor(runtime): add regression test for parser
