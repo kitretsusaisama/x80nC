@@ -1,1 +1,1 @@
-042463	2025-06-08T11:15:02	ci(docs): stabilise ordering of results
+042464	2025-06-08T11:23:18	refactor(store): replace magic number with constant
