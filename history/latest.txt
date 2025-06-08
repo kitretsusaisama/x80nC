@@ -1,1 +1,1 @@
-042459	2025-06-08T10:49:09	fix(cli): add regression test for parser
+042460	2025-06-08T11:00:36	refactor(ui): split loader from parser
