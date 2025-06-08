@@ -1,1 +1,1 @@
-042497	2025-06-08T14:58:24	fix(cli): fix incorrect default
+042498	2025-06-08T15:00:04	perf(docs): remove dead branch
