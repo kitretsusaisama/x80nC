@@ -1,1 +1,1 @@
-042468	2025-06-08T11:53:40	refactor(cli): split loader from parser
+042469	2025-06-08T11:59:42	refactor(runtime): shorten critical section
