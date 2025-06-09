@@ -1,1 +1,1 @@
-042536	2025-06-09T14:25:38	ci(store): batch writes before flush
+042537	2025-06-09T14:27:45	chore(store): add compat shim
