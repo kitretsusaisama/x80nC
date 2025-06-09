@@ -1,1 +1,1 @@
-042544	2025-06-09T14:56:53	build(ui): shorten critical section
+042545	2025-06-09T14:58:56	chore(deps): bound queue growth
