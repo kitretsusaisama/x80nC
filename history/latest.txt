@@ -1,1 +1,1 @@
-042534	2025-06-09T14:17:37	docs(config): make shutdown idempotent
+042535	2025-06-09T14:24:37	chore(build): extract shared serializer
