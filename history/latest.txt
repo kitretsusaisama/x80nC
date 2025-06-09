@@ -1,1 +1,1 @@
-042532	2025-06-09T14:11:30	build(config): add guard for stale cursor
+042533	2025-06-09T14:15:53	ci(api): verify checksum before write
