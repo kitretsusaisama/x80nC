@@ -1,1 +1,1 @@
-042524	2025-06-08T17:53:12	fix(store): shorten critical section
+042525	2025-06-09T13:26:31	chore(store): add bench for sort path
