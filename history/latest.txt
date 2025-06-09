@@ -1,1 +1,1 @@
-042568	2025-06-09T17:50:39	ci(docs): tighten input validation
+042569	2025-06-09T17:52:35	ci(api): fix off-by-one in pagination
