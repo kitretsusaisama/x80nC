@@ -1,1 +1,1 @@
-042563	2025-06-09T17:22:14	refactor(docs): add regression test for parser
+042564	2025-06-09T17:32:37	refactor(config): fix race in init order
