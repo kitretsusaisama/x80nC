@@ -1,0 +1,3 @@
+2025-06-09T14:25:38 ci(store)
+ci(store): batch writes before flush
+synthetic commit 42536/60000

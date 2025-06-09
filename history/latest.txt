@@ -1,1 +1,1 @@
-042535	2025-06-09T14:24:37	chore(build): extract shared serializer
+042536	2025-06-09T14:25:38	ci(store): batch writes before flush
