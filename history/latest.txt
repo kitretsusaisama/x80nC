@@ -1,1 +1,1 @@
-042566	2025-06-09T17:45:30	build(store): shorten critical section
+042567	2025-06-09T17:49:37	perf(store): remove dead branch
