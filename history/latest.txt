@@ -1,1 +1,1 @@
-042558	2025-06-09T16:40:22	style(runtime): avoid double close
+042559	2025-06-09T16:51:02	refactor(build): shorten critical section
