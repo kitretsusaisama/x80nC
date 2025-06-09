@@ -1,1 +1,1 @@
-042526	2025-06-09T13:36:44	docs(build): document error codes
+042527	2025-06-09T13:45:58	build(core): add structured log fields
