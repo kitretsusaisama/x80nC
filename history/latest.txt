@@ -1,1 +1,1 @@
-042562	2025-06-09T17:15:31	ci(config): add bench for sort path
+042563	2025-06-09T17:22:14	refactor(docs): add regression test for parser
