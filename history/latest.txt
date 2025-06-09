@@ -1,1 +1,1 @@
-042565	2025-06-09T17:37:40	ci(runtime): fix incorrect default
+042566	2025-06-09T17:45:30	build(store): shorten critical section
