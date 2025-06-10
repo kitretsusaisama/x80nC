@@ -1,1 +1,1 @@
-042571	2025-06-10T11:40:43	feat(build): stabilise ordering of results
+042572	2025-06-10T12:49:22	feat(cli): make shutdown idempotent
