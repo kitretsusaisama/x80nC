@@ -1,1 +1,1 @@
-042576	2025-06-10T16:50:24	test(deps): collapse duplicate helpers
+042577	2025-06-10T18:18:17	refactor(core): shorten critical section
