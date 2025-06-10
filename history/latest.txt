@@ -1,1 +1,1 @@
-042569	2025-06-09T17:52:35	ci(api): fix off-by-one in pagination
+042570	2025-06-10T09:40:20	chore(deps): tighten input validation
