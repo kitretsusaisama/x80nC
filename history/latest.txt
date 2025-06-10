@@ -1,1 +1,1 @@
-042575	2025-06-10T16:49:37	fix(core): surface parse errors early
+042576	2025-06-10T16:50:24	test(deps): collapse duplicate helpers
