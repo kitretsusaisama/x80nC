@@ -1,1 +1,1 @@
-042582	2025-06-11T12:29:27	perf(store): stabilise ordering of results
+042583	2025-06-11T15:26:47	style(cli): extract shared serializer
