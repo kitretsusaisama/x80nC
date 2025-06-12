@@ -1,1 +1,1 @@
-042588	2025-06-12T09:40:14	chore(ui): add retry backoff to client
+042589	2025-06-12T10:06:20	docs(deps): fix race in init order
