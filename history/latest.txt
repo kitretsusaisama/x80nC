@@ -1,1 +1,1 @@
-042597	2025-06-12T19:23:43	feat(core): bound queue growth
+042598	2025-06-12T20:27:07	feat(api): add schema version field
