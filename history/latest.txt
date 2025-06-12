@@ -1,1 +1,1 @@
-042591	2025-06-12T12:06:35	docs(docs): shorten critical section
+042592	2025-06-12T13:47:58	fix(config): add structured log fields
