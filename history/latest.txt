@@ -1,1 +1,1 @@
-042596	2025-06-12T18:16:52	perf(config): fix incorrect default
+042597	2025-06-12T19:23:43	feat(core): bound queue growth
