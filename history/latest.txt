@@ -1,1 +1,1 @@
-042587	2025-06-12T09:39:29	feat(docs): add integration fixture
+042588	2025-06-12T09:40:14	chore(ui): add retry backoff to client
