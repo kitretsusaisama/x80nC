@@ -1,1 +1,1 @@
-042592	2025-06-12T13:47:58	fix(config): add structured log fields
+042593	2025-06-12T14:59:04	style(build): extract shared serializer
