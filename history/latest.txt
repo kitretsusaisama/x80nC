@@ -1,1 +1,1 @@
-042602	2025-06-13T14:47:27	perf(core): align naming with spec
+042603	2025-06-13T14:59:15	ci(core): move constants to module
