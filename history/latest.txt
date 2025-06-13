@@ -1,1 +1,1 @@
-042599	2025-06-13T12:47:48	perf(core): avoid double close
+042600	2025-06-13T13:12:15	feat(deps): add retry backoff to client
