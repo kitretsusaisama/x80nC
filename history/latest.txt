@@ -1,1 +1,1 @@
-042604	2025-06-13T15:12:32	test(deps): make shutdown idempotent
+042605	2025-06-13T16:37:36	chore(store): tighten input validation
