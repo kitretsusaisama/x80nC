@@ -1,1 +1,1 @@
-042600	2025-06-13T13:12:15	feat(deps): add retry backoff to client
+042601	2025-06-13T14:17:44	build(config): move constants to module
