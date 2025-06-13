@@ -1,1 +1,1 @@
-042606	2025-06-13T17:49:22	style(cli): document migration steps
+042607	2025-06-13T19:08:16	style(cli): extract shared serializer
