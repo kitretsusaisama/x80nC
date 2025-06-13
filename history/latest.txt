@@ -1,1 +1,1 @@
-042608	2025-06-13T20:03:33	fix(docs): make shutdown idempotent
+042609	2025-06-13T20:08:31	docs(api): tighten input validation
