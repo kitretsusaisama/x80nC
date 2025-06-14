@@ -1,1 +1,1 @@
-042623	2025-06-14T13:43:06	build(docs): replace magic number with constant
+042624	2025-06-14T14:10:37	fix(docs): add regression test for parser
