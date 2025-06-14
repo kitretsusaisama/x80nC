@@ -1,0 +1,3 @@
+2025-06-14T16:56:48 perf(build)
+perf(build): add schema version field
+synthetic commit 42632/60000
