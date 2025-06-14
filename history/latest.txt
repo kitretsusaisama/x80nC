@@ -1,1 +1,1 @@
-042633	2025-06-14T17:24:35	feat(cli): move constants to module
+042634	2025-06-14T17:59:35	test(docs): add retry backoff to client
