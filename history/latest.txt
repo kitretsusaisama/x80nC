@@ -1,1 +1,1 @@
-042622	2025-06-14T13:17:56	chore(build): split loader from parser
+042623	2025-06-14T13:43:06	build(docs): replace magic number with constant
