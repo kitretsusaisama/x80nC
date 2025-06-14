@@ -1,1 +1,1 @@
-042612	2025-06-14T10:31:13	docs(deps): make shutdown idempotent
+042613	2025-06-14T10:51:55	style(cli): tighten input validation
