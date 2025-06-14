@@ -1,1 +1,1 @@
-042610	2025-06-14T10:15:13	refactor(runtime): add compat shim
+042611	2025-06-14T10:29:37	fix(core): replace magic number with constant
