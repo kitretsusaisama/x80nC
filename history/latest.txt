@@ -1,1 +1,1 @@
-042609	2025-06-13T20:08:31	docs(api): tighten input validation
+042610	2025-06-14T10:15:13	refactor(runtime): add compat shim
