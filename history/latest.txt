@@ -1,1 +1,1 @@
-042630	2025-06-14T15:53:30	ci(api): replace magic number with constant
+042631	2025-06-14T16:21:47	refactor(docs): add compat shim
