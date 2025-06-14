@@ -1,1 +1,1 @@
-042627	2025-06-14T15:12:31	feat(docs): add compat shim
+042628	2025-06-14T15:38:26	build(build): extract shared serializer
