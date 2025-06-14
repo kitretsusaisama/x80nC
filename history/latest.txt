@@ -1,1 +1,1 @@
-042628	2025-06-14T15:38:26	build(build): extract shared serializer
+042629	2025-06-14T15:47:18	ci(core): split loader from parser
