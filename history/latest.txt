@@ -1,1 +1,1 @@
-042613	2025-06-14T10:51:55	style(cli): tighten input validation
+042614	2025-06-14T10:57:21	test(core): harden path normalisation
