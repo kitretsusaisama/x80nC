@@ -1,1 +1,1 @@
-042666	2025-06-15T16:10:16	ci(core): align naming with spec
+042667	2025-06-15T16:23:52	test(runtime): pin dependency range
