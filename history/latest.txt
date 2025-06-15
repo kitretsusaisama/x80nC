@@ -1,1 +1,1 @@
-042638	2025-06-14T18:56:50	refactor(cli): add retry backoff to client
+042639	2025-06-15T12:30:39	feat(docs): bound queue growth
