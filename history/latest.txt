@@ -1,1 +1,1 @@
-042647	2025-06-15T13:57:20	style(build): fix off-by-one in pagination
+042648	2025-06-15T13:58:40	feat(core): simplify state machine
