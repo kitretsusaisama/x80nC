@@ -1,1 +1,1 @@
-042639	2025-06-15T12:30:39	feat(docs): bound queue growth
+042640	2025-06-15T12:37:46	fix(store): add guard for stale cursor
