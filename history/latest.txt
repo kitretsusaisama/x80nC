@@ -1,1 +1,1 @@
-042676	2025-06-15T17:42:18	fix(api): stabilise ordering of results
+042677	2025-06-15T17:45:05	fix(runtime): add missing null check
