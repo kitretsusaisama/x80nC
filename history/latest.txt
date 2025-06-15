@@ -1,1 +1,1 @@
-042661	2025-06-15T15:29:36	perf(api): add guard for stale cursor
+042662	2025-06-15T15:43:29	perf(config): tighten input validation
