@@ -1,1 +1,1 @@
-042642	2025-06-15T13:00:09	perf(cli): document error codes
+042643	2025-06-15T13:10:39	perf(runtime): extract shared serializer
