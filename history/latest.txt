@@ -1,1 +1,1 @@
-042648	2025-06-15T13:58:40	feat(core): simplify state machine
+042649	2025-06-15T14:04:55	chore(core): fix off-by-one in pagination
