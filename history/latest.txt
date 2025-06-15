@@ -1,1 +1,1 @@
-042655	2025-06-15T14:54:48	chore(docs): normalise unicode input
+042656	2025-06-15T15:07:07	test(config): fix off-by-one in pagination
