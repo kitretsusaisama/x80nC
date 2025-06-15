@@ -1,1 +1,1 @@
-042658	2025-06-15T15:22:46	chore(core): add schema version field
+042659	2025-06-15T15:24:52	build(ui): stabilise ordering of results
