@@ -1,1 +1,1 @@
-042649	2025-06-15T14:04:55	chore(core): fix off-by-one in pagination
+042650	2025-06-15T14:12:04	refactor(core): add integration fixture
