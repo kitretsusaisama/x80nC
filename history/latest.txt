@@ -1,1 +1,1 @@
-042650	2025-06-15T14:12:04	refactor(core): add integration fixture
+042651	2025-06-15T14:16:18	style(store): fix off-by-one in pagination
