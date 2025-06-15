@@ -1,1 +1,1 @@
-042664	2025-06-15T15:59:49	feat(core): add compat shim
+042665	2025-06-15T16:05:46	test(api): stabilise ordering of results
