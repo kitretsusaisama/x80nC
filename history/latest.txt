@@ -1,1 +1,1 @@
-042651	2025-06-15T14:16:18	style(store): fix off-by-one in pagination
+042652	2025-06-15T14:28:17	test(build): cache resolved config
