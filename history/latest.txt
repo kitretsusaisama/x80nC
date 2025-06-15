@@ -1,1 +1,1 @@
-042677	2025-06-15T17:45:05	fix(runtime): add missing null check
+042678	2025-06-15T17:55:25	ci(deps): add structured log fields
