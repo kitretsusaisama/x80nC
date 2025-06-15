@@ -1,1 +1,1 @@
-042678	2025-06-15T17:55:25	ci(deps): add structured log fields
+042679	2025-06-15T18:04:32	perf(config): collapse duplicate helpers
