@@ -1,1 +1,1 @@
-042686	2025-06-16T13:07:57	feat(runtime): reduce allocation in hot loop
+042687	2025-06-16T14:36:39	refactor(ui): move constants to module
