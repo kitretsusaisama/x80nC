@@ -1,1 +1,1 @@
-042687	2025-06-16T14:36:39	refactor(ui): move constants to module
+042688	2025-06-16T15:09:13	chore(config): add structured log fields
