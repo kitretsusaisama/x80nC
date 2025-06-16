@@ -1,1 +1,1 @@
-042689	2025-06-16T16:49:12	docs(docs): align naming with spec
+042690	2025-06-16T17:41:19	style(config): fix off-by-one in pagination
