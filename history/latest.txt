@@ -1,1 +1,1 @@
-042691	2025-06-16T17:44:41	fix(cli): reduce allocation in hot loop
+042692	2025-06-16T18:45:51	perf(cli): simplify state machine
