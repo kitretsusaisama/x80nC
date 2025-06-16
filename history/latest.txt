@@ -1,1 +1,1 @@
-042680	2025-06-15T18:11:57	refactor(docs): add integration fixture
+042681	2025-06-16T09:02:44	perf(runtime): normalise unicode input
