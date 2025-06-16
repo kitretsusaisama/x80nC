@@ -1,0 +1,3 @@
+2025-06-16T20:13:08 feat(store)
+feat(store): harden path normalisation
+synthetic commit 42694/60000
