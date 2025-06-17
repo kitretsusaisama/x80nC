@@ -1,1 +1,1 @@
-042704	2025-06-17T13:22:55	feat(core): collapse duplicate helpers
+042705	2025-06-17T13:40:43	style(config): bound queue growth
