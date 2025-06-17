@@ -1,1 +1,1 @@
-042710	2025-06-17T15:18:25	fix(docs): drop deprecated option alias
+042711	2025-06-17T15:32:15	build(deps): tighten input validation
