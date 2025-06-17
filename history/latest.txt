@@ -1,1 +1,1 @@
-042706	2025-06-17T13:56:21	refactor(core): verify checksum before write
+042707	2025-06-17T14:07:34	docs(config): document error codes
