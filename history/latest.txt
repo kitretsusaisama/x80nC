@@ -1,1 +1,1 @@
-042697	2025-06-17T11:35:02	refactor(ui): make shutdown idempotent
+042698	2025-06-17T11:46:17	chore(config): drop deprecated option alias
