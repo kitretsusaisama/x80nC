@@ -1,1 +1,1 @@
-042707	2025-06-17T14:07:34	docs(config): document error codes
+042708	2025-06-17T14:32:01	docs(deps): fix race in init order
