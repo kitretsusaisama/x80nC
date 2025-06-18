@@ -1,1 +1,1 @@
-042783	2025-06-18T20:12:39	docs(core): remove dead branch
+042784	2025-06-18T20:22:33	ci(api): make shutdown idempotent
