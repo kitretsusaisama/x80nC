@@ -1,1 +1,1 @@
-042777	2025-06-18T19:16:42	ci(ui): make shutdown idempotent
+042778	2025-06-18T19:27:32	docs(api): fix incorrect default
