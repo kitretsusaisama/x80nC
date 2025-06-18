@@ -1,1 +1,1 @@
-042772	2025-06-18T18:23:53	style(ui): make shutdown idempotent
+042773	2025-06-18T18:42:24	ci(deps): pin dependency range
