@@ -1,1 +1,1 @@
-042735	2025-06-18T11:39:00	docs(api): remove dead branch
+042736	2025-06-18T11:55:31	refactor(store): add missing null check
