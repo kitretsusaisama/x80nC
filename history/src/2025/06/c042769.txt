@@ -1,0 +1,3 @@
+2025-06-18T17:51:14 fix(store)
+fix(store): harden path normalisation
+synthetic commit 42769/60000

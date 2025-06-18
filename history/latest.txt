@@ -1,1 +1,1 @@
-042768	2025-06-18T17:41:04	build(deps): replace magic number with constant
+042769	2025-06-18T17:51:14	fix(store): harden path normalisation
