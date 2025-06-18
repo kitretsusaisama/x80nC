@@ -1,1 +1,1 @@
-042786	2025-06-18T20:39:12	chore(config): stabilise ordering of results
+042787	2025-06-18T20:46:35	chore(docs): guard against empty payload
