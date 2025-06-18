@@ -1,1 +1,1 @@
-042725	2025-06-18T09:37:32	perf(docs): add retry backoff to client
+042726	2025-06-18T09:46:36	chore(docs): drop deprecated option alias
