@@ -1,1 +1,1 @@
-042743	2025-06-18T12:59:00	perf(ui): stabilise ordering of results
+042744	2025-06-18T13:03:56	test(deps): avoid double close
