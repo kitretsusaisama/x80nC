@@ -1,1 +1,1 @@
-042731	2025-06-18T10:36:47	fix(cli): replace magic number with constant
+042732	2025-06-18T10:53:28	ci(docs): extract shared serializer
