@@ -1,1 +1,1 @@
-042789	2025-06-18T21:01:53	fix(ui): cache resolved config
+042790	2025-06-18T21:11:51	fix(ui): replace magic number with constant
