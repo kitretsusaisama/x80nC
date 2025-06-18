@@ -1,1 +1,1 @@
-042759	2025-06-18T15:47:36	ci(ui): drop deprecated option alias
+042760	2025-06-18T15:58:55	refactor(core): simplify state machine

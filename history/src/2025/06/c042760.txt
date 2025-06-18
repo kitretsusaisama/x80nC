@@ -1,0 +1,3 @@
+2025-06-18T15:58:55 refactor(core)
+refactor(core): simplify state machine
+synthetic commit 42760/60000
