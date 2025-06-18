@@ -1,1 +1,1 @@
-042780	2025-06-18T19:47:39	feat(cli): verify checksum before write
+042781	2025-06-18T20:03:54	docs(ui): add regression test for parser
