@@ -1,1 +1,1 @@
-042757	2025-06-18T15:29:01	style(api): collapse duplicate helpers
+042758	2025-06-18T15:36:52	chore(ui): surface parse errors early
