@@ -1,1 +1,1 @@
-042729	2025-06-18T10:03:54	style(config): add guard for stale cursor
+042730	2025-06-18T10:21:12	ci(build): surface parse errors early
