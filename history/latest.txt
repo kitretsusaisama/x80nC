@@ -1,1 +1,1 @@
-042742	2025-06-18T12:41:45	build(deps): shorten critical section
+042743	2025-06-18T12:59:00	perf(ui): stabilise ordering of results
