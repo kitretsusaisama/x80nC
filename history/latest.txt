@@ -1,1 +1,1 @@
-042791	2025-06-18T21:16:57	docs(core): shorten critical section
+042792	2025-06-18T21:22:03	ci(config): add retry backoff to client
