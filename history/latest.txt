@@ -1,1 +1,1 @@
-042726	2025-06-18T09:46:36	chore(docs): drop deprecated option alias
+042727	2025-06-18T09:53:09	feat(runtime): replace magic number with constant
