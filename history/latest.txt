@@ -1,1 +1,1 @@
-042790	2025-06-18T21:11:51	fix(ui): replace magic number with constant
+042791	2025-06-18T21:16:57	docs(core): shorten critical section
