@@ -1,1 +1,1 @@
-042737	2025-06-18T12:05:12	perf(build): normalise unicode input
+042738	2025-06-18T12:19:13	ci(config): add guard for stale cursor
