@@ -1,1 +1,1 @@
-042756	2025-06-18T15:15:00	fix(api): align naming with spec
+042757	2025-06-18T15:29:01	style(api): collapse duplicate helpers
