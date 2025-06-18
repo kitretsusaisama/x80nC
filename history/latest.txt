@@ -1,1 +1,1 @@
-042762	2025-06-18T16:23:34	ci(docs): add retry backoff to client
+042763	2025-06-18T16:37:02	chore(cli): collapse duplicate helpers
