@@ -1,1 +1,1 @@
-042788	2025-06-18T21:00:51	docs(config): pin dependency range
+042789	2025-06-18T21:01:53	fix(ui): cache resolved config
