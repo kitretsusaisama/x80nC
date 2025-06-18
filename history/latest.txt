@@ -1,1 +1,1 @@
-042781	2025-06-18T20:03:54	docs(ui): add regression test for parser
+042782	2025-06-18T20:11:54	feat(runtime): align naming with spec
