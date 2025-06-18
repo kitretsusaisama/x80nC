@@ -1,1 +1,1 @@
-042732	2025-06-18T10:53:28	ci(docs): extract shared serializer
+042733	2025-06-18T11:10:37	style(build): batch writes before flush
