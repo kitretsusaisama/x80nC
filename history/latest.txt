@@ -1,1 +1,1 @@
-042767	2025-06-18T17:27:28	fix(ui): add regression test for parser
+042768	2025-06-18T17:41:04	build(deps): replace magic number with constant
