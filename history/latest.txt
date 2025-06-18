@@ -1,1 +1,1 @@
-042773	2025-06-18T18:42:24	ci(deps): pin dependency range
+042774	2025-06-18T18:43:09	ci(deps): extract shared serializer
