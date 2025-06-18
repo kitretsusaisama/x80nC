@@ -1,1 +1,1 @@
-042766	2025-06-18T17:10:43	chore(runtime): simplify state machine
+042767	2025-06-18T17:27:28	fix(ui): add regression test for parser
