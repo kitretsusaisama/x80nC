@@ -1,1 +1,1 @@
-042740	2025-06-18T12:24:23	feat(config): make shutdown idempotent
+042741	2025-06-18T12:25:08	fix(api): cache resolved config
