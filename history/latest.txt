@@ -1,1 +1,1 @@
-042758	2025-06-18T15:36:52	chore(ui): surface parse errors early
+042759	2025-06-18T15:47:36	ci(ui): drop deprecated option alias
