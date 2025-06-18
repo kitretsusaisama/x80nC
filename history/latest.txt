@@ -1,1 +1,1 @@
-042764	2025-06-18T16:46:42	style(ui): fix incorrect default
+042765	2025-06-18T17:01:43	ci(cli): cache resolved config
