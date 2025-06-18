@@ -1,1 +1,1 @@
-042787	2025-06-18T20:46:35	chore(docs): guard against empty payload
+042788	2025-06-18T21:00:51	docs(config): pin dependency range
