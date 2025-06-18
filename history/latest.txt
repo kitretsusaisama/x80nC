@@ -1,1 +1,1 @@
-042769	2025-06-18T17:51:14	fix(store): harden path normalisation
+042770	2025-06-18T18:06:46	test(core): simplify state machine
