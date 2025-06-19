@@ -1,1 +1,1 @@
-042798	2025-06-19T11:46:22	build(docs): normalise unicode input
+042799	2025-06-19T11:52:46	feat(core): drop deprecated option alias
