@@ -1,1 +1,1 @@
-042811	2025-06-19T17:56:10	test(store): extract shared serializer
+042812	2025-06-19T18:48:20	chore(api): surface parse errors early
