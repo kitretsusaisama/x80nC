@@ -1,1 +1,1 @@
-042796	2025-06-19T10:30:09	chore(store): add regression test for parser
+042797	2025-06-19T11:25:46	feat(deps): extract shared serializer
