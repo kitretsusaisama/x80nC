@@ -1,1 +1,1 @@
-042810	2025-06-19T17:28:34	refactor(core): add structured log fields
+042811	2025-06-19T17:56:10	test(store): extract shared serializer
