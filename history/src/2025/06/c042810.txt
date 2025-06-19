@@ -1,0 +1,3 @@
+2025-06-19T17:28:34 refactor(core)
+refactor(core): add structured log fields
+synthetic commit 42810/60000
