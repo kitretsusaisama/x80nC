@@ -1,1 +1,1 @@
-042794	2025-06-18T21:51:50	refactor(build): add guard for stale cursor
+042795	2025-06-19T10:25:03	test(runtime): make shutdown idempotent
