@@ -1,1 +1,1 @@
-042795	2025-06-19T10:25:03	test(runtime): make shutdown idempotent
+042796	2025-06-19T10:30:09	chore(store): add regression test for parser
