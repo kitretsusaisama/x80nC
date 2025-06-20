@@ -1,1 +1,1 @@
-042858	2025-06-20T17:13:27	test(api): avoid double close
+042859	2025-06-20T17:16:23	refactor(runtime): bound queue growth
