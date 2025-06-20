@@ -1,1 +1,1 @@
-042835	2025-06-20T15:09:18	feat(cli): reduce allocation in hot loop
+042836	2025-06-20T15:16:46	perf(core): add compat shim
