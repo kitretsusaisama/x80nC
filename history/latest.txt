@@ -1,1 +1,1 @@
-042851	2025-06-20T16:28:51	docs(ui): bound queue growth
+042852	2025-06-20T16:36:46	perf(docs): batch writes before flush
