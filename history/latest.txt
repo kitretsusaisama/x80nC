@@ -1,1 +1,1 @@
-042838	2025-06-20T15:26:10	fix(config): add retry backoff to client
+042839	2025-06-20T15:34:01	fix(config): fix incorrect default
