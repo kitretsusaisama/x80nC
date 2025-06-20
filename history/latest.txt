@@ -1,1 +1,1 @@
-042868	2025-06-20T18:09:56	build(core): split loader from parser
+042869	2025-06-20T18:15:15	feat(config): extract shared serializer
