@@ -1,1 +1,1 @@
-042821	2025-06-20T13:53:54	perf(runtime): stabilise ordering of results
+042822	2025-06-20T13:58:29	feat(core): document error codes
