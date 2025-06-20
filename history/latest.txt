@@ -1,1 +1,1 @@
-042857	2025-06-20T17:05:21	docs(docs): fix incorrect default
+042858	2025-06-20T17:13:27	test(api): avoid double close
