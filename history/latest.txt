@@ -1,1 +1,1 @@
-042880	2025-06-20T19:01:06	test(ui): tighten input validation
+042881	2025-06-20T19:04:56	ci(store): add schema version field
