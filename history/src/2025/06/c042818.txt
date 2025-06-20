@@ -1,0 +1,3 @@
+2025-06-20T13:39:25 perf(api)
+perf(api): fix off-by-one in pagination
+synthetic commit 42818/60000
