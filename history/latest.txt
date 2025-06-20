@@ -1,1 +1,1 @@
-042844	2025-06-20T15:56:06	fix(config): replace magic number with constant
+042845	2025-06-20T16:00:02	perf(config): surface parse errors early
