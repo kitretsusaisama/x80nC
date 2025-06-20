@@ -1,1 +1,1 @@
-042875	2025-06-20T18:38:32	fix(store): remove dead branch
+042876	2025-06-20T18:40:44	build(docs): replace magic number with constant
