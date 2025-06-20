@@ -1,1 +1,1 @@
-042839	2025-06-20T15:34:01	fix(config): fix incorrect default
+042840	2025-06-20T15:36:58	test(deps): document migration steps
