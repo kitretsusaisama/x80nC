@@ -1,1 +1,1 @@
-042848	2025-06-20T16:15:47	refactor(ui): add missing null check
+042849	2025-06-20T16:25:01	perf(config): add guard for stale cursor
