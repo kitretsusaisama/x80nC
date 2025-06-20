@@ -1,1 +1,1 @@
-042854	2025-06-20T16:44:00	test(cli): shorten critical section
+042855	2025-06-20T16:48:32	ci(cli): reduce allocation in hot loop
