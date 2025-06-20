@@ -1,1 +1,1 @@
-042824	2025-06-20T14:10:07	perf(config): reduce allocation in hot loop
+042825	2025-06-20T14:15:02	fix(runtime): collapse duplicate helpers
