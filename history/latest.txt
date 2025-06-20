@@ -1,1 +1,1 @@
-042873	2025-06-20T18:33:31	style(build): add regression test for parser
+042874	2025-06-20T18:35:25	fix(config): add regression test for parser
