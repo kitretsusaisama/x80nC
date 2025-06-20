@@ -1,1 +1,1 @@
-042843	2025-06-20T15:52:32	refactor(build): avoid double close
+042844	2025-06-20T15:56:06	fix(config): replace magic number with constant
