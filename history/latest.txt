@@ -1,1 +1,1 @@
-042842	2025-06-20T15:42:58	refactor(config): fix race in init order
+042843	2025-06-20T15:52:32	refactor(build): avoid double close
