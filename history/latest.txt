@@ -1,1 +1,1 @@
-042856	2025-06-20T16:56:17	fix(api): add guard for stale cursor
+042857	2025-06-20T17:05:21	docs(docs): fix incorrect default
