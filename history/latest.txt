@@ -1,1 +1,1 @@
-042834	2025-06-20T15:03:30	build(core): split loader from parser
+042835	2025-06-20T15:09:18	feat(cli): reduce allocation in hot loop
