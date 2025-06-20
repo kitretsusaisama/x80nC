@@ -1,1 +1,1 @@
-042825	2025-06-20T14:15:02	fix(runtime): collapse duplicate helpers
+042826	2025-06-20T14:18:43	build(runtime): document error codes
