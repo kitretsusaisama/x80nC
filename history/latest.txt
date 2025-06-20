@@ -1,1 +1,1 @@
-042878	2025-06-20T18:50:12	docs(docs): make shutdown idempotent
+042879	2025-06-20T18:58:40	fix(store): avoid double close
