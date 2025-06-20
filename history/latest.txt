@@ -1,1 +1,1 @@
-042860	2025-06-20T17:20:21	style(config): extract shared serializer
+042861	2025-06-20T17:23:01	fix(build): add compat shim
