@@ -1,1 +1,1 @@
-042866	2025-06-20T17:55:43	refactor(api): split loader from parser
+042867	2025-06-20T18:01:02	docs(config): add missing null check
