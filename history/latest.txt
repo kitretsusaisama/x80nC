@@ -1,1 +1,1 @@
-042877	2025-06-20T18:46:08	build(core): add bench for sort path
+042878	2025-06-20T18:50:12	docs(docs): make shutdown idempotent

@@ -1,0 +1,3 @@
+2025-06-20T18:50:12 docs(docs)
+docs(docs): make shutdown idempotent
+synthetic commit 42878/60000
