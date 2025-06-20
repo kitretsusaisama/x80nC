@@ -1,1 +1,1 @@
-042865	2025-06-20T17:46:14	feat(deps): guard against empty payload
+042866	2025-06-20T17:55:43	refactor(api): split loader from parser
