@@ -1,1 +1,1 @@
-042845	2025-06-20T16:00:02	perf(config): surface parse errors early
+042846	2025-06-20T16:04:09	chore(config): fix race in init order
