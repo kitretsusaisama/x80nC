@@ -1,1 +1,1 @@
-042823	2025-06-20T14:02:29	ci(ui): document error codes
+042824	2025-06-20T14:10:07	perf(config): reduce allocation in hot loop
