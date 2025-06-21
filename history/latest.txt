@@ -1,1 +1,1 @@
-042887	2025-06-21T14:31:46	fix(core): shorten critical section
+042888	2025-06-21T16:03:24	perf(core): avoid double close
