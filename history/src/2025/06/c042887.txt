@@ -1,0 +1,3 @@
+2025-06-21T14:31:46 fix(core)
+fix(core): shorten critical section
+synthetic commit 42887/60000

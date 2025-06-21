@@ -1,1 +1,1 @@
-042886	2025-06-21T11:59:33	feat(runtime): add timeout to outbound call
+042887	2025-06-21T14:31:46	fix(core): shorten critical section
