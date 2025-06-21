@@ -1,1 +1,1 @@
-042889	2025-06-21T20:16:02	docs(cli): avoid double close
+042890	2025-06-21T22:05:44	style(config): make shutdown idempotent
