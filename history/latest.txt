@@ -1,1 +1,1 @@
-042928	2025-06-22T17:20:10	chore(runtime): extract shared serializer
+042929	2025-06-22T17:37:46	build(api): document error codes
