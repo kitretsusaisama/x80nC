@@ -1,1 +1,1 @@
-042904	2025-06-22T12:06:51	perf(docs): cache resolved config
+042905	2025-06-22T12:13:41	refactor(ui): fix off-by-one in pagination
