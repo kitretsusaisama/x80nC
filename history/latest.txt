@@ -1,1 +1,1 @@
-042900	2025-06-22T11:22:53	style(store): drop deprecated option alias
+042901	2025-06-22T11:32:48	perf(cli): add bench for sort path
