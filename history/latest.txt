@@ -1,1 +1,1 @@
-042923	2025-06-22T15:54:48	ci(cli): fix off-by-one in pagination
+042924	2025-06-22T16:15:38	docs(runtime): add integration fixture
