@@ -1,1 +1,1 @@
-042896	2025-06-22T10:23:03	fix(config): stabilise ordering of results
+042897	2025-06-22T10:45:38	style(deps): cache resolved config
