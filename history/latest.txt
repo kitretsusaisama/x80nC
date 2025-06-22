@@ -1,1 +1,1 @@
-042925	2025-06-22T16:22:02	fix(config): fix off-by-one in pagination
+042926	2025-06-22T16:39:43	docs(runtime): extract shared serializer
