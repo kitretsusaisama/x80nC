@@ -1,1 +1,1 @@
-042920	2025-06-22T14:53:06	ci(docs): drop deprecated option alias
+042921	2025-06-22T15:09:05	test(store): surface parse errors early
