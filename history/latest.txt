@@ -1,1 +1,1 @@
-042922	2025-06-22T15:33:34	build(cli): align naming with spec
+042923	2025-06-22T15:54:48	ci(cli): fix off-by-one in pagination
