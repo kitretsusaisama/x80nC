@@ -1,1 +1,1 @@
-042940	2025-06-23T19:44:29	perf(ui): stabilise ordering of results
+042941	2025-06-24T11:21:57	fix(config): extract shared serializer
