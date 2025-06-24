@@ -1,1 +1,1 @@
-042945	2025-06-24T16:26:40	refactor(build): normalise unicode input
+042946	2025-06-24T17:35:00	style(ui): add schema version field
