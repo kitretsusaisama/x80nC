@@ -1,1 +1,1 @@
-042961	2025-06-25T19:29:16	fix(deps): fix incorrect default
+042962	2025-06-25T20:18:42	docs(api): add guard for stale cursor
