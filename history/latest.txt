@@ -1,1 +1,1 @@
-042950	2025-06-25T13:13:37	feat(store): pin dependency range
+042951	2025-06-25T13:33:58	style(core): add guard for stale cursor
