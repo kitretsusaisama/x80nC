@@ -1,1 +1,1 @@
-042953	2025-06-25T15:15:42	fix(config): add retry backoff to client
+042954	2025-06-25T15:33:43	fix(docs): fix off-by-one in pagination
