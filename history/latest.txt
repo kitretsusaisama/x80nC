@@ -1,1 +1,1 @@
-042951	2025-06-25T13:33:58	style(core): add guard for stale cursor
+042952	2025-06-25T14:35:02	perf(api): simplify state machine
