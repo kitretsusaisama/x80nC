@@ -1,1 +1,1 @@
-042959	2025-06-25T18:33:31	build(runtime): drop deprecated option alias
+042960	2025-06-25T19:28:31	docs(store): pin dependency range
