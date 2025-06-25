@@ -1,1 +1,1 @@
-042960	2025-06-25T19:28:31	docs(store): pin dependency range
+042961	2025-06-25T19:29:16	fix(deps): fix incorrect default
