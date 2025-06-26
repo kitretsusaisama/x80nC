@@ -1,1 +1,1 @@
-042966	2025-06-26T12:48:46	feat(cli): add missing null check
+042967	2025-06-26T12:52:30	ci(core): split loader from parser
