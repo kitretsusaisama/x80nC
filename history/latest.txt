@@ -1,1 +1,1 @@
-042963	2025-06-26T12:21:19	perf(store): harden path normalisation
+042964	2025-06-26T12:34:13	style(docs): fix incorrect default
