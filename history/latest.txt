@@ -1,1 +1,1 @@
-043022	2025-06-26T19:46:32	docs(config): add guard for stale cursor
+043023	2025-06-26T19:55:15	refactor(ui): remove dead branch
