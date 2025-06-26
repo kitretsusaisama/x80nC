@@ -1,1 +1,1 @@
-042974	2025-06-26T13:52:21	build(runtime): tighten input validation
+042975	2025-06-26T13:54:05	feat(config): drop deprecated option alias

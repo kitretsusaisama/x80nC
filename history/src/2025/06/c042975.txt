@@ -1,0 +1,3 @@
+2025-06-26T13:54:05 feat(config)
+feat(config): drop deprecated option alias
+synthetic commit 42975/60000
