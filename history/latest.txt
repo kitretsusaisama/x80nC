@@ -1,1 +1,1 @@
-042993	2025-06-26T16:27:17	style(api): avoid double close
+042994	2025-06-26T16:32:19	ci(config): simplify state machine
