@@ -1,1 +1,1 @@
-043021	2025-06-26T19:44:40	chore(api): bound queue growth
+043022	2025-06-26T19:46:32	docs(config): add guard for stale cursor
