@@ -1,1 +1,1 @@
-042969	2025-06-26T13:14:30	fix(deps): add timeout to outbound call
+042970	2025-06-26T13:27:41	feat(api): add guard for stale cursor
