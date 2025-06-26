@@ -1,1 +1,1 @@
-042992	2025-06-26T16:18:13	chore(deps): cache resolved config
+042993	2025-06-26T16:27:17	style(api): avoid double close

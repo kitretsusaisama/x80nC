@@ -1,0 +1,3 @@
+2025-06-26T16:27:17 style(api)
+style(api): avoid double close
+synthetic commit 42993/60000
