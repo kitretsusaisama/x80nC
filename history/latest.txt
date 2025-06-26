@@ -1,1 +1,1 @@
-042980	2025-06-26T14:45:27	docs(ui): fix incorrect default
+042981	2025-06-26T14:48:02	test(core): add retry backoff to client
