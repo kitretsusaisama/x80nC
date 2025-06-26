@@ -1,1 +1,1 @@
-042975	2025-06-26T13:54:05	feat(config): drop deprecated option alias
+042976	2025-06-26T14:07:05	docs(store): add regression test for parser
