@@ -1,1 +1,1 @@
-042988	2025-06-26T15:46:44	ci(build): harden path normalisation
+042989	2025-06-26T15:50:58	perf(api): add structured log fields
