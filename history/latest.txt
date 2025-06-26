@@ -1,1 +1,1 @@
-042984	2025-06-26T15:13:13	perf(core): add compat shim
+042985	2025-06-26T15:22:02	perf(api): split loader from parser
