@@ -1,1 +1,1 @@
-042999	2025-06-26T17:00:46	ci(runtime): collapse duplicate helpers
+043000	2025-06-26T17:01:36	test(runtime): guard against empty payload
