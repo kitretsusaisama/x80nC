@@ -1,1 +1,1 @@
-042965	2025-06-26T12:44:58	fix(config): simplify state machine
+042966	2025-06-26T12:48:46	feat(cli): add missing null check
