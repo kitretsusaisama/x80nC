@@ -1,1 +1,1 @@
-042962	2025-06-25T20:18:42	docs(api): add guard for stale cursor
+042963	2025-06-26T12:21:19	perf(store): harden path normalisation
