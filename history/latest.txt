@@ -1,1 +1,1 @@
-042970	2025-06-26T13:27:41	feat(api): add guard for stale cursor
+042971	2025-06-26T13:29:08	fix(ui): reduce allocation in hot loop
