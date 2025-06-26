@@ -1,1 +1,1 @@
-042998	2025-06-26T16:56:06	docs(core): add schema version field
+042999	2025-06-26T17:00:46	ci(runtime): collapse duplicate helpers
