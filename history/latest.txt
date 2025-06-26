@@ -1,1 +1,1 @@
-042997	2025-06-26T16:52:47	fix(deps): reduce allocation in hot loop
+042998	2025-06-26T16:56:06	docs(core): add schema version field
