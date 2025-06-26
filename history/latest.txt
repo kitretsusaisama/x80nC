@@ -1,1 +1,1 @@
-042973	2025-06-26T13:45:17	docs(build): fix off-by-one in pagination
+042974	2025-06-26T13:52:21	build(runtime): tighten input validation
