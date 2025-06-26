@@ -1,1 +1,1 @@
-043028	2025-06-26T20:17:30	docs(cli): move constants to module
+043029	2025-06-26T20:30:12	test(core): guard against empty payload
