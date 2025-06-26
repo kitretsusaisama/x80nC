@@ -1,1 +1,1 @@
-042982	2025-06-26T14:54:08	docs(build): avoid double close
+042983	2025-06-26T15:01:43	build(api): normalise unicode input
