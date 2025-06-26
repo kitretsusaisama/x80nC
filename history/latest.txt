@@ -1,1 +1,1 @@
-042989	2025-06-26T15:50:58	perf(api): add structured log fields
+042990	2025-06-26T16:03:49	docs(config): split loader from parser
