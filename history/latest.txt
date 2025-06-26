@@ -1,1 +1,1 @@
-042991	2025-06-26T16:05:52	fix(cli): add bench for sort path
+042992	2025-06-26T16:18:13	chore(deps): cache resolved config
