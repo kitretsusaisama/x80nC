@@ -1,1 +1,1 @@
-042976	2025-06-26T14:07:05	docs(store): add regression test for parser
+042977	2025-06-26T14:09:40	fix(ui): cache resolved config
