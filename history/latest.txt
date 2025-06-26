@@ -1,1 +1,1 @@
-043029	2025-06-26T20:30:12	test(core): guard against empty payload
+043030	2025-06-26T20:37:37	ci(api): move constants to module
