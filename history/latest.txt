@@ -1,1 +1,1 @@
-042967	2025-06-26T12:52:30	ci(core): split loader from parser
+042968	2025-06-26T13:02:49	style(api): move constants to module
