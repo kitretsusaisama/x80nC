@@ -1,0 +1,3 @@
+2025-06-26T20:17:30 docs(cli)
+docs(cli): move constants to module
+synthetic commit 43028/60000
