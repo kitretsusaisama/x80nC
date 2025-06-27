@@ -1,1 +1,1 @@
-043037	2025-06-27T10:37:45	fix(store): fix incorrect default
+043038	2025-06-27T10:48:07	feat(ui): drop deprecated option alias
