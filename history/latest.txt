@@ -1,1 +1,1 @@
-043072	2025-06-27T14:26:10	refactor(config): batch writes before flush
+043073	2025-06-27T14:33:54	feat(store): align naming with spec
