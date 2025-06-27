@@ -1,1 +1,1 @@
-043048	2025-06-27T11:56:47	feat(core): split loader from parser
+043049	2025-06-27T11:58:12	perf(docs): normalise unicode input
