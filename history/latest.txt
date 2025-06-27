@@ -1,1 +1,1 @@
-043066	2025-06-27T13:54:21	style(runtime): split loader from parser
+043067	2025-06-27T13:55:06	feat(runtime): add schema version field
