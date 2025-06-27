@@ -1,1 +1,1 @@
-043061	2025-06-27T13:15:47	perf(build): make shutdown idempotent
+043062	2025-06-27T13:27:51	chore(core): make shutdown idempotent
