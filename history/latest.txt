@@ -1,1 +1,1 @@
-043043	2025-06-27T11:25:51	chore(docs): fix incorrect default
+043044	2025-06-27T11:31:19	refactor(build): fix race in init order
