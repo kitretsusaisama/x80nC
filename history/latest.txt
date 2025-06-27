@@ -1,1 +1,1 @@
-043071	2025-06-27T14:16:26	perf(ui): add structured log fields
+043072	2025-06-27T14:26:10	refactor(config): batch writes before flush
