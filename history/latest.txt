@@ -1,1 +1,1 @@
-043092	2025-06-27T17:04:36	chore(runtime): bound queue growth
+043093	2025-06-27T17:13:20	style(core): reduce allocation in hot loop
