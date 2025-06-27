@@ -1,1 +1,1 @@
-043033	2025-06-27T10:01:10	perf(runtime): add regression test for parser
+043034	2025-06-27T10:08:37	feat(deps): pin dependency range
