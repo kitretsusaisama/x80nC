@@ -1,1 +1,1 @@
-043040	2025-06-27T10:58:16	docs(runtime): drop deprecated option alias
+043041	2025-06-27T11:12:37	refactor(config): reduce allocation in hot loop
