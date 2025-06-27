@@ -1,1 +1,1 @@
-043036	2025-06-27T10:24:02	style(docs): fix off-by-one in pagination
+043037	2025-06-27T10:37:45	fix(store): fix incorrect default
