@@ -1,1 +1,1 @@
-043097	2025-06-27T17:46:45	build(ui): remove dead branch
+043098	2025-06-27T18:00:19	refactor(cli): add structured log fields
