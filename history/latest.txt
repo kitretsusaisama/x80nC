@@ -1,1 +1,1 @@
-043069	2025-06-27T14:00:34	chore(build): simplify state machine
+043070	2025-06-27T14:03:11	chore(core): add missing null check
