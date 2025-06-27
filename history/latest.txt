@@ -1,1 +1,1 @@
-043103	2025-06-27T18:44:46	build(store): reduce allocation in hot loop
+043104	2025-06-27T18:54:41	feat(config): batch writes before flush
