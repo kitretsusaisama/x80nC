@@ -1,1 +1,1 @@
-043050	2025-06-27T12:03:29	fix(build): fix incorrect default
+043051	2025-06-27T12:07:40	chore(deps): replace magic number with constant
