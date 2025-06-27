@@ -1,1 +1,1 @@
-043063	2025-06-27T13:38:38	build(deps): add compat shim
+043064	2025-06-27T13:40:48	feat(store): verify checksum before write
