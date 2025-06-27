@@ -1,1 +1,1 @@
-043095	2025-06-27T17:31:17	refactor(cli): add structured log fields
+043096	2025-06-27T17:39:25	style(deps): tighten input validation
