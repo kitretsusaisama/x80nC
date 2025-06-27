@@ -1,1 +1,1 @@
-043074	2025-06-27T14:43:16	test(ui): document error codes
+043075	2025-06-27T14:57:15	docs(cli): add regression test for parser
