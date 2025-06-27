@@ -1,1 +1,1 @@
-043070	2025-06-27T14:03:11	chore(core): add missing null check
+043071	2025-06-27T14:16:26	perf(ui): add structured log fields
