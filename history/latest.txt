@@ -1,1 +1,1 @@
-043039	2025-06-27T10:56:23	perf(config): shorten critical section
+043040	2025-06-27T10:58:16	docs(runtime): drop deprecated option alias
