@@ -1,1 +1,1 @@
-043034	2025-06-27T10:08:37	feat(deps): pin dependency range
+043035	2025-06-27T10:20:23	ci(deps): reduce allocation in hot loop
