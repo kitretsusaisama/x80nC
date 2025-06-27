@@ -1,1 +1,1 @@
-043041	2025-06-27T11:12:37	refactor(config): reduce allocation in hot loop
+043042	2025-06-27T11:17:30	ci(cli): document migration steps
