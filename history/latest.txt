@@ -1,1 +1,1 @@
-043049	2025-06-27T11:58:12	perf(docs): normalise unicode input
+043050	2025-06-27T12:03:29	fix(build): fix incorrect default
