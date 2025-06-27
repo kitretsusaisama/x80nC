@@ -1,0 +1,3 @@
+2025-06-27T11:36:13 feat(ui)
+feat(ui): avoid double close
+synthetic commit 43045/60000
