@@ -1,1 +1,1 @@
-043062	2025-06-27T13:27:51	chore(core): make shutdown idempotent
+043063	2025-06-27T13:38:38	build(deps): add compat shim
