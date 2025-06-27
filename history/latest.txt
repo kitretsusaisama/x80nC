@@ -1,1 +1,1 @@
-043099	2025-06-27T18:13:16	feat(runtime): normalise unicode input
+043100	2025-06-27T18:19:39	ci(ui): reduce allocation in hot loop
