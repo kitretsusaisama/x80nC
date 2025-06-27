@@ -1,1 +1,1 @@
-043067	2025-06-27T13:55:06	feat(runtime): add schema version field
+043068	2025-06-27T13:58:13	refactor(config): add guard for stale cursor
