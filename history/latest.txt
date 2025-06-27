@@ -1,1 +1,1 @@
-043031	2025-06-27T09:36:08	build(build): collapse duplicate helpers
+043032	2025-06-27T09:46:47	perf(build): add structured log fields
