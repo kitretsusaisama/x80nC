@@ -1,1 +1,1 @@
-043053	2025-06-27T12:26:16	ci(api): document migration steps
+043054	2025-06-27T12:38:28	feat(config): avoid double close
