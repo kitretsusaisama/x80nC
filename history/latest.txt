@@ -1,1 +1,1 @@
-043055	2025-06-27T12:45:41	ci(deps): surface parse errors early
+043056	2025-06-27T12:53:06	style(build): add retry backoff to client
