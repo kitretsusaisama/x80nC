@@ -1,0 +1,3 @@
+2025-06-27T17:20:09 perf(api)
+perf(api): split loader from parser
+synthetic commit 43094/60000

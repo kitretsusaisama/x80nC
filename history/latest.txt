@@ -1,1 +1,1 @@
-043093	2025-06-27T17:13:20	style(core): reduce allocation in hot loop
+043094	2025-06-27T17:20:09	perf(api): split loader from parser
