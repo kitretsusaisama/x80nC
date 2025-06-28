@@ -1,1 +1,1 @@
-043112	2025-06-27T20:13:56	chore(deps): cache resolved config
+043113	2025-06-28T10:33:23	refactor(config): normalise unicode input
