@@ -1,1 +1,1 @@
-043125	2025-06-29T15:25:41	refactor(core): replace magic number with constant
+043126	2025-06-29T15:31:05	docs(config): shorten critical section
