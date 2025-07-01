@@ -1,1 +1,1 @@
-043152	2025-07-01T13:07:47	style(runtime): replace magic number with constant
+043153	2025-07-01T13:20:35	test(cli): add integration fixture
