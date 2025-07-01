@@ -1,0 +1,3 @@
+2025-07-01T12:26:20 refactor(build)
+refactor(build): add compat shim
+synthetic commit 43148/60000

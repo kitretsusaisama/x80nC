@@ -1,1 +1,1 @@
-043147	2025-07-01T12:17:30	feat(config): add timeout to outbound call
+043148	2025-07-01T12:26:20	refactor(build): add compat shim
