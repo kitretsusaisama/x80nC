@@ -1,1 +1,1 @@
-043168	2025-07-01T15:25:05	ci(store): replace magic number with constant
+043169	2025-07-01T15:31:25	docs(build): add retry backoff to client
