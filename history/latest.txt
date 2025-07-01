@@ -1,1 +1,1 @@
-043181	2025-07-01T16:42:40	build(cli): extract shared serializer
+043182	2025-07-01T16:48:45	refactor(ui): document migration steps
