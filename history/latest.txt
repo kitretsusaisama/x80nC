@@ -1,1 +1,1 @@
-043187	2025-07-01T17:21:13	feat(docs): split loader from parser
+043188	2025-07-01T17:26:42	build(cli): verify checksum before write
