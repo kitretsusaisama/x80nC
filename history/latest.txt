@@ -1,1 +1,1 @@
-043151	2025-07-01T12:59:05	chore(deps): extract shared serializer
+043152	2025-07-01T13:07:47	style(runtime): replace magic number with constant
