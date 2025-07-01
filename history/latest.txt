@@ -1,1 +1,1 @@
-043191	2025-07-01T17:44:53	ci(config): guard against empty payload
+043192	2025-07-01T17:57:11	chore(build): add compat shim
