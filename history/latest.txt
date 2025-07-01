@@ -1,1 +1,1 @@
-043175	2025-07-01T16:05:35	docs(config): move constants to module
+043176	2025-07-01T16:07:57	chore(core): make shutdown idempotent
