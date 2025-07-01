@@ -1,1 +1,1 @@
-043180	2025-07-01T16:39:47	build(ui): align naming with spec
+043181	2025-07-01T16:42:40	build(cli): extract shared serializer
