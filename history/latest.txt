@@ -1,1 +1,1 @@
-043172	2025-07-01T15:47:51	perf(cli): clean up unused imports
+043173	2025-07-01T15:55:15	style(ui): fix incorrect default
