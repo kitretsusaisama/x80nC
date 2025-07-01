@@ -1,1 +1,1 @@
-043193	2025-07-01T18:06:11	test(config): pin dependency range
+043194	2025-07-01T18:10:27	perf(runtime): add missing null check
