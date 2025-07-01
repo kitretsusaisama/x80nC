@@ -1,1 +1,1 @@
-043157	2025-07-01T14:00:12	feat(core): add regression test for parser
+043158	2025-07-01T14:03:02	feat(store): reduce allocation in hot loop
