@@ -1,1 +1,1 @@
-043165	2025-07-01T14:52:47	build(ui): shorten critical section
+043166	2025-07-01T15:00:37	fix(core): normalise unicode input
