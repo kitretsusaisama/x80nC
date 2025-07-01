@@ -1,1 +1,1 @@
-043155	2025-07-01T13:40:15	perf(build): harden path normalisation
+043156	2025-07-01T13:47:40	build(build): pin dependency range
