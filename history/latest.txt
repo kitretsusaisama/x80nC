@@ -1,1 +1,1 @@
-043142	2025-07-01T11:58:14	perf(deps): add timeout to outbound call
+043143	2025-07-01T12:01:16	style(api): add schema version field
