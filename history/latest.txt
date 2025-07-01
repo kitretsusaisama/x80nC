@@ -1,1 +1,1 @@
-043148	2025-07-01T12:26:20	refactor(build): add compat shim
+043149	2025-07-01T12:37:31	refactor(build): verify checksum before write
