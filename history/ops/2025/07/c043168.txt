@@ -1,0 +1,3 @@
+2025-07-01T15:25:05 ci(store)
+ci(store): replace magic number with constant
+synthetic commit 43168/60000
