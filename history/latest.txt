@@ -1,1 +1,1 @@
-043177	2025-07-01T16:13:29	feat(config): add guard for stale cursor
+043178	2025-07-01T16:23:56	test(config): add timeout to outbound call
