@@ -1,1 +1,1 @@
-043182	2025-07-01T16:48:45	refactor(ui): document migration steps
+043183	2025-07-01T16:56:44	ci(config): drop deprecated option alias
