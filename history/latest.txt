@@ -1,1 +1,1 @@
-043202	2025-07-02T10:55:29	build(runtime): split loader from parser
+043203	2025-07-02T11:29:43	style(cli): add regression test for parser
