@@ -1,1 +1,1 @@
-043200	2025-07-02T10:13:57	test(docs): add compat shim
+043201	2025-07-02T10:46:15	docs(deps): harden path normalisation
