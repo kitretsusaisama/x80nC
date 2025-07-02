@@ -1,1 +1,1 @@
-043208	2025-07-02T13:36:35	fix(docs): add integration fixture
+043209	2025-07-02T13:45:23	chore(ui): split loader from parser
