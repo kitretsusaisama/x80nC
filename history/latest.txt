@@ -1,1 +1,1 @@
-043224	2025-07-02T19:23:15	style(api): drop deprecated option alias
+043225	2025-07-02T20:01:19	style(cli): tighten input validation
