@@ -1,1 +1,1 @@
-043222	2025-07-02T18:33:03	build(store): pin dependency range
+043223	2025-07-02T19:09:28	test(deps): tighten input validation
