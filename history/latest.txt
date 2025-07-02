@@ -1,1 +1,1 @@
-043212	2025-07-02T14:39:57	build(cli): pin dependency range
+043213	2025-07-02T14:48:29	chore(ui): reduce allocation in hot loop
