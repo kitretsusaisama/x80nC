@@ -1,1 +1,1 @@
-043204	2025-07-02T11:55:33	docs(ui): clean up unused imports
+043205	2025-07-02T12:25:27	refactor(build): document migration steps
