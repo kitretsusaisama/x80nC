@@ -1,1 +1,1 @@
-043209	2025-07-02T13:45:23	chore(ui): split loader from parser
+043210	2025-07-02T14:02:04	refactor(ui): tighten input validation
