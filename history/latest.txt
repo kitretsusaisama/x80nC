@@ -1,1 +1,1 @@
-043226	2025-07-02T20:06:34	fix(cli): verify checksum before write
+043227	2025-07-02T20:15:52	test(store): split loader from parser
