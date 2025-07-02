@@ -1,1 +1,1 @@
-043213	2025-07-02T14:48:29	chore(ui): reduce allocation in hot loop
+043214	2025-07-02T15:05:37	style(docs): guard against empty payload
