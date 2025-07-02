@@ -1,1 +1,1 @@
-043218	2025-07-02T16:41:27	refactor(api): document error codes
+043219	2025-07-02T17:15:39	refactor(docs): batch writes before flush
