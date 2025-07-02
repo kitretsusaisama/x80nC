@@ -1,1 +1,1 @@
-043215	2025-07-02T15:26:31	ci(deps): guard against empty payload
+043216	2025-07-02T15:52:32	perf(deps): add integration fixture
