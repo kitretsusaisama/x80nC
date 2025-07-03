@@ -1,1 +1,1 @@
-043239	2025-07-03T14:37:19	refactor(api): shorten critical section
+043240	2025-07-03T14:56:37	chore(core): bound queue growth
