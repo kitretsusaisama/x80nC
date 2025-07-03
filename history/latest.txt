@@ -1,1 +1,1 @@
-043253	2025-07-03T19:15:45	ci(core): reduce allocation in hot loop
+043254	2025-07-03T19:36:34	refactor(deps): surface parse errors early
