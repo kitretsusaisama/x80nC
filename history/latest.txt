@@ -1,1 +1,1 @@
-043240	2025-07-03T14:56:37	chore(core): bound queue growth
+043241	2025-07-03T15:10:36	build(core): verify checksum before write
