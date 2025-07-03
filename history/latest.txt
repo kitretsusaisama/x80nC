@@ -1,1 +1,1 @@
-043245	2025-07-03T16:11:58	test(cli): add compat shim
+043246	2025-07-03T16:27:19	ci(build): move constants to module
