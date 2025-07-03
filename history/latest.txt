@@ -1,1 +1,1 @@
-043237	2025-07-03T13:36:21	docs(build): add timeout to outbound call
+043238	2025-07-03T14:01:55	test(api): reduce allocation in hot loop
