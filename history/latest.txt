@@ -1,1 +1,1 @@
-043258	2025-07-03T21:15:45	ci(deps): extract shared serializer
+043259	2025-07-03T21:29:42	docs(ui): avoid double close
