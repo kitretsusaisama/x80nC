@@ -1,1 +1,1 @@
-043234	2025-07-03T12:35:44	build(core): add missing null check
+043235	2025-07-03T13:04:11	docs(store): move constants to module
