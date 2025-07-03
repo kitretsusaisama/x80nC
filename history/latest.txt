@@ -1,1 +1,1 @@
-043231	2025-07-03T11:43:19	ci(deps): collapse duplicate helpers
+043232	2025-07-03T12:00:52	refactor(docs): add timeout to outbound call
