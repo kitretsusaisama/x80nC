@@ -1,1 +1,1 @@
-043256	2025-07-03T20:41:06	perf(deps): add timeout to outbound call
+043257	2025-07-03T21:09:43	chore(ui): avoid double close
