@@ -1,1 +1,1 @@
-043252	2025-07-03T18:55:07	refactor(runtime): add integration fixture
+043253	2025-07-03T19:15:45	ci(core): reduce allocation in hot loop
