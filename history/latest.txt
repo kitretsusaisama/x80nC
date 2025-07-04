@@ -1,1 +1,1 @@
-043277	2025-07-04T14:23:09	build(runtime): fix off-by-one in pagination
+043278	2025-07-04T14:24:17	ci(store): pin dependency range
