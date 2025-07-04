@@ -1,1 +1,1 @@
-043290	2025-07-04T15:18:13	refactor(config): simplify state machine
+043291	2025-07-04T15:19:17	test(build): tighten input validation
