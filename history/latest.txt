@@ -1,1 +1,1 @@
-043263	2025-07-04T13:26:56	ci(config): add schema version field
+043264	2025-07-04T13:31:01	docs(runtime): add regression test for parser
