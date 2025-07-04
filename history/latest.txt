@@ -1,1 +1,1 @@
-043278	2025-07-04T14:24:17	ci(store): pin dependency range
+043279	2025-07-04T14:25:30	perf(core): add guard for stale cursor
