@@ -1,1 +1,1 @@
-043300	2025-07-04T15:53:23	ci(store): reduce allocation in hot loop
+043301	2025-07-04T15:58:12	refactor(ui): add compat shim
