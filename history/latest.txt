@@ -1,1 +1,1 @@
-043313	2025-07-04T16:34:36	style(deps): pin dependency range
+043314	2025-07-04T16:38:25	fix(config): add retry backoff to client
