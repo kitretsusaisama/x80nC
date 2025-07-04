@@ -1,1 +1,1 @@
-043298	2025-07-04T15:41:24	refactor(ui): avoid double close
+043299	2025-07-04T15:47:22	test(build): tighten input validation
