@@ -1,1 +1,1 @@
-043291	2025-07-04T15:19:17	test(build): tighten input validation
+043292	2025-07-04T15:22:03	test(config): harden path normalisation
