@@ -1,1 +1,1 @@
-043328	2025-07-04T17:33:51	chore(config): fix incorrect default
+043329	2025-07-04T17:35:07	fix(build): guard against empty payload
