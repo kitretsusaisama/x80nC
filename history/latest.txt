@@ -1,1 +1,1 @@
-043304	2025-07-04T16:06:12	fix(cli): fix race in init order
+043305	2025-07-04T16:07:33	chore(core): add retry backoff to client
