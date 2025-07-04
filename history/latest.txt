@@ -1,1 +1,1 @@
-043276	2025-07-04T14:19:59	chore(core): add guard for stale cursor
+043277	2025-07-04T14:23:09	build(runtime): fix off-by-one in pagination
