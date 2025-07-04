@@ -1,1 +1,1 @@
-043323	2025-07-04T17:20:35	fix(store): collapse duplicate helpers
+043324	2025-07-04T17:23:41	chore(ui): extract shared serializer
