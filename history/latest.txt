@@ -1,1 +1,1 @@
-043318	2025-07-04T16:55:35	docs(api): normalise unicode input
+043319	2025-07-04T17:01:23	fix(cli): add regression test for parser
