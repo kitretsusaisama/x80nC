@@ -1,1 +1,1 @@
-043326	2025-07-04T17:28:28	ci(api): shorten critical section
+043327	2025-07-04T17:32:48	test(ui): guard against empty payload
