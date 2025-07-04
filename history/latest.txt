@@ -1,1 +1,1 @@
-043330	2025-07-04T17:37:58	docs(config): remove dead branch
+043331	2025-07-04T17:42:04	refactor(runtime): guard against empty payload
