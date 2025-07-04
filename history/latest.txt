@@ -1,1 +1,1 @@
-043273	2025-07-04T14:06:13	docs(core): align naming with spec
+043274	2025-07-04T14:10:59	fix(ui): fix race in init order

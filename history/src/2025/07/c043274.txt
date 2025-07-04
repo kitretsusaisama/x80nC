@@ -1,0 +1,3 @@
+2025-07-04T14:10:59 fix(ui)
+fix(ui): fix race in init order
+synthetic commit 43274/60000
