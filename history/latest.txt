@@ -1,1 +1,1 @@
-043307	2025-07-04T16:11:50	feat(ui): guard against empty payload
+043308	2025-07-04T16:17:34	test(core): replace magic number with constant
