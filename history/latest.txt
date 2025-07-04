@@ -1,1 +1,1 @@
-043274	2025-07-04T14:10:59	fix(ui): fix race in init order
+043275	2025-07-04T14:14:26	ci(config): shorten critical section
