@@ -1,1 +1,1 @@
-043303	2025-07-04T16:05:00	refactor(build): add structured log fields
+043304	2025-07-04T16:06:12	fix(cli): fix race in init order
