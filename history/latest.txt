@@ -1,1 +1,1 @@
-043306	2025-07-04T16:09:51	chore(deps): remove dead branch
+043307	2025-07-04T16:11:50	feat(ui): guard against empty payload
