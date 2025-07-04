@@ -1,1 +1,1 @@
-043324	2025-07-04T17:23:41	chore(ui): extract shared serializer
+043325	2025-07-04T17:25:27	perf(api): document error codes
