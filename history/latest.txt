@@ -1,1 +1,1 @@
-043262	2025-07-04T13:24:01	fix(docs): pin dependency range
+043263	2025-07-04T13:26:56	ci(config): add schema version field
