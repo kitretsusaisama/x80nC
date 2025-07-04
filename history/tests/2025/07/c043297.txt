@@ -1,0 +1,3 @@
+2025-07-04T15:38:31 test(cli)
+test(cli): drop deprecated option alias
+synthetic commit 43297/60000

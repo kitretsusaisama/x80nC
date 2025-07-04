@@ -1,1 +1,1 @@
-043296	2025-07-04T15:36:57	build(config): add bench for sort path
+043297	2025-07-04T15:38:31	test(cli): drop deprecated option alias
