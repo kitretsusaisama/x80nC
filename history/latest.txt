@@ -1,1 +1,1 @@
-043297	2025-07-04T15:38:31	test(cli): drop deprecated option alias
+043298	2025-07-04T15:41:24	refactor(ui): avoid double close
