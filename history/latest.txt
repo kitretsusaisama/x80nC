@@ -1,1 +1,1 @@
-043320	2025-07-04T17:06:33	feat(core): make shutdown idempotent
+043321	2025-07-04T17:12:47	refactor(build): add structured log fields
