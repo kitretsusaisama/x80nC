@@ -1,1 +1,1 @@
-043289	2025-07-04T15:12:22	feat(runtime): harden path normalisation
+043290	2025-07-04T15:18:13	refactor(config): simplify state machine
