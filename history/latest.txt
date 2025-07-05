@@ -1,1 +1,1 @@
-043351	2025-07-05T15:37:56	build(runtime): pin dependency range
+043352	2025-07-05T15:48:31	chore(ui): add timeout to outbound call
