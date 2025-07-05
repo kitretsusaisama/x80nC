@@ -1,1 +1,1 @@
-043346	2025-07-05T14:36:52	build(store): guard against empty payload
+043347	2025-07-05T14:47:04	chore(store): tighten input validation
