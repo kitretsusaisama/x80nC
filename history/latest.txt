@@ -1,1 +1,1 @@
-043360	2025-07-05T18:11:33	chore(cli): guard against empty payload
+043361	2025-07-05T18:28:16	test(api): collapse duplicate helpers
