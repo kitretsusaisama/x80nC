@@ -1,1 +1,1 @@
-043359	2025-07-05T17:58:01	style(core): verify checksum before write
+043360	2025-07-05T18:11:33	chore(cli): guard against empty payload
