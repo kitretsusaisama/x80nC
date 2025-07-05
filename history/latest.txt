@@ -1,1 +1,1 @@
-043344	2025-07-05T14:03:04	perf(config): add guard for stale cursor
+043345	2025-07-05T14:07:48	style(config): document error codes
