@@ -1,1 +1,1 @@
-043349	2025-07-05T15:02:56	build(api): add integration fixture
+043350	2025-07-05T15:20:31	test(deps): surface parse errors early
