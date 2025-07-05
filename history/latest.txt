@@ -1,1 +1,1 @@
-043357	2025-07-05T17:10:17	test(config): add retry backoff to client
+043358	2025-07-05T17:31:52	ci(ui): align naming with spec
