@@ -1,1 +1,1 @@
-043333	2025-07-05T11:55:10	docs(build): drop deprecated option alias
+043334	2025-07-05T12:11:14	fix(deps): pin dependency range
