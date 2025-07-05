@@ -1,1 +1,1 @@
-043350	2025-07-05T15:20:31	test(deps): surface parse errors early
+043351	2025-07-05T15:37:56	build(runtime): pin dependency range
