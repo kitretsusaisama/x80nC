@@ -1,1 +1,1 @@
-043355	2025-07-05T16:43:23	chore(cli): reduce allocation in hot loop
+043356	2025-07-05T17:07:32	feat(core): verify checksum before write
