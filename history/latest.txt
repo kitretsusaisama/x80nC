@@ -1,1 +1,1 @@
-043347	2025-07-05T14:47:04	chore(store): tighten input validation
+043348	2025-07-05T14:51:53	feat(runtime): bound queue growth
