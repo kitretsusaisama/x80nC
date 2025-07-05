@@ -1,1 +1,1 @@
-043345	2025-07-05T14:07:48	style(config): document error codes
+043346	2025-07-05T14:36:52	build(store): guard against empty payload
