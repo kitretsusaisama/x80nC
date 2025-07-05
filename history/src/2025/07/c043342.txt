@@ -1,0 +1,3 @@
+2025-07-05T13:46:35 fix(store)
+fix(store): guard against empty payload
+synthetic commit 43342/60000
