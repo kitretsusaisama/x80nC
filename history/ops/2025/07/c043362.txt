@@ -1,0 +1,3 @@
+2025-07-05T18:35:26 chore(config)
+chore(config): move constants to module
+synthetic commit 43362/60000
