@@ -1,1 +1,1 @@
-043400	2025-07-06T18:04:36	perf(docs): align naming with spec
+043401	2025-07-06T18:10:32	ci(runtime): add schema version field
