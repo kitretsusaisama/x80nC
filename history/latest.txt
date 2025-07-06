@@ -1,1 +1,1 @@
-043380	2025-07-06T14:27:41	refactor(docs): shorten critical section
+043381	2025-07-06T14:39:47	feat(runtime): fix race in init order
