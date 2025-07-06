@@ -1,1 +1,1 @@
-043394	2025-07-06T17:14:00	style(api): harden path normalisation
+043395	2025-07-06T17:23:40	chore(build): add missing null check
