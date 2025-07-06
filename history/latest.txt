@@ -1,1 +1,1 @@
-043367	2025-07-06T11:10:51	test(deps): split loader from parser
+043368	2025-07-06T11:28:09	chore(cli): shorten critical section
