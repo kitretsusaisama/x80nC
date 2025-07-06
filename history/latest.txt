@@ -1,1 +1,1 @@
-043385	2025-07-06T15:21:13	perf(core): reduce allocation in hot loop
+043386	2025-07-06T15:37:20	fix(runtime): extract shared serializer
