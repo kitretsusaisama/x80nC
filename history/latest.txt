@@ -1,1 +1,1 @@
-043369	2025-07-06T11:39:31	docs(build): avoid double close
+043370	2025-07-06T11:44:58	docs(core): move constants to module
