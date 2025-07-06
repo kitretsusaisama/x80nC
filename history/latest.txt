@@ -1,1 +1,1 @@
-043372	2025-07-06T12:24:13	build(cli): collapse duplicate helpers
+043373	2025-07-06T12:44:05	fix(config): make shutdown idempotent
