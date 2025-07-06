@@ -1,1 +1,1 @@
-043384	2025-07-06T15:02:21	fix(deps): add structured log fields
+043385	2025-07-06T15:21:13	perf(core): reduce allocation in hot loop
