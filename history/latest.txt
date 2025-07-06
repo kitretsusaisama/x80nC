@@ -1,1 +1,1 @@
-043377	2025-07-06T13:32:05	style(store): make shutdown idempotent
+043378	2025-07-06T13:47:24	perf(deps): align naming with spec
