@@ -1,1 +1,1 @@
-043407	2025-07-06T19:08:26	test(docs): shorten critical section
+043408	2025-07-06T19:20:16	fix(config): move constants to module
