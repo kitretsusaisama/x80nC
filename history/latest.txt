@@ -1,1 +1,1 @@
-043362	2025-07-05T18:35:26	chore(config): move constants to module
+043363	2025-07-06T10:20:10	ci(build): document migration steps
