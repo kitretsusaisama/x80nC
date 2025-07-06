@@ -1,1 +1,1 @@
-043395	2025-07-06T17:23:40	chore(build): add missing null check
+043396	2025-07-06T17:25:00	style(docs): extract shared serializer
