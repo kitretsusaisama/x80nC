@@ -1,1 +1,1 @@
-043390	2025-07-06T16:25:09	ci(runtime): move constants to module
+043391	2025-07-06T16:43:13	perf(deps): add structured log fields
