@@ -1,1 +1,1 @@
-043374	2025-07-06T12:54:33	build(docs): document error codes
+043375	2025-07-06T13:07:08	docs(cli): normalise unicode input
