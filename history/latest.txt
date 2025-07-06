@@ -1,1 +1,1 @@
-043399	2025-07-06T18:00:32	build(core): simplify state machine
+043400	2025-07-06T18:04:36	perf(docs): align naming with spec
