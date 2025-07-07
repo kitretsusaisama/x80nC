@@ -1,0 +1,3 @@
+2025-07-07T12:19:57 ci(cli)
+ci(cli): guard against empty payload
+synthetic commit 43427/60000

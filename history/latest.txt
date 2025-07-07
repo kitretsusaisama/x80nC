@@ -1,1 +1,1 @@
-043426	2025-07-07T12:14:23	feat(build): batch writes before flush
+043427	2025-07-07T12:19:57	ci(cli): guard against empty payload
