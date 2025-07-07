@@ -1,1 +1,1 @@
-043468	2025-07-07T16:39:47	chore(store): extract shared serializer
+043469	2025-07-07T16:51:18	build(deps): guard against empty payload
