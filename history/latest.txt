@@ -1,1 +1,1 @@
-043461	2025-07-07T15:49:56	refactor(core): add structured log fields
+043462	2025-07-07T15:53:14	chore(deps): add structured log fields
