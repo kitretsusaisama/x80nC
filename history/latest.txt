@@ -1,1 +1,1 @@
-043420	2025-07-07T11:40:09	ci(cli): surface parse errors early
+043421	2025-07-07T11:48:05	build(config): cache resolved config
