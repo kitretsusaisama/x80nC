@@ -1,1 +1,1 @@
-043429	2025-07-07T12:36:38	feat(runtime): add missing null check
+043430	2025-07-07T12:38:15	ci(cli): shorten critical section
