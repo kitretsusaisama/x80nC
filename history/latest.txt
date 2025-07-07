@@ -1,1 +1,1 @@
-043425	2025-07-07T12:12:24	feat(deps): replace magic number with constant
+043426	2025-07-07T12:14:23	feat(build): batch writes before flush
