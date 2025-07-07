@@ -1,1 +1,1 @@
-043422	2025-07-07T11:53:47	build(ui): move constants to module
+043423	2025-07-07T11:57:03	refactor(cli): add regression test for parser

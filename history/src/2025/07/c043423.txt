@@ -1,0 +1,3 @@
+2025-07-07T11:57:03 refactor(cli)
+refactor(cli): add regression test for parser
+synthetic commit 43423/60000
