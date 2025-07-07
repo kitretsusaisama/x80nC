@@ -1,1 +1,1 @@
-043447	2025-07-07T14:19:06	feat(config): document error codes
+043448	2025-07-07T14:25:15	fix(build): guard against empty payload
