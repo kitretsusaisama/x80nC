@@ -1,1 +1,1 @@
-043462	2025-07-07T15:53:14	chore(deps): add structured log fields
+043463	2025-07-07T16:00:54	chore(build): add guard for stale cursor
