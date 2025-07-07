@@ -1,1 +1,1 @@
-043440	2025-07-07T13:42:54	refactor(runtime): drop deprecated option alias
+043441	2025-07-07T13:44:09	fix(cli): surface parse errors early
