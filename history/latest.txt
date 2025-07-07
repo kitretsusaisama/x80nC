@@ -1,1 +1,1 @@
-043463	2025-07-07T16:00:54	chore(build): add guard for stale cursor
+043464	2025-07-07T16:09:19	perf(deps): harden path normalisation
