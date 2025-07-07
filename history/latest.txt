@@ -1,1 +1,1 @@
-043458	2025-07-07T15:30:34	fix(ui): add schema version field
+043459	2025-07-07T15:32:37	feat(runtime): make shutdown idempotent
