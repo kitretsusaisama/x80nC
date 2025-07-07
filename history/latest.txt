@@ -1,1 +1,1 @@
-043453	2025-07-07T14:52:54	build(ui): harden path normalisation
+043454	2025-07-07T15:05:35	fix(cli): surface parse errors early
