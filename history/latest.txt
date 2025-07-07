@@ -1,1 +1,1 @@
-043467	2025-07-07T16:31:47	build(core): fix off-by-one in pagination
+043468	2025-07-07T16:39:47	chore(store): extract shared serializer
