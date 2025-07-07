@@ -1,1 +1,1 @@
-043466	2025-07-07T16:24:26	test(api): document error codes
+043467	2025-07-07T16:31:47	build(core): fix off-by-one in pagination
