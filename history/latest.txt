@@ -1,1 +1,1 @@
-043460	2025-07-07T15:40:33	style(ui): add missing null check
+043461	2025-07-07T15:49:56	refactor(core): add structured log fields
