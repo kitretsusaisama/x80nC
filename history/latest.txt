@@ -1,1 +1,1 @@
-043410	2025-07-07T10:32:37	ci(runtime): document error codes
+043411	2025-07-07T10:40:43	test(cli): surface parse errors early
