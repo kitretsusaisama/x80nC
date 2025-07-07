@@ -1,1 +1,1 @@
-043443	2025-07-07T13:57:21	style(ui): bound queue growth
+043444	2025-07-07T14:00:43	ci(runtime): verify checksum before write
