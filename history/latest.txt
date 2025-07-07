@@ -1,1 +1,1 @@
-043444	2025-07-07T14:00:43	ci(runtime): verify checksum before write
+043445	2025-07-07T14:09:48	perf(store): add structured log fields
