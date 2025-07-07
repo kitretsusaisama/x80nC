@@ -1,0 +1,3 @@
+2025-07-07T15:40:33 style(ui)
+style(ui): add missing null check
+synthetic commit 43460/60000
