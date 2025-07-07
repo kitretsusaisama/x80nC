@@ -1,1 +1,1 @@
-043471	2025-07-07T16:59:30	test(config): fix race in init order
+043472	2025-07-07T17:03:49	refactor(config): cache resolved config
