@@ -1,0 +1,3 @@
+2025-07-07T12:07:39 build(runtime)
+build(runtime): guard against empty payload
+synthetic commit 43424/60000
