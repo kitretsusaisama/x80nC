@@ -1,1 +1,1 @@
-043436	2025-07-07T13:23:31	ci(api): make shutdown idempotent
+043437	2025-07-07T13:32:38	build(store): fix race in init order
