@@ -1,1 +1,1 @@
-043445	2025-07-07T14:09:48	perf(store): add structured log fields
+043446	2025-07-07T14:15:21	build(cli): align naming with spec
