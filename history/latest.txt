@@ -1,1 +1,1 @@
-043450	2025-07-07T14:32:38	fix(core): split loader from parser
+043451	2025-07-07T14:41:01	perf(runtime): extract shared serializer
