@@ -1,0 +1,3 @@
+2025-07-07T12:30:27 fix(runtime)
+fix(runtime): add compat shim
+synthetic commit 43428/60000
