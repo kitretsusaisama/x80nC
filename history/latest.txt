@@ -1,1 +1,1 @@
-043430	2025-07-07T12:38:15	ci(cli): shorten critical section
+043431	2025-07-07T12:45:57	style(cli): verify checksum before write
