@@ -1,1 +1,1 @@
-043414	2025-07-07T10:58:11	ci(cli): avoid double close
+043415	2025-07-07T11:08:16	test(deps): add compat shim
