@@ -1,1 +1,1 @@
-043475	2025-07-07T17:34:52	perf(store): collapse duplicate helpers
+043476	2025-07-08T13:27:20	docs(deps): guard against empty payload
