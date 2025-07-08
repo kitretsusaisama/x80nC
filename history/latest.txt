@@ -1,1 +1,1 @@
-043477	2025-07-08T15:25:38	refactor(config): stabilise ordering of results
+043478	2025-07-08T16:41:27	build(config): pin dependency range
