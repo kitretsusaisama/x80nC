@@ -1,1 +1,1 @@
-043476	2025-07-08T13:27:20	docs(deps): guard against empty payload
+043477	2025-07-08T15:25:38	refactor(config): stabilise ordering of results
