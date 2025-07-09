@@ -1,1 +1,1 @@
-043514	2025-07-09T16:02:44	perf(runtime): add regression test for parser
+043515	2025-07-09T16:05:33	fix(store): move constants to module
