@@ -1,1 +1,1 @@
-043510	2025-07-09T15:25:11	fix(ui): avoid double close
+043511	2025-07-09T15:28:27	style(build): surface parse errors early
