@@ -1,1 +1,1 @@
-043530	2025-07-09T18:18:29	ci(api): add schema version field
+043531	2025-07-09T18:23:45	refactor(build): add compat shim
