@@ -1,0 +1,3 @@
+2025-07-09T14:14:08 build(api)
+build(api): add structured log fields
+synthetic commit 43502/60000
