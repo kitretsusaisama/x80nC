@@ -1,0 +1,3 @@
+2025-07-09T22:42:25 perf(runtime)
+perf(runtime): add compat shim
+synthetic commit 43564/60000
