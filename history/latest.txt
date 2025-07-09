@@ -1,1 +1,1 @@
-043544	2025-07-09T20:06:10	build(store): document error codes
+043545	2025-07-09T20:18:35	refactor(api): bound queue growth
