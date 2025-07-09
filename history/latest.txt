@@ -1,1 +1,1 @@
-043487	2025-07-09T12:07:23	fix(deps): bound queue growth
+043488	2025-07-09T12:18:34	chore(cli): cache resolved config
