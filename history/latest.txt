@@ -1,1 +1,1 @@
-043541	2025-07-09T19:52:03	style(ui): document error codes
+043542	2025-07-09T19:56:46	ci(ui): normalise unicode input
