@@ -1,1 +1,1 @@
-043511	2025-07-09T15:28:27	style(build): surface parse errors early
+043512	2025-07-09T15:38:53	ci(runtime): normalise unicode input
