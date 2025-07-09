@@ -1,1 +1,1 @@
-043484	2025-07-09T11:43:49	docs(deps): shorten critical section
+043485	2025-07-09T11:58:30	chore(core): surface parse errors early
