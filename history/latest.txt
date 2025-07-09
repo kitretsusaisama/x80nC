@@ -1,1 +1,1 @@
-043488	2025-07-09T12:18:34	chore(cli): cache resolved config
+043489	2025-07-09T12:28:10	refactor(deps): cache resolved config
