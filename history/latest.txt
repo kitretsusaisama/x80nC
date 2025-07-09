@@ -1,1 +1,1 @@
-043518	2025-07-09T16:43:10	perf(core): reduce allocation in hot loop
+043519	2025-07-09T16:47:59	refactor(cli): add guard for stale cursor
