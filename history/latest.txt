@@ -1,1 +1,1 @@
-043527	2025-07-09T17:55:07	test(core): bound queue growth
+043528	2025-07-09T18:00:51	perf(api): fix incorrect default
