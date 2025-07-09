@@ -1,1 +1,1 @@
-043491	2025-07-09T12:44:31	build(ui): move constants to module
+043492	2025-07-09T12:57:11	ci(cli): move constants to module
