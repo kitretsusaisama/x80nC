@@ -1,1 +1,1 @@
-043558	2025-07-09T21:49:22	test(cli): add regression test for parser
+043559	2025-07-09T21:59:53	ci(deps): add integration fixture
