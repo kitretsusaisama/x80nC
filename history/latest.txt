@@ -1,1 +1,1 @@
-043542	2025-07-09T19:56:46	ci(ui): normalise unicode input
+043543	2025-07-09T20:02:13	feat(deps): add compat shim
