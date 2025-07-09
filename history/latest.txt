@@ -1,1 +1,1 @@
-043528	2025-07-09T18:00:51	perf(api): fix incorrect default
+043529	2025-07-09T18:07:07	test(store): align naming with spec
