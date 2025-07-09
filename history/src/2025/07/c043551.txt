@@ -1,0 +1,3 @@
+2025-07-09T20:45:55 perf(build)
+perf(build): normalise unicode input
+synthetic commit 43551/60000
