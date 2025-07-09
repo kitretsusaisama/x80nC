@@ -1,1 +1,1 @@
-043515	2025-07-09T16:05:33	fix(store): move constants to module
+043516	2025-07-09T16:15:22	docs(cli): split loader from parser
