@@ -1,0 +1,3 @@
+2025-07-09T15:53:36 feat(build)
+feat(build): drop deprecated option alias
+synthetic commit 43513/60000
