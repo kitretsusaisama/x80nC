@@ -1,1 +1,1 @@
-043552	2025-07-09T20:56:10	docs(cli): clean up unused imports
+043553	2025-07-09T21:06:07	feat(cli): simplify state machine
