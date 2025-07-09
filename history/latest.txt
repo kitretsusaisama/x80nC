@@ -1,1 +1,1 @@
-043508	2025-07-09T15:10:50	ci(core): add compat shim
+043509	2025-07-09T15:16:04	style(config): verify checksum before write
