@@ -1,1 +1,1 @@
-043486	2025-07-09T12:05:52	test(store): align naming with spec
+043487	2025-07-09T12:07:23	fix(deps): bound queue growth
