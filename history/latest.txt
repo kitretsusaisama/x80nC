@@ -1,1 +1,1 @@
-043498	2025-07-09T13:38:12	refactor(build): add structured log fields
+043499	2025-07-09T13:49:45	feat(runtime): add guard for stale cursor
