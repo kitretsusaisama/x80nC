@@ -1,1 +1,1 @@
-043500	2025-07-09T13:55:11	fix(core): add structured log fields
+043501	2025-07-09T14:03:35	docs(ui): harden path normalisation
