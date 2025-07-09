@@ -1,1 +1,1 @@
-043564	2025-07-09T22:42:25	perf(runtime): add compat shim
+043565	2025-07-09T22:47:06	fix(docs): add structured log fields
