@@ -1,1 +1,1 @@
-043553	2025-07-09T21:06:07	feat(cli): simplify state machine
+043554	2025-07-09T21:10:05	perf(runtime): add structured log fields
