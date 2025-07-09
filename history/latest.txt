@@ -1,1 +1,1 @@
-043506	2025-07-09T14:47:36	chore(api): avoid double close
+043507	2025-07-09T15:00:13	chore(core): simplify state machine
