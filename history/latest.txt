@@ -1,1 +1,1 @@
-043533	2025-07-09T18:42:10	build(cli): shorten critical section
+043534	2025-07-09T18:48:33	chore(core): collapse duplicate helpers
