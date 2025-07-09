@@ -1,1 +1,1 @@
-043503	2025-07-09T14:25:15	perf(build): add structured log fields
+043504	2025-07-09T14:28:21	docs(core): reduce allocation in hot loop
