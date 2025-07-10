@@ -1,1 +1,1 @@
-043580	2025-07-10T18:51:15	fix(config): bound queue growth
+043581	2025-07-10T19:21:30	fix(api): add compat shim
