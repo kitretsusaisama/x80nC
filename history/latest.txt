@@ -1,1 +1,1 @@
-043596	2025-07-11T20:56:01	feat(ui): reduce allocation in hot loop
+043597	2025-07-11T21:46:25	style(deps): remove dead branch
