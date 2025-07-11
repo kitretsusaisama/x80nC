@@ -1,1 +1,1 @@
-043584	2025-07-11T11:42:07	refactor(config): simplify state machine
+043585	2025-07-11T12:48:06	build(store): add structured log fields
