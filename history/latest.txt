@@ -1,1 +1,1 @@
-043588	2025-07-11T15:16:00	chore(config): surface parse errors early
+043589	2025-07-11T15:51:42	perf(ui): split loader from parser
