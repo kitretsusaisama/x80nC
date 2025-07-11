@@ -1,1 +1,1 @@
-043595	2025-07-11T19:47:54	refactor(store): split loader from parser
+043596	2025-07-11T20:56:01	feat(ui): reduce allocation in hot loop
