@@ -1,1 +1,1 @@
-043590	2025-07-11T15:52:27	build(cli): align naming with spec
+043591	2025-07-11T16:20:59	test(runtime): tighten input validation
