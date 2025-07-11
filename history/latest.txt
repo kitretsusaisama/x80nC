@@ -1,1 +1,1 @@
-043594	2025-07-11T18:53:20	docs(store): normalise unicode input
+043595	2025-07-11T19:47:54	refactor(store): split loader from parser
