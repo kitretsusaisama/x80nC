@@ -1,1 +1,1 @@
-043583	2025-07-10T20:49:33	ci(core): document migration steps
+043584	2025-07-11T11:42:07	refactor(config): simplify state machine
