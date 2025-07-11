@@ -1,1 +1,1 @@
-043587	2025-07-11T14:38:20	chore(build): replace magic number with constant
+043588	2025-07-11T15:16:00	chore(config): surface parse errors early
