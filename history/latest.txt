@@ -1,1 +1,1 @@
-043630	2025-07-12T20:03:11	style(ui): surface parse errors early
+043631	2025-07-12T20:07:21	refactor(runtime): add missing null check
