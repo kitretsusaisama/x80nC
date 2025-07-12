@@ -1,1 +1,1 @@
-043604	2025-07-12T15:08:47	perf(store): add retry backoff to client
+043605	2025-07-12T15:17:00	test(ui): simplify state machine
