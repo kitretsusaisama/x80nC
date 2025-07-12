@@ -1,1 +1,1 @@
-043597	2025-07-11T21:46:25	style(deps): remove dead branch
+043598	2025-07-12T13:02:13	fix(deps): add compat shim
