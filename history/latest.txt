@@ -1,1 +1,1 @@
-043623	2025-07-12T19:04:36	test(runtime): add guard for stale cursor
+043624	2025-07-12T19:07:35	perf(deps): normalise unicode input
