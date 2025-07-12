@@ -1,0 +1,3 @@
+2025-07-12T15:38:33 perf(store)
+perf(store): harden path normalisation
+synthetic commit 43606/60000

@@ -1,1 +1,1 @@
-043605	2025-07-12T15:17:00	test(ui): simplify state machine
+043606	2025-07-12T15:38:33	perf(store): harden path normalisation
