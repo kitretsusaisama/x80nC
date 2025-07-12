@@ -1,1 +1,1 @@
-043614	2025-07-12T17:14:22	build(cli): avoid double close
+043615	2025-07-12T17:30:34	perf(cli): drop deprecated option alias
