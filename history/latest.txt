@@ -1,1 +1,1 @@
-043612	2025-07-12T16:41:20	refactor(cli): reduce allocation in hot loop
+043613	2025-07-12T16:51:44	feat(store): add missing null check
