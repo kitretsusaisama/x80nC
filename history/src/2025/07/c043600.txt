@@ -1,0 +1,3 @@
+2025-07-12T13:38:13 perf(cli)
+perf(cli): stabilise ordering of results
+synthetic commit 43600/60000
