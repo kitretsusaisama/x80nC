@@ -1,1 +1,1 @@
-043628	2025-07-12T19:37:32	ci(runtime): cache resolved config
+043629	2025-07-12T19:58:02	build(cli): guard against empty payload
