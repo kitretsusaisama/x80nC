@@ -1,1 +1,1 @@
-043622	2025-07-12T18:55:14	docs(store): remove dead branch
+043623	2025-07-12T19:04:36	test(runtime): add guard for stale cursor
