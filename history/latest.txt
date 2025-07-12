@@ -1,1 +1,1 @@
-043613	2025-07-12T16:51:44	feat(store): add missing null check
+043614	2025-07-12T17:14:22	build(cli): avoid double close
