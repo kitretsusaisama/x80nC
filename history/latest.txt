@@ -1,1 +1,1 @@
-043598	2025-07-12T13:02:13	fix(deps): add compat shim
+043599	2025-07-12T13:19:02	docs(runtime): cache resolved config
