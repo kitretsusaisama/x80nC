@@ -1,1 +1,1 @@
-043619	2025-07-12T18:19:57	feat(ui): bound queue growth
+043620	2025-07-12T18:41:19	perf(deps): add guard for stale cursor
