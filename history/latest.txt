@@ -1,1 +1,1 @@
-043648	2025-07-13T13:47:00	perf(api): add schema version field
+043649	2025-07-13T14:03:27	docs(config): document migration steps
