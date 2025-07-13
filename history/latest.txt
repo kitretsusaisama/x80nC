@@ -1,1 +1,1 @@
-043666	2025-07-13T17:24:03	style(deps): batch writes before flush
+043667	2025-07-13T17:29:14	perf(api): replace magic number with constant
