@@ -1,1 +1,1 @@
-043649	2025-07-13T14:03:27	docs(config): document migration steps
+043650	2025-07-13T14:21:54	build(docs): replace magic number with constant
