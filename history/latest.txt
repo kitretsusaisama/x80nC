@@ -1,1 +1,1 @@
-043632	2025-07-13T10:35:57	chore(config): fix incorrect default
+043633	2025-07-13T10:49:26	perf(cli): pin dependency range
