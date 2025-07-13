@@ -1,1 +1,1 @@
-043665	2025-07-13T17:04:36	docs(config): add integration fixture
+043666	2025-07-13T17:24:03	style(deps): batch writes before flush
