@@ -1,1 +1,1 @@
-043635	2025-07-13T11:03:28	perf(store): add integration fixture
+043636	2025-07-13T11:09:04	test(config): reduce allocation in hot loop
