@@ -1,1 +1,1 @@
-043631	2025-07-12T20:07:21	refactor(runtime): add missing null check
+043632	2025-07-13T10:35:57	chore(config): fix incorrect default
