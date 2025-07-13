@@ -1,1 +1,1 @@
-043645	2025-07-13T13:01:41	ci(store): add guard for stale cursor
+043646	2025-07-13T13:14:24	refactor(store): simplify state machine
