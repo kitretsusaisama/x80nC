@@ -1,1 +1,1 @@
-043672	2025-07-13T18:15:34	refactor(api): add missing null check
+043673	2025-07-13T18:25:15	style(build): add regression test for parser
