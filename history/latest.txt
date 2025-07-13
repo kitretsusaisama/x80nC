@@ -1,1 +1,1 @@
-043643	2025-07-13T12:24:31	perf(runtime): avoid double close
+043644	2025-07-13T12:40:30	feat(docs): extract shared serializer
