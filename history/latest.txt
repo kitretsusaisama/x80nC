@@ -1,1 +1,1 @@
-043657	2025-07-13T15:29:45	style(runtime): make shutdown idempotent
+043658	2025-07-13T15:36:28	style(core): fix incorrect default
