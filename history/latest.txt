@@ -1,1 +1,1 @@
-043642	2025-07-13T12:16:09	build(docs): normalise unicode input
+043643	2025-07-13T12:24:31	perf(runtime): avoid double close
