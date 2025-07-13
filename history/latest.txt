@@ -1,1 +1,1 @@
-043662	2025-07-13T16:37:12	perf(store): add structured log fields
+043663	2025-07-13T16:46:32	fix(core): shorten critical section
