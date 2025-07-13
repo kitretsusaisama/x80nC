@@ -1,1 +1,1 @@
-043644	2025-07-13T12:40:30	feat(docs): extract shared serializer
+043645	2025-07-13T13:01:41	ci(store): add guard for stale cursor
