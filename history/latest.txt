@@ -1,1 +1,1 @@
-043650	2025-07-13T14:21:54	build(docs): replace magic number with constant
+043651	2025-07-13T14:35:02	ci(runtime): avoid double close
