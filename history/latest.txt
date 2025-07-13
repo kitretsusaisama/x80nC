@@ -1,1 +1,1 @@
-043676	2025-07-13T18:38:50	docs(config): add structured log fields
+043677	2025-07-13T18:45:10	docs(config): add missing null check
