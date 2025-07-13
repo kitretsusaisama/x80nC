@@ -1,1 +1,1 @@
-043647	2025-07-13T13:31:14	build(cli): move constants to module
+043648	2025-07-13T13:47:00	perf(api): add schema version field
