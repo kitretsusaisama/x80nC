@@ -1,1 +1,1 @@
-043633	2025-07-13T10:49:26	perf(cli): pin dependency range
+043634	2025-07-13T10:54:50	test(config): add regression test for parser
