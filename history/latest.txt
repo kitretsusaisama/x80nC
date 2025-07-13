@@ -1,1 +1,1 @@
-043669	2025-07-13T17:43:56	ci(ui): document migration steps
+043670	2025-07-13T17:59:49	style(core): batch writes before flush
