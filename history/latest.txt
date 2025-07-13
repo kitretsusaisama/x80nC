@@ -1,1 +1,1 @@
-043656	2025-07-13T15:19:52	ci(core): surface parse errors early
+043657	2025-07-13T15:29:45	style(runtime): make shutdown idempotent
