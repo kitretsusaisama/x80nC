@@ -1,1 +1,1 @@
-043671	2025-07-13T18:07:47	docs(cli): shorten critical section
+043672	2025-07-13T18:15:34	refactor(api): add missing null check
