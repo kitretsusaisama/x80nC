@@ -1,1 +1,1 @@
-043707	2025-07-14T17:07:44	perf(config): fix incorrect default
+043708	2025-07-14T17:25:20	refactor(runtime): reduce allocation in hot loop
