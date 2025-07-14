@@ -1,1 +1,1 @@
-043682	2025-07-14T12:13:37	style(deps): batch writes before flush
+043683	2025-07-14T12:35:23	feat(runtime): fix incorrect default
