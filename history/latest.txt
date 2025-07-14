@@ -1,1 +1,1 @@
-043724	2025-07-14T19:34:50	perf(build): guard against empty payload
+043725	2025-07-14T19:54:06	ci(docs): shorten critical section
