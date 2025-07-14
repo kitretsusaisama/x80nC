@@ -1,1 +1,1 @@
-043729	2025-07-14T20:30:21	refactor(core): stabilise ordering of results
+043730	2025-07-14T20:43:21	ci(ui): fix off-by-one in pagination
