@@ -1,1 +1,1 @@
-043686	2025-07-14T13:17:58	perf(cli): reduce allocation in hot loop
+043687	2025-07-14T13:33:43	refactor(core): fix off-by-one in pagination
