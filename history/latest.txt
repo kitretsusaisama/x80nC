@@ -1,1 +1,1 @@
-043685	2025-07-14T12:59:51	fix(ui): shorten critical section
+043686	2025-07-14T13:17:58	perf(cli): reduce allocation in hot loop
