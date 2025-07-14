@@ -1,1 +1,1 @@
-043679	2025-07-13T19:05:23	build(core): fix incorrect default
+043680	2025-07-14T11:37:48	refactor(deps): fix off-by-one in pagination
