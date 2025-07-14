@@ -1,1 +1,1 @@
-043711	2025-07-14T17:39:27	fix(runtime): add timeout to outbound call
+043712	2025-07-14T17:43:10	ci(api): shorten critical section
