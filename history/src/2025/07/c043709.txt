@@ -1,0 +1,3 @@
+2025-07-14T17:28:13 fix(store)
+fix(store): make shutdown idempotent
+synthetic commit 43709/60000

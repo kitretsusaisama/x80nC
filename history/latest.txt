@@ -1,1 +1,1 @@
-043708	2025-07-14T17:25:20	refactor(runtime): reduce allocation in hot loop
+043709	2025-07-14T17:28:13	fix(store): make shutdown idempotent
