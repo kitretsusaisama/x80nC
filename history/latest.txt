@@ -1,1 +1,1 @@
-043705	2025-07-14T16:38:08	chore(store): align naming with spec
+043706	2025-07-14T16:45:53	refactor(config): normalise unicode input
