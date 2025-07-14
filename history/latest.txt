@@ -1,1 +1,1 @@
-043709	2025-07-14T17:28:13	fix(store): make shutdown idempotent
+043710	2025-07-14T17:33:25	docs(config): batch writes before flush
