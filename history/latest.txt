@@ -1,1 +1,1 @@
-043697	2025-07-14T15:11:13	perf(ui): shorten critical section
+043698	2025-07-14T15:13:53	feat(build): add bench for sort path
