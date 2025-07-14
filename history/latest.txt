@@ -1,1 +1,1 @@
-043719	2025-07-14T18:46:24	docs(build): shorten critical section
+043720	2025-07-14T18:56:29	test(store): add compat shim
