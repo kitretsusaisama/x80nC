@@ -1,1 +1,1 @@
-043715	2025-07-14T18:06:38	test(api): add bench for sort path
+043716	2025-07-14T18:12:00	refactor(api): add missing null check
