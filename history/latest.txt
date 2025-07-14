@@ -1,1 +1,1 @@
-043717	2025-07-14T18:31:35	style(config): add schema version field
+043718	2025-07-14T18:35:20	style(deps): pin dependency range
