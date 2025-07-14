@@ -1,1 +1,1 @@
-043695	2025-07-14T14:59:20	docs(store): shorten critical section
+043696	2025-07-14T15:02:17	chore(docs): surface parse errors early
