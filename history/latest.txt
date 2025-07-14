@@ -1,1 +1,1 @@
-043696	2025-07-14T15:02:17	chore(docs): surface parse errors early
+043697	2025-07-14T15:11:13	perf(ui): shorten critical section
