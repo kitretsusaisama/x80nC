@@ -1,1 +1,1 @@
-043680	2025-07-14T11:37:48	refactor(deps): fix off-by-one in pagination
+043681	2025-07-14T11:52:16	docs(store): document error codes
