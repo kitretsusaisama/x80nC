@@ -1,1 +1,1 @@
-043706	2025-07-14T16:45:53	refactor(config): normalise unicode input
+043707	2025-07-14T17:07:44	perf(config): fix incorrect default
