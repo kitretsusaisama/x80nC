@@ -1,1 +1,1 @@
-043721	2025-07-14T19:02:45	perf(build): fix race in init order
+043722	2025-07-14T19:15:08	docs(deps): avoid double close
