@@ -1,1 +1,1 @@
-043722	2025-07-14T19:15:08	docs(deps): avoid double close
+043723	2025-07-14T19:31:59	perf(docs): add structured log fields
