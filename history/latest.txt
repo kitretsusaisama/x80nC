@@ -1,1 +1,1 @@
-043694	2025-07-14T14:45:34	ci(store): add retry backoff to client
+043695	2025-07-14T14:59:20	docs(store): shorten critical section
