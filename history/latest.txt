@@ -1,1 +1,1 @@
-043703	2025-07-14T16:12:01	ci(config): fix incorrect default
+043704	2025-07-14T16:33:31	feat(config): split loader from parser
