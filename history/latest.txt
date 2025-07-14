@@ -1,1 +1,1 @@
-043727	2025-07-14T20:13:13	build(api): tighten input validation
+043728	2025-07-14T20:20:58	build(runtime): collapse duplicate helpers
