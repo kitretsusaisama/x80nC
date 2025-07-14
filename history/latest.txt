@@ -1,1 +1,1 @@
-043726	2025-07-14T20:10:10	refactor(cli): add guard for stale cursor
+043727	2025-07-14T20:13:13	build(api): tighten input validation
