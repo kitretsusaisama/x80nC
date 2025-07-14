@@ -1,1 +1,1 @@
-043692	2025-07-14T14:39:54	build(config): replace magic number with constant
+043693	2025-07-14T14:41:55	build(api): make shutdown idempotent
