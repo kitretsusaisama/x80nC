@@ -1,1 +1,1 @@
-043684	2025-07-14T12:41:51	build(build): add bench for sort path
+043685	2025-07-14T12:59:51	fix(ui): shorten critical section
