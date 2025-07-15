@@ -1,1 +1,1 @@
-043732	2025-07-15T10:46:33	build(runtime): verify checksum before write
+043733	2025-07-15T12:35:15	refactor(runtime): collapse duplicate helpers
