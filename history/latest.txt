@@ -1,1 +1,1 @@
-043742	2025-07-16T14:28:19	feat(core): collapse duplicate helpers
+043743	2025-07-16T15:30:06	feat(deps): surface parse errors early
