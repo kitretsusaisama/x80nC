@@ -1,1 +1,1 @@
-043747	2025-07-16T17:31:20	fix(cli): verify checksum before write
+043748	2025-07-16T18:05:09	fix(ui): replace magic number with constant
