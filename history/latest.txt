@@ -1,1 +1,1 @@
-043748	2025-07-16T18:05:09	fix(ui): replace magic number with constant
+043749	2025-07-16T18:29:36	perf(runtime): split loader from parser
