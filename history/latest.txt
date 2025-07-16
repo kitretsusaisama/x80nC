@@ -1,1 +1,1 @@
-043741	2025-07-16T13:35:03	feat(ui): normalise unicode input
+043742	2025-07-16T14:28:19	feat(core): collapse duplicate helpers
