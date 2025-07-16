@@ -1,1 +1,1 @@
-043740	2025-07-16T12:28:07	test(store): extract shared serializer
+043741	2025-07-16T13:35:03	feat(ui): normalise unicode input
