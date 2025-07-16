@@ -1,1 +1,1 @@
-043738	2025-07-16T11:45:12	ci(core): batch writes before flush
+043739	2025-07-16T12:21:10	docs(cli): add structured log fields
