@@ -1,1 +1,1 @@
-043754	2025-07-17T12:18:46	feat(api): fix incorrect default
+043755	2025-07-17T12:53:37	docs(store): guard against empty payload

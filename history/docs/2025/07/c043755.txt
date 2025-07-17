@@ -1,0 +1,3 @@
+2025-07-17T12:53:37 docs(store)
+docs(store): guard against empty payload
+synthetic commit 43755/60000
