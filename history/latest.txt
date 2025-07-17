@@ -1,1 +1,1 @@
-043757	2025-07-17T13:16:29	perf(config): add missing null check
+043758	2025-07-17T13:49:28	fix(runtime): drop deprecated option alias
