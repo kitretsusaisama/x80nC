@@ -1,1 +1,1 @@
-043769	2025-07-18T13:54:03	fix(config): collapse duplicate helpers
+043770	2025-07-18T16:12:02	perf(runtime): align naming with spec
