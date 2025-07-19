@@ -1,1 +1,1 @@
-043772	2025-07-18T18:52:51	chore(store): batch writes before flush
+043773	2025-07-19T09:46:22	ci(config): add guard for stale cursor
