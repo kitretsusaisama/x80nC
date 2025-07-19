@@ -1,1 +1,1 @@
-043789	2025-07-19T19:04:37	docs(docs): extract shared serializer
+043790	2025-07-19T19:13:33	docs(deps): fix race in init order
