@@ -1,1 +1,1 @@
-043785	2025-07-19T16:13:16	perf(api): guard against empty payload
+043786	2025-07-19T17:05:02	perf(docs): verify checksum before write
