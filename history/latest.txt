@@ -1,1 +1,1 @@
-043773	2025-07-19T09:46:22	ci(config): add guard for stale cursor
+043774	2025-07-19T10:35:51	style(cli): add timeout to outbound call
