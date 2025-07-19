@@ -1,1 +1,1 @@
-043786	2025-07-19T17:05:02	perf(docs): verify checksum before write
+043787	2025-07-19T17:52:19	style(build): tighten input validation
