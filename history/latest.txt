@@ -1,1 +1,1 @@
-043778	2025-07-19T12:23:38	ci(ui): document migration steps
+043779	2025-07-19T13:03:21	docs(build): split loader from parser
