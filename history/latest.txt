@@ -1,1 +1,1 @@
-043787	2025-07-19T17:52:19	style(build): tighten input validation
+043788	2025-07-19T18:31:41	ci(core): add retry backoff to client
