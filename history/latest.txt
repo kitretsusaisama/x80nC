@@ -1,1 +1,1 @@
-043776	2025-07-19T11:16:07	feat(config): make shutdown idempotent
+043777	2025-07-19T12:11:07	chore(cli): normalise unicode input
