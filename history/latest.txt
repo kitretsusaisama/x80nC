@@ -1,1 +1,1 @@
-043779	2025-07-19T13:03:21	docs(build): split loader from parser
+043780	2025-07-19T13:31:24	build(api): add schema version field

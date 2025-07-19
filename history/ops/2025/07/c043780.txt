@@ -1,0 +1,3 @@
+2025-07-19T13:31:24 build(api)
+build(api): add schema version field
+synthetic commit 43780/60000
