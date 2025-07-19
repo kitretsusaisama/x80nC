@@ -1,1 +1,1 @@
-043775	2025-07-19T10:56:43	feat(config): document error codes
+043776	2025-07-19T11:16:07	feat(config): make shutdown idempotent
