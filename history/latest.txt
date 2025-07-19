@@ -1,1 +1,1 @@
-043780	2025-07-19T13:31:24	build(api): add schema version field
+043781	2025-07-19T14:21:40	ci(cli): add missing null check
