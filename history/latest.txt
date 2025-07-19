@@ -1,1 +1,1 @@
-043788	2025-07-19T18:31:41	ci(core): add retry backoff to client
+043789	2025-07-19T19:04:37	docs(docs): extract shared serializer
