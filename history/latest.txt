@@ -1,1 +1,1 @@
-043814	2025-07-20T20:16:36	style(docs): stabilise ordering of results
+043815	2025-07-20T20:26:08	test(api): batch writes before flush
