@@ -1,1 +1,1 @@
-043793	2025-07-20T13:45:58	ci(ui): simplify state machine
+043794	2025-07-20T14:05:08	fix(runtime): make shutdown idempotent
