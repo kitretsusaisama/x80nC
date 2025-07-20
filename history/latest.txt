@@ -1,1 +1,1 @@
-043797	2025-07-20T14:53:08	docs(core): fix off-by-one in pagination
+043798	2025-07-20T15:02:04	fix(api): guard against empty payload
