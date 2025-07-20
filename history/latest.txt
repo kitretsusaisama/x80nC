@@ -1,1 +1,1 @@
-043796	2025-07-20T14:47:52	docs(api): reduce allocation in hot loop
+043797	2025-07-20T14:53:08	docs(core): fix off-by-one in pagination
