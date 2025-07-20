@@ -1,1 +1,1 @@
-043807	2025-07-20T17:48:53	feat(config): add schema version field
+043808	2025-07-20T18:25:58	style(core): shorten critical section
