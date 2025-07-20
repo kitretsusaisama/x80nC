@@ -1,1 +1,1 @@
-043810	2025-07-20T18:57:26	feat(config): document error codes
+043811	2025-07-20T19:34:20	chore(deps): add regression test for parser
