@@ -1,0 +1,3 @@
+2025-07-20T17:48:53 feat(config)
+feat(config): add schema version field
+synthetic commit 43807/60000

@@ -1,1 +1,1 @@
-043806	2025-07-20T17:36:44	ci(deps): align naming with spec
+043807	2025-07-20T17:48:53	feat(config): add schema version field
