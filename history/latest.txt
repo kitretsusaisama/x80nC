@@ -1,1 +1,1 @@
-043800	2025-07-20T15:45:20	refactor(runtime): pin dependency range
+043801	2025-07-20T16:14:53	feat(store): add guard for stale cursor
