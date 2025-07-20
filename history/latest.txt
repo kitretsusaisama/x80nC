@@ -1,1 +1,1 @@
-043804	2025-07-20T16:45:52	perf(cli): clean up unused imports
+043805	2025-07-20T17:07:31	feat(docs): pin dependency range
