@@ -1,1 +1,1 @@
-043798	2025-07-20T15:02:04	fix(api): guard against empty payload
+043799	2025-07-20T15:26:57	docs(cli): add guard for stale cursor
