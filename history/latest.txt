@@ -1,1 +1,1 @@
-043799	2025-07-20T15:26:57	docs(cli): add guard for stale cursor
+043800	2025-07-20T15:45:20	refactor(runtime): pin dependency range
