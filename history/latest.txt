@@ -1,1 +1,1 @@
-043829	2025-07-21T16:18:11	perf(runtime): tighten input validation
+043830	2025-07-21T16:24:07	style(store): cache resolved config
