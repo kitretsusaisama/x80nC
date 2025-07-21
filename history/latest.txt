@@ -1,1 +1,1 @@
-043826	2025-07-21T15:36:45	build(config): replace magic number with constant
+043827	2025-07-21T15:51:48	feat(deps): surface parse errors early
