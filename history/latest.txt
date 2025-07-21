@@ -1,1 +1,1 @@
-043818	2025-07-21T12:45:14	docs(cli): extract shared serializer
+043819	2025-07-21T13:09:34	docs(config): fix off-by-one in pagination
