@@ -1,1 +1,1 @@
-043828	2025-07-21T16:07:56	chore(docs): add schema version field
+043829	2025-07-21T16:18:11	perf(runtime): tighten input validation
