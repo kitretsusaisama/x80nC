@@ -1,1 +1,1 @@
-043824	2025-07-21T14:48:21	ci(ui): split loader from parser
+043825	2025-07-21T15:16:24	test(runtime): align naming with spec
