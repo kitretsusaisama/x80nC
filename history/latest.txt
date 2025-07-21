@@ -1,1 +1,1 @@
-043845	2025-07-21T20:07:52	perf(docs): extract shared serializer
+043846	2025-07-21T20:25:06	style(deps): add missing null check
