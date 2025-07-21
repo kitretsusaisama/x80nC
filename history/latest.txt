@@ -1,1 +1,1 @@
-043846	2025-07-21T20:25:06	style(deps): add missing null check
+043847	2025-07-21T20:46:42	perf(runtime): add integration fixture
