@@ -1,1 +1,1 @@
-043841	2025-07-21T19:47:35	feat(config): collapse duplicate helpers
+043842	2025-07-21T19:48:20	perf(config): bound queue growth
