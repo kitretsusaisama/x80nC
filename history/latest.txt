@@ -1,1 +1,1 @@
-043831	2025-07-21T16:38:30	ci(ui): bound queue growth
+043832	2025-07-21T16:46:53	style(ui): add retry backoff to client
