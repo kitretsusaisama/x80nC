@@ -1,1 +1,1 @@
-043834	2025-07-21T17:26:41	refactor(runtime): reduce allocation in hot loop
+043835	2025-07-21T17:53:47	fix(core): remove dead branch
