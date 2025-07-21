@@ -1,1 +1,1 @@
-043823	2025-07-21T14:22:55	feat(build): normalise unicode input
+043824	2025-07-21T14:48:21	ci(ui): split loader from parser
