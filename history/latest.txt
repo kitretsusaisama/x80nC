@@ -1,1 +1,1 @@
-043832	2025-07-21T16:46:53	style(ui): add retry backoff to client
+043833	2025-07-21T17:03:53	test(docs): fix off-by-one in pagination
