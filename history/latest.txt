@@ -1,1 +1,1 @@
-043836	2025-07-21T18:10:18	fix(cli): clean up unused imports
+043837	2025-07-21T18:27:12	docs(deps): reduce allocation in hot loop
