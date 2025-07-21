@@ -1,1 +1,1 @@
-043819	2025-07-21T13:09:34	docs(config): fix off-by-one in pagination
+043820	2025-07-21T13:33:48	build(docs): replace magic number with constant
