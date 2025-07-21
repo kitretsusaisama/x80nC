@@ -1,1 +1,1 @@
-043820	2025-07-21T13:33:48	build(docs): replace magic number with constant
+043821	2025-07-21T13:59:33	refactor(cli): add regression test for parser
