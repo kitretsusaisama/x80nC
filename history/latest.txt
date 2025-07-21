@@ -1,1 +1,1 @@
-043849	2025-07-21T21:18:28	feat(docs): add integration fixture
+043850	2025-07-21T21:36:12	test(config): add schema version field
