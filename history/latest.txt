@@ -1,1 +1,1 @@
-043851	2025-07-21T21:36:57	build(docs): remove dead branch
+043852	2025-07-22T10:53:20	feat(ui): move constants to module
