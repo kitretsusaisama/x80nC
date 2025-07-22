@@ -1,1 +1,1 @@
-043854	2025-07-22T13:00:12	fix(store): harden path normalisation
+043855	2025-07-22T13:22:07	style(docs): add integration fixture
