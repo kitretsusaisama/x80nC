@@ -1,1 +1,1 @@
-043852	2025-07-22T10:53:20	feat(ui): move constants to module
+043853	2025-07-22T12:00:48	perf(docs): add guard for stale cursor
