@@ -1,1 +1,1 @@
-043857	2025-07-22T18:50:12	fix(cli): remove dead branch
+043858	2025-07-23T12:49:38	style(api): add missing null check
