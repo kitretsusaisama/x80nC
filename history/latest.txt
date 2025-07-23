@@ -1,1 +1,1 @@
-043865	2025-07-23T14:17:25	perf(docs): tighten input validation
+043866	2025-07-23T14:34:47	docs(deps): harden path normalisation
