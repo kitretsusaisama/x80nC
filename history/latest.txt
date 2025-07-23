@@ -1,1 +1,1 @@
-043858	2025-07-23T12:49:38	style(api): add missing null check
+043859	2025-07-23T13:11:08	test(core): document migration steps
