@@ -1,0 +1,3 @@
+2025-07-23T16:42:09 fix(docs)
+fix(docs): split loader from parser
+synthetic commit 43876/60000

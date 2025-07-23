@@ -1,1 +1,1 @@
-043875	2025-07-23T16:33:45	perf(core): cache resolved config
+043876	2025-07-23T16:42:09	fix(docs): split loader from parser
