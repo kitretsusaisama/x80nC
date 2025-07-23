@@ -1,1 +1,1 @@
-043864	2025-07-23T14:11:01	fix(runtime): simplify state machine
+043865	2025-07-23T14:17:25	perf(docs): tighten input validation
