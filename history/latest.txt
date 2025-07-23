@@ -1,1 +1,1 @@
-043880	2025-07-23T17:38:16	ci(deps): tighten input validation
+043881	2025-07-23T17:57:18	build(config): add retry backoff to client
