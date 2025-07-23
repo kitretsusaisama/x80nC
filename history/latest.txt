@@ -1,1 +1,1 @@
-043860	2025-07-23T13:20:45	build(deps): add retry backoff to client
+043861	2025-07-23T13:26:14	refactor(core): cache resolved config
