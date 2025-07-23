@@ -1,1 +1,1 @@
-043866	2025-07-23T14:34:47	docs(deps): harden path normalisation
+043867	2025-07-23T14:51:53	fix(ui): add structured log fields
