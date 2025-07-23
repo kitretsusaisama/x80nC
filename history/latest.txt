@@ -1,1 +1,1 @@
-043867	2025-07-23T14:51:53	fix(ui): add structured log fields
+043868	2025-07-23T15:09:23	feat(api): pin dependency range
