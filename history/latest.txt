@@ -1,1 +1,1 @@
-043874	2025-07-23T16:33:00	chore(build): add structured log fields
+043875	2025-07-23T16:33:45	perf(core): cache resolved config
