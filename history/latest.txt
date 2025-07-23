@@ -1,1 +1,1 @@
-043863	2025-07-23T13:49:33	build(cli): clean up unused imports
+043864	2025-07-23T14:11:01	fix(runtime): simplify state machine
