@@ -1,1 +1,1 @@
-043873	2025-07-23T16:13:07	fix(config): pin dependency range
+043874	2025-07-23T16:33:00	chore(build): add structured log fields
