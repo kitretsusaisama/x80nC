@@ -1,1 +1,1 @@
-043882	2025-07-23T18:04:30	chore(cli): add guard for stale cursor
+043883	2025-07-23T18:17:13	docs(ui): replace magic number with constant
