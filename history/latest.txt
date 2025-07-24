@@ -1,1 +1,1 @@
-043906	2025-07-24T18:33:52	perf(cli): fix incorrect default
+043907	2025-07-24T19:01:48	chore(build): avoid double close
