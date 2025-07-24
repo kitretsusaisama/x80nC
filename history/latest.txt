@@ -1,1 +1,1 @@
-043898	2025-07-24T15:46:07	test(config): surface parse errors early
+043899	2025-07-24T16:10:11	test(config): fix race in init order
