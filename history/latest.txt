@@ -1,1 +1,1 @@
-043891	2025-07-24T12:58:45	build(build): add integration fixture
+043892	2025-07-24T13:19:10	refactor(store): tighten input validation
