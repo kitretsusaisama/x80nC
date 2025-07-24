@@ -1,1 +1,1 @@
-043904	2025-07-24T17:33:36	docs(deps): verify checksum before write
+043905	2025-07-24T18:01:04	test(api): drop deprecated option alias
