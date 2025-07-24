@@ -1,1 +1,1 @@
-043889	2025-07-24T12:57:15	fix(build): simplify state machine
+043890	2025-07-24T12:58:00	fix(deps): extract shared serializer

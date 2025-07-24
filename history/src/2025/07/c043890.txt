@@ -1,0 +1,3 @@
+2025-07-24T12:58:00 fix(deps)
+fix(deps): extract shared serializer
+synthetic commit 43890/60000
