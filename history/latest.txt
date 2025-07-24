@@ -1,1 +1,1 @@
-043885	2025-07-24T11:34:23	perf(build): add compat shim
+043886	2025-07-24T11:39:47	docs(core): surface parse errors early
