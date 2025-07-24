@@ -1,1 +1,1 @@
-043887	2025-07-24T12:13:35	perf(build): add structured log fields
+043888	2025-07-24T12:34:05	feat(docs): add bench for sort path
