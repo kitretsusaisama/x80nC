@@ -1,1 +1,1 @@
-043903	2025-07-24T17:30:53	build(api): shorten critical section
+043904	2025-07-24T17:33:36	docs(deps): verify checksum before write
