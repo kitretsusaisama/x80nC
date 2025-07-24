@@ -1,1 +1,1 @@
-043901	2025-07-24T16:58:47	perf(store): extract shared serializer
+043902	2025-07-24T17:23:00	fix(api): avoid double close
