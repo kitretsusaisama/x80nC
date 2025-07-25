@@ -1,1 +1,1 @@
-043908	2025-07-24T19:28:31	feat(store): collapse duplicate helpers
+043909	2025-07-25T11:39:59	feat(config): add structured log fields
