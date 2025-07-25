@@ -1,1 +1,1 @@
-043909	2025-07-25T11:39:59	feat(config): add structured log fields
+043910	2025-07-25T12:18:45	chore(core): add compat shim
