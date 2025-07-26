@@ -1,1 +1,1 @@
-043931	2025-07-26T17:24:31	build(build): shorten critical section
+043932	2025-07-26T17:49:45	ci(docs): replace magic number with constant
