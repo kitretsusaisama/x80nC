@@ -1,1 +1,1 @@
-043918	2025-07-26T14:29:57	refactor(cli): surface parse errors early
+043919	2025-07-26T14:43:05	style(build): add bench for sort path
