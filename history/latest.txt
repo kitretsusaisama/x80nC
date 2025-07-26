@@ -1,1 +1,1 @@
-043929	2025-07-26T16:54:12	chore(docs): simplify state machine
+043930	2025-07-26T17:18:59	fix(core): replace magic number with constant
