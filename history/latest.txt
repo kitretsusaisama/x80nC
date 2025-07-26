@@ -1,1 +1,1 @@
-043932	2025-07-26T17:49:45	ci(docs): replace magic number with constant
+043933	2025-07-26T17:50:30	perf(config): tighten input validation
