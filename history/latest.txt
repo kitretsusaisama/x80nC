@@ -1,1 +1,1 @@
-043934	2025-07-26T18:07:10	test(config): fix race in init order
+043935	2025-07-26T18:32:21	style(core): document migration steps
