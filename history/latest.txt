@@ -1,1 +1,1 @@
-043945	2025-07-26T20:13:40	ci(runtime): add compat shim
+043946	2025-07-26T20:27:39	test(ui): move constants to module
