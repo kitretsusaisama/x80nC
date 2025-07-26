@@ -1,1 +1,1 @@
-043942	2025-07-26T19:42:50	fix(ui): remove dead branch
+043943	2025-07-26T19:55:39	fix(ui): bound queue growth
