@@ -1,1 +1,1 @@
-043933	2025-07-26T17:50:30	perf(config): tighten input validation
+043934	2025-07-26T18:07:10	test(config): fix race in init order
