@@ -1,1 +1,1 @@
-043930	2025-07-26T17:18:59	fix(core): replace magic number with constant
+043931	2025-07-26T17:24:31	build(build): shorten critical section
