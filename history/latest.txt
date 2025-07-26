@@ -1,1 +1,1 @@
-043935	2025-07-26T18:32:21	style(core): document migration steps
+043936	2025-07-26T18:57:57	style(deps): replace magic number with constant
