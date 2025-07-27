@@ -1,1 +1,1 @@
-044018	2025-07-27T17:43:48	refactor(config): guard against empty payload
+044019	2025-07-27T17:48:09	test(docs): surface parse errors early
