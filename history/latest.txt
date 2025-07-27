@@ -1,1 +1,1 @@
-043970	2025-07-27T11:47:17	feat(store): cache resolved config
+043971	2025-07-27T11:53:07	perf(cli): document migration steps
