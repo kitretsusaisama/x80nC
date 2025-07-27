@@ -1,1 +1,1 @@
-043989	2025-07-27T14:01:53	feat(runtime): replace magic number with constant
+043990	2025-07-27T14:06:05	test(config): drop deprecated option alias
