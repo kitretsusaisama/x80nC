@@ -1,1 +1,1 @@
-043987	2025-07-27T13:48:58	feat(config): bound queue growth
+043988	2025-07-27T13:54:59	ci(cli): split loader from parser
