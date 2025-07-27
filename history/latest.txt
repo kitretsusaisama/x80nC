@@ -1,1 +1,1 @@
-044023	2025-07-27T18:20:49	docs(build): guard against empty payload
+044024	2025-07-27T18:29:57	docs(config): fix off-by-one in pagination

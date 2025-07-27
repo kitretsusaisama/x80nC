@@ -1,0 +1,3 @@
+2025-07-27T18:29:57 docs(config)
+docs(config): fix off-by-one in pagination
+synthetic commit 44024/60000
