@@ -1,1 +1,1 @@
-044010	2025-07-27T16:36:18	docs(runtime): verify checksum before write
+044011	2025-07-27T16:43:04	perf(docs): batch writes before flush
