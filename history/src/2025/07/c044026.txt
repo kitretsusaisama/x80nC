@@ -1,0 +1,3 @@
+2025-07-27T18:37:47 style(cli)
+style(cli): add missing null check
+synthetic commit 44026/60000

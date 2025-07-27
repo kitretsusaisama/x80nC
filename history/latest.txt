@@ -1,1 +1,1 @@
-044025	2025-07-27T18:36:28	perf(store): add structured log fields
+044026	2025-07-27T18:37:47	style(cli): add missing null check
