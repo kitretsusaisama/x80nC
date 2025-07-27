@@ -1,1 +1,1 @@
-044019	2025-07-27T17:48:09	test(docs): surface parse errors early
+044020	2025-07-27T17:53:17	refactor(deps): add regression test for parser
