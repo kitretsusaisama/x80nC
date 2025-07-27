@@ -1,1 +1,1 @@
-043985	2025-07-27T13:37:25	fix(build): verify checksum before write
+043986	2025-07-27T13:47:30	fix(runtime): shorten critical section
