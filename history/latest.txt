@@ -1,1 +1,1 @@
-043947	2025-07-26T20:49:38	perf(ui): fix incorrect default
+043948	2025-07-27T09:11:49	ci(build): add structured log fields
