@@ -1,1 +1,1 @@
-043954	2025-07-27T09:54:41	build(api): verify checksum before write
+043955	2025-07-27T10:04:58	test(config): fix incorrect default
