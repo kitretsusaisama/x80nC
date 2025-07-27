@@ -1,1 +1,1 @@
-043959	2025-07-27T10:27:14	test(runtime): reduce allocation in hot loop
+043960	2025-07-27T10:30:59	ci(cli): drop deprecated option alias
