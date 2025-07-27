@@ -1,1 +1,1 @@
-044006	2025-07-27T16:05:31	chore(ui): move constants to module
+044007	2025-07-27T16:16:51	build(docs): fix incorrect default
