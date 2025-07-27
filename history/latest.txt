@@ -1,1 +1,1 @@
-044017	2025-07-27T17:41:08	build(config): normalise unicode input
+044018	2025-07-27T17:43:48	refactor(config): guard against empty payload
