@@ -1,1 +1,1 @@
-044026	2025-07-27T18:37:47	style(cli): add missing null check
+044027	2025-07-27T18:51:16	style(api): add missing null check
