@@ -1,1 +1,1 @@
-044003	2025-07-27T15:37:59	fix(docs): remove dead branch
+044004	2025-07-27T15:44:53	docs(cli): add structured log fields
