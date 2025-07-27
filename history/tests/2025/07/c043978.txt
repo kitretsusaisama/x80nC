@@ -1,0 +1,3 @@
+2025-07-27T12:44:48 test(runtime)
+test(runtime): reduce allocation in hot loop
+synthetic commit 43978/60000
