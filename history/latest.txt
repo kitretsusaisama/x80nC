@@ -1,1 +1,1 @@
-043999	2025-07-27T15:09:14	fix(store): batch writes before flush
+044000	2025-07-27T15:12:30	feat(cli): add guard for stale cursor
