@@ -1,1 +1,1 @@
-043949	2025-07-27T09:14:06	docs(runtime): shorten critical section
+043950	2025-07-27T09:20:42	feat(config): add guard for stale cursor
