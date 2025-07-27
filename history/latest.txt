@@ -1,1 +1,1 @@
-043991	2025-07-27T14:15:59	refactor(ui): add regression test for parser
+043992	2025-07-27T14:17:23	style(core): normalise unicode input
