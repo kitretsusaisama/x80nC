@@ -1,1 +1,1 @@
-043983	2025-07-27T13:15:29	fix(deps): harden path normalisation
+043984	2025-07-27T13:27:56	test(docs): verify checksum before write
