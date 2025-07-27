@@ -1,1 +1,1 @@
-043974	2025-07-27T12:21:58	style(docs): move constants to module
+043975	2025-07-27T12:27:01	style(core): normalise unicode input
