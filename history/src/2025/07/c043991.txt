@@ -1,0 +1,3 @@
+2025-07-27T14:15:59 refactor(ui)
+refactor(ui): add regression test for parser
+synthetic commit 43991/60000

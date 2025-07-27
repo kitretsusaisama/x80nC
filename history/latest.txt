@@ -1,1 +1,1 @@
-043990	2025-07-27T14:06:05	test(config): drop deprecated option alias
+043991	2025-07-27T14:15:59	refactor(ui): add regression test for parser
