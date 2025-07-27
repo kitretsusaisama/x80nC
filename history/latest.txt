@@ -1,1 +1,1 @@
-043976	2025-07-27T12:35:14	docs(core): fix off-by-one in pagination
+043977	2025-07-27T12:40:54	perf(ui): add compat shim
