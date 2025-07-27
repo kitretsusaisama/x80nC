@@ -1,1 +1,1 @@
-043981	2025-07-27T13:06:09	style(runtime): split loader from parser
+043982	2025-07-27T13:09:32	test(build): surface parse errors early
