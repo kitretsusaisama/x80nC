@@ -1,1 +1,1 @@
-043997	2025-07-27T14:56:35	style(docs): fix race in init order
+043998	2025-07-27T15:01:14	refactor(docs): move constants to module
