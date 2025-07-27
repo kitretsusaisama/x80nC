@@ -1,1 +1,1 @@
-043967	2025-07-27T11:20:51	chore(deps): simplify state machine
+043968	2025-07-27T11:32:06	chore(ui): add schema version field
