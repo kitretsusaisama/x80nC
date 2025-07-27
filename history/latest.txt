@@ -1,1 +1,1 @@
-044007	2025-07-27T16:16:51	build(docs): fix incorrect default
+044008	2025-07-27T16:24:36	style(build): cache resolved config
