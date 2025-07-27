@@ -1,1 +1,1 @@
-043973	2025-07-27T12:16:23	docs(runtime): tighten input validation
+043974	2025-07-27T12:21:58	style(docs): move constants to module
