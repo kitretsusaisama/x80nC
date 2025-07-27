@@ -1,1 +1,1 @@
-043964	2025-07-27T11:01:51	chore(store): surface parse errors early
+043965	2025-07-27T11:10:37	refactor(build): add timeout to outbound call
