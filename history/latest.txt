@@ -1,1 +1,1 @@
-043963	2025-07-27T10:49:43	fix(store): add compat shim
+043964	2025-07-27T11:01:51	chore(store): surface parse errors early
