@@ -1,1 +1,1 @@
-043961	2025-07-27T10:31:44	docs(deps): add structured log fields
+043962	2025-07-27T10:42:45	ci(deps): fix off-by-one in pagination
