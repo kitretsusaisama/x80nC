@@ -1,1 +1,1 @@
-044051	2025-07-28T15:25:01	ci(core): extract shared serializer
+044052	2025-07-28T15:36:10	fix(api): guard against empty payload
