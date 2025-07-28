@@ -1,1 +1,1 @@
-044032	2025-07-28T10:04:51	ci(runtime): normalise unicode input
+044033	2025-07-28T10:27:51	docs(build): add compat shim
