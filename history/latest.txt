@@ -1,1 +1,1 @@
-044049	2025-07-28T15:06:04	ci(build): drop deprecated option alias
+044050	2025-07-28T15:17:52	perf(api): reduce allocation in hot loop
