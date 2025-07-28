@@ -1,1 +1,1 @@
-044058	2025-07-28T17:35:04	build(core): add timeout to outbound call
+044059	2025-07-28T17:50:11	build(runtime): tighten input validation
