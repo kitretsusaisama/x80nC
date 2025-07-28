@@ -1,1 +1,1 @@
-044042	2025-07-28T13:07:32	refactor(core): add missing null check
+044043	2025-07-28T13:26:02	docs(deps): batch writes before flush
