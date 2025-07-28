@@ -1,0 +1,3 @@
+2025-07-28T19:04:50 chore(runtime)
+chore(runtime): batch writes before flush
+synthetic commit 44062/60000
