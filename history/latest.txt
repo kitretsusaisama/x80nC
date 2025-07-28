@@ -1,1 +1,1 @@
-044052	2025-07-28T15:36:10	fix(api): guard against empty payload
+044053	2025-07-28T16:00:47	style(ui): tighten input validation
