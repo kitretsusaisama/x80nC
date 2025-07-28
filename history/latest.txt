@@ -1,1 +1,1 @@
-044041	2025-07-28T12:52:36	chore(runtime): fix incorrect default
+044042	2025-07-28T13:07:32	refactor(core): add missing null check
