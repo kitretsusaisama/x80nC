@@ -1,1 +1,1 @@
-044047	2025-07-28T14:43:12	style(api): cache resolved config
+044048	2025-07-28T15:05:19	perf(cli): simplify state machine
