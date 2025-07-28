@@ -1,1 +1,1 @@
-044039	2025-07-28T12:17:49	perf(store): simplify state machine
+044040	2025-07-28T12:31:13	refactor(runtime): avoid double close
