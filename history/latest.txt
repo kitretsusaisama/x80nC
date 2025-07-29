@@ -1,1 +1,1 @@
-044065	2025-07-29T13:58:14	fix(store): reduce allocation in hot loop
+044066	2025-07-29T14:24:19	docs(config): bound queue growth
