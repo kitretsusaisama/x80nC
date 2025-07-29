@@ -1,1 +1,1 @@
-044080	2025-07-29T18:24:28	perf(ui): avoid double close
+044081	2025-07-29T18:27:30	fix(core): fix off-by-one in pagination
