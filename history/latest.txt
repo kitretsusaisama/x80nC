@@ -1,1 +1,1 @@
-044077	2025-07-29T17:58:27	build(build): cache resolved config
+044078	2025-07-29T18:04:58	fix(cli): add guard for stale cursor
