@@ -1,1 +1,1 @@
-044064	2025-07-29T13:37:04	fix(config): add regression test for parser
+044065	2025-07-29T13:58:14	fix(store): reduce allocation in hot loop
