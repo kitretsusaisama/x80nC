@@ -1,0 +1,3 @@
+2025-07-29T18:11:14 feat(api)
+feat(api): add schema version field
+synthetic commit 44079/60000

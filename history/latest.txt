@@ -1,1 +1,1 @@
-044078	2025-07-29T18:04:58	fix(cli): add guard for stale cursor
+044079	2025-07-29T18:11:14	feat(api): add schema version field
