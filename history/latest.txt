@@ -1,1 +1,1 @@
-044079	2025-07-29T18:11:14	feat(api): add schema version field
+044080	2025-07-29T18:24:28	perf(ui): avoid double close
