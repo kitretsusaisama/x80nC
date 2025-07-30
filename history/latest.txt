@@ -1,1 +1,1 @@
-044127	2025-07-30T15:38:45	style(ui): cache resolved config
+044128	2025-07-30T15:48:00	feat(docs): fix off-by-one in pagination
