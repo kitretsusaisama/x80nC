@@ -1,1 +1,1 @@
-044112	2025-07-30T14:00:57	feat(core): stabilise ordering of results
+044113	2025-07-30T14:04:24	fix(deps): batch writes before flush
