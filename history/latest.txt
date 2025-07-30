@@ -1,1 +1,1 @@
-044129	2025-07-30T15:48:48	test(cli): harden path normalisation
+044130	2025-07-30T15:51:36	build(docs): add schema version field
