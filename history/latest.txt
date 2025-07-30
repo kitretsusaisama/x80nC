@@ -1,1 +1,1 @@
-044118	2025-07-30T14:50:04	ci(store): fix incorrect default
+044119	2025-07-30T14:55:49	feat(ui): verify checksum before write
