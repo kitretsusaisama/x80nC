@@ -1,1 +1,1 @@
-044090	2025-07-30T11:19:09	perf(api): normalise unicode input
+044091	2025-07-30T11:27:31	ci(cli): add schema version field
