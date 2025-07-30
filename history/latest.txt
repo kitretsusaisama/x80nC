@@ -1,1 +1,1 @@
-044132	2025-07-30T16:10:45	docs(cli): simplify state machine
+044133	2025-07-30T16:22:45	test(store): add regression test for parser
