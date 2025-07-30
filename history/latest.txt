@@ -1,1 +1,1 @@
-044103	2025-07-30T13:02:30	ci(build): reduce allocation in hot loop
+044104	2025-07-30T13:06:43	refactor(core): add retry backoff to client
