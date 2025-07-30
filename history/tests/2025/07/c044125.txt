@@ -1,0 +1,3 @@
+2025-07-30T15:22:08 test(runtime)
+test(runtime): batch writes before flush
+synthetic commit 44125/60000
