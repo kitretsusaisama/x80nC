@@ -1,1 +1,1 @@
-044150	2025-07-30T18:42:33	style(deps): add compat shim
+044151	2025-07-30T18:55:18	style(build): shorten critical section
