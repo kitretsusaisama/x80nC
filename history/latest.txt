@@ -1,1 +1,1 @@
-044085	2025-07-30T10:48:43	perf(config): split loader from parser
+044086	2025-07-30T10:53:43	docs(store): verify checksum before write
