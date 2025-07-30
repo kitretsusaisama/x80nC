@@ -1,0 +1,3 @@
+2025-07-30T14:18:56 feat(core)
+feat(core): split loader from parser
+synthetic commit 44115/60000
