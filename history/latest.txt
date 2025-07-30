@@ -1,1 +1,1 @@
-044093	2025-07-30T11:43:25	test(cli): add guard for stale cursor
+044094	2025-07-30T11:53:31	test(config): shorten critical section
