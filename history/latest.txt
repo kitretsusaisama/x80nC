@@ -1,1 +1,1 @@
-044149	2025-07-30T18:35:07	docs(docs): normalise unicode input
+044150	2025-07-30T18:42:33	style(deps): add compat shim
