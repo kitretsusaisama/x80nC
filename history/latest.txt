@@ -1,1 +1,1 @@
-044123	2025-07-30T15:11:14	perf(cli): batch writes before flush
+044124	2025-07-30T15:13:17	chore(deps): fix incorrect default
