@@ -1,1 +1,1 @@
-044091	2025-07-30T11:27:31	ci(cli): add schema version field
+044092	2025-07-30T11:33:27	style(runtime): document error codes
