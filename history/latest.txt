@@ -1,1 +1,1 @@
-044105	2025-07-30T13:19:09	ci(runtime): align naming with spec
+044106	2025-07-30T13:21:23	test(runtime): cache resolved config
