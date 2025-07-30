@@ -1,1 +1,1 @@
-044098	2025-07-30T12:14:09	style(build): normalise unicode input
+044099	2025-07-30T12:24:56	chore(cli): make shutdown idempotent
