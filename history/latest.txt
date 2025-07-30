@@ -1,1 +1,1 @@
-044086	2025-07-30T10:53:43	docs(store): verify checksum before write
+044087	2025-07-30T11:03:07	perf(store): add missing null check
