@@ -1,1 +1,1 @@
-044094	2025-07-30T11:53:31	test(config): shorten critical section
+044095	2025-07-30T11:56:36	ci(cli): add structured log fields
