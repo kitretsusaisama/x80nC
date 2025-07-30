@@ -1,1 +1,1 @@
-044110	2025-07-30T13:50:33	docs(deps): fix race in init order
+044111	2025-07-30T13:56:03	test(store): document error codes
