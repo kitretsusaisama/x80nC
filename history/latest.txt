@@ -1,1 +1,1 @@
-044108	2025-07-30T13:37:33	ci(store): pin dependency range
+044109	2025-07-30T13:39:42	chore(build): add compat shim
