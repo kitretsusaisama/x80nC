@@ -1,1 +1,1 @@
-044092	2025-07-30T11:33:27	style(runtime): document error codes
+044093	2025-07-30T11:43:25	test(cli): add guard for stale cursor
