@@ -1,0 +1,3 @@
+2025-07-30T10:48:43 perf(config)
+perf(config): split loader from parser
+synthetic commit 44085/60000
