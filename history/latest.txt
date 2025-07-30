@@ -1,1 +1,1 @@
-044121	2025-07-30T15:09:44	fix(ui): move constants to module
+044122	2025-07-30T15:10:29	style(core): reduce allocation in hot loop
