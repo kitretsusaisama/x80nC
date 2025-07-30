@@ -1,1 +1,1 @@
-044109	2025-07-30T13:39:42	chore(build): add compat shim
+044110	2025-07-30T13:50:33	docs(deps): fix race in init order
