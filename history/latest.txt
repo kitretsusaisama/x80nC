@@ -1,1 +1,1 @@
-044146	2025-07-30T18:17:37	style(runtime): add structured log fields
+044147	2025-07-30T18:25:28	perf(ui): shorten critical section
