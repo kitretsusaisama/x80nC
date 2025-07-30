@@ -1,1 +1,1 @@
-044117	2025-07-30T14:37:34	fix(deps): reduce allocation in hot loop
+044118	2025-07-30T14:50:04	ci(store): fix incorrect default
