@@ -1,1 +1,1 @@
-044116	2025-07-30T14:25:39	fix(docs): replace magic number with constant
+044117	2025-07-30T14:37:34	fix(deps): reduce allocation in hot loop
