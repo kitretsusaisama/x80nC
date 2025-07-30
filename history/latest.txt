@@ -1,1 +1,1 @@
-044155	2025-07-30T19:16:37	refactor(runtime): add integration fixture
+044156	2025-07-30T19:17:22	build(store): add structured log fields
