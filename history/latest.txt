@@ -1,1 +1,1 @@
-044107	2025-07-30T13:28:47	fix(store): shorten critical section
+044108	2025-07-30T13:37:33	ci(store): pin dependency range
