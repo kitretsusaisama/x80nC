@@ -1,1 +1,1 @@
-044136	2025-07-30T16:48:07	docs(docs): reduce allocation in hot loop
+044137	2025-07-30T16:48:52	chore(build): add retry backoff to client
