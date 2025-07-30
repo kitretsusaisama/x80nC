@@ -1,1 +1,1 @@
-044142	2025-07-30T17:32:44	refactor(build): pin dependency range
+044143	2025-07-30T17:45:07	chore(api): make shutdown idempotent
