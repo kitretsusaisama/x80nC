@@ -1,1 +1,1 @@
-044087	2025-07-30T11:03:07	perf(store): add missing null check
+044088	2025-07-30T11:06:57	feat(core): align naming with spec
