@@ -1,1 +1,1 @@
-044119	2025-07-30T14:55:49	feat(ui): verify checksum before write
+044120	2025-07-30T15:02:35	fix(api): batch writes before flush
