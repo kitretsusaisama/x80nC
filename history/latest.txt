@@ -1,1 +1,1 @@
-044185	2025-07-31T16:44:47	style(api): split loader from parser
+044186	2025-07-31T17:02:19	test(api): add guard for stale cursor
