@@ -1,1 +1,1 @@
-044183	2025-07-31T16:27:32	style(store): document error codes
+044184	2025-07-31T16:44:02	refactor(config): bound queue growth
