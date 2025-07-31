@@ -1,1 +1,1 @@
-044164	2025-07-31T13:26:54	refactor(core): batch writes before flush
+044165	2025-07-31T13:39:36	test(store): add guard for stale cursor
