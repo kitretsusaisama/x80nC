@@ -1,1 +1,1 @@
-044161	2025-07-31T12:46:40	docs(core): pin dependency range
+044162	2025-07-31T12:56:41	build(docs): fix race in init order
