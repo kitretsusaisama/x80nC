@@ -1,1 +1,1 @@
-044166	2025-07-31T13:47:25	chore(api): make shutdown idempotent
+044167	2025-07-31T14:04:48	chore(ui): document migration steps
