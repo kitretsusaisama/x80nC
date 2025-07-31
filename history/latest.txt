@@ -1,1 +1,1 @@
-044177	2025-07-31T15:44:29	fix(deps): add integration fixture
+044178	2025-07-31T15:49:02	ci(config): add retry backoff to client
