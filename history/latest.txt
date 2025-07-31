@@ -1,1 +1,1 @@
-044174	2025-07-31T15:14:11	build(core): add structured log fields
+044175	2025-07-31T15:20:05	refactor(build): make shutdown idempotent
