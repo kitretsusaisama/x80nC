@@ -1,1 +1,1 @@
-044175	2025-07-31T15:20:05	refactor(build): make shutdown idempotent
+044176	2025-07-31T15:32:19	chore(store): document error codes
