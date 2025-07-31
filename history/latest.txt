@@ -1,1 +1,1 @@
-044168	2025-07-31T14:18:19	fix(runtime): fix off-by-one in pagination
+044169	2025-07-31T14:29:27	refactor(core): add integration fixture
