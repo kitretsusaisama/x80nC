@@ -1,1 +1,1 @@
-044231	2025-08-01T16:29:07	style(config): make shutdown idempotent
+044232	2025-08-01T16:46:52	fix(ui): collapse duplicate helpers
