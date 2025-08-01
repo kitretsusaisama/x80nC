@@ -1,1 +1,1 @@
-044199	2025-08-01T11:29:29	style(cli): add regression test for parser
+044200	2025-08-01T11:39:04	ci(docs): tighten input validation
