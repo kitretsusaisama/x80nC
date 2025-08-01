@@ -1,1 +1,1 @@
-044220	2025-08-01T14:23:25	build(core): remove dead branch
+044221	2025-08-01T14:30:54	style(build): simplify state machine
