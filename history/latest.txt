@@ -1,1 +1,1 @@
-044198	2025-08-01T11:24:03	refactor(api): shorten critical section
+044199	2025-08-01T11:29:29	style(cli): add regression test for parser
