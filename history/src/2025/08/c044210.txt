@@ -1,0 +1,3 @@
+2025-08-01T13:03:50 perf(ui)
+perf(ui): replace magic number with constant
+synthetic commit 44210/60000
