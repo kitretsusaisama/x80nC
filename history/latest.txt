@@ -1,1 +1,1 @@
-044200	2025-08-01T11:39:04	ci(docs): tighten input validation
+044201	2025-08-01T11:47:18	perf(deps): normalise unicode input
