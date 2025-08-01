@@ -1,1 +1,1 @@
-044243	2025-08-01T18:38:35	docs(docs): pin dependency range
+044244	2025-08-01T18:40:25	chore(api): surface parse errors early
