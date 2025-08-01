@@ -1,1 +1,1 @@
-044208	2025-08-01T12:49:25	test(core): add compat shim
+044209	2025-08-01T12:56:35	build(core): guard against empty payload
