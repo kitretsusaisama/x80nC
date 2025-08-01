@@ -1,1 +1,1 @@
-044228	2025-08-01T16:03:37	perf(core): split loader from parser
+044229	2025-08-01T16:04:34	perf(build): pin dependency range
