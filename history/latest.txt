@@ -1,1 +1,1 @@
-044201	2025-08-01T11:47:18	perf(deps): normalise unicode input
+044202	2025-08-01T11:53:36	build(ui): simplify state machine
