@@ -1,1 +1,1 @@
-044204	2025-08-01T12:13:48	chore(cli): drop deprecated option alias
+044205	2025-08-01T12:25:58	style(store): add guard for stale cursor
