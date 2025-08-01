@@ -1,1 +1,1 @@
-044214	2025-08-01T13:31:06	refactor(config): batch writes before flush
+044215	2025-08-01T13:39:04	style(docs): tighten input validation
