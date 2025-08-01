@@ -1,1 +1,1 @@
-044240	2025-08-01T18:15:45	chore(config): pin dependency range
+044241	2025-08-01T18:31:58	ci(runtime): add guard for stale cursor
