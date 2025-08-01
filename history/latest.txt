@@ -1,1 +1,1 @@
-044225	2025-08-01T15:31:27	test(core): stabilise ordering of results
+044226	2025-08-01T15:48:44	chore(store): add regression test for parser
