@@ -1,1 +1,1 @@
-044203	2025-08-01T12:09:01	refactor(build): document migration steps
+044204	2025-08-01T12:13:48	chore(cli): drop deprecated option alias
