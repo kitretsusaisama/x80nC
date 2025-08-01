@@ -1,1 +1,1 @@
-044211	2025-08-01T13:16:35	perf(config): normalise unicode input
+044212	2025-08-01T13:20:43	chore(ui): add guard for stale cursor
