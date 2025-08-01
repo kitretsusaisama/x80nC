@@ -1,1 +1,1 @@
-044222	2025-08-01T14:44:23	docs(core): collapse duplicate helpers
+044223	2025-08-01T15:00:31	fix(runtime): bound queue growth
