@@ -1,1 +1,1 @@
-044205	2025-08-01T12:25:58	style(store): add guard for stale cursor
+044206	2025-08-01T12:33:36	docs(docs): add structured log fields
