@@ -1,1 +1,1 @@
-044210	2025-08-01T13:03:50	perf(ui): replace magic number with constant
+044211	2025-08-01T13:16:35	perf(config): normalise unicode input
