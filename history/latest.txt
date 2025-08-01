@@ -1,1 +1,1 @@
-044217	2025-08-01T13:57:54	refactor(core): harden path normalisation
+044218	2025-08-01T14:11:08	ci(build): add regression test for parser

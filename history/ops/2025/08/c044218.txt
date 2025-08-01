@@ -1,0 +1,3 @@
+2025-08-01T14:11:08 ci(build)
+ci(build): add regression test for parser
+synthetic commit 44218/60000
