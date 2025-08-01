@@ -1,1 +1,1 @@
-044212	2025-08-01T13:20:43	chore(ui): add guard for stale cursor
+044213	2025-08-01T13:23:20	fix(docs): add schema version field
