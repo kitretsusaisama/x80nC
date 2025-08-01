@@ -1,1 +1,1 @@
-044202	2025-08-01T11:53:36	build(ui): simplify state machine
+044203	2025-08-01T12:09:01	refactor(build): document migration steps
