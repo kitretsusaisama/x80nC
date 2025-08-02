@@ -1,1 +1,1 @@
-044249	2025-08-02T11:32:58	feat(core): move constants to module
+044250	2025-08-02T12:46:28	perf(core): extract shared serializer
