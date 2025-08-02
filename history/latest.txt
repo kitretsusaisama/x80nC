@@ -1,1 +1,1 @@
-044247	2025-08-02T10:36:44	build(runtime): batch writes before flush
+044248	2025-08-02T10:59:34	style(docs): collapse duplicate helpers
