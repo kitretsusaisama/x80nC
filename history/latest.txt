@@ -1,1 +1,1 @@
-044246	2025-08-02T09:53:10	build(api): avoid double close
+044247	2025-08-02T10:36:44	build(runtime): batch writes before flush
