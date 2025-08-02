@@ -1,1 +1,1 @@
-044261	2025-08-02T18:43:56	chore(docs): split loader from parser
+044262	2025-08-02T19:43:41	chore(deps): add guard for stale cursor
