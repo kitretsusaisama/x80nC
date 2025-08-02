@@ -1,1 +1,1 @@
-044248	2025-08-02T10:59:34	style(docs): collapse duplicate helpers
+044249	2025-08-02T11:32:58	feat(core): move constants to module
