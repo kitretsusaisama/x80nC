@@ -1,1 +1,1 @@
-044259	2025-08-02T17:52:32	fix(config): add schema version field
+044260	2025-08-02T18:30:14	docs(store): fix race in init order
