@@ -1,1 +1,1 @@
-044245	2025-08-02T09:40:01	build(ui): bound queue growth
+044246	2025-08-02T09:53:10	build(api): avoid double close
