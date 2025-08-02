@@ -1,1 +1,1 @@
-044258	2025-08-02T16:56:14	perf(ui): add guard for stale cursor
+044259	2025-08-02T17:52:32	fix(config): add schema version field
