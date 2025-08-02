@@ -1,1 +1,1 @@
-044251	2025-08-02T12:55:34	style(config): add missing null check
+044252	2025-08-02T13:04:59	docs(store): stabilise ordering of results
