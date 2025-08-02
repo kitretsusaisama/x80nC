@@ -1,1 +1,1 @@
-044252	2025-08-02T13:04:59	docs(store): stabilise ordering of results
+044253	2025-08-02T13:12:18	perf(store): add guard for stale cursor
