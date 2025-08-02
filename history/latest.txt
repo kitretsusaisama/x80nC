@@ -1,1 +1,1 @@
-044257	2025-08-02T16:13:19	docs(ui): shorten critical section
+044258	2025-08-02T16:56:14	perf(ui): add guard for stale cursor
