@@ -1,1 +1,1 @@
-044253	2025-08-02T13:12:18	perf(store): add guard for stale cursor
+044254	2025-08-02T13:35:49	build(core): stabilise ordering of results
