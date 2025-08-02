@@ -1,1 +1,1 @@
-044255	2025-08-02T14:21:55	test(build): reduce allocation in hot loop
+044256	2025-08-02T15:26:18	perf(runtime): shorten critical section
