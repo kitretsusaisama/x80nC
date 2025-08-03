@@ -1,1 +1,1 @@
-044288	2025-08-03T13:39:56	docs(store): cache resolved config
+044289	2025-08-03T13:49:01	fix(store): add retry backoff to client
