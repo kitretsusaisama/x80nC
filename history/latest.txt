@@ -1,1 +1,1 @@
-044280	2025-08-03T12:21:48	ci(deps): add schema version field
+044281	2025-08-03T12:30:35	refactor(core): split loader from parser
