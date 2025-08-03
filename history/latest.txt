@@ -1,1 +1,1 @@
-044283	2025-08-03T12:56:20	style(cli): move constants to module
+044284	2025-08-03T13:00:06	test(runtime): add compat shim
