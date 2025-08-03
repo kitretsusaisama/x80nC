@@ -1,1 +1,1 @@
-044311	2025-08-03T17:49:24	build(runtime): harden path normalisation
+044312	2025-08-03T18:00:50	ci(build): surface parse errors early
