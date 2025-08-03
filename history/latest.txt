@@ -1,1 +1,1 @@
-044276	2025-08-03T11:21:37	build(cli): collapse duplicate helpers
+044277	2025-08-03T11:39:28	build(build): extract shared serializer
