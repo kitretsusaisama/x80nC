@@ -1,1 +1,1 @@
-044304	2025-08-03T16:58:23	ci(docs): add regression test for parser
+044305	2025-08-03T17:10:22	fix(store): pin dependency range
