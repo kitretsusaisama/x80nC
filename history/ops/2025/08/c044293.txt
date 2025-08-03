@@ -1,0 +1,3 @@
+2025-08-03T14:18:57 build(cli)
+build(cli): guard against empty payload
+synthetic commit 44293/60000

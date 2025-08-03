@@ -1,1 +1,1 @@
-044292	2025-08-03T14:16:49	test(cli): extract shared serializer
+044293	2025-08-03T14:18:57	build(cli): guard against empty payload
