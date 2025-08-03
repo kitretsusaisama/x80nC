@@ -1,1 +1,1 @@
-044273	2025-08-03T10:49:30	perf(ui): fix off-by-one in pagination
+044274	2025-08-03T11:04:42	refactor(api): align naming with spec
