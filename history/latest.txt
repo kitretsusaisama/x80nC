@@ -1,1 +1,1 @@
-044319	2025-08-03T19:45:35	refactor(store): replace magic number with constant
+044320	2025-08-03T19:58:39	chore(deps): guard against empty payload
