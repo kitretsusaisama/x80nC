@@ -1,1 +1,1 @@
-044307	2025-08-03T17:22:35	fix(ui): normalise unicode input
+044308	2025-08-03T17:24:36	feat(config): tighten input validation
