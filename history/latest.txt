@@ -1,1 +1,1 @@
-044294	2025-08-03T14:32:49	fix(core): fix race in init order
+044295	2025-08-03T14:42:26	fix(store): drop deprecated option alias
