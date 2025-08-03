@@ -1,1 +1,1 @@
-044262	2025-08-02T19:43:41	chore(deps): add guard for stale cursor
+044263	2025-08-03T09:15:04	docs(cli): avoid double close
