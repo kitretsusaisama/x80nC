@@ -1,1 +1,1 @@
-044279	2025-08-03T12:18:30	docs(cli): reduce allocation in hot loop
+044280	2025-08-03T12:21:48	ci(deps): add schema version field
