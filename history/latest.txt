@@ -1,1 +1,1 @@
-044298	2025-08-03T15:31:24	ci(cli): add missing null check
+044299	2025-08-03T15:49:21	fix(deps): document migration steps
