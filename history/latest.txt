@@ -1,1 +1,1 @@
-044282	2025-08-03T12:51:46	style(deps): remove dead branch
+044283	2025-08-03T12:56:20	style(cli): move constants to module
