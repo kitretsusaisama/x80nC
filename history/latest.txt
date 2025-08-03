@@ -1,1 +1,1 @@
-044268	2025-08-03T10:16:10	perf(build): shorten critical section
+044269	2025-08-03T10:31:43	build(build): add missing null check
