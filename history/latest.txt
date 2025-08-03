@@ -1,1 +1,1 @@
-044285	2025-08-03T13:07:50	refactor(config): remove dead branch
+044286	2025-08-03T13:12:01	build(ui): tighten input validation
