@@ -1,1 +1,1 @@
-044267	2025-08-03T10:07:00	build(api): pin dependency range
+044268	2025-08-03T10:16:10	perf(build): shorten critical section
