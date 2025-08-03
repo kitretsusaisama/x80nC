@@ -1,1 +1,1 @@
-044277	2025-08-03T11:39:28	build(build): extract shared serializer
+044278	2025-08-03T11:59:25	refactor(cli): extract shared serializer
