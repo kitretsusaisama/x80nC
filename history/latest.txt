@@ -1,1 +1,1 @@
-044306	2025-08-03T17:11:56	fix(core): document error codes
+044307	2025-08-03T17:22:35	fix(ui): normalise unicode input
