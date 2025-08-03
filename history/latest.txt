@@ -1,1 +1,1 @@
-044291	2025-08-03T14:12:40	fix(cli): add missing null check
+044292	2025-08-03T14:16:49	test(cli): extract shared serializer
