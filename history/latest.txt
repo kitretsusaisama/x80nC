@@ -1,1 +1,1 @@
-044266	2025-08-03T09:53:24	fix(ui): normalise unicode input
+044267	2025-08-03T10:07:00	build(api): pin dependency range
