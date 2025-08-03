@@ -1,1 +1,1 @@
-044270	2025-08-03T10:38:44	chore(cli): add compat shim
+044271	2025-08-03T10:41:49	perf(deps): add regression test for parser
