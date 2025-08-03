@@ -1,0 +1,3 @@
+2025-08-03T18:37:50 feat(runtime)
+feat(runtime): add compat shim
+synthetic commit 44315/60000

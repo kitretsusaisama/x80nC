@@ -1,1 +1,1 @@
-044314	2025-08-03T18:30:06	test(core): add integration fixture
+044315	2025-08-03T18:37:50	feat(runtime): add compat shim
