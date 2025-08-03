@@ -1,1 +1,1 @@
-044278	2025-08-03T11:59:25	refactor(cli): extract shared serializer
+044279	2025-08-03T12:18:30	docs(cli): reduce allocation in hot loop
