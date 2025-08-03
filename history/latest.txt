@@ -1,1 +1,1 @@
-044309	2025-08-03T17:42:33	build(api): document migration steps
+044310	2025-08-03T17:44:47	chore(core): add compat shim
