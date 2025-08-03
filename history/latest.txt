@@ -1,1 +1,1 @@
-044297	2025-08-03T15:17:24	style(runtime): move constants to module
+044298	2025-08-03T15:31:24	ci(cli): add missing null check
