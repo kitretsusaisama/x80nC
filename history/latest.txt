@@ -1,1 +1,1 @@
-044329	2025-08-04T13:40:47	refactor(api): fix off-by-one in pagination
+044330	2025-08-04T14:16:19	style(build): document error codes
