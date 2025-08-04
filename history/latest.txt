@@ -1,1 +1,1 @@
-044355	2025-08-04T21:50:11	perf(store): avoid double close
+044356	2025-08-04T22:01:01	ci(ui): add missing null check
