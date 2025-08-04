@@ -1,1 +1,1 @@
-044354	2025-08-04T21:22:03	test(cli): add compat shim
+044355	2025-08-04T21:50:11	perf(store): avoid double close

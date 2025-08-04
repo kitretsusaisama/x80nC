@@ -1,0 +1,3 @@
+2025-08-04T21:50:11 perf(store)
+perf(store): avoid double close
+synthetic commit 44355/60000
