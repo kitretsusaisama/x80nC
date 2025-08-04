@@ -1,1 +1,1 @@
-044324	2025-08-04T11:59:35	chore(build): remove dead branch
+044325	2025-08-04T12:15:41	chore(config): add guard for stale cursor
