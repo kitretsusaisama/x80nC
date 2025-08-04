@@ -1,1 +1,1 @@
-044332	2025-08-04T14:55:39	style(config): shorten critical section
+044333	2025-08-04T15:12:23	refactor(deps): add guard for stale cursor
