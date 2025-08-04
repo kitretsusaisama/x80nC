@@ -1,1 +1,1 @@
-044357	2025-08-04T22:28:12	fix(core): shorten critical section
+044358	2025-08-04T22:57:45	style(build): add missing null check
