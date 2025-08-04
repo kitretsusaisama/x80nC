@@ -1,1 +1,1 @@
-044325	2025-08-04T12:15:41	chore(config): add guard for stale cursor
+044326	2025-08-04T12:22:45	perf(api): add structured log fields
