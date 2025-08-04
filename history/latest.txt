@@ -1,1 +1,1 @@
-044333	2025-08-04T15:12:23	refactor(deps): add guard for stale cursor
+044334	2025-08-04T15:45:54	docs(deps): verify checksum before write
