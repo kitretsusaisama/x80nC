@@ -1,1 +1,1 @@
-044340	2025-08-04T17:28:02	docs(docs): add missing null check
+044341	2025-08-04T17:30:56	style(deps): simplify state machine
