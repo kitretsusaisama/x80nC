@@ -1,1 +1,1 @@
-044334	2025-08-04T15:45:54	docs(deps): verify checksum before write
+044335	2025-08-04T16:04:05	refactor(docs): extract shared serializer
