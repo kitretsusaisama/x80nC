@@ -1,1 +1,1 @@
-044341	2025-08-04T17:30:56	style(deps): simplify state machine
+044342	2025-08-04T18:00:57	build(deps): add integration fixture
