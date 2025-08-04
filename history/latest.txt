@@ -1,1 +1,1 @@
-044353	2025-08-04T21:19:15	feat(ui): add missing null check
+044354	2025-08-04T21:22:03	test(cli): add compat shim
