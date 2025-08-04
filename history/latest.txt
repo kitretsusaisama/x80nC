@@ -1,1 +1,1 @@
-044322	2025-08-03T20:23:46	chore(store): add bench for sort path
+044323	2025-08-04T11:32:33	feat(docs): batch writes before flush
