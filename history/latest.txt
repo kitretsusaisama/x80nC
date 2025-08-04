@@ -1,1 +1,1 @@
-044331	2025-08-04T14:49:27	style(store): split loader from parser
+044332	2025-08-04T14:55:39	style(config): shorten critical section
