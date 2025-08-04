@@ -1,1 +1,1 @@
-044352	2025-08-04T20:46:04	feat(api): normalise unicode input
+044353	2025-08-04T21:19:15	feat(ui): add missing null check
