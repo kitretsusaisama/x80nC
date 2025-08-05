@@ -1,1 +1,1 @@
-044410	2025-08-05T17:38:06	style(store): add guard for stale cursor
+044411	2025-08-05T17:42:54	perf(config): add retry backoff to client
