@@ -1,1 +1,1 @@
-044409	2025-08-05T17:33:29	docs(docs): simplify state machine
+044410	2025-08-05T17:38:06	style(store): add guard for stale cursor
