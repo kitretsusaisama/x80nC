@@ -1,1 +1,1 @@
-044381	2025-08-05T13:22:40	test(store): extract shared serializer
+044382	2025-08-05T13:36:49	feat(deps): add missing null check
