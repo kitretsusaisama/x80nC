@@ -1,1 +1,1 @@
-044405	2025-08-05T16:50:05	feat(docs): fix incorrect default
+044406	2025-08-05T17:02:33	refactor(deps): add timeout to outbound call
