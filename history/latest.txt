@@ -1,1 +1,1 @@
-044360	2025-08-05T11:03:33	refactor(runtime): document migration steps
+044361	2025-08-05T11:04:56	style(runtime): simplify state machine
