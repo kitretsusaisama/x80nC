@@ -1,1 +1,1 @@
-044377	2025-08-05T13:03:28	feat(core): avoid double close
+044378	2025-08-05T13:08:57	feat(store): surface parse errors early
