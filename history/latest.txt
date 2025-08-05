@@ -1,1 +1,1 @@
-044397	2025-08-05T16:01:24	fix(config): split loader from parser
+044398	2025-08-05T16:05:53	feat(ui): fix race in init order
