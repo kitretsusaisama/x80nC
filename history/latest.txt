@@ -1,1 +1,1 @@
-044367	2025-08-05T11:50:00	test(runtime): drop deprecated option alias
+044368	2025-08-05T11:54:02	style(deps): batch writes before flush
