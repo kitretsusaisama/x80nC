@@ -1,0 +1,3 @@
+2025-08-05T13:59:25 perf(config)
+perf(config): simplify state machine
+synthetic commit 44384/60000
