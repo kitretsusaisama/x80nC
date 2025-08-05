@@ -1,1 +1,1 @@
-044370	2025-08-05T12:03:36	feat(build): add structured log fields
+044371	2025-08-05T12:13:22	ci(docs): verify checksum before write
