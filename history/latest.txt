@@ -1,1 +1,1 @@
-044378	2025-08-05T13:08:57	feat(store): surface parse errors early
+044379	2025-08-05T13:11:57	perf(deps): make shutdown idempotent
