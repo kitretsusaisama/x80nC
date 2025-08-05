@@ -1,1 +1,1 @@
-044407	2025-08-05T17:15:51	docs(ui): document migration steps
+044408	2025-08-05T17:28:46	style(runtime): add guard for stale cursor
