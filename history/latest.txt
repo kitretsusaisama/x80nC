@@ -1,1 +1,1 @@
-044390	2025-08-05T14:56:11	refactor(core): add structured log fields
+044391	2025-08-05T15:01:42	test(runtime): pin dependency range
