@@ -1,1 +1,1 @@
-044386	2025-08-05T14:18:31	feat(store): document migration steps
+044387	2025-08-05T14:20:04	chore(cli): add regression test for parser
