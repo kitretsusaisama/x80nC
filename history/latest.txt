@@ -1,1 +1,1 @@
-044417	2025-08-05T18:31:09	fix(store): add timeout to outbound call
+044418	2025-08-05T18:40:58	ci(build): reduce allocation in hot loop
