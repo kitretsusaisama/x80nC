@@ -1,1 +1,1 @@
-044369	2025-08-05T11:56:34	feat(config): extract shared serializer
+044370	2025-08-05T12:03:36	feat(build): add structured log fields
