@@ -1,1 +1,1 @@
-044387	2025-08-05T14:20:04	chore(cli): add regression test for parser
+044388	2025-08-05T14:33:48	refactor(store): surface parse errors early
