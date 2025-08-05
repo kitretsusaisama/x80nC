@@ -1,1 +1,1 @@
-044380	2025-08-05T13:21:01	feat(deps): simplify state machine
+044381	2025-08-05T13:22:40	test(store): extract shared serializer
