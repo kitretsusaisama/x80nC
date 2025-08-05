@@ -1,1 +1,1 @@
-044379	2025-08-05T13:11:57	perf(deps): make shutdown idempotent
+044380	2025-08-05T13:21:01	feat(deps): simplify state machine
