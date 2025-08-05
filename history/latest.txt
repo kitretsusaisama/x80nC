@@ -1,1 +1,1 @@
-044398	2025-08-05T16:05:53	feat(ui): fix race in init order
+044399	2025-08-05T16:11:06	docs(runtime): extract shared serializer
