@@ -1,1 +1,1 @@
-044361	2025-08-05T11:04:56	style(runtime): simplify state machine
+044362	2025-08-05T11:16:05	style(store): add schema version field
