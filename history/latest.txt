@@ -1,1 +1,1 @@
-044403	2025-08-05T16:41:27	feat(store): fix race in init order
+044404	2025-08-05T16:44:16	build(ui): bound queue growth
