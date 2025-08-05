@@ -1,1 +1,1 @@
-044373	2025-08-05T12:24:48	test(runtime): add retry backoff to client
+044374	2025-08-05T12:38:45	refactor(config): cache resolved config
