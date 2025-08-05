@@ -1,1 +1,1 @@
-044385	2025-08-05T14:11:58	fix(docs): replace magic number with constant
+044386	2025-08-05T14:18:31	feat(store): document migration steps
