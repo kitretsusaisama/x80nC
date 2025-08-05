@@ -1,1 +1,1 @@
-044374	2025-08-05T12:38:45	refactor(config): cache resolved config
+044375	2025-08-05T12:41:44	fix(config): add integration fixture
