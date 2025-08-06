@@ -1,1 +1,1 @@
-044422	2025-08-05T19:19:21	docs(config): add missing null check
+044423	2025-08-06T10:31:11	ci(config): tighten input validation
