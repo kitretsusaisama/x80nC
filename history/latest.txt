@@ -1,1 +1,1 @@
-044427	2025-08-06T14:53:53	chore(runtime): simplify state machine
+044428	2025-08-06T16:48:58	ci(api): add schema version field
