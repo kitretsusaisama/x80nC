@@ -1,1 +1,1 @@
-044424	2025-08-06T10:31:56	chore(runtime): bound queue growth
+044425	2025-08-06T12:33:27	ci(deps): replace magic number with constant
