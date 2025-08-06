@@ -1,1 +1,1 @@
-044423	2025-08-06T10:31:11	ci(config): tighten input validation
+044424	2025-08-06T10:31:56	chore(runtime): bound queue growth
