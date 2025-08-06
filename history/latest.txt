@@ -1,1 +1,1 @@
-044428	2025-08-06T16:48:58	ci(api): add schema version field
+044429	2025-08-06T18:41:52	style(store): align naming with spec
