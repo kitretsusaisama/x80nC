@@ -1,1 +1,1 @@
-044426	2025-08-06T13:16:30	fix(ui): harden path normalisation
+044427	2025-08-06T14:53:53	chore(runtime): simplify state machine
