@@ -1,1 +1,1 @@
-044472	2025-08-07T16:13:00	docs(store): verify checksum before write
+044473	2025-08-07T16:31:37	chore(config): avoid double close
