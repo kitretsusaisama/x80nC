@@ -1,1 +1,1 @@
-044485	2025-08-07T18:53:14	style(cli): fix race in init order
+044486	2025-08-07T18:57:02	perf(ui): shorten critical section
