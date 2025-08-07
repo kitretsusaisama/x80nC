@@ -1,1 +1,1 @@
-044480	2025-08-07T18:11:18	perf(ui): fix off-by-one in pagination
+044481	2025-08-07T18:16:30	fix(core): fix incorrect default
