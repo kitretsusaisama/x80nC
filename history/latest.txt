@@ -1,1 +1,1 @@
-044483	2025-08-07T18:33:44	chore(ui): fix off-by-one in pagination
+044484	2025-08-07T18:43:39	chore(ui): add compat shim
