@@ -1,0 +1,3 @@
+2025-08-07T10:34:54 feat(store)
+feat(store): drop deprecated option alias
+synthetic commit 44440/60000

@@ -1,1 +1,1 @@
-044439	2025-08-07T10:30:46	perf(core): add guard for stale cursor
+044440	2025-08-07T10:34:54	feat(store): drop deprecated option alias
