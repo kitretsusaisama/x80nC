@@ -1,1 +1,1 @@
-044455	2025-08-07T13:10:06	docs(api): add bench for sort path
+044456	2025-08-07T13:31:16	test(cli): guard against empty payload
