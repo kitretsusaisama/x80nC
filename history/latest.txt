@@ -1,1 +1,1 @@
-044474	2025-08-07T16:36:33	chore(deps): add integration fixture
+044475	2025-08-07T16:56:09	refactor(ui): drop deprecated option alias
