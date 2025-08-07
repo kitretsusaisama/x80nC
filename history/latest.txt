@@ -1,1 +1,1 @@
-044448	2025-08-07T11:45:24	style(docs): extract shared serializer
+044449	2025-08-07T12:05:52	feat(api): add schema version field
