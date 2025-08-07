@@ -1,1 +1,1 @@
-044486	2025-08-07T18:57:02	perf(ui): shorten critical section
+044487	2025-08-07T19:13:12	fix(runtime): split loader from parser
