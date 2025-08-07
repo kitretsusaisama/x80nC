@@ -1,1 +1,1 @@
-044488	2025-08-07T19:34:10	fix(runtime): normalise unicode input
+044489	2025-08-07T19:40:51	docs(core): add structured log fields
