@@ -1,1 +1,1 @@
-044478	2025-08-07T17:40:13	ci(ui): clean up unused imports
+044479	2025-08-07T17:49:59	style(config): pin dependency range
