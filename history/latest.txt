@@ -1,1 +1,1 @@
-044438	2025-08-07T10:28:54	refactor(store): bound queue growth
+044439	2025-08-07T10:30:46	perf(core): add guard for stale cursor
