@@ -1,1 +1,1 @@
-044481	2025-08-07T18:16:30	fix(core): fix incorrect default
+044482	2025-08-07T18:24:29	test(runtime): move constants to module
