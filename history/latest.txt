@@ -1,1 +1,1 @@
-044447	2025-08-07T11:40:43	build(build): add bench for sort path
+044448	2025-08-07T11:45:24	style(docs): extract shared serializer
