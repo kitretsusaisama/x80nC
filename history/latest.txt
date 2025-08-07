@@ -1,1 +1,1 @@
-044458	2025-08-07T13:57:55	perf(store): guard against empty payload
+044459	2025-08-07T14:08:24	ci(docs): avoid double close
