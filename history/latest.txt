@@ -1,1 +1,1 @@
-044450	2025-08-07T12:21:16	test(core): add retry backoff to client
+044451	2025-08-07T12:25:03	test(api): add structured log fields
