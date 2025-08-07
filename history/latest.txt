@@ -1,1 +1,1 @@
-044437	2025-08-07T10:21:57	docs(ui): add structured log fields
+044438	2025-08-07T10:28:54	refactor(store): bound queue growth
