@@ -1,1 +1,1 @@
-044440	2025-08-07T10:34:54	feat(store): drop deprecated option alias
+044441	2025-08-07T10:51:58	ci(store): harden path normalisation
