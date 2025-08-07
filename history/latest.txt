@@ -1,1 +1,1 @@
-044484	2025-08-07T18:43:39	chore(ui): add compat shim
+044485	2025-08-07T18:53:14	style(cli): fix race in init order
