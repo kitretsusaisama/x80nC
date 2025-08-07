@@ -1,1 +1,1 @@
-044435	2025-08-07T10:10:47	feat(cli): extract shared serializer
+044436	2025-08-07T10:15:17	ci(deps): add schema version field
