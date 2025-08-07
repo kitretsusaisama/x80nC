@@ -1,1 +1,1 @@
-044441	2025-08-07T10:51:58	ci(store): harden path normalisation
+044442	2025-08-07T11:00:59	chore(config): verify checksum before write
