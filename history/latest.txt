@@ -1,1 +1,1 @@
-044444	2025-08-07T11:20:15	feat(runtime): add structured log fields
+044445	2025-08-07T11:28:18	refactor(build): add schema version field
