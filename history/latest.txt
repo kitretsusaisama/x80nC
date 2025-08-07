@@ -1,1 +1,1 @@
-044445	2025-08-07T11:28:18	refactor(build): add schema version field
+044446	2025-08-07T11:36:00	refactor(config): harden path normalisation
