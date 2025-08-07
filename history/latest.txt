@@ -1,1 +1,1 @@
-044461	2025-08-07T14:21:11	perf(deps): add compat shim
+044462	2025-08-07T14:29:59	chore(docs): bound queue growth
