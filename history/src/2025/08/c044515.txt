@@ -1,0 +1,3 @@
+2025-08-08T17:47:57 feat(cli)
+feat(cli): tighten input validation
+synthetic commit 44515/60000
