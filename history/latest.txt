@@ -1,1 +1,1 @@
-044494	2025-08-08T11:19:08	test(build): add timeout to outbound call
+044495	2025-08-08T11:46:08	ci(store): add schema version field
