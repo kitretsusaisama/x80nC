@@ -1,1 +1,1 @@
-044516	2025-08-08T18:02:44	fix(deps): fix race in init order
+044517	2025-08-08T18:16:35	perf(cli): cache resolved config
