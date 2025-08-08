@@ -1,1 +1,1 @@
-044511	2025-08-08T16:56:26	refactor(store): harden path normalisation
+044512	2025-08-08T17:24:25	build(runtime): simplify state machine

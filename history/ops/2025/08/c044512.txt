@@ -1,0 +1,3 @@
+2025-08-08T17:24:25 build(runtime)
+build(runtime): simplify state machine
+synthetic commit 44512/60000
