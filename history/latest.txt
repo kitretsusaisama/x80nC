@@ -1,1 +1,1 @@
-044490	2025-08-07T19:50:33	feat(ui): remove dead branch
+044491	2025-08-08T10:28:27	ci(cli): add missing null check
