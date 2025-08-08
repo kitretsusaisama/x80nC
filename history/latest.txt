@@ -1,1 +1,1 @@
-044491	2025-08-08T10:28:27	ci(cli): add missing null check
+044492	2025-08-08T10:29:12	style(cli): add guard for stale cursor
