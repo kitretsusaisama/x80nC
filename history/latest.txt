@@ -1,1 +1,1 @@
-044502	2025-08-08T14:05:03	build(runtime): cache resolved config
+044503	2025-08-08T14:22:56	feat(config): fix incorrect default
