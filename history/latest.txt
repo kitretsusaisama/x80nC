@@ -1,1 +1,1 @@
-044505	2025-08-08T15:11:53	fix(cli): add structured log fields
+044506	2025-08-08T15:19:40	build(build): replace magic number with constant
