@@ -1,1 +1,1 @@
-044513	2025-08-08T17:25:10	docs(config): fix incorrect default
+044514	2025-08-08T17:33:17	docs(runtime): batch writes before flush

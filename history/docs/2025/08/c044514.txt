@@ -1,0 +1,3 @@
+2025-08-08T17:33:17 docs(runtime)
+docs(runtime): batch writes before flush
+synthetic commit 44514/60000
