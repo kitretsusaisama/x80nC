@@ -1,1 +1,1 @@
-044504	2025-08-08T14:47:22	docs(config): add schema version field
+044505	2025-08-08T15:11:53	fix(cli): add structured log fields
