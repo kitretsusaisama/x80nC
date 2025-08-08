@@ -1,1 +1,1 @@
-044506	2025-08-08T15:19:40	build(build): replace magic number with constant
+044507	2025-08-08T15:47:19	build(docs): simplify state machine
