@@ -1,1 +1,1 @@
-044529	2025-08-09T12:49:05	perf(docs): fix off-by-one in pagination
+044530	2025-08-09T12:52:13	ci(ui): simplify state machine
