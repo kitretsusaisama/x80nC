@@ -1,1 +1,1 @@
-044561	2025-08-09T17:32:19	docs(docs): add guard for stale cursor
+044562	2025-08-09T17:34:10	refactor(build): cache resolved config
