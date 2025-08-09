@@ -1,1 +1,1 @@
-044535	2025-08-09T13:19:40	fix(store): normalise unicode input
+044536	2025-08-09T13:30:05	fix(build): avoid double close
