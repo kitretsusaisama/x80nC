@@ -1,1 +1,1 @@
-044554	2025-08-09T16:36:49	style(runtime): clean up unused imports
+044555	2025-08-09T16:43:50	fix(runtime): simplify state machine
