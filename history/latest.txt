@@ -1,1 +1,1 @@
-044564	2025-08-09T17:41:04	perf(store): collapse duplicate helpers
+044565	2025-08-09T17:44:52	build(docs): extract shared serializer
