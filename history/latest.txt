@@ -1,1 +1,1 @@
-044525	2025-08-09T12:09:41	ci(cli): collapse duplicate helpers
+044526	2025-08-09T12:16:14	test(deps): surface parse errors early
