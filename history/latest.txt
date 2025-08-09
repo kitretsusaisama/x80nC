@@ -1,1 +1,1 @@
-044533	2025-08-09T13:08:19	chore(cli): verify checksum before write
+044534	2025-08-09T13:16:35	perf(ui): remove dead branch
