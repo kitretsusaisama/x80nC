@@ -1,1 +1,1 @@
-044566	2025-08-09T17:57:02	feat(cli): guard against empty payload
+044567	2025-08-09T18:01:56	perf(build): drop deprecated option alias
