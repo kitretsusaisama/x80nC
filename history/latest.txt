@@ -1,1 +1,1 @@
-044522	2025-08-09T11:26:00	test(config): cache resolved config
+044523	2025-08-09T11:39:17	ci(store): simplify state machine
