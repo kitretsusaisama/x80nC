@@ -1,1 +1,1 @@
-044548	2025-08-09T15:26:03	build(config): surface parse errors early
+044549	2025-08-09T15:38:28	test(deps): add schema version field
