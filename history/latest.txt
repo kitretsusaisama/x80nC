@@ -1,1 +1,1 @@
-044570	2025-08-09T18:22:49	test(runtime): reduce allocation in hot loop
+044571	2025-08-09T18:40:34	fix(cli): document migration steps
