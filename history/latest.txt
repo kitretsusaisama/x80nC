@@ -1,1 +1,1 @@
-044560	2025-08-09T17:22:27	feat(deps): shorten critical section
+044561	2025-08-09T17:32:19	docs(docs): add guard for stale cursor
