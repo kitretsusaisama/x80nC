@@ -1,1 +1,1 @@
-044538	2025-08-09T13:58:21	ci(core): harden path normalisation
+044539	2025-08-09T14:01:57	feat(build): make shutdown idempotent

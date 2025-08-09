@@ -1,0 +1,3 @@
+2025-08-09T14:01:57 feat(build)
+feat(build): make shutdown idempotent
+synthetic commit 44539/60000
