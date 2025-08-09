@@ -1,1 +1,1 @@
-044569	2025-08-09T18:10:32	chore(cli): remove dead branch
+044570	2025-08-09T18:22:49	test(runtime): reduce allocation in hot loop
