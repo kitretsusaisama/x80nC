@@ -1,1 +1,1 @@
-044547	2025-08-09T15:16:45	chore(store): make shutdown idempotent
+044548	2025-08-09T15:26:03	build(config): surface parse errors early
