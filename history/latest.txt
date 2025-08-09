@@ -1,1 +1,1 @@
-044550	2025-08-09T15:55:25	docs(deps): fix race in init order
+044551	2025-08-09T16:05:35	perf(docs): add integration fixture
