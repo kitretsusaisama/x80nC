@@ -1,1 +1,1 @@
-044572	2025-08-09T18:58:08	chore(deps): harden path normalisation
+044573	2025-08-09T19:04:21	ci(cli): document migration steps
