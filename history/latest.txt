@@ -1,1 +1,1 @@
-044571	2025-08-09T18:40:34	fix(cli): document migration steps
+044572	2025-08-09T18:58:08	chore(deps): harden path normalisation
