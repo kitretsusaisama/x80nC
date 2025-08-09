@@ -1,1 +1,1 @@
-044532	2025-08-09T13:03:44	feat(config): make shutdown idempotent
+044533	2025-08-09T13:08:19	chore(cli): verify checksum before write
