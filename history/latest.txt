@@ -1,1 +1,1 @@
-044524	2025-08-09T11:54:06	refactor(docs): shorten critical section
+044525	2025-08-09T12:09:41	ci(cli): collapse duplicate helpers
