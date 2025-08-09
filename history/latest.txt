@@ -1,1 +1,1 @@
-044531	2025-08-09T12:56:51	docs(store): add compat shim
+044532	2025-08-09T13:03:44	feat(config): make shutdown idempotent
