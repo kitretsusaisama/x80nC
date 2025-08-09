@@ -1,1 +1,1 @@
-044549	2025-08-09T15:38:28	test(deps): add schema version field
+044550	2025-08-09T15:55:25	docs(deps): fix race in init order
