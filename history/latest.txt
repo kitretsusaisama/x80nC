@@ -1,1 +1,1 @@
-044545	2025-08-09T15:01:47	docs(deps): simplify state machine
+044546	2025-08-09T15:06:00	fix(docs): add regression test for parser
