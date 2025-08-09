@@ -1,1 +1,1 @@
-044520	2025-08-09T11:07:01	perf(runtime): fix off-by-one in pagination
+044521	2025-08-09T11:20:04	style(store): tighten input validation
