@@ -1,1 +1,1 @@
-044551	2025-08-09T16:05:35	perf(docs): add integration fixture
+044552	2025-08-09T16:08:35	style(ui): replace magic number with constant
