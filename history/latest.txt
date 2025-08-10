@@ -1,1 +1,1 @@
-044616	2025-08-10T19:16:23	fix(ui): shorten critical section
+044617	2025-08-10T19:37:42	build(cli): collapse duplicate helpers
