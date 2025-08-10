@@ -1,1 +1,1 @@
-044580	2025-08-10T12:33:01	chore(ui): avoid double close
+044581	2025-08-10T12:38:54	fix(core): add timeout to outbound call
