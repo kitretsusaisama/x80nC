@@ -1,1 +1,1 @@
-044582	2025-08-10T12:50:14	refactor(runtime): add schema version field
+044583	2025-08-10T13:12:59	chore(runtime): add integration fixture
