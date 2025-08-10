@@ -1,1 +1,1 @@
-044592	2025-08-10T15:32:14	test(core): fix off-by-one in pagination
+044593	2025-08-10T15:33:35	fix(api): reduce allocation in hot loop
