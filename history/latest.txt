@@ -1,1 +1,1 @@
-044586	2025-08-10T13:56:26	chore(ui): pin dependency range
+044587	2025-08-10T14:17:37	build(docs): fix race in init order
