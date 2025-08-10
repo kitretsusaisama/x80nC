@@ -1,1 +1,1 @@
-044609	2025-08-10T17:52:48	chore(store): extract shared serializer
+044610	2025-08-10T18:01:10	ci(store): collapse duplicate helpers
