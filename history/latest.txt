@@ -1,1 +1,1 @@
-044605	2025-08-10T17:34:32	perf(config): add missing null check
+044606	2025-08-10T17:45:27	fix(deps): surface parse errors early
