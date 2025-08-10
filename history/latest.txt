@@ -1,1 +1,1 @@
-044607	2025-08-10T17:46:30	docs(build): fix incorrect default
+044608	2025-08-10T17:50:29	build(store): add structured log fields
