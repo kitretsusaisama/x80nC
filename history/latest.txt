@@ -1,1 +1,1 @@
-044576	2025-08-10T11:34:39	chore(runtime): add guard for stale cursor
+044577	2025-08-10T11:53:46	fix(deps): drop deprecated option alias
