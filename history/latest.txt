@@ -1,1 +1,1 @@
-044581	2025-08-10T12:38:54	fix(core): add timeout to outbound call
+044582	2025-08-10T12:50:14	refactor(runtime): add schema version field
