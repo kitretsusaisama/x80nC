@@ -1,1 +1,1 @@
-044575	2025-08-10T11:21:25	fix(deps): normalise unicode input
+044576	2025-08-10T11:34:39	chore(runtime): add guard for stale cursor
