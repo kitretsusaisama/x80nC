@@ -1,1 +1,1 @@
-044579	2025-08-10T12:24:49	fix(ui): replace magic number with constant
+044580	2025-08-10T12:33:01	chore(ui): avoid double close
