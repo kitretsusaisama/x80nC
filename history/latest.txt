@@ -1,1 +1,1 @@
-044578	2025-08-10T12:01:32	ci(runtime): add missing null check
+044579	2025-08-10T12:24:49	fix(ui): replace magic number with constant
