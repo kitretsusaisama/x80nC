@@ -1,1 +1,1 @@
-044603	2025-08-10T16:59:06	feat(cli): collapse duplicate helpers
+044604	2025-08-10T17:22:41	ci(runtime): add integration fixture
