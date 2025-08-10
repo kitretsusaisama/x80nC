@@ -1,1 +1,1 @@
-044587	2025-08-10T14:17:37	build(docs): fix race in init order
+044588	2025-08-10T14:37:58	chore(build): make shutdown idempotent
