@@ -1,1 +1,1 @@
-044588	2025-08-10T14:37:58	chore(build): make shutdown idempotent
+044589	2025-08-10T14:50:12	refactor(config): add retry backoff to client
