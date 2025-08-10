@@ -1,1 +1,1 @@
-044598	2025-08-10T15:52:57	chore(docs): cache resolved config
+044599	2025-08-10T15:59:06	fix(ui): replace magic number with constant
