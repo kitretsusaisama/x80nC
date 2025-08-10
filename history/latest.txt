@@ -1,1 +1,1 @@
-044614	2025-08-10T18:52:33	test(store): stabilise ordering of results
+044615	2025-08-10T19:04:03	feat(core): shorten critical section
