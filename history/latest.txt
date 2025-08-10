@@ -1,1 +1,1 @@
-044619	2025-08-10T19:56:58	perf(cli): fix off-by-one in pagination
+044620	2025-08-10T20:20:30	refactor(core): avoid double close
