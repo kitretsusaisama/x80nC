@@ -1,1 +1,1 @@
-044615	2025-08-10T19:04:03	feat(core): shorten critical section
+044616	2025-08-10T19:16:23	fix(ui): shorten critical section
