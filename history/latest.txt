@@ -1,1 +1,1 @@
-044599	2025-08-10T15:59:06	fix(ui): replace magic number with constant
+044600	2025-08-10T16:15:31	feat(config): add structured log fields
