@@ -1,1 +1,1 @@
-044620	2025-08-10T20:20:30	refactor(core): avoid double close
+044621	2025-08-10T20:25:58	fix(ui): drop deprecated option alias
