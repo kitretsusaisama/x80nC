@@ -1,1 +1,1 @@
-044650	2025-08-11T18:17:41	docs(store): bound queue growth
+044651	2025-08-11T18:22:49	style(cli): drop deprecated option alias

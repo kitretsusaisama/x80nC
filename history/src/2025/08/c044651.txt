@@ -1,0 +1,3 @@
+2025-08-11T18:22:49 style(cli)
+style(cli): drop deprecated option alias
+synthetic commit 44651/60000
