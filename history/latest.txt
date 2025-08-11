@@ -1,1 +1,1 @@
-044634	2025-08-11T12:39:33	chore(api): guard against empty payload
+044635	2025-08-11T12:57:05	style(docs): replace magic number with constant
