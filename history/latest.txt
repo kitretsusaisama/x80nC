@@ -1,1 +1,1 @@
-044632	2025-08-11T12:07:20	feat(config): harden path normalisation
+044633	2025-08-11T12:24:00	chore(store): shorten critical section
