@@ -1,0 +1,3 @@
+2025-08-11T12:39:33 chore(api)
+chore(api): guard against empty payload
+synthetic commit 44634/60000

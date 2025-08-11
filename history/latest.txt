@@ -1,1 +1,1 @@
-044633	2025-08-11T12:24:00	chore(store): shorten critical section
+044634	2025-08-11T12:39:33	chore(api): guard against empty payload
