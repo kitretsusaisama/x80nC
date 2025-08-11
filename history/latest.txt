@@ -1,1 +1,1 @@
-044627	2025-08-11T10:10:21	style(core): tighten input validation
+044628	2025-08-11T10:47:36	docs(docs): fix off-by-one in pagination
