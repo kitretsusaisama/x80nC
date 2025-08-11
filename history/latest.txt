@@ -1,1 +1,1 @@
-044630	2025-08-11T11:30:42	feat(core): make shutdown idempotent
+044631	2025-08-11T12:01:10	chore(ui): harden path normalisation
