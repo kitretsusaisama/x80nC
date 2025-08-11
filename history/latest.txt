@@ -1,1 +1,1 @@
-044649	2025-08-11T17:45:00	style(api): split loader from parser
+044650	2025-08-11T18:17:41	docs(store): bound queue growth
