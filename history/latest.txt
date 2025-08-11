@@ -1,1 +1,1 @@
-044655	2025-08-11T19:26:03	fix(ui): drop deprecated option alias
+044656	2025-08-11T19:32:48	chore(runtime): normalise unicode input
