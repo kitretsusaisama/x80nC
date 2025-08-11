@@ -1,1 +1,1 @@
-044640	2025-08-11T14:24:08	feat(build): add bench for sort path
+044641	2025-08-11T14:46:59	refactor(api): shorten critical section
