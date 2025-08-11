@@ -1,1 +1,1 @@
-044643	2025-08-11T15:30:36	build(config): guard against empty payload
+044644	2025-08-11T16:08:32	feat(deps): shorten critical section
