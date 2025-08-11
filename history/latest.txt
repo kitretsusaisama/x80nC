@@ -1,1 +1,1 @@
-044647	2025-08-11T17:09:54	style(build): make shutdown idempotent
+044648	2025-08-11T17:19:26	ci(build): document error codes
