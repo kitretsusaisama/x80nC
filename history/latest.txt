@@ -1,1 +1,1 @@
-044642	2025-08-11T15:02:34	build(runtime): document migration steps
+044643	2025-08-11T15:30:36	build(config): guard against empty payload
