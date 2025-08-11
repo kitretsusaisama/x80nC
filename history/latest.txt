@@ -1,1 +1,1 @@
-044654	2025-08-11T19:01:08	refactor(config): tighten input validation
+044655	2025-08-11T19:26:03	fix(ui): drop deprecated option alias
