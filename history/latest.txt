@@ -1,1 +1,1 @@
-044626	2025-08-11T10:07:49	feat(config): fix incorrect default
+044627	2025-08-11T10:10:21	style(core): tighten input validation
