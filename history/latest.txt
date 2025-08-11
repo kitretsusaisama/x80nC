@@ -1,1 +1,1 @@
-044629	2025-08-11T11:14:49	docs(cli): stabilise ordering of results
+044630	2025-08-11T11:30:42	feat(core): make shutdown idempotent
