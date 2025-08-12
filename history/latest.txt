@@ -1,1 +1,1 @@
-044670	2025-08-12T12:51:30	ci(deps): cache resolved config
+044671	2025-08-12T13:01:51	test(build): fix race in init order
