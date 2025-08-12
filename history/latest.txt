@@ -1,1 +1,1 @@
-044687	2025-08-12T17:02:07	feat(api): bound queue growth
+044688	2025-08-12T17:02:52	refactor(build): add schema version field
