@@ -1,1 +1,1 @@
-044667	2025-08-12T12:22:34	chore(cli): add compat shim
+044668	2025-08-12T12:31:23	perf(config): fix incorrect default
