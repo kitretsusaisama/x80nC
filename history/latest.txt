@@ -1,1 +1,1 @@
-044668	2025-08-12T12:31:23	perf(config): fix incorrect default
+044669	2025-08-12T12:32:38	chore(core): add timeout to outbound call
