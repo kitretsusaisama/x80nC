@@ -1,1 +1,1 @@
-044672	2025-08-12T13:18:54	style(ui): fix race in init order
+044673	2025-08-12T13:37:55	style(build): align naming with spec
