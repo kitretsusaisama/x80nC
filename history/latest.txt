@@ -1,1 +1,1 @@
-044698	2025-08-12T19:40:11	ci(config): verify checksum before write
+044699	2025-08-12T20:02:57	fix(deps): fix incorrect default
