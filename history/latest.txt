@@ -1,1 +1,1 @@
-044675	2025-08-12T14:02:49	docs(deps): move constants to module
+044676	2025-08-12T14:14:14	perf(api): document error codes
