@@ -1,1 +1,1 @@
-044696	2025-08-12T19:01:19	build(docs): add regression test for parser
+044697	2025-08-12T19:17:38	refactor(store): replace magic number with constant
