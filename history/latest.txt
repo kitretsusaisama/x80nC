@@ -1,1 +1,1 @@
-044663	2025-08-12T11:11:36	style(api): pin dependency range
+044664	2025-08-12T11:27:19	chore(core): add timeout to outbound call
