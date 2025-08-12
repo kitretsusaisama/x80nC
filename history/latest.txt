@@ -1,1 +1,1 @@
-044688	2025-08-12T17:02:52	refactor(build): add schema version field
+044689	2025-08-12T17:14:31	test(api): tighten input validation
