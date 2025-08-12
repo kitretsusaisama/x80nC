@@ -1,1 +1,1 @@
-044689	2025-08-12T17:14:31	test(api): tighten input validation
+044690	2025-08-12T17:23:52	test(docs): surface parse errors early
