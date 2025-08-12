@@ -1,0 +1,3 @@
+2025-08-12T15:25:07 perf(core)
+perf(core): tighten input validation
+synthetic commit 44681/60000
