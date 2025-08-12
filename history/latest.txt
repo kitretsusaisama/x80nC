@@ -1,1 +1,1 @@
-044659	2025-08-12T10:15:02	docs(cli): add schema version field
+044660	2025-08-12T10:28:51	refactor(api): collapse duplicate helpers
