@@ -1,1 +1,1 @@
-044681	2025-08-12T15:25:07	perf(core): tighten input validation
+044682	2025-08-12T15:43:03	chore(ui): simplify state machine
