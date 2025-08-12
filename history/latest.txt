@@ -1,1 +1,1 @@
-044661	2025-08-12T10:50:06	ci(config): fix race in init order
+044662	2025-08-12T11:08:10	build(config): align naming with spec
