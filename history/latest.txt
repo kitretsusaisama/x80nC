@@ -1,1 +1,1 @@
-044666	2025-08-12T12:01:21	perf(deps): cache resolved config
+044667	2025-08-12T12:22:34	chore(cli): add compat shim
