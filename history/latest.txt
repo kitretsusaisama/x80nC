@@ -1,1 +1,1 @@
-044697	2025-08-12T19:17:38	refactor(store): replace magic number with constant
+044698	2025-08-12T19:40:11	ci(config): verify checksum before write
