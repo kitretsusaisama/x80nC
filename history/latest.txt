@@ -1,1 +1,1 @@
-044701	2025-08-12T20:24:48	style(store): remove dead branch
+044702	2025-08-12T20:49:21	ci(deps): add guard for stale cursor
