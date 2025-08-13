@@ -1,1 +1,1 @@
-044702	2025-08-12T20:49:21	ci(deps): add guard for stale cursor
+044703	2025-08-13T11:16:31	style(store): shorten critical section
