@@ -1,1 +1,1 @@
-044707	2025-08-13T18:37:25	feat(runtime): add schema version field
+044708	2025-08-13T20:15:58	refactor(ui): replace magic number with constant

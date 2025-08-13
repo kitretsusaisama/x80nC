@@ -1,0 +1,3 @@
+2025-08-13T20:15:58 refactor(ui)
+refactor(ui): replace magic number with constant
+synthetic commit 44708/60000
