@@ -1,1 +1,1 @@
-044709	2025-08-14T09:41:03	build(api): shorten critical section
+044710	2025-08-14T11:42:17	test(core): split loader from parser
