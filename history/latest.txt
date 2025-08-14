@@ -1,1 +1,1 @@
-044711	2025-08-14T12:43:45	feat(store): remove dead branch
+044712	2025-08-14T13:16:06	fix(api): extract shared serializer
