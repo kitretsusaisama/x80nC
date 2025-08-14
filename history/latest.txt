@@ -1,1 +1,1 @@
-044718	2025-08-14T21:07:28	build(store): add regression test for parser
+044719	2025-08-14T22:15:06	build(build): cache resolved config
