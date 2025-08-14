@@ -1,1 +1,1 @@
-044717	2025-08-14T19:48:29	ci(store): add bench for sort path
+044718	2025-08-14T21:07:28	build(store): add regression test for parser
