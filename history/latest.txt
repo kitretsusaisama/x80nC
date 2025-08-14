@@ -1,1 +1,1 @@
-044713	2025-08-14T14:35:06	feat(build): split loader from parser
+044714	2025-08-14T16:55:02	ci(ui): add timeout to outbound call
