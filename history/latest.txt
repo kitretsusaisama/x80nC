@@ -1,1 +1,1 @@
-044723	2025-08-15T14:50:29	build(store): harden path normalisation
+044724	2025-08-15T17:23:53	fix(core): add integration fixture
