@@ -1,1 +1,1 @@
-044720	2025-08-15T10:30:04	ci(ui): replace magic number with constant
+044721	2025-08-15T13:07:24	build(core): stabilise ordering of results
