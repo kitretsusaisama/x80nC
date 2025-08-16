@@ -1,1 +1,1 @@
-044748	2025-08-16T15:46:35	fix(config): fix off-by-one in pagination
+044749	2025-08-16T15:50:07	style(deps): add structured log fields
