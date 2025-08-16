@@ -1,1 +1,1 @@
-044729	2025-08-16T12:42:38	ci(ui): shorten critical section
+044730	2025-08-16T12:49:50	ci(api): verify checksum before write
