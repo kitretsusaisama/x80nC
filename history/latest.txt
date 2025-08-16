@@ -1,1 +1,1 @@
-044764	2025-08-16T17:28:28	feat(build): add missing null check
+044765	2025-08-16T17:31:01	perf(core): bound queue growth
