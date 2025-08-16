@@ -1,1 +1,1 @@
-044760	2025-08-16T16:56:51	test(core): align naming with spec
+044761	2025-08-16T16:58:46	perf(cli): normalise unicode input
