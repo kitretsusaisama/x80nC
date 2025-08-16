@@ -1,1 +1,1 @@
-044763	2025-08-16T17:14:56	perf(cli): document migration steps
+044764	2025-08-16T17:28:28	feat(build): add missing null check
