@@ -1,1 +1,1 @@
-044747	2025-08-16T15:36:22	fix(ui): bound queue growth
+044748	2025-08-16T15:46:35	fix(config): fix off-by-one in pagination
