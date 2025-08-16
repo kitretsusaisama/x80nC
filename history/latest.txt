@@ -1,1 +1,1 @@
-044734	2025-08-16T13:31:23	feat(store): extract shared serializer
+044735	2025-08-16T13:33:24	build(core): extract shared serializer
