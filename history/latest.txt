@@ -1,1 +1,1 @@
-044765	2025-08-16T17:31:01	perf(core): bound queue growth
+044766	2025-08-16T17:42:49	build(runtime): simplify state machine
