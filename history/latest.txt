@@ -1,1 +1,1 @@
-044770	2025-08-16T18:20:00	test(docs): avoid double close
+044771	2025-08-16T18:23:32	ci(config): add structured log fields
