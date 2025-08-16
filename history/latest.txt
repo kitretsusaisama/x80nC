@@ -1,1 +1,1 @@
-044727	2025-08-16T12:34:13	fix(store): simplify state machine
+044728	2025-08-16T12:38:00	perf(build): stabilise ordering of results
