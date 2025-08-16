@@ -1,1 +1,1 @@
-044766	2025-08-16T17:42:49	build(runtime): simplify state machine
+044767	2025-08-16T17:50:57	fix(cli): stabilise ordering of results

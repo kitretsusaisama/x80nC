@@ -1,0 +1,3 @@
+2025-08-16T17:50:57 fix(cli)
+fix(cli): stabilise ordering of results
+synthetic commit 44767/60000
