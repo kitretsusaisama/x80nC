@@ -1,1 +1,1 @@
-044759	2025-08-16T16:50:12	chore(deps): fix off-by-one in pagination
+044760	2025-08-16T16:56:51	test(core): align naming with spec
