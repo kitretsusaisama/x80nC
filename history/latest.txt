@@ -1,1 +1,1 @@
-044762	2025-08-16T17:09:19	chore(cli): add structured log fields
+044763	2025-08-16T17:14:56	perf(cli): document migration steps
