@@ -1,0 +1,3 @@
+2025-08-16T13:31:23 feat(store)
+feat(store): extract shared serializer
+synthetic commit 44734/60000

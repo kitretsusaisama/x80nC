@@ -1,1 +1,1 @@
-044733	2025-08-16T13:23:39	fix(build): document migration steps
+044734	2025-08-16T13:31:23	feat(store): extract shared serializer
