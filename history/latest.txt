@@ -1,1 +1,1 @@
-044757	2025-08-16T16:36:50	build(core): batch writes before flush
+044758	2025-08-16T16:42:00	perf(config): drop deprecated option alias
