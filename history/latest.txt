@@ -1,1 +1,1 @@
-044730	2025-08-16T12:49:50	ci(api): verify checksum before write
+044731	2025-08-16T12:59:13	perf(build): extract shared serializer

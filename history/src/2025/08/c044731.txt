@@ -1,0 +1,3 @@
+2025-08-16T12:59:13 perf(build)
+perf(build): extract shared serializer
+synthetic commit 44731/60000
