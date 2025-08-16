@@ -1,1 +1,1 @@
-044750	2025-08-16T15:54:09	test(deps): tighten input validation
+044751	2025-08-16T15:56:32	chore(store): avoid double close
