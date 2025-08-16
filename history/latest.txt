@@ -1,1 +1,1 @@
-044746	2025-08-16T15:20:35	test(deps): move constants to module
+044747	2025-08-16T15:36:22	fix(ui): bound queue growth
