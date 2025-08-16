@@ -1,1 +1,1 @@
-044761	2025-08-16T16:58:46	perf(cli): normalise unicode input
+044762	2025-08-16T17:09:19	chore(cli): add structured log fields
