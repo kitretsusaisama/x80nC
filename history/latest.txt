@@ -1,1 +1,1 @@
-044732	2025-08-16T13:08:06	fix(api): add structured log fields
+044733	2025-08-16T13:23:39	fix(build): document migration steps
