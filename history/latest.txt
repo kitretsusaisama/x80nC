@@ -1,1 +1,1 @@
-044768	2025-08-16T17:53:08	chore(cli): document error codes
+044769	2025-08-16T18:06:02	perf(build): add schema version field
