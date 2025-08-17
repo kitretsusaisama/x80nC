@@ -1,1 +1,1 @@
-044797	2025-08-17T15:26:47	perf(runtime): replace magic number with constant
+044798	2025-08-17T15:36:52	docs(runtime): add missing null check
