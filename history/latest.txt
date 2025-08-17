@@ -1,1 +1,1 @@
-044811	2025-08-17T17:09:54	chore(docs): replace magic number with constant
+044812	2025-08-17T17:19:03	refactor(docs): tighten input validation
