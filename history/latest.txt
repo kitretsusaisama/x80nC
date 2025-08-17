@@ -1,1 +1,1 @@
-044803	2025-08-17T16:10:41	style(core): document error codes
+044804	2025-08-17T16:21:34	style(core): guard against empty payload
