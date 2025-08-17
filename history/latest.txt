@@ -1,1 +1,1 @@
-044809	2025-08-17T17:02:13	test(docs): avoid double close
+044810	2025-08-17T17:07:33	test(api): make shutdown idempotent
