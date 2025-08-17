@@ -1,1 +1,1 @@
-044821	2025-08-17T18:45:54	feat(deps): add guard for stale cursor
+044822	2025-08-17T18:52:34	chore(deps): move constants to module
