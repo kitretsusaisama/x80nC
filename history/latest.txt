@@ -1,1 +1,1 @@
-044779	2025-08-17T12:43:08	perf(build): document error codes
+044780	2025-08-17T12:52:25	ci(config): replace magic number with constant
