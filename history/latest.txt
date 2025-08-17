@@ -1,1 +1,1 @@
-044825	2025-08-17T19:17:05	style(store): avoid double close
+044826	2025-08-17T19:18:18	build(deps): shorten critical section
