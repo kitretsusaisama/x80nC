@@ -1,0 +1,3 @@
+2025-08-17T16:50:49 perf(api)
+perf(api): surface parse errors early
+synthetic commit 44808/60000
