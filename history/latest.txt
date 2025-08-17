@@ -1,1 +1,1 @@
-044798	2025-08-17T15:36:52	docs(runtime): add missing null check
+044799	2025-08-17T15:41:38	chore(api): extract shared serializer
