@@ -1,1 +1,1 @@
-044792	2025-08-17T14:37:06	docs(api): add schema version field
+044793	2025-08-17T14:45:41	refactor(build): document migration steps
