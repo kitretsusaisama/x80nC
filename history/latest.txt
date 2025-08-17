@@ -1,1 +1,1 @@
-044813	2025-08-17T17:34:10	ci(api): document migration steps
+044814	2025-08-17T17:48:43	refactor(api): split loader from parser
