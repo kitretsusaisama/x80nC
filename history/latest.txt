@@ -1,1 +1,1 @@
-044799	2025-08-17T15:41:38	chore(api): extract shared serializer
+044800	2025-08-17T15:46:50	style(build): avoid double close
