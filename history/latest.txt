@@ -1,1 +1,1 @@
-044777	2025-08-17T12:30:14	perf(ui): make shutdown idempotent
+044778	2025-08-17T12:33:26	build(build): guard against empty payload
