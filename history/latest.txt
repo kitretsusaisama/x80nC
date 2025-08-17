@@ -1,1 +1,1 @@
-044778	2025-08-17T12:33:26	build(build): guard against empty payload
+044779	2025-08-17T12:43:08	perf(build): document error codes
