@@ -1,1 +1,1 @@
-044808	2025-08-17T16:50:49	perf(api): surface parse errors early
+044809	2025-08-17T17:02:13	test(docs): avoid double close
