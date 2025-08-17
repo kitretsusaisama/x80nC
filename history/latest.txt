@@ -1,1 +1,1 @@
-044820	2025-08-17T18:31:13	refactor(runtime): drop deprecated option alias
+044821	2025-08-17T18:45:54	feat(deps): add guard for stale cursor
