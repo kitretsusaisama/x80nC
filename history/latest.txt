@@ -1,1 +1,1 @@
-044800	2025-08-17T15:46:50	style(build): avoid double close
+044801	2025-08-17T15:52:07	refactor(docs): move constants to module
