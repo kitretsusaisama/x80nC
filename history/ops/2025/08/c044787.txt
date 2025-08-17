@@ -1,0 +1,3 @@
+2025-08-17T14:05:18 ci(api)
+ci(api): batch writes before flush
+synthetic commit 44787/60000
