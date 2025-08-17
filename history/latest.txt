@@ -1,1 +1,1 @@
-044802	2025-08-17T16:04:01	test(cli): batch writes before flush
+044803	2025-08-17T16:10:41	style(core): document error codes
