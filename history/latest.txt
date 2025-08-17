@@ -1,1 +1,1 @@
-044810	2025-08-17T17:07:33	test(api): make shutdown idempotent
+044811	2025-08-17T17:09:54	chore(docs): replace magic number with constant
