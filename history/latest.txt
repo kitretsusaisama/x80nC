@@ -1,1 +1,1 @@
-044815	2025-08-17T18:01:31	feat(build): fix incorrect default
+044816	2025-08-17T18:03:08	docs(build): move constants to module
