@@ -1,1 +1,1 @@
-044801	2025-08-17T15:52:07	refactor(docs): move constants to module
+044802	2025-08-17T16:04:01	test(cli): batch writes before flush
