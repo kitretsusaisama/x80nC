@@ -1,1 +1,1 @@
-044819	2025-08-17T18:23:05	refactor(docs): batch writes before flush
+044820	2025-08-17T18:31:13	refactor(runtime): drop deprecated option alias
