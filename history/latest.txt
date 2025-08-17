@@ -1,1 +1,1 @@
-044804	2025-08-17T16:21:34	style(core): guard against empty payload
+044805	2025-08-17T16:32:05	feat(docs): add structured log fields
