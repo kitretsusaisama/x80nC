@@ -1,1 +1,1 @@
-044818	2025-08-17T18:10:08	chore(core): tighten input validation
+044819	2025-08-17T18:23:05	refactor(docs): batch writes before flush
