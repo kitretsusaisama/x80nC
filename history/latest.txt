@@ -1,1 +1,1 @@
-044787	2025-08-17T14:05:18	ci(api): batch writes before flush
+044788	2025-08-17T14:18:07	test(ui): shorten critical section
