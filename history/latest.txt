@@ -1,1 +1,1 @@
-044847	2025-08-18T16:29:10	refactor(ui): tighten input validation
+044848	2025-08-18T16:46:34	build(ui): cache resolved config
