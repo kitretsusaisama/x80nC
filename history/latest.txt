@@ -1,1 +1,1 @@
-044868	2025-08-18T21:24:01	fix(cli): pin dependency range
+044869	2025-08-18T21:48:31	test(api): document migration steps
