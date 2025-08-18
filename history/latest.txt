@@ -1,1 +1,1 @@
-044839	2025-08-18T14:48:38	feat(core): add guard for stale cursor
+044840	2025-08-18T15:12:16	style(build): batch writes before flush
