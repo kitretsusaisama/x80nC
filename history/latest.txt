@@ -1,1 +1,1 @@
-044831	2025-08-18T13:14:26	chore(docs): batch writes before flush
+044832	2025-08-18T13:18:11	fix(store): align naming with spec
