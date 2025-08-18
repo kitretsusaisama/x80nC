@@ -1,1 +1,1 @@
-044836	2025-08-18T14:04:58	fix(ui): add regression test for parser
+044837	2025-08-18T14:15:57	refactor(store): add timeout to outbound call
