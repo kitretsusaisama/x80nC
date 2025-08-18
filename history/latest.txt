@@ -1,1 +1,1 @@
-044851	2025-08-18T17:29:04	style(config): add schema version field
+044852	2025-08-18T17:45:04	ci(cli): drop deprecated option alias
