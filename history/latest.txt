@@ -1,1 +1,1 @@
-044855	2025-08-18T18:28:10	refactor(ui): verify checksum before write
+044856	2025-08-18T18:38:33	docs(cli): add timeout to outbound call
