@@ -1,1 +1,1 @@
-044835	2025-08-18T14:01:11	test(ui): cache resolved config
+044836	2025-08-18T14:04:58	fix(ui): add regression test for parser
