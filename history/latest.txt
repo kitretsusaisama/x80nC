@@ -1,1 +1,1 @@
-044867	2025-08-18T21:14:23	build(api): make shutdown idempotent
+044868	2025-08-18T21:24:01	fix(cli): pin dependency range
