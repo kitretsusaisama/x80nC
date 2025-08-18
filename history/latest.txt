@@ -1,1 +1,1 @@
-044848	2025-08-18T16:46:34	build(ui): cache resolved config
+044849	2025-08-18T17:00:13	ci(config): batch writes before flush
