@@ -1,1 +1,1 @@
-044842	2025-08-18T15:28:23	style(cli): reduce allocation in hot loop
+044843	2025-08-18T15:33:14	fix(api): replace magic number with constant
