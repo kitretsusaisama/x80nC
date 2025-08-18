@@ -1,1 +1,1 @@
-044841	2025-08-18T15:16:53	perf(deps): add schema version field
+044842	2025-08-18T15:28:23	style(cli): reduce allocation in hot loop
