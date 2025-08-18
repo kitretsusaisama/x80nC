@@ -1,1 +1,1 @@
-044837	2025-08-18T14:15:57	refactor(store): add timeout to outbound call
+044838	2025-08-18T14:27:07	chore(cli): extract shared serializer
