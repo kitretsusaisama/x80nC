@@ -1,1 +1,1 @@
-044844	2025-08-18T15:49:50	refactor(core): surface parse errors early
+044845	2025-08-18T16:04:12	build(core): verify checksum before write
