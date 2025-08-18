@@ -1,1 +1,1 @@
-044859	2025-08-18T19:37:33	perf(config): shorten critical section
+044860	2025-08-18T19:44:09	feat(core): move constants to module
