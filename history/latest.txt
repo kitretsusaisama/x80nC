@@ -1,1 +1,1 @@
-044862	2025-08-18T20:19:20	fix(core): move constants to module
+044863	2025-08-18T20:28:47	chore(config): extract shared serializer
