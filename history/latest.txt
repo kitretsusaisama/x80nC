@@ -1,1 +1,1 @@
-044863	2025-08-18T20:28:47	chore(config): extract shared serializer
+044864	2025-08-18T20:39:34	ci(deps): make shutdown idempotent
