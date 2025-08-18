@@ -1,1 +1,1 @@
-044858	2025-08-18T19:14:25	fix(runtime): make shutdown idempotent
+044859	2025-08-18T19:37:33	perf(config): shorten critical section
