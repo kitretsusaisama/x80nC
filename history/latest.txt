@@ -1,1 +1,1 @@
-044852	2025-08-18T17:45:04	ci(cli): drop deprecated option alias
+044853	2025-08-18T17:53:13	build(api): extract shared serializer
