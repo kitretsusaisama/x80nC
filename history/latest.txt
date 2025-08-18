@@ -1,1 +1,1 @@
-044828	2025-08-17T19:28:49	test(ui): normalise unicode input
+044829	2025-08-18T12:32:48	ci(cli): add structured log fields
