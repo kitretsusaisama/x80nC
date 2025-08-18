@@ -1,1 +1,1 @@
-044850	2025-08-18T17:05:49	build(api): document migration steps
+044851	2025-08-18T17:29:04	style(config): add schema version field
