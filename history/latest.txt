@@ -1,1 +1,1 @@
-044861	2025-08-18T19:53:16	test(store): fix incorrect default
+044862	2025-08-18T20:19:20	fix(core): move constants to module
