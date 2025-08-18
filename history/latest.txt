@@ -1,1 +1,1 @@
-044843	2025-08-18T15:33:14	fix(api): replace magic number with constant
+044844	2025-08-18T15:49:50	refactor(core): surface parse errors early
