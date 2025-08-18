@@ -1,1 +1,1 @@
-044845	2025-08-18T16:04:12	build(core): verify checksum before write
+044846	2025-08-18T16:24:15	style(config): collapse duplicate helpers
