@@ -1,1 +1,1 @@
-044832	2025-08-18T13:18:11	fix(store): align naming with spec
+044833	2025-08-18T13:22:22	fix(cli): tighten input validation
