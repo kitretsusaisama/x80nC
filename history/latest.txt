@@ -1,1 +1,1 @@
-044866	2025-08-18T21:07:14	perf(core): document migration steps
+044867	2025-08-18T21:14:23	build(api): make shutdown idempotent
