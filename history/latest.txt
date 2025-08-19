@@ -1,1 +1,1 @@
-044872	2025-08-19T11:03:28	perf(ui): fix race in init order
+044873	2025-08-19T11:37:04	perf(api): avoid double close
