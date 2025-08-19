@@ -1,1 +1,1 @@
-044871	2025-08-18T22:28:27	fix(config): collapse duplicate helpers
+044872	2025-08-19T11:03:28	perf(ui): fix race in init order
