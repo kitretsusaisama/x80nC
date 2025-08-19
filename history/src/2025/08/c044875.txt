@@ -1,0 +1,3 @@
+2025-08-19T16:21:28 perf(ui)
+perf(ui): stabilise ordering of results
+synthetic commit 44875/60000
