@@ -1,1 +1,1 @@
-044876	2025-08-19T18:43:44	refactor(store): surface parse errors early
+044877	2025-08-19T21:09:41	chore(ui): extract shared serializer
