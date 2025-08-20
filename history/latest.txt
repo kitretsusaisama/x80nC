@@ -1,1 +1,1 @@
-044881	2025-08-20T15:03:53	perf(build): align naming with spec
+044882	2025-08-20T16:17:19	chore(build): make shutdown idempotent
