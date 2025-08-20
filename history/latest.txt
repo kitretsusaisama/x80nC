@@ -1,1 +1,1 @@
-044880	2025-08-20T14:29:03	style(runtime): fix off-by-one in pagination
+044881	2025-08-20T15:03:53	perf(build): align naming with spec
