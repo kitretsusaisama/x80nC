@@ -1,1 +1,1 @@
-044877	2025-08-19T21:09:41	chore(ui): extract shared serializer
+044878	2025-08-20T13:25:21	refactor(deps): normalise unicode input
