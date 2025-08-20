@@ -1,1 +1,1 @@
-044883	2025-08-20T17:24:37	chore(store): split loader from parser
+044884	2025-08-20T17:39:12	test(config): drop deprecated option alias
