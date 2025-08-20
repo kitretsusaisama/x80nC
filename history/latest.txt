@@ -1,1 +1,1 @@
-044884	2025-08-20T17:39:12	test(config): drop deprecated option alias
+044885	2025-08-20T18:28:16	feat(build): avoid double close
