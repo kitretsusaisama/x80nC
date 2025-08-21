@@ -1,1 +1,1 @@
-044885	2025-08-20T18:28:16	feat(build): avoid double close
+044886	2025-08-21T12:24:44	perf(docs): split loader from parser
