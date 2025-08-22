@@ -1,1 +1,1 @@
-044895	2025-08-22T11:53:05	chore(docs): add timeout to outbound call
+044896	2025-08-22T11:55:42	perf(build): surface parse errors early
