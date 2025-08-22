@@ -1,1 +1,1 @@
-044949	2025-08-22T17:13:32	ci(ui): move constants to module
+044950	2025-08-22T17:19:07	test(core): drop deprecated option alias
