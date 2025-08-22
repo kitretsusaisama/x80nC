@@ -1,1 +1,1 @@
-044918	2025-08-22T14:19:05	docs(config): add bench for sort path
+044919	2025-08-22T14:23:41	fix(config): bound queue growth
