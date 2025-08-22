@@ -1,0 +1,3 @@
+2025-08-22T17:40:43 build(cli)
+build(cli): add guard for stale cursor
+synthetic commit 44953/60000
