@@ -1,1 +1,1 @@
-044940	2025-08-22T16:28:28	chore(store): verify checksum before write
+044941	2025-08-22T16:33:33	docs(deps): extract shared serializer
