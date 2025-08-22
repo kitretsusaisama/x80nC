@@ -1,1 +1,1 @@
-044938	2025-08-22T16:11:58	ci(core): fix incorrect default
+044939	2025-08-22T16:22:01	ci(store): shorten critical section
