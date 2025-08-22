@@ -1,1 +1,1 @@
-044932	2025-08-22T15:34:22	test(docs): add guard for stale cursor
+044933	2025-08-22T15:44:58	build(runtime): add retry backoff to client
