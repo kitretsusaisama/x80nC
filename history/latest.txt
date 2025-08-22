@@ -1,1 +1,1 @@
-044896	2025-08-22T11:55:42	perf(build): surface parse errors early
+044897	2025-08-22T12:04:44	feat(build): cache resolved config
