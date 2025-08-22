@@ -1,1 +1,1 @@
-044920	2025-08-22T14:27:24	feat(store): add schema version field
+044921	2025-08-22T14:31:36	style(core): pin dependency range
