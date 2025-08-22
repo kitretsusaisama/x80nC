@@ -1,1 +1,1 @@
-044937	2025-08-22T16:07:21	build(runtime): extract shared serializer
+044938	2025-08-22T16:11:58	ci(core): fix incorrect default
