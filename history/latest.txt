@@ -1,1 +1,1 @@
-044929	2025-08-22T15:13:23	perf(core): clean up unused imports
+044930	2025-08-22T15:16:15	refactor(ui): batch writes before flush
