@@ -1,0 +1,3 @@
+2025-08-22T12:28:12 docs(core)
+docs(core): avoid double close
+synthetic commit 44900/60000
