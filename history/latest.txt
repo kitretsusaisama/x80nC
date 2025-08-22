@@ -1,1 +1,1 @@
-044955	2025-08-22T17:49:39	feat(ui): document error codes
+044956	2025-08-22T17:54:43	test(deps): add schema version field
