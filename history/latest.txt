@@ -1,1 +1,1 @@
-044956	2025-08-22T17:54:43	test(deps): add schema version field
+044957	2025-08-22T17:56:23	refactor(cli): add structured log fields
