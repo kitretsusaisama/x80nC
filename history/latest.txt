@@ -1,1 +1,1 @@
-044957	2025-08-22T17:56:23	refactor(cli): add structured log fields
+044958	2025-08-22T18:04:12	perf(docs): pin dependency range
