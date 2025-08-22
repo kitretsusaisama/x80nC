@@ -1,1 +1,1 @@
-044894	2025-08-22T11:50:24	fix(deps): drop deprecated option alias
+044895	2025-08-22T11:53:05	chore(docs): add timeout to outbound call
