@@ -1,1 +1,1 @@
-044919	2025-08-22T14:23:41	fix(config): bound queue growth
+044920	2025-08-22T14:27:24	feat(store): add schema version field
