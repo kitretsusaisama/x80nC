@@ -1,1 +1,1 @@
-044910	2025-08-22T13:27:20	test(core): guard against empty payload
+044911	2025-08-22T13:29:30	ci(config): add structured log fields
