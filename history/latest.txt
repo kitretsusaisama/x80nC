@@ -1,1 +1,1 @@
-044904	2025-08-22T12:48:49	refactor(core): stabilise ordering of results
+044905	2025-08-22T12:53:18	ci(deps): add integration fixture
