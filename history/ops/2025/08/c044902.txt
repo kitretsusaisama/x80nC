@@ -1,0 +1,3 @@
+2025-08-22T12:36:22 ci(store)
+ci(store): guard against empty payload
+synthetic commit 44902/60000
