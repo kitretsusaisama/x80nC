@@ -1,0 +1,3 @@
+2025-08-22T15:10:20 feat(cli)
+feat(cli): split loader from parser
+synthetic commit 44928/60000

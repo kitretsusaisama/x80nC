@@ -1,1 +1,1 @@
-044927	2025-08-22T15:05:49	fix(config): extract shared serializer
+044928	2025-08-22T15:10:20	feat(cli): split loader from parser
