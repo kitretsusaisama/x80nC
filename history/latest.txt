@@ -1,1 +1,1 @@
-044905	2025-08-22T12:53:18	ci(deps): add integration fixture
+044906	2025-08-22T13:03:04	build(store): reduce allocation in hot loop
