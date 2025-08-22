@@ -1,1 +1,1 @@
-044903	2025-08-22T12:37:43	fix(config): move constants to module
+044904	2025-08-22T12:48:49	refactor(core): stabilise ordering of results
