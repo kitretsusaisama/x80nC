@@ -1,1 +1,1 @@
-044892	2025-08-22T11:38:42	feat(build): guard against empty payload
+044893	2025-08-22T11:45:57	style(api): add guard for stale cursor
