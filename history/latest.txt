@@ -1,1 +1,1 @@
-044931	2025-08-22T15:25:06	test(store): tighten input validation
+044932	2025-08-22T15:34:22	test(docs): add guard for stale cursor
