@@ -1,0 +1,3 @@
+2025-08-22T12:37:43 fix(config)
+fix(config): move constants to module
+synthetic commit 44903/60000

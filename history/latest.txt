@@ -1,1 +1,1 @@
-044902	2025-08-22T12:36:22	ci(store): guard against empty payload
+044903	2025-08-22T12:37:43	fix(config): move constants to module
