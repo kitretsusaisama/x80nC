@@ -1,1 +1,1 @@
-044941	2025-08-22T16:33:33	docs(deps): extract shared serializer
+044942	2025-08-22T16:38:52	perf(deps): harden path normalisation
