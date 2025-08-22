@@ -1,1 +1,1 @@
-044930	2025-08-22T15:16:15	refactor(ui): batch writes before flush
+044931	2025-08-22T15:25:06	test(store): tighten input validation
