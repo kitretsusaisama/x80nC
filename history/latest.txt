@@ -1,1 +1,1 @@
-044926	2025-08-22T15:03:30	build(api): fix off-by-one in pagination
+044927	2025-08-22T15:05:49	fix(config): extract shared serializer
