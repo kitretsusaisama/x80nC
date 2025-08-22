@@ -1,1 +1,1 @@
-044912	2025-08-22T13:32:28	docs(store): drop deprecated option alias
+044913	2025-08-22T13:41:08	fix(runtime): add integration fixture
