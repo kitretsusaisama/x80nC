@@ -1,0 +1,3 @@
+2025-08-22T11:50:24 fix(deps)
+fix(deps): drop deprecated option alias
+synthetic commit 44894/60000
