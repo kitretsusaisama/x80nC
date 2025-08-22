@@ -1,1 +1,1 @@
-044942	2025-08-22T16:38:52	perf(deps): harden path normalisation
+044943	2025-08-22T16:41:07	test(config): simplify state machine
