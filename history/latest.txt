@@ -1,1 +1,1 @@
-044916	2025-08-22T14:04:42	ci(build): normalise unicode input
+044917	2025-08-22T14:09:18	style(config): make shutdown idempotent
