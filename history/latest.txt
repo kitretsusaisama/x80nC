@@ -1,1 +1,1 @@
-044900	2025-08-22T12:28:12	docs(core): avoid double close
+044901	2025-08-22T12:32:46	docs(deps): add regression test for parser
