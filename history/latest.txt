@@ -1,1 +1,1 @@
-044999	2025-08-23T20:27:14	test(deps): split loader from parser
+045000	2025-08-23T20:43:11	ci(docs): simplify state machine
