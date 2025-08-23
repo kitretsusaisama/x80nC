@@ -1,1 +1,1 @@
-044971	2025-08-23T13:35:29	test(config): add structured log fields
+044972	2025-08-23T13:48:12	fix(build): move constants to module
