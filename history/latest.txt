@@ -1,1 +1,1 @@
-044991	2025-08-23T18:27:01	feat(ui): collapse duplicate helpers
+044992	2025-08-23T18:43:15	fix(store): batch writes before flush
