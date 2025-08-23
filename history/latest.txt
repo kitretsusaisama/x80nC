@@ -1,1 +1,1 @@
-044997	2025-08-23T19:59:48	chore(cli): fix incorrect default
+044998	2025-08-23T20:26:18	ci(ui): make shutdown idempotent
