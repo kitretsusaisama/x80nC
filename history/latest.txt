@@ -1,1 +1,1 @@
-044984	2025-08-23T16:14:52	docs(config): add timeout to outbound call
+044985	2025-08-23T16:25:21	refactor(store): surface parse errors early
