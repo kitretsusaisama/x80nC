@@ -1,1 +1,1 @@
-044963	2025-08-22T18:29:40	perf(store): avoid double close
+044964	2025-08-23T11:24:34	test(deps): harden path normalisation
