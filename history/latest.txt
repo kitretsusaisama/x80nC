@@ -1,1 +1,1 @@
-044989	2025-08-23T17:38:04	perf(ui): document migration steps
+044990	2025-08-23T18:01:39	docs(deps): move constants to module
