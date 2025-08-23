@@ -1,1 +1,1 @@
-044985	2025-08-23T16:25:21	refactor(store): surface parse errors early
+044986	2025-08-23T16:51:02	refactor(config): fix off-by-one in pagination
