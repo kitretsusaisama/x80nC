@@ -1,1 +1,1 @@
-044988	2025-08-23T17:31:29	docs(runtime): harden path normalisation
+044989	2025-08-23T17:38:04	perf(ui): document migration steps
