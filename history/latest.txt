@@ -1,1 +1,1 @@
-044965	2025-08-23T11:41:20	ci(ui): cache resolved config
+044966	2025-08-23T11:53:15	refactor(config): surface parse errors early
