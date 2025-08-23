@@ -1,1 +1,1 @@
-044976	2025-08-23T14:59:55	test(config): clean up unused imports
+044977	2025-08-23T15:13:32	refactor(build): surface parse errors early
