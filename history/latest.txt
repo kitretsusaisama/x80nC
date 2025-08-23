@@ -1,1 +1,1 @@
-044993	2025-08-23T19:06:47	docs(cli): document error codes
+044994	2025-08-23T19:21:29	perf(store): split loader from parser
