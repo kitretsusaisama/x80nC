@@ -1,1 +1,1 @@
-044970	2025-08-23T13:09:12	perf(runtime): cache resolved config
+044971	2025-08-23T13:35:29	test(config): add structured log fields
