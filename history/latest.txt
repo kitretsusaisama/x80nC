@@ -1,1 +1,1 @@
-044992	2025-08-23T18:43:15	fix(store): batch writes before flush
+044993	2025-08-23T19:06:47	docs(cli): document error codes
