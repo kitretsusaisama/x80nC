@@ -1,1 +1,1 @@
-045002	2025-08-23T21:06:15	perf(ui): fix race in init order
+045003	2025-08-23T21:09:47	refactor(runtime): document error codes
