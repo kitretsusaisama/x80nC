@@ -1,1 +1,1 @@
-044981	2025-08-23T15:33:42	test(cli): add integration fixture
+044982	2025-08-23T15:55:30	chore(ui): add missing null check
