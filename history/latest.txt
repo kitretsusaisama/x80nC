@@ -1,1 +1,1 @@
-044980	2025-08-23T15:31:27	ci(deps): add retry backoff to client
+044981	2025-08-23T15:33:42	test(cli): add integration fixture
