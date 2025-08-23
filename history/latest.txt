@@ -1,1 +1,1 @@
-044972	2025-08-23T13:48:12	fix(build): move constants to module
+044973	2025-08-23T14:04:40	chore(cli): make shutdown idempotent
