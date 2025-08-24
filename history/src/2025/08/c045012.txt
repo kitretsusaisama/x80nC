@@ -1,0 +1,3 @@
+2025-08-24T13:55:43 fix(core)
+fix(core): pin dependency range
+synthetic commit 45012/60000
