@@ -1,1 +1,1 @@
-045018	2025-08-24T17:42:14	docs(build): shorten critical section
+045019	2025-08-24T17:53:07	chore(cli): tighten input validation
