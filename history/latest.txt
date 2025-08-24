@@ -1,1 +1,1 @@
-045004	2025-08-24T09:14:52	test(config): add integration fixture
+045005	2025-08-24T09:58:00	build(cli): batch writes before flush
