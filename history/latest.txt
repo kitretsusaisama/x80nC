@@ -1,1 +1,1 @@
-045014	2025-08-24T15:17:00	feat(store): add missing null check
+045015	2025-08-24T15:26:24	perf(core): fix race in init order

@@ -1,0 +1,3 @@
+2025-08-24T15:26:24 perf(core)
+perf(core): fix race in init order
+synthetic commit 45015/60000
