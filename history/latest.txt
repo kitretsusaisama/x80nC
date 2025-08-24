@@ -1,1 +1,1 @@
-045003	2025-08-23T21:09:47	refactor(runtime): document error codes
+045004	2025-08-24T09:14:52	test(config): add integration fixture
