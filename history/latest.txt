@@ -1,1 +1,1 @@
-045010	2025-08-24T12:23:13	refactor(runtime): align naming with spec
+045011	2025-08-24T13:28:21	feat(config): add guard for stale cursor
