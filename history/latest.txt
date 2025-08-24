@@ -1,1 +1,1 @@
-045009	2025-08-24T11:57:37	ci(docs): add timeout to outbound call
+045010	2025-08-24T12:23:13	refactor(runtime): align naming with spec
