@@ -1,1 +1,1 @@
-045052	2025-08-25T15:25:51	refactor(config): drop deprecated option alias
+045053	2025-08-25T15:32:21	perf(deps): cache resolved config
