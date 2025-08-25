@@ -1,1 +1,1 @@
-045075	2025-08-25T18:44:29	fix(runtime): move constants to module
+045076	2025-08-25T18:59:23	ci(config): shorten critical section
