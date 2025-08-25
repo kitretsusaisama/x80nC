@@ -1,1 +1,1 @@
-045024	2025-08-25T11:10:28	chore(api): split loader from parser
+045025	2025-08-25T11:24:39	build(core): move constants to module
