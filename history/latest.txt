@@ -1,1 +1,1 @@
-045026	2025-08-25T11:36:50	perf(deps): collapse duplicate helpers
+045027	2025-08-25T11:38:34	docs(build): make shutdown idempotent
