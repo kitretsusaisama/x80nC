@@ -1,1 +1,1 @@
-045051	2025-08-25T15:19:06	docs(build): add missing null check
+045052	2025-08-25T15:25:51	refactor(config): drop deprecated option alias
