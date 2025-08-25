@@ -1,1 +1,1 @@
-045020	2025-08-25T10:35:28	ci(docs): shorten critical section
+045021	2025-08-25T10:40:57	fix(cli): cache resolved config
