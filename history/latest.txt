@@ -1,1 +1,1 @@
-045092	2025-08-25T21:18:06	docs(runtime): pin dependency range
+045093	2025-08-25T21:33:43	perf(store): make shutdown idempotent
