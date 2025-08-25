@@ -1,1 +1,1 @@
-045059	2025-08-25T16:14:12	chore(deps): guard against empty payload
+045060	2025-08-25T16:30:29	docs(cli): make shutdown idempotent
