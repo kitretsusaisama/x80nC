@@ -1,1 +1,1 @@
-045030	2025-08-25T12:02:30	build(ui): extract shared serializer
+045031	2025-08-25T12:17:09	test(cli): add schema version field
