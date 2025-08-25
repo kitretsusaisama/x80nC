@@ -1,1 +1,1 @@
-045046	2025-08-25T14:45:24	docs(runtime): batch writes before flush
+045047	2025-08-25T14:49:40	feat(runtime): surface parse errors early
