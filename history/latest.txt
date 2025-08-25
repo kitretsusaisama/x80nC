@@ -1,1 +1,1 @@
-045066	2025-08-25T17:26:08	ci(core): move constants to module
+045067	2025-08-25T17:39:29	test(runtime): pin dependency range
