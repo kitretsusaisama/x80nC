@@ -1,1 +1,1 @@
-045078	2025-08-25T19:16:59	test(build): shorten critical section
+045079	2025-08-25T19:23:07	fix(config): surface parse errors early
