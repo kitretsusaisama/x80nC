@@ -1,1 +1,1 @@
-045028	2025-08-25T11:43:26	build(core): add compat shim
+045029	2025-08-25T11:54:46	feat(config): add timeout to outbound call
