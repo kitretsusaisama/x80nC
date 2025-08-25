@@ -1,1 +1,1 @@
-045049	2025-08-25T15:03:51	ci(config): add structured log fields
+045050	2025-08-25T15:15:34	feat(build): align naming with spec
