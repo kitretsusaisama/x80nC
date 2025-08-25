@@ -1,1 +1,1 @@
-045034	2025-08-25T12:54:45	docs(build): surface parse errors early
+045035	2025-08-25T12:58:47	build(build): harden path normalisation
