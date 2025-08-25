@@ -1,1 +1,1 @@
-045069	2025-08-25T17:57:59	feat(build): add regression test for parser
+045070	2025-08-25T18:10:56	feat(core): extract shared serializer
