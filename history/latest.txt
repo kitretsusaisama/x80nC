@@ -1,1 +1,1 @@
-045081	2025-08-25T19:31:18	docs(deps): add compat shim
+045082	2025-08-25T19:38:14	ci(api): pin dependency range
