@@ -1,1 +1,1 @@
-045061	2025-08-25T16:37:47	docs(core): avoid double close
+045062	2025-08-25T16:40:04	docs(deps): align naming with spec
