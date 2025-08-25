@@ -1,1 +1,1 @@
-045055	2025-08-25T15:53:41	chore(build): replace magic number with constant
+045056	2025-08-25T16:01:55	docs(store): fix race in init order
