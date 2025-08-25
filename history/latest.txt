@@ -1,1 +1,1 @@
-045079	2025-08-25T19:23:07	fix(config): surface parse errors early
+045080	2025-08-25T19:26:41	test(docs): pin dependency range
