@@ -1,1 +1,1 @@
-045062	2025-08-25T16:40:04	docs(deps): align naming with spec
+045063	2025-08-25T16:52:17	style(runtime): reduce allocation in hot loop
