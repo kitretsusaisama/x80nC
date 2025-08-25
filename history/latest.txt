@@ -1,1 +1,1 @@
-045091	2025-08-25T21:03:50	style(deps): reduce allocation in hot loop
+045092	2025-08-25T21:18:06	docs(runtime): pin dependency range
