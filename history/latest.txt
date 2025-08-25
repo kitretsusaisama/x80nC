@@ -1,1 +1,1 @@
-045048	2025-08-25T14:51:55	test(api): add guard for stale cursor
+045049	2025-08-25T15:03:51	ci(config): add structured log fields
