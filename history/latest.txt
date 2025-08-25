@@ -1,1 +1,1 @@
-045076	2025-08-25T18:59:23	ci(config): shorten critical section
+045077	2025-08-25T19:13:53	ci(cli): add schema version field
