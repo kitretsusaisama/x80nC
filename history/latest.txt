@@ -1,1 +1,1 @@
-045065	2025-08-25T17:15:17	fix(docs): surface parse errors early
+045066	2025-08-25T17:26:08	ci(core): move constants to module
