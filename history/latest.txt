@@ -1,1 +1,1 @@
-045082	2025-08-25T19:38:14	ci(api): pin dependency range
+045083	2025-08-25T19:43:50	docs(core): add missing null check
