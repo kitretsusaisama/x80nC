@@ -1,1 +1,1 @@
-045021	2025-08-25T10:40:57	fix(cli): cache resolved config
+045022	2025-08-25T10:53:47	build(build): add retry backoff to client
