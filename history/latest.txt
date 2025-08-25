@@ -1,1 +1,1 @@
-045074	2025-08-25T18:41:29	test(config): harden path normalisation
+045075	2025-08-25T18:44:29	fix(runtime): move constants to module
