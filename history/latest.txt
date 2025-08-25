@@ -1,1 +1,1 @@
-045031	2025-08-25T12:17:09	test(cli): add schema version field
+045032	2025-08-25T12:33:04	style(core): reduce allocation in hot loop
