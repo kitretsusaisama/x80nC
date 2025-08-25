@@ -1,1 +1,1 @@
-045093	2025-08-25T21:33:43	perf(store): make shutdown idempotent
+045094	2025-08-25T21:49:12	test(cli): reduce allocation in hot loop
