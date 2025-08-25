@@ -1,1 +1,1 @@
-045060	2025-08-25T16:30:29	docs(cli): make shutdown idempotent
+045061	2025-08-25T16:37:47	docs(core): avoid double close
