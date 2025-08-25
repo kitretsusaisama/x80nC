@@ -1,1 +1,1 @@
-045084	2025-08-25T19:51:50	perf(docs): avoid double close
+045085	2025-08-25T20:02:36	style(api): stabilise ordering of results
