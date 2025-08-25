@@ -1,1 +1,1 @@
-045073	2025-08-25T18:31:33	style(ui): make shutdown idempotent
+045074	2025-08-25T18:41:29	test(config): harden path normalisation
