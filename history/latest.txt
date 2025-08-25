@@ -1,1 +1,1 @@
-045054	2025-08-25T15:37:01	chore(runtime): align naming with spec
+045055	2025-08-25T15:53:41	chore(build): replace magic number with constant
