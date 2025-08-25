@@ -1,1 +1,1 @@
-045047	2025-08-25T14:49:40	feat(runtime): surface parse errors early
+045048	2025-08-25T14:51:55	test(api): add guard for stale cursor
