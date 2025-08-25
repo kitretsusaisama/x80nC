@@ -1,1 +1,1 @@
-045035	2025-08-25T12:58:47	build(build): harden path normalisation
+045036	2025-08-25T13:00:29	refactor(docs): add compat shim
