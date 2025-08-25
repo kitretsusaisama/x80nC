@@ -1,1 +1,1 @@
-045087	2025-08-25T20:17:41	feat(api): bound queue growth
+045088	2025-08-25T20:28:03	docs(store): add missing null check
