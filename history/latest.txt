@@ -1,1 +1,1 @@
-045036	2025-08-25T13:00:29	refactor(docs): add compat shim
+045037	2025-08-25T13:15:12	feat(api): fix off-by-one in pagination
