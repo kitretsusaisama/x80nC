@@ -1,1 +1,1 @@
-045135	2025-08-26T18:41:28	feat(docs): split loader from parser
+045136	2025-08-26T18:53:51	test(runtime): verify checksum before write
