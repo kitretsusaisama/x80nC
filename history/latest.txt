@@ -1,1 +1,1 @@
-045141	2025-08-26T19:43:21	style(deps): add structured log fields
+045142	2025-08-26T19:55:13	style(cli): add guard for stale cursor
