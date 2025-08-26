@@ -1,1 +1,1 @@
-045121	2025-08-26T16:39:26	chore(store): make shutdown idempotent
+045122	2025-08-26T16:52:02	build(ui): normalise unicode input
