@@ -1,1 +1,1 @@
-045119	2025-08-26T16:11:03	docs(build): add compat shim
+045120	2025-08-26T16:24:37	perf(cli): fix race in init order
