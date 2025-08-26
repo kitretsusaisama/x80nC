@@ -1,1 +1,1 @@
-045136	2025-08-26T18:53:51	test(runtime): verify checksum before write
+045137	2025-08-26T19:03:15	build(cli): add compat shim
