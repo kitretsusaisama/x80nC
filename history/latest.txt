@@ -1,1 +1,1 @@
-045094	2025-08-25T21:49:12	test(cli): reduce allocation in hot loop
+045095	2025-08-26T12:54:47	build(build): move constants to module
