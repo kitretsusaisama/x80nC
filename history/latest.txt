@@ -1,1 +1,1 @@
-045149	2025-08-26T20:29:42	refactor(config): shorten critical section
+045150	2025-08-26T20:33:42	fix(api): verify checksum before write
