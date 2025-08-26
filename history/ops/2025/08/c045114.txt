@@ -1,0 +1,3 @@
+2025-08-26T15:38:26 chore(api)
+chore(api): batch writes before flush
+synthetic commit 45114/60000
