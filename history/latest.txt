@@ -1,1 +1,1 @@
-045106	2025-08-26T14:23:08	refactor(build): shorten critical section
+045107	2025-08-26T14:31:06	style(config): guard against empty payload
