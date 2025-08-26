@@ -1,1 +1,1 @@
-045157	2025-08-26T21:16:13	refactor(config): normalise unicode input
+045158	2025-08-26T21:30:58	refactor(cli): simplify state machine
