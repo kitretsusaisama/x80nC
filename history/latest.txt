@@ -1,1 +1,1 @@
-045145	2025-08-26T20:18:43	perf(store): split loader from parser
+045146	2025-08-26T20:19:28	refactor(deps): add compat shim
