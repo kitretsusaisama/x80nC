@@ -1,1 +1,1 @@
-045150	2025-08-26T20:33:42	fix(api): verify checksum before write
+045151	2025-08-26T20:38:30	docs(cli): fix incorrect default
