@@ -1,1 +1,1 @@
-045096	2025-08-26T13:07:20	style(ui): add compat shim
+045097	2025-08-26T13:18:13	style(core): make shutdown idempotent
