@@ -1,1 +1,1 @@
-045097	2025-08-26T13:18:13	style(core): make shutdown idempotent
+045098	2025-08-26T13:26:19	ci(ui): replace magic number with constant
