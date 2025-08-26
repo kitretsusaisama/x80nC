@@ -1,1 +1,1 @@
-045131	2025-08-26T18:05:31	feat(ui): document error codes
+045132	2025-08-26T18:10:42	docs(build): guard against empty payload
