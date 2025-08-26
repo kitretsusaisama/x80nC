@@ -1,1 +1,1 @@
-045147	2025-08-26T20:21:58	style(build): add timeout to outbound call
+045148	2025-08-26T20:23:16	perf(api): surface parse errors early
