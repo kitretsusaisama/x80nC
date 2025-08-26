@@ -1,1 +1,1 @@
-045151	2025-08-26T20:38:30	docs(cli): fix incorrect default
+045152	2025-08-26T20:46:19	ci(core): guard against empty payload
