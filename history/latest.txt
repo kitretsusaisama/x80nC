@@ -1,1 +1,1 @@
-045120	2025-08-26T16:24:37	perf(cli): fix race in init order
+045121	2025-08-26T16:39:26	chore(store): make shutdown idempotent
