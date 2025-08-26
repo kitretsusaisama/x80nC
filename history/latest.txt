@@ -1,1 +1,1 @@
-045140	2025-08-26T19:30:40	perf(cli): remove dead branch
+045141	2025-08-26T19:43:21	style(deps): add structured log fields
