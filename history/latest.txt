@@ -1,1 +1,1 @@
-045128	2025-08-26T17:42:30	feat(docs): move constants to module
+045129	2025-08-26T17:49:20	build(store): guard against empty payload
