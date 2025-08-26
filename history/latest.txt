@@ -1,1 +1,1 @@
-045110	2025-08-26T15:04:48	refactor(core): add timeout to outbound call
+045111	2025-08-26T15:12:17	feat(docs): extract shared serializer
