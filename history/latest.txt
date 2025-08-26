@@ -1,1 +1,1 @@
-045101	2025-08-26T13:41:24	docs(cli): fix race in init order
+045102	2025-08-26T13:53:54	chore(build): fix incorrect default
