@@ -1,1 +1,1 @@
-045148	2025-08-26T20:23:16	perf(api): surface parse errors early
+045149	2025-08-26T20:29:42	refactor(config): shorten critical section
