@@ -1,1 +1,1 @@
-045123	2025-08-26T16:54:58	style(build): replace magic number with constant
+045124	2025-08-26T17:03:22	docs(build): add retry backoff to client
