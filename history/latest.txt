@@ -1,1 +1,1 @@
-045156	2025-08-26T21:13:35	perf(core): add compat shim
+045157	2025-08-26T21:16:13	refactor(config): normalise unicode input
