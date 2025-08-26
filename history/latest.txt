@@ -1,1 +1,1 @@
-045095	2025-08-26T12:54:47	build(build): move constants to module
+045096	2025-08-26T13:07:20	style(ui): add compat shim
