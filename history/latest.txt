@@ -1,1 +1,1 @@
-045115	2025-08-26T15:42:15	test(config): pin dependency range
+045116	2025-08-26T15:55:19	style(core): add bench for sort path
