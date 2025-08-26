@@ -1,1 +1,1 @@
-045132	2025-08-26T18:10:42	docs(build): guard against empty payload
+045133	2025-08-26T18:23:07	perf(cli): batch writes before flush
