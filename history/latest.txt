@@ -1,1 +1,1 @@
-045195	2025-08-27T17:59:06	chore(api): split loader from parser
+045196	2025-08-27T18:23:11	perf(api): avoid double close
