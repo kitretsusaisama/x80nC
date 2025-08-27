@@ -1,1 +1,1 @@
-045178	2025-08-27T13:58:17	chore(build): replace magic number with constant
+045179	2025-08-27T14:16:05	ci(deps): add retry backoff to client
