@@ -1,1 +1,1 @@
-045191	2025-08-27T17:12:50	fix(cli): replace magic number with constant
+045192	2025-08-27T17:15:21	fix(cli): surface parse errors early
