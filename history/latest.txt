@@ -1,1 +1,1 @@
-045188	2025-08-27T16:29:58	refactor(core): shorten critical section
+045189	2025-08-27T16:30:43	chore(core): split loader from parser
