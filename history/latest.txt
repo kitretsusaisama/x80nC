@@ -1,1 +1,1 @@
-045187	2025-08-27T16:24:42	build(build): harden path normalisation
+045188	2025-08-27T16:29:58	refactor(core): shorten critical section
