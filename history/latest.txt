@@ -1,1 +1,1 @@
-045171	2025-08-27T11:59:28	style(ui): add guard for stale cursor
+045172	2025-08-27T12:21:36	refactor(docs): add compat shim
