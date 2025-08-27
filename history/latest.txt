@@ -1,1 +1,1 @@
-045169	2025-08-27T11:36:30	fix(core): add compat shim
+045170	2025-08-27T11:50:50	refactor(api): add guard for stale cursor
