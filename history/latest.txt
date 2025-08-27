@@ -1,1 +1,1 @@
-045162	2025-08-26T21:58:23	feat(runtime): avoid double close
+045163	2025-08-27T10:27:26	feat(store): simplify state machine
