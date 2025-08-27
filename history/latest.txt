@@ -1,1 +1,1 @@
-045175	2025-08-27T12:51:42	refactor(docs): harden path normalisation
+045176	2025-08-27T13:10:55	feat(store): bound queue growth
