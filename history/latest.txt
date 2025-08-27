@@ -1,1 +1,1 @@
-045192	2025-08-27T17:15:21	fix(cli): surface parse errors early
+045193	2025-08-27T17:33:38	docs(core): extract shared serializer
