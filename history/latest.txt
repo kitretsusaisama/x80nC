@@ -1,1 +1,1 @@
-045167	2025-08-27T11:03:05	feat(store): stabilise ordering of results
+045168	2025-08-27T11:16:30	style(api): surface parse errors early
