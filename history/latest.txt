@@ -1,1 +1,1 @@
-045174	2025-08-27T12:41:19	build(core): extract shared serializer
+045175	2025-08-27T12:51:42	refactor(docs): harden path normalisation
