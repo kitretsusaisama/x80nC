@@ -1,1 +1,1 @@
-045201	2025-08-28T17:12:15	ci(api): add compat shim
+045202	2025-08-28T17:45:33	test(cli): avoid double close
