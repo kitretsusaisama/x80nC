@@ -1,1 +1,1 @@
-045197	2025-08-27T18:49:50	build(deps): extract shared serializer
+045198	2025-08-28T13:03:52	test(docs): cache resolved config
