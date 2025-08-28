@@ -1,0 +1,3 @@
+2025-08-28T17:57:54 test(core)
+test(core): batch writes before flush
+synthetic commit 45203/60000
