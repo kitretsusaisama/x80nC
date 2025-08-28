@@ -1,1 +1,1 @@
-045200	2025-08-28T15:29:58	style(core): simplify state machine
+045201	2025-08-28T17:12:15	ci(api): add compat shim
