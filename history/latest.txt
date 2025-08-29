@@ -1,1 +1,1 @@
-045209	2025-08-29T19:08:14	feat(docs): stabilise ordering of results
+045210	2025-08-29T20:56:44	perf(store): verify checksum before write
