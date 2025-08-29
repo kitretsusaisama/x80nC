@@ -1,1 +1,1 @@
-045208	2025-08-29T17:57:45	build(docs): fix off-by-one in pagination
+045209	2025-08-29T19:08:14	feat(docs): stabilise ordering of results
