@@ -1,1 +1,1 @@
-045205	2025-08-29T12:55:16	chore(config): reduce allocation in hot loop
+045206	2025-08-29T15:27:58	feat(api): make shutdown idempotent
