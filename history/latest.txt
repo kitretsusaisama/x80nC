@@ -1,1 +1,1 @@
-045243	2025-08-30T15:19:00	refactor(runtime): fix incorrect default
+045244	2025-08-30T15:20:36	refactor(deps): shorten critical section
