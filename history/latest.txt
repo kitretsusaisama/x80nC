@@ -1,1 +1,1 @@
-045214	2025-08-30T09:41:07	docs(config): replace magic number with constant
+045215	2025-08-30T09:57:54	test(config): add regression test for parser
