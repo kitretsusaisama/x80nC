@@ -1,1 +1,1 @@
-045246	2025-08-30T16:01:52	chore(cli): add bench for sort path
+045247	2025-08-30T16:13:47	ci(docs): add regression test for parser
