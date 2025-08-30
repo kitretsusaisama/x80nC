@@ -1,1 +1,1 @@
-045241	2025-08-30T15:02:39	perf(ui): add structured log fields
+045242	2025-08-30T15:12:04	ci(api): fix race in init order
