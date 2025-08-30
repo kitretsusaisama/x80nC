@@ -1,1 +1,1 @@
-045225	2025-08-30T11:32:57	refactor(api): batch writes before flush
+045226	2025-08-30T11:39:07	test(store): add missing null check
