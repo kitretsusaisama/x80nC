@@ -1,1 +1,1 @@
-045226	2025-08-30T11:39:07	test(store): add missing null check
+045227	2025-08-30T12:03:07	fix(store): simplify state machine
