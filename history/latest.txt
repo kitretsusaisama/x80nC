@@ -1,1 +1,1 @@
-045248	2025-08-30T16:25:40	perf(core): move constants to module
+045249	2025-08-30T16:38:52	style(build): tighten input validation
