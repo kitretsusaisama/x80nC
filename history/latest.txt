@@ -1,1 +1,1 @@
-045236	2025-08-30T13:54:03	feat(config): fix race in init order
+045237	2025-08-30T14:10:55	docs(deps): align naming with spec
