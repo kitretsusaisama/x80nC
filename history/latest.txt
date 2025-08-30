@@ -1,1 +1,1 @@
-045254	2025-08-30T18:11:32	build(config): add retry backoff to client
+045255	2025-08-30T18:27:10	ci(build): bound queue growth
