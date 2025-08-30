@@ -1,1 +1,1 @@
-045210	2025-08-29T20:56:44	perf(store): verify checksum before write
+045211	2025-08-30T09:02:26	fix(api): add schema version field
