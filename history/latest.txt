@@ -1,1 +1,1 @@
-045215	2025-08-30T09:57:54	test(config): add regression test for parser
+045216	2025-08-30T10:12:17	test(config): shorten critical section
