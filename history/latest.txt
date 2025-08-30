@@ -1,1 +1,1 @@
-045228	2025-08-30T12:07:14	style(cli): add bench for sort path
+045229	2025-08-30T12:20:31	style(ui): simplify state machine
