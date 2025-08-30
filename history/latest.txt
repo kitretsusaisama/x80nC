@@ -1,1 +1,1 @@
-045216	2025-08-30T10:12:17	test(config): shorten critical section
+045217	2025-08-30T10:24:39	perf(store): fix race in init order
