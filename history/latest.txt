@@ -1,1 +1,1 @@
-045256	2025-08-30T18:33:20	refactor(api): clean up unused imports
+045257	2025-08-30T18:50:36	fix(docs): add compat shim
