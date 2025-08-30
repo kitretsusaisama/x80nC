@@ -1,0 +1,3 @@
+2025-08-30T10:37:58 docs(build)
+docs(build): split loader from parser
+synthetic commit 45220/60000
