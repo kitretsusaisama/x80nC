@@ -1,1 +1,1 @@
-045223	2025-08-30T11:25:31	docs(docs): make shutdown idempotent
+045224	2025-08-30T11:26:17	docs(docs): drop deprecated option alias
