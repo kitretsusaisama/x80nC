@@ -1,1 +1,1 @@
-045251	2025-08-30T17:23:36	refactor(docs): add compat shim
+045252	2025-08-30T17:31:26	ci(deps): add timeout to outbound call
