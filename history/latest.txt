@@ -1,1 +1,1 @@
-045250	2025-08-30T17:03:34	fix(config): document migration steps
+045251	2025-08-30T17:23:36	refactor(docs): add compat shim
