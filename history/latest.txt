@@ -1,1 +1,1 @@
-045222	2025-08-30T11:02:48	refactor(build): pin dependency range
+045223	2025-08-30T11:25:31	docs(docs): make shutdown idempotent
