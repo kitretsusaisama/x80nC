@@ -1,1 +1,1 @@
-045217	2025-08-30T10:24:39	perf(store): fix race in init order
+045218	2025-08-30T10:27:09	docs(config): fix incorrect default
