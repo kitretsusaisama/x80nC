@@ -1,1 +1,1 @@
-045260	2025-08-31T13:20:00	ci(docs): fix race in init order
+045261	2025-08-31T14:32:53	perf(runtime): surface parse errors early
