@@ -1,1 +1,1 @@
-045257	2025-08-30T18:50:36	fix(docs): add compat shim
+045258	2025-08-31T10:05:58	docs(deps): fix race in init order
