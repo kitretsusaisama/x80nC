@@ -1,1 +1,1 @@
-045262	2025-08-31T18:10:43	perf(deps): simplify state machine
+045263	2025-08-31T20:51:01	build(ui): add missing null check
