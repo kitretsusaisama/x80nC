@@ -1,1 +1,1 @@
-045267	2025-09-01T17:22:20	docs(deps): tighten input validation
+045268	2025-09-01T20:06:38	build(docs): reduce allocation in hot loop
