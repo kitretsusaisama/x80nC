@@ -1,1 +1,1 @@
-045263	2025-08-31T20:51:01	build(ui): add missing null check
+045264	2025-09-01T10:27:11	style(deps): make shutdown idempotent
