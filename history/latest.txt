@@ -1,1 +1,1 @@
-045279	2025-09-02T14:51:25	perf(docs): remove dead branch
+045280	2025-09-02T15:19:55	style(config): fix race in init order
