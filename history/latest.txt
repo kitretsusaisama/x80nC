@@ -1,1 +1,1 @@
-045281	2025-09-02T15:46:36	perf(cli): move constants to module
+045282	2025-09-02T16:03:38	refactor(deps): add regression test for parser
