@@ -1,1 +1,1 @@
-045275	2025-09-02T13:45:34	fix(store): surface parse errors early
+045276	2025-09-02T14:11:19	chore(docs): add missing null check
