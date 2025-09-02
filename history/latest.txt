@@ -1,1 +1,1 @@
-045280	2025-09-02T15:19:55	style(config): fix race in init order
+045281	2025-09-02T15:46:36	perf(cli): move constants to module
