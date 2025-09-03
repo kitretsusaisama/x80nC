@@ -1,1 +1,1 @@
-045289	2025-09-02T17:49:33	fix(runtime): add bench for sort path
+045290	2025-09-03T09:59:07	feat(docs): surface parse errors early
