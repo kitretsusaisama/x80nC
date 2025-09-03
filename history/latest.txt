@@ -1,1 +1,1 @@
-045294	2025-09-03T15:04:28	docs(build): normalise unicode input
+045295	2025-09-03T15:52:59	fix(build): replace magic number with constant
