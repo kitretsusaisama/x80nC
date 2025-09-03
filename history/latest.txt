@@ -1,1 +1,1 @@
-045298	2025-09-03T18:03:54	docs(api): make shutdown idempotent
+045299	2025-09-03T19:47:01	chore(api): verify checksum before write
