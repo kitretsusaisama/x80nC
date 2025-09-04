@@ -1,1 +1,1 @@
-045302	2025-09-04T16:38:32	perf(api): simplify state machine
+045303	2025-09-04T18:59:17	ci(core): align naming with spec
