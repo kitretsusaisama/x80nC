@@ -1,1 +1,1 @@
-045301	2025-09-04T13:06:26	feat(docs): document error codes
+045302	2025-09-04T16:38:32	perf(api): simplify state machine
