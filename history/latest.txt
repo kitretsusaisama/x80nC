@@ -1,1 +1,1 @@
-045367	2025-09-05T16:39:33	feat(api): avoid double close
+045368	2025-09-05T16:44:26	fix(docs): document error codes
