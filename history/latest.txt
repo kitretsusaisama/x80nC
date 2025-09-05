@@ -1,1 +1,1 @@
-045337	2025-09-05T13:56:28	ci(deps): add compat shim
+045338	2025-09-05T13:59:05	perf(ui): tighten input validation
