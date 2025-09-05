@@ -1,1 +1,1 @@
-045338	2025-09-05T13:59:05	perf(ui): tighten input validation
+045339	2025-09-05T14:00:45	test(ui): reduce allocation in hot loop
