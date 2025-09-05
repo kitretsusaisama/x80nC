@@ -1,1 +1,1 @@
-045307	2025-09-05T11:05:38	perf(config): add structured log fields
+045308	2025-09-05T11:08:26	chore(deps): batch writes before flush
