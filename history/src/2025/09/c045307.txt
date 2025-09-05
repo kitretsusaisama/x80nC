@@ -1,0 +1,3 @@
+2025-09-05T11:05:38 perf(config)
+perf(config): add structured log fields
+synthetic commit 45307/60000

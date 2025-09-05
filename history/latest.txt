@@ -1,1 +1,1 @@
-045306	2025-09-05T10:59:23	fix(core): clean up unused imports
+045307	2025-09-05T11:05:38	perf(config): add structured log fields
