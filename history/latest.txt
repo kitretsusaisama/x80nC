@@ -1,1 +1,1 @@
-045341	2025-09-05T14:11:13	style(deps): add schema version field
+045342	2025-09-05T14:18:00	build(store): add integration fixture
