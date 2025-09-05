@@ -1,1 +1,1 @@
-045311	2025-09-05T11:29:39	style(deps): fix incorrect default
+045312	2025-09-05T11:36:57	fix(runtime): add schema version field
