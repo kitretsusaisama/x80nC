@@ -1,1 +1,1 @@
-045347	2025-09-05T15:00:05	chore(runtime): add guard for stale cursor
+045348	2025-09-05T15:05:12	chore(config): batch writes before flush
