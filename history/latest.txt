@@ -1,1 +1,1 @@
-045370	2025-09-05T17:01:50	fix(runtime): guard against empty payload
+045371	2025-09-05T17:04:51	style(runtime): extract shared serializer
