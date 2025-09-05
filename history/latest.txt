@@ -1,1 +1,1 @@
-045330	2025-09-05T13:20:52	refactor(api): stabilise ordering of results
+045331	2025-09-05T13:24:50	perf(core): surface parse errors early
