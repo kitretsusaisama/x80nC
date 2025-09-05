@@ -1,1 +1,1 @@
-045379	2025-09-05T17:51:18	feat(store): batch writes before flush
+045380	2025-09-05T17:58:47	perf(config): add integration fixture
