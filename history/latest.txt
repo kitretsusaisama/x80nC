@@ -1,1 +1,1 @@
-045340	2025-09-05T14:05:54	build(config): add guard for stale cursor
+045341	2025-09-05T14:11:13	style(deps): add schema version field
