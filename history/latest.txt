@@ -1,1 +1,1 @@
-045375	2025-09-05T17:31:16	chore(core): collapse duplicate helpers
+045376	2025-09-05T17:38:53	build(deps): make shutdown idempotent
