@@ -1,1 +1,1 @@
-045334	2025-09-05T13:42:55	fix(store): fix off-by-one in pagination
+045335	2025-09-05T13:51:31	feat(deps): split loader from parser
