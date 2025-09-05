@@ -1,1 +1,1 @@
-045326	2025-09-05T12:58:37	perf(runtime): fix off-by-one in pagination
+045327	2025-09-05T13:07:53	feat(build): add missing null check
