@@ -1,1 +1,1 @@
-045359	2025-09-05T16:03:03	docs(deps): simplify state machine
+045360	2025-09-05T16:05:01	perf(cli): add integration fixture
