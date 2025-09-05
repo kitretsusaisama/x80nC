@@ -1,1 +1,1 @@
-045346	2025-09-05T14:50:34	feat(docs): add guard for stale cursor
+045347	2025-09-05T15:00:05	chore(runtime): add guard for stale cursor
