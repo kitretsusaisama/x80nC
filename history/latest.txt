@@ -1,1 +1,1 @@
-045354	2025-09-05T15:37:49	chore(cli): shorten critical section
+045355	2025-09-05T15:41:24	refactor(deps): verify checksum before write
