@@ -1,1 +1,1 @@
-045386	2025-09-05T18:39:26	style(runtime): make shutdown idempotent
+045387	2025-09-05T18:43:03	feat(deps): add integration fixture
