@@ -1,1 +1,1 @@
-045382	2025-09-05T18:13:35	refactor(runtime): add guard for stale cursor
+045383	2025-09-05T18:18:42	chore(config): add regression test for parser
