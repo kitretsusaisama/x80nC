@@ -1,1 +1,1 @@
-045380	2025-09-05T17:58:47	perf(config): add integration fixture
+045381	2025-09-05T18:08:10	test(runtime): extract shared serializer
