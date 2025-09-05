@@ -1,1 +1,1 @@
-045374	2025-09-05T17:23:20	fix(ui): add schema version field
+045375	2025-09-05T17:31:16	chore(core): collapse duplicate helpers
