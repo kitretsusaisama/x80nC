@@ -1,1 +1,1 @@
-045369	2025-09-05T16:53:45	style(store): make shutdown idempotent
+045370	2025-09-05T17:01:50	fix(runtime): guard against empty payload
