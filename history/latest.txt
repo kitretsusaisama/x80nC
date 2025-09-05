@@ -1,1 +1,1 @@
-045356	2025-09-05T15:48:54	chore(ui): extract shared serializer
+045357	2025-09-05T15:50:18	refactor(store): bound queue growth
