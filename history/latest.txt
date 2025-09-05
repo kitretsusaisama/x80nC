@@ -1,1 +1,1 @@
-045332	2025-09-05T13:32:11	ci(docs): add compat shim
+045333	2025-09-05T13:36:39	style(api): make shutdown idempotent
