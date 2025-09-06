@@ -1,1 +1,1 @@
-045404	2025-09-06T15:25:16	fix(runtime): fix race in init order
+045405	2025-09-06T15:53:26	build(core): surface parse errors early
