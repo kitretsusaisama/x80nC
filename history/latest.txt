@@ -1,1 +1,1 @@
-045409	2025-09-06T17:31:52	fix(config): fix race in init order
+045410	2025-09-06T17:37:16	chore(config): normalise unicode input
