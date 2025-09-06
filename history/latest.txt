@@ -1,1 +1,1 @@
-045414	2025-09-06T19:28:54	fix(docs): extract shared serializer
+045415	2025-09-06T19:45:21	chore(runtime): batch writes before flush
