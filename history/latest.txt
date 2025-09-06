@@ -1,1 +1,1 @@
-045397	2025-09-06T12:00:42	refactor(store): add structured log fields
+045398	2025-09-06T12:22:19	refactor(cli): split loader from parser
