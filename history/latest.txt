@@ -1,1 +1,1 @@
-045390	2025-09-06T09:22:59	build(cli): split loader from parser
+045391	2025-09-06T10:00:34	build(cli): drop deprecated option alias
