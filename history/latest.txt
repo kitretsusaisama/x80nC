@@ -1,1 +1,1 @@
-045437	2025-09-07T13:10:33	refactor(ui): shorten critical section
+045438	2025-09-07T13:19:22	test(cli): add integration fixture
