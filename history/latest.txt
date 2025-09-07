@@ -1,1 +1,1 @@
-045481	2025-09-07T19:14:27	docs(store): reduce allocation in hot loop
+045482	2025-09-07T19:18:51	fix(docs): add missing null check
