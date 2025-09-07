@@ -1,1 +1,1 @@
-045467	2025-09-07T17:16:35	perf(runtime): verify checksum before write
+045468	2025-09-07T17:25:06	docs(runtime): drop deprecated option alias
