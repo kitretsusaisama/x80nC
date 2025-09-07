@@ -1,1 +1,1 @@
-045472	2025-09-07T17:56:35	perf(store): shorten critical section
+045473	2025-09-07T17:58:21	chore(runtime): add bench for sort path
