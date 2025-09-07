@@ -1,1 +1,1 @@
-045450	2025-09-07T14:42:46	docs(store): avoid double close
+045451	2025-09-07T14:46:16	docs(runtime): replace magic number with constant
