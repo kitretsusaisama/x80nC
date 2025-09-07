@@ -1,1 +1,1 @@
-045446	2025-09-07T13:58:35	fix(ui): add structured log fields
+045447	2025-09-07T14:10:38	ci(docs): guard against empty payload
