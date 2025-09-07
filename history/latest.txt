@@ -1,1 +1,1 @@
-045447	2025-09-07T14:10:38	ci(docs): guard against empty payload
+045448	2025-09-07T14:17:31	chore(config): split loader from parser
