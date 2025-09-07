@@ -1,1 +1,1 @@
-045476	2025-09-07T18:26:04	build(api): move constants to module
+045477	2025-09-07T18:40:24	feat(docs): document error codes
