@@ -1,1 +1,1 @@
-045464	2025-09-07T16:58:52	perf(store): batch writes before flush
+045465	2025-09-07T17:00:54	refactor(core): shorten critical section
