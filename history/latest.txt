@@ -1,1 +1,1 @@
-045465	2025-09-07T17:00:54	refactor(core): shorten critical section
+045466	2025-09-07T17:08:34	feat(build): add regression test for parser
