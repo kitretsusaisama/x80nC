@@ -1,1 +1,1 @@
-045433	2025-09-07T12:44:16	fix(runtime): add schema version field
+045434	2025-09-07T12:55:37	docs(store): guard against empty payload
