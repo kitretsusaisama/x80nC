@@ -1,1 +1,1 @@
-045451	2025-09-07T14:46:16	docs(runtime): replace magic number with constant
+045452	2025-09-07T14:59:51	fix(deps): batch writes before flush
