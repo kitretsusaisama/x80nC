@@ -1,1 +1,1 @@
-045474	2025-09-07T18:03:41	feat(api): move constants to module
+045475	2025-09-07T18:13:39	style(build): align naming with spec
