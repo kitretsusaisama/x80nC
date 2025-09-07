@@ -1,1 +1,1 @@
-045466	2025-09-07T17:08:34	feat(build): add regression test for parser
+045467	2025-09-07T17:16:35	perf(runtime): verify checksum before write
