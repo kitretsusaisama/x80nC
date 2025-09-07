@@ -1,1 +1,1 @@
-045482	2025-09-07T19:18:51	fix(docs): add missing null check
+045483	2025-09-07T19:20:29	test(store): add structured log fields
