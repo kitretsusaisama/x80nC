@@ -1,1 +1,1 @@
-045436	2025-09-07T13:08:40	refactor(build): stabilise ordering of results
+045437	2025-09-07T13:10:33	refactor(ui): shorten critical section
