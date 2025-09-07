@@ -1,1 +1,1 @@
-045470	2025-09-07T17:43:10	fix(ui): clean up unused imports
+045471	2025-09-07T17:49:05	fix(docs): guard against empty payload
