@@ -1,1 +1,1 @@
-045422	2025-09-07T11:37:32	build(deps): fix incorrect default
+045423	2025-09-07T11:47:34	style(config): add regression test for parser
