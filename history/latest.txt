@@ -1,1 +1,1 @@
-045428	2025-09-07T12:06:53	ci(api): add structured log fields
+045429	2025-09-07T12:14:17	fix(ui): add missing null check
