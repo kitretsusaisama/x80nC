@@ -1,1 +1,1 @@
-045460	2025-09-07T16:15:33	fix(core): clean up unused imports
+045461	2025-09-07T16:26:07	feat(deps): document migration steps
