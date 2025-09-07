@@ -1,1 +1,1 @@
-045453	2025-09-07T15:06:03	refactor(ui): stabilise ordering of results
+045454	2025-09-07T15:11:36	ci(store): pin dependency range
