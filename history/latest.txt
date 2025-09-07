@@ -1,1 +1,1 @@
-045423	2025-09-07T11:47:34	style(config): add regression test for parser
+045424	2025-09-07T11:48:52	ci(deps): surface parse errors early
