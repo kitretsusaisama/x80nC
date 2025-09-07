@@ -1,1 +1,1 @@
-045456	2025-09-07T15:32:57	perf(core): shorten critical section
+045457	2025-09-07T15:47:51	ci(config): simplify state machine
