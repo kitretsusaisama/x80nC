@@ -1,1 +1,1 @@
-045434	2025-09-07T12:55:37	docs(store): guard against empty payload
+045435	2025-09-07T13:03:16	refactor(store): shorten critical section
