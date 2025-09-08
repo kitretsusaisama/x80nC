@@ -1,1 +1,1 @@
-045499	2025-09-08T14:11:08	fix(store): add compat shim
+045500	2025-09-08T14:54:23	perf(deps): make shutdown idempotent
