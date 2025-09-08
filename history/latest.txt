@@ -1,1 +1,1 @@
-045513	2025-09-08T21:30:55	refactor(core): add timeout to outbound call
+045514	2025-09-08T22:06:01	fix(config): add timeout to outbound call
