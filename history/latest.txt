@@ -1,1 +1,1 @@
-045514	2025-09-08T22:06:01	fix(config): add timeout to outbound call
+045515	2025-09-08T22:09:24	fix(runtime): reduce allocation in hot loop
