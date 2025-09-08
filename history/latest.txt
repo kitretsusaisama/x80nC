@@ -1,1 +1,1 @@
-045494	2025-09-08T11:07:18	fix(config): add compat shim
+045495	2025-09-08T11:53:45	feat(runtime): surface parse errors early
