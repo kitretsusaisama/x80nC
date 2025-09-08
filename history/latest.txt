@@ -1,1 +1,1 @@
-045503	2025-09-08T16:15:30	docs(ui): tighten input validation
+045504	2025-09-08T17:07:34	style(deps): add compat shim
