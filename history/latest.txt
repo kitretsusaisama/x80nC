@@ -1,1 +1,1 @@
-045501	2025-09-08T15:18:28	test(core): fix off-by-one in pagination
+045502	2025-09-08T15:49:36	perf(core): collapse duplicate helpers
