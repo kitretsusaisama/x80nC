@@ -1,1 +1,1 @@
-045495	2025-09-08T11:53:45	feat(runtime): surface parse errors early
+045496	2025-09-08T12:13:08	refactor(config): add structured log fields
