@@ -1,1 +1,1 @@
-045516	2025-09-08T22:19:49	feat(core): document migration steps
+045517	2025-09-08T22:55:13	fix(api): add schema version field
