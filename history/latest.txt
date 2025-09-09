@@ -1,1 +1,1 @@
-045531	2025-09-09T15:49:17	ci(ui): extract shared serializer
+045532	2025-09-09T16:01:14	feat(build): verify checksum before write
