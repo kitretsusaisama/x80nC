@@ -1,1 +1,1 @@
-045517	2025-09-08T22:55:13	fix(api): add schema version field
+045518	2025-09-09T11:40:46	chore(cli): guard against empty payload
