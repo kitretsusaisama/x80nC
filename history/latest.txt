@@ -1,1 +1,1 @@
-045533	2025-09-09T16:15:55	style(ui): simplify state machine
+045534	2025-09-09T16:21:32	ci(core): add timeout to outbound call
