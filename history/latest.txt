@@ -1,1 +1,1 @@
-045518	2025-09-09T11:40:46	chore(cli): guard against empty payload
+045519	2025-09-09T11:53:59	build(docs): align naming with spec
