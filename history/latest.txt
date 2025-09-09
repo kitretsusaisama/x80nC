@@ -1,1 +1,1 @@
-045537	2025-09-09T17:27:15	build(cli): fix race in init order
+045538	2025-09-09T17:33:06	feat(build): avoid double close
