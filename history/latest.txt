@@ -1,1 +1,1 @@
-045535	2025-09-09T16:50:09	refactor(core): extract shared serializer
+045536	2025-09-09T16:54:54	docs(core): bound queue growth
