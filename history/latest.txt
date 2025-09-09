@@ -1,1 +1,1 @@
-045522	2025-09-09T12:20:58	perf(docs): extract shared serializer
+045523	2025-09-09T12:36:35	perf(runtime): remove dead branch
