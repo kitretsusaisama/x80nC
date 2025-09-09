@@ -1,1 +1,1 @@
-045521	2025-09-09T12:15:27	refactor(ui): fix race in init order
+045522	2025-09-09T12:20:58	perf(docs): extract shared serializer
