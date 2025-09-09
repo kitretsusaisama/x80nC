@@ -1,1 +1,1 @@
-045530	2025-09-09T15:28:35	ci(config): clean up unused imports
+045531	2025-09-09T15:49:17	ci(ui): extract shared serializer
