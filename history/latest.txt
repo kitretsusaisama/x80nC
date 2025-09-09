@@ -1,1 +1,1 @@
-045520	2025-09-09T11:54:44	refactor(runtime): align naming with spec
+045521	2025-09-09T12:15:27	refactor(ui): fix race in init order
