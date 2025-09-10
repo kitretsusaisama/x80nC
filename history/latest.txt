@@ -1,1 +1,1 @@
-045569	2025-09-10T14:56:07	chore(cli): normalise unicode input
+045570	2025-09-10T15:11:39	docs(runtime): add compat shim
