@@ -1,1 +1,1 @@
-045571	2025-09-10T15:27:14	ci(docs): add bench for sort path
+045572	2025-09-10T15:45:01	feat(config): pin dependency range
