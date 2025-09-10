@@ -1,1 +1,1 @@
-045562	2025-09-10T13:29:26	perf(core): add regression test for parser
+045563	2025-09-10T13:38:54	fix(core): document error codes
