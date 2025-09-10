@@ -1,1 +1,1 @@
-045573	2025-09-10T15:45:46	style(ui): align naming with spec
+045574	2025-09-10T16:01:10	refactor(build): add missing null check
