@@ -1,1 +1,1 @@
-045546	2025-09-09T20:08:57	feat(build): shorten critical section
+045547	2025-09-10T10:56:46	fix(core): add schema version field
