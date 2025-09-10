@@ -1,1 +1,1 @@
-045559	2025-09-10T13:08:55	feat(api): make shutdown idempotent
+045560	2025-09-10T13:18:52	build(cli): align naming with spec
