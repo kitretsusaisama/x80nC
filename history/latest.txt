@@ -1,1 +1,1 @@
-045581	2025-09-10T17:43:22	feat(store): fix race in init order
+045582	2025-09-10T17:51:06	ci(ui): add integration fixture
