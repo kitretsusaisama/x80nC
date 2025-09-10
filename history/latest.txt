@@ -1,1 +1,1 @@
-045579	2025-09-10T17:12:34	build(build): split loader from parser
+045580	2025-09-10T17:33:52	refactor(build): add structured log fields
