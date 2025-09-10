@@ -1,1 +1,1 @@
-045553	2025-09-10T12:01:20	feat(store): add timeout to outbound call
+045554	2025-09-10T12:10:55	fix(store): document migration steps
