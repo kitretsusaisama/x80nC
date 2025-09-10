@@ -1,1 +1,1 @@
-045563	2025-09-10T13:38:54	fix(core): document error codes
+045564	2025-09-10T13:42:43	build(deps): add compat shim
