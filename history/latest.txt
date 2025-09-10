@@ -1,1 +1,1 @@
-045561	2025-09-10T13:21:09	chore(core): collapse duplicate helpers
+045562	2025-09-10T13:29:26	perf(core): add regression test for parser
