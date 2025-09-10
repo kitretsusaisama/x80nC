@@ -1,1 +1,1 @@
-045568	2025-09-10T14:43:49	fix(deps): fix incorrect default
+045569	2025-09-10T14:56:07	chore(cli): normalise unicode input
