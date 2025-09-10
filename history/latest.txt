@@ -1,1 +1,1 @@
-045567	2025-09-10T14:27:39	docs(core): shorten critical section
+045568	2025-09-10T14:43:49	fix(deps): fix incorrect default
