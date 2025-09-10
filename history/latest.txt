@@ -1,1 +1,1 @@
-045580	2025-09-10T17:33:52	refactor(build): add structured log fields
+045581	2025-09-10T17:43:22	feat(store): fix race in init order
