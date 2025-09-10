@@ -1,1 +1,1 @@
-045585	2025-09-10T18:23:48	style(docs): bound queue growth
+045586	2025-09-10T18:45:29	docs(cli): add regression test for parser
