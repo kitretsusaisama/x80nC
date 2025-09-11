@@ -1,1 +1,1 @@
-045589	2025-09-10T19:00:06	style(runtime): cache resolved config
+045590	2025-09-11T09:09:24	build(cli): reduce allocation in hot loop
