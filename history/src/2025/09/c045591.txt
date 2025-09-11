@@ -1,0 +1,3 @@
+2025-09-11T10:13:14 refactor(cli)
+refactor(cli): add missing null check
+synthetic commit 45591/60000
