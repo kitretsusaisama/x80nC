@@ -1,1 +1,1 @@
-045629	2025-09-12T14:00:54	ci(build): avoid double close
+045630	2025-09-12T14:04:43	perf(docs): make shutdown idempotent
