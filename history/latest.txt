@@ -1,1 +1,1 @@
-045607	2025-09-12T11:24:55	style(deps): add schema version field
+045608	2025-09-12T11:26:37	test(docs): fix incorrect default
