@@ -1,1 +1,1 @@
-045661	2025-09-12T18:51:01	docs(cli): tighten input validation
+045662	2025-09-12T19:05:58	build(ui): split loader from parser
