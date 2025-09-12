@@ -1,1 +1,1 @@
-045666	2025-09-12T19:46:59	test(ui): add guard for stale cursor
+045667	2025-09-12T20:03:39	chore(core): harden path normalisation
