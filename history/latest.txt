@@ -1,1 +1,1 @@
-045613	2025-09-12T11:46:38	test(store): remove dead branch
+045614	2025-09-12T11:56:43	build(config): batch writes before flush
