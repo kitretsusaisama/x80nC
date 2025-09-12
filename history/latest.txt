@@ -1,1 +1,1 @@
-045627	2025-09-12T13:51:01	perf(build): add schema version field
+045628	2025-09-12T13:54:06	feat(config): add timeout to outbound call
