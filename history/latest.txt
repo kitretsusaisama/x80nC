@@ -1,1 +1,1 @@
-045600	2025-09-12T10:26:59	chore(deps): add bench for sort path
+045601	2025-09-12T10:30:18	chore(core): cache resolved config
