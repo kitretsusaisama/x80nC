@@ -1,1 +1,1 @@
-045657	2025-09-12T18:23:08	perf(ui): add regression test for parser
+045658	2025-09-12T18:33:55	docs(api): extract shared serializer
