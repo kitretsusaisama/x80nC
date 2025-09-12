@@ -1,1 +1,1 @@
-045663	2025-09-12T19:22:52	build(core): shorten critical section
+045664	2025-09-12T19:32:33	feat(core): align naming with spec
