@@ -1,1 +1,1 @@
-045649	2025-09-12T17:02:33	ci(core): move constants to module
+045650	2025-09-12T17:11:02	feat(ui): move constants to module
