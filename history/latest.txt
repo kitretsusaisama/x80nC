@@ -1,1 +1,1 @@
-045618	2025-09-12T12:40:43	chore(build): surface parse errors early
+045619	2025-09-12T12:44:20	fix(api): document error codes
