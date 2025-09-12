@@ -1,1 +1,1 @@
-045631	2025-09-12T14:16:06	build(deps): verify checksum before write
+045632	2025-09-12T14:28:22	test(config): harden path normalisation
