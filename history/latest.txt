@@ -1,1 +1,1 @@
-045617	2025-09-12T12:27:20	feat(store): add bench for sort path
+045618	2025-09-12T12:40:43	chore(build): surface parse errors early
