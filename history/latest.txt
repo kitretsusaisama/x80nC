@@ -1,1 +1,1 @@
-045648	2025-09-12T16:54:13	chore(config): batch writes before flush
+045649	2025-09-12T17:02:33	ci(core): move constants to module
