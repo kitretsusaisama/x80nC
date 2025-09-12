@@ -1,1 +1,1 @@
-045633	2025-09-12T14:31:10	build(build): normalise unicode input
+045634	2025-09-12T14:39:51	ci(docs): move constants to module
