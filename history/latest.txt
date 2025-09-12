@@ -1,1 +1,1 @@
-045656	2025-09-12T18:06:25	style(ui): align naming with spec
+045657	2025-09-12T18:23:08	perf(ui): add regression test for parser
