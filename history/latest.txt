@@ -1,1 +1,1 @@
-045640	2025-09-12T15:46:38	feat(build): document migration steps
+045641	2025-09-12T15:56:35	ci(runtime): verify checksum before write
