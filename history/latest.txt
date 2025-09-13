@@ -1,1 +1,1 @@
-045705	2025-09-13T17:28:08	build(docs): guard against empty payload
+045706	2025-09-13T17:35:44	fix(docs): make shutdown idempotent
