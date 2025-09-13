@@ -1,1 +1,1 @@
-045679	2025-09-13T14:06:11	style(store): add retry backoff to client
+045680	2025-09-13T14:15:50	style(ui): guard against empty payload
