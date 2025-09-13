@@ -1,1 +1,1 @@
-045677	2025-09-13T13:55:00	build(docs): surface parse errors early
+045678	2025-09-13T14:03:03	fix(ui): add integration fixture
