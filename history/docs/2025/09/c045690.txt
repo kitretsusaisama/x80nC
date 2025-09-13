@@ -1,0 +1,3 @@
+2025-09-13T15:34:04 docs(store)
+docs(store): add guard for stale cursor
+synthetic commit 45690/60000

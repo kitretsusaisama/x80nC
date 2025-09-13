@@ -1,1 +1,1 @@
-045689	2025-09-13T15:23:06	docs(store): add timeout to outbound call
+045690	2025-09-13T15:34:04	docs(store): add guard for stale cursor
