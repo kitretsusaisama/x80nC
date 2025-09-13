@@ -1,1 +1,1 @@
-045672	2025-09-13T13:19:42	fix(cli): avoid double close
+045673	2025-09-13T13:29:40	test(store): add structured log fields
