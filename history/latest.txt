@@ -1,1 +1,1 @@
-045712	2025-09-13T18:02:59	docs(core): make shutdown idempotent
+045713	2025-09-13T18:06:22	test(cli): add integration fixture
