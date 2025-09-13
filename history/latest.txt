@@ -1,1 +1,1 @@
-045680	2025-09-13T14:15:50	style(ui): guard against empty payload
+045681	2025-09-13T14:27:42	perf(docs): document error codes
