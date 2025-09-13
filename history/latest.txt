@@ -1,1 +1,1 @@
-045703	2025-09-13T17:07:44	build(build): add schema version field
+045704	2025-09-13T17:15:55	style(docs): simplify state machine
