@@ -1,1 +1,1 @@
-045708	2025-09-13T17:45:59	docs(api): add structured log fields
+045709	2025-09-13T17:49:52	test(runtime): drop deprecated option alias
