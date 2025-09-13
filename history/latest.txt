@@ -1,1 +1,1 @@
-045710	2025-09-13T17:56:35	docs(cli): split loader from parser
+045711	2025-09-13T17:58:36	test(cli): document migration steps
