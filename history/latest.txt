@@ -1,1 +1,1 @@
-045688	2025-09-13T15:16:49	fix(core): align naming with spec
+045689	2025-09-13T15:23:06	docs(store): add timeout to outbound call
