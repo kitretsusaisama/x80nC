@@ -1,1 +1,1 @@
-045707	2025-09-13T17:40:33	chore(config): batch writes before flush
+045708	2025-09-13T17:45:59	docs(api): add structured log fields
