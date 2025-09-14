@@ -1,1 +1,1 @@
-045722	2025-09-13T19:13:47	test(build): fix incorrect default
+045723	2025-09-14T09:00:07	feat(config): add retry backoff to client
