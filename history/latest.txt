@@ -1,1 +1,1 @@
-045730	2025-09-15T11:42:00	test(cli): add integration fixture
+045731	2025-09-15T12:34:44	build(api): drop deprecated option alias
