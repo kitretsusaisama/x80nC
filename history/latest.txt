@@ -1,1 +1,1 @@
-045735	2025-09-15T15:20:54	ci(build): bound queue growth
+045736	2025-09-15T16:40:12	fix(runtime): document error codes
