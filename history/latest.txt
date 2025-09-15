@@ -1,1 +1,1 @@
-045729	2025-09-15T11:29:43	refactor(store): split loader from parser
+045730	2025-09-15T11:42:00	test(cli): add integration fixture
