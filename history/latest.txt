@@ -1,1 +1,1 @@
-045743	2025-09-16T14:19:08	feat(docs): cache resolved config
+045744	2025-09-16T15:16:19	test(config): bound queue growth
