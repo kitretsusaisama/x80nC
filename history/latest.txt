@@ -1,1 +1,1 @@
-045745	2025-09-16T16:17:41	refactor(deps): avoid double close
+045746	2025-09-16T16:36:55	perf(store): add schema version field
