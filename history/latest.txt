@@ -1,1 +1,1 @@
-045791	2025-09-17T15:25:14	test(build): bound queue growth
+045792	2025-09-17T15:33:18	refactor(store): shorten critical section
