@@ -1,1 +1,1 @@
-045801	2025-09-17T17:09:51	docs(ui): simplify state machine
+045802	2025-09-17T17:23:08	style(ui): bound queue growth
