@@ -1,1 +1,1 @@
-045807	2025-09-17T18:33:54	refactor(build): tighten input validation
+045808	2025-09-17T18:55:58	style(config): harden path normalisation
