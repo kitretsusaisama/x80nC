@@ -1,1 +1,1 @@
-045802	2025-09-17T17:23:08	style(ui): bound queue growth
+045803	2025-09-17T17:32:35	perf(ui): normalise unicode input
