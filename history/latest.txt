@@ -1,1 +1,1 @@
-045767	2025-09-17T11:10:11	refactor(core): extract shared serializer
+045768	2025-09-17T11:23:06	feat(deps): surface parse errors early
