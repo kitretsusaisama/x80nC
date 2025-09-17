@@ -1,1 +1,1 @@
-045792	2025-09-17T15:33:18	refactor(store): shorten critical section
+045793	2025-09-17T15:37:14	style(store): add structured log fields
