@@ -1,1 +1,1 @@
-045769	2025-09-17T11:35:06	test(cli): extract shared serializer
+045770	2025-09-17T11:43:21	chore(ui): add compat shim
