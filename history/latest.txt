@@ -1,1 +1,1 @@
-045765	2025-09-17T10:43:38	fix(build): add guard for stale cursor
+045766	2025-09-17T11:03:59	test(core): avoid double close
