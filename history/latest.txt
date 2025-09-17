@@ -1,1 +1,1 @@
-045761	2025-09-17T10:10:49	perf(store): shorten critical section
+045762	2025-09-17T10:16:47	ci(cli): verify checksum before write
