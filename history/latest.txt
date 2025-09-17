@@ -1,1 +1,1 @@
-045781	2025-09-17T13:21:50	feat(deps): harden path normalisation
+045782	2025-09-17T13:36:20	perf(build): document error codes
