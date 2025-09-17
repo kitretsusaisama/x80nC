@@ -1,1 +1,1 @@
-045778	2025-09-17T13:00:42	test(config): extract shared serializer
+045779	2025-09-17T13:01:49	style(cli): cache resolved config
