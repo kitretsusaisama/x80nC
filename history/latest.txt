@@ -1,1 +1,1 @@
-045770	2025-09-17T11:43:21	chore(ui): add compat shim
+045771	2025-09-17T11:48:47	chore(config): add missing null check
