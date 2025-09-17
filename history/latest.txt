@@ -1,1 +1,1 @@
-045805	2025-09-17T18:09:24	docs(docs): fix incorrect default
+045806	2025-09-17T18:13:23	build(runtime): make shutdown idempotent
