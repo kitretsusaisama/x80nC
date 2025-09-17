@@ -1,1 +1,1 @@
-045768	2025-09-17T11:23:06	feat(deps): surface parse errors early
+045769	2025-09-17T11:35:06	test(cli): extract shared serializer
