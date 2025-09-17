@@ -1,1 +1,1 @@
-045785	2025-09-17T14:14:13	docs(api): normalise unicode input
+045786	2025-09-17T14:22:03	feat(runtime): add guard for stale cursor
