@@ -1,1 +1,1 @@
-045756	2025-09-16T22:46:08	perf(api): simplify state machine
+045757	2025-09-17T09:12:57	perf(ui): collapse duplicate helpers
