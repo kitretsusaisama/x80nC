@@ -1,1 +1,1 @@
-045788	2025-09-17T14:49:14	test(deps): split loader from parser
+045789	2025-09-17T14:57:43	ci(ui): cache resolved config
