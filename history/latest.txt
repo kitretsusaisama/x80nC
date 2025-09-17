@@ -1,1 +1,1 @@
-045795	2025-09-17T15:50:06	docs(ui): fix incorrect default
+045796	2025-09-17T16:03:43	ci(docs): harden path normalisation
