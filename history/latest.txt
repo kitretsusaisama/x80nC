@@ -1,1 +1,1 @@
-045782	2025-09-17T13:36:20	perf(build): document error codes
+045783	2025-09-17T13:51:44	refactor(build): tighten input validation
