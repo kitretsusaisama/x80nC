@@ -1,1 +1,1 @@
-045803	2025-09-17T17:32:35	perf(ui): normalise unicode input
+045804	2025-09-17T17:54:39	ci(runtime): replace magic number with constant
