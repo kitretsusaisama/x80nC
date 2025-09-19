@@ -1,1 +1,1 @@
-045818	2025-09-19T13:58:26	chore(build): document error codes
+045819	2025-09-19T15:16:08	ci(build): batch writes before flush
