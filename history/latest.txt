@@ -1,1 +1,1 @@
-045825	2025-09-20T13:19:09	ci(build): reduce allocation in hot loop
+045826	2025-09-20T13:43:58	fix(store): add structured log fields
