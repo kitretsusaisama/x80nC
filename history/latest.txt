@@ -1,1 +1,1 @@
-045864	2025-09-20T22:15:46	style(store): stabilise ordering of results
+045865	2025-09-20T22:36:24	feat(runtime): shorten critical section
