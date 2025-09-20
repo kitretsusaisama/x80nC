@@ -1,1 +1,1 @@
-045859	2025-09-20T20:55:06	feat(docs): fix race in init order
+045860	2025-09-20T21:17:58	ci(config): reduce allocation in hot loop
