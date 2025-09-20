@@ -1,1 +1,1 @@
-045834	2025-09-20T16:14:31	fix(ui): fix incorrect default
+045835	2025-09-20T16:22:42	style(api): add structured log fields
