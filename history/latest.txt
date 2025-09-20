@@ -1,1 +1,1 @@
-045840	2025-09-20T17:26:35	docs(build): add regression test for parser
+045841	2025-09-20T17:32:39	fix(build): make shutdown idempotent
