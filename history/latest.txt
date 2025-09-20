@@ -1,1 +1,1 @@
-045838	2025-09-20T16:49:35	feat(deps): fix race in init order
+045839	2025-09-20T17:09:37	chore(runtime): reduce allocation in hot loop
