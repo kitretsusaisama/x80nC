@@ -1,1 +1,1 @@
-045844	2025-09-20T18:06:02	build(core): move constants to module
+045845	2025-09-20T18:18:03	build(api): replace magic number with constant
