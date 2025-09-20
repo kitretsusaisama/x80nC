@@ -1,1 +1,1 @@
-045824	2025-09-20T12:56:11	refactor(runtime): avoid double close
+045825	2025-09-20T13:19:09	ci(build): reduce allocation in hot loop
