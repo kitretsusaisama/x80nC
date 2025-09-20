@@ -1,1 +1,1 @@
-045833	2025-09-20T15:54:54	style(store): extract shared serializer
+045834	2025-09-20T16:14:31	fix(ui): fix incorrect default
