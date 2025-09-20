@@ -1,1 +1,1 @@
-045829	2025-09-20T14:41:44	fix(runtime): add integration fixture
+045830	2025-09-20T15:07:05	test(runtime): surface parse errors early
