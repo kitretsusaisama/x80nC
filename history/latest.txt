@@ -1,1 +1,1 @@
-045860	2025-09-20T21:17:58	ci(config): reduce allocation in hot loop
+045861	2025-09-20T21:40:04	refactor(config): normalise unicode input
