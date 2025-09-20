@@ -1,1 +1,1 @@
-045849	2025-09-20T19:18:41	feat(ui): stabilise ordering of results
+045850	2025-09-20T19:34:06	build(store): add retry backoff to client
