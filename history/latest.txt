@@ -1,1 +1,1 @@
-045861	2025-09-20T21:40:04	refactor(config): normalise unicode input
+045862	2025-09-20T21:48:22	fix(deps): tighten input validation
