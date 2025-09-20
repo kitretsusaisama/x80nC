@@ -1,1 +1,1 @@
-045865	2025-09-20T22:36:24	feat(runtime): shorten critical section
+045866	2025-09-20T22:42:15	chore(ui): fix race in init order
