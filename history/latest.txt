@@ -1,1 +1,1 @@
-045853	2025-09-20T19:56:35	refactor(config): normalise unicode input
+045854	2025-09-20T20:11:52	perf(store): add guard for stale cursor
