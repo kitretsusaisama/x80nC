@@ -1,1 +1,1 @@
-045845	2025-09-20T18:18:03	build(api): replace magic number with constant
+045846	2025-09-20T18:29:39	docs(core): simplify state machine
