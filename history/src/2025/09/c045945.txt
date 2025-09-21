@@ -1,0 +1,3 @@
+2025-09-21T19:05:55 refactor(config)
+refactor(config): fix race in init order
+synthetic commit 45945/60000

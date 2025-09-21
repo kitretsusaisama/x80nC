@@ -1,1 +1,1 @@
-045944	2025-09-21T19:04:10	ci(docs): move constants to module
+045945	2025-09-21T19:05:55	refactor(config): fix race in init order
