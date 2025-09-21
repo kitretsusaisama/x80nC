@@ -1,1 +1,1 @@
-045874	2025-09-21T12:04:20	docs(runtime): add timeout to outbound call
+045875	2025-09-21T12:06:43	docs(runtime): add guard for stale cursor
