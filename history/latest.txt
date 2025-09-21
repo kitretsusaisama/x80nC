@@ -1,1 +1,1 @@
-045909	2025-09-21T15:19:20	feat(cli): batch writes before flush
+045910	2025-09-21T15:26:59	fix(store): add retry backoff to client
