@@ -1,1 +1,1 @@
-045924	2025-09-21T16:57:44	perf(config): document error codes
+045925	2025-09-21T16:58:52	fix(config): fix race in init order
