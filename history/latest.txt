@@ -1,1 +1,1 @@
-045886	2025-09-21T13:03:13	build(store): simplify state machine
+045887	2025-09-21T13:07:26	build(core): avoid double close
