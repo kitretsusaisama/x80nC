@@ -1,1 +1,1 @@
-045923	2025-09-21T16:48:56	ci(deps): add structured log fields
+045924	2025-09-21T16:57:44	perf(config): document error codes
