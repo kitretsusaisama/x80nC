@@ -1,1 +1,1 @@
-045911	2025-09-21T15:36:37	refactor(store): add missing null check
+045912	2025-09-21T15:39:44	build(core): add missing null check
