@@ -1,1 +1,1 @@
-045935	2025-09-21T18:20:48	fix(ui): add missing null check
+045936	2025-09-21T18:26:59	feat(docs): avoid double close
