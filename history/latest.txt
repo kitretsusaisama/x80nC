@@ -1,1 +1,1 @@
-045880	2025-09-21T12:27:09	test(ui): cache resolved config
+045881	2025-09-21T12:36:36	test(core): surface parse errors early
