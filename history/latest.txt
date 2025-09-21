@@ -1,1 +1,1 @@
-045885	2025-09-21T12:59:50	ci(build): drop deprecated option alias
+045886	2025-09-21T13:03:13	build(store): simplify state machine
