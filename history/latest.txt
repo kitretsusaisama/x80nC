@@ -1,1 +1,1 @@
-045893	2025-09-21T13:43:42	perf(runtime): harden path normalisation
+045894	2025-09-21T13:54:24	perf(cli): verify checksum before write
