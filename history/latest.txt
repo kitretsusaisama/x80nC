@@ -1,1 +1,1 @@
-045922	2025-09-21T16:42:13	ci(docs): drop deprecated option alias
+045923	2025-09-21T16:48:56	ci(deps): add structured log fields
