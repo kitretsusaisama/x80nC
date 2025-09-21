@@ -1,1 +1,1 @@
-045928	2025-09-21T17:24:17	chore(cli): guard against empty payload
+045929	2025-09-21T17:32:36	docs(store): make shutdown idempotent
