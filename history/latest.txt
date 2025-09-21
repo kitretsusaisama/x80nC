@@ -1,1 +1,1 @@
-045903	2025-09-21T14:37:22	style(runtime): add regression test for parser
+045904	2025-09-21T14:43:34	fix(deps): add structured log fields
