@@ -1,1 +1,1 @@
-045912	2025-09-21T15:39:44	build(core): add missing null check
+045913	2025-09-21T15:46:45	fix(build): add structured log fields
