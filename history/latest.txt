@@ -1,1 +1,1 @@
-045894	2025-09-21T13:54:24	perf(cli): verify checksum before write
+045895	2025-09-21T13:57:26	feat(store): fix race in init order
