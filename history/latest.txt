@@ -1,1 +1,1 @@
-045905	2025-09-21T14:49:38	docs(runtime): replace magic number with constant
+045906	2025-09-21T14:59:27	refactor(config): surface parse errors early
