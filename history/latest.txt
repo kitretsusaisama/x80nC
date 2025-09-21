@@ -1,1 +1,1 @@
-045896	2025-09-21T13:59:14	chore(cli): shorten critical section
+045897	2025-09-21T14:03:37	fix(runtime): pin dependency range
