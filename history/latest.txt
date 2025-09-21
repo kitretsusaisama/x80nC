@@ -1,1 +1,1 @@
-045908	2025-09-21T15:15:37	feat(cli): drop deprecated option alias
+045909	2025-09-21T15:19:20	feat(cli): batch writes before flush
