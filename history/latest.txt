@@ -1,1 +1,1 @@
-045945	2025-09-21T19:05:55	refactor(config): fix race in init order
+045946	2025-09-21T19:11:24	refactor(cli): reduce allocation in hot loop
