@@ -1,1 +1,1 @@
-045887	2025-09-21T13:07:26	build(core): avoid double close
+045888	2025-09-21T13:10:26	feat(runtime): add missing null check
