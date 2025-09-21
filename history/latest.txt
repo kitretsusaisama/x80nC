@@ -1,1 +1,1 @@
-045898	2025-09-21T14:10:19	chore(runtime): fix race in init order
+045899	2025-09-21T14:13:32	test(store): verify checksum before write
