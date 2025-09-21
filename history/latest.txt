@@ -1,1 +1,1 @@
-045870	2025-09-21T11:48:20	feat(docs): avoid double close
+045871	2025-09-21T11:50:43	refactor(docs): add regression test for parser
