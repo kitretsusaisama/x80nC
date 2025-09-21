@@ -1,1 +1,1 @@
-045895	2025-09-21T13:57:26	feat(store): fix race in init order
+045896	2025-09-21T13:59:14	chore(cli): shorten critical section
