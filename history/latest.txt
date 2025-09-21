@@ -1,1 +1,1 @@
-045929	2025-09-21T17:32:36	docs(store): make shutdown idempotent
+045930	2025-09-21T17:41:56	build(deps): drop deprecated option alias
