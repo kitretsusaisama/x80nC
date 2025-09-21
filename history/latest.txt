@@ -1,1 +1,1 @@
-045890	2025-09-21T13:27:59	ci(docs): add timeout to outbound call
+045891	2025-09-21T13:31:30	style(runtime): simplify state machine
