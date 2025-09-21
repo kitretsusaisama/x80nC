@@ -1,1 +1,1 @@
-045925	2025-09-21T16:58:52	fix(config): fix race in init order
+045926	2025-09-21T17:04:17	perf(config): add timeout to outbound call
