@@ -1,1 +1,1 @@
-045875	2025-09-21T12:06:43	docs(runtime): add guard for stale cursor
+045876	2025-09-21T12:10:52	fix(runtime): guard against empty payload
