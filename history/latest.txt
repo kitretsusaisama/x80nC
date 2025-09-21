@@ -1,1 +1,1 @@
-045891	2025-09-21T13:31:30	style(runtime): simplify state machine
+045892	2025-09-21T13:36:37	fix(ui): stabilise ordering of results
