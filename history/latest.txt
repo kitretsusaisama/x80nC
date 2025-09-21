@@ -1,1 +1,1 @@
-045946	2025-09-21T19:11:24	refactor(cli): reduce allocation in hot loop
+045947	2025-09-21T19:16:35	test(ui): bound queue growth
