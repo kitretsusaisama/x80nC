@@ -1,1 +1,1 @@
-045947	2025-09-21T19:16:35	test(ui): bound queue growth
+045948	2025-09-21T19:26:51	perf(deps): move constants to module
