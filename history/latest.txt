@@ -1,1 +1,1 @@
-045921	2025-09-21T16:32:35	ci(core): extract shared serializer
+045922	2025-09-21T16:42:13	ci(docs): drop deprecated option alias
