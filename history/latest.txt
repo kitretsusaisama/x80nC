@@ -1,1 +1,1 @@
-045927	2025-09-21T17:13:00	ci(build): fix race in init order
+045928	2025-09-21T17:24:17	chore(cli): guard against empty payload
