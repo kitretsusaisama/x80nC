@@ -1,1 +1,1 @@
-045876	2025-09-21T12:10:52	fix(runtime): guard against empty payload
+045877	2025-09-21T12:14:01	build(deps): pin dependency range
