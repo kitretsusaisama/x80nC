@@ -1,1 +1,1 @@
-045913	2025-09-21T15:46:45	fix(build): add structured log fields
+045914	2025-09-21T15:57:09	feat(config): split loader from parser
