@@ -1,1 +1,1 @@
-045961	2025-09-22T15:38:39	test(api): cache resolved config
+045962	2025-09-22T16:06:09	test(runtime): extract shared serializer
