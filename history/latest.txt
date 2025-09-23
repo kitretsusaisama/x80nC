@@ -1,1 +1,1 @@
-045965	2025-09-23T12:01:37	build(config): add structured log fields
+045966	2025-09-23T12:45:31	build(cli): add compat shim
