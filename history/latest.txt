@@ -1,1 +1,1 @@
-045967	2025-09-23T14:38:31	perf(deps): fix incorrect default
+045968	2025-09-23T16:00:20	style(runtime): extract shared serializer
