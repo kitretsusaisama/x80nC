@@ -1,1 +1,1 @@
-045969	2025-09-23T17:01:58	build(ui): fix incorrect default
+045970	2025-09-23T18:54:24	refactor(store): verify checksum before write
