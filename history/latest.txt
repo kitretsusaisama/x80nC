@@ -1,1 +1,1 @@
-045990	2025-09-24T22:12:57	style(docs): surface parse errors early
+045991	2025-09-24T22:36:59	refactor(ui): simplify state machine
