@@ -1,1 +1,1 @@
-045985	2025-09-24T18:42:46	build(config): replace magic number with constant
+045986	2025-09-24T19:15:08	build(store): fix race in init order
