@@ -1,1 +1,1 @@
-045973	2025-09-24T14:51:59	docs(core): simplify state machine
+045974	2025-09-24T15:05:07	style(build): batch writes before flush
