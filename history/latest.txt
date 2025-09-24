@@ -1,1 +1,1 @@
-045971	2025-09-24T13:29:12	build(build): add integration fixture
+045972	2025-09-24T14:06:59	perf(core): add structured log fields
