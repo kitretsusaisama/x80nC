@@ -1,1 +1,1 @@
-045983	2025-09-24T17:14:11	style(cli): drop deprecated option alias
+045984	2025-09-24T17:54:32	style(store): align naming with spec
