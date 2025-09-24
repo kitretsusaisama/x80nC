@@ -1,1 +1,1 @@
-045975	2025-09-24T15:05:52	perf(cli): shorten critical section
+045976	2025-09-24T15:06:37	feat(docs): move constants to module
