@@ -1,1 +1,1 @@
-045989	2025-09-24T21:23:39	chore(cli): fix race in init order
+045990	2025-09-24T22:12:57	style(docs): surface parse errors early
