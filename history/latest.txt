@@ -1,1 +1,1 @@
-046012	2025-09-25T17:44:01	feat(ui): fix off-by-one in pagination
+046013	2025-09-25T18:25:51	perf(core): move constants to module

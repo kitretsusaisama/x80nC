@@ -1,0 +1,3 @@
+2025-09-25T18:25:51 perf(core)
+perf(core): move constants to module
+synthetic commit 46013/60000
