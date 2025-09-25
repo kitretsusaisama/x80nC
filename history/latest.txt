@@ -1,1 +1,1 @@
-046018	2025-09-25T20:26:02	style(store): shorten critical section
+046019	2025-09-25T20:55:17	build(deps): fix off-by-one in pagination
