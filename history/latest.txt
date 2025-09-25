@@ -1,1 +1,1 @@
-046020	2025-09-25T21:18:02	feat(runtime): surface parse errors early
+046021	2025-09-25T21:43:28	perf(ui): shorten critical section
