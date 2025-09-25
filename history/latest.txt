@@ -1,1 +1,1 @@
-046013	2025-09-25T18:25:51	perf(core): move constants to module
+046014	2025-09-25T18:53:20	chore(build): add regression test for parser
