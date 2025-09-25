@@ -1,1 +1,1 @@
-046000	2025-09-25T13:42:57	test(core): document error codes
+046001	2025-09-25T14:08:51	ci(api): drop deprecated option alias
