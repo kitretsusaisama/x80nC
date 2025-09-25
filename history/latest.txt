@@ -1,1 +1,1 @@
-045998	2025-09-25T12:59:57	build(api): tighten input validation
+045999	2025-09-25T13:09:12	docs(docs): surface parse errors early
