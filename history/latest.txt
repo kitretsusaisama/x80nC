@@ -1,1 +1,1 @@
-046005	2025-09-25T15:04:33	perf(runtime): remove dead branch
+046006	2025-09-25T15:27:06	build(ui): make shutdown idempotent
