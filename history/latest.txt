@@ -1,1 +1,1 @@
-045991	2025-09-24T22:36:59	refactor(ui): simplify state machine
+045992	2025-09-25T11:14:44	perf(api): shorten critical section
