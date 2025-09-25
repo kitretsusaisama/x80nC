@@ -1,1 +1,1 @@
-046001	2025-09-25T14:08:51	ci(api): drop deprecated option alias
+046002	2025-09-25T14:11:05	chore(docs): avoid double close
