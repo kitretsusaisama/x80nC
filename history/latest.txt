@@ -1,1 +1,1 @@
-046032	2025-09-27T09:15:00	ci(config): fix off-by-one in pagination
+046033	2025-09-27T09:44:32	feat(cli): document error codes
