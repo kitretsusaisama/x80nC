@@ -1,1 +1,1 @@
-046049	2025-09-27T19:09:52	test(api): document error codes
+046050	2025-09-27T19:21:25	fix(cli): add regression test for parser
