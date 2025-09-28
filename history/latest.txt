@@ -1,1 +1,1 @@
-046052	2025-09-28T12:44:45	ci(runtime): reduce allocation in hot loop
+046053	2025-09-28T14:22:47	refactor(docs): align naming with spec
