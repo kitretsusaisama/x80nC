@@ -1,1 +1,1 @@
-046050	2025-09-27T19:21:25	fix(cli): add regression test for parser
+046051	2025-09-28T12:44:00	docs(ui): drop deprecated option alias
