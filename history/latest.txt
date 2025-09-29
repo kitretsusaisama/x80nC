@@ -1,1 +1,1 @@
-046064	2025-09-29T18:44:54	refactor(config): cache resolved config
+046065	2025-09-29T20:05:04	docs(store): add regression test for parser
