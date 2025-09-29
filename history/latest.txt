@@ -1,1 +1,1 @@
-046063	2025-09-29T15:49:03	ci(config): fix off-by-one in pagination
+046064	2025-09-29T18:44:54	refactor(config): cache resolved config
