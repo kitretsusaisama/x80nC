@@ -1,1 +1,1 @@
-046083	2025-09-30T15:50:06	feat(api): add integration fixture
+046084	2025-09-30T16:04:38	feat(config): add compat shim
