@@ -1,1 +1,1 @@
-046068	2025-09-30T10:59:32	refactor(docs): batch writes before flush
+046069	2025-09-30T11:25:50	test(core): fix off-by-one in pagination
