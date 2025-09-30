@@ -1,1 +1,1 @@
-046074	2025-09-30T13:12:57	perf(cli): add regression test for parser
+046075	2025-09-30T13:13:42	refactor(deps): align naming with spec
