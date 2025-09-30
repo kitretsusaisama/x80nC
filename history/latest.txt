@@ -1,1 +1,1 @@
-046100	2025-09-30T20:29:45	build(store): shorten critical section
+046101	2025-09-30T20:57:02	style(runtime): make shutdown idempotent
