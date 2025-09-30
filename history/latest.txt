@@ -1,1 +1,1 @@
-046069	2025-09-30T11:25:50	test(core): fix off-by-one in pagination
+046070	2025-09-30T11:57:01	chore(core): add structured log fields
