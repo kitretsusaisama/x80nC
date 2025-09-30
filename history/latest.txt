@@ -1,1 +1,1 @@
-046093	2025-09-30T18:59:45	style(api): fix race in init order
+046094	2025-09-30T19:23:21	chore(deps): add compat shim
