@@ -1,1 +1,1 @@
-046090	2025-09-30T17:58:37	build(build): extract shared serializer
+046091	2025-09-30T18:10:25	refactor(deps): simplify state machine
