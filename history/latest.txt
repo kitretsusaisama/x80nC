@@ -1,1 +1,1 @@
-046095	2025-09-30T19:27:05	chore(ui): drop deprecated option alias
+046096	2025-09-30T19:35:48	refactor(deps): cache resolved config
