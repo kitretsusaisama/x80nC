@@ -1,1 +1,1 @@
-046089	2025-09-30T17:48:02	docs(docs): clean up unused imports
+046090	2025-09-30T17:58:37	build(build): extract shared serializer
