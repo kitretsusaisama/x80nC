@@ -1,1 +1,1 @@
-046097	2025-09-30T19:53:05	perf(build): split loader from parser
+046098	2025-09-30T20:19:49	build(config): cache resolved config
