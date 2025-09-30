@@ -1,1 +1,1 @@
-046096	2025-09-30T19:35:48	refactor(deps): cache resolved config
+046097	2025-09-30T19:53:05	perf(build): split loader from parser
