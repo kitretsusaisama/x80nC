@@ -1,1 +1,1 @@
-046071	2025-09-30T12:14:27	chore(core): add guard for stale cursor
+046072	2025-09-30T12:17:23	chore(api): stabilise ordering of results
