@@ -1,1 +1,1 @@
-046099	2025-09-30T20:21:32	feat(docs): replace magic number with constant
+046100	2025-09-30T20:29:45	build(store): shorten critical section
