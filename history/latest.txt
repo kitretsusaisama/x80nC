@@ -1,1 +1,1 @@
-046076	2025-09-30T13:31:20	refactor(docs): tighten input validation
+046077	2025-09-30T13:48:32	style(api): reduce allocation in hot loop
