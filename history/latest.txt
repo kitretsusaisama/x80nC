@@ -1,1 +1,1 @@
-046067	2025-09-30T10:34:30	fix(store): add bench for sort path
+046068	2025-09-30T10:59:32	refactor(docs): batch writes before flush
