@@ -1,1 +1,1 @@
-046094	2025-09-30T19:23:21	chore(deps): add compat shim
+046095	2025-09-30T19:27:05	chore(ui): drop deprecated option alias
