@@ -1,1 +1,1 @@
-046098	2025-09-30T20:19:49	build(config): cache resolved config
+046099	2025-09-30T20:21:32	feat(docs): replace magic number with constant
