@@ -1,1 +1,1 @@
-046103	2025-10-01T10:15:59	fix(cli): reduce allocation in hot loop
+046104	2025-10-01T13:32:21	fix(config): add structured log fields
