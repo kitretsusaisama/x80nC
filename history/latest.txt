@@ -1,1 +1,1 @@
-046106	2025-10-01T17:03:03	test(build): avoid double close
+046107	2025-10-01T19:54:26	test(cli): add structured log fields
