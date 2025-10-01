@@ -1,1 +1,1 @@
-046104	2025-10-01T13:32:21	fix(config): add structured log fields
+046105	2025-10-01T16:03:25	style(runtime): pin dependency range
