@@ -1,1 +1,1 @@
-046102	2025-09-30T21:04:40	build(deps): batch writes before flush
+046103	2025-10-01T10:15:59	fix(cli): reduce allocation in hot loop
