@@ -1,1 +1,1 @@
-046137	2025-10-02T14:37:55	ci(runtime): add structured log fields
+046138	2025-10-02T14:58:12	build(core): surface parse errors early
