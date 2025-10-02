@@ -1,1 +1,1 @@
-046116	2025-10-02T10:47:36	refactor(build): add guard for stale cursor
+046117	2025-10-02T10:57:36	docs(build): document migration steps
