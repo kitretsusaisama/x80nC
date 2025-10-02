@@ -1,1 +1,1 @@
-046141	2025-10-02T15:22:30	perf(ui): add bench for sort path
+046142	2025-10-02T15:30:42	ci(ui): add guard for stale cursor
