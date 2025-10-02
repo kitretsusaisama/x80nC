@@ -1,1 +1,1 @@
-046128	2025-10-02T12:57:35	build(build): cache resolved config
+046129	2025-10-02T13:04:58	ci(deps): tighten input validation
