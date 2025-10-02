@@ -1,1 +1,1 @@
-046121	2025-10-02T11:38:42	refactor(docs): avoid double close
+046122	2025-10-02T11:51:18	refactor(deps): drop deprecated option alias
