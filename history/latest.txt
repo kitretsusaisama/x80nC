@@ -1,1 +1,1 @@
-046151	2025-10-02T16:34:21	ci(docs): harden path normalisation
+046152	2025-10-02T16:54:42	docs(store): verify checksum before write
