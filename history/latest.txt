@@ -1,1 +1,1 @@
-046135	2025-10-02T14:02:59	fix(ui): extract shared serializer
+046136	2025-10-02T14:23:09	feat(docs): harden path normalisation
