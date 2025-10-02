@@ -1,0 +1,3 @@
+2025-10-02T15:22:30 perf(ui)
+perf(ui): add bench for sort path
+synthetic commit 46141/60000
