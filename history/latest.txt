@@ -1,1 +1,1 @@
-046124	2025-10-02T12:12:33	chore(core): add guard for stale cursor
+046125	2025-10-02T12:30:20	refactor(core): verify checksum before write
