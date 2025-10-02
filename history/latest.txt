@@ -1,1 +1,1 @@
-046129	2025-10-02T13:04:58	ci(deps): tighten input validation
+046130	2025-10-02T13:13:02	test(core): add compat shim
