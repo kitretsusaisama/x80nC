@@ -1,1 +1,1 @@
-046149	2025-10-02T16:31:29	chore(store): add missing null check
+046150	2025-10-02T16:32:57	style(runtime): document error codes
