@@ -1,1 +1,1 @@
-046142	2025-10-02T15:30:42	ci(ui): add guard for stale cursor
+046143	2025-10-02T15:46:21	style(config): add compat shim
