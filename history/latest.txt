@@ -1,1 +1,1 @@
-046153	2025-10-02T17:08:16	feat(docs): verify checksum before write
+046154	2025-10-02T17:13:27	ci(build): drop deprecated option alias
