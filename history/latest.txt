@@ -1,1 +1,1 @@
-046114	2025-10-02T10:21:40	build(config): cache resolved config
+046115	2025-10-02T10:30:15	perf(runtime): add guard for stale cursor
