@@ -1,0 +1,3 @@
+2025-10-02T11:31:16 ci(docs)
+ci(docs): add guard for stale cursor
+synthetic commit 46120/60000

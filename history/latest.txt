@@ -1,1 +1,1 @@
-046119	2025-10-02T11:21:54	feat(docs): drop deprecated option alias
+046120	2025-10-02T11:31:16	ci(docs): add guard for stale cursor
