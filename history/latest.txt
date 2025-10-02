@@ -1,1 +1,1 @@
-046139	2025-10-02T15:01:45	chore(config): clean up unused imports
+046140	2025-10-02T15:15:06	refactor(ui): align naming with spec
