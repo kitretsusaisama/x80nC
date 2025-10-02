@@ -1,1 +1,1 @@
-046144	2025-10-02T15:54:10	perf(config): document error codes
+046145	2025-10-02T16:01:13	fix(api): fix incorrect default
