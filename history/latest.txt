@@ -1,1 +1,1 @@
-046118	2025-10-02T11:06:15	style(store): batch writes before flush
+046119	2025-10-02T11:21:54	feat(docs): drop deprecated option alias
