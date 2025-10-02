@@ -1,1 +1,1 @@
-046109	2025-10-02T09:24:08	refactor(core): collapse duplicate helpers
+046110	2025-10-02T09:34:54	ci(cli): add compat shim
