@@ -1,1 +1,1 @@
-046132	2025-10-02T13:29:15	test(build): shorten critical section
+046133	2025-10-02T13:39:15	build(build): drop deprecated option alias
