@@ -1,1 +1,1 @@
-046123	2025-10-02T11:59:17	refactor(cli): avoid double close
+046124	2025-10-02T12:12:33	chore(core): add guard for stale cursor
