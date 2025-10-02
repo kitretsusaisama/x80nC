@@ -1,0 +1,3 @@
+2025-10-02T11:59:17 refactor(cli)
+refactor(cli): avoid double close
+synthetic commit 46123/60000
