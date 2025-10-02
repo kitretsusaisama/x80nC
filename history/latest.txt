@@ -1,1 +1,1 @@
-046120	2025-10-02T11:31:16	ci(docs): add guard for stale cursor
+046121	2025-10-02T11:38:42	refactor(docs): avoid double close
