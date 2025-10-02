@@ -1,1 +1,1 @@
-046152	2025-10-02T16:54:42	docs(store): verify checksum before write
+046153	2025-10-02T17:08:16	feat(docs): verify checksum before write
