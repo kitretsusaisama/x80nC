@@ -1,1 +1,1 @@
-046170	2025-10-03T13:08:57	fix(runtime): split loader from parser
+046171	2025-10-03T13:09:42	fix(ui): tighten input validation
