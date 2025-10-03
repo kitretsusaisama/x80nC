@@ -1,1 +1,1 @@
-046160	2025-10-03T11:09:31	ci(docs): add missing null check
+046161	2025-10-03T11:18:25	ci(core): move constants to module
