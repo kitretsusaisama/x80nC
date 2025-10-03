@@ -1,1 +1,1 @@
-046166	2025-10-03T12:09:42	style(config): add guard for stale cursor
+046167	2025-10-03T12:20:22	perf(build): document migration steps
