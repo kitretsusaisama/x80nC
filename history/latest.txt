@@ -1,1 +1,1 @@
-046162	2025-10-03T11:23:27	style(config): add compat shim
+046163	2025-10-03T11:53:21	test(store): add guard for stale cursor
