@@ -1,0 +1,3 @@
+2025-10-03T19:30:28 perf(docs)
+perf(docs): move constants to module
+synthetic commit 46187/60000
