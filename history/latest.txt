@@ -1,1 +1,1 @@
-046173	2025-10-03T13:56:37	fix(deps): align naming with spec
+046174	2025-10-03T14:26:53	ci(api): simplify state machine
