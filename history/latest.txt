@@ -1,1 +1,1 @@
-046161	2025-10-03T11:18:25	ci(core): move constants to module
+046162	2025-10-03T11:23:27	style(config): add compat shim
