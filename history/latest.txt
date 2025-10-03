@@ -1,1 +1,1 @@
-046172	2025-10-03T13:28:17	chore(api): fix race in init order
+046173	2025-10-03T13:56:37	fix(deps): align naming with spec
