@@ -1,1 +1,1 @@
-046178	2025-10-03T16:10:38	docs(runtime): cache resolved config
+046179	2025-10-03T16:32:20	style(runtime): surface parse errors early
