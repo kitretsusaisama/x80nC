@@ -1,1 +1,1 @@
-046177	2025-10-03T15:39:41	fix(ui): guard against empty payload
+046178	2025-10-03T16:10:38	docs(runtime): cache resolved config
