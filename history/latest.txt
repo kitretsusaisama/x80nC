@@ -1,1 +1,1 @@
-046179	2025-10-03T16:32:20	style(runtime): surface parse errors early
+046180	2025-10-03T16:42:03	style(build): fix off-by-one in pagination
