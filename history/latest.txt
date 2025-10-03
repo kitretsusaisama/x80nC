@@ -1,1 +1,1 @@
-046167	2025-10-03T12:20:22	perf(build): document migration steps
+046168	2025-10-03T12:45:07	build(docs): reduce allocation in hot loop
