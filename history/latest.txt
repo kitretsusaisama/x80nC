@@ -1,1 +1,1 @@
-046176	2025-10-03T15:19:43	build(api): document error codes
+046177	2025-10-03T15:39:41	fix(ui): guard against empty payload
