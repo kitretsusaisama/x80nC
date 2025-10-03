@@ -1,1 +1,1 @@
-046155	2025-10-02T17:33:27	feat(build): add structured log fields
+046156	2025-10-03T10:10:11	chore(core): make shutdown idempotent
