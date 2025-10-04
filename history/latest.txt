@@ -1,1 +1,1 @@
-046188	2025-10-04T12:59:59	chore(api): add missing null check
+046189	2025-10-04T13:48:24	feat(core): drop deprecated option alias
