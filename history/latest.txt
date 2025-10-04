@@ -1,1 +1,1 @@
-046187	2025-10-03T19:30:28	perf(docs): move constants to module
+046188	2025-10-04T12:59:59	chore(api): add missing null check
