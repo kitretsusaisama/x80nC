@@ -1,1 +1,1 @@
-046199	2025-10-04T17:45:26	docs(docs): batch writes before flush
+046200	2025-10-04T18:02:11	docs(cli): simplify state machine
