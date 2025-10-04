@@ -1,1 +1,1 @@
-046189	2025-10-04T13:48:24	feat(core): drop deprecated option alias
+046190	2025-10-04T14:27:48	test(deps): avoid double close
