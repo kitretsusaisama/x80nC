@@ -1,1 +1,1 @@
-046198	2025-10-04T16:56:01	style(config): fix off-by-one in pagination
+046199	2025-10-04T17:45:26	docs(docs): batch writes before flush
