@@ -1,1 +1,1 @@
-046208	2025-10-05T11:52:00	feat(docs): extract shared serializer
+046209	2025-10-05T12:43:19	docs(build): normalise unicode input
