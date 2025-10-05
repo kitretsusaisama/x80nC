@@ -1,1 +1,1 @@
-046218	2025-10-05T17:39:27	style(ui): harden path normalisation
+046219	2025-10-05T18:01:00	feat(cli): align naming with spec
