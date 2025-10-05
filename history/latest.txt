@@ -1,1 +1,1 @@
-046205	2025-10-05T11:15:00	feat(ui): reduce allocation in hot loop
+046206	2025-10-05T11:28:14	feat(docs): bound queue growth
