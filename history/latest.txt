@@ -1,1 +1,1 @@
-046212	2025-10-05T14:07:54	docs(store): add retry backoff to client
+046213	2025-10-05T14:56:45	build(config): align naming with spec
