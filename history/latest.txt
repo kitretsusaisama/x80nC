@@ -1,1 +1,1 @@
-046216	2025-10-05T16:20:34	fix(cli): stabilise ordering of results
+046217	2025-10-05T16:59:05	feat(store): pin dependency range
