@@ -1,1 +1,1 @@
-046219	2025-10-05T18:01:00	feat(cli): align naming with spec
+046220	2025-10-05T18:38:16	chore(api): fix incorrect default
