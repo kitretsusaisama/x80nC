@@ -1,1 +1,1 @@
-046203	2025-10-05T10:11:09	refactor(cli): avoid double close
+046204	2025-10-05T10:36:14	build(core): fix incorrect default
