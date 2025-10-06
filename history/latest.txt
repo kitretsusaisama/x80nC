@@ -1,1 +1,1 @@
-046225	2025-10-06T09:40:07	perf(core): add guard for stale cursor
+046226	2025-10-06T09:49:14	fix(core): add bench for sort path
