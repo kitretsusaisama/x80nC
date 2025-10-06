@@ -1,1 +1,1 @@
-046223	2025-10-05T20:04:23	test(api): document migration steps
+046224	2025-10-06T09:29:42	fix(build): add missing null check
