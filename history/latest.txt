@@ -1,1 +1,1 @@
-046246	2025-10-06T18:05:44	test(docs): add retry backoff to client
+046247	2025-10-06T18:16:20	docs(build): move constants to module
