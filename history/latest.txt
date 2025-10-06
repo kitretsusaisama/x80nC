@@ -1,1 +1,1 @@
-046235	2025-10-06T13:25:25	test(cli): add missing null check
+046236	2025-10-06T13:41:57	refactor(build): add guard for stale cursor
