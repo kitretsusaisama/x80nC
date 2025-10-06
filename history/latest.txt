@@ -1,1 +1,1 @@
-046254	2025-10-06T21:01:35	docs(runtime): normalise unicode input
+046255	2025-10-06T21:43:23	refactor(config): add compat shim
