@@ -1,1 +1,1 @@
-046243	2025-10-06T16:20:12	style(ui): document migration steps
+046244	2025-10-06T16:58:20	docs(deps): avoid double close
