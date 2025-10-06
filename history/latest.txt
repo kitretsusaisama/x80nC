@@ -1,1 +1,1 @@
-046227	2025-10-06T10:19:04	style(runtime): harden path normalisation
+046228	2025-10-06T10:23:07	test(api): simplify state machine
