@@ -1,0 +1,3 @@
+2025-10-06T18:29:14 refactor(cli)
+refactor(cli): collapse duplicate helpers
+synthetic commit 46248/60000
