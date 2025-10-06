@@ -1,0 +1,3 @@
+2025-10-06T20:19:00 test(deps)
+test(deps): stabilise ordering of results
+synthetic commit 46253/60000
