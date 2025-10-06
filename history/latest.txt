@@ -1,1 +1,1 @@
-046248	2025-10-06T18:29:14	refactor(cli): collapse duplicate helpers
+046249	2025-10-06T18:55:08	chore(core): guard against empty payload
