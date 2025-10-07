@@ -1,1 +1,1 @@
-046280	2025-10-07T17:18:37	feat(deps): replace magic number with constant
+046281	2025-10-07T17:29:10	refactor(runtime): extract shared serializer
