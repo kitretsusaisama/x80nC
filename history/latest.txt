@@ -1,1 +1,1 @@
-046279	2025-10-07T16:50:27	build(ui): guard against empty payload
+046280	2025-10-07T17:18:37	feat(deps): replace magic number with constant
