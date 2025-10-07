@@ -1,1 +1,1 @@
-046277	2025-10-07T16:14:37	feat(ui): bound queue growth
+046278	2025-10-07T16:35:13	style(docs): surface parse errors early
