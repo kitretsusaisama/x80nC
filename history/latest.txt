@@ -1,1 +1,1 @@
-046258	2025-10-07T10:25:53	style(config): avoid double close
+046259	2025-10-07T10:33:14	ci(build): make shutdown idempotent
