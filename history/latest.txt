@@ -1,1 +1,1 @@
-046281	2025-10-07T17:29:10	refactor(runtime): extract shared serializer
+046282	2025-10-07T18:00:02	style(core): stabilise ordering of results
