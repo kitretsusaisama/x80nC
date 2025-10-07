@@ -1,1 +1,1 @@
-046278	2025-10-07T16:35:13	style(docs): surface parse errors early
+046279	2025-10-07T16:50:27	build(ui): guard against empty payload
