@@ -1,1 +1,1 @@
-046273	2025-10-07T14:32:40	docs(ui): align naming with spec
+046274	2025-10-07T15:12:12	docs(deps): replace magic number with constant
