@@ -1,1 +1,1 @@
-046255	2025-10-06T21:43:23	refactor(config): add compat shim
+046256	2025-10-07T09:46:24	build(ui): reduce allocation in hot loop
