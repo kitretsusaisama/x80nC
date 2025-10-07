@@ -1,1 +1,1 @@
-046276	2025-10-07T16:06:03	test(config): fix race in init order
+046277	2025-10-07T16:14:37	feat(ui): bound queue growth
