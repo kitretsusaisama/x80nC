@@ -1,1 +1,1 @@
-046260	2025-10-07T11:00:16	refactor(runtime): add timeout to outbound call
+046261	2025-10-07T11:08:25	fix(config): add compat shim
