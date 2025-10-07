@@ -1,1 +1,1 @@
-046269	2025-10-07T13:26:14	docs(api): surface parse errors early
+046270	2025-10-07T13:55:14	feat(docs): simplify state machine
