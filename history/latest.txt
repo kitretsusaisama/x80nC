@@ -1,1 +1,1 @@
-046275	2025-10-07T15:31:46	ci(config): move constants to module
+046276	2025-10-07T16:06:03	test(config): fix race in init order
