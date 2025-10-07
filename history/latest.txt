@@ -1,1 +1,1 @@
-046262	2025-10-07T11:34:05	refactor(build): split loader from parser
+046263	2025-10-07T12:01:08	build(core): surface parse errors early
