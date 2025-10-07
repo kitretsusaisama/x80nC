@@ -1,1 +1,1 @@
-046264	2025-10-07T12:35:02	build(deps): document error codes
+046265	2025-10-07T12:48:46	ci(core): simplify state machine
