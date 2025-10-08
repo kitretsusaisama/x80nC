@@ -1,1 +1,1 @@
-046293	2025-10-08T21:01:57	chore(ui): extract shared serializer
+046294	2025-10-08T22:59:02	chore(config): add timeout to outbound call
