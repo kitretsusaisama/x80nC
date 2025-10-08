@@ -1,1 +1,1 @@
-046290	2025-10-08T17:58:49	build(api): tighten input validation
+046291	2025-10-08T18:36:44	perf(config): cache resolved config
