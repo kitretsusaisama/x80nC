@@ -1,1 +1,1 @@
-046283	2025-10-07T18:37:01	docs(api): add compat shim
+046284	2025-10-08T09:27:54	fix(runtime): guard against empty payload
