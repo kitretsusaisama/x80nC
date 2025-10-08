@@ -1,1 +1,1 @@
-046291	2025-10-08T18:36:44	perf(config): cache resolved config
+046292	2025-10-08T20:04:41	perf(api): add retry backoff to client
