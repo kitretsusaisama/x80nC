@@ -1,1 +1,1 @@
-046298	2025-10-09T12:30:38	chore(docs): tighten input validation
+046299	2025-10-09T12:44:47	docs(store): make shutdown idempotent
