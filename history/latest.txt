@@ -1,1 +1,1 @@
-046310	2025-10-09T14:13:26	fix(deps): reduce allocation in hot loop
+046311	2025-10-09T14:24:51	chore(build): fix off-by-one in pagination
