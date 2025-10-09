@@ -1,1 +1,1 @@
-046327	2025-10-09T16:47:54	ci(runtime): fix off-by-one in pagination
+046328	2025-10-09T17:04:09	fix(config): fix race in init order
