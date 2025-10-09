@@ -1,1 +1,1 @@
-046314	2025-10-09T14:48:25	fix(ui): guard against empty payload
+046315	2025-10-09T15:00:55	perf(ui): verify checksum before write
