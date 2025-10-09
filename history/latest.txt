@@ -1,1 +1,1 @@
-046328	2025-10-09T17:04:09	fix(config): fix race in init order
+046329	2025-10-09T17:13:09	feat(docs): make shutdown idempotent
