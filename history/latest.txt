@@ -1,1 +1,1 @@
-046302	2025-10-09T13:03:35	ci(build): normalise unicode input
+046303	2025-10-09T13:07:41	build(store): surface parse errors early
