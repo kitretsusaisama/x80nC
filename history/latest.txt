@@ -1,1 +1,1 @@
-046297	2025-10-09T12:21:10	feat(store): replace magic number with constant
+046298	2025-10-09T12:30:38	chore(docs): tighten input validation
