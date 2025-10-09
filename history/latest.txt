@@ -1,1 +1,1 @@
-046299	2025-10-09T12:44:47	docs(store): make shutdown idempotent
+046300	2025-10-09T12:56:00	feat(deps): document error codes
