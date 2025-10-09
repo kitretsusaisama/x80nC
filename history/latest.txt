@@ -1,1 +1,1 @@
-046308	2025-10-09T13:46:09	docs(build): document error codes
+046309	2025-10-09T14:00:32	build(core): add compat shim
