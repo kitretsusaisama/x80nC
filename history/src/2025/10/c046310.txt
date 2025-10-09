@@ -1,0 +1,3 @@
+2025-10-09T14:13:26 fix(deps)
+fix(deps): reduce allocation in hot loop
+synthetic commit 46310/60000
