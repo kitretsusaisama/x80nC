@@ -1,1 +1,1 @@
-046315	2025-10-09T15:00:55	perf(ui): verify checksum before write
+046316	2025-10-09T15:07:21	feat(build): normalise unicode input
