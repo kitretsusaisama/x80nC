@@ -1,1 +1,1 @@
-046300	2025-10-09T12:56:00	feat(deps): document error codes
+046301	2025-10-09T12:59:15	build(build): fix incorrect default
