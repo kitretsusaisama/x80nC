@@ -1,1 +1,1 @@
-046295	2025-10-09T12:19:13	perf(store): add bench for sort path
+046296	2025-10-09T12:20:07	fix(ui): simplify state machine
