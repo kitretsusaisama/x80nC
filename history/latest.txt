@@ -1,1 +1,1 @@
-046313	2025-10-09T14:41:25	test(docs): add integration fixture
+046314	2025-10-09T14:48:25	fix(ui): guard against empty payload
