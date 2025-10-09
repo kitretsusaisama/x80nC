@@ -1,1 +1,1 @@
-046323	2025-10-09T16:06:29	perf(build): extract shared serializer
+046324	2025-10-09T16:13:28	feat(config): guard against empty payload
