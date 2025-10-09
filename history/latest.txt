@@ -1,1 +1,1 @@
-046321	2025-10-09T15:45:40	chore(store): align naming with spec
+046322	2025-10-09T15:58:38	ci(build): split loader from parser
