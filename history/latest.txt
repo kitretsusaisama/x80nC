@@ -1,1 +1,1 @@
-046296	2025-10-09T12:20:07	fix(ui): simplify state machine
+046297	2025-10-09T12:21:10	feat(store): replace magic number with constant
