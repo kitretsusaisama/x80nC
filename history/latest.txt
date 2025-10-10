@@ -1,1 +1,1 @@
-046334	2025-10-10T13:42:25	perf(deps): document error codes
+046335	2025-10-10T14:20:50	chore(docs): replace magic number with constant
