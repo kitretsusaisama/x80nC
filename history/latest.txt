@@ -1,1 +1,1 @@
-046348	2025-10-11T15:49:58	ci(runtime): fix incorrect default
+046349	2025-10-11T16:04:45	ci(build): fix race in init order
