@@ -1,1 +1,1 @@
-046362	2025-10-11T18:45:57	build(runtime): add retry backoff to client
+046363	2025-10-11T19:02:14	refactor(core): surface parse errors early
