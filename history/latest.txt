@@ -1,1 +1,1 @@
-046349	2025-10-11T16:04:45	ci(build): fix race in init order
+046350	2025-10-11T16:17:40	perf(docs): add schema version field
