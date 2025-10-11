@@ -1,1 +1,1 @@
-046352	2025-10-11T16:40:16	style(config): simplify state machine
+046353	2025-10-11T16:44:28	fix(core): remove dead branch
