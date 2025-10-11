@@ -1,1 +1,1 @@
-046357	2025-10-11T17:45:26	perf(cli): replace magic number with constant
+046358	2025-10-11T18:12:25	docs(config): harden path normalisation
