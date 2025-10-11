@@ -1,1 +1,1 @@
-046351	2025-10-11T16:33:11	refactor(docs): reduce allocation in hot loop
+046352	2025-10-11T16:40:16	style(config): simplify state machine
