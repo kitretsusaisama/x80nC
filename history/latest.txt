@@ -1,1 +1,1 @@
-046340	2025-10-11T13:50:23	style(ui): add retry backoff to client
+046341	2025-10-11T14:18:20	chore(core): drop deprecated option alias
