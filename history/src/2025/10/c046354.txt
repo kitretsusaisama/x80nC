@@ -1,0 +1,3 @@
+2025-10-11T17:07:05 feat(store)
+feat(store): surface parse errors early
+synthetic commit 46354/60000
