@@ -1,1 +1,1 @@
-046350	2025-10-11T16:17:40	perf(docs): add schema version field
+046351	2025-10-11T16:33:11	refactor(docs): reduce allocation in hot loop

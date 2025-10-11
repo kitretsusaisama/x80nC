@@ -1,0 +1,3 @@
+2025-10-11T16:33:11 refactor(docs)
+refactor(docs): reduce allocation in hot loop
+synthetic commit 46351/60000
