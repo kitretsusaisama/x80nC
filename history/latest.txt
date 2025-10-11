@@ -1,1 +1,1 @@
-046343	2025-10-11T14:35:17	docs(build): bound queue growth
+046344	2025-10-11T14:42:03	ci(ui): add retry backoff to client
