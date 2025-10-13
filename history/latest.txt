@@ -1,1 +1,1 @@
-046398	2025-10-13T16:56:04	refactor(build): align naming with spec
+046399	2025-10-13T17:18:04	ci(cli): simplify state machine
