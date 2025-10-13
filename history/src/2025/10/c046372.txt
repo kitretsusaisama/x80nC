@@ -1,0 +1,3 @@
+2025-10-13T11:44:31 refactor(ui)
+refactor(ui): fix off-by-one in pagination
+synthetic commit 46372/60000
