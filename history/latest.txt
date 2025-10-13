@@ -1,1 +1,1 @@
-046400	2025-10-13T17:37:44	refactor(api): simplify state machine
+046401	2025-10-13T17:50:45	chore(build): drop deprecated option alias
