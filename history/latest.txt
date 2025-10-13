@@ -1,1 +1,1 @@
-046382	2025-10-13T13:49:55	build(config): harden path normalisation
+046383	2025-10-13T14:13:01	feat(build): add compat shim
