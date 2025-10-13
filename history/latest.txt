@@ -1,1 +1,1 @@
-046402	2025-10-13T18:12:46	feat(build): avoid double close
+046403	2025-10-13T18:39:35	feat(api): add missing null check
