@@ -1,1 +1,1 @@
-046370	2025-10-12T17:32:52	perf(config): add schema version field
+046371	2025-10-13T11:30:22	ci(runtime): document migration steps
