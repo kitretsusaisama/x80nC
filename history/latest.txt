@@ -1,1 +1,1 @@
-046373	2025-10-13T12:00:11	fix(deps): surface parse errors early
+046374	2025-10-13T12:03:46	fix(cli): shorten critical section
