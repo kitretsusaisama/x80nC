@@ -1,1 +1,1 @@
-046378	2025-10-13T13:00:21	chore(core): reduce allocation in hot loop
+046379	2025-10-13T13:08:32	style(cli): align naming with spec
