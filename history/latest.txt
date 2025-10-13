@@ -1,1 +1,1 @@
-046404	2025-10-13T18:55:36	style(core): stabilise ordering of results
+046405	2025-10-13T19:12:02	ci(build): add guard for stale cursor
