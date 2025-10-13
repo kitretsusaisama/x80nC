@@ -1,1 +1,1 @@
-046377	2025-10-13T12:52:41	refactor(deps): bound queue growth
+046378	2025-10-13T13:00:21	chore(core): reduce allocation in hot loop
