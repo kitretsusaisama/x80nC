@@ -1,1 +1,1 @@
-046397	2025-10-13T16:55:02	chore(deps): extract shared serializer
+046398	2025-10-13T16:56:04	refactor(build): align naming with spec
