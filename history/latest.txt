@@ -1,1 +1,1 @@
-046388	2025-10-13T15:03:53	test(cli): batch writes before flush
+046389	2025-10-13T15:27:50	feat(ui): guard against empty payload
