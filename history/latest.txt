@@ -1,1 +1,1 @@
-046408	2025-10-13T20:08:32	style(runtime): drop deprecated option alias
+046409	2025-10-13T20:23:24	build(cli): add compat shim
