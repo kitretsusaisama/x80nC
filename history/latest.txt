@@ -1,1 +1,1 @@
-046418	2025-10-14T14:37:51	feat(store): simplify state machine
+046419	2025-10-14T14:45:27	fix(ui): add structured log fields
