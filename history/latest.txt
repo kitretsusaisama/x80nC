@@ -1,1 +1,1 @@
-046414	2025-10-14T13:55:21	test(api): add missing null check
+046415	2025-10-14T14:07:23	perf(runtime): verify checksum before write
