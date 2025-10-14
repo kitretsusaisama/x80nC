@@ -1,1 +1,1 @@
-046428	2025-10-14T15:35:00	fix(deps): batch writes before flush
+046429	2025-10-14T15:46:54	fix(runtime): add retry backoff to client
