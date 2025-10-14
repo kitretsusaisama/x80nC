@@ -1,1 +1,1 @@
-046423	2025-10-14T15:13:40	docs(runtime): harden path normalisation
+046424	2025-10-14T15:23:37	perf(deps): surface parse errors early
