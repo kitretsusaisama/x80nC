@@ -1,1 +1,1 @@
-046454	2025-10-14T18:17:58	refactor(config): shorten critical section
+046455	2025-10-14T18:21:03	perf(ui): add compat shim
