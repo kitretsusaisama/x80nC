@@ -1,1 +1,1 @@
-046477	2025-10-14T20:47:36	test(runtime): pin dependency range
+046478	2025-10-14T20:54:14	perf(core): add retry backoff to client
