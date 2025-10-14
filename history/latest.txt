@@ -1,1 +1,1 @@
-046435	2025-10-14T16:29:35	chore(config): add integration fixture
+046436	2025-10-14T16:39:05	fix(config): replace magic number with constant
