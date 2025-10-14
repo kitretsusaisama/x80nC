@@ -1,1 +1,1 @@
-046481	2025-10-14T21:21:12	build(api): bound queue growth
+046482	2025-10-14T21:28:42	build(core): tighten input validation
