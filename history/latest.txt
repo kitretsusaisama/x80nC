@@ -1,1 +1,1 @@
-046417	2025-10-14T14:27:46	ci(cli): fix race in init order
+046418	2025-10-14T14:37:51	feat(store): simplify state machine
