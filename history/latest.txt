@@ -1,1 +1,1 @@
-046452	2025-10-14T17:59:42	refactor(store): surface parse errors early
+046453	2025-10-14T18:06:29	docs(runtime): simplify state machine
