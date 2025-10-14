@@ -1,1 +1,1 @@
-046427	2025-10-14T15:33:29	refactor(ui): document migration steps
+046428	2025-10-14T15:35:00	fix(deps): batch writes before flush
