@@ -1,1 +1,1 @@
-046468	2025-10-14T19:43:32	refactor(ui): guard against empty payload
+046469	2025-10-14T19:50:21	ci(ui): document error codes
