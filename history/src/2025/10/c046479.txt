@@ -1,0 +1,3 @@
+2025-10-14T21:02:57 fix(runtime)
+fix(runtime): extract shared serializer
+synthetic commit 46479/60000
