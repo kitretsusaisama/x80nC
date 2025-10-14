@@ -1,1 +1,1 @@
-046484	2025-10-14T21:43:34	fix(ui): remove dead branch
+046485	2025-10-14T21:52:15	test(store): verify checksum before write
