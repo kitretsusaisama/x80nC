@@ -1,1 +1,1 @@
-046466	2025-10-14T19:35:34	feat(runtime): add compat shim
+046467	2025-10-14T19:41:02	build(core): stabilise ordering of results
