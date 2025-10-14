@@ -1,1 +1,1 @@
-046465	2025-10-14T19:31:49	docs(build): collapse duplicate helpers
+046466	2025-10-14T19:35:34	feat(runtime): add compat shim
