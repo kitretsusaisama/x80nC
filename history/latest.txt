@@ -1,1 +1,1 @@
-046444	2025-10-14T17:15:24	perf(docs): align naming with spec
+046445	2025-10-14T17:24:42	refactor(build): avoid double close
