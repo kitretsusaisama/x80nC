@@ -1,1 +1,1 @@
-046479	2025-10-14T21:02:57	fix(runtime): extract shared serializer
+046480	2025-10-14T21:11:53	docs(config): surface parse errors early
