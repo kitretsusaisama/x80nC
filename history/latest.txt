@@ -1,1 +1,1 @@
-046447	2025-10-14T17:28:54	feat(deps): harden path normalisation
+046448	2025-10-14T17:37:51	chore(cli): align naming with spec
