@@ -1,1 +1,1 @@
-046453	2025-10-14T18:06:29	docs(runtime): simplify state machine
+046454	2025-10-14T18:17:58	refactor(config): shorten critical section
