@@ -1,1 +1,1 @@
-046459	2025-10-14T18:56:06	test(api): normalise unicode input
+046460	2025-10-14T19:06:44	feat(config): batch writes before flush
