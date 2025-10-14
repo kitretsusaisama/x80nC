@@ -1,1 +1,1 @@
-046471	2025-10-14T20:04:07	build(cli): tighten input validation
+046472	2025-10-14T20:08:46	test(cli): document migration steps
