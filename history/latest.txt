@@ -1,1 +1,1 @@
-046441	2025-10-14T16:56:11	style(ui): fix race in init order
+046442	2025-10-14T16:59:56	chore(config): verify checksum before write
