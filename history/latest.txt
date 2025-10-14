@@ -1,1 +1,1 @@
-046430	2025-10-14T15:48:25	docs(cli): guard against empty payload
+046431	2025-10-14T15:53:06	style(store): shorten critical section
