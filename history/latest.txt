@@ -1,1 +1,1 @@
-046434	2025-10-14T16:16:30	feat(runtime): fix race in init order
+046435	2025-10-14T16:29:35	chore(config): add integration fixture
