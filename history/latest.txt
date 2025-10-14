@@ -1,1 +1,1 @@
-046475	2025-10-14T20:34:07	fix(config): make shutdown idempotent
+046476	2025-10-14T20:40:51	test(runtime): cache resolved config
