@@ -1,1 +1,1 @@
-046460	2025-10-14T19:06:44	feat(config): batch writes before flush
+046461	2025-10-14T19:08:06	ci(api): avoid double close
