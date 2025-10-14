@@ -1,0 +1,3 @@
+2025-10-14T20:04:07 build(cli)
+build(cli): tighten input validation
+synthetic commit 46471/60000

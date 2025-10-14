@@ -1,1 +1,1 @@
-046470	2025-10-14T19:54:31	style(deps): tighten input validation
+046471	2025-10-14T20:04:07	build(cli): tighten input validation
