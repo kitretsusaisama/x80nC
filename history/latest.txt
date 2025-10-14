@@ -1,1 +1,1 @@
-046482	2025-10-14T21:28:42	build(core): tighten input validation
+046483	2025-10-14T21:34:54	test(deps): cache resolved config
