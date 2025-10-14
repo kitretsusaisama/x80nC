@@ -1,1 +1,1 @@
-046457	2025-10-14T18:39:23	refactor(runtime): fix off-by-one in pagination
+046458	2025-10-14T18:45:36	chore(build): shorten critical section
