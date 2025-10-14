@@ -1,1 +1,1 @@
-046424	2025-10-14T15:23:37	perf(deps): surface parse errors early
+046425	2025-10-14T15:24:55	fix(build): align naming with spec
