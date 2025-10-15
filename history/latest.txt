@@ -1,1 +1,1 @@
-046485	2025-10-14T21:52:15	test(store): verify checksum before write
+046486	2025-10-15T09:25:38	perf(runtime): drop deprecated option alias
