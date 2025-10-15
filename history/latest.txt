@@ -1,1 +1,1 @@
-046489	2025-10-15T15:17:20	feat(api): clean up unused imports
+046490	2025-10-15T18:25:14	build(api): add guard for stale cursor
