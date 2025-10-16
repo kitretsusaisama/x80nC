@@ -1,1 +1,1 @@
-046496	2025-10-16T12:08:25	feat(ui): add regression test for parser
+046497	2025-10-16T12:14:57	chore(runtime): add compat shim
