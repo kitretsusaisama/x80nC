@@ -1,1 +1,1 @@
-046495	2025-10-16T11:22:31	docs(config): reduce allocation in hot loop
+046496	2025-10-16T12:08:25	feat(ui): add regression test for parser
