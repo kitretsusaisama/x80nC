@@ -1,1 +1,1 @@
-046505	2025-10-16T15:14:12	fix(core): fix race in init order
+046506	2025-10-16T15:32:34	feat(config): guard against empty payload
