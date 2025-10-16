@@ -1,1 +1,1 @@
-046502	2025-10-16T14:39:12	ci(core): avoid double close
+046503	2025-10-16T14:49:01	build(deps): align naming with spec
