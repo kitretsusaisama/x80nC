@@ -1,1 +1,1 @@
-046510	2025-10-16T16:35:27	feat(runtime): cache resolved config
+046511	2025-10-16T17:07:28	test(runtime): avoid double close
