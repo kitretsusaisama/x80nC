@@ -1,1 +1,1 @@
-046494	2025-10-16T11:12:05	chore(api): move constants to module
+046495	2025-10-16T11:22:31	docs(config): reduce allocation in hot loop

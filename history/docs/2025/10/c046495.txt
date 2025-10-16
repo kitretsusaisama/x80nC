@@ -1,0 +1,3 @@
+2025-10-16T11:22:31 docs(config)
+docs(config): reduce allocation in hot loop
+synthetic commit 46495/60000
