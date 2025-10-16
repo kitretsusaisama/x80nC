@@ -1,1 +1,1 @@
-046500	2025-10-16T13:44:52	perf(store): harden path normalisation
+046501	2025-10-16T14:06:29	docs(api): simplify state machine
