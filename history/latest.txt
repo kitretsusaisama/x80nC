@@ -1,1 +1,1 @@
-046501	2025-10-16T14:06:29	docs(api): simplify state machine
+046502	2025-10-16T14:39:12	ci(core): avoid double close
