@@ -1,1 +1,1 @@
-046514	2025-10-16T18:09:33	perf(runtime): add missing null check
+046515	2025-10-16T18:55:33	fix(config): document error codes
