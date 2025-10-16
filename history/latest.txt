@@ -1,1 +1,1 @@
-046499	2025-10-16T12:56:37	style(ui): make shutdown idempotent
+046500	2025-10-16T13:44:52	perf(store): harden path normalisation
