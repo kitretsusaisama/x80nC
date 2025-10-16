@@ -1,1 +1,1 @@
-046503	2025-10-16T14:49:01	build(deps): align naming with spec
+046504	2025-10-16T15:08:33	perf(build): split loader from parser
