@@ -1,1 +1,1 @@
-046511	2025-10-16T17:07:28	test(runtime): avoid double close
+046512	2025-10-16T17:32:43	chore(deps): reduce allocation in hot loop
