@@ -1,1 +1,1 @@
-046504	2025-10-16T15:08:33	perf(build): split loader from parser
+046505	2025-10-16T15:14:12	fix(core): fix race in init order
