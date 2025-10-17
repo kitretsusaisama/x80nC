@@ -1,1 +1,1 @@
-046530	2025-10-17T15:08:52	fix(config): document error codes
+046531	2025-10-17T15:25:39	feat(docs): add schema version field
