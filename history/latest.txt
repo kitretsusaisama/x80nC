@@ -1,1 +1,1 @@
-046559	2025-10-17T20:09:11	build(api): collapse duplicate helpers
+046560	2025-10-17T20:25:08	chore(docs): add missing null check
