@@ -1,1 +1,1 @@
-046521	2025-10-17T13:28:08	build(config): clean up unused imports
+046522	2025-10-17T13:39:06	test(build): extract shared serializer
