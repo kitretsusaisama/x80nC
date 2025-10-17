@@ -1,1 +1,1 @@
-046542	2025-10-17T17:26:28	style(core): verify checksum before write
+046543	2025-10-17T17:32:02	chore(build): add integration fixture
