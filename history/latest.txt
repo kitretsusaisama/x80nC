@@ -1,1 +1,1 @@
-046529	2025-10-17T15:03:49	ci(core): add regression test for parser
+046530	2025-10-17T15:08:52	fix(config): document error codes
