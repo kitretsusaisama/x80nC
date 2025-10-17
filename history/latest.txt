@@ -1,1 +1,1 @@
-046528	2025-10-17T14:58:18	refactor(core): add integration fixture
+046529	2025-10-17T15:03:49	ci(core): add regression test for parser
