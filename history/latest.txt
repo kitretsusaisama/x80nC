@@ -1,1 +1,1 @@
-046531	2025-10-17T15:25:39	feat(docs): add schema version field
+046532	2025-10-17T15:32:32	refactor(api): add integration fixture
