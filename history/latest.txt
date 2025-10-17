@@ -1,1 +1,1 @@
-046550	2025-10-17T19:07:31	feat(runtime): avoid double close
+046551	2025-10-17T19:14:00	fix(deps): document migration steps
