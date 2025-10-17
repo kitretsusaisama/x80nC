@@ -1,1 +1,1 @@
-046539	2025-10-17T16:46:47	chore(deps): document error codes
+046540	2025-10-17T17:04:46	fix(cli): shorten critical section
