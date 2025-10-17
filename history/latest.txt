@@ -1,1 +1,1 @@
-046537	2025-10-17T16:24:36	test(config): replace magic number with constant
+046538	2025-10-17T16:40:39	style(runtime): add schema version field
