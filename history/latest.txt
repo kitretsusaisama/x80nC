@@ -1,1 +1,1 @@
-046546	2025-10-17T18:16:32	refactor(runtime): batch writes before flush
+046547	2025-10-17T18:34:42	test(core): fix off-by-one in pagination
