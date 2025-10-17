@@ -1,1 +1,1 @@
-046523	2025-10-17T13:49:34	ci(docs): shorten critical section
+046524	2025-10-17T13:53:17	fix(docs): add guard for stale cursor
