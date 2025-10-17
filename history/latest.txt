@@ -1,1 +1,1 @@
-046564	2025-10-17T21:17:46	fix(docs): reduce allocation in hot loop
+046565	2025-10-17T21:19:14	feat(docs): make shutdown idempotent
