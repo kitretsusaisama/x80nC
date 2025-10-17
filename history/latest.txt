@@ -1,1 +1,1 @@
-046549	2025-10-17T18:57:39	fix(core): add structured log fields
+046550	2025-10-17T19:07:31	feat(runtime): avoid double close
