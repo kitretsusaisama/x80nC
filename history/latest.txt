@@ -1,1 +1,1 @@
-046519	2025-10-17T13:11:27	refactor(config): align naming with spec
+046520	2025-10-17T13:12:46	refactor(runtime): split loader from parser
