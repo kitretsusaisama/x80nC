@@ -1,1 +1,1 @@
-046527	2025-10-17T14:39:45	chore(runtime): fix incorrect default
+046528	2025-10-17T14:58:18	refactor(core): add integration fixture
