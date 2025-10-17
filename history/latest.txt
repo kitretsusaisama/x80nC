@@ -1,1 +1,1 @@
-046534	2025-10-17T15:54:33	test(deps): harden path normalisation
+046535	2025-10-17T16:04:48	refactor(cli): extract shared serializer
