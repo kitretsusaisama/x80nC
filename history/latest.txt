@@ -1,1 +1,1 @@
-046553	2025-10-17T19:31:04	chore(deps): batch writes before flush
+046554	2025-10-17T19:31:49	refactor(api): add missing null check
