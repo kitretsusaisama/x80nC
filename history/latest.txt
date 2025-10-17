@@ -1,1 +1,1 @@
-046538	2025-10-17T16:40:39	style(runtime): add schema version field
+046539	2025-10-17T16:46:47	chore(deps): document error codes
