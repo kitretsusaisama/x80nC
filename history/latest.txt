@@ -1,1 +1,1 @@
-046525	2025-10-17T14:10:02	fix(api): shorten critical section
+046526	2025-10-17T14:24:25	fix(config): add retry backoff to client
