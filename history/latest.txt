@@ -1,1 +1,1 @@
-046563	2025-10-17T21:11:57	perf(runtime): replace magic number with constant
+046564	2025-10-17T21:17:46	fix(docs): reduce allocation in hot loop
