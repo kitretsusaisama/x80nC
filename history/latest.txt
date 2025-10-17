@@ -1,1 +1,1 @@
-046515	2025-10-16T18:55:33	fix(config): document error codes
+046516	2025-10-17T12:38:33	style(runtime): reduce allocation in hot loop
