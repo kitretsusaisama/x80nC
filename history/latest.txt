@@ -1,1 +1,1 @@
-046545	2025-10-17T17:56:50	refactor(ui): split loader from parser
+046546	2025-10-17T18:16:32	refactor(runtime): batch writes before flush
