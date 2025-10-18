@@ -1,1 +1,1 @@
-046567	2025-10-18T13:41:01	refactor(cli): add integration fixture
+046568	2025-10-18T14:45:17	fix(store): replace magic number with constant
