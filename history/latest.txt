@@ -1,1 +1,1 @@
-046566	2025-10-18T11:02:49	feat(store): verify checksum before write
+046567	2025-10-18T13:41:01	refactor(cli): add integration fixture
