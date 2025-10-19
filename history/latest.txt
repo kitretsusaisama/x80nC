@@ -1,1 +1,1 @@
-046593	2025-10-19T22:09:53	perf(api): shorten critical section
+046594	2025-10-19T22:43:15	test(config): add guard for stale cursor
