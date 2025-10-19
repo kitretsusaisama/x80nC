@@ -1,1 +1,1 @@
-046576	2025-10-19T13:30:16	style(config): clean up unused imports
+046577	2025-10-19T13:54:25	docs(api): extract shared serializer
