@@ -1,1 +1,1 @@
-046591	2025-10-19T20:48:42	chore(build): shorten critical section
+046592	2025-10-19T21:30:17	style(deps): avoid double close
