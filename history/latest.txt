@@ -1,1 +1,1 @@
-046583	2025-10-19T16:39:47	style(runtime): add structured log fields
+046584	2025-10-19T17:24:56	refactor(config): batch writes before flush
