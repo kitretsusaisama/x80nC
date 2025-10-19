@@ -1,1 +1,1 @@
-046577	2025-10-19T13:54:25	docs(api): extract shared serializer
+046578	2025-10-19T14:31:09	fix(runtime): add missing null check
