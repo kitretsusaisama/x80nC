@@ -1,1 +1,1 @@
-046585	2025-10-19T17:55:20	docs(ui): add missing null check
+046586	2025-10-19T18:38:58	fix(cli): document migration steps
