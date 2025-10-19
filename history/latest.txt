@@ -1,1 +1,1 @@
-046584	2025-10-19T17:24:56	refactor(config): batch writes before flush
+046585	2025-10-19T17:55:20	docs(ui): add missing null check
