@@ -1,1 +1,1 @@
-046578	2025-10-19T14:31:09	fix(runtime): add missing null check
+046579	2025-10-19T15:02:10	feat(ui): make shutdown idempotent
