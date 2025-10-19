@@ -1,1 +1,1 @@
-046592	2025-10-19T21:30:17	style(deps): avoid double close
+046593	2025-10-19T22:09:53	perf(api): shorten critical section
