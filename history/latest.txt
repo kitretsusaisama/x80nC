@@ -1,1 +1,1 @@
-046608	2025-10-20T17:12:04	build(core): replace magic number with constant
+046609	2025-10-20T17:22:15	build(docs): cache resolved config
