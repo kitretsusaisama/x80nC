@@ -1,1 +1,1 @@
-046604	2025-10-20T15:49:28	feat(build): normalise unicode input
+046605	2025-10-20T16:00:49	docs(store): verify checksum before write
