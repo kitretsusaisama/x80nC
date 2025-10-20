@@ -1,1 +1,1 @@
-046605	2025-10-20T16:00:49	docs(store): verify checksum before write
+046606	2025-10-20T16:43:47	chore(cli): add regression test for parser
