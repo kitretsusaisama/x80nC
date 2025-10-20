@@ -1,1 +1,1 @@
-046597	2025-10-20T12:41:18	build(runtime): add schema version field
+046598	2025-10-20T13:03:44	ci(cli): drop deprecated option alias
