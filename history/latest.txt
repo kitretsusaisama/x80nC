@@ -1,1 +1,1 @@
-046606	2025-10-20T16:43:47	chore(cli): add regression test for parser
+046607	2025-10-20T16:57:07	perf(build): add missing null check
