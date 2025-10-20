@@ -1,1 +1,1 @@
-046607	2025-10-20T16:57:07	perf(build): add missing null check
+046608	2025-10-20T17:12:04	build(core): replace magic number with constant
