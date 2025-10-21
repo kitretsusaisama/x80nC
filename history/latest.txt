@@ -1,1 +1,1 @@
-046662	2025-10-21T21:15:02	test(docs): add integration fixture
+046663	2025-10-21T21:34:46	fix(core): add retry backoff to client
