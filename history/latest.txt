@@ -1,1 +1,1 @@
-046630	2025-10-21T14:28:06	test(build): add guard for stale cursor
+046631	2025-10-21T14:40:41	feat(api): document error codes
