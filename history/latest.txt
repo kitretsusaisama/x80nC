@@ -1,1 +1,1 @@
-046661	2025-10-21T21:12:30	docs(store): tighten input validation
+046662	2025-10-21T21:15:02	test(docs): add integration fixture
