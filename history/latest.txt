@@ -1,1 +1,1 @@
-046658	2025-10-21T20:33:08	chore(deps): document migration steps
+046659	2025-10-21T20:54:37	style(api): batch writes before flush
