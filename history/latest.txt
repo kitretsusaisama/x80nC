@@ -1,1 +1,1 @@
-046617	2025-10-21T11:40:56	chore(cli): add guard for stale cursor
+046618	2025-10-21T11:54:50	style(ui): batch writes before flush
