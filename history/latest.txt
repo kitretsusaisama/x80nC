@@ -1,1 +1,1 @@
-046641	2025-10-21T16:52:49	chore(build): reduce allocation in hot loop
+046642	2025-10-21T17:15:10	build(deps): fix race in init order
