@@ -1,1 +1,1 @@
-046659	2025-10-21T20:54:37	style(api): batch writes before flush
+046660	2025-10-21T21:10:36	feat(docs): batch writes before flush
