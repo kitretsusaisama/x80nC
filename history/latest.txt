@@ -1,1 +1,1 @@
-046627	2025-10-21T13:48:29	build(api): bound queue growth
+046628	2025-10-21T13:59:19	chore(cli): fix incorrect default
