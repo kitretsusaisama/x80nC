@@ -1,1 +1,1 @@
-046636	2025-10-21T15:36:14	refactor(core): bound queue growth
+046637	2025-10-21T15:52:19	build(deps): tighten input validation
