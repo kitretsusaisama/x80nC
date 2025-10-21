@@ -1,1 +1,1 @@
-046650	2025-10-21T19:10:48	refactor(config): pin dependency range
+046651	2025-10-21T19:21:54	build(config): bound queue growth
