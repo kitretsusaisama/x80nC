@@ -1,1 +1,1 @@
-046644	2025-10-21T17:20:27	test(cli): add schema version field
+046645	2025-10-21T17:40:46	chore(core): fix off-by-one in pagination
