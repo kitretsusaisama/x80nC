@@ -1,1 +1,1 @@
-046613	2025-10-21T10:58:30	perf(docs): normalise unicode input
+046614	2025-10-21T11:22:48	build(api): batch writes before flush
