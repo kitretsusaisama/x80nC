@@ -1,1 +1,1 @@
-046663	2025-10-21T21:34:46	fix(core): add retry backoff to client
+046664	2025-10-21T21:45:31	style(cli): verify checksum before write
