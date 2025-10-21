@@ -1,1 +1,1 @@
-046660	2025-10-21T21:10:36	feat(docs): batch writes before flush
+046661	2025-10-21T21:12:30	docs(store): tighten input validation
