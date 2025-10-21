@@ -1,1 +1,1 @@
-046624	2025-10-21T13:22:20	feat(docs): add integration fixture
+046625	2025-10-21T13:26:04	perf(docs): bound queue growth
