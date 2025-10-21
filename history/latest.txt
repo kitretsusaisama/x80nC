@@ -1,1 +1,1 @@
-046632	2025-10-21T14:45:23	feat(store): add structured log fields
+046633	2025-10-21T15:04:44	perf(build): add integration fixture
