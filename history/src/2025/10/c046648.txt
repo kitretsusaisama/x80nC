@@ -1,0 +1,3 @@
+2025-10-21T18:37:43 perf(deps)
+perf(deps): avoid double close
+synthetic commit 46648/60000

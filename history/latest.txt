@@ -1,1 +1,1 @@
-046647	2025-10-21T18:13:46	refactor(cli): tighten input validation
+046648	2025-10-21T18:37:43	perf(deps): avoid double close
