@@ -1,1 +1,1 @@
-046649	2025-10-21T18:55:04	fix(core): batch writes before flush
+046650	2025-10-21T19:10:48	refactor(config): pin dependency range
