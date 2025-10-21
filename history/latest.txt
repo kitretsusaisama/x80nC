@@ -1,1 +1,1 @@
-046628	2025-10-21T13:59:19	chore(cli): fix incorrect default
+046629	2025-10-21T14:10:37	style(docs): add guard for stale cursor
