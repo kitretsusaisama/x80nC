@@ -1,1 +1,1 @@
-046648	2025-10-21T18:37:43	perf(deps): avoid double close
+046649	2025-10-21T18:55:04	fix(core): batch writes before flush
