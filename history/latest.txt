@@ -1,1 +1,1 @@
-046622	2025-10-21T12:59:27	refactor(config): add integration fixture
+046623	2025-10-21T13:01:21	ci(core): fix incorrect default
