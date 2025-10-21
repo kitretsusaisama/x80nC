@@ -1,1 +1,1 @@
-046643	2025-10-21T17:17:29	chore(deps): tighten input validation
+046644	2025-10-21T17:20:27	test(cli): add schema version field
