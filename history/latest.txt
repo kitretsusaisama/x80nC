@@ -1,1 +1,1 @@
-046637	2025-10-21T15:52:19	build(deps): tighten input validation
+046638	2025-10-21T16:03:46	perf(store): simplify state machine
