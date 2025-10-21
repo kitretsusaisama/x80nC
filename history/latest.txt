@@ -1,1 +1,1 @@
-046642	2025-10-21T17:15:10	build(deps): fix race in init order
+046643	2025-10-21T17:17:29	chore(deps): tighten input validation
