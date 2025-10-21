@@ -1,1 +1,1 @@
-046656	2025-10-21T20:09:36	refactor(core): split loader from parser
+046657	2025-10-21T20:18:19	perf(build): collapse duplicate helpers
