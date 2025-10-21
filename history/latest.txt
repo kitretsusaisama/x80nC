@@ -1,1 +1,1 @@
-046631	2025-10-21T14:40:41	feat(api): document error codes
+046632	2025-10-21T14:45:23	feat(store): add structured log fields
