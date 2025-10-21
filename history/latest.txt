@@ -1,1 +1,1 @@
-046664	2025-10-21T21:45:31	style(cli): verify checksum before write
+046665	2025-10-21T21:58:49	feat(core): add structured log fields
