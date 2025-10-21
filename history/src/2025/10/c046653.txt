@@ -1,0 +1,3 @@
+2025-10-21T19:41:27 refactor(store)
+refactor(store): drop deprecated option alias
+synthetic commit 46653/60000

@@ -1,1 +1,1 @@
-046652	2025-10-21T19:31:16	feat(core): add timeout to outbound call
+046653	2025-10-21T19:41:27	refactor(store): drop deprecated option alias
