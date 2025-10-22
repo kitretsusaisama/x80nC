@@ -1,1 +1,1 @@
-046667	2025-10-22T13:36:31	perf(cli): reduce allocation in hot loop
+046668	2025-10-22T13:55:21	perf(ui): add integration fixture
