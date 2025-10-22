@@ -1,1 +1,1 @@
-046680	2025-10-22T17:50:50	chore(build): tighten input validation
+046681	2025-10-22T18:03:35	refactor(build): pin dependency range
