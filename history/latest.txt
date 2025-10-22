@@ -1,1 +1,1 @@
-046671	2025-10-22T14:51:05	chore(runtime): normalise unicode input
+046672	2025-10-22T15:15:27	build(ui): add schema version field
