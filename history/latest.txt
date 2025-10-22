@@ -1,1 +1,1 @@
-046678	2025-10-22T16:49:33	perf(deps): add guard for stale cursor
+046679	2025-10-22T17:26:59	ci(runtime): move constants to module
