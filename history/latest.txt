@@ -1,1 +1,1 @@
-046679	2025-10-22T17:26:59	ci(runtime): move constants to module
+046680	2025-10-22T17:50:50	chore(build): tighten input validation
