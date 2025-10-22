@@ -1,1 +1,1 @@
-046674	2025-10-22T15:23:04	test(core): normalise unicode input
+046675	2025-10-22T15:40:14	perf(cli): add integration fixture
