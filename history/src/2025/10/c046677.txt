@@ -1,0 +1,3 @@
+2025-10-22T16:30:05 refactor(core)
+refactor(core): split loader from parser
+synthetic commit 46677/60000
