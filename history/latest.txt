@@ -1,1 +1,1 @@
-046681	2025-10-22T18:03:35	refactor(build): pin dependency range
+046682	2025-10-22T18:35:51	ci(build): simplify state machine
