@@ -1,0 +1,3 @@
+2025-10-22T15:19:57 feat(cli)
+feat(cli): fix race in init order
+synthetic commit 46673/60000
