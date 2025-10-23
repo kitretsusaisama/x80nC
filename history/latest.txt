@@ -1,1 +1,1 @@
-046687	2025-10-23T13:00:19	test(docs): verify checksum before write
+046688	2025-10-23T13:06:25	fix(store): fix race in init order
