@@ -1,1 +1,1 @@
-046735	2025-10-23T18:10:27	docs(ui): replace magic number with constant
+046736	2025-10-23T18:15:34	style(store): document error codes
