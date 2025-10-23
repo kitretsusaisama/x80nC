@@ -1,1 +1,1 @@
-046704	2025-10-23T14:48:19	test(ui): fix race in init order
+046705	2025-10-23T14:54:26	fix(docs): replace magic number with constant
