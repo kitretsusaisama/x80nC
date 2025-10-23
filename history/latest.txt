@@ -1,1 +1,1 @@
-046702	2025-10-23T14:35:49	test(cli): add structured log fields
+046703	2025-10-23T14:44:55	build(store): add guard for stale cursor
