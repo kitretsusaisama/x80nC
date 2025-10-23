@@ -1,0 +1,3 @@
+2025-10-23T16:02:39 docs(store)
+docs(store): fix off-by-one in pagination
+synthetic commit 46715/60000
