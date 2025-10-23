@@ -1,1 +1,1 @@
-046724	2025-10-23T16:55:16	refactor(api): add compat shim
+046725	2025-10-23T16:58:53	test(config): document migration steps
