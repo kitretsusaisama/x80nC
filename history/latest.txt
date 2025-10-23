@@ -1,1 +1,1 @@
-046706	2025-10-23T15:01:31	test(store): document migration steps
+046707	2025-10-23T15:04:12	refactor(cli): reduce allocation in hot loop
