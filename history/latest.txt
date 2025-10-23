@@ -1,1 +1,1 @@
-046734	2025-10-23T18:08:46	perf(config): add schema version field
+046735	2025-10-23T18:10:27	docs(ui): replace magic number with constant
