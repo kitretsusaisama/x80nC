@@ -1,1 +1,1 @@
-046712	2025-10-23T15:43:00	chore(docs): guard against empty payload
+046713	2025-10-23T15:53:11	style(cli): document migration steps
