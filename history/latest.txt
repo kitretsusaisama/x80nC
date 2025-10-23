@@ -1,1 +1,1 @@
-046721	2025-10-23T16:37:28	ci(deps): surface parse errors early
+046722	2025-10-23T16:40:20	docs(runtime): add structured log fields
