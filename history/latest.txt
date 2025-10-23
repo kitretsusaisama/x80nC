@@ -1,1 +1,1 @@
-046707	2025-10-23T15:04:12	refactor(cli): reduce allocation in hot loop
+046708	2025-10-23T15:15:32	style(store): remove dead branch
