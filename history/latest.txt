@@ -1,1 +1,1 @@
-046688	2025-10-23T13:06:25	fix(store): fix race in init order
+046689	2025-10-23T13:15:57	refactor(api): surface parse errors early
