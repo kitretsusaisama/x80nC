@@ -1,1 +1,1 @@
-046716	2025-10-23T16:04:26	perf(store): move constants to module
+046717	2025-10-23T16:12:19	ci(ui): guard against empty payload
