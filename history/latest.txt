@@ -1,1 +1,1 @@
-046705	2025-10-23T14:54:26	fix(docs): replace magic number with constant
+046706	2025-10-23T15:01:31	test(store): document migration steps
