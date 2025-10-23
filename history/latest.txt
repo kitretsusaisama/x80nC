@@ -1,1 +1,1 @@
-046715	2025-10-23T16:02:39	docs(store): fix off-by-one in pagination
+046716	2025-10-23T16:04:26	perf(store): move constants to module
