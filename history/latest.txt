@@ -1,1 +1,1 @@
-046740	2025-10-23T18:33:06	test(store): add missing null check
+046741	2025-10-23T18:35:15	build(config): add structured log fields
