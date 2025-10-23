@@ -1,1 +1,1 @@
-046699	2025-10-23T14:20:15	test(core): move constants to module
+046700	2025-10-23T14:22:48	ci(core): normalise unicode input
