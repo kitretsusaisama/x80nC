@@ -1,1 +1,1 @@
-046729	2025-10-23T17:29:18	fix(config): document error codes
+046730	2025-10-23T17:39:15	feat(deps): fix off-by-one in pagination
