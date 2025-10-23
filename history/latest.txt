@@ -1,1 +1,1 @@
-046719	2025-10-23T16:23:09	build(ui): shorten critical section
+046720	2025-10-23T16:28:56	docs(ui): replace magic number with constant
