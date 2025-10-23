@@ -1,1 +1,1 @@
-046717	2025-10-23T16:12:19	ci(ui): guard against empty payload
+046718	2025-10-23T16:13:52	chore(store): add schema version field
