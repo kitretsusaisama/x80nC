@@ -1,1 +1,1 @@
-046732	2025-10-23T17:53:44	build(deps): avoid double close
+046733	2025-10-23T18:00:49	feat(store): add structured log fields
