@@ -1,1 +1,1 @@
-046690	2025-10-23T13:21:23	docs(store): shorten critical section
+046691	2025-10-23T13:32:45	fix(deps): add compat shim
