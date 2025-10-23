@@ -1,1 +1,1 @@
-046738	2025-10-23T18:21:01	fix(cli): cache resolved config
+046739	2025-10-23T18:27:35	refactor(runtime): add bench for sort path
