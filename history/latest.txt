@@ -1,1 +1,1 @@
-046767	2025-10-24T11:55:12	style(api): harden path normalisation
+046768	2025-10-24T12:06:12	test(runtime): add structured log fields
