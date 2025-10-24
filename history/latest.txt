@@ -1,1 +1,1 @@
-046751	2025-10-24T09:58:15	feat(docs): shorten critical section
+046752	2025-10-24T10:01:15	fix(core): extract shared serializer
