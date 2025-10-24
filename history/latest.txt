@@ -1,1 +1,1 @@
-046746	2025-10-24T09:14:42	chore(core): add compat shim
+046747	2025-10-24T09:20:02	ci(runtime): make shutdown idempotent
