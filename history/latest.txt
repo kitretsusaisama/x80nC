@@ -1,1 +1,1 @@
-046801	2025-10-24T17:18:31	build(runtime): align naming with spec
+046802	2025-10-24T17:26:54	style(runtime): add integration fixture
