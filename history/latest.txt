@@ -1,1 +1,1 @@
-046790	2025-10-24T16:04:56	ci(config): add missing null check
+046791	2025-10-24T16:18:55	chore(ui): surface parse errors early
