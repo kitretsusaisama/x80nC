@@ -1,1 +1,1 @@
-046758	2025-10-24T10:37:03	test(api): guard against empty payload
+046759	2025-10-24T10:41:28	build(api): add guard for stale cursor
