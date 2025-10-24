@@ -1,1 +1,1 @@
-046766	2025-10-24T11:40:22	test(config): align naming with spec
+046767	2025-10-24T11:55:12	style(api): harden path normalisation
