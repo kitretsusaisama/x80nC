@@ -1,1 +1,1 @@
-046800	2025-10-24T17:16:30	refactor(ui): add guard for stale cursor
+046801	2025-10-24T17:18:31	build(runtime): align naming with spec
