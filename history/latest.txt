@@ -1,1 +1,1 @@
-046795	2025-10-24T16:49:32	ci(build): verify checksum before write
+046796	2025-10-24T16:50:51	refactor(api): add guard for stale cursor
