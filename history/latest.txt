@@ -1,1 +1,1 @@
-046786	2025-10-24T15:20:37	feat(core): make shutdown idempotent
+046787	2025-10-24T15:35:31	refactor(core): fix off-by-one in pagination
