@@ -1,1 +1,1 @@
-046781	2025-10-24T14:36:10	build(docs): bound queue growth
+046782	2025-10-24T14:49:25	perf(runtime): tighten input validation
