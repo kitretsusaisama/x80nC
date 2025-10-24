@@ -1,1 +1,1 @@
-046794	2025-10-24T16:38:22	fix(ui): document error codes
+046795	2025-10-24T16:49:32	ci(build): verify checksum before write
