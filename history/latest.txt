@@ -1,1 +1,1 @@
-046783	2025-10-24T15:04:51	docs(cli): align naming with spec
+046784	2025-10-24T15:10:28	perf(config): move constants to module
