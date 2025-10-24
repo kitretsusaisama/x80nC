@@ -1,1 +1,1 @@
-046750	2025-10-24T09:50:31	perf(ui): make shutdown idempotent
+046751	2025-10-24T09:58:15	feat(docs): shorten critical section
