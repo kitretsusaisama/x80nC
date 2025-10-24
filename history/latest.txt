@@ -1,1 +1,1 @@
-046771	2025-10-24T12:37:05	perf(docs): document error codes
+046772	2025-10-24T12:51:28	fix(docs): surface parse errors early
