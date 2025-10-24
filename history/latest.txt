@@ -1,1 +1,1 @@
-046759	2025-10-24T10:41:28	build(api): add guard for stale cursor
+046760	2025-10-24T10:43:16	style(core): fix off-by-one in pagination
