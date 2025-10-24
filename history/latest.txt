@@ -1,1 +1,1 @@
-046769	2025-10-24T12:15:16	style(api): document error codes
+046770	2025-10-24T12:31:13	refactor(core): simplify state machine
