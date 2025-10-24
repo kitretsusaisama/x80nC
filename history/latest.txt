@@ -1,1 +1,1 @@
-046796	2025-10-24T16:50:51	refactor(api): add guard for stale cursor
+046797	2025-10-24T16:59:18	style(runtime): drop deprecated option alias
