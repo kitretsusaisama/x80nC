@@ -1,1 +1,1 @@
-046760	2025-10-24T10:43:16	style(core): fix off-by-one in pagination
+046761	2025-10-24T10:45:45	chore(docs): add missing null check
