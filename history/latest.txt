@@ -1,1 +1,1 @@
-046749	2025-10-24T09:41:46	refactor(deps): guard against empty payload
+046750	2025-10-24T09:50:31	perf(ui): make shutdown idempotent
