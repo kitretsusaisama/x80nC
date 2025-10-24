@@ -1,1 +1,1 @@
-046784	2025-10-24T15:10:28	perf(config): move constants to module
+046785	2025-10-24T15:13:21	perf(ui): make shutdown idempotent
