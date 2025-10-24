@@ -1,1 +1,1 @@
-046798	2025-10-24T17:00:56	fix(core): tighten input validation
+046799	2025-10-24T17:13:03	feat(deps): shorten critical section
