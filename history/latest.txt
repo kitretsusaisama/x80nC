@@ -1,1 +1,1 @@
-046774	2025-10-24T13:15:29	test(runtime): shorten critical section
+046775	2025-10-24T13:28:15	style(api): make shutdown idempotent
