@@ -1,1 +1,1 @@
-046768	2025-10-24T12:06:12	test(runtime): add structured log fields
+046769	2025-10-24T12:15:16	style(api): document error codes
