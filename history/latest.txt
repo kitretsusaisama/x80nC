@@ -1,1 +1,1 @@
-046792	2025-10-24T16:31:18	refactor(api): add guard for stale cursor
+046793	2025-10-24T16:33:41	test(config): add integration fixture
