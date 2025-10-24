@@ -1,1 +1,1 @@
-046745	2025-10-23T19:01:09	test(core): fix incorrect default
+046746	2025-10-24T09:14:42	chore(core): add compat shim
