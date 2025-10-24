@@ -1,1 +1,1 @@
-046776	2025-10-24T13:33:58	fix(store): verify checksum before write
+046777	2025-10-24T13:46:34	chore(core): guard against empty payload
