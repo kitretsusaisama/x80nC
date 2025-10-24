@@ -1,1 +1,1 @@
-046789	2025-10-24T15:52:58	fix(build): document error codes
+046790	2025-10-24T16:04:56	ci(config): add missing null check
