@@ -1,1 +1,1 @@
-046762	2025-10-24T10:58:06	test(ui): add timeout to outbound call
+046763	2025-10-24T11:09:39	ci(core): add missing null check
