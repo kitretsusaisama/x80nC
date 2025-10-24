@@ -1,1 +1,1 @@
-046785	2025-10-24T15:13:21	perf(ui): make shutdown idempotent
+046786	2025-10-24T15:20:37	feat(core): make shutdown idempotent
