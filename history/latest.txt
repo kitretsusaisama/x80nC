@@ -1,1 +1,1 @@
-046816	2025-10-25T15:23:01	style(runtime): extract shared serializer
+046817	2025-10-25T15:40:12	refactor(config): add schema version field
