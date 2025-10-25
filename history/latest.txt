@@ -1,1 +1,1 @@
-046829	2025-10-25T18:52:51	test(runtime): tighten input validation
+046830	2025-10-25T19:21:11	ci(api): reduce allocation in hot loop
