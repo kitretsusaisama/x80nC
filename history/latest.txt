@@ -1,1 +1,1 @@
-046830	2025-10-25T19:21:11	ci(api): reduce allocation in hot loop
+046831	2025-10-25T19:44:27	docs(deps): cache resolved config
