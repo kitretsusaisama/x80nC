@@ -1,1 +1,1 @@
-046820	2025-10-25T16:44:02	feat(config): tighten input validation
+046821	2025-10-25T17:12:24	docs(cli): add timeout to outbound call
