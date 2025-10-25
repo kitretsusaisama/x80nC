@@ -1,1 +1,1 @@
-046818	2025-10-25T16:08:23	perf(api): collapse duplicate helpers
+046819	2025-10-25T16:25:46	ci(api): avoid double close
