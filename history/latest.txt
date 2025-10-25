@@ -1,1 +1,1 @@
-046807	2025-10-25T13:18:27	build(runtime): extract shared serializer
+046808	2025-10-25T13:23:16	chore(runtime): fix incorrect default
