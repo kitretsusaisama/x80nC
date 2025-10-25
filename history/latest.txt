@@ -1,1 +1,1 @@
-046837	2025-10-25T20:51:58	style(cli): clean up unused imports
+046838	2025-10-25T21:07:33	test(core): pin dependency range
