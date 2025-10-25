@@ -1,1 +1,1 @@
-046810	2025-10-25T13:39:56	chore(runtime): cache resolved config
+046811	2025-10-25T13:47:07	chore(deps): avoid double close
