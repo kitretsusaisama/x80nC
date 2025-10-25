@@ -1,0 +1,3 @@
+2025-10-25T13:18:27 build(runtime)
+build(runtime): extract shared serializer
+synthetic commit 46807/60000
