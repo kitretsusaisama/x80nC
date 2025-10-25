@@ -1,1 +1,1 @@
-046815	2025-10-25T15:15:49	ci(api): batch writes before flush
+046816	2025-10-25T15:23:01	style(runtime): extract shared serializer
