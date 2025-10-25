@@ -1,1 +1,1 @@
-046835	2025-10-25T20:17:24	build(build): verify checksum before write
+046836	2025-10-25T20:28:56	docs(ui): extract shared serializer
