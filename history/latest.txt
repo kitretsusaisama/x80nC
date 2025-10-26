@@ -1,1 +1,1 @@
-046841	2025-10-26T11:25:22	fix(deps): make shutdown idempotent
+046842	2025-10-26T12:07:18	refactor(store): batch writes before flush
