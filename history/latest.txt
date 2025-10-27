@@ -1,1 +1,1 @@
-046871	2025-10-27T14:54:01	feat(cli): normalise unicode input
+046872	2025-10-27T15:21:17	style(api): avoid double close
