@@ -1,1 +1,1 @@
-046866	2025-10-27T14:07:42	refactor(build): stabilise ordering of results
+046867	2025-10-27T14:26:52	docs(runtime): surface parse errors early
