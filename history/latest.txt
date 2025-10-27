@@ -1,1 +1,1 @@
-046870	2025-10-27T14:47:07	style(core): fix incorrect default
+046871	2025-10-27T14:54:01	feat(cli): normalise unicode input
