@@ -1,1 +1,1 @@
-046850	2025-10-27T09:54:51	test(docs): extract shared serializer
+046851	2025-10-27T10:21:36	refactor(store): collapse duplicate helpers
