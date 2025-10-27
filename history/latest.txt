@@ -1,1 +1,1 @@
-046892	2025-10-27T19:46:18	perf(docs): add bench for sort path
+046893	2025-10-27T19:56:00	refactor(cli): add retry backoff to client
