@@ -1,1 +1,1 @@
-046857	2025-10-27T11:30:42	style(config): add schema version field
+046858	2025-10-27T11:40:21	style(cli): verify checksum before write
