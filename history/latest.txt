@@ -1,1 +1,1 @@
-046888	2025-10-27T19:14:17	perf(runtime): drop deprecated option alias
+046889	2025-10-27T19:24:48	chore(api): add schema version field
