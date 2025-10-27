@@ -1,1 +1,1 @@
-046863	2025-10-27T13:19:08	chore(cli): extract shared serializer
+046864	2025-10-27T13:33:23	chore(docs): add schema version field
