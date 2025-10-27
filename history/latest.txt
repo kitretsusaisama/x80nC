@@ -1,1 +1,1 @@
-046855	2025-10-27T11:07:40	docs(core): batch writes before flush
+046856	2025-10-27T11:11:14	build(api): stabilise ordering of results
