@@ -1,1 +1,1 @@
-046879	2025-10-27T17:20:41	build(config): fix race in init order
+046880	2025-10-27T17:36:24	feat(api): add guard for stale cursor
