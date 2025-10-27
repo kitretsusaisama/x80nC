@@ -1,1 +1,1 @@
-046867	2025-10-27T14:26:52	docs(runtime): surface parse errors early
+046868	2025-10-27T14:31:30	test(runtime): move constants to module
