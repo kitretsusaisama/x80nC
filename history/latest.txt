@@ -1,1 +1,1 @@
-046858	2025-10-27T11:40:21	style(cli): verify checksum before write
+046859	2025-10-27T11:50:47	perf(docs): reduce allocation in hot loop
