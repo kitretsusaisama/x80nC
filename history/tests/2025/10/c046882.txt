@@ -1,0 +1,3 @@
+2025-10-27T18:06:27 test(ui)
+test(ui): harden path normalisation
+synthetic commit 46882/60000

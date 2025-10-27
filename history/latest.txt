@@ -1,1 +1,1 @@
-046881	2025-10-27T17:44:38	fix(store): add schema version field
+046882	2025-10-27T18:06:27	test(ui): harden path normalisation
