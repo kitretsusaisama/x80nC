@@ -1,1 +1,1 @@
-046875	2025-10-27T16:03:22	ci(runtime): clean up unused imports
+046876	2025-10-27T16:22:16	perf(config): extract shared serializer
