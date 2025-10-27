@@ -1,1 +1,1 @@
-046859	2025-10-27T11:50:47	perf(docs): reduce allocation in hot loop
+046860	2025-10-27T12:12:07	style(api): document error codes
