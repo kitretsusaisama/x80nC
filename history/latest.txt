@@ -1,1 +1,1 @@
-046893	2025-10-27T19:56:00	refactor(cli): add retry backoff to client
+046894	2025-10-27T20:21:48	style(docs): verify checksum before write
