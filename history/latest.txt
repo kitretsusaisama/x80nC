@@ -1,1 +1,1 @@
-046887	2025-10-27T19:12:45	perf(docs): normalise unicode input
+046888	2025-10-27T19:14:17	perf(runtime): drop deprecated option alias
