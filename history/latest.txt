@@ -1,1 +1,1 @@
-046851	2025-10-27T10:21:36	refactor(store): collapse duplicate helpers
+046852	2025-10-27T10:43:09	refactor(core): add missing null check
