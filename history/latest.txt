@@ -1,1 +1,1 @@
-046886	2025-10-27T19:07:13	build(api): verify checksum before write
+046887	2025-10-27T19:12:45	perf(docs): normalise unicode input
