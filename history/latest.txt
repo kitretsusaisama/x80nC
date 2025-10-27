@@ -1,1 +1,1 @@
-046862	2025-10-27T12:52:27	build(core): extract shared serializer
+046863	2025-10-27T13:19:08	chore(cli): extract shared serializer
