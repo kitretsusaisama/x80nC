@@ -1,1 +1,1 @@
-046880	2025-10-27T17:36:24	feat(api): add guard for stale cursor
+046881	2025-10-27T17:44:38	fix(store): add schema version field

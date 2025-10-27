@@ -1,0 +1,3 @@
+2025-10-27T17:44:38 fix(store)
+fix(store): add schema version field
+synthetic commit 46881/60000
