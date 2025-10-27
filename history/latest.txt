@@ -1,1 +1,1 @@
-046882	2025-10-27T18:06:27	test(ui): harden path normalisation
+046883	2025-10-27T18:27:18	docs(runtime): move constants to module
