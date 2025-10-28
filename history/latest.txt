@@ -1,1 +1,1 @@
-046919	2025-10-28T17:48:47	feat(runtime): drop deprecated option alias
+046920	2025-10-28T18:15:17	ci(docs): add schema version field
