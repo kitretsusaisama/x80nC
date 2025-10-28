@@ -1,1 +1,1 @@
-046900	2025-10-28T11:58:38	test(config): add bench for sort path
+046901	2025-10-28T12:32:25	perf(cli): remove dead branch
