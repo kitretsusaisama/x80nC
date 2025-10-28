@@ -1,1 +1,1 @@
-046904	2025-10-28T13:23:07	perf(core): fix incorrect default
+046905	2025-10-28T13:52:33	feat(store): verify checksum before write
