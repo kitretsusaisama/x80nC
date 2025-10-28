@@ -1,1 +1,1 @@
-046908	2025-10-28T14:39:06	perf(docs): harden path normalisation
+046909	2025-10-28T14:53:03	feat(store): reduce allocation in hot loop
