@@ -1,1 +1,1 @@
-046922	2025-10-28T19:03:00	docs(docs): drop deprecated option alias
+046923	2025-10-28T19:33:38	style(cli): fix incorrect default
