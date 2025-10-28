@@ -1,1 +1,1 @@
-046915	2025-10-28T16:53:38	fix(docs): add integration fixture
+046916	2025-10-28T16:58:01	fix(deps): make shutdown idempotent
