@@ -1,1 +1,1 @@
-046917	2025-10-28T17:07:22	ci(api): move constants to module
+046918	2025-10-28T17:24:19	refactor(runtime): reduce allocation in hot loop
