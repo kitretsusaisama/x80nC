@@ -1,1 +1,1 @@
-046902	2025-10-28T12:40:03	perf(cli): collapse duplicate helpers
+046903	2025-10-28T12:57:10	ci(core): reduce allocation in hot loop
