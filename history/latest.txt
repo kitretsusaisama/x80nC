@@ -1,1 +1,1 @@
-046903	2025-10-28T12:57:10	ci(core): reduce allocation in hot loop
+046904	2025-10-28T13:23:07	perf(core): fix incorrect default
