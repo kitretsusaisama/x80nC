@@ -1,1 +1,1 @@
-046897	2025-10-28T10:42:19	perf(store): shorten critical section
+046898	2025-10-28T11:15:43	ci(core): add missing null check
