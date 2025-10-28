@@ -1,1 +1,1 @@
-046901	2025-10-28T12:32:25	perf(cli): remove dead branch
+046902	2025-10-28T12:40:03	perf(cli): collapse duplicate helpers
