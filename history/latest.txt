@@ -1,1 +1,1 @@
-046896	2025-10-28T10:41:34	style(build): guard against empty payload
+046897	2025-10-28T10:42:19	perf(store): shorten critical section
