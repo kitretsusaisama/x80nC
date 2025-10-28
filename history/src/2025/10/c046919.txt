@@ -1,0 +1,3 @@
+2025-10-28T17:48:47 feat(runtime)
+feat(runtime): drop deprecated option alias
+synthetic commit 46919/60000

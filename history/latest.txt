@@ -1,1 +1,1 @@
-046918	2025-10-28T17:24:19	refactor(runtime): reduce allocation in hot loop
+046919	2025-10-28T17:48:47	feat(runtime): drop deprecated option alias
