@@ -1,1 +1,1 @@
-046905	2025-10-28T13:52:33	feat(store): verify checksum before write
+046906	2025-10-28T14:16:08	chore(store): stabilise ordering of results
