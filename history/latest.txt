@@ -1,1 +1,1 @@
-046894	2025-10-27T20:21:48	style(docs): verify checksum before write
+046895	2025-10-28T10:40:30	refactor(cli): normalise unicode input
