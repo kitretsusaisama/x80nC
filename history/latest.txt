@@ -1,1 +1,1 @@
-046906	2025-10-28T14:16:08	chore(store): stabilise ordering of results
+046907	2025-10-28T14:38:02	docs(config): move constants to module
