@@ -1,1 +1,1 @@
-046910	2025-10-28T15:09:21	chore(store): add regression test for parser
+046911	2025-10-28T15:28:37	docs(deps): add guard for stale cursor
