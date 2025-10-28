@@ -1,1 +1,1 @@
-046911	2025-10-28T15:28:37	docs(deps): add guard for stale cursor
+046912	2025-10-28T15:52:44	refactor(ui): harden path normalisation
