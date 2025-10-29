@@ -1,1 +1,1 @@
-046997	2025-10-29T19:06:13	fix(docs): add schema version field
+046998	2025-10-29T19:12:34	feat(cli): add schema version field
