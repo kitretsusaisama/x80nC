@@ -1,1 +1,1 @@
-046957	2025-10-29T15:15:02	style(cli): split loader from parser
+046958	2025-10-29T15:22:20	test(docs): guard against empty payload
