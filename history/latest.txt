@@ -1,1 +1,1 @@
-046929	2025-10-29T12:14:55	style(store): guard against empty payload
+046930	2025-10-29T12:25:08	fix(runtime): stabilise ordering of results
