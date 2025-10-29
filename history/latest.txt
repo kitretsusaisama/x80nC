@@ -1,1 +1,1 @@
-046968	2025-10-29T16:30:51	fix(api): pin dependency range
+046969	2025-10-29T16:35:29	refactor(build): extract shared serializer
