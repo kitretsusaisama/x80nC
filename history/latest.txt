@@ -1,1 +1,1 @@
-046941	2025-10-29T13:43:24	refactor(api): replace magic number with constant
+046942	2025-10-29T13:48:52	docs(build): add compat shim
