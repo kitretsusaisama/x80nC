@@ -1,1 +1,1 @@
-046960	2025-10-29T15:42:48	style(runtime): fix incorrect default
+046961	2025-10-29T15:48:57	feat(config): align naming with spec
