@@ -1,1 +1,1 @@
-046925	2025-10-29T11:51:49	build(config): shorten critical section
+046926	2025-10-29T11:58:25	ci(deps): tighten input validation
