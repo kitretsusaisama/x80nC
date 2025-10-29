@@ -1,1 +1,1 @@
-046963	2025-10-29T16:01:14	refactor(cli): tighten input validation
+046964	2025-10-29T16:07:31	fix(runtime): guard against empty payload
