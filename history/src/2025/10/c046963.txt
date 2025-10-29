@@ -1,0 +1,3 @@
+2025-10-29T16:01:14 refactor(cli)
+refactor(cli): tighten input validation
+synthetic commit 46963/60000
