@@ -1,1 +1,1 @@
-046956	2025-10-29T15:06:34	refactor(config): tighten input validation
+046957	2025-10-29T15:15:02	style(cli): split loader from parser
