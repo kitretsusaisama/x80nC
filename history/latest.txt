@@ -1,1 +1,1 @@
-046998	2025-10-29T19:12:34	feat(cli): add schema version field
+046999	2025-10-29T19:18:38	build(runtime): add schema version field
