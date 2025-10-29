@@ -1,1 +1,1 @@
-046981	2025-10-29T17:48:53	test(config): tighten input validation
+046982	2025-10-29T17:58:50	chore(deps): fix off-by-one in pagination
