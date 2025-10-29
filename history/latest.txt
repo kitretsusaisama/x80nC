@@ -1,1 +1,1 @@
-046940	2025-10-29T13:33:17	test(core): tighten input validation
+046941	2025-10-29T13:43:24	refactor(api): replace magic number with constant
