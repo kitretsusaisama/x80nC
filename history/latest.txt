@@ -1,1 +1,1 @@
-046927	2025-10-29T12:03:31	build(ui): add compat shim
+046928	2025-10-29T12:05:46	chore(deps): add timeout to outbound call
