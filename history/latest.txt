@@ -1,1 +1,1 @@
-046945	2025-10-29T14:07:05	fix(deps): move constants to module
+046946	2025-10-29T14:08:02	style(deps): tighten input validation
