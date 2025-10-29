@@ -1,1 +1,1 @@
-046986	2025-10-29T18:13:38	refactor(deps): extract shared serializer
+046987	2025-10-29T18:17:06	perf(api): drop deprecated option alias
