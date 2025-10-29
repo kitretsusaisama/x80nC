@@ -1,1 +1,1 @@
-046974	2025-10-29T17:01:56	test(deps): bound queue growth
+046975	2025-10-29T17:10:43	ci(ui): replace magic number with constant
