@@ -1,1 +1,1 @@
-046995	2025-10-29T19:01:51	refactor(core): tighten input validation
+046996	2025-10-29T19:02:51	style(core): guard against empty payload
