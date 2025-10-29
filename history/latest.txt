@@ -1,1 +1,1 @@
-046949	2025-10-29T14:27:31	refactor(config): guard against empty payload
+046950	2025-10-29T14:32:43	perf(cli): normalise unicode input
