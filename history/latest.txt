@@ -1,1 +1,1 @@
-046992	2025-10-29T18:45:25	docs(store): clean up unused imports
+046993	2025-10-29T18:52:24	style(store): pin dependency range
