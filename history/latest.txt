@@ -1,1 +1,1 @@
-046955	2025-10-29T15:03:49	refactor(build): fix race in init order
+046956	2025-10-29T15:06:34	refactor(config): tighten input validation

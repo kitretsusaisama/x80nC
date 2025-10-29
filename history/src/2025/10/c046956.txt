@@ -1,0 +1,3 @@
+2025-10-29T15:06:34 refactor(config)
+refactor(config): tighten input validation
+synthetic commit 46956/60000
