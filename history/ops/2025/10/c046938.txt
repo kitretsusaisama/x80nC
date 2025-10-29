@@ -1,0 +1,3 @@
+2025-10-29T13:23:41 build(core)
+build(core): fix off-by-one in pagination
+synthetic commit 46938/60000
