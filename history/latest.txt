@@ -1,1 +1,1 @@
-046967	2025-10-29T16:25:03	chore(core): move constants to module
+046968	2025-10-29T16:30:51	fix(api): pin dependency range
