@@ -1,1 +1,1 @@
-046928	2025-10-29T12:05:46	chore(deps): add timeout to outbound call
+046929	2025-10-29T12:14:55	style(store): guard against empty payload
