@@ -1,1 +1,1 @@
-046987	2025-10-29T18:17:06	perf(api): drop deprecated option alias
+046988	2025-10-29T18:26:12	build(api): move constants to module
