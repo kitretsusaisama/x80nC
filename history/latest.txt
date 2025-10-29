@@ -1,1 +1,1 @@
-046939	2025-10-29T13:29:10	perf(build): add timeout to outbound call
+046940	2025-10-29T13:33:17	test(core): tighten input validation
