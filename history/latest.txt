@@ -1,1 +1,1 @@
-046971	2025-10-29T16:39:42	chore(deps): add bench for sort path
+046972	2025-10-29T16:45:01	refactor(deps): guard against empty payload
