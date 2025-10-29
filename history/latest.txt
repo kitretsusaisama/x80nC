@@ -1,1 +1,1 @@
-046980	2025-10-29T17:45:10	style(ui): harden path normalisation
+046981	2025-10-29T17:48:53	test(config): tighten input validation
