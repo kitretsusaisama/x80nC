@@ -1,1 +1,1 @@
-046948	2025-10-29T14:23:53	test(cli): add timeout to outbound call
+046949	2025-10-29T14:27:31	refactor(config): guard against empty payload
