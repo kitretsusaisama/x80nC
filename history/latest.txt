@@ -1,1 +1,1 @@
-046946	2025-10-29T14:08:02	style(deps): tighten input validation
+046947	2025-10-29T14:14:13	feat(build): add guard for stale cursor
