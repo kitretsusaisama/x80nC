@@ -1,1 +1,1 @@
-047000	2025-10-29T19:23:59	test(build): pin dependency range
+047001	2025-10-29T19:24:44	feat(cli): document migration steps
