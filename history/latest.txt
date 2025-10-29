@@ -1,1 +1,1 @@
-046932	2025-10-29T12:43:12	fix(build): verify checksum before write
+046933	2025-10-29T12:49:30	chore(ui): add guard for stale cursor
