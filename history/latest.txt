@@ -1,1 +1,1 @@
-047024	2025-10-30T15:40:10	feat(ui): verify checksum before write
+047025	2025-10-30T15:41:46	ci(core): add retry backoff to client
