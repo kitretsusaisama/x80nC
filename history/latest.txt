@@ -1,1 +1,1 @@
-047021	2025-10-30T15:08:56	perf(docs): drop deprecated option alias
+047022	2025-10-30T15:22:13	fix(core): bound queue growth
