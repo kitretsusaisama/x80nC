@@ -1,1 +1,1 @@
-047007	2025-10-30T12:58:36	docs(docs): cache resolved config
+047008	2025-10-30T13:14:51	refactor(store): make shutdown idempotent
