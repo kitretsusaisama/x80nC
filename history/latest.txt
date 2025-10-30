@@ -1,1 +1,1 @@
-047036	2025-10-30T17:48:23	refactor(config): batch writes before flush
+047037	2025-10-30T17:51:31	test(cli): reduce allocation in hot loop
