@@ -1,1 +1,1 @@
-047032	2025-10-30T17:05:40	refactor(store): move constants to module
+047033	2025-10-30T17:16:04	style(core): document error codes
