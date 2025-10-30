@@ -1,1 +1,1 @@
-047019	2025-10-30T15:00:46	build(deps): add compat shim
+047020	2025-10-30T15:06:47	ci(cli): add timeout to outbound call
