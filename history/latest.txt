@@ -1,1 +1,1 @@
-047008	2025-10-30T13:14:51	refactor(store): make shutdown idempotent
+047009	2025-10-30T13:29:00	feat(store): extract shared serializer
