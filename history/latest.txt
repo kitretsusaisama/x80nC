@@ -1,1 +1,1 @@
-047014	2025-10-30T14:15:26	ci(store): add guard for stale cursor
+047015	2025-10-30T14:18:18	refactor(cli): document migration steps
