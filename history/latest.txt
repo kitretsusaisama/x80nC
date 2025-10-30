@@ -1,1 +1,1 @@
-047027	2025-10-30T16:05:57	feat(build): add regression test for parser
+047028	2025-10-30T16:07:38	chore(core): add schema version field
