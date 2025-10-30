@@ -1,1 +1,1 @@
-047016	2025-10-30T14:24:55	build(docs): fix incorrect default
+047017	2025-10-30T14:40:08	ci(store): avoid double close
