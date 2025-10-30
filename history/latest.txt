@@ -1,1 +1,1 @@
-047031	2025-10-30T16:55:59	chore(api): make shutdown idempotent
+047032	2025-10-30T17:05:40	refactor(store): move constants to module
