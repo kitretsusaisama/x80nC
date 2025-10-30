@@ -1,1 +1,1 @@
-047017	2025-10-30T14:40:08	ci(store): avoid double close
+047018	2025-10-30T14:48:58	refactor(api): add compat shim
