@@ -1,1 +1,1 @@
-047033	2025-10-30T17:16:04	style(core): document error codes
+047034	2025-10-30T17:26:54	ci(runtime): add timeout to outbound call
