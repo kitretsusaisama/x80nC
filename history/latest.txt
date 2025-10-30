@@ -1,1 +1,1 @@
-047039	2025-10-30T18:17:07	perf(ui): avoid double close
+047040	2025-10-30T18:27:50	build(ui): reduce allocation in hot loop

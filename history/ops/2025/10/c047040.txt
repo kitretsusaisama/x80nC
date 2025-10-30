@@ -1,0 +1,3 @@
+2025-10-30T18:27:50 build(ui)
+build(ui): reduce allocation in hot loop
+synthetic commit 47040/60000
