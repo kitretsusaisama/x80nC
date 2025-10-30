@@ -1,1 +1,1 @@
-047038	2025-10-30T17:58:57	test(build): simplify state machine
+047039	2025-10-30T18:17:07	perf(ui): avoid double close
