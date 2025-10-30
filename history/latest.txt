@@ -1,1 +1,1 @@
-047009	2025-10-30T13:29:00	feat(store): extract shared serializer
+047010	2025-10-30T13:40:23	docs(build): add schema version field
