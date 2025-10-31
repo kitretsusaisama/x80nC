@@ -1,1 +1,1 @@
-047043	2025-10-31T11:47:20	feat(api): move constants to module
+047044	2025-10-31T14:50:25	ci(core): bound queue growth
