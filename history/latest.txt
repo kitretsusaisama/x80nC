@@ -1,1 +1,1 @@
-047046	2025-10-31T17:03:39	docs(store): fix race in init order
+047047	2025-10-31T19:13:01	build(docs): pin dependency range
