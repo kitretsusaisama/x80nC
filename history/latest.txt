@@ -1,1 +1,1 @@
-047058	2025-11-01T14:37:35	test(store): drop deprecated option alias
+047059	2025-11-01T15:32:50	style(cli): add bench for sort path
