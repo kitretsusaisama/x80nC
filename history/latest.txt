@@ -1,1 +1,1 @@
-047060	2025-11-01T15:55:50	chore(deps): collapse duplicate helpers
+047061	2025-11-01T16:34:22	test(cli): bound queue growth
