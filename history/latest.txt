@@ -1,1 +1,1 @@
-047051	2025-11-01T10:21:31	docs(store): tighten input validation
+047052	2025-11-01T10:38:56	test(core): add structured log fields
