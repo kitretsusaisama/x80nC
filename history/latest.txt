@@ -1,1 +1,1 @@
-047049	2025-11-01T09:23:27	test(docs): document error codes
+047050	2025-11-01T09:58:51	perf(store): extract shared serializer
