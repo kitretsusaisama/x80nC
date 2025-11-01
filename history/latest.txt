@@ -1,1 +1,1 @@
-047057	2025-11-01T14:22:46	feat(docs): fix off-by-one in pagination
+047058	2025-11-01T14:37:35	test(store): drop deprecated option alias
