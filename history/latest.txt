@@ -1,1 +1,1 @@
-047050	2025-11-01T09:58:51	perf(store): extract shared serializer
+047051	2025-11-01T10:21:31	docs(store): tighten input validation
