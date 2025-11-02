@@ -1,1 +1,1 @@
-047072	2025-11-02T14:50:25	fix(docs): fix off-by-one in pagination
+047073	2025-11-02T14:59:21	docs(core): collapse duplicate helpers
