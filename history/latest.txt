@@ -1,1 +1,1 @@
-047084	2025-11-02T19:47:02	feat(api): align naming with spec
+047085	2025-11-02T20:02:28	test(cli): collapse duplicate helpers
