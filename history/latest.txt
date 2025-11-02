@@ -1,1 +1,1 @@
-047079	2025-11-02T18:11:56	build(core): add missing null check
+047080	2025-11-02T18:21:18	docs(docs): simplify state machine
