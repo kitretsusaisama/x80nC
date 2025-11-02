@@ -1,1 +1,1 @@
-047070	2025-11-02T13:54:52	style(ui): make shutdown idempotent
+047071	2025-11-02T14:34:11	build(core): fix incorrect default
