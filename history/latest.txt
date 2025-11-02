@@ -1,1 +1,1 @@
-047074	2025-11-02T15:11:36	chore(config): move constants to module
+047075	2025-11-02T15:58:11	test(cli): add regression test for parser
