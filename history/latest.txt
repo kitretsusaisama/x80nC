@@ -1,1 +1,1 @@
-047086	2025-11-02T20:47:24	chore(config): make shutdown idempotent
+047087	2025-11-02T21:00:31	ci(ui): add integration fixture
