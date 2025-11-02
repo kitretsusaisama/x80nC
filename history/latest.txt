@@ -1,1 +1,1 @@
-047085	2025-11-02T20:02:28	test(cli): collapse duplicate helpers
+047086	2025-11-02T20:47:24	chore(config): make shutdown idempotent
