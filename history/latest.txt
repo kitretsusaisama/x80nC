@@ -1,1 +1,1 @@
-047080	2025-11-02T18:21:18	docs(docs): simplify state machine
+047081	2025-11-02T18:39:03	perf(cli): guard against empty payload
