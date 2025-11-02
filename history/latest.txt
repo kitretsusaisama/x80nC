@@ -1,1 +1,1 @@
-047069	2025-11-02T13:37:34	refactor(ui): replace magic number with constant
+047070	2025-11-02T13:54:52	style(ui): make shutdown idempotent
