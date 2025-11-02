@@ -1,1 +1,1 @@
-047068	2025-11-02T13:29:10	feat(deps): reduce allocation in hot loop
+047069	2025-11-02T13:37:34	refactor(ui): replace magic number with constant
