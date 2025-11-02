@@ -1,1 +1,1 @@
-047064	2025-11-01T18:18:07	ci(store): replace magic number with constant
+047065	2025-11-02T11:57:50	style(runtime): guard against empty payload
