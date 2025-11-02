@@ -1,1 +1,1 @@
-047078	2025-11-02T17:56:33	build(deps): avoid double close
+047079	2025-11-02T18:11:56	build(core): add missing null check
