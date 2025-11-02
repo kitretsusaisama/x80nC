@@ -1,1 +1,1 @@
-047081	2025-11-02T18:39:03	perf(cli): guard against empty payload
+047082	2025-11-02T18:52:12	docs(core): collapse duplicate helpers
