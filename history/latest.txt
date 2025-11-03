@@ -1,1 +1,1 @@
-047137	2025-11-03T15:27:17	chore(store): reduce allocation in hot loop
+047138	2025-11-03T15:28:16	style(config): cache resolved config
