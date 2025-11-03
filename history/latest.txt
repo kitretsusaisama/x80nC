@@ -1,1 +1,1 @@
-047130	2025-11-03T14:47:38	test(ui): fix off-by-one in pagination
+047131	2025-11-03T14:49:19	perf(deps): avoid double close
