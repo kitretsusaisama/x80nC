@@ -1,1 +1,1 @@
-047113	2025-11-03T13:27:29	feat(deps): add structured log fields
+047114	2025-11-03T13:28:46	build(core): add guard for stale cursor
