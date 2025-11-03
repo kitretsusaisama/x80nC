@@ -1,1 +1,1 @@
-047143	2025-11-03T16:02:20	chore(deps): batch writes before flush
+047144	2025-11-03T16:08:46	docs(store): tighten input validation
