@@ -1,1 +1,1 @@
-047106	2025-11-03T12:48:27	refactor(ui): move constants to module
+047107	2025-11-03T12:55:36	test(store): document migration steps
