@@ -1,1 +1,1 @@
-047158	2025-11-03T17:29:51	refactor(deps): split loader from parser
+047159	2025-11-03T17:37:02	chore(ui): add schema version field
