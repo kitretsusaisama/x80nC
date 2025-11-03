@@ -1,1 +1,1 @@
-047154	2025-11-03T17:09:56	build(ui): clean up unused imports
+047155	2025-11-03T17:15:26	build(config): surface parse errors early
