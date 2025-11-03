@@ -1,1 +1,1 @@
-047171	2025-11-03T19:00:28	feat(core): shorten critical section
+047172	2025-11-03T19:09:48	perf(build): add missing null check
