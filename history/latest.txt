@@ -1,1 +1,1 @@
-047095	2025-11-03T11:51:16	refactor(docs): fix incorrect default
+047096	2025-11-03T11:54:04	chore(store): split loader from parser
