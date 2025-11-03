@@ -1,1 +1,1 @@
-047129	2025-11-03T14:43:04	fix(cli): simplify state machine
+047130	2025-11-03T14:47:38	test(ui): fix off-by-one in pagination
