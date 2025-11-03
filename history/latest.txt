@@ -1,1 +1,1 @@
-047134	2025-11-03T15:09:29	build(deps): normalise unicode input
+047135	2025-11-03T15:15:26	docs(config): guard against empty payload
