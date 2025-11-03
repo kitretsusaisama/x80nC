@@ -1,1 +1,1 @@
-047168	2025-11-03T18:45:13	ci(runtime): drop deprecated option alias
+047169	2025-11-03T18:48:51	chore(api): make shutdown idempotent
