@@ -1,1 +1,1 @@
-047170	2025-11-03T18:58:39	chore(deps): avoid double close
+047171	2025-11-03T19:00:28	feat(core): shorten critical section
