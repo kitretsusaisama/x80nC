@@ -1,1 +1,1 @@
-047120	2025-11-03T13:56:58	refactor(config): tighten input validation
+047121	2025-11-03T13:58:04	build(ui): add bench for sort path
