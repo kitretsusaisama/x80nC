@@ -1,1 +1,1 @@
-047117	2025-11-03T13:36:36	ci(build): tighten input validation
+047118	2025-11-03T13:37:55	fix(cli): simplify state machine
