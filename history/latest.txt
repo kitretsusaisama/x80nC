@@ -1,1 +1,1 @@
-047131	2025-11-03T14:49:19	perf(deps): avoid double close
+047132	2025-11-03T14:55:15	refactor(ui): add guard for stale cursor
