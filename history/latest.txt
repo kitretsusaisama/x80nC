@@ -1,1 +1,1 @@
-047159	2025-11-03T17:37:02	chore(ui): add schema version field
+047160	2025-11-03T17:47:15	perf(deps): batch writes before flush
