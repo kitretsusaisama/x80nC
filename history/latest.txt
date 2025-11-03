@@ -1,1 +1,1 @@
-047165	2025-11-03T18:23:10	build(store): remove dead branch
+047166	2025-11-03T18:32:41	refactor(docs): extract shared serializer
