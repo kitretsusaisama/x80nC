@@ -1,1 +1,1 @@
-047136	2025-11-03T15:24:39	style(config): split loader from parser
+047137	2025-11-03T15:27:17	chore(store): reduce allocation in hot loop
