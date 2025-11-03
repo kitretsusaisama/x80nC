@@ -1,1 +1,1 @@
-047125	2025-11-03T14:16:44	ci(deps): batch writes before flush
+047126	2025-11-03T14:26:49	chore(deps): move constants to module
