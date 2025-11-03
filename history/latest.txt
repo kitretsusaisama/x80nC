@@ -1,1 +1,1 @@
-047124	2025-11-03T14:11:13	ci(runtime): fix off-by-one in pagination
+047125	2025-11-03T14:16:44	ci(deps): batch writes before flush
