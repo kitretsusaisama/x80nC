@@ -1,1 +1,1 @@
-047118	2025-11-03T13:37:55	fix(cli): simplify state machine
+047119	2025-11-03T13:47:17	test(store): add missing null check
