@@ -1,1 +1,1 @@
-047145	2025-11-03T16:15:31	feat(ui): fix race in init order
+047146	2025-11-03T16:21:40	feat(cli): verify checksum before write
