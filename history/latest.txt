@@ -1,1 +1,1 @@
-047132	2025-11-03T14:55:15	refactor(ui): add guard for stale cursor
+047133	2025-11-03T15:06:04	chore(core): add regression test for parser
