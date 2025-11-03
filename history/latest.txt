@@ -1,1 +1,1 @@
-047097	2025-11-03T11:56:23	ci(config): split loader from parser
+047098	2025-11-03T12:03:09	fix(build): bound queue growth
