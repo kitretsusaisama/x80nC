@@ -1,1 +1,1 @@
-047123	2025-11-03T14:09:07	docs(core): cache resolved config
+047124	2025-11-03T14:11:13	ci(runtime): fix off-by-one in pagination
