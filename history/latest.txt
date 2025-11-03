@@ -1,1 +1,1 @@
-047105	2025-11-03T12:40:24	feat(ui): replace magic number with constant
+047106	2025-11-03T12:48:27	refactor(ui): move constants to module
