@@ -1,1 +1,1 @@
-047128	2025-11-03T14:40:34	style(deps): fix race in init order
+047129	2025-11-03T14:43:04	fix(cli): simplify state machine
