@@ -1,1 +1,1 @@
-047152	2025-11-03T17:01:12	refactor(store): fix off-by-one in pagination
+047153	2025-11-03T17:02:43	fix(docs): fix off-by-one in pagination
