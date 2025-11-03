@@ -1,1 +1,1 @@
-047135	2025-11-03T15:15:26	docs(config): guard against empty payload
+047136	2025-11-03T15:24:39	style(config): split loader from parser
