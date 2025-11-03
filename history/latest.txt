@@ -1,1 +1,1 @@
-047112	2025-11-03T13:17:01	perf(store): guard against empty payload
+047113	2025-11-03T13:27:29	feat(deps): add structured log fields
