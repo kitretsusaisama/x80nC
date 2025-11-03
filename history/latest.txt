@@ -1,1 +1,1 @@
-047111	2025-11-03T13:15:44	test(config): surface parse errors early
+047112	2025-11-03T13:17:01	perf(store): guard against empty payload
