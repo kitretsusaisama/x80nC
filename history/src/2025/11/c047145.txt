@@ -1,0 +1,3 @@
+2025-11-03T16:15:31 feat(ui)
+feat(ui): fix race in init order
+synthetic commit 47145/60000
