@@ -1,1 +1,1 @@
-047146	2025-11-03T16:21:40	feat(cli): verify checksum before write
+047147	2025-11-03T16:30:06	perf(ui): add compat shim
