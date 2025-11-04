@@ -1,1 +1,1 @@
-047203	2025-11-04T20:52:23	feat(core): verify checksum before write
+047204	2025-11-04T21:17:56	perf(deps): remove dead branch
