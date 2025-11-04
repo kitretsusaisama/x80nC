@@ -1,1 +1,1 @@
-047202	2025-11-04T20:38:34	style(config): document error codes
+047203	2025-11-04T20:52:23	feat(core): verify checksum before write
