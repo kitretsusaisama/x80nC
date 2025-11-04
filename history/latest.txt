@@ -1,1 +1,1 @@
-047200	2025-11-04T20:14:50	chore(core): remove dead branch
+047201	2025-11-04T20:31:08	chore(core): fix off-by-one in pagination
