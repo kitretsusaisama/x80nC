@@ -1,0 +1,3 @@
+2025-11-04T19:31:53 chore(config)
+chore(config): add guard for stale cursor
+synthetic commit 47196/60000
