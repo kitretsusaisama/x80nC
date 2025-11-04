@@ -1,1 +1,1 @@
-047205	2025-11-04T21:18:52	build(runtime): add missing null check
+047206	2025-11-04T21:41:40	fix(api): document migration steps
