@@ -1,0 +1,3 @@
+2025-11-04T16:06:21 build(deps)
+build(deps): reduce allocation in hot loop
+synthetic commit 47183/60000
