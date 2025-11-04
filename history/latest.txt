@@ -1,1 +1,1 @@
-047189	2025-11-04T17:27:46	fix(runtime): extract shared serializer
+047190	2025-11-04T17:30:22	feat(build): document error codes
