@@ -1,1 +1,1 @@
-047198	2025-11-04T19:41:29	chore(docs): replace magic number with constant
+047199	2025-11-04T19:50:32	fix(docs): extract shared serializer
