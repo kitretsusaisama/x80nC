@@ -1,1 +1,1 @@
-047191	2025-11-04T17:41:34	feat(deps): add regression test for parser
+047192	2025-11-04T18:08:52	perf(api): simplify state machine
