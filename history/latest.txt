@@ -1,1 +1,1 @@
-047183	2025-11-04T16:06:21	build(deps): reduce allocation in hot loop
+047184	2025-11-04T16:33:59	refactor(runtime): fix race in init order
