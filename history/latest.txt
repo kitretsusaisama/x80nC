@@ -1,1 +1,1 @@
-047181	2025-11-04T15:35:18	perf(deps): batch writes before flush
+047182	2025-11-04T15:59:33	feat(docs): add retry backoff to client
