@@ -1,1 +1,1 @@
-047175	2025-11-04T13:53:40	docs(api): avoid double close
+047176	2025-11-04T14:09:59	fix(cli): document migration steps
