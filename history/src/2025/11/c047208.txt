@@ -1,0 +1,3 @@
+2025-11-05T11:40:43 feat(core)
+feat(core): surface parse errors early
+synthetic commit 47208/60000
