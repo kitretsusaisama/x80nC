@@ -1,1 +1,1 @@
-047268	2025-11-05T19:42:13	ci(api): verify checksum before write
+047269	2025-11-05T19:51:04	refactor(api): add missing null check
