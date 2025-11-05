@@ -1,1 +1,1 @@
-047255	2025-11-05T17:39:57	refactor(build): normalise unicode input
+047256	2025-11-05T17:42:59	feat(docs): move constants to module
