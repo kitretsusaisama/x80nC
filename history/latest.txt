@@ -1,1 +1,1 @@
-047208	2025-11-05T11:40:43	feat(core): surface parse errors early
+047209	2025-11-05T11:52:50	build(ui): batch writes before flush
