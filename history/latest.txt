@@ -1,1 +1,1 @@
-047266	2025-11-05T19:19:21	feat(store): shorten critical section
+047267	2025-11-05T19:30:35	test(runtime): simplify state machine
