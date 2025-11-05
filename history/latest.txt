@@ -1,1 +1,1 @@
-047228	2025-11-05T14:17:17	style(build): remove dead branch
+047229	2025-11-05T14:30:36	build(cli): extract shared serializer
