@@ -1,1 +1,1 @@
-047211	2025-11-05T12:12:46	docs(api): tighten input validation
+047212	2025-11-05T12:24:57	refactor(config): add schema version field
