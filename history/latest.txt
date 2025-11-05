@@ -1,1 +1,1 @@
-047280	2025-11-05T21:14:54	refactor(runtime): harden path normalisation
+047281	2025-11-05T21:27:23	chore(build): make shutdown idempotent
