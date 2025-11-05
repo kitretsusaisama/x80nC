@@ -1,1 +1,1 @@
-047236	2025-11-05T15:37:16	perf(config): document migration steps
+047237	2025-11-05T15:50:30	chore(store): avoid double close
