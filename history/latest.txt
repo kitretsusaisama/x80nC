@@ -1,1 +1,1 @@
-047234	2025-11-05T15:17:50	refactor(runtime): add missing null check
+047235	2025-11-05T15:23:04	refactor(core): batch writes before flush
