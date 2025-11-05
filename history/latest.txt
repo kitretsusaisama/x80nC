@@ -1,1 +1,1 @@
-047212	2025-11-05T12:24:57	refactor(config): add schema version field
+047213	2025-11-05T12:27:28	refactor(cli): add guard for stale cursor
