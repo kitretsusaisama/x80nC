@@ -1,1 +1,1 @@
-047250	2025-11-05T17:02:31	build(docs): add missing null check
+047251	2025-11-05T17:07:21	fix(ui): tighten input validation
