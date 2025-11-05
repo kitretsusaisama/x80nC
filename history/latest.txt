@@ -1,1 +1,1 @@
-047265	2025-11-05T19:12:17	style(api): stabilise ordering of results
+047266	2025-11-05T19:19:21	feat(store): shorten critical section
