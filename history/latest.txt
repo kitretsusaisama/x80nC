@@ -1,1 +1,1 @@
-047251	2025-11-05T17:07:21	fix(ui): tighten input validation
+047252	2025-11-05T17:13:37	fix(api): add bench for sort path
