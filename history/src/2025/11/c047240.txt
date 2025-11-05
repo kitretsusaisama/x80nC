@@ -1,0 +1,3 @@
+2025-11-05T16:05:07 fix(runtime)
+fix(runtime): drop deprecated option alias
+synthetic commit 47240/60000
