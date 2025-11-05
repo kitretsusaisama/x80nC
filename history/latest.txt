@@ -1,1 +1,1 @@
-047246	2025-11-05T16:44:24	chore(api): verify checksum before write
+047247	2025-11-05T16:47:33	chore(config): collapse duplicate helpers
