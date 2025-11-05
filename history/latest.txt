@@ -1,1 +1,1 @@
-047241	2025-11-05T16:06:07	docs(api): avoid double close
+047242	2025-11-05T16:16:32	build(docs): fix off-by-one in pagination
