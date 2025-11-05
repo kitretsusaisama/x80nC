@@ -1,1 +1,1 @@
-047245	2025-11-05T16:33:04	test(ui): add timeout to outbound call
+047246	2025-11-05T16:44:24	chore(api): verify checksum before write
