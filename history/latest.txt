@@ -1,1 +1,1 @@
-047230	2025-11-05T14:44:38	docs(runtime): remove dead branch
+047231	2025-11-05T14:58:04	refactor(core): fix off-by-one in pagination
