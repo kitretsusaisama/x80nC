@@ -1,1 +1,1 @@
-047254	2025-11-05T17:28:27	docs(api): fix incorrect default
+047255	2025-11-05T17:39:57	refactor(build): normalise unicode input
