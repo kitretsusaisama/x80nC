@@ -1,0 +1,3 @@
+2025-11-05T12:38:32 fix(api)
+fix(api): make shutdown idempotent
+synthetic commit 47214/60000

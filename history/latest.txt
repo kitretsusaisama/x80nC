@@ -1,1 +1,1 @@
-047213	2025-11-05T12:27:28	refactor(cli): add guard for stale cursor
+047214	2025-11-05T12:38:32	fix(api): make shutdown idempotent
