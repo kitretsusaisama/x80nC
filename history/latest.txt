@@ -1,1 +1,1 @@
-047272	2025-11-05T20:12:04	perf(build): fix incorrect default
+047273	2025-11-05T20:24:27	docs(config): add schema version field
