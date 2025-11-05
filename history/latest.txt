@@ -1,1 +1,1 @@
-047263	2025-11-05T18:49:49	style(build): add timeout to outbound call
+047264	2025-11-05T19:01:15	perf(runtime): cache resolved config
