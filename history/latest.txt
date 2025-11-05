@@ -1,1 +1,1 @@
-047261	2025-11-05T18:31:29	test(config): add guard for stale cursor
+047262	2025-11-05T18:36:18	feat(config): harden path normalisation
