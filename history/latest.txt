@@ -1,1 +1,1 @@
-047238	2025-11-05T15:54:28	feat(docs): add integration fixture
+047239	2025-11-05T16:04:22	build(ui): move constants to module
