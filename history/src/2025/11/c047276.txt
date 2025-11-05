@@ -1,0 +1,3 @@
+2025-11-05T20:49:18 style(deps)
+style(deps): fix off-by-one in pagination
+synthetic commit 47276/60000
