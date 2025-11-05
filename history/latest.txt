@@ -1,1 +1,1 @@
-047240	2025-11-05T16:05:07	fix(runtime): drop deprecated option alias
+047241	2025-11-05T16:06:07	docs(api): avoid double close
