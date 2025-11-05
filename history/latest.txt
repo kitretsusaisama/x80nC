@@ -1,1 +1,1 @@
-047215	2025-11-05T12:42:49	build(runtime): tighten input validation
+047216	2025-11-05T12:49:25	build(deps): simplify state machine
