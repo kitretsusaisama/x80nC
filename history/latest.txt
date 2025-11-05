@@ -1,1 +1,1 @@
-047231	2025-11-05T14:58:04	refactor(core): fix off-by-one in pagination
+047232	2025-11-05T15:06:58	docs(cli): document migration steps
