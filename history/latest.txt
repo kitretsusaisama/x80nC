@@ -1,1 +1,1 @@
-047223	2025-11-05T13:46:42	perf(ui): move constants to module
+047224	2025-11-05T13:49:41	feat(runtime): shorten critical section
