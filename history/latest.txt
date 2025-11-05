@@ -1,1 +1,1 @@
-047235	2025-11-05T15:23:04	refactor(core): batch writes before flush
+047236	2025-11-05T15:37:16	perf(config): document migration steps
