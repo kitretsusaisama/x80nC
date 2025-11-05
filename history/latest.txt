@@ -1,1 +1,1 @@
-047249	2025-11-05T16:59:03	build(cli): normalise unicode input
+047250	2025-11-05T17:02:31	build(docs): add missing null check
