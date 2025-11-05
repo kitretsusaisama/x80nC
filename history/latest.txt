@@ -1,1 +1,1 @@
-047281	2025-11-05T21:27:23	chore(build): make shutdown idempotent
+047282	2025-11-05T21:30:20	feat(core): align naming with spec
