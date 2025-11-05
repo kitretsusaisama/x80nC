@@ -1,1 +1,1 @@
-047233	2025-11-05T15:16:56	build(deps): fix race in init order
+047234	2025-11-05T15:17:50	refactor(runtime): add missing null check
