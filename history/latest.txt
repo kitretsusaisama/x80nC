@@ -1,1 +1,1 @@
-047269	2025-11-05T19:51:04	refactor(api): add missing null check
+047270	2025-11-05T19:53:32	feat(core): batch writes before flush
