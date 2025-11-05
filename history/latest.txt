@@ -1,1 +1,1 @@
-047218	2025-11-05T13:09:23	build(ui): add compat shim
+047219	2025-11-05T13:23:55	build(runtime): remove dead branch
