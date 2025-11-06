@@ -1,1 +1,1 @@
-047325	2025-11-06T17:57:03	build(core): add compat shim
+047326	2025-11-06T18:12:05	ci(build): pin dependency range
