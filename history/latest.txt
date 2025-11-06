@@ -1,1 +1,1 @@
-047301	2025-11-06T14:00:28	build(cli): cache resolved config
+047302	2025-11-06T14:12:30	feat(deps): add structured log fields
