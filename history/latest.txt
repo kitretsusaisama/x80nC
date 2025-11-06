@@ -1,1 +1,1 @@
-047307	2025-11-06T14:52:23	chore(cli): cache resolved config
+047308	2025-11-06T14:59:41	perf(build): shorten critical section
