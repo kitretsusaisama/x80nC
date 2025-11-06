@@ -1,1 +1,1 @@
-047287	2025-11-06T12:11:05	refactor(config): stabilise ordering of results
+047288	2025-11-06T12:12:22	refactor(config): make shutdown idempotent
