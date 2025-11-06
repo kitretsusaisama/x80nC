@@ -1,1 +1,1 @@
-047297	2025-11-06T13:31:47	feat(docs): shorten critical section
+047298	2025-11-06T13:41:20	fix(runtime): surface parse errors early
