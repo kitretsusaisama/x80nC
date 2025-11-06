@@ -1,1 +1,1 @@
-047320	2025-11-06T17:04:30	fix(api): add regression test for parser
+047321	2025-11-06T17:19:00	perf(store): add missing null check
