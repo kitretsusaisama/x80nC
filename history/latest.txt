@@ -1,1 +1,1 @@
-047294	2025-11-06T13:03:16	feat(docs): simplify state machine
+047295	2025-11-06T13:17:28	docs(api): reduce allocation in hot loop
