@@ -1,0 +1,3 @@
+2025-11-06T16:30:46 build(ui)
+build(ui): avoid double close
+synthetic commit 47317/60000

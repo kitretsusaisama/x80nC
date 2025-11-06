@@ -1,1 +1,1 @@
-047316	2025-11-06T16:20:15	ci(deps): extract shared serializer
+047317	2025-11-06T16:30:46	build(ui): avoid double close
