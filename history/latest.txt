@@ -1,1 +1,1 @@
-047284	2025-11-06T11:33:40	docs(core): fix off-by-one in pagination
+047285	2025-11-06T11:46:22	ci(deps): add compat shim
