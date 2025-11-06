@@ -1,1 +1,1 @@
-047324	2025-11-06T17:56:18	chore(ui): pin dependency range
+047325	2025-11-06T17:57:03	build(core): add compat shim
