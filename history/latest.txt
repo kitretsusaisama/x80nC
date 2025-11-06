@@ -1,1 +1,1 @@
-047295	2025-11-06T13:17:28	docs(api): reduce allocation in hot loop
+047296	2025-11-06T13:26:52	test(core): drop deprecated option alias
