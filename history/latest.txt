@@ -1,1 +1,1 @@
-047286	2025-11-06T11:54:57	build(config): add compat shim
+047287	2025-11-06T12:11:05	refactor(config): stabilise ordering of results
