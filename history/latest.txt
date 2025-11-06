@@ -1,1 +1,1 @@
-047288	2025-11-06T12:12:22	refactor(config): make shutdown idempotent
+047289	2025-11-06T12:15:52	ci(cli): cache resolved config
