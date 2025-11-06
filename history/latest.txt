@@ -1,1 +1,1 @@
-047315	2025-11-06T16:07:39	perf(api): add structured log fields
+047316	2025-11-06T16:20:15	ci(deps): extract shared serializer
