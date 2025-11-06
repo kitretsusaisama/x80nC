@@ -1,1 +1,1 @@
-047303	2025-11-06T14:22:06	fix(runtime): guard against empty payload
+047304	2025-11-06T14:36:57	ci(deps): add structured log fields
