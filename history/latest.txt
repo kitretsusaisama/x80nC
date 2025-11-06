@@ -1,1 +1,1 @@
-047305	2025-11-06T14:43:35	feat(config): fix incorrect default
+047306	2025-11-06T14:47:22	feat(core): extract shared serializer
