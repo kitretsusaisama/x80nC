@@ -1,1 +1,1 @@
-047292	2025-11-06T12:39:08	chore(ui): document error codes
+047293	2025-11-06T12:54:16	fix(store): add schema version field
