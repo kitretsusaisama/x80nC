@@ -1,1 +1,1 @@
-047306	2025-11-06T14:47:22	feat(core): extract shared serializer
+047307	2025-11-06T14:52:23	chore(cli): cache resolved config
