@@ -1,1 +1,1 @@
-047283	2025-11-06T11:29:03	refactor(build): collapse duplicate helpers
+047284	2025-11-06T11:33:40	docs(core): fix off-by-one in pagination
