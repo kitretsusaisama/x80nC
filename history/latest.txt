@@ -1,1 +1,1 @@
-047282	2025-11-05T21:30:20	feat(core): align naming with spec
+047283	2025-11-06T11:29:03	refactor(build): collapse duplicate helpers
