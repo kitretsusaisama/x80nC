@@ -1,1 +1,1 @@
-047289	2025-11-06T12:15:52	ci(cli): cache resolved config
+047290	2025-11-06T12:26:25	refactor(ui): fix incorrect default
