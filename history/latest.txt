@@ -1,1 +1,1 @@
-047312	2025-11-06T15:31:03	fix(runtime): harden path normalisation
+047313	2025-11-06T15:43:50	feat(cli): tighten input validation
