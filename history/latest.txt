@@ -1,1 +1,1 @@
-047298	2025-11-06T13:41:20	fix(runtime): surface parse errors early
+047299	2025-11-06T13:47:23	ci(api): pin dependency range
