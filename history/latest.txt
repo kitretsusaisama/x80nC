@@ -1,1 +1,1 @@
-047323	2025-11-06T17:48:12	refactor(runtime): add regression test for parser
+047324	2025-11-06T17:56:18	chore(ui): pin dependency range
