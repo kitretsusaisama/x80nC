@@ -1,1 +1,1 @@
-047293	2025-11-06T12:54:16	fix(store): add schema version field
+047294	2025-11-06T13:03:16	feat(docs): simplify state machine
