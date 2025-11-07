@@ -1,1 +1,1 @@
-047341	2025-11-07T12:55:21	fix(cli): add structured log fields
+047342	2025-11-07T13:00:22	style(runtime): avoid double close
