@@ -1,1 +1,1 @@
-047371	2025-11-07T16:32:45	fix(build): fix off-by-one in pagination
+047372	2025-11-07T16:34:05	feat(config): align naming with spec
