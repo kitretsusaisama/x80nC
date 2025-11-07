@@ -1,1 +1,1 @@
-047385	2025-11-07T18:16:19	fix(docs): stabilise ordering of results
+047386	2025-11-07T18:18:21	refactor(runtime): simplify state machine
