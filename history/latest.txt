@@ -1,1 +1,1 @@
-047373	2025-11-07T16:46:21	fix(docs): fix off-by-one in pagination
+047374	2025-11-07T16:56:28	perf(runtime): split loader from parser
