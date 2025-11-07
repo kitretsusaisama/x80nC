@@ -1,1 +1,1 @@
-047378	2025-11-07T17:28:32	refactor(cli): add retry backoff to client
+047379	2025-11-07T17:33:50	fix(runtime): replace magic number with constant
