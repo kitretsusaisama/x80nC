@@ -1,1 +1,1 @@
-047365	2025-11-07T16:01:19	fix(core): reduce allocation in hot loop
+047366	2025-11-07T16:13:19	feat(ui): avoid double close
