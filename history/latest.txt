@@ -1,1 +1,1 @@
-047340	2025-11-07T12:51:53	docs(api): align naming with spec
+047341	2025-11-07T12:55:21	fix(cli): add structured log fields
