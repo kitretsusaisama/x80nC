@@ -1,1 +1,1 @@
-047355	2025-11-07T14:49:43	fix(config): add integration fixture
+047356	2025-11-07T14:53:55	refactor(config): remove dead branch
