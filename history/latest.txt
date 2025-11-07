@@ -1,1 +1,1 @@
-047398	2025-11-07T19:43:21	style(core): add regression test for parser
+047399	2025-11-07T19:44:34	style(docs): split loader from parser
