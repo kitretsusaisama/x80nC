@@ -1,1 +1,1 @@
-047386	2025-11-07T18:18:21	refactor(runtime): simplify state machine
+047387	2025-11-07T18:25:48	docs(cli): add missing null check
