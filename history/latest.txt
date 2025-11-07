@@ -1,1 +1,1 @@
-047330	2025-11-07T11:30:11	ci(core): stabilise ordering of results
+047331	2025-11-07T11:39:53	perf(store): fix off-by-one in pagination
