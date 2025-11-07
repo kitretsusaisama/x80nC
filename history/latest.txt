@@ -1,1 +1,1 @@
-047336	2025-11-07T12:21:59	test(store): simplify state machine
+047337	2025-11-07T12:25:18	test(ui): add structured log fields
