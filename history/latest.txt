@@ -1,1 +1,1 @@
-047391	2025-11-07T18:56:26	build(cli): fix race in init order
+047392	2025-11-07T18:59:13	fix(core): add structured log fields
