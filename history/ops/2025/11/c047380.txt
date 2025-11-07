@@ -1,0 +1,3 @@
+2025-11-07T17:40:18 build(core)
+build(core): surface parse errors early
+synthetic commit 47380/60000

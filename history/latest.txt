@@ -1,1 +1,1 @@
-047379	2025-11-07T17:33:50	fix(runtime): replace magic number with constant
+047380	2025-11-07T17:40:18	build(core): surface parse errors early
