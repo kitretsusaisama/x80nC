@@ -1,1 +1,1 @@
-047333	2025-11-07T11:55:29	test(build): shorten critical section
+047334	2025-11-07T12:02:22	feat(build): bound queue growth
