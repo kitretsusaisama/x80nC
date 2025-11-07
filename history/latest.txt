@@ -1,1 +1,1 @@
-047354	2025-11-07T14:45:41	perf(cli): add regression test for parser
+047355	2025-11-07T14:49:43	fix(config): add integration fixture
