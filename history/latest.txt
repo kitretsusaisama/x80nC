@@ -1,1 +1,1 @@
-047337	2025-11-07T12:25:18	test(ui): add structured log fields
+047338	2025-11-07T12:35:33	fix(store): add guard for stale cursor
