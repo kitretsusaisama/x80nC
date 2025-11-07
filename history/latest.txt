@@ -1,1 +1,1 @@
-047364	2025-11-07T15:49:51	docs(docs): collapse duplicate helpers
+047365	2025-11-07T16:01:19	fix(core): reduce allocation in hot loop
