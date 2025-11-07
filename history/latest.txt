@@ -1,1 +1,1 @@
-047388	2025-11-07T18:34:34	test(ui): extract shared serializer
+047389	2025-11-07T18:38:38	build(docs): batch writes before flush
