@@ -1,1 +1,1 @@
-047362	2025-11-07T15:29:45	test(runtime): extract shared serializer
+047363	2025-11-07T15:40:50	perf(ui): fix incorrect default
