@@ -1,1 +1,1 @@
-047403	2025-11-07T20:08:13	chore(docs): document migration steps
+047404	2025-11-07T20:17:03	refactor(runtime): cache resolved config
