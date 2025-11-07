@@ -1,1 +1,1 @@
-047387	2025-11-07T18:25:48	docs(cli): add missing null check
+047388	2025-11-07T18:34:34	test(ui): extract shared serializer
