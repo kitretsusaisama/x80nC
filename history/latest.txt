@@ -1,1 +1,1 @@
-047342	2025-11-07T13:00:22	style(runtime): avoid double close
+047343	2025-11-07T13:12:55	build(build): surface parse errors early
