@@ -1,1 +1,1 @@
-047392	2025-11-07T18:59:13	fix(core): add structured log fields
+047393	2025-11-07T19:06:37	ci(store): reduce allocation in hot loop
