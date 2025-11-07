@@ -1,1 +1,1 @@
-047377	2025-11-07T17:16:20	refactor(docs): add timeout to outbound call
+047378	2025-11-07T17:28:32	refactor(cli): add retry backoff to client
