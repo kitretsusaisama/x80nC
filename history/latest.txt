@@ -1,1 +1,1 @@
-047350	2025-11-07T14:08:19	feat(api): add integration fixture
+047351	2025-11-07T14:18:46	style(build): surface parse errors early
