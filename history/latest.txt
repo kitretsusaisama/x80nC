@@ -1,1 +1,1 @@
-047332	2025-11-07T11:49:38	refactor(deps): add bench for sort path
+047333	2025-11-07T11:55:29	test(build): shorten critical section
