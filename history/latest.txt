@@ -1,1 +1,1 @@
-047360	2025-11-07T15:18:34	test(build): add schema version field
+047361	2025-11-07T15:24:05	build(ui): pin dependency range
