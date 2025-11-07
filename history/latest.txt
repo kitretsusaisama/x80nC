@@ -1,1 +1,1 @@
-047343	2025-11-07T13:12:55	build(build): surface parse errors early
+047344	2025-11-07T13:23:06	build(api): simplify state machine
