@@ -1,1 +1,1 @@
-047346	2025-11-07T13:38:23	test(api): align naming with spec
+047347	2025-11-07T13:50:35	refactor(runtime): add missing null check
