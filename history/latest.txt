@@ -1,1 +1,1 @@
-047383	2025-11-07T18:05:39	style(store): fix race in init order
+047384	2025-11-07T18:06:24	ci(config): add integration fixture
