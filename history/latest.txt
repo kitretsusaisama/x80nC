@@ -1,1 +1,1 @@
-047361	2025-11-07T15:24:05	build(ui): pin dependency range
+047362	2025-11-07T15:29:45	test(runtime): extract shared serializer
