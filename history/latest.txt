@@ -1,1 +1,1 @@
-047353	2025-11-07T14:39:32	ci(api): tighten input validation
+047354	2025-11-07T14:45:41	perf(cli): add regression test for parser

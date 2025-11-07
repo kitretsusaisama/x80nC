@@ -1,0 +1,3 @@
+2025-11-07T14:45:41 perf(cli)
+perf(cli): add regression test for parser
+synthetic commit 47354/60000
