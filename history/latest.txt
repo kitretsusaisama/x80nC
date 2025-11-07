@@ -1,1 +1,1 @@
-047376	2025-11-07T17:11:26	style(config): normalise unicode input
+047377	2025-11-07T17:16:20	refactor(docs): add timeout to outbound call
