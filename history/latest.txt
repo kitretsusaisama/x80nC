@@ -1,1 +1,1 @@
-047389	2025-11-07T18:38:38	build(docs): batch writes before flush
+047390	2025-11-07T18:47:55	test(api): shorten critical section
