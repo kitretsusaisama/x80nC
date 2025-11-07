@@ -1,1 +1,1 @@
-047359	2025-11-07T15:12:34	fix(runtime): avoid double close
+047360	2025-11-07T15:18:34	test(build): add schema version field
