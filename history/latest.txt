@@ -1,1 +1,1 @@
-047382	2025-11-07T17:54:11	refactor(deps): add compat shim
+047383	2025-11-07T18:05:39	style(store): fix race in init order
