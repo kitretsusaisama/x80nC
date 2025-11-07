@@ -1,1 +1,1 @@
-047390	2025-11-07T18:47:55	test(api): shorten critical section
+047391	2025-11-07T18:56:26	build(cli): fix race in init order
