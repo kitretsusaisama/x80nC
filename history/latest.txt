@@ -1,1 +1,1 @@
-047338	2025-11-07T12:35:33	fix(store): add guard for stale cursor
+047339	2025-11-07T12:47:42	perf(core): remove dead branch
