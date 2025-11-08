@@ -1,1 +1,1 @@
-047440	2025-11-08T17:50:50	feat(store): tighten input validation
+047441	2025-11-08T17:53:27	perf(ui): add guard for stale cursor
