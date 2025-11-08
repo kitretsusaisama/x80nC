@@ -1,1 +1,1 @@
-047437	2025-11-08T17:23:33	refactor(api): harden path normalisation
+047438	2025-11-08T17:26:01	ci(ui): avoid double close
