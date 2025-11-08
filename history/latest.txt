@@ -1,1 +1,1 @@
-047429	2025-11-08T16:33:14	build(cli): add compat shim
+047430	2025-11-08T16:35:15	chore(deps): normalise unicode input
