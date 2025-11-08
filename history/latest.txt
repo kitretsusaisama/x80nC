@@ -1,1 +1,1 @@
-047448	2025-11-08T18:39:37	test(docs): fix incorrect default
+047449	2025-11-08T18:41:05	ci(config): bound queue growth
