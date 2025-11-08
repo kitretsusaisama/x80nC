@@ -1,1 +1,1 @@
-047464	2025-11-08T20:36:29	refactor(core): add schema version field
+047465	2025-11-08T20:48:40	build(runtime): add missing null check
