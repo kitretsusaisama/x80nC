@@ -1,1 +1,1 @@
-047443	2025-11-08T18:12:01	style(build): fix incorrect default
+047444	2025-11-08T18:13:10	test(cli): replace magic number with constant
