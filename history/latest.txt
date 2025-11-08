@@ -1,1 +1,1 @@
-047416	2025-11-08T14:47:01	docs(ui): add structured log fields
+047417	2025-11-08T14:56:52	style(config): move constants to module
