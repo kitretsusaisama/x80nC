@@ -1,1 +1,1 @@
-047446	2025-11-08T18:28:38	ci(runtime): collapse duplicate helpers
+047447	2025-11-08T18:29:23	docs(build): add guard for stale cursor
