@@ -1,1 +1,1 @@
-047409	2025-11-08T13:41:11	build(runtime): harden path normalisation
+047410	2025-11-08T13:53:54	chore(docs): simplify state machine
