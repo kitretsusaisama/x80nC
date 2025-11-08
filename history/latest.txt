@@ -1,1 +1,1 @@
-047453	2025-11-08T19:14:35	perf(runtime): shorten critical section
+047454	2025-11-08T19:20:48	docs(api): add compat shim
