@@ -1,1 +1,1 @@
-047466	2025-11-08T20:53:55	refactor(deps): fix off-by-one in pagination
+047467	2025-11-08T21:03:49	fix(core): document migration steps
