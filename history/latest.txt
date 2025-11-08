@@ -1,1 +1,1 @@
-047456	2025-11-08T19:36:52	docs(ui): stabilise ordering of results
+047457	2025-11-08T19:47:01	ci(config): normalise unicode input
