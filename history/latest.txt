@@ -1,1 +1,1 @@
-047413	2025-11-08T14:18:02	feat(config): bound queue growth
+047414	2025-11-08T14:26:32	test(core): fix off-by-one in pagination
