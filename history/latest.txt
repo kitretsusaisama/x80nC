@@ -1,1 +1,1 @@
-047411	2025-11-08T14:02:45	style(core): harden path normalisation
+047412	2025-11-08T14:10:12	style(core): add structured log fields
