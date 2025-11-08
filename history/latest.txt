@@ -1,1 +1,1 @@
-047412	2025-11-08T14:10:12	style(core): add structured log fields
+047413	2025-11-08T14:18:02	feat(config): bound queue growth
