@@ -1,1 +1,1 @@
-047407	2025-11-08T13:33:49	perf(cli): move constants to module
+047408	2025-11-08T13:36:44	feat(core): replace magic number with constant
