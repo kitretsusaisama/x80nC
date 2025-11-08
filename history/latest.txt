@@ -1,1 +1,1 @@
-047450	2025-11-08T18:47:17	build(core): add bench for sort path
+047451	2025-11-08T18:59:05	perf(build): drop deprecated option alias
