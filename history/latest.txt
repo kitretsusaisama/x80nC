@@ -1,1 +1,1 @@
-047426	2025-11-08T16:16:14	fix(deps): make shutdown idempotent
+047427	2025-11-08T16:20:13	style(core): document error codes
