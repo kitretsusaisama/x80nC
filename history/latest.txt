@@ -1,1 +1,1 @@
-047414	2025-11-08T14:26:32	test(core): fix off-by-one in pagination
+047415	2025-11-08T14:39:22	docs(config): document error codes
