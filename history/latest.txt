@@ -1,1 +1,1 @@
-047461	2025-11-08T20:21:16	fix(store): stabilise ordering of results
+047462	2025-11-08T20:24:38	chore(deps): extract shared serializer
