@@ -1,1 +1,1 @@
-047421	2025-11-08T15:31:57	test(deps): document migration steps
+047422	2025-11-08T15:45:47	docs(cli): extract shared serializer
