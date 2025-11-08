@@ -1,1 +1,1 @@
-047458	2025-11-08T19:59:57	build(runtime): add integration fixture
+047459	2025-11-08T20:05:42	refactor(core): pin dependency range
