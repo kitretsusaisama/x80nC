@@ -1,1 +1,1 @@
-047430	2025-11-08T16:35:15	chore(deps): normalise unicode input
+047431	2025-11-08T16:44:29	feat(ui): batch writes before flush
