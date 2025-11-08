@@ -1,1 +1,1 @@
-047449	2025-11-08T18:41:05	ci(config): bound queue growth
+047450	2025-11-08T18:47:17	build(core): add bench for sort path
