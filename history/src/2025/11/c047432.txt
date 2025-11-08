@@ -1,0 +1,3 @@
+2025-11-08T16:51:05 feat(runtime)
+feat(runtime): add regression test for parser
+synthetic commit 47432/60000

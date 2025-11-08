@@ -1,1 +1,1 @@
-047431	2025-11-08T16:44:29	feat(ui): batch writes before flush
+047432	2025-11-08T16:51:05	feat(runtime): add regression test for parser
