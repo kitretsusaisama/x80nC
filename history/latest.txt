@@ -1,1 +1,1 @@
-047460	2025-11-08T20:18:33	build(ui): shorten critical section
+047461	2025-11-08T20:21:16	fix(store): stabilise ordering of results
