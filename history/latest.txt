@@ -1,1 +1,1 @@
-047420	2025-11-08T15:25:08	style(cli): verify checksum before write
+047421	2025-11-08T15:31:57	test(deps): document migration steps
