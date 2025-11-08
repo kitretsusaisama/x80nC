@@ -1,1 +1,1 @@
-047441	2025-11-08T17:53:27	perf(ui): add guard for stale cursor
+047442	2025-11-08T17:59:17	build(docs): collapse duplicate helpers
