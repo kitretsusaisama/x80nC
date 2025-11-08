@@ -1,1 +1,1 @@
-047417	2025-11-08T14:56:52	style(config): move constants to module
+047418	2025-11-08T15:08:51	refactor(core): pin dependency range
