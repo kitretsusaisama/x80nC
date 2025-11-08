@@ -1,1 +1,1 @@
-047457	2025-11-08T19:47:01	ci(config): normalise unicode input
+047458	2025-11-08T19:59:57	build(runtime): add integration fixture
