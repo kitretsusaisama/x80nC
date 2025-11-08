@@ -1,1 +1,1 @@
-047463	2025-11-08T20:33:07	refactor(store): batch writes before flush
+047464	2025-11-08T20:36:29	refactor(core): add schema version field
