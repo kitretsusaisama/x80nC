@@ -1,1 +1,1 @@
-047418	2025-11-08T15:08:51	refactor(core): pin dependency range
+047419	2025-11-08T15:14:49	build(config): fix off-by-one in pagination
