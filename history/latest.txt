@@ -1,1 +1,1 @@
-047428	2025-11-08T16:27:36	feat(cli): add schema version field
+047429	2025-11-08T16:33:14	build(cli): add compat shim
