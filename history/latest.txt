@@ -1,1 +1,1 @@
-047406	2025-11-08T13:20:49	test(cli): move constants to module
+047407	2025-11-08T13:33:49	perf(cli): move constants to module

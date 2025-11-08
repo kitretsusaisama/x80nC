@@ -1,0 +1,3 @@
+2025-11-08T13:33:49 perf(cli)
+perf(cli): move constants to module
+synthetic commit 47407/60000
