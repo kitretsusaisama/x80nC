@@ -1,1 +1,1 @@
-047454	2025-11-08T19:20:48	docs(api): add compat shim
+047455	2025-11-08T19:28:14	build(core): fix incorrect default
