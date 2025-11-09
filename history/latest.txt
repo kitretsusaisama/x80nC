@@ -1,1 +1,1 @@
-047484	2025-11-09T14:07:45	docs(docs): verify checksum before write
+047485	2025-11-09T14:26:15	test(core): tighten input validation
