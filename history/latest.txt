@@ -1,1 +1,1 @@
-047480	2025-11-09T13:11:05	refactor(ui): add structured log fields
+047481	2025-11-09T13:22:04	perf(build): fix race in init order
