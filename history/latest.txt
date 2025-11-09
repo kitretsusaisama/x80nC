@@ -1,1 +1,1 @@
-047499	2025-11-09T17:25:46	fix(api): drop deprecated option alias
+047500	2025-11-09T17:36:25	refactor(core): avoid double close
