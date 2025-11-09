@@ -1,1 +1,1 @@
-047503	2025-11-09T18:05:06	test(store): drop deprecated option alias
+047504	2025-11-09T18:19:33	build(ui): fix incorrect default
