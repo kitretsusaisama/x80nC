@@ -1,1 +1,1 @@
-047502	2025-11-09T17:57:38	refactor(runtime): document error codes
+047503	2025-11-09T18:05:06	test(store): drop deprecated option alias
