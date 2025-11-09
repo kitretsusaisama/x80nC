@@ -1,1 +1,1 @@
-047479	2025-11-09T12:52:16	test(api): move constants to module
+047480	2025-11-09T13:11:05	refactor(ui): add structured log fields
