@@ -1,1 +1,1 @@
-047496	2025-11-09T16:59:26	test(api): extract shared serializer
+047497	2025-11-09T17:04:19	feat(runtime): split loader from parser
