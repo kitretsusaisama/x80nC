@@ -1,1 +1,1 @@
-047507	2025-11-09T18:53:03	ci(docs): fix race in init order
+047508	2025-11-09T18:55:15	feat(store): batch writes before flush
