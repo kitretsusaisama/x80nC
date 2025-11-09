@@ -1,1 +1,1 @@
-047475	2025-11-09T12:06:39	refactor(ui): add bench for sort path
+047476	2025-11-09T12:19:12	build(cli): add compat shim
