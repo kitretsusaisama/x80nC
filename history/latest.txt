@@ -1,1 +1,1 @@
-047512	2025-11-09T19:35:47	feat(core): stabilise ordering of results
+047513	2025-11-09T19:43:35	feat(cli): add schema version field
