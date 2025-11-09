@@ -1,1 +1,1 @@
-047473	2025-11-09T11:57:20	docs(cli): surface parse errors early
+047474	2025-11-09T12:05:54	perf(ui): add retry backoff to client
