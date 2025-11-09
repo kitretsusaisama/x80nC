@@ -1,1 +1,1 @@
-047497	2025-11-09T17:04:19	feat(runtime): split loader from parser
+047498	2025-11-09T17:21:14	fix(deps): tighten input validation
