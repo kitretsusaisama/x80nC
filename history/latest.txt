@@ -1,1 +1,1 @@
-047504	2025-11-09T18:19:33	build(ui): fix incorrect default
+047505	2025-11-09T18:23:50	ci(store): normalise unicode input
