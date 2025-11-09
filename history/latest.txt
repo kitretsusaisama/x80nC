@@ -1,1 +1,1 @@
-047477	2025-11-09T12:30:32	chore(config): stabilise ordering of results
+047478	2025-11-09T12:36:58	refactor(core): split loader from parser
