@@ -1,1 +1,1 @@
-047516	2025-11-09T20:35:47	test(runtime): tighten input validation
+047517	2025-11-09T20:40:51	style(config): add structured log fields
