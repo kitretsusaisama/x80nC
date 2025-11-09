@@ -1,1 +1,1 @@
-047481	2025-11-09T13:22:04	perf(build): fix race in init order
+047482	2025-11-09T13:38:27	style(store): add structured log fields
