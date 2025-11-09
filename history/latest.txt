@@ -1,1 +1,1 @@
-047508	2025-11-09T18:55:15	feat(store): batch writes before flush
+047509	2025-11-09T19:12:00	feat(store): make shutdown idempotent
