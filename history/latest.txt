@@ -1,1 +1,1 @@
-047513	2025-11-09T19:43:35	feat(cli): add schema version field
+047514	2025-11-09T20:04:13	build(core): collapse duplicate helpers
