@@ -1,1 +1,1 @@
-047515	2025-11-09T20:19:49	refactor(runtime): add structured log fields
+047516	2025-11-09T20:35:47	test(runtime): tighten input validation
