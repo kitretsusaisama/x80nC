@@ -1,1 +1,1 @@
-047472	2025-11-09T11:34:26	ci(store): add integration fixture
+047473	2025-11-09T11:57:20	docs(cli): surface parse errors early
