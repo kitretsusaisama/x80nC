@@ -1,1 +1,1 @@
-047488	2025-11-09T14:54:37	refactor(store): guard against empty payload
+047489	2025-11-09T15:06:18	test(build): avoid double close
