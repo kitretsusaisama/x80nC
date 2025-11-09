@@ -1,1 +1,1 @@
-047495	2025-11-09T16:44:51	build(cli): tighten input validation
+047496	2025-11-09T16:59:26	test(api): extract shared serializer
