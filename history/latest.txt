@@ -1,1 +1,1 @@
-047514	2025-11-09T20:04:13	build(core): collapse duplicate helpers
+047515	2025-11-09T20:19:49	refactor(runtime): add structured log fields
