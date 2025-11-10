@@ -1,1 +1,1 @@
-047535	2025-11-10T11:10:55	test(docs): add timeout to outbound call
+047536	2025-11-10T11:22:29	perf(runtime): cache resolved config
