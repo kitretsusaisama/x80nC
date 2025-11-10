@@ -1,1 +1,1 @@
-047529	2025-11-10T09:58:18	chore(store): avoid double close
+047530	2025-11-10T10:01:40	chore(store): tighten input validation
