@@ -1,1 +1,1 @@
-047552	2025-11-10T14:50:16	refactor(store): simplify state machine
+047553	2025-11-10T15:09:42	ci(config): batch writes before flush
