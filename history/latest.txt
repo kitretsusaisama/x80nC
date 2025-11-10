@@ -1,1 +1,1 @@
-047524	2025-11-10T09:31:15	ci(store): batch writes before flush
+047525	2025-11-10T09:32:36	build(cli): add missing null check
