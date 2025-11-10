@@ -1,1 +1,1 @@
-047546	2025-11-10T13:43:31	test(ui): shorten critical section
+047547	2025-11-10T13:50:46	perf(ui): drop deprecated option alias
