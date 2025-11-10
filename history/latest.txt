@@ -1,1 +1,1 @@
-047568	2025-11-10T18:17:03	style(core): replace magic number with constant
+047569	2025-11-10T18:22:37	docs(cli): add integration fixture
