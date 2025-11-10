@@ -1,1 +1,1 @@
-047539	2025-11-10T12:09:55	test(ui): normalise unicode input
+047540	2025-11-10T12:29:52	perf(store): drop deprecated option alias
