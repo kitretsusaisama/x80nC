@@ -1,1 +1,1 @@
-047551	2025-11-10T14:29:56	perf(core): add integration fixture
+047552	2025-11-10T14:50:16	refactor(store): simplify state machine
