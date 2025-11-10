@@ -1,1 +1,1 @@
-047553	2025-11-10T15:09:42	ci(config): batch writes before flush
+047554	2025-11-10T15:27:51	test(docs): document migration steps
