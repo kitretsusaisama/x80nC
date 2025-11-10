@@ -1,1 +1,1 @@
-047540	2025-11-10T12:29:52	perf(store): drop deprecated option alias
+047541	2025-11-10T12:45:40	test(cli): reduce allocation in hot loop
