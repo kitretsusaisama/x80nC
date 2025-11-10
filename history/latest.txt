@@ -1,1 +1,1 @@
-047559	2025-11-10T16:17:18	style(api): fix incorrect default
+047560	2025-11-10T16:34:34	build(core): add schema version field
