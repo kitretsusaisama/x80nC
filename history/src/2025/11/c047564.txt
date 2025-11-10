@@ -1,0 +1,3 @@
+2025-11-10T17:35:07 perf(deps)
+perf(deps): add schema version field
+synthetic commit 47564/60000

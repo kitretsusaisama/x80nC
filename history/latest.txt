@@ -1,1 +1,1 @@
-047563	2025-11-10T17:21:32	chore(core): add structured log fields
+047564	2025-11-10T17:35:07	perf(deps): add schema version field
