@@ -1,1 +1,1 @@
-047536	2025-11-10T11:22:29	perf(runtime): cache resolved config
+047537	2025-11-10T11:34:18	chore(core): add missing null check
