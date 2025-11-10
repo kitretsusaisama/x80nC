@@ -1,1 +1,1 @@
-047541	2025-11-10T12:45:40	test(cli): reduce allocation in hot loop
+047542	2025-11-10T12:50:03	ci(cli): extract shared serializer
