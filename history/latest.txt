@@ -1,1 +1,1 @@
-047538	2025-11-10T11:52:53	ci(config): collapse duplicate helpers
+047539	2025-11-10T12:09:55	test(ui): normalise unicode input
