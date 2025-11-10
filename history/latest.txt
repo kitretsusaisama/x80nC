@@ -1,1 +1,1 @@
-047542	2025-11-10T12:50:03	ci(cli): extract shared serializer
+047543	2025-11-10T13:06:50	refactor(api): fix race in init order
