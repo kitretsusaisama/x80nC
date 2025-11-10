@@ -1,1 +1,1 @@
-047549	2025-11-10T14:19:48	style(config): remove dead branch
+047550	2025-11-10T14:27:40	chore(build): drop deprecated option alias
