@@ -1,1 +1,1 @@
-047544	2025-11-10T13:11:36	test(api): batch writes before flush
+047545	2025-11-10T13:23:34	perf(config): shorten critical section
