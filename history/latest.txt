@@ -1,1 +1,1 @@
-047610	2025-11-11T14:40:19	ci(config): reduce allocation in hot loop
+047611	2025-11-11T14:42:57	build(store): guard against empty payload
