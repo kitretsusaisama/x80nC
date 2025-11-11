@@ -1,1 +1,1 @@
-047621	2025-11-11T16:14:58	fix(build): bound queue growth
+047622	2025-11-11T16:31:04	feat(api): replace magic number with constant
