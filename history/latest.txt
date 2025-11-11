@@ -1,1 +1,1 @@
-047628	2025-11-11T17:10:36	style(core): add structured log fields
+047629	2025-11-11T17:19:47	refactor(docs): split loader from parser
