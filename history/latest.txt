@@ -1,1 +1,1 @@
-047626	2025-11-11T16:58:31	style(config): avoid double close
+047627	2025-11-11T17:03:56	test(docs): add timeout to outbound call
