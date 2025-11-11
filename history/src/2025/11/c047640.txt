@@ -1,0 +1,3 @@
+2025-11-11T19:02:49 fix(ui)
+fix(ui): fix off-by-one in pagination
+synthetic commit 47640/60000
