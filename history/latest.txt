@@ -1,1 +1,1 @@
-047578	2025-11-11T10:34:55	ci(runtime): tighten input validation
+047579	2025-11-11T10:36:41	test(config): align naming with spec
