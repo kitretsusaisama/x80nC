@@ -1,1 +1,1 @@
-047613	2025-11-11T14:52:55	refactor(core): normalise unicode input
+047614	2025-11-11T14:55:37	docs(api): add structured log fields
