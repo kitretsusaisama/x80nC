@@ -1,1 +1,1 @@
-047631	2025-11-11T17:38:20	ci(store): collapse duplicate helpers
+047632	2025-11-11T17:44:14	perf(core): stabilise ordering of results
