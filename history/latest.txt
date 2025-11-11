@@ -1,1 +1,1 @@
-047581	2025-11-11T10:49:23	build(config): document error codes
+047582	2025-11-11T11:00:39	build(core): replace magic number with constant
