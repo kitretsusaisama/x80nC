@@ -1,1 +1,1 @@
-047591	2025-11-11T12:00:53	chore(deps): add guard for stale cursor
+047592	2025-11-11T12:09:17	feat(api): stabilise ordering of results
