@@ -1,1 +1,1 @@
-047644	2025-11-11T19:25:38	feat(cli): collapse duplicate helpers
+047645	2025-11-11T19:29:46	ci(runtime): avoid double close
