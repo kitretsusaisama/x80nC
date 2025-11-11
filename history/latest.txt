@@ -1,1 +1,1 @@
-047592	2025-11-11T12:09:17	feat(api): stabilise ordering of results
+047593	2025-11-11T12:16:52	refactor(cli): add guard for stale cursor
