@@ -1,1 +1,1 @@
-047571	2025-11-10T18:46:13	build(deps): fix off-by-one in pagination
+047572	2025-11-11T09:17:51	test(cli): pin dependency range
