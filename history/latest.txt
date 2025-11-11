@@ -1,1 +1,1 @@
-047588	2025-11-11T11:45:10	perf(api): add bench for sort path
+047589	2025-11-11T11:50:47	style(api): verify checksum before write
