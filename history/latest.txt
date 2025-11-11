@@ -1,1 +1,1 @@
-047617	2025-11-11T15:36:03	docs(deps): harden path normalisation
+047618	2025-11-11T15:48:38	perf(core): cache resolved config
