@@ -1,1 +1,1 @@
-047576	2025-11-11T10:05:29	feat(api): reduce allocation in hot loop
+047577	2025-11-11T10:18:30	chore(core): reduce allocation in hot loop
