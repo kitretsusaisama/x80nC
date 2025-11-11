@@ -1,1 +1,1 @@
-047595	2025-11-11T12:25:08	style(store): batch writes before flush
+047596	2025-11-11T12:32:49	build(config): surface parse errors early
