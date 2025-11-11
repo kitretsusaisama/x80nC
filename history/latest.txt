@@ -1,1 +1,1 @@
-047648	2025-11-11T19:54:13	feat(api): add retry backoff to client
+047649	2025-11-11T20:00:12	fix(docs): document error codes
