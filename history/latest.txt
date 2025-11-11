@@ -1,1 +1,1 @@
-047598	2025-11-11T12:53:47	style(config): cache resolved config
+047599	2025-11-11T13:00:19	feat(docs): split loader from parser
