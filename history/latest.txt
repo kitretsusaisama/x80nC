@@ -1,1 +1,1 @@
-047630	2025-11-11T17:35:30	ci(config): add structured log fields
+047631	2025-11-11T17:38:20	ci(store): collapse duplicate helpers
