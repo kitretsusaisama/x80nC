@@ -1,1 +1,1 @@
-047590	2025-11-11T11:57:37	test(build): surface parse errors early
+047591	2025-11-11T12:00:53	chore(deps): add guard for stale cursor
