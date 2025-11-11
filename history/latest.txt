@@ -1,1 +1,1 @@
-047596	2025-11-11T12:32:49	build(config): surface parse errors early
+047597	2025-11-11T12:42:32	chore(store): guard against empty payload
