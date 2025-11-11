@@ -1,1 +1,1 @@
-047633	2025-11-11T17:53:39	build(core): normalise unicode input
+047634	2025-11-11T18:08:34	ci(runtime): fix race in init order
