@@ -1,1 +1,1 @@
-047608	2025-11-11T14:21:41	refactor(config): avoid double close
+047609	2025-11-11T14:26:45	perf(core): reduce allocation in hot loop
