@@ -1,1 +1,1 @@
-047625	2025-11-11T16:50:50	fix(deps): simplify state machine
+047626	2025-11-11T16:58:31	style(config): avoid double close
