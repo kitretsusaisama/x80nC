@@ -1,1 +1,1 @@
-047605	2025-11-11T13:46:25	style(api): move constants to module
+047606	2025-11-11T13:52:03	build(deps): align naming with spec
