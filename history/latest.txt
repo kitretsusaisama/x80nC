@@ -1,1 +1,1 @@
-047575	2025-11-11T09:53:49	chore(cli): bound queue growth
+047576	2025-11-11T10:05:29	feat(api): reduce allocation in hot loop
