@@ -1,1 +1,1 @@
-047627	2025-11-11T17:03:56	test(docs): add timeout to outbound call
+047628	2025-11-11T17:10:36	style(core): add structured log fields
