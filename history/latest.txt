@@ -1,1 +1,1 @@
-047582	2025-11-11T11:00:39	build(core): replace magic number with constant
+047583	2025-11-11T11:10:31	build(ui): add bench for sort path
