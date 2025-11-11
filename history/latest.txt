@@ -1,1 +1,1 @@
-047585	2025-11-11T11:21:16	style(ui): surface parse errors early
+047586	2025-11-11T11:26:25	chore(cli): verify checksum before write
