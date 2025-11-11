@@ -1,1 +1,1 @@
-047579	2025-11-11T10:36:41	test(config): align naming with spec
+047580	2025-11-11T10:47:44	test(api): bound queue growth
