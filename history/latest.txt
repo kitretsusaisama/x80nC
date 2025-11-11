@@ -1,1 +1,1 @@
-047600	2025-11-11T13:03:34	refactor(store): pin dependency range
+047601	2025-11-11T13:14:21	fix(core): add structured log fields
