@@ -1,1 +1,1 @@
-047629	2025-11-11T17:19:47	refactor(docs): split loader from parser
+047630	2025-11-11T17:35:30	ci(config): add structured log fields
