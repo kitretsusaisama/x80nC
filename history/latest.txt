@@ -1,1 +1,1 @@
-047586	2025-11-11T11:26:25	chore(cli): verify checksum before write
+047587	2025-11-11T11:37:55	build(api): simplify state machine
