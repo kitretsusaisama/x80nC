@@ -1,1 +1,1 @@
-047618	2025-11-11T15:48:38	perf(core): cache resolved config
+047619	2025-11-11T15:56:55	refactor(api): bound queue growth
