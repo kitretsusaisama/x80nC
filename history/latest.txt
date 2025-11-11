@@ -1,1 +1,1 @@
-047651	2025-11-11T20:09:17	style(deps): split loader from parser
+047652	2025-11-11T20:20:36	feat(ui): surface parse errors early
