@@ -1,1 +1,1 @@
-047638	2025-11-11T18:37:17	refactor(core): extract shared serializer
+047639	2025-11-11T18:53:33	test(cli): add structured log fields
