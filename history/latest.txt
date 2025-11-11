@@ -1,1 +1,1 @@
-047589	2025-11-11T11:50:47	style(api): verify checksum before write
+047590	2025-11-11T11:57:37	test(build): surface parse errors early
