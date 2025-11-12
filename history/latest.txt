@@ -1,1 +1,1 @@
-047672	2025-11-12T18:42:59	chore(store): split loader from parser
+047673	2025-11-12T19:11:15	refactor(build): extract shared serializer
