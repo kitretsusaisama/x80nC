@@ -1,1 +1,1 @@
-047679	2025-11-12T20:11:43	test(ui): fix incorrect default
+047680	2025-11-12T20:26:18	style(cli): surface parse errors early

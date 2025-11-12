@@ -1,0 +1,3 @@
+2025-11-12T20:26:18 style(cli)
+style(cli): surface parse errors early
+synthetic commit 47680/60000
