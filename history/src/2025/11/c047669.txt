@@ -1,0 +1,3 @@
+2025-11-12T17:34:20 fix(build)
+fix(build): fix off-by-one in pagination
+synthetic commit 47669/60000

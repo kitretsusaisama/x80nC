@@ -1,1 +1,1 @@
-047668	2025-11-12T17:31:17	test(store): replace magic number with constant
+047669	2025-11-12T17:34:20	fix(build): fix off-by-one in pagination
