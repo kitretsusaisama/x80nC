@@ -1,1 +1,1 @@
-047676	2025-11-12T19:50:51	test(ui): clean up unused imports
+047677	2025-11-12T19:55:16	test(build): simplify state machine
