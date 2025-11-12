@@ -1,1 +1,1 @@
-047655	2025-11-12T13:46:06	style(docs): add guard for stale cursor
+047656	2025-11-12T14:10:02	style(deps): extract shared serializer
