@@ -1,1 +1,1 @@
-047660	2025-11-12T15:24:00	ci(runtime): make shutdown idempotent
+047661	2025-11-12T15:34:26	perf(core): bound queue growth
