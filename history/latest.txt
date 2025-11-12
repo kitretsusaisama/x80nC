@@ -1,1 +1,1 @@
-047667	2025-11-12T17:30:32	feat(ui): move constants to module
+047668	2025-11-12T17:31:17	test(store): replace magic number with constant
