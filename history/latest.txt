@@ -1,1 +1,1 @@
-047658	2025-11-12T14:53:44	feat(core): remove dead branch
+047659	2025-11-12T15:21:42	ci(store): add compat shim
