@@ -1,1 +1,1 @@
-047659	2025-11-12T15:21:42	ci(store): add compat shim
+047660	2025-11-12T15:24:00	ci(runtime): make shutdown idempotent
