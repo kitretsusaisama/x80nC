@@ -1,1 +1,1 @@
-047666	2025-11-12T17:01:25	chore(cli): align naming with spec
+047667	2025-11-12T17:30:32	feat(ui): move constants to module

@@ -1,0 +1,3 @@
+2025-11-12T17:30:32 feat(ui)
+feat(ui): move constants to module
+synthetic commit 47667/60000
