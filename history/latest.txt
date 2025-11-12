@@ -1,1 +1,1 @@
-047654	2025-11-12T13:35:09	build(build): drop deprecated option alias
+047655	2025-11-12T13:46:06	style(docs): add guard for stale cursor
