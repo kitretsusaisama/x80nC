@@ -1,1 +1,1 @@
-047678	2025-11-12T20:05:11	build(cli): align naming with spec
+047679	2025-11-12T20:11:43	test(ui): fix incorrect default
