@@ -1,1 +1,1 @@
-047665	2025-11-12T16:43:10	feat(config): fix off-by-one in pagination
+047666	2025-11-12T17:01:25	chore(cli): align naming with spec
