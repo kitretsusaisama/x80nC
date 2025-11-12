@@ -1,1 +1,1 @@
-047681	2025-11-12T20:30:40	refactor(ui): avoid double close
+047682	2025-11-12T20:35:49	fix(core): remove dead branch
