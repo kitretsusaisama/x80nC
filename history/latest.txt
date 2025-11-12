@@ -1,1 +1,1 @@
-047652	2025-11-11T20:20:36	feat(ui): surface parse errors early
+047653	2025-11-12T13:07:47	style(runtime): cache resolved config
