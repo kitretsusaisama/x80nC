@@ -1,1 +1,1 @@
-047677	2025-11-12T19:55:16	test(build): simplify state machine
+047678	2025-11-12T20:05:11	build(cli): align naming with spec
