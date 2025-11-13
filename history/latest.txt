@@ -1,1 +1,1 @@
-047683	2025-11-12T20:57:27	build(docs): bound queue growth
+047684	2025-11-13T11:50:23	fix(cli): simplify state machine
