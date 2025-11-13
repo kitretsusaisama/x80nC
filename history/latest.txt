@@ -1,1 +1,1 @@
-047687	2025-11-13T18:26:51	perf(api): add compat shim
+047688	2025-11-13T20:28:42	chore(deps): batch writes before flush
