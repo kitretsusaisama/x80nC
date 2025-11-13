@@ -1,1 +1,1 @@
-047685	2025-11-13T13:02:22	refactor(docs): document migration steps
+047686	2025-11-13T16:56:06	ci(store): guard against empty payload
