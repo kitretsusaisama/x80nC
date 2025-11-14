@@ -1,1 +1,1 @@
-047695	2025-11-14T12:12:34	perf(store): remove dead branch
+047696	2025-11-14T12:15:41	perf(ui): surface parse errors early
