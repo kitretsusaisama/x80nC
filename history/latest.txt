@@ -1,1 +1,1 @@
-047708	2025-11-14T14:09:39	test(config): simplify state machine
+047709	2025-11-14T14:14:36	perf(docs): harden path normalisation
