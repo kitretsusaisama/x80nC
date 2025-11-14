@@ -1,1 +1,1 @@
-047707	2025-11-14T13:54:00	build(store): make shutdown idempotent
+047708	2025-11-14T14:09:39	test(config): simplify state machine
