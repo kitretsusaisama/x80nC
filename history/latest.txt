@@ -1,1 +1,1 @@
-047722	2025-11-14T16:15:52	test(ui): add timeout to outbound call
+047723	2025-11-14T16:18:18	fix(config): fix race in init order
