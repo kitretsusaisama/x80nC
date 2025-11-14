@@ -1,1 +1,1 @@
-047732	2025-11-14T17:43:55	perf(runtime): fix off-by-one in pagination
+047733	2025-11-14T17:55:12	feat(build): drop deprecated option alias
