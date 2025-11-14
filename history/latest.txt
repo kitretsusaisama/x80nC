@@ -1,1 +1,1 @@
-047696	2025-11-14T12:15:41	perf(ui): surface parse errors early
+047697	2025-11-14T12:21:59	style(core): extract shared serializer
