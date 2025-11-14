@@ -1,1 +1,1 @@
-047711	2025-11-14T14:36:01	fix(core): simplify state machine
+047712	2025-11-14T14:48:57	ci(api): collapse duplicate helpers
