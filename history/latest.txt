@@ -1,1 +1,1 @@
-047699	2025-11-14T12:37:14	feat(build): add compat shim
+047700	2025-11-14T12:43:33	style(docs): fix race in init order
