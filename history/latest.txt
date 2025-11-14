@@ -1,1 +1,1 @@
-047697	2025-11-14T12:21:59	style(core): extract shared serializer
+047698	2025-11-14T12:24:50	ci(runtime): move constants to module
