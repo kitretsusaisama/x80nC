@@ -1,1 +1,1 @@
-047706	2025-11-14T13:40:08	test(api): add integration fixture
+047707	2025-11-14T13:54:00	build(store): make shutdown idempotent
