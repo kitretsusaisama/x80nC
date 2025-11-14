@@ -1,1 +1,1 @@
-047728	2025-11-14T17:02:51	perf(api): fix off-by-one in pagination
+047729	2025-11-14T17:10:40	docs(docs): add guard for stale cursor
