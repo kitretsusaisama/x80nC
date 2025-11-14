@@ -1,1 +1,1 @@
-047701	2025-11-14T12:45:44	test(runtime): add structured log fields
+047702	2025-11-14T12:59:29	test(store): shorten critical section
