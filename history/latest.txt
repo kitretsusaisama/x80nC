@@ -1,1 +1,1 @@
-047704	2025-11-14T13:28:01	fix(core): clean up unused imports
+047705	2025-11-14T13:36:56	fix(ui): surface parse errors early
