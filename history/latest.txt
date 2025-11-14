@@ -1,1 +1,1 @@
-047718	2025-11-14T15:43:18	refactor(deps): batch writes before flush
+047719	2025-11-14T15:51:12	test(cli): extract shared serializer
