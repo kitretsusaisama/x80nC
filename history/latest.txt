@@ -1,1 +1,1 @@
-047689	2025-11-13T21:48:46	ci(cli): harden path normalisation
+047690	2025-11-14T11:33:36	docs(cli): reduce allocation in hot loop
