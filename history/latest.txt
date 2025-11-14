@@ -1,1 +1,1 @@
-047709	2025-11-14T14:14:36	perf(docs): harden path normalisation
+047710	2025-11-14T14:30:45	refactor(runtime): avoid double close
