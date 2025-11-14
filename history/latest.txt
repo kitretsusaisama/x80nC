@@ -1,1 +1,1 @@
-047702	2025-11-14T12:59:29	test(store): shorten critical section
+047703	2025-11-14T13:14:29	chore(runtime): add guard for stale cursor
