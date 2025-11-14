@@ -1,1 +1,1 @@
-047721	2025-11-14T16:02:48	feat(cli): replace magic number with constant
+047722	2025-11-14T16:15:52	test(ui): add timeout to outbound call
