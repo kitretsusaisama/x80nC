@@ -1,1 +1,1 @@
-047770	2025-11-15T17:43:36	style(store): surface parse errors early
+047771	2025-11-15T17:48:37	build(runtime): harden path normalisation
