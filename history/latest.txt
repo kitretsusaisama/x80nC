@@ -1,1 +1,1 @@
-047741	2025-11-15T14:18:48	refactor(cli): add compat shim
+047742	2025-11-15T14:24:42	feat(api): split loader from parser
