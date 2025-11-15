@@ -1,1 +1,1 @@
-047758	2025-11-15T16:09:55	feat(deps): surface parse errors early
+047759	2025-11-15T16:23:34	feat(runtime): fix race in init order
