@@ -1,1 +1,1 @@
-047756	2025-11-15T15:45:40	test(store): verify checksum before write
+047757	2025-11-15T15:59:23	docs(api): fix incorrect default
