@@ -1,1 +1,1 @@
-047782	2025-11-15T19:12:37	ci(ui): add retry backoff to client
+047783	2025-11-15T19:16:43	fix(cli): document migration steps
