@@ -1,1 +1,1 @@
-047743	2025-11-15T14:33:31	docs(store): reduce allocation in hot loop
+047744	2025-11-15T14:38:20	ci(core): tighten input validation
