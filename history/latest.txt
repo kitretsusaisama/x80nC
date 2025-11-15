@@ -1,1 +1,1 @@
-047772	2025-11-15T17:58:09	feat(deps): collapse duplicate helpers
+047773	2025-11-15T18:11:07	feat(core): tighten input validation
