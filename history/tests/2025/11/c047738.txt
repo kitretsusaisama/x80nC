@@ -1,0 +1,3 @@
+2025-11-15T13:52:33 test(runtime)
+test(runtime): make shutdown idempotent
+synthetic commit 47738/60000
