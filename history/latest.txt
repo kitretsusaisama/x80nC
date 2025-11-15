@@ -1,1 +1,1 @@
-047747	2025-11-15T14:55:21	style(cli): document migration steps
+047748	2025-11-15T14:56:27	refactor(cli): surface parse errors early
