@@ -1,1 +1,1 @@
-047740	2025-11-15T14:09:55	test(deps): simplify state machine
+047741	2025-11-15T14:18:48	refactor(cli): add compat shim
