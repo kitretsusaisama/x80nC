@@ -1,1 +1,1 @@
-047739	2025-11-15T13:56:44	build(ui): add retry backoff to client
+047740	2025-11-15T14:09:55	test(deps): simplify state machine
