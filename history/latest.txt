@@ -1,1 +1,1 @@
-047749	2025-11-15T15:00:12	perf(deps): add compat shim
+047750	2025-11-15T15:08:14	style(build): verify checksum before write
