@@ -1,1 +1,1 @@
-047779	2025-11-15T18:57:07	feat(store): avoid double close
+047780	2025-11-15T19:04:29	style(cli): stabilise ordering of results
