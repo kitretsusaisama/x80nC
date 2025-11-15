@@ -1,1 +1,1 @@
-047762	2025-11-15T16:45:27	docs(config): move constants to module
+047763	2025-11-15T16:59:10	test(core): avoid double close
