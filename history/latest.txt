@@ -1,1 +1,1 @@
-047768	2025-11-15T17:26:04	style(ui): harden path normalisation
+047769	2025-11-15T17:34:24	refactor(build): pin dependency range
