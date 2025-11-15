@@ -1,1 +1,1 @@
-047780	2025-11-15T19:04:29	style(cli): stabilise ordering of results
+047781	2025-11-15T19:05:30	ci(config): make shutdown idempotent
