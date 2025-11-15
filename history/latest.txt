@@ -1,1 +1,1 @@
-047769	2025-11-15T17:34:24	refactor(build): pin dependency range
+047770	2025-11-15T17:43:36	style(store): surface parse errors early
