@@ -1,1 +1,1 @@
-047763	2025-11-15T16:59:10	test(core): avoid double close
+047764	2025-11-15T17:06:45	test(build): guard against empty payload
