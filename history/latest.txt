@@ -1,1 +1,1 @@
-047765	2025-11-15T17:08:23	refactor(ui): extract shared serializer
+047766	2025-11-15T17:09:20	build(deps): move constants to module
