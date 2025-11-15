@@ -1,1 +1,1 @@
-047754	2025-11-15T15:34:23	refactor(api): add structured log fields
+047755	2025-11-15T15:39:05	perf(runtime): drop deprecated option alias
