@@ -1,1 +1,1 @@
-047759	2025-11-15T16:23:34	feat(runtime): fix race in init order
+047760	2025-11-15T16:31:54	style(deps): pin dependency range
