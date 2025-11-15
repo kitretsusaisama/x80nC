@@ -1,1 +1,1 @@
-047742	2025-11-15T14:24:42	feat(api): split loader from parser
+047743	2025-11-15T14:33:31	docs(store): reduce allocation in hot loop
