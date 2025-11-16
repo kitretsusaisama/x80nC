@@ -1,1 +1,1 @@
-047786	2025-11-16T10:16:44	refactor(cli): add missing null check
+047787	2025-11-16T10:45:25	fix(cli): add bench for sort path
