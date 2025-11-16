@@ -1,1 +1,1 @@
-047800	2025-11-16T15:40:31	feat(cli): add structured log fields
+047801	2025-11-16T15:51:49	test(runtime): batch writes before flush
