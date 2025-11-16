@@ -1,1 +1,1 @@
-047806	2025-11-16T18:16:41	build(runtime): make shutdown idempotent
+047807	2025-11-16T18:18:47	perf(ui): add regression test for parser
