@@ -1,1 +1,1 @@
-047812	2025-11-16T19:14:38	test(deps): add guard for stale cursor
+047813	2025-11-16T19:24:17	build(core): add timeout to outbound call
