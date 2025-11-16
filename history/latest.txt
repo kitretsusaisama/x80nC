@@ -1,1 +1,1 @@
-047793	2025-11-16T12:23:13	build(build): reduce allocation in hot loop
+047794	2025-11-16T13:00:17	fix(api): verify checksum before write
