@@ -1,1 +1,1 @@
-047796	2025-11-16T14:02:30	docs(cli): verify checksum before write
+047797	2025-11-16T14:05:25	perf(store): add compat shim
