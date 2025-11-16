@@ -1,1 +1,1 @@
-047799	2025-11-16T15:03:41	feat(deps): drop deprecated option alias
+047800	2025-11-16T15:40:31	feat(cli): add structured log fields
