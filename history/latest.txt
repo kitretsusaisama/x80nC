@@ -1,1 +1,1 @@
-047791	2025-11-16T11:44:18	style(store): pin dependency range
+047792	2025-11-16T11:52:22	refactor(docs): batch writes before flush

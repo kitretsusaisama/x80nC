@@ -1,0 +1,3 @@
+2025-11-16T11:52:22 refactor(docs)
+refactor(docs): batch writes before flush
+synthetic commit 47792/60000
