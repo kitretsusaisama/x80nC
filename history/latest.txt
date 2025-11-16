@@ -1,1 +1,1 @@
-047794	2025-11-16T13:00:17	fix(api): verify checksum before write
+047795	2025-11-16T13:38:10	fix(config): fix off-by-one in pagination
