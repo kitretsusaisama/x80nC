@@ -1,1 +1,1 @@
-047814	2025-11-16T19:44:09	docs(api): replace magic number with constant
+047815	2025-11-16T20:20:31	docs(docs): surface parse errors early
