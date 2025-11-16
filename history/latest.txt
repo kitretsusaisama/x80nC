@@ -1,1 +1,1 @@
-047790	2025-11-16T11:25:24	fix(cli): fix off-by-one in pagination
+047791	2025-11-16T11:44:18	style(store): pin dependency range
