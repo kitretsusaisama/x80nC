@@ -1,1 +1,1 @@
-047808	2025-11-16T18:21:25	perf(deps): add integration fixture
+047809	2025-11-16T18:30:34	test(core): fix incorrect default
