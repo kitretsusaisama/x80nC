@@ -1,0 +1,3 @@
+2025-11-16T10:00:01 test(config)
+test(config): harden path normalisation
+synthetic commit 47785/60000
