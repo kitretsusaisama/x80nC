@@ -1,1 +1,1 @@
-047783	2025-11-15T19:16:43	fix(cli): document migration steps
+047784	2025-11-16T09:26:40	refactor(api): move constants to module

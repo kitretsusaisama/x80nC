@@ -1,0 +1,3 @@
+2025-11-16T09:26:40 refactor(api)
+refactor(api): move constants to module
+synthetic commit 47784/60000
