@@ -1,1 +1,1 @@
-047807	2025-11-16T18:18:47	perf(ui): add regression test for parser
+047808	2025-11-16T18:21:25	perf(deps): add integration fixture
