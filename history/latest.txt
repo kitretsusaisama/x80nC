@@ -1,1 +1,1 @@
-047785	2025-11-16T10:00:01	test(config): harden path normalisation
+047786	2025-11-16T10:16:44	refactor(cli): add missing null check
