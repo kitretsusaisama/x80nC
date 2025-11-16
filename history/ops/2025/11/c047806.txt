@@ -1,0 +1,3 @@
+2025-11-16T18:16:41 build(runtime)
+build(runtime): make shutdown idempotent
+synthetic commit 47806/60000
