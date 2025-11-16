@@ -1,1 +1,1 @@
-047788	2025-11-16T11:03:53	refactor(core): drop deprecated option alias
+047789	2025-11-16T11:21:28	docs(docs): add compat shim
