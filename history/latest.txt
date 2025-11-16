@@ -1,1 +1,1 @@
-047787	2025-11-16T10:45:25	fix(cli): add bench for sort path
+047788	2025-11-16T11:03:53	refactor(core): drop deprecated option alias
