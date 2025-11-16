@@ -1,1 +1,1 @@
-047813	2025-11-16T19:24:17	build(core): add timeout to outbound call
+047814	2025-11-16T19:44:09	docs(api): replace magic number with constant
