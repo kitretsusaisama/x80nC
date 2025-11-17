@@ -1,1 +1,1 @@
-047820	2025-11-17T16:26:30	style(runtime): move constants to module
+047821	2025-11-17T19:20:58	chore(core): shorten critical section
