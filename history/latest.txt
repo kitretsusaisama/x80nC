@@ -1,1 +1,1 @@
-047819	2025-11-17T16:08:51	docs(cli): add regression test for parser
+047820	2025-11-17T16:26:30	style(runtime): move constants to module

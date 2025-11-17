@@ -1,0 +1,3 @@
+2025-11-17T16:26:30 style(runtime)
+style(runtime): move constants to module
+synthetic commit 47820/60000
