@@ -1,1 +1,1 @@
-047874	2025-11-18T17:56:57	feat(cli): avoid double close
+047875	2025-11-18T18:11:53	docs(runtime): document migration steps
