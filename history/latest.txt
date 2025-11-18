@@ -1,1 +1,1 @@
-047894	2025-11-18T20:52:43	style(docs): stabilise ordering of results
+047895	2025-11-18T21:00:54	feat(config): replace magic number with constant
