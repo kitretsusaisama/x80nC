@@ -1,1 +1,1 @@
-047852	2025-11-18T15:06:16	ci(cli): document error codes
+047853	2025-11-18T15:12:04	perf(runtime): drop deprecated option alias
