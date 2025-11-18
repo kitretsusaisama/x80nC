@@ -1,1 +1,1 @@
-047853	2025-11-18T15:12:04	perf(runtime): drop deprecated option alias
+047854	2025-11-18T15:20:28	perf(docs): surface parse errors early
