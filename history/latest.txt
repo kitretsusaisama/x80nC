@@ -1,1 +1,1 @@
-047884	2025-11-18T19:29:50	docs(deps): add bench for sort path
+047885	2025-11-18T19:36:27	ci(ui): reduce allocation in hot loop
