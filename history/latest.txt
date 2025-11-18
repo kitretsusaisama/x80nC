@@ -1,1 +1,1 @@
-047860	2025-11-18T16:02:17	fix(api): verify checksum before write
+047861	2025-11-18T16:18:07	style(store): shorten critical section
