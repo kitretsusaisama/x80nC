@@ -1,1 +1,1 @@
-047824	2025-11-18T10:46:12	feat(deps): guard against empty payload
+047825	2025-11-18T10:53:34	docs(core): add schema version field
