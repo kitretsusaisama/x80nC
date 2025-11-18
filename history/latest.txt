@@ -1,1 +1,1 @@
-047848	2025-11-18T14:34:46	refactor(store): guard against empty payload
+047849	2025-11-18T14:38:10	docs(deps): make shutdown idempotent
