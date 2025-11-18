@@ -1,1 +1,1 @@
-047854	2025-11-18T15:20:28	perf(docs): surface parse errors early
+047855	2025-11-18T15:32:06	test(docs): batch writes before flush
