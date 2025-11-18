@@ -1,1 +1,1 @@
-047858	2025-11-18T15:47:48	feat(core): add regression test for parser
+047859	2025-11-18T15:54:39	docs(runtime): pin dependency range
