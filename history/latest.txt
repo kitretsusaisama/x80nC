@@ -1,1 +1,1 @@
-047865	2025-11-18T16:40:34	test(api): move constants to module
+047866	2025-11-18T16:48:40	perf(deps): simplify state machine
