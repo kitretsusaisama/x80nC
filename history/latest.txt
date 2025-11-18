@@ -1,1 +1,1 @@
-047847	2025-11-18T14:21:58	feat(store): add retry backoff to client
+047848	2025-11-18T14:34:46	refactor(store): guard against empty payload
