@@ -1,1 +1,1 @@
-047888	2025-11-18T19:57:57	refactor(ui): collapse duplicate helpers
+047889	2025-11-18T20:13:53	chore(build): fix off-by-one in pagination
