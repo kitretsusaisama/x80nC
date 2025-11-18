@@ -1,1 +1,1 @@
-047845	2025-11-18T14:06:06	build(core): add integration fixture
+047846	2025-11-18T14:13:52	build(store): add regression test for parser
