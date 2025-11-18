@@ -1,1 +1,1 @@
-047879	2025-11-18T18:40:08	fix(runtime): replace magic number with constant
+047880	2025-11-18T18:48:44	refactor(store): add regression test for parser
