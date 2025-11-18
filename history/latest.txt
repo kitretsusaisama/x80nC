@@ -1,1 +1,1 @@
-047838	2025-11-18T12:56:36	feat(cli): add compat shim
+047839	2025-11-18T13:11:20	fix(docs): simplify state machine
