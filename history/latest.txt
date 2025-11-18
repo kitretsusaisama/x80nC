@@ -1,1 +1,1 @@
-047836	2025-11-18T12:42:20	docs(build): verify checksum before write
+047837	2025-11-18T12:54:15	style(runtime): align naming with spec
