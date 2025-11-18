@@ -1,1 +1,1 @@
-047859	2025-11-18T15:54:39	docs(runtime): pin dependency range
+047860	2025-11-18T16:02:17	fix(api): verify checksum before write
