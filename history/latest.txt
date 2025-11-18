@@ -1,1 +1,1 @@
-047837	2025-11-18T12:54:15	style(runtime): align naming with spec
+047838	2025-11-18T12:56:36	feat(cli): add compat shim
