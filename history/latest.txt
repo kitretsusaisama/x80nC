@@ -1,1 +1,1 @@
-047835	2025-11-18T12:35:25	chore(deps): add structured log fields
+047836	2025-11-18T12:42:20	docs(build): verify checksum before write
