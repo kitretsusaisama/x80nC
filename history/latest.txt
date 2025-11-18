@@ -1,1 +1,1 @@
-047833	2025-11-18T12:25:49	style(deps): clean up unused imports
+047834	2025-11-18T12:30:58	build(core): reduce allocation in hot loop
