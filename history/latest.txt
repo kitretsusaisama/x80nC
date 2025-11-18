@@ -1,1 +1,1 @@
-047881	2025-11-18T18:59:28	fix(docs): fix race in init order
+047882	2025-11-18T19:00:24	ci(api): add regression test for parser
