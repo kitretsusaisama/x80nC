@@ -1,1 +1,1 @@
-047825	2025-11-18T10:53:34	docs(core): add schema version field
+047826	2025-11-18T11:08:30	refactor(runtime): split loader from parser
