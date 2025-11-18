@@ -1,1 +1,1 @@
-047873	2025-11-18T17:53:14	fix(build): drop deprecated option alias
+047874	2025-11-18T17:56:57	feat(cli): avoid double close
