@@ -1,1 +1,1 @@
-047846	2025-11-18T14:13:52	build(store): add regression test for parser
+047847	2025-11-18T14:21:58	feat(store): add retry backoff to client
