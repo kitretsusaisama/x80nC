@@ -1,1 +1,1 @@
-047866	2025-11-18T16:48:40	perf(deps): simplify state machine
+047867	2025-11-18T16:59:24	chore(deps): extract shared serializer
