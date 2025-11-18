@@ -1,1 +1,1 @@
-047849	2025-11-18T14:38:10	docs(deps): make shutdown idempotent
+047850	2025-11-18T14:53:43	ci(core): cache resolved config
