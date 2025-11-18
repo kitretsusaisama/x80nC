@@ -1,1 +1,1 @@
-047823	2025-11-18T10:41:33	test(deps): replace magic number with constant
+047824	2025-11-18T10:46:12	feat(deps): guard against empty payload
