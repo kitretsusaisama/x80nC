@@ -1,1 +1,1 @@
-047929	2025-11-19T15:14:17	ci(docs): batch writes before flush
+047930	2025-11-19T15:24:04	perf(cli): harden path normalisation
