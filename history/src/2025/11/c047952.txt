@@ -1,0 +1,3 @@
+2025-11-19T17:40:14 style(cli)
+style(cli): fix race in init order
+synthetic commit 47952/60000
