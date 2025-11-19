@@ -1,1 +1,1 @@
-047913	2025-11-19T13:40:17	refactor(runtime): add retry backoff to client
+047914	2025-11-19T13:45:17	fix(ui): cache resolved config
