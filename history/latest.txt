@@ -1,1 +1,1 @@
-047931	2025-11-19T15:33:26	refactor(cli): document error codes
+047932	2025-11-19T15:43:16	chore(deps): collapse duplicate helpers
