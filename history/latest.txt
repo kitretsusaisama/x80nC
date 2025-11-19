@@ -1,1 +1,1 @@
-047939	2025-11-19T16:25:54	feat(deps): bound queue growth
+047940	2025-11-19T16:34:56	perf(runtime): add retry backoff to client
