@@ -1,1 +1,1 @@
-047928	2025-11-19T15:07:33	style(deps): collapse duplicate helpers
+047929	2025-11-19T15:14:17	ci(docs): batch writes before flush
