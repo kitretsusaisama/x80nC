@@ -1,1 +1,1 @@
-047905	2025-11-19T12:52:33	refactor(core): add retry backoff to client
+047906	2025-11-19T12:59:46	fix(deps): document migration steps
