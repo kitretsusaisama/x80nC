@@ -1,1 +1,1 @@
-047904	2025-11-19T12:46:52	feat(core): collapse duplicate helpers
+047905	2025-11-19T12:52:33	refactor(core): add retry backoff to client
