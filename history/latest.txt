@@ -1,1 +1,1 @@
-047906	2025-11-19T12:59:46	fix(deps): document migration steps
+047907	2025-11-19T13:05:55	feat(ui): pin dependency range
