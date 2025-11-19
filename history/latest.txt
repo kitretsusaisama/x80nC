@@ -1,1 +1,1 @@
-047902	2025-11-19T12:36:00	docs(config): fix incorrect default
+047903	2025-11-19T12:36:45	ci(ui): drop deprecated option alias
