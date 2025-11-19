@@ -1,1 +1,1 @@
-047911	2025-11-19T13:34:12	docs(store): avoid double close
+047912	2025-11-19T13:36:55	test(core): add integration fixture
