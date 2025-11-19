@@ -1,1 +1,1 @@
-047940	2025-11-19T16:34:56	perf(runtime): add retry backoff to client
+047941	2025-11-19T16:45:00	fix(deps): document migration steps
