@@ -1,0 +1,3 @@
+2025-11-19T12:35:12 build(ui)
+build(ui): tighten input validation
+synthetic commit 47901/60000
