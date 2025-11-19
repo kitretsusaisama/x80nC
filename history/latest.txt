@@ -1,1 +1,1 @@
-047918	2025-11-19T14:13:12	build(store): add bench for sort path
+047919	2025-11-19T14:13:57	test(core): verify checksum before write
