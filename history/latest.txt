@@ -1,1 +1,1 @@
-047935	2025-11-19T15:55:30	docs(store): document error codes
+047936	2025-11-19T16:05:48	test(store): make shutdown idempotent
