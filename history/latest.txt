@@ -1,1 +1,1 @@
-047930	2025-11-19T15:24:04	perf(cli): harden path normalisation
+047931	2025-11-19T15:33:26	refactor(cli): document error codes
