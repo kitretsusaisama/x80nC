@@ -1,1 +1,1 @@
-047897	2025-11-19T12:13:25	docs(api): collapse duplicate helpers
+047898	2025-11-19T12:17:43	chore(cli): guard against empty payload
