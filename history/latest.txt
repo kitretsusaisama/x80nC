@@ -1,1 +1,1 @@
-047924	2025-11-19T14:34:26	perf(deps): normalise unicode input
+047925	2025-11-19T14:44:24	ci(api): surface parse errors early
