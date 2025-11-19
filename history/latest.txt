@@ -1,1 +1,1 @@
-047907	2025-11-19T13:05:55	feat(ui): pin dependency range
+047908	2025-11-19T13:16:00	perf(store): move constants to module
