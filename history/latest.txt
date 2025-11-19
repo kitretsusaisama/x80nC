@@ -1,1 +1,1 @@
-047919	2025-11-19T14:13:57	test(core): verify checksum before write
+047920	2025-11-19T14:14:42	refactor(build): pin dependency range
