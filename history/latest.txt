@@ -1,1 +1,1 @@
-047945	2025-11-19T17:02:13	feat(build): normalise unicode input
+047946	2025-11-19T17:03:31	feat(ui): avoid double close
