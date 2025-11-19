@@ -1,1 +1,1 @@
-047914	2025-11-19T13:45:17	fix(ui): cache resolved config
+047915	2025-11-19T13:51:55	test(docs): drop deprecated option alias
