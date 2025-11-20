@@ -1,1 +1,1 @@
-048018	2025-11-20T20:25:57	chore(core): add structured log fields
+048019	2025-11-20T20:33:41	fix(ui): surface parse errors early
