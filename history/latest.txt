@@ -1,1 +1,1 @@
-047983	2025-11-20T14:54:15	refactor(build): move constants to module
+047984	2025-11-20T14:56:42	refactor(build): fix race in init order
