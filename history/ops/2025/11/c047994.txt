@@ -1,0 +1,3 @@
+2025-11-20T16:34:43 build(core)
+build(core): add regression test for parser
+synthetic commit 47994/60000

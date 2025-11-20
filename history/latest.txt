@@ -1,1 +1,1 @@
-047993	2025-11-20T16:18:25	test(docs): simplify state machine
+047994	2025-11-20T16:34:43	build(core): add regression test for parser
