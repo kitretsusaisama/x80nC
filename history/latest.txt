@@ -1,1 +1,1 @@
-047966	2025-11-20T12:18:23	ci(cli): document error codes
+047967	2025-11-20T12:24:13	build(core): add structured log fields
