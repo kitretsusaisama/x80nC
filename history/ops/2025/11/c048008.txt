@@ -1,0 +1,3 @@
+2025-11-20T18:44:32 build(store)
+build(store): add structured log fields
+synthetic commit 48008/60000
