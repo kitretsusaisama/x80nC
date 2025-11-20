@@ -1,1 +1,1 @@
-047984	2025-11-20T14:56:42	refactor(build): fix race in init order
+047985	2025-11-20T15:11:00	refactor(docs): fix incorrect default
