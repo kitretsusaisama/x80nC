@@ -1,1 +1,1 @@
-047985	2025-11-20T15:11:00	refactor(docs): fix incorrect default
+047986	2025-11-20T15:23:20	chore(build): normalise unicode input
