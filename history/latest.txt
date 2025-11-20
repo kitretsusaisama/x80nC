@@ -1,1 +1,1 @@
-047989	2025-11-20T15:54:27	perf(api): add guard for stale cursor
+047990	2025-11-20T16:02:42	build(core): surface parse errors early
