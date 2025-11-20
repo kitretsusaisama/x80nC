@@ -1,0 +1,3 @@
+2025-11-20T11:47:16 test(build)
+test(build): make shutdown idempotent
+synthetic commit 47963/60000
