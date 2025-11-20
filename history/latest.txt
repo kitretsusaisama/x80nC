@@ -1,1 +1,1 @@
-048027	2025-11-20T21:34:03	style(config): document error codes
+048028	2025-11-20T21:38:04	build(cli): fix off-by-one in pagination
