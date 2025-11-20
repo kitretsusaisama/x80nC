@@ -1,1 +1,1 @@
-047997	2025-11-20T16:47:00	ci(deps): add structured log fields
+047998	2025-11-20T17:04:05	feat(ui): add regression test for parser
