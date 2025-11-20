@@ -1,1 +1,1 @@
-048030	2025-11-20T21:56:08	ci(cli): simplify state machine
+048031	2025-11-20T22:05:06	chore(api): guard against empty payload
