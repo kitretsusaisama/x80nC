@@ -1,0 +1,3 @@
+2025-11-20T10:58:18 ci(build)
+ci(build): verify checksum before write
+synthetic commit 47957/60000
