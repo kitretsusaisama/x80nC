@@ -1,1 +1,1 @@
-048031	2025-11-20T22:05:06	chore(api): guard against empty payload
+048032	2025-11-20T22:17:04	chore(deps): add schema version field
