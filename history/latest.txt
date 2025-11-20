@@ -1,1 +1,1 @@
-047979	2025-11-20T14:25:40	ci(docs): document error codes
+047980	2025-11-20T14:30:41	ci(cli): batch writes before flush

@@ -1,0 +1,3 @@
+2025-11-20T14:30:41 ci(cli)
+ci(cli): batch writes before flush
+synthetic commit 47980/60000
