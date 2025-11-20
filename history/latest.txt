@@ -1,1 +1,1 @@
-048000	2025-11-20T17:31:41	build(ui): shorten critical section
+048001	2025-11-20T17:40:54	ci(config): fix off-by-one in pagination
