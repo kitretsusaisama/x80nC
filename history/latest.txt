@@ -1,1 +1,1 @@
-047964	2025-11-20T11:56:08	chore(deps): avoid double close
+047965	2025-11-20T12:04:16	perf(api): stabilise ordering of results

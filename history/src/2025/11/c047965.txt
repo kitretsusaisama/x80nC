@@ -1,0 +1,3 @@
+2025-11-20T12:04:16 perf(api)
+perf(api): stabilise ordering of results
+synthetic commit 47965/60000
