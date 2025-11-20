@@ -1,1 +1,1 @@
-047988	2025-11-20T15:44:07	feat(docs): add retry backoff to client
+047989	2025-11-20T15:54:27	perf(api): add guard for stale cursor
