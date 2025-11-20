@@ -1,1 +1,1 @@
-047996	2025-11-20T16:41:51	ci(build): add missing null check
+047997	2025-11-20T16:47:00	ci(deps): add structured log fields
