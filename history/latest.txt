@@ -1,1 +1,1 @@
-048008	2025-11-20T18:44:32	build(store): add structured log fields
+048009	2025-11-20T18:52:05	fix(api): surface parse errors early
