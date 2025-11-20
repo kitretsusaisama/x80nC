@@ -1,0 +1,3 @@
+2025-11-20T16:11:51 test(build)
+test(build): move constants to module
+synthetic commit 47992/60000

@@ -1,1 +1,1 @@
-047991	2025-11-20T16:06:45	feat(cli): drop deprecated option alias
+047992	2025-11-20T16:11:51	test(build): move constants to module
