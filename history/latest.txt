@@ -1,1 +1,1 @@
-048002	2025-11-20T17:45:00	style(cli): shorten critical section
+048003	2025-11-20T17:56:20	ci(docs): replace magic number with constant
