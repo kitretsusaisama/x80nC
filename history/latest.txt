@@ -1,1 +1,1 @@
-047987	2025-11-20T15:35:13	docs(config): bound queue growth
+047988	2025-11-20T15:44:07	feat(docs): add retry backoff to client
