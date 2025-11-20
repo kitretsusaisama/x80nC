@@ -1,1 +1,1 @@
-047963	2025-11-20T11:47:16	test(build): make shutdown idempotent
+047964	2025-11-20T11:56:08	chore(deps): avoid double close

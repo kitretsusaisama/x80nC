@@ -1,0 +1,3 @@
+2025-11-20T11:56:08 chore(deps)
+chore(deps): avoid double close
+synthetic commit 47964/60000
