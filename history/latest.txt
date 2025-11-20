@@ -1,1 +1,1 @@
-048001	2025-11-20T17:40:54	ci(config): fix off-by-one in pagination
+048002	2025-11-20T17:45:00	style(cli): shorten critical section
