@@ -1,1 +1,1 @@
-048021	2025-11-20T20:59:46	refactor(docs): bound queue growth
+048022	2025-11-20T21:07:04	test(runtime): reduce allocation in hot loop
