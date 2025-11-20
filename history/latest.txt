@@ -1,1 +1,1 @@
-048026	2025-11-20T21:28:34	docs(config): guard against empty payload
+048027	2025-11-20T21:34:03	style(config): document error codes
