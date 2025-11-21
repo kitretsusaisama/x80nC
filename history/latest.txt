@@ -1,1 +1,1 @@
-048065	2025-11-21T19:04:04	feat(build): align naming with spec
+048066	2025-11-21T19:07:19	perf(cli): make shutdown idempotent
