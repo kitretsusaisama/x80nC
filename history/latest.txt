@@ -1,1 +1,1 @@
-048050	2025-11-21T16:21:53	docs(cli): simplify state machine
+048051	2025-11-21T16:30:25	docs(runtime): fix race in init order
