@@ -1,1 +1,1 @@
-048032	2025-11-20T22:17:04	chore(deps): add schema version field
+048033	2025-11-21T13:18:33	fix(config): document error codes
