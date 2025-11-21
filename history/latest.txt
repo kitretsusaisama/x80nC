@@ -1,1 +1,1 @@
-048045	2025-11-21T15:14:40	perf(docs): add bench for sort path
+048046	2025-11-21T15:35:13	docs(api): batch writes before flush
