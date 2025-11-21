@@ -1,1 +1,1 @@
-048036	2025-11-21T13:51:48	perf(build): batch writes before flush
+048037	2025-11-21T14:11:42	ci(cli): move constants to module
