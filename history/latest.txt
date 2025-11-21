@@ -1,1 +1,1 @@
-048048	2025-11-21T15:59:06	fix(build): move constants to module
+048049	2025-11-21T16:19:03	docs(docs): simplify state machine
