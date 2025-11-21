@@ -1,1 +1,1 @@
-048056	2025-11-21T17:35:01	refactor(docs): add compat shim
+048057	2025-11-21T17:45:49	perf(runtime): add guard for stale cursor
