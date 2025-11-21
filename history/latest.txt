@@ -1,1 +1,1 @@
-048064	2025-11-21T18:55:17	build(docs): drop deprecated option alias
+048065	2025-11-21T19:04:04	feat(build): align naming with spec
