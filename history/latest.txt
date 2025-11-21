@@ -1,1 +1,1 @@
-048052	2025-11-21T16:34:53	build(api): shorten critical section
+048053	2025-11-21T16:48:48	chore(core): guard against empty payload
