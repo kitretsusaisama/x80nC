@@ -1,1 +1,1 @@
-048047	2025-11-21T15:43:55	refactor(ui): add schema version field
+048048	2025-11-21T15:59:06	fix(build): move constants to module
