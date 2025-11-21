@@ -1,1 +1,1 @@
-048039	2025-11-21T14:25:55	feat(core): avoid double close
+048040	2025-11-21T14:41:06	style(config): harden path normalisation
