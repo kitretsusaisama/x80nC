@@ -1,1 +1,1 @@
-048063	2025-11-21T18:50:18	perf(ui): normalise unicode input
+048064	2025-11-21T18:55:17	build(docs): drop deprecated option alias
