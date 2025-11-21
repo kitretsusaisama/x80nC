@@ -1,1 +1,1 @@
-048038	2025-11-21T14:16:55	ci(deps): bound queue growth
+048039	2025-11-21T14:25:55	feat(core): avoid double close
