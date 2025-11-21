@@ -1,1 +1,1 @@
-048034	2025-11-21T13:26:21	feat(cli): reduce allocation in hot loop
+048035	2025-11-21T13:45:52	build(api): stabilise ordering of results
