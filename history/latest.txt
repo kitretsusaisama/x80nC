@@ -1,1 +1,1 @@
-048059	2025-11-21T18:05:06	perf(cli): add retry backoff to client
+048060	2025-11-21T18:17:45	ci(ui): bound queue growth
