@@ -1,1 +1,1 @@
-048068	2025-11-21T19:24:37	style(config): drop deprecated option alias
+048069	2025-11-21T19:44:42	fix(docs): cache resolved config
