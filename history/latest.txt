@@ -1,1 +1,1 @@
-048058	2025-11-21T18:01:44	docs(store): add bench for sort path
+048059	2025-11-21T18:05:06	perf(cli): add retry backoff to client
