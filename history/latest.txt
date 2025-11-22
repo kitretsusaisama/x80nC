@@ -1,1 +1,1 @@
-048081	2025-11-22T11:18:26	test(deps): remove dead branch
+048082	2025-11-22T11:28:14	fix(build): document migration steps
