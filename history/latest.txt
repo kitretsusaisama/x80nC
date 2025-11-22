@@ -1,1 +1,1 @@
-048108	2025-11-22T15:43:50	ci(ui): split loader from parser
+048109	2025-11-22T15:44:47	docs(runtime): pin dependency range
