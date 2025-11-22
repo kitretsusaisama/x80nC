@@ -1,0 +1,3 @@
+2025-11-22T15:24:47 ci(deps)
+ci(deps): make shutdown idempotent
+synthetic commit 48106/60000
