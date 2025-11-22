@@ -1,1 +1,1 @@
-048071	2025-11-22T09:55:58	style(cli): split loader from parser
+048072	2025-11-22T10:07:47	chore(config): normalise unicode input
