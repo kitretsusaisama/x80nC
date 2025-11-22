@@ -1,1 +1,1 @@
-048132	2025-11-22T19:58:34	docs(config): add regression test for parser
+048133	2025-11-22T20:05:53	feat(build): batch writes before flush
