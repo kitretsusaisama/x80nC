@@ -1,1 +1,1 @@
-048125	2025-11-22T18:38:04	style(api): make shutdown idempotent
+048126	2025-11-22T18:48:36	docs(config): split loader from parser
