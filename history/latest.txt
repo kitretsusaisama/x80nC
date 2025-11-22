@@ -1,1 +1,1 @@
-048127	2025-11-22T19:06:48	chore(docs): document error codes
+048128	2025-11-22T19:22:05	test(store): make shutdown idempotent
