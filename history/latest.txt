@@ -1,1 +1,1 @@
-048115	2025-11-22T16:57:12	docs(deps): normalise unicode input
+048116	2025-11-22T17:04:55	test(store): verify checksum before write
