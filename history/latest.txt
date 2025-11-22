@@ -1,1 +1,1 @@
-048085	2025-11-22T11:46:10	perf(config): add timeout to outbound call
+048086	2025-11-22T11:53:16	perf(cli): split loader from parser
