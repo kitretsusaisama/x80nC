@@ -1,1 +1,1 @@
-048079	2025-11-22T11:04:55	chore(core): add structured log fields
+048080	2025-11-22T11:13:08	perf(cli): drop deprecated option alias
