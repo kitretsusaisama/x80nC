@@ -1,1 +1,1 @@
-048116	2025-11-22T17:04:55	test(store): verify checksum before write
+048117	2025-11-22T17:22:14	chore(core): collapse duplicate helpers
