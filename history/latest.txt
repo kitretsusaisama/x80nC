@@ -1,1 +1,1 @@
-048100	2025-11-22T14:26:00	style(runtime): add structured log fields
+048101	2025-11-22T14:27:27	ci(ui): simplify state machine
