@@ -1,1 +1,1 @@
-048101	2025-11-22T14:27:27	ci(ui): simplify state machine
+048102	2025-11-22T14:32:32	chore(build): fix off-by-one in pagination
