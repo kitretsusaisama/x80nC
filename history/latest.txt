@@ -1,1 +1,1 @@
-048069	2025-11-21T19:44:42	fix(docs): cache resolved config
+048070	2025-11-22T09:50:40	perf(ui): add retry backoff to client
