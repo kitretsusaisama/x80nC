@@ -1,1 +1,1 @@
-048133	2025-11-22T20:05:53	feat(build): batch writes before flush
+048134	2025-11-22T20:12:43	test(ui): simplify state machine
