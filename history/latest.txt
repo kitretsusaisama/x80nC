@@ -1,1 +1,1 @@
-048104	2025-11-22T15:01:56	style(store): fix race in init order
+048105	2025-11-22T15:15:49	build(build): shorten critical section
