@@ -1,1 +1,1 @@
-048106	2025-11-22T15:24:47	ci(deps): make shutdown idempotent
+048107	2025-11-22T15:36:35	fix(store): batch writes before flush
