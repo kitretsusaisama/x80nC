@@ -1,1 +1,1 @@
-048096	2025-11-22T14:02:48	chore(docs): document migration steps
+048097	2025-11-22T14:13:39	chore(runtime): add schema version field
