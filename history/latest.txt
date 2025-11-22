@@ -1,1 +1,1 @@
-048097	2025-11-22T14:13:39	chore(runtime): add schema version field
+048098	2025-11-22T14:21:14	feat(store): align naming with spec
