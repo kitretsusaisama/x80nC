@@ -1,1 +1,1 @@
-048112	2025-11-22T16:30:30	chore(ui): split loader from parser
+048113	2025-11-22T16:44:53	docs(runtime): add schema version field
