@@ -1,1 +1,1 @@
-048089	2025-11-22T12:29:27	fix(config): reduce allocation in hot loop
+048090	2025-11-22T12:43:07	fix(deps): add compat shim
