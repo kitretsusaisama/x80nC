@@ -1,1 +1,1 @@
-048123	2025-11-22T18:19:35	test(config): move constants to module
+048124	2025-11-22T18:29:02	chore(store): normalise unicode input
