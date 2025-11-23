@@ -1,1 +1,1 @@
-048180	2025-11-23T16:11:53	chore(cli): cache resolved config
+048181	2025-11-23T16:23:26	feat(cli): split loader from parser
