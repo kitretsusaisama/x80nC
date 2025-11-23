@@ -1,1 +1,1 @@
-048142	2025-11-23T09:56:05	test(cli): fix race in init order
+048143	2025-11-23T09:58:51	refactor(core): document migration steps
