@@ -1,1 +1,1 @@
-048196	2025-11-23T18:59:08	refactor(deps): make shutdown idempotent
+048197	2025-11-23T19:09:39	ci(ui): document migration steps
