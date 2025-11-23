@@ -1,1 +1,1 @@
-048189	2025-11-23T17:48:54	chore(ui): add compat shim
+048190	2025-11-23T18:02:10	test(cli): harden path normalisation
