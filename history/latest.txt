@@ -1,1 +1,1 @@
-048153	2025-11-23T12:02:26	feat(deps): cache resolved config
+048154	2025-11-23T12:20:54	feat(core): fix race in init order
