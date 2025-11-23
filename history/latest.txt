@@ -1,1 +1,1 @@
-048174	2025-11-23T15:06:56	test(core): split loader from parser
+048175	2025-11-23T15:18:46	refactor(deps): guard against empty payload
