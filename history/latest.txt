@@ -1,1 +1,1 @@
-048173	2025-11-23T14:52:18	test(config): fix race in init order
+048174	2025-11-23T15:06:56	test(core): split loader from parser
