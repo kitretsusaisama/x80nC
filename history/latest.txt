@@ -1,1 +1,1 @@
-048188	2025-11-23T17:33:19	feat(cli): reduce allocation in hot loop
+048189	2025-11-23T17:48:54	chore(ui): add compat shim
