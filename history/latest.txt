@@ -1,1 +1,1 @@
-048139	2025-11-23T09:33:41	feat(runtime): add missing null check
+048140	2025-11-23T09:38:46	refactor(runtime): verify checksum before write
