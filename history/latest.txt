@@ -1,1 +1,1 @@
-048179	2025-11-23T16:08:26	feat(store): add guard for stale cursor
+048180	2025-11-23T16:11:53	chore(cli): cache resolved config
