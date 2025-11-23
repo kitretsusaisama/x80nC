@@ -1,1 +1,1 @@
-048138	2025-11-23T09:16:25	docs(core): batch writes before flush
+048139	2025-11-23T09:33:41	feat(runtime): add missing null check
