@@ -1,1 +1,1 @@
-048200	2025-11-23T19:48:47	refactor(ui): shorten critical section
+048201	2025-11-23T20:06:21	ci(ui): fix off-by-one in pagination
