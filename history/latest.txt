@@ -1,1 +1,1 @@
-048165	2025-11-23T13:45:32	ci(api): make shutdown idempotent
+048166	2025-11-23T13:59:18	refactor(api): simplify state machine
