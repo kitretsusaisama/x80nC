@@ -1,1 +1,1 @@
-048183	2025-11-23T16:51:30	style(deps): document error codes
+048184	2025-11-23T17:07:06	fix(ui): add structured log fields
