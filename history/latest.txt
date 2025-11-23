@@ -1,1 +1,1 @@
-048146	2025-11-23T10:40:41	perf(ui): reduce allocation in hot loop
+048147	2025-11-23T10:55:04	build(deps): extract shared serializer
