@@ -1,1 +1,1 @@
-048186	2025-11-23T17:11:53	refactor(cli): document error codes
+048187	2025-11-23T17:21:07	fix(cli): harden path normalisation
