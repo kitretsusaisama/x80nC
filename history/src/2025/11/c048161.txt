@@ -1,0 +1,3 @@
+2025-11-23T13:17:21 fix(store)
+fix(store): add regression test for parser
+synthetic commit 48161/60000

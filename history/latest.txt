@@ -1,1 +1,1 @@
-048160	2025-11-23T13:07:39	docs(cli): shorten critical section
+048161	2025-11-23T13:17:21	fix(store): add regression test for parser
