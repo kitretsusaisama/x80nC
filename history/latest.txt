@@ -1,1 +1,1 @@
-048172	2025-11-23T14:46:22	docs(api): document migration steps
+048173	2025-11-23T14:52:18	test(config): fix race in init order
