@@ -1,1 +1,1 @@
-048195	2025-11-23T18:42:11	fix(runtime): add missing null check
+048196	2025-11-23T18:59:08	refactor(deps): make shutdown idempotent
