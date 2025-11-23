@@ -1,1 +1,1 @@
-048145	2025-11-23T10:26:03	style(api): simplify state machine
+048146	2025-11-23T10:40:41	perf(ui): reduce allocation in hot loop
