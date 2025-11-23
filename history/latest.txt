@@ -1,1 +1,1 @@
-048147	2025-11-23T10:55:04	build(deps): extract shared serializer
+048148	2025-11-23T11:08:57	build(runtime): document error codes
