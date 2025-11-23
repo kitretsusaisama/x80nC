@@ -1,0 +1,3 @@
+2025-11-23T17:33:19 feat(cli)
+feat(cli): reduce allocation in hot loop
+synthetic commit 48188/60000

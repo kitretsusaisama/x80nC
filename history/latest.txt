@@ -1,1 +1,1 @@
-048187	2025-11-23T17:21:07	fix(cli): harden path normalisation
+048188	2025-11-23T17:33:19	feat(cli): reduce allocation in hot loop
