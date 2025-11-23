@@ -1,1 +1,1 @@
-048201	2025-11-23T20:06:21	ci(ui): fix off-by-one in pagination
+048202	2025-11-23T20:09:24	build(build): add integration fixture
