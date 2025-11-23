@@ -1,1 +1,1 @@
-048149	2025-11-23T11:26:16	build(core): align naming with spec
+048150	2025-11-23T11:43:17	style(deps): collapse duplicate helpers
