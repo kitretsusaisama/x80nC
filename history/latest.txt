@@ -1,1 +1,1 @@
-048170	2025-11-23T14:33:12	test(config): add missing null check
+048171	2025-11-23T14:40:40	docs(cli): add guard for stale cursor
