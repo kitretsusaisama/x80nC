@@ -1,1 +1,1 @@
-048217	2025-11-24T11:38:47	docs(store): add guard for stale cursor
+048218	2025-11-24T11:40:48	test(cli): add timeout to outbound call
