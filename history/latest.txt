@@ -1,1 +1,1 @@
-048228	2025-11-24T14:52:02	feat(store): normalise unicode input
+048229	2025-11-24T14:56:30	perf(deps): drop deprecated option alias
