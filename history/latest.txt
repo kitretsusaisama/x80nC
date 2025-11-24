@@ -1,1 +1,1 @@
-048209	2025-11-24T09:53:32	style(store): harden path normalisation
+048210	2025-11-24T10:25:50	docs(build): drop deprecated option alias
