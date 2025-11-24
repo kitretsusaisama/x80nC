@@ -1,1 +1,1 @@
-048241	2025-11-24T18:52:21	test(api): avoid double close
+048242	2025-11-24T18:54:43	style(store): add schema version field
