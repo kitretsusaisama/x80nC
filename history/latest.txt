@@ -1,1 +1,1 @@
-048243	2025-11-24T19:22:20	docs(api): move constants to module
+048244	2025-11-24T19:50:10	refactor(docs): verify checksum before write
