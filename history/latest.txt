@@ -1,1 +1,1 @@
-048232	2025-11-24T15:41:55	build(runtime): reduce allocation in hot loop
+048233	2025-11-24T16:09:43	build(config): document migration steps
