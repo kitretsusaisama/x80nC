@@ -1,1 +1,1 @@
-048233	2025-11-24T16:09:43	build(config): document migration steps
+048234	2025-11-24T16:25:27	test(core): add schema version field
