@@ -1,0 +1,3 @@
+2025-11-24T11:45:18 docs(config)
+docs(config): batch writes before flush
+synthetic commit 48219/60000
