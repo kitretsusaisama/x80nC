@@ -1,1 +1,1 @@
-048257	2025-11-25T15:15:11	style(deps): document error codes
+048258	2025-11-25T15:24:06	perf(ui): add missing null check
