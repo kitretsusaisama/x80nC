@@ -1,1 +1,1 @@
-048253	2025-11-25T13:08:10	refactor(core): batch writes before flush
+048254	2025-11-25T13:43:02	test(store): avoid double close
