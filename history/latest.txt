@@ -1,1 +1,1 @@
-048255	2025-11-25T14:34:33	build(build): bound queue growth
+048256	2025-11-25T14:57:55	chore(runtime): tighten input validation
