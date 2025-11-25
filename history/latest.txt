@@ -1,1 +1,1 @@
-048251	2025-11-25T11:37:27	test(core): add integration fixture
+048252	2025-11-25T12:18:14	perf(build): shorten critical section
