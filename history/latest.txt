@@ -1,1 +1,1 @@
-048248	2025-11-25T09:54:42	perf(ui): add guard for stale cursor
+048249	2025-11-25T10:28:14	chore(cli): move constants to module
