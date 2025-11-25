@@ -1,1 +1,1 @@
-048259	2025-11-25T16:26:07	build(config): verify checksum before write
+048260	2025-11-25T16:31:59	build(ui): stabilise ordering of results
