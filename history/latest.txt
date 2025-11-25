@@ -1,1 +1,1 @@
-048249	2025-11-25T10:28:14	chore(cli): move constants to module
+048250	2025-11-25T10:49:26	feat(deps): shorten critical section
