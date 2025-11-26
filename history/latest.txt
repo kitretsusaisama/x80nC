@@ -1,1 +1,1 @@
-048268	2025-11-26T12:55:54	refactor(config): split loader from parser
+048269	2025-11-26T13:02:36	build(ui): fix off-by-one in pagination
