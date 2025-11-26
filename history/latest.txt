@@ -1,1 +1,1 @@
-048324	2025-11-26T17:51:46	perf(store): document migration steps
+048325	2025-11-26T18:01:01	refactor(api): fix incorrect default
