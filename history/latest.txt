@@ -1,1 +1,1 @@
-048279	2025-11-26T13:58:36	test(docs): add integration fixture
+048280	2025-11-26T13:59:39	style(store): batch writes before flush
