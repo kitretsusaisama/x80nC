@@ -1,0 +1,3 @@
+2025-11-26T19:23:45 fix(ui)
+fix(ui): drop deprecated option alias
+synthetic commit 48344/60000

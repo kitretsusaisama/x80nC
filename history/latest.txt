@@ -1,1 +1,1 @@
-048343	2025-11-26T19:21:35	build(ui): document error codes
+048344	2025-11-26T19:23:45	fix(ui): drop deprecated option alias
