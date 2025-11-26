@@ -1,1 +1,1 @@
-048337	2025-11-26T18:54:23	style(core): add guard for stale cursor
+048338	2025-11-26T18:58:23	perf(build): add missing null check
