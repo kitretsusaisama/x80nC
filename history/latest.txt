@@ -1,1 +1,1 @@
-048321	2025-11-26T17:39:50	feat(config): clean up unused imports
+048322	2025-11-26T17:43:15	docs(cli): add structured log fields
