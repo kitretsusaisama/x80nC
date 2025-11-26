@@ -1,1 +1,1 @@
-048289	2025-11-26T14:51:10	fix(cli): collapse duplicate helpers
+048290	2025-11-26T14:58:06	test(docs): add schema version field
