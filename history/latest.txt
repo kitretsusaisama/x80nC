@@ -1,1 +1,1 @@
-048293	2025-11-26T15:12:42	fix(docs): stabilise ordering of results
+048294	2025-11-26T15:16:56	test(docs): drop deprecated option alias
