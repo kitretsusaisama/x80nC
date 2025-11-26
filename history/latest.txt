@@ -1,1 +1,1 @@
-048313	2025-11-26T16:59:51	build(deps): add regression test for parser
+048314	2025-11-26T17:03:08	fix(docs): add missing null check
