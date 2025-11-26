@@ -1,1 +1,1 @@
-048285	2025-11-26T14:22:37	docs(build): pin dependency range
+048286	2025-11-26T14:30:15	feat(docs): verify checksum before write
