@@ -1,1 +1,1 @@
-048309	2025-11-26T16:36:11	feat(cli): remove dead branch
+048310	2025-11-26T16:38:45	refactor(deps): align naming with spec
