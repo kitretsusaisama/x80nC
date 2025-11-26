@@ -1,1 +1,1 @@
-048280	2025-11-26T13:59:39	style(store): batch writes before flush
+048281	2025-11-26T14:05:18	style(config): split loader from parser
