@@ -1,1 +1,1 @@
-048333	2025-11-26T18:41:11	test(core): normalise unicode input
+048334	2025-11-26T18:44:44	test(config): fix incorrect default
