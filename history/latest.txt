@@ -1,1 +1,1 @@
-048345	2025-11-26T19:27:14	test(docs): align naming with spec
+048346	2025-11-26T19:29:00	build(store): add compat shim
