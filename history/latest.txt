@@ -1,1 +1,1 @@
-048349	2025-11-26T19:35:29	fix(api): simplify state machine
+048350	2025-11-26T19:44:44	test(docs): tighten input validation
