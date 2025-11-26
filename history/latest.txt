@@ -1,1 +1,1 @@
-048346	2025-11-26T19:29:00	build(store): add compat shim
+048347	2025-11-26T19:31:21	perf(deps): verify checksum before write
