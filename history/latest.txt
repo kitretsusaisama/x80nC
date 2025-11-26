@@ -1,1 +1,1 @@
-048329	2025-11-26T18:20:26	fix(api): pin dependency range
+048330	2025-11-26T18:23:37	refactor(deps): drop deprecated option alias
