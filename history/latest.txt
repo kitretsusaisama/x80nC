@@ -1,1 +1,1 @@
-048284	2025-11-26T14:19:54	perf(cli): fix race in init order
+048285	2025-11-26T14:22:37	docs(build): pin dependency range
