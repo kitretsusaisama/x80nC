@@ -1,1 +1,1 @@
-048338	2025-11-26T18:58:23	perf(build): add missing null check
+048339	2025-11-26T19:02:05	fix(docs): align naming with spec
