@@ -1,1 +1,1 @@
-048347	2025-11-26T19:31:21	perf(deps): verify checksum before write
+048348	2025-11-26T19:34:34	perf(ui): split loader from parser
