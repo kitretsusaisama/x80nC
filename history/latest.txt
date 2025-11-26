@@ -1,1 +1,1 @@
-048286	2025-11-26T14:30:15	feat(docs): verify checksum before write
+048287	2025-11-26T14:34:37	refactor(runtime): shorten critical section
