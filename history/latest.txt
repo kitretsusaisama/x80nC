@@ -1,1 +1,1 @@
-048277	2025-11-26T13:42:16	test(cli): make shutdown idempotent
+048278	2025-11-26T13:50:33	style(runtime): simplify state machine
