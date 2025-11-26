@@ -1,1 +1,1 @@
-048303	2025-11-26T16:06:31	build(config): cache resolved config
+048304	2025-11-26T16:08:26	chore(build): add missing null check
