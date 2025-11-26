@@ -1,1 +1,1 @@
-048290	2025-11-26T14:58:06	test(docs): add schema version field
+048291	2025-11-26T15:04:50	feat(ui): make shutdown idempotent

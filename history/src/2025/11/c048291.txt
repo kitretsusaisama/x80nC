@@ -1,0 +1,3 @@
+2025-11-26T15:04:50 feat(ui)
+feat(ui): make shutdown idempotent
+synthetic commit 48291/60000
