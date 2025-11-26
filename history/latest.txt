@@ -1,1 +1,1 @@
-048328	2025-11-26T18:15:41	fix(docs): shorten critical section
+048329	2025-11-26T18:20:26	fix(api): pin dependency range
