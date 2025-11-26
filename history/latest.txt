@@ -1,1 +1,1 @@
-048316	2025-11-26T17:13:47	docs(cli): fix race in init order
+048317	2025-11-26T17:22:41	chore(runtime): reduce allocation in hot loop
