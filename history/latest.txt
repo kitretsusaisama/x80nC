@@ -1,1 +1,1 @@
-048267	2025-11-26T12:47:39	feat(runtime): move constants to module
+048268	2025-11-26T12:55:54	refactor(config): split loader from parser

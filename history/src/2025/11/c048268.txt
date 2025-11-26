@@ -1,0 +1,3 @@
+2025-11-26T12:55:54 refactor(config)
+refactor(config): split loader from parser
+synthetic commit 48268/60000
