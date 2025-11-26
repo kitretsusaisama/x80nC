@@ -1,1 +1,1 @@
-048282	2025-11-26T14:08:16	build(deps): add structured log fields
+048283	2025-11-26T14:12:16	ci(core): collapse duplicate helpers
