@@ -1,1 +1,1 @@
-048317	2025-11-26T17:22:41	chore(runtime): reduce allocation in hot loop
+048318	2025-11-26T17:25:14	ci(runtime): cache resolved config
