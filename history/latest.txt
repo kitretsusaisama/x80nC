@@ -1,1 +1,1 @@
-048340	2025-11-26T19:04:35	fix(ui): fix race in init order
+048341	2025-11-26T19:13:55	build(api): cache resolved config
