@@ -1,1 +1,1 @@
-048356	2025-11-27T12:24:29	refactor(ui): drop deprecated option alias
+048357	2025-11-27T12:56:15	perf(core): replace magic number with constant
