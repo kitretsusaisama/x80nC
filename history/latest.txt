@@ -1,1 +1,1 @@
-048365	2025-11-27T17:37:00	style(build): drop deprecated option alias
+048366	2025-11-27T17:46:58	feat(core): avoid double close
