@@ -1,1 +1,1 @@
-048359	2025-11-27T13:12:39	chore(docs): drop deprecated option alias
+048360	2025-11-27T13:21:05	test(cli): add schema version field
