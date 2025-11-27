@@ -1,1 +1,1 @@
-048357	2025-11-27T12:56:15	perf(core): replace magic number with constant
+048358	2025-11-27T13:02:15	build(cli): add integration fixture
