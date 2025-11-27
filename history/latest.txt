@@ -1,1 +1,1 @@
-048351	2025-11-26T19:48:34	test(api): shorten critical section
+048352	2025-11-27T09:05:32	fix(config): align naming with spec
