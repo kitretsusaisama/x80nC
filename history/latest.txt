@@ -1,1 +1,1 @@
-048354	2025-11-27T10:24:15	ci(store): document migration steps
+048355	2025-11-27T11:31:12	test(store): guard against empty payload
