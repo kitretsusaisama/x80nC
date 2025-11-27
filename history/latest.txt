@@ -1,1 +1,1 @@
-048352	2025-11-27T09:05:32	fix(config): align naming with spec
+048353	2025-11-27T09:38:04	refactor(cli): avoid double close
