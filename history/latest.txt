@@ -1,1 +1,1 @@
-048362	2025-11-27T14:53:55	feat(cli): add guard for stale cursor
+048363	2025-11-27T15:54:09	refactor(core): document migration steps
