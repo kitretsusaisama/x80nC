@@ -1,1 +1,1 @@
-048373	2025-11-28T12:16:57	feat(ui): clean up unused imports
+048374	2025-11-28T14:24:24	fix(build): replace magic number with constant
