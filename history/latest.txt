@@ -1,1 +1,1 @@
-048374	2025-11-28T14:24:24	fix(build): replace magic number with constant
+048375	2025-11-28T15:30:20	feat(ui): simplify state machine
