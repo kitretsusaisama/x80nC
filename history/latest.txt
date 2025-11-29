@@ -1,1 +1,1 @@
-048413	2025-11-29T18:54:59	fix(cli): guard against empty payload
+048414	2025-11-29T19:12:06	perf(api): batch writes before flush
