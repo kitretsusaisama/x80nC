@@ -1,1 +1,1 @@
-048403	2025-11-29T15:49:29	fix(api): split loader from parser
+048404	2025-11-29T16:15:52	style(store): reduce allocation in hot loop
