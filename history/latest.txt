@@ -1,1 +1,1 @@
-048400	2025-11-29T14:57:02	ci(config): guard against empty payload
+048401	2025-11-29T15:10:38	test(ui): split loader from parser
