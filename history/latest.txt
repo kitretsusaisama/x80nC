@@ -1,1 +1,1 @@
-048392	2025-11-29T12:41:11	fix(docs): reduce allocation in hot loop
+048393	2025-11-29T13:05:01	refactor(docs): document migration steps
