@@ -1,1 +1,1 @@
-048408	2025-11-29T17:17:21	style(config): fix race in init order
+048409	2025-11-29T17:28:40	build(api): document error codes
