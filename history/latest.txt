@@ -1,1 +1,1 @@
-048399	2025-11-29T14:32:40	docs(core): add missing null check
+048400	2025-11-29T14:57:02	ci(config): guard against empty payload
