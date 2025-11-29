@@ -1,1 +1,1 @@
-048402	2025-11-29T15:13:36	perf(store): normalise unicode input
+048403	2025-11-29T15:49:29	fix(api): split loader from parser
