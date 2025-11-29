@@ -1,1 +1,1 @@
-048394	2025-11-29T13:14:44	perf(config): pin dependency range
+048395	2025-11-29T13:40:44	test(cli): batch writes before flush
