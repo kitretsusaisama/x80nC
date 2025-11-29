@@ -1,0 +1,3 @@
+2025-11-29T21:13:56 perf(cli)
+perf(cli): add missing null check
+synthetic commit 48420/60000
