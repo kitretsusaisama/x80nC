@@ -1,1 +1,1 @@
-048386	2025-11-29T10:59:10	build(deps): fix race in init order
+048387	2025-11-29T11:23:49	test(runtime): add structured log fields
