@@ -1,1 +1,1 @@
-048379	2025-11-29T09:37:49	chore(core): normalise unicode input
+048380	2025-11-29T09:48:50	test(cli): tighten input validation
