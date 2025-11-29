@@ -1,1 +1,1 @@
-048391	2025-11-29T12:26:44	fix(build): document migration steps
+048392	2025-11-29T12:41:11	fix(docs): reduce allocation in hot loop
