@@ -1,1 +1,1 @@
-048407	2025-11-29T17:12:12	refactor(ui): simplify state machine
+048408	2025-11-29T17:17:21	style(config): fix race in init order
