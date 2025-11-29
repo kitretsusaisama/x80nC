@@ -1,1 +1,1 @@
-048409	2025-11-29T17:28:40	build(api): document error codes
+048410	2025-11-29T17:37:53	fix(config): replace magic number with constant
