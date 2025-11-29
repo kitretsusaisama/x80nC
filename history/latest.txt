@@ -1,1 +1,1 @@
-048405	2025-11-29T16:38:14	chore(ui): drop deprecated option alias
+048406	2025-11-29T16:47:00	feat(deps): verify checksum before write
