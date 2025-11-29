@@ -1,1 +1,1 @@
-048412	2025-11-29T18:28:09	chore(config): replace magic number with constant
+048413	2025-11-29T18:54:59	fix(cli): guard against empty payload
