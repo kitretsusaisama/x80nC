@@ -1,1 +1,1 @@
-048414	2025-11-29T19:12:06	perf(api): batch writes before flush
+048415	2025-11-29T19:23:34	fix(core): add timeout to outbound call
