@@ -1,1 +1,1 @@
-048420	2025-11-29T21:13:56	perf(cli): add missing null check
+048421	2025-11-29T21:40:06	build(store): pin dependency range
