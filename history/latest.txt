@@ -1,1 +1,1 @@
-048415	2025-11-29T19:23:34	fix(core): add timeout to outbound call
+048416	2025-11-29T19:41:52	ci(cli): add bench for sort path
