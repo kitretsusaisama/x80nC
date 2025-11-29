@@ -1,1 +1,1 @@
-048411	2025-11-29T17:54:22	style(runtime): fix off-by-one in pagination
+048412	2025-11-29T18:28:09	chore(config): replace magic number with constant
