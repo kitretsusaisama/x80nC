@@ -1,1 +1,1 @@
-048435	2025-11-30T13:24:42	fix(store): fix race in init order
+048436	2025-11-30T13:30:37	chore(build): add guard for stale cursor
