@@ -1,1 +1,1 @@
-048423	2025-11-29T22:19:23	perf(deps): cache resolved config
+048424	2025-11-30T09:51:34	style(cli): normalise unicode input
