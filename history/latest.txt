@@ -1,1 +1,1 @@
-048439	2025-11-30T14:34:08	perf(deps): split loader from parser
+048440	2025-11-30T14:43:52	test(cli): surface parse errors early
