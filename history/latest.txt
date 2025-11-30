@@ -1,1 +1,1 @@
-048438	2025-11-30T14:16:51	perf(api): pin dependency range
+048439	2025-11-30T14:34:08	perf(deps): split loader from parser
