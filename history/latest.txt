@@ -1,1 +1,1 @@
-048442	2025-11-30T15:35:25	chore(ui): pin dependency range
+048443	2025-11-30T15:58:41	build(runtime): normalise unicode input
