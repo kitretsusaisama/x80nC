@@ -1,1 +1,1 @@
-048431	2025-11-30T12:23:24	feat(docs): add guard for stale cursor
+048432	2025-11-30T12:54:48	refactor(config): add guard for stale cursor
