@@ -1,1 +1,1 @@
-048447	2025-11-30T16:54:25	test(deps): batch writes before flush
+048448	2025-11-30T17:05:50	ci(ui): collapse duplicate helpers
