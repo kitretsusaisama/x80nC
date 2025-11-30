@@ -1,1 +1,1 @@
-048432	2025-11-30T12:54:48	refactor(config): add guard for stale cursor
+048433	2025-11-30T13:02:16	fix(build): batch writes before flush

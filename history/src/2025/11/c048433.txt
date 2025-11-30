@@ -1,0 +1,3 @@
+2025-11-30T13:02:16 fix(build)
+fix(build): batch writes before flush
+synthetic commit 48433/60000
