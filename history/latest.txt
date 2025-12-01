@@ -1,1 +1,1 @@
-048496	2025-12-01T16:09:57	perf(build): make shutdown idempotent
+048497	2025-12-01T16:13:51	ci(docs): fix incorrect default
