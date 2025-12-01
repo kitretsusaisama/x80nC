@@ -1,1 +1,1 @@
-048492	2025-12-01T15:42:29	style(config): stabilise ordering of results
+048493	2025-12-01T15:52:05	build(runtime): make shutdown idempotent
