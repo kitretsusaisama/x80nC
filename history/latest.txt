@@ -1,1 +1,1 @@
-048465	2025-12-01T12:34:33	fix(runtime): normalise unicode input
+048466	2025-12-01T12:43:38	feat(cli): shorten critical section
