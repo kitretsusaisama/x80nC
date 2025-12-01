@@ -1,1 +1,1 @@
-048497	2025-12-01T16:13:51	ci(docs): fix incorrect default
+048498	2025-12-01T16:15:56	perf(store): normalise unicode input
