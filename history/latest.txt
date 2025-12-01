@@ -1,1 +1,1 @@
-048479	2025-12-01T14:13:18	feat(store): align naming with spec
+048480	2025-12-01T14:17:35	docs(api): extract shared serializer
