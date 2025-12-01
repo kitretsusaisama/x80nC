@@ -1,1 +1,1 @@
-048462	2025-12-01T12:01:36	build(deps): clean up unused imports
+048463	2025-12-01T12:08:09	chore(deps): drop deprecated option alias
