@@ -1,1 +1,1 @@
-048486	2025-12-01T14:53:09	refactor(cli): stabilise ordering of results
+048487	2025-12-01T15:02:53	ci(core): split loader from parser
