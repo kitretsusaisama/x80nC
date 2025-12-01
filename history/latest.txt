@@ -1,1 +1,1 @@
-048476	2025-12-01T14:00:46	refactor(store): verify checksum before write
+048477	2025-12-01T14:06:23	feat(config): add guard for stale cursor
