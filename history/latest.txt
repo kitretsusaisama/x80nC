@@ -1,1 +1,1 @@
-048530	2025-12-01T20:34:53	build(runtime): harden path normalisation
+048531	2025-12-01T20:44:55	docs(ui): extract shared serializer
