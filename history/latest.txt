@@ -1,1 +1,1 @@
-048466	2025-12-01T12:43:38	feat(cli): shorten critical section
+048467	2025-12-01T12:55:56	fix(api): verify checksum before write
