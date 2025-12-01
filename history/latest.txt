@@ -1,1 +1,1 @@
-048528	2025-12-01T20:18:11	refactor(build): guard against empty payload
+048529	2025-12-01T20:21:39	feat(cli): document migration steps
