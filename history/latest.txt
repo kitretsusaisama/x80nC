@@ -1,1 +1,1 @@
-048467	2025-12-01T12:55:56	fix(api): verify checksum before write
+048468	2025-12-01T13:00:48	refactor(config): simplify state machine
