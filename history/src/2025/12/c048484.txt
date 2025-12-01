@@ -1,0 +1,3 @@
+2025-12-01T14:43:24 fix(ui)
+fix(ui): replace magic number with constant
+synthetic commit 48484/60000

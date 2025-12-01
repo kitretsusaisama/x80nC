@@ -1,1 +1,1 @@
-048483	2025-12-01T14:39:16	chore(cli): pin dependency range
+048484	2025-12-01T14:43:24	fix(ui): replace magic number with constant
