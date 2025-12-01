@@ -1,1 +1,1 @@
-048518	2025-12-01T18:51:51	test(ui): add schema version field
+048519	2025-12-01T18:58:23	refactor(core): simplify state machine
