@@ -1,1 +1,1 @@
-048509	2025-12-01T17:50:05	feat(docs): collapse duplicate helpers
+048510	2025-12-01T17:52:11	ci(docs): replace magic number with constant

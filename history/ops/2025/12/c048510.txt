@@ -1,0 +1,3 @@
+2025-12-01T17:52:11 ci(docs)
+ci(docs): replace magic number with constant
+synthetic commit 48510/60000
