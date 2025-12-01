@@ -1,1 +1,1 @@
-048508	2025-12-01T17:48:41	feat(config): reduce allocation in hot loop
+048509	2025-12-01T17:50:05	feat(docs): collapse duplicate helpers
