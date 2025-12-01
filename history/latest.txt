@@ -1,1 +1,1 @@
-048471	2025-12-01T13:17:22	feat(docs): split loader from parser
+048472	2025-12-01T13:27:27	refactor(build): verify checksum before write
