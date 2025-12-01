@@ -1,1 +1,1 @@
-048480	2025-12-01T14:17:35	docs(api): extract shared serializer
+048481	2025-12-01T14:19:36	style(store): surface parse errors early
