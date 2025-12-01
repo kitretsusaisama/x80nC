@@ -1,1 +1,1 @@
-048485	2025-12-01T14:46:42	docs(store): simplify state machine
+048486	2025-12-01T14:53:09	refactor(cli): stabilise ordering of results
