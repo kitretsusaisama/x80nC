@@ -1,1 +1,1 @@
-048510	2025-12-01T17:52:11	ci(docs): replace magic number with constant
+048511	2025-12-01T17:58:42	refactor(docs): add integration fixture
