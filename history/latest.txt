@@ -1,1 +1,1 @@
-048475	2025-12-01T13:46:42	refactor(docs): shorten critical section
+048476	2025-12-01T14:00:46	refactor(store): verify checksum before write
