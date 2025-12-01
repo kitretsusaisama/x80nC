@@ -1,1 +1,1 @@
-048512	2025-12-01T18:02:32	test(docs): align naming with spec
+048513	2025-12-01T18:07:01	chore(store): avoid double close
