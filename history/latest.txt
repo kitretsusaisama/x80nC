@@ -1,1 +1,1 @@
-048487	2025-12-01T15:02:53	ci(core): split loader from parser
+048488	2025-12-01T15:11:02	style(store): replace magic number with constant
