@@ -1,1 +1,1 @@
-048477	2025-12-01T14:06:23	feat(config): add guard for stale cursor
+048478	2025-12-01T14:11:46	style(config): simplify state machine
