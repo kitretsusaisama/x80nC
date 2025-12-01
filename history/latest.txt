@@ -1,1 +1,1 @@
-048524	2025-12-01T19:50:05	feat(ui): add bench for sort path
+048525	2025-12-01T20:04:06	docs(runtime): add guard for stale cursor
