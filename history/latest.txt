@@ -1,1 +1,1 @@
-048478	2025-12-01T14:11:46	style(config): simplify state machine
+048479	2025-12-01T14:13:18	feat(store): align naming with spec
