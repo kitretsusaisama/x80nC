@@ -1,1 +1,1 @@
-048551	2025-12-02T14:00:05	test(store): add guard for stale cursor
+048552	2025-12-02T14:08:01	chore(store): simplify state machine
