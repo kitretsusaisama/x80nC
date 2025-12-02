@@ -1,1 +1,1 @@
-048557	2025-12-02T15:03:24	build(store): collapse duplicate helpers
+048558	2025-12-02T15:07:37	test(build): reduce allocation in hot loop
