@@ -1,1 +1,1 @@
-048542	2025-12-02T11:37:17	chore(build): align naming with spec
+048543	2025-12-02T12:03:24	refactor(api): split loader from parser
