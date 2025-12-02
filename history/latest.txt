@@ -1,1 +1,1 @@
-048547	2025-12-02T13:18:15	perf(deps): fix incorrect default
+048548	2025-12-02T13:24:10	chore(cli): add structured log fields
