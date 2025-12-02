@@ -1,0 +1,3 @@
+2025-12-02T16:29:55 docs(api)
+docs(api): guard against empty payload
+synthetic commit 48563/60000
