@@ -1,1 +1,1 @@
-048586	2025-12-03T13:46:07	feat(api): verify checksum before write
+048587	2025-12-03T13:48:11	ci(api): fix race in init order
