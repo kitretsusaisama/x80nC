@@ -1,1 +1,1 @@
-048583	2025-12-03T13:23:21	docs(deps): batch writes before flush
+048584	2025-12-03T13:27:55	build(runtime): avoid double close
