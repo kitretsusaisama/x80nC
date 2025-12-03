@@ -1,1 +1,1 @@
-048600	2025-12-03T16:19:32	refactor(ui): move constants to module
+048601	2025-12-03T16:32:49	build(build): add guard for stale cursor
