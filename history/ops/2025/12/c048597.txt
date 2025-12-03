@@ -1,0 +1,3 @@
+2025-12-03T15:49:59 chore(runtime)
+chore(runtime): extract shared serializer
+synthetic commit 48597/60000
