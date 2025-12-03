@@ -1,1 +1,1 @@
-048580	2025-12-03T12:45:08	refactor(cli): fix race in init order
+048581	2025-12-03T12:54:26	build(cli): stabilise ordering of results
