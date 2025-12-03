@@ -1,1 +1,1 @@
-048577	2025-12-03T12:06:20	docs(config): harden path normalisation
+048578	2025-12-03T12:15:50	fix(docs): fix incorrect default
