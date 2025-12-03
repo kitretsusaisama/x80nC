@@ -1,0 +1,3 @@
+2025-12-03T16:48:34 style(api)
+style(api): guard against empty payload
+synthetic commit 48602/60000
