@@ -1,1 +1,1 @@
-048584	2025-12-03T13:27:55	build(runtime): avoid double close
+048585	2025-12-03T13:42:51	chore(config): move constants to module
