@@ -1,1 +1,1 @@
-048585	2025-12-03T13:42:51	chore(config): move constants to module
+048586	2025-12-03T13:46:07	feat(api): verify checksum before write
