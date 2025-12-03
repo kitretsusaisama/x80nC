@@ -1,1 +1,1 @@
-048610	2025-12-03T17:57:54	style(docs): extract shared serializer
+048611	2025-12-03T18:00:24	ci(docs): fix incorrect default
