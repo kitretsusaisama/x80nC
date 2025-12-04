@@ -1,1 +1,1 @@
-048615	2025-12-04T15:08:40	test(store): split loader from parser
+048616	2025-12-04T17:18:32	chore(deps): guard against empty payload
