@@ -1,1 +1,1 @@
-048668	2025-12-05T17:29:02	style(build): bound queue growth
+048669	2025-12-05T17:37:56	refactor(build): surface parse errors early
