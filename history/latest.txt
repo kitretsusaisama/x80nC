@@ -1,1 +1,1 @@
-048643	2025-12-05T14:32:47	chore(deps): cache resolved config
+048644	2025-12-05T14:44:15	docs(build): fix race in init order
