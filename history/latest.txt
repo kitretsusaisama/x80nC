@@ -1,1 +1,1 @@
-048625	2025-12-05T12:48:18	fix(config): make shutdown idempotent
+048626	2025-12-05T12:54:19	build(api): reduce allocation in hot loop
