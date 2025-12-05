@@ -1,1 +1,1 @@
-048624	2025-12-05T12:42:55	docs(deps): simplify state machine
+048625	2025-12-05T12:48:18	fix(config): make shutdown idempotent
