@@ -1,1 +1,1 @@
-048654	2025-12-05T15:49:45	ci(deps): replace magic number with constant
+048655	2025-12-05T15:53:54	fix(ui): guard against empty payload
