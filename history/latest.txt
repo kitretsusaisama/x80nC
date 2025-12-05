@@ -1,1 +1,1 @@
-048622	2025-12-05T12:26:18	feat(docs): add schema version field
+048623	2025-12-05T12:37:19	ci(config): cache resolved config
