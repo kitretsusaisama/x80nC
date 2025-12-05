@@ -1,0 +1,3 @@
+2025-12-05T14:58:27 feat(config)
+feat(config): avoid double close
+synthetic commit 48646/60000
