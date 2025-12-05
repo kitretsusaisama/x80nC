@@ -1,0 +1,3 @@
+2025-12-05T13:34:47 chore(runtime)
+chore(runtime): move constants to module
+synthetic commit 48635/60000
