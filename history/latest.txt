@@ -1,1 +1,1 @@
-048644	2025-12-05T14:44:15	docs(build): fix race in init order
+048645	2025-12-05T14:53:06	refactor(cli): add bench for sort path
