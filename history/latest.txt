@@ -1,1 +1,1 @@
-048670	2025-12-05T17:43:54	style(build): verify checksum before write
+048671	2025-12-05T17:50:57	build(cli): normalise unicode input
