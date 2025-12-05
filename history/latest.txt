@@ -1,1 +1,1 @@
-048621	2025-12-05T12:23:34	test(store): stabilise ordering of results
+048622	2025-12-05T12:26:18	feat(docs): add schema version field
