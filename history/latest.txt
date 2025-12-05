@@ -1,1 +1,1 @@
-048662	2025-12-05T16:47:12	style(store): add missing null check
+048663	2025-12-05T16:56:30	docs(runtime): batch writes before flush
