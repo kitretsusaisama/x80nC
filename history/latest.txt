@@ -1,1 +1,1 @@
-048664	2025-12-05T17:00:49	feat(build): add timeout to outbound call
+048665	2025-12-05T17:04:39	fix(build): pin dependency range
