@@ -1,1 +1,1 @@
-048631	2025-12-05T13:11:37	fix(runtime): align naming with spec
+048632	2025-12-05T13:18:48	test(api): cache resolved config
