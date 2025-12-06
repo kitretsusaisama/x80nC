@@ -1,1 +1,1 @@
-048691	2025-12-06T16:45:27	chore(docs): drop deprecated option alias
+048692	2025-12-06T17:14:18	refactor(store): collapse duplicate helpers
