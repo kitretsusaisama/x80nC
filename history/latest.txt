@@ -1,1 +1,1 @@
-048687	2025-12-06T15:18:08	ci(core): reduce allocation in hot loop
+048688	2025-12-06T15:39:39	style(store): add integration fixture
