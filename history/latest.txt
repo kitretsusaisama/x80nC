@@ -1,1 +1,1 @@
-048686	2025-12-06T14:46:27	fix(ui): collapse duplicate helpers
+048687	2025-12-06T15:18:08	ci(core): reduce allocation in hot loop
