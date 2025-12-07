@@ -1,1 +1,1 @@
-048709	2025-12-07T14:04:35	ci(core): avoid double close
+048710	2025-12-07T14:09:52	refactor(cli): split loader from parser
