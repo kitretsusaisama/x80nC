@@ -1,1 +1,1 @@
-048717	2025-12-07T16:29:38	chore(config): add retry backoff to client
+048718	2025-12-07T16:54:24	refactor(ui): collapse duplicate helpers
