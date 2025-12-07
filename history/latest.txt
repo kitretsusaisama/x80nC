@@ -1,1 +1,1 @@
-048724	2025-12-07T18:48:56	docs(deps): replace magic number with constant
+048725	2025-12-07T19:05:28	build(runtime): shorten critical section
