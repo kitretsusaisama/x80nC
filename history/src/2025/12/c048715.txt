@@ -1,0 +1,3 @@
+2025-12-07T15:59:25 style(deps)
+style(deps): drop deprecated option alias
+synthetic commit 48715/60000
