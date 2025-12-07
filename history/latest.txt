@@ -1,1 +1,1 @@
-048706	2025-12-07T12:40:26	ci(store): remove dead branch
+048707	2025-12-07T13:13:30	ci(api): reduce allocation in hot loop
