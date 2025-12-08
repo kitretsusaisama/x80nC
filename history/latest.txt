@@ -1,1 +1,1 @@
-048733	2025-12-08T15:20:05	build(api): guard against empty payload
+048734	2025-12-08T18:16:51	docs(core): simplify state machine
