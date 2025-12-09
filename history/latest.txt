@@ -1,1 +1,1 @@
-048747	2025-12-09T20:43:21	fix(ui): add missing null check
+048748	2025-12-09T21:10:23	perf(config): guard against empty payload
