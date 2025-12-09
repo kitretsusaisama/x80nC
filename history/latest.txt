@@ -1,1 +1,1 @@
-048739	2025-12-09T12:06:35	test(store): pin dependency range
+048740	2025-12-09T14:14:47	fix(api): cache resolved config
