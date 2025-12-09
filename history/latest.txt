@@ -1,1 +1,1 @@
-048738	2025-12-09T10:47:59	perf(core): add missing null check
+048739	2025-12-09T12:06:35	test(store): pin dependency range
