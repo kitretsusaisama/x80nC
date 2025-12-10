@@ -1,1 +1,1 @@
-048782	2025-12-10T15:49:19	refactor(deps): simplify state machine
+048783	2025-12-10T15:55:25	feat(deps): split loader from parser
