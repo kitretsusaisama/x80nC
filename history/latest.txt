@@ -1,1 +1,1 @@
-048787	2025-12-10T16:35:31	ci(api): pin dependency range
+048788	2025-12-10T16:52:58	refactor(ui): add regression test for parser
