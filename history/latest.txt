@@ -1,1 +1,1 @@
-048802	2025-12-10T20:01:20	refactor(ui): surface parse errors early
+048803	2025-12-10T20:12:44	chore(cli): fix incorrect default
