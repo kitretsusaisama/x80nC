@@ -1,1 +1,1 @@
-048759	2025-12-10T11:34:18	chore(cli): split loader from parser
+048760	2025-12-10T11:41:33	test(deps): harden path normalisation
