@@ -1,1 +1,1 @@
-048810	2025-12-10T21:09:28	chore(config): add missing null check
+048811	2025-12-10T21:25:03	feat(deps): add integration fixture
