@@ -1,1 +1,1 @@
-048751	2025-12-10T10:30:17	feat(cli): split loader from parser
+048752	2025-12-10T10:32:21	feat(cli): document migration steps
