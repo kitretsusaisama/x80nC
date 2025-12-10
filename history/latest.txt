@@ -1,1 +1,1 @@
-048803	2025-12-10T20:12:44	chore(cli): fix incorrect default
+048804	2025-12-10T20:18:02	ci(deps): simplify state machine
