@@ -1,1 +1,1 @@
-048797	2025-12-10T18:56:50	docs(ui): guard against empty payload
+048798	2025-12-10T18:58:53	chore(store): drop deprecated option alias
