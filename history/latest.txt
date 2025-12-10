@@ -1,1 +1,1 @@
-048813	2025-12-10T21:47:32	perf(runtime): replace magic number with constant
+048814	2025-12-10T22:04:13	docs(runtime): extract shared serializer
