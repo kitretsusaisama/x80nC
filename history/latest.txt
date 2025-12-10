@@ -1,1 +1,1 @@
-048815	2025-12-10T22:22:13	fix(api): reduce allocation in hot loop
+048816	2025-12-10T22:28:37	build(runtime): cache resolved config
