@@ -1,1 +1,1 @@
-048798	2025-12-10T18:58:53	chore(store): drop deprecated option alias
+048799	2025-12-10T19:16:05	build(store): add bench for sort path
