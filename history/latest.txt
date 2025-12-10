@@ -1,1 +1,1 @@
-048761	2025-12-10T12:01:42	refactor(config): fix off-by-one in pagination
+048762	2025-12-10T12:18:34	chore(build): align naming with spec
