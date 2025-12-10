@@ -1,1 +1,1 @@
-048777	2025-12-10T15:12:54	refactor(store): harden path normalisation
+048778	2025-12-10T15:14:30	fix(deps): shorten critical section
