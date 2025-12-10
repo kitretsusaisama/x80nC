@@ -1,1 +1,1 @@
-048814	2025-12-10T22:04:13	docs(runtime): extract shared serializer
+048815	2025-12-10T22:22:13	fix(api): reduce allocation in hot loop
