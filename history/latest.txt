@@ -1,1 +1,1 @@
-048809	2025-12-10T20:49:42	ci(docs): collapse duplicate helpers
+048810	2025-12-10T21:09:28	chore(config): add missing null check
