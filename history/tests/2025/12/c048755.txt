@@ -1,0 +1,3 @@
+2025-12-10T11:02:10 test(api)
+test(api): add structured log fields
+synthetic commit 48755/60000
