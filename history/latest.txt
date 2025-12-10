@@ -1,1 +1,1 @@
-048805	2025-12-10T20:31:53	chore(core): add compat shim
+048806	2025-12-10T20:38:22	docs(deps): reduce allocation in hot loop
