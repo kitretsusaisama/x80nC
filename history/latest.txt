@@ -1,1 +1,1 @@
-048821	2025-12-11T17:04:07	docs(api): document migration steps
+048822	2025-12-11T17:31:11	build(store): tighten input validation
