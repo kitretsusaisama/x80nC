@@ -1,0 +1,3 @@
+2025-12-11T14:18:00 feat(api)
+feat(api): fix off-by-one in pagination
+synthetic commit 48820/60000
