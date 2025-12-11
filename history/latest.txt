@@ -1,1 +1,1 @@
-048820	2025-12-11T14:18:00	feat(api): fix off-by-one in pagination
+048821	2025-12-11T17:04:07	docs(api): document migration steps
