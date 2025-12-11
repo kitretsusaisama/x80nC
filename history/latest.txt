@@ -1,1 +1,1 @@
-048818	2025-12-10T22:53:37	feat(config): tighten input validation
+048819	2025-12-11T10:27:24	refactor(runtime): add bench for sort path
