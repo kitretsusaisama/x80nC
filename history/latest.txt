@@ -1,1 +1,1 @@
-048825	2025-12-12T09:06:40	fix(deps): split loader from parser
+048826	2025-12-12T09:34:12	style(ui): guard against empty payload
