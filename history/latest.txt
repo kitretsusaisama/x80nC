@@ -1,1 +1,1 @@
-048826	2025-12-12T09:34:12	style(ui): guard against empty payload
+048827	2025-12-12T10:27:12	ci(config): add integration fixture
