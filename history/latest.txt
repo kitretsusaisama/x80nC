@@ -1,1 +1,1 @@
-048835	2025-12-12T14:35:38	docs(store): collapse duplicate helpers
+048836	2025-12-12T15:23:31	fix(core): shorten critical section
