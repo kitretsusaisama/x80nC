@@ -1,1 +1,1 @@
-048860	2025-12-13T13:29:43	refactor(store): add compat shim
+048861	2025-12-13T13:43:12	perf(build): replace magic number with constant
