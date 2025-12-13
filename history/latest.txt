@@ -1,1 +1,1 @@
-048891	2025-12-13T17:15:05	docs(docs): cache resolved config
+048892	2025-12-13T17:24:03	fix(ui): add retry backoff to client
