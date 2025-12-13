@@ -1,1 +1,1 @@
-048866	2025-12-13T14:04:38	docs(config): avoid double close
+048867	2025-12-13T14:06:25	build(runtime): collapse duplicate helpers
