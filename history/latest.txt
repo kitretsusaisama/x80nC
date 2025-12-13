@@ -1,1 +1,1 @@
-048879	2025-12-13T15:42:10	style(runtime): reduce allocation in hot loop
+048880	2025-12-13T15:52:06	feat(docs): align naming with spec
