@@ -1,1 +1,1 @@
-048859	2025-12-13T13:17:10	feat(build): reduce allocation in hot loop
+048860	2025-12-13T13:29:43	refactor(store): add compat shim
