@@ -1,1 +1,1 @@
-048883	2025-12-13T16:13:22	ci(deps): stabilise ordering of results
+048884	2025-12-13T16:19:36	feat(store): shorten critical section
