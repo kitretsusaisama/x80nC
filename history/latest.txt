@@ -1,1 +1,1 @@
-048877	2025-12-13T15:32:49	ci(api): replace magic number with constant
+048878	2025-12-13T15:41:22	style(core): fix off-by-one in pagination

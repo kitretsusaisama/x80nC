@@ -1,0 +1,3 @@
+2025-12-13T15:41:22 style(core)
+style(core): fix off-by-one in pagination
+synthetic commit 48878/60000
