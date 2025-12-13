@@ -1,1 +1,1 @@
-048896	2025-12-13T17:52:32	ci(deps): add schema version field
+048897	2025-12-13T17:59:31	feat(api): guard against empty payload
