@@ -1,1 +1,1 @@
-048884	2025-12-13T16:19:36	feat(store): shorten critical section
+048885	2025-12-13T16:32:13	fix(cli): harden path normalisation
