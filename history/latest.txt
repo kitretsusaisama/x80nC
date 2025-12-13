@@ -1,1 +1,1 @@
-048870	2025-12-13T14:32:49	feat(config): add guard for stale cursor
+048871	2025-12-13T14:44:43	refactor(config): verify checksum before write
