@@ -1,1 +1,1 @@
-048854	2025-12-13T12:32:29	docs(ui): bound queue growth
+048855	2025-12-13T12:40:11	feat(cli): fix incorrect default
