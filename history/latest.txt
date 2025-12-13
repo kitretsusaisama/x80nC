@@ -1,1 +1,1 @@
-048872	2025-12-13T14:56:02	refactor(store): add guard for stale cursor
+048873	2025-12-13T15:06:30	feat(core): remove dead branch
