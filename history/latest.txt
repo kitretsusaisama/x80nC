@@ -1,1 +1,1 @@
-048886	2025-12-13T16:37:19	refactor(store): reduce allocation in hot loop
+048887	2025-12-13T16:49:52	feat(core): remove dead branch
