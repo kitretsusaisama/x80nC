@@ -1,1 +1,1 @@
-048929	2025-12-14T19:26:23	refactor(deps): surface parse errors early
+048930	2025-12-14T19:47:23	ci(api): reduce allocation in hot loop
