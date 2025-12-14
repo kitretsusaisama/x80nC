@@ -1,1 +1,1 @@
-048925	2025-12-14T17:49:35	test(store): verify checksum before write
+048926	2025-12-14T18:22:55	test(deps): harden path normalisation
