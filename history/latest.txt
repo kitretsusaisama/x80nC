@@ -1,1 +1,1 @@
-048924	2025-12-14T17:23:37	ci(deps): drop deprecated option alias
+048925	2025-12-14T17:49:35	test(store): verify checksum before write
