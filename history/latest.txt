@@ -1,1 +1,1 @@
-048902	2025-12-14T09:54:35	perf(docs): add compat shim
+048903	2025-12-14T10:23:56	fix(core): add integration fixture
