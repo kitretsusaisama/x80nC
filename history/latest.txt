@@ -1,1 +1,1 @@
-048914	2025-12-14T14:16:40	build(config): document error codes
+048915	2025-12-14T14:45:38	fix(runtime): verify checksum before write
