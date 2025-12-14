@@ -1,1 +1,1 @@
-048923	2025-12-14T17:08:43	docs(store): align naming with spec
+048924	2025-12-14T17:23:37	ci(deps): drop deprecated option alias
