@@ -1,0 +1,3 @@
+2025-12-14T09:36:17 fix(cli)
+fix(cli): drop deprecated option alias
+synthetic commit 48900/60000

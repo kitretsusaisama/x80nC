@@ -1,1 +1,1 @@
-048899	2025-12-14T09:02:27	build(deps): bound queue growth
+048900	2025-12-14T09:36:17	fix(cli): drop deprecated option alias
