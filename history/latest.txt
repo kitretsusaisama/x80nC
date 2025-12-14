@@ -1,1 +1,1 @@
-048910	2025-12-14T12:49:02	feat(docs): document error codes
+048911	2025-12-14T13:19:12	perf(build): add compat shim
