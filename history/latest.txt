@@ -1,1 +1,1 @@
-048928	2025-12-14T18:55:17	perf(api): collapse duplicate helpers
+048929	2025-12-14T19:26:23	refactor(deps): surface parse errors early
