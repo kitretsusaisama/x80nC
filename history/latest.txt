@@ -1,1 +1,1 @@
-048907	2025-12-14T11:25:24	refactor(config): remove dead branch
+048908	2025-12-14T11:52:51	feat(core): guard against empty payload
