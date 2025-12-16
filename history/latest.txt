@@ -1,1 +1,1 @@
-048967	2025-12-16T14:35:55	docs(deps): add structured log fields
+048968	2025-12-16T14:37:14	build(api): make shutdown idempotent
