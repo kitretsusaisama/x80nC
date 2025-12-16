@@ -1,1 +1,1 @@
-049002	2025-12-16T17:22:16	style(deps): verify checksum before write
+049003	2025-12-16T17:23:14	test(config): cache resolved config
