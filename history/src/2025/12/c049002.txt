@@ -1,0 +1,3 @@
+2025-12-16T17:22:16 style(deps)
+style(deps): verify checksum before write
+synthetic commit 49002/60000
