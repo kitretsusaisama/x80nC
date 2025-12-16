@@ -1,1 +1,1 @@
-048961	2025-12-16T14:13:07	style(cli): cache resolved config
+048962	2025-12-16T14:13:52	refactor(core): split loader from parser
