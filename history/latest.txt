@@ -1,1 +1,1 @@
-049006	2025-12-16T17:41:51	test(config): add schema version field
+049007	2025-12-16T17:46:56	test(deps): make shutdown idempotent
