@@ -1,1 +1,1 @@
-048943	2025-12-16T12:42:47	build(deps): extract shared serializer
+048944	2025-12-16T12:47:15	refactor(deps): split loader from parser
