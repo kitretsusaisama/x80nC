@@ -1,0 +1,3 @@
+2025-12-16T14:17:07 fix(store)
+fix(store): add missing null check
+synthetic commit 48963/60000
