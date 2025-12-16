@@ -1,1 +1,1 @@
-048972	2025-12-16T14:53:14	chore(deps): make shutdown idempotent
+048973	2025-12-16T14:57:22	test(config): add guard for stale cursor
