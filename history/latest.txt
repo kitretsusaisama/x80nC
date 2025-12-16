@@ -1,1 +1,1 @@
-048944	2025-12-16T12:47:15	refactor(deps): split loader from parser
+048945	2025-12-16T12:55:33	style(build): tighten input validation
