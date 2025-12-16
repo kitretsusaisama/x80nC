@@ -1,1 +1,1 @@
-049007	2025-12-16T17:46:56	test(deps): make shutdown idempotent
+049008	2025-12-16T17:51:31	feat(docs): guard against empty payload
