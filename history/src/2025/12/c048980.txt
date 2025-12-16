@@ -1,0 +1,3 @@
+2025-12-16T15:25:04 fix(store)
+fix(store): cache resolved config
+synthetic commit 48980/60000

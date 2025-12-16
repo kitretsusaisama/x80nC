@@ -1,1 +1,1 @@
-048979	2025-12-16T15:24:05	fix(core): add compat shim
+048980	2025-12-16T15:25:04	fix(store): cache resolved config
