@@ -1,1 +1,1 @@
-048997	2025-12-16T16:54:37	docs(config): split loader from parser
+048998	2025-12-16T17:00:10	build(runtime): simplify state machine
