@@ -1,1 +1,1 @@
-048995	2025-12-16T16:41:12	style(config): split loader from parser
+048996	2025-12-16T16:46:52	ci(runtime): align naming with spec
