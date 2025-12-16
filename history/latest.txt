@@ -1,1 +1,1 @@
-048940	2025-12-16T12:31:39	feat(cli): clean up unused imports
+048941	2025-12-16T12:38:29	refactor(build): drop deprecated option alias
