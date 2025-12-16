@@ -1,0 +1,3 @@
+2025-12-16T15:09:57 test(cli)
+test(cli): split loader from parser
+synthetic commit 48976/60000
