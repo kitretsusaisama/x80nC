@@ -1,1 +1,1 @@
-049040	2025-12-17T14:37:44	docs(cli): fix off-by-one in pagination
+049041	2025-12-17T15:02:11	feat(docs): remove dead branch
