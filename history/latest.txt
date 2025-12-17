@@ -1,1 +1,1 @@
-049046	2025-12-17T16:28:45	feat(core): align naming with spec
+049047	2025-12-17T16:34:55	test(docs): split loader from parser
