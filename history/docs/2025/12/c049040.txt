@@ -1,0 +1,3 @@
+2025-12-17T14:37:44 docs(cli)
+docs(cli): fix off-by-one in pagination
+synthetic commit 49040/60000
