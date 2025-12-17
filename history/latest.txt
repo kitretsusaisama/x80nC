@@ -1,1 +1,1 @@
-049032	2025-12-17T12:35:12	perf(ui): move constants to module
+049033	2025-12-17T13:02:02	chore(core): split loader from parser
