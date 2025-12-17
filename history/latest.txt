@@ -1,1 +1,1 @@
-049050	2025-12-17T17:27:46	fix(config): document migration steps
+049051	2025-12-17T17:41:03	chore(store): drop deprecated option alias
