@@ -1,1 +1,1 @@
-049062	2025-12-17T20:30:31	refactor(ui): align naming with spec
+049063	2025-12-17T20:57:17	perf(runtime): add compat shim
