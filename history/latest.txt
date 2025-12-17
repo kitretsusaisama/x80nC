@@ -1,1 +1,1 @@
-049059	2025-12-17T19:39:56	style(api): verify checksum before write
+049060	2025-12-17T19:59:49	fix(deps): document error codes
