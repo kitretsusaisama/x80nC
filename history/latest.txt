@@ -1,1 +1,1 @@
-049045	2025-12-17T16:11:29	fix(deps): stabilise ordering of results
+049046	2025-12-17T16:28:45	feat(core): align naming with spec
