@@ -1,1 +1,1 @@
-049067	2025-12-17T21:49:50	ci(api): extract shared serializer
+049068	2025-12-17T21:53:29	ci(ui): add missing null check
