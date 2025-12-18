@@ -1,1 +1,1 @@
-049080	2025-12-18T16:30:29	refactor(core): add bench for sort path
+049081	2025-12-18T17:42:14	perf(ui): shorten critical section
