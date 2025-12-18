@@ -1,1 +1,1 @@
-049072	2025-12-18T11:34:29	style(store): normalise unicode input
+049073	2025-12-18T12:18:52	chore(runtime): drop deprecated option alias
