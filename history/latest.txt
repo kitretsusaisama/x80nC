@@ -1,1 +1,1 @@
-049075	2025-12-18T14:02:58	perf(ui): replace magic number with constant
+049076	2025-12-18T15:13:38	docs(docs): harden path normalisation
