@@ -1,1 +1,1 @@
-049079	2025-12-18T16:29:44	style(core): pin dependency range
+049080	2025-12-18T16:30:29	refactor(core): add bench for sort path
