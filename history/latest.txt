@@ -1,1 +1,1 @@
-049074	2025-12-18T13:20:19	build(ui): verify checksum before write
+049075	2025-12-18T14:02:58	perf(ui): replace magic number with constant
