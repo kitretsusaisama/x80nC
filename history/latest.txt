@@ -1,1 +1,1 @@
-049088	2025-12-19T13:44:00	refactor(config): fix incorrect default
+049089	2025-12-19T14:02:17	fix(runtime): drop deprecated option alias
