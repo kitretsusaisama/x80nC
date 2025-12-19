@@ -1,1 +1,1 @@
-049097	2025-12-19T15:26:20	style(deps): replace magic number with constant
+049098	2025-12-19T15:35:33	perf(build): avoid double close
