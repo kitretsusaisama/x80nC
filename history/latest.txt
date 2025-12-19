@@ -1,1 +1,1 @@
-049110	2025-12-19T17:12:55	ci(build): add integration fixture
+049111	2025-12-19T17:31:38	chore(ui): reduce allocation in hot loop
