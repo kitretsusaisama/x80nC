@@ -1,1 +1,1 @@
-049085	2025-12-19T13:11:22	ci(core): split loader from parser
+049086	2025-12-19T13:20:32	build(config): split loader from parser
