@@ -1,1 +1,1 @@
-049089	2025-12-19T14:02:17	fix(runtime): drop deprecated option alias
+049090	2025-12-19T14:03:55	test(build): surface parse errors early
