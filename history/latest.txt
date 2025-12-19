@@ -1,1 +1,1 @@
-049105	2025-12-19T16:30:53	test(ui): make shutdown idempotent
+049106	2025-12-19T16:45:01	feat(ui): bound queue growth
