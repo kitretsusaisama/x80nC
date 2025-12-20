@@ -1,1 +1,1 @@
-049115	2025-12-20T18:14:56	perf(config): extract shared serializer
+049116	2025-12-20T19:54:46	fix(runtime): fix incorrect default
