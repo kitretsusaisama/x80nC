@@ -1,1 +1,1 @@
-049111	2025-12-19T17:31:38	chore(ui): reduce allocation in hot loop
+049112	2025-12-20T11:11:58	docs(config): drop deprecated option alias
