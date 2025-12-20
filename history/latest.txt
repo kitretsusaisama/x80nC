@@ -1,1 +1,1 @@
-049112	2025-12-20T11:11:58	docs(config): drop deprecated option alias
+049113	2025-12-20T11:46:23	chore(store): harden path normalisation
