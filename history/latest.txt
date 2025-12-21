@@ -1,1 +1,1 @@
-049131	2025-12-21T12:02:12	perf(core): fix race in init order
+049132	2025-12-21T12:18:55	feat(deps): add compat shim
