@@ -1,1 +1,1 @@
-049163	2025-12-21T18:05:37	test(deps): make shutdown idempotent
+049164	2025-12-21T18:17:45	feat(ui): avoid double close
