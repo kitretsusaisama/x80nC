@@ -1,1 +1,1 @@
-049158	2025-12-21T17:08:35	style(runtime): make shutdown idempotent
+049159	2025-12-21T17:20:16	test(build): batch writes before flush
