@@ -1,1 +1,1 @@
-049156	2025-12-21T17:00:54	perf(ui): add retry backoff to client
+049157	2025-12-21T17:02:26	fix(config): verify checksum before write
