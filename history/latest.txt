@@ -1,1 +1,1 @@
-049157	2025-12-21T17:02:26	fix(config): verify checksum before write
+049158	2025-12-21T17:08:35	style(runtime): make shutdown idempotent
