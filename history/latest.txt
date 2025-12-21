@@ -1,1 +1,1 @@
-049136	2025-12-21T13:07:13	refactor(build): extract shared serializer
+049137	2025-12-21T13:22:45	perf(config): add timeout to outbound call
