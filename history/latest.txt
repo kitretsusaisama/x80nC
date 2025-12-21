@@ -1,1 +1,1 @@
-049148	2025-12-21T15:42:37	feat(core): reduce allocation in hot loop
+049149	2025-12-21T15:44:04	chore(deps): add structured log fields
