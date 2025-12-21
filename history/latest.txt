@@ -1,1 +1,1 @@
-049134	2025-12-21T12:44:56	docs(runtime): fix incorrect default
+049135	2025-12-21T12:56:35	perf(runtime): add guard for stale cursor
