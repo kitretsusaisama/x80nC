@@ -1,1 +1,1 @@
-049119	2025-12-21T09:24:54	docs(cli): stabilise ordering of results
+049120	2025-12-21T09:42:19	fix(ui): split loader from parser
