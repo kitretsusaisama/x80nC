@@ -1,0 +1,3 @@
+2025-12-21T17:46:09 refactor(runtime)
+refactor(runtime): surface parse errors early
+synthetic commit 49161/60000
