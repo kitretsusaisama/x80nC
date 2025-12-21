@@ -1,1 +1,1 @@
-049146	2025-12-21T15:11:57	perf(store): add regression test for parser
+049147	2025-12-21T15:33:15	build(ui): add compat shim
