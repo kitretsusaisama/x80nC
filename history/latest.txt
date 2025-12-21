@@ -1,1 +1,1 @@
-049142	2025-12-21T14:16:24	docs(docs): guard against empty payload
+049143	2025-12-21T14:33:36	feat(cli): add schema version field
