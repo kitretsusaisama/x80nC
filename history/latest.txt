@@ -1,1 +1,1 @@
-049153	2025-12-21T16:18:16	ci(deps): shorten critical section
+049154	2025-12-21T16:41:17	perf(api): verify checksum before write
