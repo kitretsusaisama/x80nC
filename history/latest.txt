@@ -1,1 +1,1 @@
-049138	2025-12-21T13:27:51	perf(docs): document error codes
+049139	2025-12-21T13:37:14	feat(runtime): add missing null check

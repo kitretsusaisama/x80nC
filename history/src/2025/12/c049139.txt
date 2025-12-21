@@ -1,0 +1,3 @@
+2025-12-21T13:37:14 feat(runtime)
+feat(runtime): add missing null check
+synthetic commit 49139/60000
