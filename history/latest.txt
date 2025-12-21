@@ -1,1 +1,1 @@
-049140	2025-12-21T13:39:33	chore(config): extract shared serializer
+049141	2025-12-21T13:59:12	style(build): split loader from parser
