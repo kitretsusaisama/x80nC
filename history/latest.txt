@@ -1,1 +1,1 @@
-049169	2025-12-22T17:00:03	style(docs): move constants to module
+049170	2025-12-22T18:32:34	fix(api): drop deprecated option alias
