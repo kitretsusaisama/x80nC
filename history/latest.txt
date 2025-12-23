@@ -1,1 +1,1 @@
-049173	2025-12-23T15:32:38	perf(api): add bench for sort path
+049174	2025-12-23T18:16:50	perf(config): fix off-by-one in pagination
