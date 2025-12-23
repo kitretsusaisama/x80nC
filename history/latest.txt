@@ -1,1 +1,1 @@
-049175	2025-12-23T19:03:06	chore(store): extract shared serializer
+049176	2025-12-23T20:06:23	style(ui): add regression test for parser

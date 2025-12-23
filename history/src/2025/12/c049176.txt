@@ -1,0 +1,3 @@
+2025-12-23T20:06:23 style(ui)
+style(ui): add regression test for parser
+synthetic commit 49176/60000
