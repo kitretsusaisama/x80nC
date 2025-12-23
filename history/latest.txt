@@ -1,1 +1,1 @@
-049174	2025-12-23T18:16:50	perf(config): fix off-by-one in pagination
+049175	2025-12-23T19:03:06	chore(store): extract shared serializer
