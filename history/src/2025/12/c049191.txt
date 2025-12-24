@@ -1,0 +1,3 @@
+2025-12-24T19:32:25 perf(ui)
+perf(ui): bound queue growth
+synthetic commit 49191/60000
