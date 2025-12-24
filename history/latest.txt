@@ -1,1 +1,1 @@
-049189	2025-12-24T18:52:29	style(ui): tighten input validation
+049190	2025-12-24T19:05:06	perf(cli): make shutdown idempotent
