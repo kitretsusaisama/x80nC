@@ -1,1 +1,1 @@
-049185	2025-12-24T17:33:27	style(ui): pin dependency range
+049186	2025-12-24T17:51:05	fix(api): add missing null check
