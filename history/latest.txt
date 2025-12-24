@@ -1,1 +1,1 @@
-049188	2025-12-24T18:10:02	ci(ui): normalise unicode input
+049189	2025-12-24T18:52:29	style(ui): tighten input validation
