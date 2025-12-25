@@ -1,0 +1,3 @@
+2025-12-25T16:13:59 feat(ui)
+feat(ui): harden path normalisation
+synthetic commit 49198/60000
