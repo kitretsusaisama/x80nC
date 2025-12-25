@@ -1,1 +1,1 @@
-049194	2025-12-25T13:50:07	refactor(store): simplify state machine
+049195	2025-12-25T14:04:27	fix(store): harden path normalisation
