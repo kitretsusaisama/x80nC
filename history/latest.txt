@@ -1,1 +1,1 @@
-049195	2025-12-25T14:04:27	fix(store): harden path normalisation
+049196	2025-12-25T14:16:33	test(core): surface parse errors early
