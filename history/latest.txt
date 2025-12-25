@@ -1,1 +1,1 @@
-049193	2025-12-25T13:14:13	style(api): guard against empty payload
+049194	2025-12-25T13:50:07	refactor(store): simplify state machine
