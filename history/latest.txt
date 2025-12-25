@@ -1,1 +1,1 @@
-049196	2025-12-25T14:16:33	test(core): surface parse errors early
+049197	2025-12-25T15:08:25	perf(build): add retry backoff to client
