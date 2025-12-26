@@ -1,1 +1,1 @@
-049204	2025-12-26T16:54:12	test(api): normalise unicode input
+049205	2025-12-26T19:33:09	build(ui): add structured log fields
