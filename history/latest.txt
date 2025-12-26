@@ -1,1 +1,1 @@
-049206	2025-12-26T20:42:04	docs(deps): add timeout to outbound call
+049207	2025-12-26T21:48:42	feat(config): fix race in init order
