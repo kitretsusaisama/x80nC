@@ -1,1 +1,1 @@
-049203	2025-12-26T15:24:39	docs(cli): document migration steps
+049204	2025-12-26T16:54:12	test(api): normalise unicode input
