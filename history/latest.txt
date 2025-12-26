@@ -1,1 +1,1 @@
-049201	2025-12-25T18:36:28	chore(config): fix off-by-one in pagination
+049202	2025-12-26T11:41:50	test(core): add regression test for parser
