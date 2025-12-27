@@ -1,1 +1,1 @@
-049235	2025-12-27T13:59:45	style(api): document error codes
+049236	2025-12-27T14:14:03	build(api): add timeout to outbound call
