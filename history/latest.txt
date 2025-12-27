@@ -1,1 +1,1 @@
-049234	2025-12-27T13:43:04	ci(cli): make shutdown idempotent
+049235	2025-12-27T13:59:45	style(api): document error codes
