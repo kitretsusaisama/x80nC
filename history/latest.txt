@@ -1,1 +1,1 @@
-049216	2025-12-27T10:33:28	ci(core): pin dependency range
+049217	2025-12-27T10:51:34	test(runtime): add structured log fields
