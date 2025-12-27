@@ -1,1 +1,1 @@
-049265	2025-12-27T18:45:39	feat(docs): document error codes
+049266	2025-12-27T18:50:19	refactor(store): bound queue growth
