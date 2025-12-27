@@ -1,1 +1,1 @@
-049233	2025-12-27T13:34:16	fix(docs): simplify state machine
+049234	2025-12-27T13:43:04	ci(cli): make shutdown idempotent
