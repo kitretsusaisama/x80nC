@@ -1,0 +1,3 @@
+2025-12-27T11:11:40 perf(api)
+perf(api): extract shared serializer
+synthetic commit 49219/60000

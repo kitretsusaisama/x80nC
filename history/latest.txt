@@ -1,1 +1,1 @@
-049218	2025-12-27T11:02:36	fix(runtime): shorten critical section
+049219	2025-12-27T11:11:40	perf(api): extract shared serializer
