@@ -1,1 +1,1 @@
-049248	2025-12-27T15:43:08	chore(runtime): fix incorrect default
+049249	2025-12-27T15:48:13	refactor(docs): add structured log fields
