@@ -1,1 +1,1 @@
-049251	2025-12-27T16:14:54	perf(cli): align naming with spec
+049252	2025-12-27T16:18:17	test(store): bound queue growth
