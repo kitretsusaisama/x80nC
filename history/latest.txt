@@ -1,1 +1,1 @@
-049241	2025-12-27T14:50:49	test(runtime): bound queue growth
+049242	2025-12-27T14:56:23	style(cli): batch writes before flush

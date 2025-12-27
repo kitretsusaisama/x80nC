@@ -1,0 +1,3 @@
+2025-12-27T14:56:23 style(cli)
+style(cli): batch writes before flush
+synthetic commit 49242/60000
