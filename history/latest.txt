@@ -1,1 +1,1 @@
-049208	2025-12-27T09:29:19	test(cli): simplify state machine
+049209	2025-12-27T09:41:50	refactor(api): add integration fixture
