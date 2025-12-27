@@ -1,1 +1,1 @@
-049217	2025-12-27T10:51:34	test(runtime): add structured log fields
+049218	2025-12-27T11:02:36	fix(runtime): shorten critical section
