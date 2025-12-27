@@ -1,1 +1,1 @@
-049271	2025-12-27T19:41:43	ci(api): drop deprecated option alias
+049272	2025-12-27T19:54:28	refactor(store): add retry backoff to client
