@@ -1,1 +1,1 @@
-049212	2025-12-27T10:07:41	build(cli): make shutdown idempotent
+049213	2025-12-27T10:11:30	ci(core): pin dependency range
