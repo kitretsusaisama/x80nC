@@ -1,1 +1,1 @@
-049221	2025-12-27T11:39:04	refactor(ui): align naming with spec
+049222	2025-12-27T11:50:46	perf(core): add guard for stale cursor
