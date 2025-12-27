@@ -1,1 +1,1 @@
-049243	2025-12-27T15:06:55	feat(cli): bound queue growth
+049244	2025-12-27T15:09:38	test(build): add compat shim
