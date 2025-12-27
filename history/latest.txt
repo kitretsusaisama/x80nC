@@ -1,1 +1,1 @@
-049272	2025-12-27T19:54:28	refactor(store): add retry backoff to client
+049273	2025-12-27T20:02:22	build(ui): fix incorrect default
