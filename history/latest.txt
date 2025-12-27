@@ -1,1 +1,1 @@
-049242	2025-12-27T14:56:23	style(cli): batch writes before flush
+049243	2025-12-27T15:06:55	feat(cli): bound queue growth
