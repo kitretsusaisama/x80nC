@@ -1,1 +1,1 @@
-049209	2025-12-27T09:41:50	refactor(api): add integration fixture
+049210	2025-12-27T09:55:38	ci(runtime): fix race in init order
