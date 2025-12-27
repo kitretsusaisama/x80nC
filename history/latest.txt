@@ -1,1 +1,1 @@
-049257	2025-12-27T17:16:53	perf(runtime): remove dead branch
+049258	2025-12-27T17:27:09	docs(build): shorten critical section
