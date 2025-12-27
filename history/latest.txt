@@ -1,1 +1,1 @@
-049223	2025-12-27T11:53:59	chore(config): pin dependency range
+049224	2025-12-27T12:06:12	docs(runtime): move constants to module
