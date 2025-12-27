@@ -1,1 +1,1 @@
-049210	2025-12-27T09:55:38	ci(runtime): fix race in init order
+049211	2025-12-27T09:57:53	test(api): verify checksum before write
