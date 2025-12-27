@@ -1,1 +1,1 @@
-049275	2025-12-27T20:29:54	fix(api): pin dependency range
+049276	2025-12-27T20:38:41	build(docs): add regression test for parser
