@@ -1,1 +1,1 @@
-049253	2025-12-27T16:27:13	docs(runtime): surface parse errors early
+049254	2025-12-27T16:33:28	fix(build): document migration steps
