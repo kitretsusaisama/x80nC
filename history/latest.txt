@@ -1,1 +1,1 @@
-049207	2025-12-26T21:48:42	feat(config): fix race in init order
+049208	2025-12-27T09:29:19	test(cli): simplify state machine
