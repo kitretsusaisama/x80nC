@@ -1,1 +1,1 @@
-049252	2025-12-27T16:18:17	test(store): bound queue growth
+049253	2025-12-27T16:27:13	docs(runtime): surface parse errors early
