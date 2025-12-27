@@ -1,1 +1,1 @@
-049266	2025-12-27T18:50:19	refactor(store): bound queue growth
+049267	2025-12-27T19:02:41	fix(build): add regression test for parser
