@@ -1,1 +1,1 @@
-049279	2025-12-28T14:41:52	ci(api): fix off-by-one in pagination
+049280	2025-12-28T15:06:59	ci(config): pin dependency range
