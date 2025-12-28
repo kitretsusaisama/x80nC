@@ -1,1 +1,1 @@
-049276	2025-12-27T20:38:41	build(docs): add regression test for parser
+049277	2025-12-28T13:28:44	build(ui): normalise unicode input
