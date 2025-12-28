@@ -1,1 +1,1 @@
-049280	2025-12-28T15:06:59	ci(config): pin dependency range
+049281	2025-12-28T16:43:16	fix(docs): fix race in init order
