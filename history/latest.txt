@@ -1,1 +1,1 @@
-049288	2025-12-29T12:38:01	perf(runtime): split loader from parser
+049289	2025-12-29T12:49:13	feat(ui): harden path normalisation
