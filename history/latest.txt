@@ -1,1 +1,1 @@
-049299	2025-12-29T17:44:16	perf(api): add guard for stale cursor
+049300	2025-12-29T18:30:41	ci(cli): split loader from parser
