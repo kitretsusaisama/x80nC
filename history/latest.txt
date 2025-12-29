@@ -1,1 +1,1 @@
-049302	2025-12-29T19:22:52	refactor(cli): add structured log fields
+049303	2025-12-29T19:47:26	build(ui): verify checksum before write
