@@ -1,1 +1,1 @@
-049289	2025-12-29T12:49:13	feat(ui): harden path normalisation
+049290	2025-12-29T13:06:00	build(ui): add schema version field
