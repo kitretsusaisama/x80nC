@@ -1,1 +1,1 @@
-049307	2025-12-29T20:47:20	build(build): add regression test for parser
+049308	2025-12-29T21:14:24	build(ui): batch writes before flush
