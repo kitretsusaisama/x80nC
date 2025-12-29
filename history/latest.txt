@@ -1,1 +1,1 @@
-049301	2025-12-29T18:43:00	test(core): tighten input validation
+049302	2025-12-29T19:22:52	refactor(cli): add structured log fields
