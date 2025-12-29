@@ -1,1 +1,1 @@
-049305	2025-12-29T20:32:06	fix(deps): add guard for stale cursor
+049306	2025-12-29T20:41:25	docs(ui): stabilise ordering of results
