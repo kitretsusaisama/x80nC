@@ -1,1 +1,1 @@
-049283	2025-12-29T11:09:48	test(api): extract shared serializer
+049284	2025-12-29T11:36:09	perf(docs): fix incorrect default
