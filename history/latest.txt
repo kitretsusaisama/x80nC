@@ -1,1 +1,1 @@
-049291	2025-12-29T13:16:39	build(docs): replace magic number with constant
+049292	2025-12-29T13:54:28	fix(config): add timeout to outbound call
