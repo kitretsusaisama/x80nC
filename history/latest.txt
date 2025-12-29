@@ -1,1 +1,1 @@
-049295	2025-12-29T15:56:21	fix(build): add integration fixture
+049296	2025-12-29T16:03:44	ci(ui): verify checksum before write
