@@ -1,1 +1,1 @@
-049298	2025-12-29T16:53:23	feat(core): fix incorrect default
+049299	2025-12-29T17:44:16	perf(api): add guard for stale cursor
