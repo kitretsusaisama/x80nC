@@ -1,1 +1,1 @@
-049287	2025-12-29T12:30:16	chore(deps): stabilise ordering of results
+049288	2025-12-29T12:38:01	perf(runtime): split loader from parser
