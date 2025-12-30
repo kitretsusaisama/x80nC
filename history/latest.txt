@@ -1,1 +1,1 @@
-049310	2025-12-30T12:51:41	perf(config): reduce allocation in hot loop
+049311	2025-12-30T14:05:00	chore(runtime): drop deprecated option alias
