@@ -1,1 +1,1 @@
-049311	2025-12-30T14:05:00	chore(runtime): drop deprecated option alias
+049312	2025-12-30T15:25:00	refactor(build): replace magic number with constant
