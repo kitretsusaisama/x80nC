@@ -1,1 +1,1 @@
-049364	2025-12-31T16:58:14	ci(core): verify checksum before write
+049365	2025-12-31T17:01:48	ci(docs): fix incorrect default
