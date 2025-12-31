@@ -1,0 +1,3 @@
+2025-12-31T13:47:30 perf(ui)
+perf(ui): make shutdown idempotent
+synthetic commit 49330/60000

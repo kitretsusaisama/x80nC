@@ -1,1 +1,1 @@
-049329	2025-12-31T13:44:06	perf(deps): surface parse errors early
+049330	2025-12-31T13:47:30	perf(ui): make shutdown idempotent
