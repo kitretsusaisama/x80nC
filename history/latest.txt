@@ -1,1 +1,1 @@
-049381	2025-12-31T18:34:36	style(deps): add guard for stale cursor
+049382	2025-12-31T18:39:28	test(deps): fix off-by-one in pagination
