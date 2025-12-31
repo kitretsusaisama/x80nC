@@ -1,1 +1,1 @@
-049336	2025-12-31T14:06:47	build(docs): verify checksum before write
+049337	2025-12-31T14:14:48	test(core): fix off-by-one in pagination
