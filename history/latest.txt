@@ -1,1 +1,1 @@
-049391	2025-12-31T19:43:01	style(config): stabilise ordering of results
+049392	2025-12-31T19:44:32	docs(docs): surface parse errors early
