@@ -1,1 +1,1 @@
-049330	2025-12-31T13:47:30	perf(ui): make shutdown idempotent
+049331	2025-12-31T13:48:48	fix(store): add retry backoff to client
