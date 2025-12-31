@@ -1,1 +1,1 @@
-049328	2025-12-31T13:34:55	chore(docs): add integration fixture
+049329	2025-12-31T13:44:06	perf(deps): surface parse errors early
