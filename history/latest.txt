@@ -1,1 +1,1 @@
-049393	2025-12-31T19:51:18	docs(config): guard against empty payload
+049394	2025-12-31T19:55:01	docs(ui): fix off-by-one in pagination
