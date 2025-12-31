@@ -1,1 +1,1 @@
-049354	2025-12-31T15:55:20	test(config): pin dependency range
+049355	2025-12-31T16:04:34	test(ui): add compat shim
