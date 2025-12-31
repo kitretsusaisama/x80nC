@@ -1,1 +1,1 @@
-049319	2025-12-31T12:30:59	test(docs): verify checksum before write
+049320	2025-12-31T12:40:22	style(core): normalise unicode input
