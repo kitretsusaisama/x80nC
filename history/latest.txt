@@ -1,1 +1,1 @@
-049356	2025-12-31T16:12:28	build(core): split loader from parser
+049357	2025-12-31T16:21:12	build(build): guard against empty payload
