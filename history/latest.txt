@@ -1,1 +1,1 @@
-049333	2025-12-31T14:01:09	perf(api): stabilise ordering of results
+049334	2025-12-31T14:04:08	build(cli): shorten critical section
