@@ -1,1 +1,1 @@
-049386	2025-12-31T19:03:38	ci(ui): add regression test for parser
+049387	2025-12-31T19:10:28	fix(ui): bound queue growth
