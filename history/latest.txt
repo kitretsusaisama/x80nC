@@ -1,1 +1,1 @@
-049377	2025-12-31T18:14:37	build(store): stabilise ordering of results
+049378	2025-12-31T18:23:45	perf(runtime): add compat shim
