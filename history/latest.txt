@@ -1,1 +1,1 @@
-049362	2025-12-31T16:43:52	test(core): simplify state machine
+049363	2025-12-31T16:47:20	refactor(docs): add missing null check
