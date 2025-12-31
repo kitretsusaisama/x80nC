@@ -1,1 +1,1 @@
-049341	2025-12-31T14:39:58	docs(config): align naming with spec
+049342	2025-12-31T14:49:38	refactor(cli): move constants to module
