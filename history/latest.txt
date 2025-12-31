@@ -1,1 +1,1 @@
-049367	2025-12-31T17:19:23	ci(docs): shorten critical section
+049368	2025-12-31T17:27:40	style(deps): extract shared serializer
