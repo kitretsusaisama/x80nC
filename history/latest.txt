@@ -1,1 +1,1 @@
-049318	2025-12-31T12:27:43	ci(deps): fix incorrect default
+049319	2025-12-31T12:30:59	test(docs): verify checksum before write
