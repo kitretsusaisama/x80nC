@@ -1,1 +1,1 @@
-049380	2025-12-31T18:31:37	docs(api): document error codes
+049381	2025-12-31T18:34:36	style(deps): add guard for stale cursor
