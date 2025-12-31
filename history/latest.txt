@@ -1,1 +1,1 @@
-049385	2025-12-31T18:59:06	build(docs): simplify state machine
+049386	2025-12-31T19:03:38	ci(ui): add regression test for parser
