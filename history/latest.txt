@@ -1,1 +1,1 @@
-049358	2025-12-31T16:22:36	style(ui): fix off-by-one in pagination
+049359	2025-12-31T16:31:27	style(api): reduce allocation in hot loop

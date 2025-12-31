@@ -1,0 +1,3 @@
+2025-12-31T16:31:27 style(api)
+style(api): reduce allocation in hot loop
+synthetic commit 49359/60000
