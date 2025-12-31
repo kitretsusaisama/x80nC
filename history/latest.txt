@@ -1,1 +1,1 @@
-049349	2025-12-31T15:32:13	build(ui): bound queue growth
+049350	2025-12-31T15:35:57	fix(build): simplify state machine
