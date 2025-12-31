@@ -1,1 +1,1 @@
-049325	2025-12-31T13:09:06	fix(core): align naming with spec
+049326	2025-12-31T13:16:35	test(config): add schema version field
