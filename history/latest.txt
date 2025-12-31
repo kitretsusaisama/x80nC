@@ -1,1 +1,1 @@
-049361	2025-12-31T16:41:03	ci(core): document migration steps
+049362	2025-12-31T16:43:52	test(core): simplify state machine
