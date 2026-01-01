@@ -1,1 +1,1 @@
-049404	2026-01-01T14:42:29	chore(store): add compat shim
+049405	2026-01-01T15:09:37	ci(store): verify checksum before write
