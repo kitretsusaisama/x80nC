@@ -1,1 +1,1 @@
-049396	2026-01-01T12:38:08	perf(runtime): move constants to module
+049397	2026-01-01T12:55:15	feat(api): normalise unicode input
