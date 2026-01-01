@@ -1,1 +1,1 @@
-049394	2025-12-31T19:55:01	docs(ui): fix off-by-one in pagination
+049395	2026-01-01T12:30:05	test(config): document error codes
