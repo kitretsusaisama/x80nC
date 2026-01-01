@@ -1,1 +1,1 @@
-049406	2026-01-01T15:14:53	perf(docs): guard against empty payload
+049407	2026-01-01T15:36:53	feat(core): stabilise ordering of results
