@@ -1,1 +1,1 @@
-049408	2026-01-01T15:38:03	chore(ui): extract shared serializer
+049409	2026-01-01T15:56:07	ci(docs): avoid double close
