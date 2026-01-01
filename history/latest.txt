@@ -1,1 +1,1 @@
-049411	2026-01-01T16:05:51	refactor(deps): align naming with spec
+049412	2026-01-01T16:30:51	fix(docs): collapse duplicate helpers
