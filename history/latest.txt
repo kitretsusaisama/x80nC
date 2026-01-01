@@ -1,1 +1,1 @@
-049405	2026-01-01T15:09:37	ci(store): verify checksum before write
+049406	2026-01-01T15:14:53	perf(docs): guard against empty payload

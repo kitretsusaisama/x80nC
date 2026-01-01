@@ -1,0 +1,3 @@
+2026-01-01T15:14:53 perf(docs)
+perf(docs): guard against empty payload
+synthetic commit 49406/60000
