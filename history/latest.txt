@@ -1,1 +1,1 @@
-049410	2026-01-01T15:56:52	feat(core): batch writes before flush
+049411	2026-01-01T16:05:51	refactor(deps): align naming with spec
