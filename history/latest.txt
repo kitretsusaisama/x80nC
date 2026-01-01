@@ -1,1 +1,1 @@
-049412	2026-01-01T16:30:51	fix(docs): collapse duplicate helpers
+049413	2026-01-01T16:45:44	ci(build): add retry backoff to client
