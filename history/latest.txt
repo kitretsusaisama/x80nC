@@ -1,1 +1,1 @@
-049401	2026-01-01T13:57:03	chore(config): simplify state machine
+049402	2026-01-01T14:20:51	perf(build): guard against empty payload
