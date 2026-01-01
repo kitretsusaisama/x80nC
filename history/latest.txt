@@ -1,1 +1,1 @@
-049398	2026-01-01T13:09:40	docs(docs): fix incorrect default
+049399	2026-01-01T13:22:52	perf(runtime): collapse duplicate helpers
