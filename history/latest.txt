@@ -1,1 +1,1 @@
-049417	2026-01-01T18:01:34	style(api): add schema version field
+049418	2026-01-01T18:10:44	style(cli): add integration fixture
