@@ -1,1 +1,1 @@
-049409	2026-01-01T15:56:07	ci(docs): avoid double close
+049410	2026-01-01T15:56:52	feat(core): batch writes before flush
