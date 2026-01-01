@@ -1,1 +1,1 @@
-049407	2026-01-01T15:36:53	feat(core): stabilise ordering of results
+049408	2026-01-01T15:38:03	chore(ui): extract shared serializer
