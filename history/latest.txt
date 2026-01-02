@@ -1,1 +1,1 @@
-049421	2026-01-01T19:06:52	style(runtime): extract shared serializer
+049422	2026-01-02T10:24:20	fix(build): surface parse errors early

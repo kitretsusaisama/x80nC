@@ -1,0 +1,3 @@
+2026-01-02T10:24:20 fix(build)
+fix(build): surface parse errors early
+synthetic commit 49422/60000
