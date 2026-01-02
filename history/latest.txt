@@ -1,1 +1,1 @@
-049425	2026-01-02T12:18:00	test(build): align naming with spec
+049426	2026-01-02T13:45:59	refactor(store): add regression test for parser
