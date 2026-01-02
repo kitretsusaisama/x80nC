@@ -1,1 +1,1 @@
-049434	2026-01-02T20:37:02	perf(store): reduce allocation in hot loop
+049435	2026-01-02T20:52:08	build(cli): fix off-by-one in pagination
