@@ -1,1 +1,1 @@
-049436	2026-01-02T21:46:14	test(runtime): add timeout to outbound call
+049437	2026-01-02T22:24:03	style(core): fix race in init order
