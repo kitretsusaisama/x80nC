@@ -1,1 +1,1 @@
-049423	2026-01-02T11:49:55	feat(ui): split loader from parser
+049424	2026-01-02T12:10:44	build(cli): bound queue growth
