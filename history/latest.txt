@@ -1,1 +1,1 @@
-049442	2026-01-03T13:55:00	build(config): batch writes before flush
+049443	2026-01-03T15:28:33	ci(store): add compat shim
