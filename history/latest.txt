@@ -1,1 +1,1 @@
-049441	2026-01-03T12:30:41	test(runtime): fix race in init order
+049442	2026-01-03T13:55:00	build(config): batch writes before flush
