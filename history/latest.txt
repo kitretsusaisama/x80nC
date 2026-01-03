@@ -1,1 +1,1 @@
-049445	2026-01-03T17:58:13	docs(store): extract shared serializer
+049446	2026-01-03T18:43:41	style(api): fix race in init order
