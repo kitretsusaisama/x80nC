@@ -1,1 +1,1 @@
-049444	2026-01-03T17:42:27	docs(core): add compat shim
+049445	2026-01-03T17:58:13	docs(store): extract shared serializer
