@@ -1,1 +1,1 @@
-049438	2026-01-02T22:58:39	refactor(ui): document migration steps
+049439	2026-01-03T10:38:07	docs(deps): make shutdown idempotent
