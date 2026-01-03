@@ -1,1 +1,1 @@
-049440	2026-01-03T11:11:59	perf(store): add bench for sort path
+049441	2026-01-03T12:30:41	test(runtime): fix race in init order
