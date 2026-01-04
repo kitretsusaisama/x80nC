@@ -1,1 +1,1 @@
-049501	2026-01-04T21:45:46	perf(runtime): stabilise ordering of results
+049502	2026-01-04T21:59:05	fix(deps): reduce allocation in hot loop
