@@ -1,0 +1,3 @@
+2026-01-04T13:30:40 fix(store)
+fix(store): extract shared serializer
+synthetic commit 49449/60000
