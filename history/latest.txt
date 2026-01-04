@@ -1,1 +1,1 @@
-049475	2026-01-04T17:54:04	docs(core): make shutdown idempotent
+049476	2026-01-04T18:10:27	fix(deps): shorten critical section
