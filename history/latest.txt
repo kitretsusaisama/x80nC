@@ -1,1 +1,1 @@
-049487	2026-01-04T19:33:09	test(store): make shutdown idempotent
+049488	2026-01-04T19:38:19	docs(core): cache resolved config
