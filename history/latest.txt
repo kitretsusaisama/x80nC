@@ -1,1 +1,1 @@
-049450	2026-01-04T13:44:59	perf(docs): make shutdown idempotent
+049451	2026-01-04T13:52:43	chore(build): document migration steps
