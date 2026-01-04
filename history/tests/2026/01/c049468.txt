@@ -1,0 +1,3 @@
+2026-01-04T16:38:32 test(api)
+test(api): avoid double close
+synthetic commit 49468/60000
