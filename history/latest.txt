@@ -1,1 +1,1 @@
-049461	2026-01-04T15:17:48	style(runtime): pin dependency range
+049462	2026-01-04T15:25:24	refactor(build): add compat shim
