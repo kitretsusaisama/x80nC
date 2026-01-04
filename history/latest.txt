@@ -1,1 +1,1 @@
-049499	2026-01-04T21:18:34	ci(cli): split loader from parser
+049500	2026-01-04T21:27:43	style(runtime): document migration steps
