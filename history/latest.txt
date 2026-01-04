@@ -1,1 +1,1 @@
-049483	2026-01-04T19:02:45	test(build): add integration fixture
+049484	2026-01-04T19:05:05	ci(build): verify checksum before write
