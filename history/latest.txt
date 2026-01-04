@@ -1,1 +1,1 @@
-049447	2026-01-04T13:12:50	docs(core): add guard for stale cursor
+049448	2026-01-04T13:27:47	test(docs): remove dead branch
