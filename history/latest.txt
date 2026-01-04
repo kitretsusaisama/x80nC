@@ -1,1 +1,1 @@
-049478	2026-01-04T18:34:19	test(build): replace magic number with constant
+049479	2026-01-04T18:36:14	perf(core): surface parse errors early
