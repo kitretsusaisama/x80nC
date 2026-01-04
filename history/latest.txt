@@ -1,1 +1,1 @@
-049473	2026-01-04T17:37:45	test(docs): add compat shim
+049474	2026-01-04T17:47:15	refactor(docs): batch writes before flush
