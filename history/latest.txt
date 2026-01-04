@@ -1,1 +1,1 @@
-049477	2026-01-04T18:16:49	test(api): tighten input validation
+049478	2026-01-04T18:34:19	test(build): replace magic number with constant
