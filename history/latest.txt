@@ -1,1 +1,1 @@
-049481	2026-01-04T18:44:33	ci(build): document error codes
+049482	2026-01-04T18:58:04	fix(config): split loader from parser
