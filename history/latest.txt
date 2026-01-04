@@ -1,1 +1,1 @@
-049472	2026-01-04T17:37:00	docs(docs): add guard for stale cursor
+049473	2026-01-04T17:37:45	test(docs): add compat shim
