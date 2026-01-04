@@ -1,1 +1,1 @@
-049474	2026-01-04T17:47:15	refactor(docs): batch writes before flush
+049475	2026-01-04T17:54:04	docs(core): make shutdown idempotent
