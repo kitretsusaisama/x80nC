@@ -1,1 +1,1 @@
-049449	2026-01-04T13:30:40	fix(store): extract shared serializer
+049450	2026-01-04T13:44:59	perf(docs): make shutdown idempotent
