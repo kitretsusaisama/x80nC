@@ -1,1 +1,1 @@
-049459	2026-01-04T14:50:52	style(store): add compat shim
+049460	2026-01-04T15:02:03	test(core): remove dead branch
