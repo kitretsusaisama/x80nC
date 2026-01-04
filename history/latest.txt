@@ -1,1 +1,1 @@
-049504	2026-01-04T22:16:04	refactor(config): fix incorrect default
+049505	2026-01-04T22:31:09	test(config): add compat shim
