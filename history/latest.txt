@@ -1,1 +1,1 @@
-049489	2026-01-04T19:56:36	ci(docs): drop deprecated option alias
+049490	2026-01-04T20:00:34	ci(runtime): collapse duplicate helpers
