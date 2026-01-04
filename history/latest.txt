@@ -1,1 +1,1 @@
-049465	2026-01-04T16:02:09	refactor(deps): pin dependency range
+049466	2026-01-04T16:07:59	chore(runtime): add structured log fields

@@ -1,0 +1,3 @@
+2026-01-04T16:07:59 chore(runtime)
+chore(runtime): add structured log fields
+synthetic commit 49466/60000
