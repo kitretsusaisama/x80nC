@@ -1,1 +1,1 @@
-049452	2026-01-04T14:10:09	perf(cli): extract shared serializer
+049453	2026-01-04T14:12:17	style(config): normalise unicode input
