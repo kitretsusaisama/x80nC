@@ -1,1 +1,1 @@
-049498	2026-01-04T21:09:37	docs(build): pin dependency range
+049499	2026-01-04T21:18:34	ci(cli): split loader from parser
