@@ -1,1 +1,1 @@
-049490	2026-01-04T20:00:34	ci(runtime): collapse duplicate helpers
+049491	2026-01-04T20:02:11	fix(cli): move constants to module
