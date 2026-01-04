@@ -1,1 +1,1 @@
-049455	2026-01-04T14:23:11	ci(config): stabilise ordering of results
+049456	2026-01-04T14:25:53	style(store): simplify state machine
