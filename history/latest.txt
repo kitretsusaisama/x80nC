@@ -1,1 +1,1 @@
-049503	2026-01-04T22:03:38	refactor(runtime): fix race in init order
+049504	2026-01-04T22:16:04	refactor(config): fix incorrect default
