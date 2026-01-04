@@ -1,1 +1,1 @@
-049494	2026-01-04T20:25:51	test(core): add retry backoff to client
+049495	2026-01-04T20:35:26	perf(cli): add regression test for parser
