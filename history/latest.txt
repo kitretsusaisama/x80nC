@@ -1,1 +1,1 @@
-049458	2026-01-04T14:45:57	ci(store): avoid double close
+049459	2026-01-04T14:50:52	style(store): add compat shim
