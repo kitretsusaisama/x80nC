@@ -1,1 +1,1 @@
-049486	2026-01-04T19:16:58	refactor(cli): replace magic number with constant
+049487	2026-01-04T19:33:09	test(store): make shutdown idempotent
