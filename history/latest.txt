@@ -1,1 +1,1 @@
-049493	2026-01-04T20:15:14	perf(deps): add integration fixture
+049494	2026-01-04T20:25:51	test(core): add retry backoff to client
