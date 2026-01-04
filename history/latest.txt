@@ -1,1 +1,1 @@
-049456	2026-01-04T14:25:53	style(store): simplify state machine
+049457	2026-01-04T14:43:42	feat(deps): cache resolved config
