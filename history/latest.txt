@@ -1,1 +1,1 @@
-049451	2026-01-04T13:52:43	chore(build): document migration steps
+049452	2026-01-04T14:10:09	perf(cli): extract shared serializer
