@@ -1,1 +1,1 @@
-049511	2026-01-05T20:11:10	build(ui): normalise unicode input
+049512	2026-01-05T21:40:57	test(config): fix race in init order
