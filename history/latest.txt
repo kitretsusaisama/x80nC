@@ -1,1 +1,1 @@
-049509	2026-01-05T16:01:20	perf(cli): batch writes before flush
+049510	2026-01-05T17:44:57	refactor(core): fix off-by-one in pagination
