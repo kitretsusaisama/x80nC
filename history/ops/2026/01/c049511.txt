@@ -1,0 +1,3 @@
+2026-01-05T20:11:10 build(ui)
+build(ui): normalise unicode input
+synthetic commit 49511/60000

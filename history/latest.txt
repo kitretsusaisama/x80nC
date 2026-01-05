@@ -1,1 +1,1 @@
-049510	2026-01-05T17:44:57	refactor(core): fix off-by-one in pagination
+049511	2026-01-05T20:11:10	build(ui): normalise unicode input
