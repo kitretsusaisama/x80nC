@@ -1,1 +1,1 @@
-049552	2026-01-06T20:10:39	fix(cli): stabilise ordering of results
+049553	2026-01-06T20:27:18	perf(deps): add regression test for parser
