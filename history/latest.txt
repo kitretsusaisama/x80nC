@@ -1,1 +1,1 @@
-049521	2026-01-06T13:52:21	test(deps): fix race in init order
+049522	2026-01-06T14:02:12	fix(runtime): fix race in init order
