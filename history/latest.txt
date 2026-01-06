@@ -1,1 +1,1 @@
-049531	2026-01-06T16:01:46	build(core): add integration fixture
+049532	2026-01-06T16:07:59	refactor(cli): simplify state machine
