@@ -1,1 +1,1 @@
-049519	2026-01-06T13:41:07	docs(cli): shorten critical section
+049520	2026-01-06T13:47:08	build(build): split loader from parser
