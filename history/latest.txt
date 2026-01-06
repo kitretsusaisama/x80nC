@@ -1,1 +1,1 @@
-049516	2026-01-06T12:35:21	refactor(docs): extract shared serializer
+049517	2026-01-06T12:54:27	perf(deps): reduce allocation in hot loop
