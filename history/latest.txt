@@ -1,1 +1,1 @@
-049544	2026-01-06T18:39:04	docs(docs): fix off-by-one in pagination
+049545	2026-01-06T18:53:02	test(core): make shutdown idempotent
