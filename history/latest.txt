@@ -1,1 +1,1 @@
-049545	2026-01-06T18:53:02	test(core): make shutdown idempotent
+049546	2026-01-06T19:10:36	style(runtime): verify checksum before write
