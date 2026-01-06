@@ -1,1 +1,1 @@
-049538	2026-01-06T17:18:43	fix(docs): reduce allocation in hot loop
+049539	2026-01-06T17:40:59	fix(deps): reduce allocation in hot loop
