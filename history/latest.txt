@@ -1,1 +1,1 @@
-049525	2026-01-06T14:37:43	build(ui): add regression test for parser
+049526	2026-01-06T14:45:05	style(ui): tighten input validation
