@@ -1,1 +1,1 @@
-049515	2026-01-06T12:20:58	feat(api): split loader from parser
+049516	2026-01-06T12:35:21	refactor(docs): extract shared serializer
