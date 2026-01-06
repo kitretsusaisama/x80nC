@@ -1,1 +1,1 @@
-049528	2026-01-06T15:21:48	test(cli): add regression test for parser
+049529	2026-01-06T15:36:38	perf(api): avoid double close
