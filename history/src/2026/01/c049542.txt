@@ -1,0 +1,3 @@
+2026-01-06T18:21:35 refactor(core)
+refactor(core): batch writes before flush
+synthetic commit 49542/60000

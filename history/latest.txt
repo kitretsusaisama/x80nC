@@ -1,1 +1,1 @@
-049541	2026-01-06T18:04:22	fix(ui): batch writes before flush
+049542	2026-01-06T18:21:35	refactor(core): batch writes before flush
