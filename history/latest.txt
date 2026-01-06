@@ -1,1 +1,1 @@
-049539	2026-01-06T17:40:59	fix(deps): reduce allocation in hot loop
+049540	2026-01-06T17:59:23	fix(core): make shutdown idempotent
