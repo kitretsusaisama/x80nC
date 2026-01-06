@@ -1,1 +1,1 @@
-049524	2026-01-06T14:30:47	chore(build): split loader from parser
+049525	2026-01-06T14:37:43	build(ui): add regression test for parser
