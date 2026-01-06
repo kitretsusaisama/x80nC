@@ -1,1 +1,1 @@
-049551	2026-01-06T19:57:43	build(core): add integration fixture
+049552	2026-01-06T20:10:39	fix(cli): stabilise ordering of results
