@@ -1,1 +1,1 @@
-049512	2026-01-05T21:40:57	test(config): fix race in init order
+049513	2026-01-06T11:47:37	build(cli): stabilise ordering of results
