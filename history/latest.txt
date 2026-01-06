@@ -1,1 +1,1 @@
-049537	2026-01-06T17:00:29	ci(store): cache resolved config
+049538	2026-01-06T17:18:43	fix(docs): reduce allocation in hot loop
