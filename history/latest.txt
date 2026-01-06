@@ -1,1 +1,1 @@
-049527	2026-01-06T15:00:35	ci(ui): add integration fixture
+049528	2026-01-06T15:21:48	test(cli): add regression test for parser
