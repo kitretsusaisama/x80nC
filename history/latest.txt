@@ -1,1 +1,1 @@
-049529	2026-01-06T15:36:38	perf(api): avoid double close
+049530	2026-01-06T15:52:26	docs(core): move constants to module
