@@ -1,1 +1,1 @@
-049517	2026-01-06T12:54:27	perf(deps): reduce allocation in hot loop
+049518	2026-01-06T13:17:46	refactor(build): tighten input validation
