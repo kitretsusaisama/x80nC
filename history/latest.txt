@@ -1,1 +1,1 @@
-049534	2026-01-06T16:28:02	fix(runtime): tighten input validation
+049535	2026-01-06T16:38:37	style(api): make shutdown idempotent
