@@ -1,1 +1,1 @@
-049568	2026-01-07T19:11:25	refactor(deps): add integration fixture
+049569	2026-01-07T20:07:45	ci(ui): collapse duplicate helpers
