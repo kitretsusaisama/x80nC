@@ -1,1 +1,1 @@
-049561	2026-01-07T13:46:31	test(config): collapse duplicate helpers
+049562	2026-01-07T14:55:10	perf(deps): add compat shim
