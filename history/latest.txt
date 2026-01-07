@@ -1,1 +1,1 @@
-049565	2026-01-07T17:32:33	style(build): pin dependency range
+049566	2026-01-07T17:46:15	test(config): add structured log fields
