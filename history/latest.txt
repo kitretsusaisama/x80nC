@@ -1,1 +1,1 @@
-049554	2026-01-06T20:45:22	style(runtime): add timeout to outbound call
+049555	2026-01-07T10:12:20	style(cli): tighten input validation
