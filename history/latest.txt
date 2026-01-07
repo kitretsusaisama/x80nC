@@ -1,1 +1,1 @@
-049555	2026-01-07T10:12:20	style(cli): tighten input validation
+049556	2026-01-07T11:14:19	ci(store): add guard for stale cursor
