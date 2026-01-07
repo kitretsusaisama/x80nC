@@ -1,1 +1,1 @@
-049560	2026-01-07T12:49:49	build(runtime): fix off-by-one in pagination
+049561	2026-01-07T13:46:31	test(config): collapse duplicate helpers
