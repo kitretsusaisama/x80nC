@@ -1,1 +1,1 @@
-049558	2026-01-07T11:23:42	docs(core): make shutdown idempotent
+049559	2026-01-07T12:11:51	fix(cli): split loader from parser
