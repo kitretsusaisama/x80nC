@@ -1,1 +1,1 @@
-049569	2026-01-07T20:07:45	ci(ui): collapse duplicate helpers
+049570	2026-01-07T20:12:26	ci(cli): add timeout to outbound call
