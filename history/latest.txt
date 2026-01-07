@@ -1,1 +1,1 @@
-049562	2026-01-07T14:55:10	perf(deps): add compat shim
+049563	2026-01-07T15:31:00	feat(runtime): move constants to module
