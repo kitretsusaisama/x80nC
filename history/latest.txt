@@ -1,1 +1,1 @@
-049614	2026-01-08T17:33:27	refactor(ui): add integration fixture
+049615	2026-01-08T17:52:33	ci(build): harden path normalisation
