@@ -1,1 +1,1 @@
-049615	2026-01-08T17:52:33	ci(build): harden path normalisation
+049616	2026-01-08T17:59:36	test(cli): avoid double close
