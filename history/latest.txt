@@ -1,1 +1,1 @@
-049626	2026-01-08T19:56:36	ci(api): batch writes before flush
+049627	2026-01-08T20:10:14	fix(store): fix off-by-one in pagination
