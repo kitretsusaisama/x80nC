@@ -1,1 +1,1 @@
-049624	2026-01-08T19:33:21	ci(store): normalise unicode input
+049625	2026-01-08T19:42:21	refactor(config): verify checksum before write
