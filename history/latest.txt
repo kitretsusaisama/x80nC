@@ -1,1 +1,1 @@
-049587	2026-01-08T12:51:21	perf(api): clean up unused imports
+049588	2026-01-08T12:56:31	chore(cli): add compat shim
