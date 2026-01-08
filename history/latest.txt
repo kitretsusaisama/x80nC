@@ -1,1 +1,1 @@
-049576	2026-01-08T11:03:11	refactor(config): batch writes before flush
+049577	2026-01-08T11:20:38	fix(store): move constants to module
