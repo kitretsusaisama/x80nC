@@ -1,1 +1,1 @@
-049605	2026-01-08T16:04:58	refactor(deps): move constants to module
+049606	2026-01-08T16:09:55	refactor(docs): tighten input validation
