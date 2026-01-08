@@ -1,1 +1,1 @@
-049600	2026-01-08T15:16:48	perf(cli): shorten critical section
+049601	2026-01-08T15:26:09	build(api): fix race in init order
