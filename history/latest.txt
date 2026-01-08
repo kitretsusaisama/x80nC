@@ -1,1 +1,1 @@
-049588	2026-01-08T12:56:31	chore(cli): add compat shim
+049589	2026-01-08T13:05:54	style(config): make shutdown idempotent
