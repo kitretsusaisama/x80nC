@@ -1,1 +1,1 @@
-049603	2026-01-08T15:40:04	feat(ui): tighten input validation
+049604	2026-01-08T15:57:42	refactor(build): extract shared serializer
