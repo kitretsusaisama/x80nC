@@ -1,1 +1,1 @@
-049617	2026-01-08T18:01:54	fix(runtime): reduce allocation in hot loop
+049618	2026-01-08T18:18:58	refactor(deps): add regression test for parser
