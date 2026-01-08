@@ -1,1 +1,1 @@
-049580	2026-01-08T11:45:49	docs(docs): bound queue growth
+049581	2026-01-08T11:55:01	perf(core): remove dead branch
