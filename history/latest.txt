@@ -1,1 +1,1 @@
-049623	2026-01-08T19:12:16	test(docs): make shutdown idempotent
+049624	2026-01-08T19:33:21	ci(store): normalise unicode input
