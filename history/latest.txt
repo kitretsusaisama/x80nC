@@ -1,1 +1,1 @@
-049602	2026-01-08T15:38:20	build(deps): fix off-by-one in pagination
+049603	2026-01-08T15:40:04	feat(ui): tighten input validation
