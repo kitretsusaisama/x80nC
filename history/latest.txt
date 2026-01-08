@@ -1,1 +1,1 @@
-049607	2026-01-08T16:15:32	style(api): harden path normalisation
+049608	2026-01-08T16:18:33	style(store): verify checksum before write
