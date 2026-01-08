@@ -1,1 +1,1 @@
-049598	2026-01-08T14:52:01	feat(store): add timeout to outbound call
+049599	2026-01-08T15:04:14	chore(ui): make shutdown idempotent
