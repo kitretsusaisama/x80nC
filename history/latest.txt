@@ -1,1 +1,1 @@
-049616	2026-01-08T17:59:36	test(cli): avoid double close
+049617	2026-01-08T18:01:54	fix(runtime): reduce allocation in hot loop
