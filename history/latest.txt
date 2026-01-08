@@ -1,1 +1,1 @@
-049575	2026-01-08T10:54:34	refactor(build): move constants to module
+049576	2026-01-08T11:03:11	refactor(config): batch writes before flush
