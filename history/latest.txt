@@ -1,1 +1,1 @@
-049591	2026-01-08T13:23:01	build(docs): add structured log fields
+049592	2026-01-08T13:39:38	refactor(build): fix off-by-one in pagination
