@@ -1,1 +1,1 @@
-049639	2026-01-09T12:35:20	perf(cli): extract shared serializer
+049640	2026-01-09T12:56:19	build(api): add retry backoff to client
