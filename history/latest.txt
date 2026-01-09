@@ -1,1 +1,1 @@
-049638	2026-01-09T12:06:24	build(store): cache resolved config
+049639	2026-01-09T12:35:20	perf(cli): extract shared serializer
