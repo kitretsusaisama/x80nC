@@ -1,1 +1,1 @@
-049644	2026-01-09T13:52:39	ci(build): add compat shim
+049645	2026-01-09T14:28:46	refactor(core): cache resolved config

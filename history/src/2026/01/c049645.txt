@@ -1,0 +1,3 @@
+2026-01-09T14:28:46 refactor(core)
+refactor(core): cache resolved config
+synthetic commit 49645/60000
