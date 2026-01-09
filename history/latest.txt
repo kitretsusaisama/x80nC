@@ -1,1 +1,1 @@
-049654	2026-01-09T17:38:15	ci(deps): split loader from parser
+049655	2026-01-09T18:10:04	ci(store): verify checksum before write
