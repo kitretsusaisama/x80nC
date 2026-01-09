@@ -1,1 +1,1 @@
-049655	2026-01-09T18:10:04	ci(store): verify checksum before write
+049656	2026-01-09T18:11:16	build(core): simplify state machine
