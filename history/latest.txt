@@ -1,1 +1,1 @@
-049647	2026-01-09T15:33:56	style(store): extract shared serializer
+049648	2026-01-09T15:37:48	test(docs): drop deprecated option alias
