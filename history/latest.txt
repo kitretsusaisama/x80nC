@@ -1,1 +1,1 @@
-049632	2026-01-09T10:17:06	feat(deps): add retry backoff to client
+049633	2026-01-09T10:24:58	chore(deps): document migration steps
