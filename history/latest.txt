@@ -1,1 +1,1 @@
-049635	2026-01-09T10:57:02	chore(core): clean up unused imports
+049636	2026-01-09T11:24:29	perf(build): add compat shim
