@@ -1,1 +1,1 @@
-049633	2026-01-09T10:24:58	chore(deps): document migration steps
+049634	2026-01-09T10:50:23	test(api): surface parse errors early
