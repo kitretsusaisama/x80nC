@@ -1,1 +1,1 @@
-049641	2026-01-09T13:07:26	build(runtime): avoid double close
+049642	2026-01-09T13:12:20	style(cli): add schema version field
