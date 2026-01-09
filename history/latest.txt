@@ -1,1 +1,1 @@
-049642	2026-01-09T13:12:20	style(cli): add schema version field
+049643	2026-01-09T13:34:41	refactor(docs): harden path normalisation
