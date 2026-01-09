@@ -1,1 +1,1 @@
-049629	2026-01-09T09:38:26	feat(deps): reduce allocation in hot loop
+049630	2026-01-09T09:43:34	build(core): replace magic number with constant
