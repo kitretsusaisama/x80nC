@@ -1,1 +1,1 @@
-049660	2026-01-09T19:45:51	style(core): drop deprecated option alias
+049661	2026-01-09T20:11:35	build(build): batch writes before flush
