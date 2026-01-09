@@ -1,1 +1,1 @@
-049646	2026-01-09T15:02:55	docs(cli): replace magic number with constant
+049647	2026-01-09T15:33:56	style(store): extract shared serializer
