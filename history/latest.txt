@@ -1,1 +1,1 @@
-049652	2026-01-09T17:13:46	test(ui): pin dependency range
+049653	2026-01-09T17:27:32	style(cli): batch writes before flush
