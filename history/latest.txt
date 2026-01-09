@@ -1,1 +1,1 @@
-049631	2026-01-09T09:44:41	ci(ui): surface parse errors early
+049632	2026-01-09T10:17:06	feat(deps): add retry backoff to client
