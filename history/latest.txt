@@ -1,1 +1,1 @@
-049651	2026-01-09T16:44:32	chore(deps): fix incorrect default
+049652	2026-01-09T17:13:46	test(ui): pin dependency range
