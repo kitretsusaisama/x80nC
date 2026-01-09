@@ -1,1 +1,1 @@
-049628	2026-01-08T20:29:35	chore(api): normalise unicode input
+049629	2026-01-09T09:38:26	feat(deps): reduce allocation in hot loop
