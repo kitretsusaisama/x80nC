@@ -1,0 +1,3 @@
+2026-01-09T18:47:52 build(config)
+build(config): extract shared serializer
+synthetic commit 49657/60000

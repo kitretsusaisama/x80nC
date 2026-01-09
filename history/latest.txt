@@ -1,1 +1,1 @@
-049656	2026-01-09T18:11:16	build(core): simplify state machine
+049657	2026-01-09T18:47:52	build(config): extract shared serializer
