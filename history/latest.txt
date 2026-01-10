@@ -1,1 +1,1 @@
-049670	2026-01-10T11:23:21	test(core): fix incorrect default
+049671	2026-01-10T11:48:30	ci(core): drop deprecated option alias
