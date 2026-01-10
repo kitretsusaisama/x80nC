@@ -1,1 +1,1 @@
-049687	2026-01-10T17:28:57	chore(docs): bound queue growth
+049688	2026-01-10T17:44:50	ci(docs): extract shared serializer
