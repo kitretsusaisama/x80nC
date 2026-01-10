@@ -1,1 +1,1 @@
-049667	2026-01-10T10:11:38	style(runtime): shorten critical section
+049668	2026-01-10T10:32:19	feat(core): drop deprecated option alias
