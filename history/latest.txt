@@ -1,1 +1,1 @@
-049679	2026-01-10T14:47:41	refactor(config): add integration fixture
+049680	2026-01-10T15:00:00	ci(docs): add timeout to outbound call
