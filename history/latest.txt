@@ -1,1 +1,1 @@
-049673	2026-01-10T12:59:40	test(core): add integration fixture
+049674	2026-01-10T13:22:42	build(config): guard against empty payload
