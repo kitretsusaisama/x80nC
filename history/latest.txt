@@ -1,1 +1,1 @@
-049688	2026-01-10T17:44:50	ci(docs): extract shared serializer
+049689	2026-01-10T17:56:27	docs(config): reduce allocation in hot loop
