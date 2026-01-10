@@ -1,1 +1,1 @@
-049682	2026-01-10T16:02:46	test(deps): avoid double close
+049683	2026-01-10T16:07:53	style(ui): stabilise ordering of results
