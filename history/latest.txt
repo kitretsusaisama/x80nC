@@ -1,1 +1,1 @@
-049669	2026-01-10T11:03:53	refactor(api): align naming with spec
+049670	2026-01-10T11:23:21	test(core): fix incorrect default
