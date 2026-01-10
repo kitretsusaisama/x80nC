@@ -1,1 +1,1 @@
-049675	2026-01-10T13:40:48	refactor(store): add regression test for parser
+049676	2026-01-10T14:20:44	fix(store): surface parse errors early
