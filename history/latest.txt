@@ -1,1 +1,1 @@
-049671	2026-01-10T11:48:30	ci(core): drop deprecated option alias
+049672	2026-01-10T12:26:18	docs(deps): verify checksum before write
