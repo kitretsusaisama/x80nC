@@ -1,1 +1,1 @@
-049735	2026-01-11T15:43:58	ci(api): pin dependency range
+049736	2026-01-11T15:50:18	feat(core): replace magic number with constant
