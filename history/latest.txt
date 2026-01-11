@@ -1,1 +1,1 @@
-049737	2026-01-11T15:52:57	feat(runtime): drop deprecated option alias
+049738	2026-01-11T15:58:49	test(cli): align naming with spec
