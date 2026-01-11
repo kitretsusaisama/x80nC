@@ -1,1 +1,1 @@
-049698	2026-01-11T11:07:12	docs(runtime): drop deprecated option alias
+049699	2026-01-11T11:17:02	test(runtime): make shutdown idempotent
