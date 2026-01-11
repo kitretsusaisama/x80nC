@@ -1,1 +1,1 @@
-049736	2026-01-11T15:50:18	feat(core): replace magic number with constant
+049737	2026-01-11T15:52:57	feat(runtime): drop deprecated option alias
