@@ -1,1 +1,1 @@
-049728	2026-01-11T14:51:20	feat(runtime): fix race in init order
+049729	2026-01-11T15:00:37	refactor(core): add guard for stale cursor
