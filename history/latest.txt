@@ -1,1 +1,1 @@
-049720	2026-01-11T13:32:09	perf(runtime): add schema version field
+049721	2026-01-11T13:40:38	fix(docs): fix incorrect default
