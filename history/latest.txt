@@ -1,1 +1,1 @@
-049707	2026-01-11T12:04:25	refactor(config): remove dead branch
+049708	2026-01-11T12:16:17	perf(cli): fix incorrect default
