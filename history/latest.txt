@@ -1,1 +1,1 @@
-049742	2026-01-11T16:34:20	chore(store): add integration fixture
+049743	2026-01-11T16:36:24	refactor(cli): extract shared serializer
