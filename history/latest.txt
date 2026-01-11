@@ -1,1 +1,1 @@
-049689	2026-01-10T17:56:27	docs(config): reduce allocation in hot loop
+049690	2026-01-11T10:05:41	build(api): bound queue growth
