@@ -1,1 +1,1 @@
-049759	2026-01-11T18:43:51	style(runtime): add schema version field
+049760	2026-01-11T18:50:57	docs(deps): verify checksum before write
