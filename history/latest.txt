@@ -1,1 +1,1 @@
-049725	2026-01-11T14:22:45	chore(api): add bench for sort path
+049726	2026-01-11T14:32:33	feat(cli): batch writes before flush
