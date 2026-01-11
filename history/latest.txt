@@ -1,1 +1,1 @@
-049714	2026-01-11T12:55:49	perf(deps): stabilise ordering of results
+049715	2026-01-11T12:59:19	fix(deps): normalise unicode input
