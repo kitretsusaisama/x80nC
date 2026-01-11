@@ -1,1 +1,1 @@
-049739	2026-01-11T16:04:00	docs(api): reduce allocation in hot loop
+049740	2026-01-11T16:15:33	fix(api): avoid double close
