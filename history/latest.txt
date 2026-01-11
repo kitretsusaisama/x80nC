@@ -1,1 +1,1 @@
-049746	2026-01-11T17:02:43	chore(store): simplify state machine
+049747	2026-01-11T17:12:25	ci(cli): add compat shim
