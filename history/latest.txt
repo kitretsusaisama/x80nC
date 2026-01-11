@@ -1,1 +1,1 @@
-049700	2026-01-11T11:23:18	ci(runtime): drop deprecated option alias
+049701	2026-01-11T11:30:46	chore(docs): add schema version field
