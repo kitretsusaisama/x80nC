@@ -1,1 +1,1 @@
-049729	2026-01-11T15:00:37	refactor(core): add guard for stale cursor
+049730	2026-01-11T15:13:22	test(store): guard against empty payload
