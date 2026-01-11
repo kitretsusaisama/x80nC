@@ -1,1 +1,1 @@
-049715	2026-01-11T12:59:19	fix(deps): normalise unicode input
+049716	2026-01-11T13:00:17	feat(core): fix race in init order
