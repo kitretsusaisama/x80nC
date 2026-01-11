@@ -1,1 +1,1 @@
-049697	2026-01-11T11:06:16	chore(build): avoid double close
+049698	2026-01-11T11:07:12	docs(runtime): drop deprecated option alias
