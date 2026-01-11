@@ -1,1 +1,1 @@
-049744	2026-01-11T16:45:09	ci(cli): shorten critical section
+049745	2026-01-11T16:52:20	build(api): collapse duplicate helpers
