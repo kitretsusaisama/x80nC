@@ -1,1 +1,1 @@
-049740	2026-01-11T16:15:33	fix(api): avoid double close
+049741	2026-01-11T16:28:13	style(api): fix off-by-one in pagination

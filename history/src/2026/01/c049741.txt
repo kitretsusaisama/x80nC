@@ -1,0 +1,3 @@
+2026-01-11T16:28:13 style(api)
+style(api): fix off-by-one in pagination
+synthetic commit 49741/60000
