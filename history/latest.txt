@@ -1,1 +1,1 @@
-049732	2026-01-11T15:30:39	chore(ui): normalise unicode input
+049733	2026-01-11T15:32:47	chore(core): fix incorrect default
