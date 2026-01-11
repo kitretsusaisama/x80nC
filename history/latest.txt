@@ -1,1 +1,1 @@
-049738	2026-01-11T15:58:49	test(cli): align naming with spec
+049739	2026-01-11T16:04:00	docs(api): reduce allocation in hot loop
