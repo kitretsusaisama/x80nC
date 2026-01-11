@@ -1,1 +1,1 @@
-049726	2026-01-11T14:32:33	feat(cli): batch writes before flush
+049727	2026-01-11T14:40:29	style(docs): fix off-by-one in pagination
