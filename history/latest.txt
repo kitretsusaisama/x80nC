@@ -1,1 +1,1 @@
-049692	2026-01-11T10:24:20	style(store): drop deprecated option alias
+049693	2026-01-11T10:28:01	test(deps): add integration fixture
