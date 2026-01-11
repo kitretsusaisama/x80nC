@@ -1,1 +1,1 @@
-049745	2026-01-11T16:52:20	build(api): collapse duplicate helpers
+049746	2026-01-11T17:02:43	chore(store): simplify state machine
