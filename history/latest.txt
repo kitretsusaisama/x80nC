@@ -1,1 +1,1 @@
-049696	2026-01-11T10:59:20	style(cli): surface parse errors early
+049697	2026-01-11T11:06:16	chore(build): avoid double close
