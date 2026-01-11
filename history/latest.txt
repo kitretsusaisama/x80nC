@@ -1,1 +1,1 @@
-049709	2026-01-11T12:17:14	chore(cli): drop deprecated option alias
+049710	2026-01-11T12:25:07	chore(cli): move constants to module
