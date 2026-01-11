@@ -1,0 +1,3 @@
+2026-01-11T18:39:58 feat(config)
+feat(config): fix off-by-one in pagination
+synthetic commit 49758/60000

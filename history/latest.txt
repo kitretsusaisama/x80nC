@@ -1,1 +1,1 @@
-049757	2026-01-11T18:29:55	style(cli): add missing null check
+049758	2026-01-11T18:39:58	feat(config): fix off-by-one in pagination
