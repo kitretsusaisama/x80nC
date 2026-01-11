@@ -1,1 +1,1 @@
-049724	2026-01-11T14:09:22	build(config): pin dependency range
+049725	2026-01-11T14:22:45	chore(api): add bench for sort path
