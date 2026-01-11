@@ -1,1 +1,1 @@
-049727	2026-01-11T14:40:29	style(docs): fix off-by-one in pagination
+049728	2026-01-11T14:51:20	feat(runtime): fix race in init order
