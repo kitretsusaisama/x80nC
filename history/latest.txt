@@ -1,1 +1,1 @@
-049743	2026-01-11T16:36:24	refactor(cli): extract shared serializer
+049744	2026-01-11T16:45:09	ci(cli): shorten critical section
