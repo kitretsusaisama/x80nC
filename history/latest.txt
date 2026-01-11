@@ -1,1 +1,1 @@
-049731	2026-01-11T15:17:44	fix(store): harden path normalisation
+049732	2026-01-11T15:30:39	chore(ui): normalise unicode input
