@@ -1,1 +1,1 @@
-049695	2026-01-11T10:50:01	fix(api): add bench for sort path
+049696	2026-01-11T10:59:20	style(cli): surface parse errors early
