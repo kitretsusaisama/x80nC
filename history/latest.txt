@@ -1,1 +1,1 @@
-049705	2026-01-11T11:50:55	test(docs): add schema version field
+049706	2026-01-11T11:54:09	build(store): collapse duplicate helpers
