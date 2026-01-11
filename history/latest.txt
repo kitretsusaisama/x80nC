@@ -1,1 +1,1 @@
-049749	2026-01-11T17:27:02	ci(build): guard against empty payload
+049750	2026-01-11T17:41:11	feat(store): add guard for stale cursor
