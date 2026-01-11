@@ -1,1 +1,1 @@
-049716	2026-01-11T13:00:17	feat(core): fix race in init order
+049717	2026-01-11T13:06:34	ci(core): document error codes
