@@ -1,1 +1,1 @@
-049766	2026-01-12T19:23:41	test(cli): align naming with spec
+049767	2026-01-12T22:17:09	fix(cli): add timeout to outbound call
