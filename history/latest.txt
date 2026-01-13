@@ -1,1 +1,1 @@
-049771	2026-01-13T10:02:05	docs(deps): tighten input validation
+049772	2026-01-13T10:22:06	style(api): cache resolved config
