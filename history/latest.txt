@@ -1,1 +1,1 @@
-049773	2026-01-13T10:30:06	perf(runtime): pin dependency range
+049774	2026-01-13T10:36:20	ci(cli): add missing null check
