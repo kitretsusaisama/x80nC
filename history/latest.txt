@@ -1,1 +1,1 @@
-049796	2026-01-13T15:41:49	test(config): harden path normalisation
+049797	2026-01-13T15:51:32	fix(deps): add schema version field
