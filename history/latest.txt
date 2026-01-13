@@ -1,1 +1,1 @@
-049792	2026-01-13T14:26:30	fix(api): extract shared serializer
+049793	2026-01-13T14:38:38	refactor(docs): guard against empty payload
