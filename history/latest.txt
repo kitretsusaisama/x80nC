@@ -1,1 +1,1 @@
-049781	2026-01-13T11:57:01	docs(api): drop deprecated option alias
+049782	2026-01-13T12:19:06	perf(deps): normalise unicode input
