@@ -1,1 +1,1 @@
-049784	2026-01-13T12:48:09	test(docs): harden path normalisation
+049785	2026-01-13T13:06:36	style(store): verify checksum before write
