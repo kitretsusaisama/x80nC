@@ -1,1 +1,1 @@
-049807	2026-01-13T17:16:37	docs(ui): shorten critical section
+049808	2026-01-13T17:37:41	refactor(core): move constants to module
