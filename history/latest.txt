@@ -1,1 +1,1 @@
-049778	2026-01-13T11:16:33	build(api): batch writes before flush
+049779	2026-01-13T11:31:55	perf(store): add structured log fields
