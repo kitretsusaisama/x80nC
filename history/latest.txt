@@ -1,1 +1,1 @@
-049799	2026-01-13T16:09:25	style(cli): drop deprecated option alias
+049800	2026-01-13T16:18:58	refactor(config): add schema version field
