@@ -1,1 +1,1 @@
-049812	2026-01-13T17:53:29	ci(docs): replace magic number with constant
+049813	2026-01-13T18:13:45	feat(docs): avoid double close
