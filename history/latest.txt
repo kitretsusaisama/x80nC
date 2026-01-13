@@ -1,1 +1,1 @@
-049813	2026-01-13T18:13:45	feat(docs): avoid double close
+049814	2026-01-13T18:15:34	build(ui): guard against empty payload
