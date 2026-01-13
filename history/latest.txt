@@ -1,1 +1,1 @@
-049774	2026-01-13T10:36:20	ci(cli): add missing null check
+049775	2026-01-13T10:43:21	fix(runtime): stabilise ordering of results
