@@ -1,1 +1,1 @@
-049808	2026-01-13T17:37:41	refactor(core): move constants to module
+049809	2026-01-13T17:42:13	docs(config): normalise unicode input
