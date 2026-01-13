@@ -1,0 +1,3 @@
+2026-01-13T14:26:30 fix(api)
+fix(api): extract shared serializer
+synthetic commit 49792/60000

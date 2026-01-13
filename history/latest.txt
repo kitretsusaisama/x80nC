@@ -1,1 +1,1 @@
-049791	2026-01-13T14:07:34	chore(config): extract shared serializer
+049792	2026-01-13T14:26:30	fix(api): extract shared serializer
