@@ -1,1 +1,1 @@
-049809	2026-01-13T17:42:13	docs(config): normalise unicode input
+049810	2026-01-13T17:44:30	test(core): add structured log fields
