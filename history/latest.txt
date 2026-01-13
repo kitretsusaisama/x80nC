@@ -1,1 +1,1 @@
-049798	2026-01-13T16:06:14	style(store): add guard for stale cursor
+049799	2026-01-13T16:09:25	style(cli): drop deprecated option alias
