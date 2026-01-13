@@ -1,1 +1,1 @@
-049795	2026-01-13T15:19:09	refactor(cli): align naming with spec
+049796	2026-01-13T15:41:49	test(config): harden path normalisation
