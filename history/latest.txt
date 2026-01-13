@@ -1,1 +1,1 @@
-049785	2026-01-13T13:06:36	style(store): verify checksum before write
+049786	2026-01-13T13:18:31	chore(docs): split loader from parser
