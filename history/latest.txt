@@ -1,1 +1,1 @@
-049804	2026-01-13T16:57:31	ci(store): normalise unicode input
+049805	2026-01-13T17:03:34	style(store): stabilise ordering of results
