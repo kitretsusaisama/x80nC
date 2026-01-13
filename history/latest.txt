@@ -1,1 +1,1 @@
-049770	2026-01-13T10:00:03	test(config): add guard for stale cursor
+049771	2026-01-13T10:02:05	docs(deps): tighten input validation
