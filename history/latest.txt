@@ -1,1 +1,1 @@
-049769	2026-01-13T09:41:29	style(docs): harden path normalisation
+049770	2026-01-13T10:00:03	test(config): add guard for stale cursor
