@@ -1,1 +1,1 @@
-049800	2026-01-13T16:18:58	refactor(config): add schema version field
+049801	2026-01-13T16:26:41	docs(cli): split loader from parser
