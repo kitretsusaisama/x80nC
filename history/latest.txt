@@ -1,1 +1,1 @@
-049783	2026-01-13T12:39:08	style(cli): cache resolved config
+049784	2026-01-13T12:48:09	test(docs): harden path normalisation
