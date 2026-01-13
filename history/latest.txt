@@ -1,1 +1,1 @@
-049794	2026-01-13T14:59:34	style(config): extract shared serializer
+049795	2026-01-13T15:19:09	refactor(cli): align naming with spec
