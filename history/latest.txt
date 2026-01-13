@@ -1,1 +1,1 @@
-049790	2026-01-13T14:04:02	perf(core): add timeout to outbound call
+049791	2026-01-13T14:07:34	chore(config): extract shared serializer
