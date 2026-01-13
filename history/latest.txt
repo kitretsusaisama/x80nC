@@ -1,1 +1,1 @@
-049805	2026-01-13T17:03:34	style(store): stabilise ordering of results
+049806	2026-01-13T17:11:27	refactor(ui): split loader from parser
