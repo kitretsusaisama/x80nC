@@ -1,1 +1,1 @@
-049777	2026-01-13T11:06:32	style(deps): stabilise ordering of results
+049778	2026-01-13T11:16:33	build(api): batch writes before flush
