@@ -1,0 +1,3 @@
+2026-01-13T14:04:02 perf(core)
+perf(core): add timeout to outbound call
+synthetic commit 49790/60000
