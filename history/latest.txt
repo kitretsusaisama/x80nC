@@ -1,1 +1,1 @@
-049815	2026-01-13T18:22:54	refactor(store): align naming with spec
+049816	2026-01-13T18:44:51	fix(cli): add integration fixture
