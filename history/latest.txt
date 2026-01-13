@@ -1,1 +1,1 @@
-049793	2026-01-13T14:38:38	refactor(docs): guard against empty payload
+049794	2026-01-13T14:59:34	style(config): extract shared serializer
