@@ -1,1 +1,1 @@
-049822	2026-01-14T16:36:21	ci(docs): add schema version field
+049823	2026-01-14T19:33:57	build(runtime): add compat shim
