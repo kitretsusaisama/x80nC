@@ -1,1 +1,1 @@
-049820	2026-01-14T13:37:04	fix(runtime): collapse duplicate helpers
+049821	2026-01-14T14:35:57	ci(ui): move constants to module
