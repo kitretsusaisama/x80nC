@@ -1,0 +1,3 @@
+2026-01-14T13:37:04 fix(runtime)
+fix(runtime): collapse duplicate helpers
+synthetic commit 49820/60000
