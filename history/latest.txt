@@ -1,1 +1,1 @@
-049824	2026-01-15T13:14:44	style(store): fix off-by-one in pagination
+049825	2026-01-15T13:30:37	refactor(docs): bound queue growth
