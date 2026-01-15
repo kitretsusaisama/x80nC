@@ -1,1 +1,1 @@
-049823	2026-01-14T19:33:57	build(runtime): add compat shim
+049824	2026-01-15T13:14:44	style(store): fix off-by-one in pagination

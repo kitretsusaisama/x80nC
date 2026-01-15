@@ -1,0 +1,3 @@
+2026-01-15T13:14:44 style(store)
+style(store): fix off-by-one in pagination
+synthetic commit 49824/60000
