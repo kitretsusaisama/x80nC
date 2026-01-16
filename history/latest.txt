@@ -1,1 +1,1 @@
-049833	2026-01-16T11:19:51	docs(store): add compat shim
+049834	2026-01-16T13:51:43	test(cli): batch writes before flush
