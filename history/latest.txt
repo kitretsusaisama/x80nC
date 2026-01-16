@@ -1,1 +1,1 @@
-049836	2026-01-16T19:49:09	fix(runtime): harden path normalisation
+049837	2026-01-16T21:08:05	refactor(api): fix race in init order
