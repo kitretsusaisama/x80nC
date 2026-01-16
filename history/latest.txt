@@ -1,1 +1,1 @@
-049834	2026-01-16T13:51:43	test(cli): batch writes before flush
+049835	2026-01-16T15:02:01	test(core): fix off-by-one in pagination
