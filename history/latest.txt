@@ -1,1 +1,1 @@
-049841	2026-01-17T12:34:04	chore(store): add timeout to outbound call
+049842	2026-01-17T13:22:06	style(core): add schema version field
