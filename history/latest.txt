@@ -1,1 +1,1 @@
-049846	2026-01-17T16:16:56	perf(build): remove dead branch
+049847	2026-01-17T17:04:14	feat(cli): tighten input validation
