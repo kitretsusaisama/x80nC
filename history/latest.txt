@@ -1,1 +1,1 @@
-049844	2026-01-17T14:58:48	fix(cli): add integration fixture
+049845	2026-01-17T15:31:33	style(build): fix race in init order
