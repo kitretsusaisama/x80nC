@@ -1,1 +1,1 @@
-049843	2026-01-17T14:27:14	refactor(cli): harden path normalisation
+049844	2026-01-17T14:58:48	fix(cli): add integration fixture
