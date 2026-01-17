@@ -1,1 +1,1 @@
-049840	2026-01-17T11:30:18	feat(docs): add structured log fields
+049841	2026-01-17T12:34:04	chore(store): add timeout to outbound call
