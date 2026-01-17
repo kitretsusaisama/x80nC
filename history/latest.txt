@@ -1,1 +1,1 @@
-049848	2026-01-17T17:59:20	build(config): drop deprecated option alias
+049849	2026-01-17T18:20:40	chore(build): fix race in init order
