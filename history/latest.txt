@@ -1,1 +1,1 @@
-049851	2026-01-17T20:21:32	build(core): harden path normalisation
+049852	2026-01-17T20:51:22	style(build): add schema version field
