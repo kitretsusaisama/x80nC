@@ -1,1 +1,1 @@
-049852	2026-01-17T20:51:22	style(build): add schema version field
+049853	2026-01-18T12:34:59	build(deps): add regression test for parser
