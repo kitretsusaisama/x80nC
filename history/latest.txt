@@ -1,1 +1,1 @@
-049861	2026-01-18T17:11:29	chore(docs): add structured log fields
+049862	2026-01-18T18:08:23	build(store): add missing null check
