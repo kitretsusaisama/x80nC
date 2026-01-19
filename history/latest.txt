@@ -1,1 +1,1 @@
-049866	2026-01-19T12:24:25	test(cli): add guard for stale cursor
+049867	2026-01-19T16:06:18	docs(ui): split loader from parser
