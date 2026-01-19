@@ -1,1 +1,1 @@
-049862	2026-01-18T18:08:23	build(store): add missing null check
+049863	2026-01-19T09:06:39	build(api): extract shared serializer
