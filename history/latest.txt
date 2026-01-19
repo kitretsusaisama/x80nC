@@ -1,1 +1,1 @@
-049867	2026-01-19T16:06:18	docs(ui): split loader from parser
+049868	2026-01-19T18:16:45	fix(runtime): guard against empty payload
