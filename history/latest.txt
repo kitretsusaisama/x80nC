@@ -1,1 +1,1 @@
-049865	2026-01-19T11:30:59	docs(build): shorten critical section
+049866	2026-01-19T12:24:25	test(cli): add guard for stale cursor
