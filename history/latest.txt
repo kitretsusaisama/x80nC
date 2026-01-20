@@ -1,1 +1,1 @@
-049881	2026-01-20T15:55:58	feat(config): document error codes
+049882	2026-01-20T16:01:48	ci(core): add structured log fields
