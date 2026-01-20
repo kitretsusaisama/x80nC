@@ -1,0 +1,3 @@
+2026-01-20T19:48:29 fix(ui)
+fix(ui): avoid double close
+synthetic commit 49898/60000
