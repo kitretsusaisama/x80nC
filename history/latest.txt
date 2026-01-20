@@ -1,1 +1,1 @@
-049880	2026-01-20T15:49:13	perf(cli): drop deprecated option alias
+049881	2026-01-20T15:55:58	feat(config): document error codes
