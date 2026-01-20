@@ -1,1 +1,1 @@
-049889	2026-01-20T17:37:29	docs(config): verify checksum before write
+049890	2026-01-20T18:00:23	refactor(deps): add missing null check
