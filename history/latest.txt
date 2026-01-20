@@ -1,1 +1,1 @@
-049900	2026-01-20T19:57:51	refactor(docs): align naming with spec
+049901	2026-01-20T20:13:37	build(ui): move constants to module
