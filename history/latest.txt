@@ -1,1 +1,1 @@
-049878	2026-01-20T15:25:15	fix(store): guard against empty payload
+049879	2026-01-20T15:36:52	perf(build): avoid double close
