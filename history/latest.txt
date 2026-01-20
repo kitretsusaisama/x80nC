@@ -1,1 +1,1 @@
-049871	2026-01-20T13:50:24	build(docs): simplify state machine
+049872	2026-01-20T14:09:15	fix(core): fix off-by-one in pagination
