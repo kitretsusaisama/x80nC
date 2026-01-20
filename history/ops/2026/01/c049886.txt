@@ -1,0 +1,3 @@
+2026-01-20T17:04:22 ci(docs)
+ci(docs): reduce allocation in hot loop
+synthetic commit 49886/60000

@@ -1,1 +1,1 @@
-049885	2026-01-20T16:44:09	chore(store): add retry backoff to client
+049886	2026-01-20T17:04:22	ci(docs): reduce allocation in hot loop
