@@ -1,1 +1,1 @@
-049895	2026-01-20T19:20:49	fix(core): drop deprecated option alias
+049896	2026-01-20T19:27:13	fix(core): fix race in init order
