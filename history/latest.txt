@@ -1,1 +1,1 @@
-049892	2026-01-20T18:37:34	build(store): document migration steps
+049893	2026-01-20T18:40:50	ci(runtime): simplify state machine
