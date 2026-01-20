@@ -1,1 +1,1 @@
-049872	2026-01-20T14:09:15	fix(core): fix off-by-one in pagination
+049873	2026-01-20T14:12:54	build(store): make shutdown idempotent
