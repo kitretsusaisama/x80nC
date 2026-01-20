@@ -1,1 +1,1 @@
-049868	2026-01-19T18:16:45	fix(runtime): guard against empty payload
+049869	2026-01-20T13:26:18	chore(runtime): add schema version field
