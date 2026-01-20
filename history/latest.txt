@@ -1,1 +1,1 @@
-049898	2026-01-20T19:48:29	fix(ui): avoid double close
+049899	2026-01-20T19:50:18	test(ui): document migration steps
