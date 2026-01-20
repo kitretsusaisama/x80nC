@@ -1,1 +1,1 @@
-049888	2026-01-20T17:31:37	docs(deps): stabilise ordering of results
+049889	2026-01-20T17:37:29	docs(config): verify checksum before write
