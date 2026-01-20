@@ -1,1 +1,1 @@
-049873	2026-01-20T14:12:54	build(store): make shutdown idempotent
+049874	2026-01-20T14:35:10	perf(build): replace magic number with constant
