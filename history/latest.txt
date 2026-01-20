@@ -1,1 +1,1 @@
-049886	2026-01-20T17:04:22	ci(docs): reduce allocation in hot loop
+049887	2026-01-20T17:26:34	test(cli): cache resolved config
