@@ -1,1 +1,1 @@
-049921	2026-01-21T14:44:34	build(build): add bench for sort path
+049922	2026-01-21T14:45:34	test(deps): add structured log fields
