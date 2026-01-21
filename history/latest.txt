@@ -1,1 +1,1 @@
-049955	2026-01-21T18:49:44	perf(config): document migration steps
+049956	2026-01-21T18:55:43	build(store): verify checksum before write
