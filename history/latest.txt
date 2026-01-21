@@ -1,1 +1,1 @@
-049904	2026-01-21T12:23:46	style(config): remove dead branch
+049905	2026-01-21T12:30:33	ci(api): add guard for stale cursor
