@@ -1,1 +1,1 @@
-049931	2026-01-21T15:45:29	style(docs): add retry backoff to client
+049932	2026-01-21T15:48:15	ci(ui): add structured log fields
