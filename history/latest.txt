@@ -1,1 +1,1 @@
-049922	2026-01-21T14:45:34	test(deps): add structured log fields
+049923	2026-01-21T14:51:48	style(cli): document error codes
