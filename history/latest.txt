@@ -1,1 +1,1 @@
-049929	2026-01-21T15:35:05	perf(cli): drop deprecated option alias
+049930	2026-01-21T15:39:16	style(api): add guard for stale cursor
