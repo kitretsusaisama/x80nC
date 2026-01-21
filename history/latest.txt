@@ -1,1 +1,1 @@
-049934	2026-01-21T15:56:14	ci(core): add regression test for parser
+049935	2026-01-21T16:08:00	build(cli): cache resolved config
