@@ -1,1 +1,1 @@
-049949	2026-01-21T17:57:29	refactor(config): shorten critical section
+049950	2026-01-21T18:09:24	style(config): add compat shim
