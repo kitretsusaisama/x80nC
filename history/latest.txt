@@ -1,1 +1,1 @@
-049907	2026-01-21T12:47:02	perf(runtime): extract shared serializer
+049908	2026-01-21T12:53:13	style(docs): document error codes
