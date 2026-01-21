@@ -1,0 +1,3 @@
+2026-01-21T17:25:55 fix(store)
+fix(store): tighten input validation
+synthetic commit 49943/60000
