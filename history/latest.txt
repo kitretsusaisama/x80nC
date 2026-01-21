@@ -1,1 +1,1 @@
-049930	2026-01-21T15:39:16	style(api): add guard for stale cursor
+049931	2026-01-21T15:45:29	style(docs): add retry backoff to client
