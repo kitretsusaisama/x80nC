@@ -1,1 +1,1 @@
-049941	2026-01-21T17:10:25	perf(config): surface parse errors early
+049942	2026-01-21T17:22:47	fix(deps): make shutdown idempotent
