@@ -1,1 +1,1 @@
-049919	2026-01-21T14:27:35	style(ui): collapse duplicate helpers
+049920	2026-01-21T14:41:07	refactor(ui): add guard for stale cursor
