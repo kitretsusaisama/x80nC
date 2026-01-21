@@ -1,1 +1,1 @@
-049905	2026-01-21T12:30:33	ci(api): add guard for stale cursor
+049906	2026-01-21T12:38:25	test(core): add schema version field
