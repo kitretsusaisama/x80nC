@@ -1,1 +1,1 @@
-049937	2026-01-21T16:33:42	chore(build): extract shared serializer
+049938	2026-01-21T16:40:49	feat(build): make shutdown idempotent
