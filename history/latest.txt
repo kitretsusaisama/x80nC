@@ -1,1 +1,1 @@
-049923	2026-01-21T14:51:48	style(cli): document error codes
+049924	2026-01-21T14:54:25	perf(store): split loader from parser
