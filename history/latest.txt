@@ -1,1 +1,1 @@
-049952	2026-01-21T18:35:57	perf(store): bound queue growth
+049953	2026-01-21T18:40:33	docs(cli): tighten input validation
