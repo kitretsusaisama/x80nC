@@ -1,1 +1,1 @@
-049917	2026-01-21T14:02:20	perf(ui): bound queue growth
+049918	2026-01-21T14:15:43	refactor(api): batch writes before flush
