@@ -1,1 +1,1 @@
-049935	2026-01-21T16:08:00	build(cli): cache resolved config
+049936	2026-01-21T16:20:12	chore(docs): surface parse errors early
