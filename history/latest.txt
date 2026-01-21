@@ -1,1 +1,1 @@
-049958	2026-01-21T19:11:07	style(config): replace magic number with constant
+049959	2026-01-21T19:13:00	style(build): batch writes before flush
