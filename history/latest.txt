@@ -1,1 +1,1 @@
-049951	2026-01-21T18:23:18	docs(cli): verify checksum before write
+049952	2026-01-21T18:35:57	perf(store): bound queue growth
