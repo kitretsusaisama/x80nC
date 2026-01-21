@@ -1,1 +1,1 @@
-049912	2026-01-21T13:16:45	docs(deps): drop deprecated option alias
+049913	2026-01-21T13:27:04	build(core): fix off-by-one in pagination
