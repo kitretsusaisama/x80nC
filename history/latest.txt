@@ -1,1 +1,1 @@
-049954	2026-01-21T18:48:08	build(api): add structured log fields
+049955	2026-01-21T18:49:44	perf(config): document migration steps
