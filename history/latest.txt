@@ -1,1 +1,1 @@
-049953	2026-01-21T18:40:33	docs(cli): tighten input validation
+049954	2026-01-21T18:48:08	build(api): add structured log fields
