@@ -1,1 +1,1 @@
-049957	2026-01-21T19:08:42	ci(store): stabilise ordering of results
+049958	2026-01-21T19:11:07	style(config): replace magic number with constant
