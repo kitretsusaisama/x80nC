@@ -1,1 +1,1 @@
-049924	2026-01-21T14:54:25	perf(store): split loader from parser
+049925	2026-01-21T15:00:45	refactor(ui): pin dependency range
