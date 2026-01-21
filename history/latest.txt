@@ -1,1 +1,1 @@
-049909	2026-01-21T13:02:25	perf(build): pin dependency range
+049910	2026-01-21T13:09:17	ci(ui): batch writes before flush
