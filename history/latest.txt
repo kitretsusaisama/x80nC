@@ -1,1 +1,1 @@
-049936	2026-01-21T16:20:12	chore(docs): surface parse errors early
+049937	2026-01-21T16:33:42	chore(build): extract shared serializer
