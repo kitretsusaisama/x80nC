@@ -1,1 +1,1 @@
-049928	2026-01-21T15:28:58	chore(core): remove dead branch
+049929	2026-01-21T15:35:05	perf(cli): drop deprecated option alias
