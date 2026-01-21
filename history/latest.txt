@@ -1,1 +1,1 @@
-049916	2026-01-21T13:57:19	style(deps): move constants to module
+049917	2026-01-21T14:02:20	perf(ui): bound queue growth
