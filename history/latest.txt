@@ -1,1 +1,1 @@
-049939	2026-01-21T16:51:17	test(build): add bench for sort path
+049940	2026-01-21T17:00:57	style(api): verify checksum before write
