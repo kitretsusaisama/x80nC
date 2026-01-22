@@ -1,1 +1,1 @@
-049982	2026-01-22T19:59:36	style(runtime): move constants to module
+049983	2026-01-22T20:34:11	perf(ui): extract shared serializer
