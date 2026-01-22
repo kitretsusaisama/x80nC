@@ -1,1 +1,1 @@
-049962	2026-01-22T12:55:55	perf(api): add missing null check
+049963	2026-01-22T13:11:10	perf(docs): make shutdown idempotent
