@@ -1,1 +1,1 @@
-049983	2026-01-22T20:34:11	perf(ui): extract shared serializer
+049984	2026-01-22T20:41:04	build(ui): fix incorrect default
