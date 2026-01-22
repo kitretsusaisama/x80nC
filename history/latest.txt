@@ -1,1 +1,1 @@
-049968	2026-01-22T15:18:32	ci(core): document error codes
+049969	2026-01-22T15:48:39	refactor(runtime): replace magic number with constant
