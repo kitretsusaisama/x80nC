@@ -1,1 +1,1 @@
-049987	2026-01-22T21:22:33	docs(store): add regression test for parser
+049988	2026-01-22T21:35:43	chore(ui): replace magic number with constant

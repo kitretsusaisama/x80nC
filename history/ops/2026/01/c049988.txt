@@ -1,0 +1,3 @@
+2026-01-22T21:35:43 chore(ui)
+chore(ui): replace magic number with constant
+synthetic commit 49988/60000
