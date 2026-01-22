@@ -1,1 +1,1 @@
-049970	2026-01-22T16:01:32	refactor(ui): extract shared serializer
+049971	2026-01-22T16:26:37	ci(ui): fix race in init order
