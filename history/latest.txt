@@ -1,1 +1,1 @@
-049984	2026-01-22T20:41:04	build(ui): fix incorrect default
+049985	2026-01-22T20:52:11	refactor(runtime): align naming with spec
