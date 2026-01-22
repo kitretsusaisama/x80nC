@@ -1,1 +1,1 @@
-049989	2026-01-22T21:40:37	build(deps): replace magic number with constant
+049990	2026-01-22T21:59:54	refactor(docs): add structured log fields
