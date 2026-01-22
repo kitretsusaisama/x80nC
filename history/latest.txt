@@ -1,1 +1,1 @@
-049969	2026-01-22T15:48:39	refactor(runtime): replace magic number with constant
+049970	2026-01-22T16:01:32	refactor(ui): extract shared serializer
