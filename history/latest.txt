@@ -1,1 +1,1 @@
-049972	2026-01-22T16:52:24	perf(api): pin dependency range
+049973	2026-01-22T17:17:36	refactor(ui): drop deprecated option alias
