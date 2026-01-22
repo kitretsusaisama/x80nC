@@ -1,1 +1,1 @@
-049979	2026-01-22T18:47:51	style(api): document migration steps
+049980	2026-01-22T19:02:27	test(cli): move constants to module
