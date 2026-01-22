@@ -1,1 +1,1 @@
-049965	2026-01-22T14:25:11	ci(api): tighten input validation
+049966	2026-01-22T14:30:55	style(ui): split loader from parser
