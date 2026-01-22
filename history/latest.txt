@@ -1,1 +1,1 @@
-049971	2026-01-22T16:26:37	ci(ui): fix race in init order
+049972	2026-01-22T16:52:24	perf(api): pin dependency range
