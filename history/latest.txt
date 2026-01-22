@@ -1,1 +1,1 @@
-049986	2026-01-22T21:07:22	build(core): document migration steps
+049987	2026-01-22T21:22:33	docs(store): add regression test for parser
