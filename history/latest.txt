@@ -1,1 +1,1 @@
-049981	2026-01-22T19:40:51	fix(ui): add structured log fields
+049982	2026-01-22T19:59:36	style(runtime): move constants to module
