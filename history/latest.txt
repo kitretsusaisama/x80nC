@@ -1,1 +1,1 @@
-050021	2026-01-23T17:33:56	style(store): add regression test for parser
+050022	2026-01-23T17:42:58	style(api): surface parse errors early
