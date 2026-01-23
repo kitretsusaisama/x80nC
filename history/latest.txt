@@ -1,1 +1,1 @@
-050005	2026-01-23T14:52:03	build(deps): harden path normalisation
+050006	2026-01-23T15:06:42	feat(cli): normalise unicode input
