@@ -1,1 +1,1 @@
-050002	2026-01-23T14:33:40	docs(docs): collapse duplicate helpers
+050003	2026-01-23T14:38:09	test(build): make shutdown idempotent
