@@ -1,1 +1,1 @@
-049994	2026-01-23T12:55:12	chore(config): tighten input validation
+049995	2026-01-23T13:01:24	chore(build): make shutdown idempotent
