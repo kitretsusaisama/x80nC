@@ -1,1 +1,1 @@
-050020	2026-01-23T17:21:08	perf(api): replace magic number with constant
+050021	2026-01-23T17:33:56	style(store): add regression test for parser
