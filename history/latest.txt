@@ -1,1 +1,1 @@
-050007	2026-01-23T15:10:29	fix(api): add structured log fields
+050008	2026-01-23T15:12:59	build(cli): align naming with spec
