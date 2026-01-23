@@ -1,1 +1,1 @@
-050017	2026-01-23T16:55:12	perf(deps): cache resolved config
+050018	2026-01-23T17:04:50	style(core): add schema version field
