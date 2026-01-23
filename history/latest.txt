@@ -1,1 +1,1 @@
-049991	2026-01-23T12:30:44	build(docs): surface parse errors early
+049992	2026-01-23T12:45:17	docs(api): add timeout to outbound call
