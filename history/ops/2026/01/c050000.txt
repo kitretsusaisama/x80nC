@@ -1,0 +1,3 @@
+2026-01-23T14:00:34 build(cli)
+build(cli): add missing null check
+synthetic commit 50000/60000

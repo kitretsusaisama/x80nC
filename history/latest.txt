@@ -1,1 +1,1 @@
-049999	2026-01-23T13:54:09	test(ui): normalise unicode input
+050000	2026-01-23T14:00:34	build(cli): add missing null check
