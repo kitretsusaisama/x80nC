@@ -1,1 +1,1 @@
-050000	2026-01-23T14:00:34	build(cli): add missing null check
+050001	2026-01-23T14:18:18	perf(core): normalise unicode input
