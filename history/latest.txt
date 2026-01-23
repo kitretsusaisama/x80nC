@@ -1,1 +1,1 @@
-050006	2026-01-23T15:06:42	feat(cli): normalise unicode input
+050007	2026-01-23T15:10:29	fix(api): add structured log fields
