@@ -1,1 +1,1 @@
-050024	2026-01-24T11:00:38	build(api): normalise unicode input
+050025	2026-01-24T11:12:42	feat(runtime): pin dependency range
