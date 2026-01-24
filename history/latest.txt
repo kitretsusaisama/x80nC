@@ -1,1 +1,1 @@
-050025	2026-01-24T11:12:42	feat(runtime): pin dependency range
+050026	2026-01-24T11:20:12	refactor(config): add schema version field
