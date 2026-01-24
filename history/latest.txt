@@ -1,1 +1,1 @@
-050049	2026-01-24T16:59:33	build(api): normalise unicode input
+050050	2026-01-24T17:19:33	refactor(build): add compat shim
