@@ -1,0 +1,3 @@
+2026-01-24T17:51:46 fix(cli)
+fix(cli): bound queue growth
+synthetic commit 50051/60000
