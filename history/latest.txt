@@ -1,1 +1,1 @@
-050041	2026-01-24T15:26:40	feat(docs): add regression test for parser
+050042	2026-01-24T15:36:43	docs(cli): add structured log fields
