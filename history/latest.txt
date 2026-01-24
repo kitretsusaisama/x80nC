@@ -1,1 +1,1 @@
-050033	2026-01-24T13:44:19	test(api): fix race in init order
+050034	2026-01-24T13:55:56	feat(core): fix off-by-one in pagination
