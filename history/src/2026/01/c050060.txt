@@ -1,0 +1,3 @@
+2026-01-24T20:28:52 perf(config)
+perf(config): shorten critical section
+synthetic commit 50060/60000
