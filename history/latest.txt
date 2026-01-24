@@ -1,1 +1,1 @@
-050056	2026-01-24T19:37:28	style(ui): pin dependency range
+050057	2026-01-24T19:54:24	docs(runtime): make shutdown idempotent
