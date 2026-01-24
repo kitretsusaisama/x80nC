@@ -1,1 +1,1 @@
-050035	2026-01-24T14:02:30	docs(core): avoid double close
+050036	2026-01-24T14:09:47	style(ui): drop deprecated option alias
