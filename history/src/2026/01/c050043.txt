@@ -1,0 +1,3 @@
+2026-01-24T15:53:51 perf(runtime)
+perf(runtime): normalise unicode input
+synthetic commit 50043/60000

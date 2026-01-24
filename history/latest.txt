@@ -1,1 +1,1 @@
-050042	2026-01-24T15:36:43	docs(cli): add structured log fields
+050043	2026-01-24T15:53:51	perf(runtime): normalise unicode input
