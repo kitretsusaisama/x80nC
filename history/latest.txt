@@ -1,1 +1,1 @@
-050029	2026-01-24T12:21:40	ci(store): add bench for sort path
+050030	2026-01-24T12:48:40	feat(cli): harden path normalisation
