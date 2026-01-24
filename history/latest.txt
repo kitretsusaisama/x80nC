@@ -1,1 +1,1 @@
-050039	2026-01-24T14:53:54	build(cli): cache resolved config
+050040	2026-01-24T15:02:20	build(ui): add compat shim
