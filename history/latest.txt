@@ -1,1 +1,1 @@
-050052	2026-01-24T18:12:21	fix(cli): bound queue growth
+050053	2026-01-24T18:15:42	test(config): add bench for sort path
