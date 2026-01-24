@@ -1,1 +1,1 @@
-050038	2026-01-24T14:39:57	feat(config): drop deprecated option alias
+050039	2026-01-24T14:53:54	build(cli): cache resolved config
