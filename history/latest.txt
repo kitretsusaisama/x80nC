@@ -1,1 +1,1 @@
-050058	2026-01-24T20:06:15	feat(core): move constants to module
+050059	2026-01-24T20:15:59	fix(runtime): fix incorrect default
