@@ -1,1 +1,1 @@
-050066	2026-01-25T17:17:35	style(config): document error codes
+050067	2026-01-25T18:52:37	ci(config): extract shared serializer
