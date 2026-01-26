@@ -1,1 +1,1 @@
-050074	2026-01-26T15:16:34	refactor(runtime): fix off-by-one in pagination
+050075	2026-01-26T15:57:38	feat(config): fix incorrect default
