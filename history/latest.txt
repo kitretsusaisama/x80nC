@@ -1,1 +1,1 @@
-050076	2026-01-26T16:37:54	feat(core): normalise unicode input
+050077	2026-01-26T16:52:21	perf(build): tighten input validation
