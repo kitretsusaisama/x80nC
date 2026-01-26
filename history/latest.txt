@@ -1,1 +1,1 @@
-050071	2026-01-26T13:44:23	build(cli): clean up unused imports
+050072	2026-01-26T14:29:57	build(core): drop deprecated option alias
