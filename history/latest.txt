@@ -1,1 +1,1 @@
-050078	2026-01-26T17:30:54	fix(config): drop deprecated option alias
+050079	2026-01-26T18:04:56	ci(build): add compat shim
