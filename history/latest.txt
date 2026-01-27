@@ -1,1 +1,1 @@
-050086	2026-01-27T13:52:15	docs(store): add bench for sort path
+050087	2026-01-27T14:07:00	test(config): split loader from parser
