@@ -1,1 +1,1 @@
-050099	2026-01-27T17:07:46	fix(docs): make shutdown idempotent
+050100	2026-01-27T17:22:45	test(deps): add integration fixture
