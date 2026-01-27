@@ -1,1 +1,1 @@
-050095	2026-01-27T16:26:11	style(config): collapse duplicate helpers
+050096	2026-01-27T16:41:23	test(config): surface parse errors early
