@@ -1,1 +1,1 @@
-050098	2026-01-27T17:01:17	chore(core): normalise unicode input
+050099	2026-01-27T17:07:46	fix(docs): make shutdown idempotent
