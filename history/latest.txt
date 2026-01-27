@@ -1,1 +1,1 @@
-050083	2026-01-27T13:12:07	perf(cli): add retry backoff to client
+050084	2026-01-27T13:31:43	docs(store): replace magic number with constant
