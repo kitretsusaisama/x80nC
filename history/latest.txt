@@ -1,1 +1,1 @@
-050084	2026-01-27T13:31:43	docs(store): replace magic number with constant
+050085	2026-01-27T13:38:53	docs(api): align naming with spec
