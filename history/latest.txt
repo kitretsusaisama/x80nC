@@ -1,1 +1,1 @@
-050096	2026-01-27T16:41:23	test(config): surface parse errors early
+050097	2026-01-27T16:52:51	refactor(deps): simplify state machine
