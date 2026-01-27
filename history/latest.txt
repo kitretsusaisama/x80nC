@@ -1,1 +1,1 @@
-050089	2026-01-27T14:45:31	feat(build): make shutdown idempotent
+050090	2026-01-27T15:09:21	perf(cli): move constants to module
