@@ -1,1 +1,1 @@
-050087	2026-01-27T14:07:00	test(config): split loader from parser
+050088	2026-01-27T14:20:49	refactor(runtime): extract shared serializer
