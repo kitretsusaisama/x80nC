@@ -1,1 +1,1 @@
-050140	2026-01-28T19:29:25	docs(runtime): add retry backoff to client
+050141	2026-01-28T19:33:57	ci(ui): extract shared serializer
