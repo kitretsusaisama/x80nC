@@ -1,1 +1,1 @@
-050108	2026-01-28T12:57:14	feat(cli): tighten input validation
+050109	2026-01-28T13:12:20	fix(api): replace magic number with constant
