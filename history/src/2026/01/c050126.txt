@@ -1,0 +1,3 @@
+2026-01-28T16:08:48 perf(cli)
+perf(cli): fix incorrect default
+synthetic commit 50126/60000
