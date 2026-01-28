@@ -1,1 +1,1 @@
-050146	2026-01-28T20:48:08	docs(deps): extract shared serializer
+050147	2026-01-28T20:54:35	ci(ui): tighten input validation
