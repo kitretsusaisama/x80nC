@@ -1,1 +1,1 @@
-050141	2026-01-28T19:33:57	ci(ui): extract shared serializer
+050142	2026-01-28T19:49:18	style(api): pin dependency range
