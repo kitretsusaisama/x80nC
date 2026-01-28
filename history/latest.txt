@@ -1,1 +1,1 @@
-050122	2026-01-28T15:17:35	chore(cli): avoid double close
+050123	2026-01-28T15:32:32	refactor(deps): document error codes
