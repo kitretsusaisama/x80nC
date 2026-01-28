@@ -1,1 +1,1 @@
-050119	2026-01-28T14:56:25	style(api): shorten critical section
+050120	2026-01-28T15:02:31	perf(deps): move constants to module
