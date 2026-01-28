@@ -1,1 +1,1 @@
-050131	2026-01-28T17:26:13	perf(deps): add timeout to outbound call
+050132	2026-01-28T17:43:58	chore(core): make shutdown idempotent
