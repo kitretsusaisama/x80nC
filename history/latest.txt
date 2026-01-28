@@ -1,1 +1,1 @@
-050115	2026-01-28T14:17:11	perf(core): guard against empty payload
+050116	2026-01-28T14:20:45	perf(store): add compat shim
