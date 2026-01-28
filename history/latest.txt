@@ -1,1 +1,1 @@
-050137	2026-01-28T19:00:22	refactor(build): guard against empty payload
+050138	2026-01-28T19:08:39	style(core): make shutdown idempotent
