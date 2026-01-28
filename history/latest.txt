@@ -1,1 +1,1 @@
-050123	2026-01-28T15:32:32	refactor(deps): document error codes
+050124	2026-01-28T15:44:41	perf(cli): surface parse errors early
