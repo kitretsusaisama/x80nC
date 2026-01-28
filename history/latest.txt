@@ -1,1 +1,1 @@
-050129	2026-01-28T16:59:00	build(ui): add structured log fields
+050130	2026-01-28T17:05:37	ci(docs): reduce allocation in hot loop
