@@ -1,1 +1,1 @@
-050109	2026-01-28T13:12:20	fix(api): replace magic number with constant
+050110	2026-01-28T13:20:38	style(runtime): split loader from parser
