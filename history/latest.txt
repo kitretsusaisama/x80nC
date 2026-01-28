@@ -1,1 +1,1 @@
-050124	2026-01-28T15:44:41	perf(cli): surface parse errors early
+050125	2026-01-28T15:51:34	perf(api): batch writes before flush
