@@ -1,1 +1,1 @@
-050104	2026-01-28T12:14:23	ci(config): make shutdown idempotent
+050105	2026-01-28T12:21:55	perf(runtime): reduce allocation in hot loop
