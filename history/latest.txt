@@ -1,1 +1,1 @@
-050136	2026-01-28T18:48:16	build(store): avoid double close
+050137	2026-01-28T19:00:22	refactor(build): guard against empty payload
