@@ -1,1 +1,1 @@
-050116	2026-01-28T14:20:45	perf(store): add compat shim
+050117	2026-01-28T14:26:48	refactor(config): add timeout to outbound call
