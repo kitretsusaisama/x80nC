@@ -1,1 +1,1 @@
-050135	2026-01-28T18:28:53	perf(docs): add structured log fields
+050136	2026-01-28T18:48:16	build(store): avoid double close
