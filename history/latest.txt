@@ -1,1 +1,1 @@
-050106	2026-01-28T12:41:55	chore(config): add compat shim
+050107	2026-01-28T12:51:08	test(api): add guard for stale cursor
