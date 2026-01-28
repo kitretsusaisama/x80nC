@@ -1,1 +1,1 @@
-050130	2026-01-28T17:05:37	ci(docs): reduce allocation in hot loop
+050131	2026-01-28T17:26:13	perf(deps): add timeout to outbound call
