@@ -1,1 +1,1 @@
-050145	2026-01-28T20:33:51	docs(ui): add structured log fields
+050146	2026-01-28T20:48:08	docs(deps): extract shared serializer
