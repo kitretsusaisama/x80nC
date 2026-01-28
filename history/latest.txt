@@ -1,1 +1,1 @@
-050114	2026-01-28T13:59:47	refactor(ui): shorten critical section
+050115	2026-01-28T14:17:11	perf(core): guard against empty payload
