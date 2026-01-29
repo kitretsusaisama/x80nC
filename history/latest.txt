@@ -1,1 +1,1 @@
-050153	2026-01-29T10:16:48	docs(cli): document error codes
+050154	2026-01-29T10:33:40	ci(runtime): add missing null check
