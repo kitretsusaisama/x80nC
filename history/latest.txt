@@ -1,1 +1,1 @@
-050199	2026-01-29T17:50:57	chore(deps): fix race in init order
+050200	2026-01-29T18:05:27	build(deps): batch writes before flush
