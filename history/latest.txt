@@ -1,1 +1,1 @@
-050208	2026-01-29T19:09:54	perf(ui): add integration fixture
+050209	2026-01-29T19:25:28	refactor(api): pin dependency range
