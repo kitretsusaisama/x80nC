@@ -1,1 +1,1 @@
-050155	2026-01-29T10:39:35	chore(core): reduce allocation in hot loop
+050156	2026-01-29T10:48:16	refactor(build): split loader from parser
