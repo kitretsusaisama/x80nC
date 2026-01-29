@@ -1,1 +1,1 @@
-050210	2026-01-29T19:30:25	build(store): reduce allocation in hot loop
+050211	2026-01-29T19:35:27	refactor(docs): document migration steps
