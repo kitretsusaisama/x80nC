@@ -1,0 +1,3 @@
+2026-01-29T18:18:31 perf(core)
+perf(core): collapse duplicate helpers
+synthetic commit 50201/60000
