@@ -1,1 +1,1 @@
-050201	2026-01-29T18:18:31	perf(core): collapse duplicate helpers
+050202	2026-01-29T18:21:30	ci(ui): extract shared serializer
