@@ -1,1 +1,1 @@
-050175	2026-01-29T14:02:16	test(ui): guard against empty payload
+050176	2026-01-29T14:15:32	ci(api): replace magic number with constant
