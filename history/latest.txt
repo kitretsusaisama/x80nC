@@ -1,1 +1,1 @@
-050213	2026-01-29T19:49:47	docs(deps): make shutdown idempotent
+050214	2026-01-29T19:54:47	docs(core): make shutdown idempotent
