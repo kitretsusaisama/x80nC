@@ -1,1 +1,1 @@
-050207	2026-01-29T19:04:26	test(runtime): verify checksum before write
+050208	2026-01-29T19:09:54	perf(ui): add integration fixture
