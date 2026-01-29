@@ -1,1 +1,1 @@
-050195	2026-01-29T17:17:41	chore(api): harden path normalisation
+050196	2026-01-29T17:29:00	feat(cli): add schema version field
