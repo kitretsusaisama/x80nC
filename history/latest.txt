@@ -1,1 +1,1 @@
-050181	2026-01-29T14:52:39	docs(ui): add regression test for parser
+050182	2026-01-29T14:56:51	refactor(store): simplify state machine
