@@ -1,1 +1,1 @@
-050180	2026-01-29T14:43:28	style(core): add retry backoff to client
+050181	2026-01-29T14:52:39	docs(ui): add regression test for parser
