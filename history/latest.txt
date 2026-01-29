@@ -1,1 +1,1 @@
-050154	2026-01-29T10:33:40	ci(runtime): add missing null check
+050155	2026-01-29T10:39:35	chore(core): reduce allocation in hot loop
