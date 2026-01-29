@@ -1,1 +1,1 @@
-050176	2026-01-29T14:15:32	ci(api): replace magic number with constant
+050177	2026-01-29T14:22:57	perf(cli): batch writes before flush
