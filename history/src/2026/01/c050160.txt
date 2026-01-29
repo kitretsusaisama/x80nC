@@ -1,0 +1,3 @@
+2026-01-29T11:24:08 refactor(store)
+refactor(store): verify checksum before write
+synthetic commit 50160/60000
