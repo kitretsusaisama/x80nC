@@ -1,1 +1,1 @@
-050160	2026-01-29T11:24:08	refactor(store): verify checksum before write
+050161	2026-01-29T11:32:07	build(cli): move constants to module
