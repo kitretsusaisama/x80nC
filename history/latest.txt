@@ -1,1 +1,1 @@
-050196	2026-01-29T17:29:00	feat(cli): add schema version field
+050197	2026-01-29T17:35:05	refactor(cli): reduce allocation in hot loop
