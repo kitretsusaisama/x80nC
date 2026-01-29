@@ -1,1 +1,1 @@
-050197	2026-01-29T17:35:05	refactor(cli): reduce allocation in hot loop
+050198	2026-01-29T17:38:52	refactor(api): pin dependency range
