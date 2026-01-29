@@ -1,1 +1,1 @@
-050166	2026-01-29T12:21:16	test(store): document error codes
+050167	2026-01-29T12:36:24	docs(ui): replace magic number with constant
