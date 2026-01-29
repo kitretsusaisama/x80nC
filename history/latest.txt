@@ -1,1 +1,1 @@
-050167	2026-01-29T12:36:24	docs(ui): replace magic number with constant
+050168	2026-01-29T12:54:07	docs(build): add retry backoff to client
