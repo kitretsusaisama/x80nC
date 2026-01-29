@@ -1,1 +1,1 @@
-050162	2026-01-29T11:49:30	docs(api): add compat shim
+050163	2026-01-29T11:58:23	refactor(deps): bound queue growth
