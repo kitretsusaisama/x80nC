@@ -1,1 +1,1 @@
-050150	2026-01-29T10:01:50	style(core): normalise unicode input
+050151	2026-01-29T10:05:03	fix(api): simplify state machine
