@@ -1,1 +1,1 @@
-050190	2026-01-29T16:28:59	fix(runtime): collapse duplicate helpers
+050191	2026-01-29T16:31:56	feat(cli): collapse duplicate helpers
