@@ -1,1 +1,1 @@
-050188	2026-01-29T16:01:30	style(docs): remove dead branch
+050189	2026-01-29T16:14:43	build(api): extract shared serializer
