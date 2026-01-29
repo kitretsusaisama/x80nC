@@ -1,1 +1,1 @@
-050170	2026-01-29T13:20:16	test(docs): reduce allocation in hot loop
+050171	2026-01-29T13:24:32	style(store): guard against empty payload
