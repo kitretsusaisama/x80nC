@@ -1,1 +1,1 @@
-050169	2026-01-29T13:12:12	build(deps): reduce allocation in hot loop
+050170	2026-01-29T13:20:16	test(docs): reduce allocation in hot loop
