@@ -1,1 +1,1 @@
-050174	2026-01-29T13:49:15	chore(config): avoid double close
+050175	2026-01-29T14:02:16	test(ui): guard against empty payload
