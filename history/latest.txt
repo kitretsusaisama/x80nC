@@ -1,1 +1,1 @@
-050189	2026-01-29T16:14:43	build(api): extract shared serializer
+050190	2026-01-29T16:28:59	fix(runtime): collapse duplicate helpers
