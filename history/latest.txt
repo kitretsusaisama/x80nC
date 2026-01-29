@@ -1,1 +1,1 @@
-050158	2026-01-29T11:11:18	build(core): cache resolved config
+050159	2026-01-29T11:17:05	refactor(store): stabilise ordering of results
