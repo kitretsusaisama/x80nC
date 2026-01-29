@@ -1,1 +1,1 @@
-050184	2026-01-29T15:20:09	feat(ui): document migration steps
+050185	2026-01-29T15:36:02	perf(build): reduce allocation in hot loop
