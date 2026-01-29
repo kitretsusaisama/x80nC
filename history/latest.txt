@@ -1,1 +1,1 @@
-050171	2026-01-29T13:24:32	style(store): guard against empty payload
+050172	2026-01-29T13:28:05	feat(ui): shorten critical section
