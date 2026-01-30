@@ -1,0 +1,3 @@
+2026-01-30T18:33:50 fix(docs)
+fix(docs): move constants to module
+synthetic commit 50222/60000
