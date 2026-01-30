@@ -1,1 +1,1 @@
-050218	2026-01-30T11:42:41	style(core): drop deprecated option alias
+050219	2026-01-30T13:49:29	refactor(runtime): add missing null check
