@@ -1,1 +1,1 @@
-050223	2026-01-30T19:10:14	test(api): verify checksum before write
+050224	2026-01-31T10:06:48	refactor(store): document migration steps
