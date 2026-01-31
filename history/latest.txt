@@ -1,1 +1,1 @@
-050237	2026-01-31T15:59:04	style(build): batch writes before flush
+050238	2026-01-31T16:37:53	ci(config): fix race in init order
