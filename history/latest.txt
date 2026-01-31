@@ -1,1 +1,1 @@
-050235	2026-01-31T15:27:27	ci(store): add structured log fields
+050236	2026-01-31T15:28:40	test(deps): batch writes before flush
