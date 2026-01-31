@@ -1,1 +1,1 @@
-050225	2026-01-31T10:25:53	build(ui): add structured log fields
+050226	2026-01-31T10:41:10	docs(api): verify checksum before write
