@@ -1,1 +1,1 @@
-050232	2026-01-31T14:12:49	build(config): avoid double close
+050233	2026-01-31T14:15:24	ci(docs): add structured log fields
