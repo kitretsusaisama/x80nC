@@ -1,0 +1,3 @@
+2026-01-31T18:43:18 fix(cli)
+fix(cli): add bench for sort path
+synthetic commit 50242/60000
