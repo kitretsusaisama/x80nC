@@ -1,0 +1,3 @@
+2026-01-31T17:04:15 style(ui)
+style(ui): make shutdown idempotent
+synthetic commit 50239/60000

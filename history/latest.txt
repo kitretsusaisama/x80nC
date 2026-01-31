@@ -1,1 +1,1 @@
-050238	2026-01-31T16:37:53	ci(config): fix race in init order
+050239	2026-01-31T17:04:15	style(ui): make shutdown idempotent
