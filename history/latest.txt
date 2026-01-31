@@ -1,1 +1,1 @@
-050239	2026-01-31T17:04:15	style(ui): make shutdown idempotent
+050240	2026-01-31T17:28:32	chore(docs): shorten critical section
