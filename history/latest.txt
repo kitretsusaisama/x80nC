@@ -1,1 +1,1 @@
-050231	2026-01-31T13:38:36	ci(cli): fix incorrect default
+050232	2026-01-31T14:12:49	build(config): avoid double close
