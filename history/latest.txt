@@ -1,1 +1,1 @@
-050228	2026-01-31T11:55:57	ci(docs): avoid double close
+050229	2026-01-31T12:07:20	chore(docs): move constants to module
