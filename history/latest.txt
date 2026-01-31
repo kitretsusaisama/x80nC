@@ -1,1 +1,1 @@
-050227	2026-01-31T11:23:12	perf(deps): stabilise ordering of results
+050228	2026-01-31T11:55:57	ci(docs): avoid double close
