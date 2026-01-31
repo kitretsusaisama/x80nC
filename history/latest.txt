@@ -1,1 +1,1 @@
-050224	2026-01-31T10:06:48	refactor(store): document migration steps
+050225	2026-01-31T10:25:53	build(ui): add structured log fields
