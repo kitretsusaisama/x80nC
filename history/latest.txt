@@ -1,1 +1,1 @@
-050230	2026-01-31T12:49:42	style(ui): fix off-by-one in pagination
+050231	2026-01-31T13:38:36	ci(cli): fix incorrect default
