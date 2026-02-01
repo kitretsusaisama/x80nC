@@ -1,1 +1,1 @@
-050249	2026-02-01T12:20:35	style(config): add guard for stale cursor
+050250	2026-02-01T12:49:54	build(api): reduce allocation in hot loop
