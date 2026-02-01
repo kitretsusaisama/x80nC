@@ -1,1 +1,1 @@
-050253	2026-02-01T15:08:21	fix(deps): add schema version field
+050254	2026-02-01T15:36:24	feat(core): document migration steps
