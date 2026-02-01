@@ -1,1 +1,1 @@
-050247	2026-02-01T12:05:02	style(runtime): add regression test for parser
+050248	2026-02-01T12:09:00	build(cli): replace magic number with constant
