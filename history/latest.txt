@@ -1,1 +1,1 @@
-050246	2026-02-01T11:11:48	chore(cli): cache resolved config
+050247	2026-02-01T12:05:02	style(runtime): add regression test for parser
