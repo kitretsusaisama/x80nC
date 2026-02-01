@@ -1,1 +1,1 @@
-050254	2026-02-01T15:36:24	feat(core): document migration steps
+050255	2026-02-01T16:10:52	build(cli): tighten input validation
