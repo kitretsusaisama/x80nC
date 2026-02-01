@@ -1,1 +1,1 @@
-050251	2026-02-01T13:45:09	fix(deps): avoid double close
+050252	2026-02-01T14:28:32	perf(runtime): shorten critical section
