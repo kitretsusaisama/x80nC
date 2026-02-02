@@ -1,1 +1,1 @@
-050260	2026-02-02T12:58:08	test(cli): verify checksum before write
+050261	2026-02-02T13:18:16	test(config): add regression test for parser
