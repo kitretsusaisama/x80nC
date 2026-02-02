@@ -1,1 +1,1 @@
-050265	2026-02-02T14:45:18	test(config): add schema version field
+050266	2026-02-02T14:58:43	feat(api): document error codes
