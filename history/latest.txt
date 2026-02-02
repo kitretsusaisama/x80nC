@@ -1,1 +1,1 @@
-050283	2026-02-02T19:48:31	ci(ui): tighten input validation
+050284	2026-02-02T19:50:01	perf(config): fix race in init order
