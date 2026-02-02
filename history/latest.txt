@@ -1,1 +1,1 @@
-050268	2026-02-02T15:28:04	perf(core): avoid double close
+050269	2026-02-02T15:44:37	docs(core): add retry backoff to client
