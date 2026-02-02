@@ -1,1 +1,1 @@
-050259	2026-02-02T12:56:38	docs(docs): document error codes
+050260	2026-02-02T12:58:08	test(cli): verify checksum before write
