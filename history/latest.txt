@@ -1,1 +1,1 @@
-050261	2026-02-02T13:18:16	test(config): add regression test for parser
+050262	2026-02-02T13:37:13	fix(build): align naming with spec
