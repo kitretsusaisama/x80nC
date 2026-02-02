@@ -1,1 +1,1 @@
-050262	2026-02-02T13:37:13	fix(build): align naming with spec
+050263	2026-02-02T14:00:58	fix(cli): normalise unicode input
