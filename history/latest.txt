@@ -1,1 +1,1 @@
-050280	2026-02-02T19:21:27	build(cli): align naming with spec
+050281	2026-02-02T19:29:47	feat(runtime): add compat shim
