@@ -1,1 +1,1 @@
-050267	2026-02-02T15:27:04	build(ui): pin dependency range
+050268	2026-02-02T15:28:04	perf(core): avoid double close
