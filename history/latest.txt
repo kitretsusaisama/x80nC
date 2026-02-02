@@ -1,1 +1,1 @@
-050258	2026-02-01T17:56:03	feat(runtime): make shutdown idempotent
+050259	2026-02-02T12:56:38	docs(docs): document error codes
