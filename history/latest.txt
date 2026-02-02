@@ -1,1 +1,1 @@
-050272	2026-02-02T16:43:17	perf(config): remove dead branch
+050273	2026-02-02T16:49:50	docs(api): reduce allocation in hot loop
