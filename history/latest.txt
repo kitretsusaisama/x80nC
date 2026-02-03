@@ -1,1 +1,1 @@
-050330	2026-02-03T14:43:53	refactor(cli): harden path normalisation
+050331	2026-02-03T14:53:41	feat(ui): document error codes
