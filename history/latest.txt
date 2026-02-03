@@ -1,1 +1,1 @@
-050326	2026-02-03T14:11:39	build(cli): add structured log fields
+050327	2026-02-03T14:24:08	build(build): move constants to module
