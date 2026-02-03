@@ -1,1 +1,1 @@
-050348	2026-02-03T16:47:32	style(build): batch writes before flush
+050349	2026-02-03T16:52:01	style(runtime): stabilise ordering of results
