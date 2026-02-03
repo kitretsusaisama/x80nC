@@ -1,1 +1,1 @@
-050287	2026-02-02T20:46:47	docs(deps): pin dependency range
+050288	2026-02-03T09:31:57	test(cli): make shutdown idempotent
