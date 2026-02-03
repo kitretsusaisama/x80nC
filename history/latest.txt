@@ -1,1 +1,1 @@
-050289	2026-02-03T09:40:25	build(api): simplify state machine
+050290	2026-02-03T09:51:59	refactor(cli): fix off-by-one in pagination
