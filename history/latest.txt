@@ -1,1 +1,1 @@
-050350	2026-02-03T17:03:31	docs(cli): add regression test for parser
+050351	2026-02-03T17:06:16	style(config): add retry backoff to client
