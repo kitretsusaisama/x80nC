@@ -1,1 +1,1 @@
-050316	2026-02-03T12:51:58	build(core): avoid double close
+050317	2026-02-03T13:00:19	test(api): add compat shim
