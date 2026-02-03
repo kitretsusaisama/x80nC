@@ -1,1 +1,1 @@
-050294	2026-02-03T10:10:15	fix(config): verify checksum before write
+050295	2026-02-03T10:20:45	refactor(ui): normalise unicode input
