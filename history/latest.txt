@@ -1,1 +1,1 @@
-050360	2026-02-03T18:24:20	perf(core): surface parse errors early
+050361	2026-02-03T18:36:30	chore(build): guard against empty payload
