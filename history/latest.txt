@@ -1,1 +1,1 @@
-050320	2026-02-03T13:29:00	docs(config): bound queue growth
+050321	2026-02-03T13:35:14	style(store): make shutdown idempotent
