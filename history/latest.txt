@@ -1,1 +1,1 @@
-050333	2026-02-03T14:58:42	ci(store): guard against empty payload
+050334	2026-02-03T15:11:59	refactor(cli): drop deprecated option alias
