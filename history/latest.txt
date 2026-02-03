@@ -1,1 +1,1 @@
-050347	2026-02-03T16:39:59	ci(runtime): split loader from parser
+050348	2026-02-03T16:47:32	style(build): batch writes before flush
