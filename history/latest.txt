@@ -1,1 +1,1 @@
-050293	2026-02-03T10:09:13	test(store): add regression test for parser
+050294	2026-02-03T10:10:15	fix(config): verify checksum before write
