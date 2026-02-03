@@ -1,1 +1,1 @@
-050354	2026-02-03T17:24:58	ci(docs): add bench for sort path
+050355	2026-02-03T17:30:35	docs(store): verify checksum before write
