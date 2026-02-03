@@ -1,1 +1,1 @@
-050318	2026-02-03T13:09:19	perf(store): fix race in init order
+050319	2026-02-03T13:19:38	chore(config): move constants to module
