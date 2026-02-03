@@ -1,1 +1,1 @@
-050323	2026-02-03T13:53:11	feat(core): batch writes before flush
+050324	2026-02-03T13:58:03	feat(ui): add structured log fields
