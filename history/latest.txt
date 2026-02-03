@@ -1,1 +1,1 @@
-050344	2026-02-03T16:14:25	chore(docs): document migration steps
+050345	2026-02-03T16:23:03	feat(api): add missing null check
