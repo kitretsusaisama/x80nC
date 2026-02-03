@@ -1,1 +1,1 @@
-050334	2026-02-03T15:11:59	refactor(cli): drop deprecated option alias
+050335	2026-02-03T15:23:49	docs(core): add guard for stale cursor
