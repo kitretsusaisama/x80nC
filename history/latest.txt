@@ -1,1 +1,1 @@
-050309	2026-02-03T11:57:29	feat(config): simplify state machine
+050310	2026-02-03T12:04:07	test(build): fix off-by-one in pagination
