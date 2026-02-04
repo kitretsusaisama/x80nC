@@ -1,1 +1,1 @@
-050378	2026-02-04T11:28:15	refactor(config): replace magic number with constant
+050379	2026-02-04T11:39:20	build(core): tighten input validation
