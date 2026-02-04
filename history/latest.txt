@@ -1,1 +1,1 @@
-050413	2026-02-04T16:22:05	ci(api): make shutdown idempotent
+050414	2026-02-04T16:29:12	ci(build): surface parse errors early
