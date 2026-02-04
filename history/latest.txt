@@ -1,1 +1,1 @@
-050430	2026-02-04T18:56:54	fix(ui): add schema version field
+050431	2026-02-04T19:01:53	perf(ui): align naming with spec
