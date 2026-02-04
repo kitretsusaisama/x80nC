@@ -1,1 +1,1 @@
-050369	2026-02-04T10:34:35	docs(runtime): add retry backoff to client
+050370	2026-02-04T10:38:55	ci(docs): verify checksum before write
