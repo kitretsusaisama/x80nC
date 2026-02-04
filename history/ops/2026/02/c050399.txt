@@ -1,0 +1,3 @@
+2026-02-04T14:40:21 build(config)
+build(config): add compat shim
+synthetic commit 50399/60000
