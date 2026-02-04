@@ -1,1 +1,1 @@
-050381	2026-02-04T11:55:40	feat(core): add bench for sort path
+050382	2026-02-04T12:04:04	build(cli): replace magic number with constant
