@@ -1,1 +1,1 @@
-050390	2026-02-04T13:28:43	ci(deps): add compat shim
+050391	2026-02-04T13:42:41	test(store): bound queue growth
