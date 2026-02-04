@@ -1,1 +1,1 @@
-050402	2026-02-04T14:58:03	style(runtime): document error codes
+050403	2026-02-04T15:02:46	feat(deps): avoid double close
