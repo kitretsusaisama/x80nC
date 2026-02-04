@@ -1,1 +1,1 @@
-050383	2026-02-04T12:18:39	chore(ui): harden path normalisation
+050384	2026-02-04T12:31:07	ci(store): fix off-by-one in pagination
