@@ -1,1 +1,1 @@
-050421	2026-02-04T17:31:45	test(api): normalise unicode input
+050422	2026-02-04T17:44:40	feat(core): make shutdown idempotent
