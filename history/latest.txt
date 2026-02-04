@@ -1,1 +1,1 @@
-050399	2026-02-04T14:40:21	build(config): add compat shim
+050400	2026-02-04T14:43:03	docs(build): avoid double close
