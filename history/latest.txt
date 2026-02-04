@@ -1,1 +1,1 @@
-050425	2026-02-04T18:20:02	fix(api): stabilise ordering of results
+050426	2026-02-04T18:23:54	chore(build): make shutdown idempotent
