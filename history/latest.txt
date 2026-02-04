@@ -1,1 +1,1 @@
-050423	2026-02-04T17:59:59	perf(runtime): shorten critical section
+050424	2026-02-04T18:11:14	test(build): avoid double close
