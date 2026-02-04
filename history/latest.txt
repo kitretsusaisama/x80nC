@@ -1,1 +1,1 @@
-050374	2026-02-04T11:06:23	ci(runtime): batch writes before flush
+050375	2026-02-04T11:11:58	feat(core): shorten critical section
