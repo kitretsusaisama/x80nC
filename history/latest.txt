@@ -1,1 +1,1 @@
-050397	2026-02-04T14:28:50	feat(build): drop deprecated option alias
+050398	2026-02-04T14:34:55	ci(config): add timeout to outbound call
