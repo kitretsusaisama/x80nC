@@ -1,1 +1,1 @@
-050375	2026-02-04T11:11:58	feat(core): shorten critical section
+050376	2026-02-04T11:20:36	style(core): stabilise ordering of results
