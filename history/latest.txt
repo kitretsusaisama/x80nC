@@ -1,1 +1,1 @@
-050434	2026-02-04T19:30:59	refactor(api): add schema version field
+050435	2026-02-04T19:32:27	style(cli): guard against empty payload
