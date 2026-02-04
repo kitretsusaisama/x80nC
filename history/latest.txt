@@ -1,1 +1,1 @@
-050370	2026-02-04T10:38:55	ci(docs): verify checksum before write
+050371	2026-02-04T10:47:19	style(cli): drop deprecated option alias
