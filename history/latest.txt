@@ -1,1 +1,1 @@
-050404	2026-02-04T15:13:28	style(api): add missing null check
+050405	2026-02-04T15:17:29	test(docs): shorten critical section
