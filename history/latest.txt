@@ -1,1 +1,1 @@
-050395	2026-02-04T14:12:57	chore(deps): avoid double close
+050396	2026-02-04T14:28:05	docs(cli): simplify state machine
