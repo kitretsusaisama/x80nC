@@ -1,1 +1,1 @@
-050393	2026-02-04T13:53:16	build(core): avoid double close
+050394	2026-02-04T14:05:27	build(config): pin dependency range
