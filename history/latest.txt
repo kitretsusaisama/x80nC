@@ -1,1 +1,1 @@
-050426	2026-02-04T18:23:54	chore(build): make shutdown idempotent
+050427	2026-02-04T18:24:39	refactor(api): batch writes before flush
