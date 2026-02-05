@@ -1,1 +1,1 @@
-050450	2026-02-05T14:37:11	ci(store): document migration steps
+050451	2026-02-05T14:41:03	style(core): verify checksum before write
