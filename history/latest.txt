@@ -1,1 +1,1 @@
-050482	2026-02-05T18:39:20	style(store): make shutdown idempotent
+050483	2026-02-05T18:43:46	refactor(build): fix race in init order
