@@ -1,1 +1,1 @@
-050492	2026-02-05T20:04:50	docs(store): drop deprecated option alias
+050493	2026-02-05T20:18:19	feat(core): tighten input validation
