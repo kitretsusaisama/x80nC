@@ -1,1 +1,1 @@
-050446	2026-02-05T14:12:01	feat(core): avoid double close
+050447	2026-02-05T14:17:54	perf(config): add timeout to outbound call
