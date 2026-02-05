@@ -1,1 +1,1 @@
-050457	2026-02-05T15:25:42	docs(build): normalise unicode input
+050458	2026-02-05T15:29:31	feat(build): add schema version field

@@ -1,0 +1,3 @@
+2026-02-05T15:29:31 feat(build)
+feat(build): add schema version field
+synthetic commit 50458/60000
