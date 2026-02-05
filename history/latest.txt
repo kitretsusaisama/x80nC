@@ -1,1 +1,1 @@
-050454	2026-02-05T15:02:42	test(cli): surface parse errors early
+050455	2026-02-05T15:07:48	feat(build): reduce allocation in hot loop
