@@ -1,1 +1,1 @@
-050465	2026-02-05T16:36:00	docs(deps): add guard for stale cursor
+050466	2026-02-05T16:47:24	ci(ui): fix incorrect default
