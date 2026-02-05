@@ -1,1 +1,1 @@
-050497	2026-02-05T20:39:51	fix(deps): reduce allocation in hot loop
+050498	2026-02-05T20:44:12	fix(deps): tighten input validation
