@@ -1,0 +1,3 @@
+2026-02-05T14:00:44 feat(store)
+feat(store): verify checksum before write
+synthetic commit 50445/60000
