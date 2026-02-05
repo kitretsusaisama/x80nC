@@ -1,1 +1,1 @@
-050479	2026-02-05T18:07:47	style(docs): fix incorrect default
+050480	2026-02-05T18:17:00	build(deps): add compat shim

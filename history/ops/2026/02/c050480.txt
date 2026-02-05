@@ -1,0 +1,3 @@
+2026-02-05T18:17:00 build(deps)
+build(deps): add compat shim
+synthetic commit 50480/60000
