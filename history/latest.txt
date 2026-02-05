@@ -1,1 +1,1 @@
-050491	2026-02-05T19:52:40	build(docs): remove dead branch
+050492	2026-02-05T20:04:50	docs(store): drop deprecated option alias
