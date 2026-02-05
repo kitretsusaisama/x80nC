@@ -1,1 +1,1 @@
-050487	2026-02-05T19:24:56	refactor(runtime): reduce allocation in hot loop
+050488	2026-02-05T19:36:47	perf(core): remove dead branch
