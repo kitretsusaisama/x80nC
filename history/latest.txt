@@ -1,1 +1,1 @@
-050493	2026-02-05T20:18:19	feat(core): tighten input validation
+050494	2026-02-05T20:26:33	perf(docs): add compat shim
