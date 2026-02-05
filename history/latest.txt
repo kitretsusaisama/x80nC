@@ -1,1 +1,1 @@
-050464	2026-02-05T16:27:31	refactor(runtime): add retry backoff to client
+050465	2026-02-05T16:36:00	docs(deps): add guard for stale cursor
