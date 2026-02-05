@@ -1,1 +1,1 @@
-050473	2026-02-05T17:43:34	fix(docs): add compat shim
+050474	2026-02-05T17:52:12	refactor(config): guard against empty payload
