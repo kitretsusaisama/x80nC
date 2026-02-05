@@ -1,1 +1,1 @@
-050453	2026-02-05T14:55:47	feat(runtime): avoid double close
+050454	2026-02-05T15:02:42	test(cli): surface parse errors early
