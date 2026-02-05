@@ -1,1 +1,1 @@
-050460	2026-02-05T15:45:32	fix(config): extract shared serializer
+050461	2026-02-05T15:56:42	fix(cli): batch writes before flush
