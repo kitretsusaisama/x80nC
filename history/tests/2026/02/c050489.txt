@@ -1,0 +1,3 @@
+2026-02-05T19:40:38 test(core)
+test(core): split loader from parser
+synthetic commit 50489/60000
