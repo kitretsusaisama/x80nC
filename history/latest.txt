@@ -1,1 +1,1 @@
-050474	2026-02-05T17:52:12	refactor(config): guard against empty payload
+050475	2026-02-05T17:53:43	chore(core): guard against empty payload

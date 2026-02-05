@@ -1,0 +1,3 @@
+2026-02-05T17:53:43 chore(core)
+chore(core): guard against empty payload
+synthetic commit 50475/60000
