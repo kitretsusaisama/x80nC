@@ -1,1 +1,1 @@
-050500	2026-02-05T20:55:19	build(config): remove dead branch
+050501	2026-02-05T21:01:24	style(docs): avoid double close
