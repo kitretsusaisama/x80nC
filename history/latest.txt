@@ -1,1 +1,1 @@
-050467	2026-02-05T17:01:11	chore(store): add regression test for parser
+050468	2026-02-05T17:07:48	docs(store): add missing null check
