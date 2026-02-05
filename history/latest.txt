@@ -1,1 +1,1 @@
-050469	2026-02-05T17:09:09	build(config): add compat shim
+050470	2026-02-05T17:18:50	style(config): remove dead branch
