@@ -1,1 +1,1 @@
-050438	2026-02-05T13:06:09	perf(api): add missing null check
+050439	2026-02-05T13:16:46	style(cli): fix off-by-one in pagination

@@ -1,0 +1,3 @@
+2026-02-05T13:16:46 style(cli)
+style(cli): fix off-by-one in pagination
+synthetic commit 50439/60000
