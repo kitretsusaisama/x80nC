@@ -1,1 +1,1 @@
-050502	2026-02-05T21:04:05	build(core): move constants to module
+050503	2026-02-05T21:17:25	refactor(build): move constants to module
