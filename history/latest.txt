@@ -1,1 +1,1 @@
-050483	2026-02-05T18:43:46	refactor(build): fix race in init order
+050484	2026-02-05T18:54:59	build(cli): add structured log fields
