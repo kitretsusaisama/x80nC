@@ -1,1 +1,1 @@
-050451	2026-02-05T14:41:03	style(core): verify checksum before write
+050452	2026-02-05T14:50:11	style(build): replace magic number with constant
