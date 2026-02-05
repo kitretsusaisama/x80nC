@@ -1,1 +1,1 @@
-050481	2026-02-05T18:25:39	perf(docs): document error codes
+050482	2026-02-05T18:39:20	style(store): make shutdown idempotent
