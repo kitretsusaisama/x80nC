@@ -1,1 +1,1 @@
-050506	2026-02-05T21:27:48	perf(cli): add schema version field
+050507	2026-02-05T21:32:43	style(ui): add timeout to outbound call
