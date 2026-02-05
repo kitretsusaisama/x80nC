@@ -1,1 +1,1 @@
-050495	2026-02-05T20:28:25	docs(deps): guard against empty payload
+050496	2026-02-05T20:34:43	style(build): tighten input validation
