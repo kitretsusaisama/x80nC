@@ -1,1 +1,1 @@
-050525	2026-02-06T12:39:44	ci(docs): align naming with spec
+050526	2026-02-06T12:57:19	feat(docs): replace magic number with constant
