@@ -1,1 +1,1 @@
-050521	2026-02-06T11:52:22	style(core): add schema version field
+050522	2026-02-06T12:08:44	chore(ui): batch writes before flush
