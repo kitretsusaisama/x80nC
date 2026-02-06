@@ -1,1 +1,1 @@
-050528	2026-02-06T13:16:41	fix(store): bound queue growth
+050529	2026-02-06T13:36:09	feat(store): batch writes before flush
