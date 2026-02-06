@@ -1,1 +1,1 @@
-050563	2026-02-06T18:42:13	build(store): add schema version field
+050564	2026-02-06T18:59:18	feat(build): add schema version field
