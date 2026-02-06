@@ -1,1 +1,1 @@
-050545	2026-02-06T16:14:07	docs(api): clean up unused imports
+050546	2026-02-06T16:28:04	style(config): pin dependency range
