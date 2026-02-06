@@ -1,1 +1,1 @@
-050523	2026-02-06T12:14:22	fix(api): collapse duplicate helpers
+050524	2026-02-06T12:27:34	feat(api): tighten input validation
