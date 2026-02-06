@@ -1,1 +1,1 @@
-050553	2026-02-06T17:21:22	chore(docs): collapse duplicate helpers
+050554	2026-02-06T17:26:50	docs(core): fix race in init order
