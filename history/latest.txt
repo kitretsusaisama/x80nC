@@ -1,1 +1,1 @@
-050515	2026-02-06T10:37:59	docs(deps): verify checksum before write
+050516	2026-02-06T10:49:36	docs(ui): tighten input validation
