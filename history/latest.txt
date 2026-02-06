@@ -1,1 +1,1 @@
-050558	2026-02-06T18:06:50	perf(core): surface parse errors early
+050559	2026-02-06T18:08:07	fix(cli): shorten critical section
