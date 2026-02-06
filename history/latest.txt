@@ -1,1 +1,1 @@
-050520	2026-02-06T11:49:40	perf(api): stabilise ordering of results
+050521	2026-02-06T11:52:22	style(core): add schema version field
