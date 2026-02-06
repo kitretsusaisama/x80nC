@@ -1,1 +1,1 @@
-050550	2026-02-06T16:51:32	docs(runtime): document error codes
+050551	2026-02-06T16:56:01	build(config): add regression test for parser
