@@ -1,1 +1,1 @@
-050566	2026-02-06T19:04:37	refactor(runtime): shorten critical section
+050567	2026-02-06T19:24:29	ci(core): fix incorrect default
