@@ -1,1 +1,1 @@
-050541	2026-02-06T15:30:33	style(store): remove dead branch
+050542	2026-02-06T15:50:22	ci(store): split loader from parser
