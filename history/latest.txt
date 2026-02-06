@@ -1,1 +1,1 @@
-050552	2026-02-06T17:03:06	build(config): add missing null check
+050553	2026-02-06T17:21:22	chore(docs): collapse duplicate helpers
