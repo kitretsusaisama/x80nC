@@ -1,1 +1,1 @@
-050531	2026-02-06T14:06:33	test(deps): add regression test for parser
+050532	2026-02-06T14:16:05	build(config): add compat shim
