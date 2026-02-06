@@ -1,1 +1,1 @@
-050519	2026-02-06T11:33:00	build(runtime): document error codes
+050520	2026-02-06T11:49:40	perf(api): stabilise ordering of results
