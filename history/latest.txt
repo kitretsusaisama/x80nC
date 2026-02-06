@@ -1,1 +1,1 @@
-050537	2026-02-06T15:07:05	fix(core): surface parse errors early
+050538	2026-02-06T15:13:06	chore(cli): fix off-by-one in pagination
