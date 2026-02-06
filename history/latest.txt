@@ -1,1 +1,1 @@
-050516	2026-02-06T10:49:36	docs(ui): tighten input validation
+050517	2026-02-06T11:06:32	feat(docs): batch writes before flush
