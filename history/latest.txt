@@ -1,1 +1,1 @@
-050596	2026-02-07T16:59:24	ci(deps): fix race in init order
+050597	2026-02-07T17:22:28	feat(cli): add missing null check
