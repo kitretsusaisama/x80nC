@@ -1,1 +1,1 @@
-050569	2026-02-06T19:36:47	build(ui): stabilise ordering of results
+050570	2026-02-07T11:42:56	test(ui): add missing null check

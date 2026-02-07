@@ -1,0 +1,3 @@
+2026-02-07T11:42:56 test(ui)
+test(ui): add missing null check
+synthetic commit 50570/60000
