@@ -1,1 +1,1 @@
-050602	2026-02-07T19:01:57	refactor(build): make shutdown idempotent
+050603	2026-02-07T19:06:55	ci(store): bound queue growth
