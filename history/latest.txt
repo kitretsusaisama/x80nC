@@ -1,1 +1,1 @@
-050587	2026-02-07T14:58:35	test(cli): add integration fixture
+050588	2026-02-07T15:17:00	perf(runtime): avoid double close
