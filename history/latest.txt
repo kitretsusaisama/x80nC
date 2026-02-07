@@ -1,1 +1,1 @@
-050599	2026-02-07T18:03:59	ci(deps): verify checksum before write
+050600	2026-02-07T18:16:56	test(runtime): document error codes
