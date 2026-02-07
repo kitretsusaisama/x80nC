@@ -1,1 +1,1 @@
-050585	2026-02-07T14:45:12	refactor(docs): replace magic number with constant
+050586	2026-02-07T14:53:10	docs(config): harden path normalisation

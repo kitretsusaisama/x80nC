@@ -1,0 +1,3 @@
+2026-02-07T14:53:10 docs(config)
+docs(config): harden path normalisation
+synthetic commit 50586/60000
