@@ -1,1 +1,1 @@
-050597	2026-02-07T17:22:28	feat(cli): add missing null check
+050598	2026-02-07T17:46:58	chore(api): verify checksum before write
