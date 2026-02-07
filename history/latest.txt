@@ -1,1 +1,1 @@
-050578	2026-02-07T13:22:47	build(core): extract shared serializer
+050579	2026-02-07T13:23:32	fix(ui): add retry backoff to client
