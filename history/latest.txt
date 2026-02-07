@@ -1,1 +1,1 @@
-050571	2026-02-07T12:05:28	build(deps): add structured log fields
+050572	2026-02-07T12:17:16	ci(api): tighten input validation
