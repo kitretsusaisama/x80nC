@@ -1,1 +1,1 @@
-050584	2026-02-07T14:39:22	chore(core): split loader from parser
+050585	2026-02-07T14:45:12	refactor(docs): replace magic number with constant
