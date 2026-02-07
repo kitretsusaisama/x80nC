@@ -1,1 +1,1 @@
-050609	2026-02-07T20:48:39	chore(core): simplify state machine
+050610	2026-02-07T20:49:24	fix(cli): add integration fixture
