@@ -1,1 +1,1 @@
-050570	2026-02-07T11:42:56	test(ui): add missing null check
+050571	2026-02-07T12:05:28	build(deps): add structured log fields
