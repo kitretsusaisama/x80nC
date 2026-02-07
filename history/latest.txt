@@ -1,1 +1,1 @@
-050588	2026-02-07T15:17:00	perf(runtime): avoid double close
+050589	2026-02-07T15:18:00	ci(ui): add compat shim
