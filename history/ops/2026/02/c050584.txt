@@ -1,0 +1,3 @@
+2026-02-07T14:39:22 chore(core)
+chore(core): split loader from parser
+synthetic commit 50584/60000
