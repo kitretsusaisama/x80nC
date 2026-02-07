@@ -1,1 +1,1 @@
-050594	2026-02-07T16:45:08	fix(config): avoid double close
+050595	2026-02-07T16:55:34	feat(build): cache resolved config
