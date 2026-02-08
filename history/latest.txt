@@ -1,1 +1,1 @@
-050639	2026-02-08T17:35:47	chore(docs): add compat shim
+050640	2026-02-08T17:40:31	build(docs): guard against empty payload
