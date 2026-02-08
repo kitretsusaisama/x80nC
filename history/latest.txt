@@ -1,1 +1,1 @@
-050618	2026-02-08T14:16:04	fix(api): harden path normalisation
+050619	2026-02-08T14:16:49	feat(build): add regression test for parser
