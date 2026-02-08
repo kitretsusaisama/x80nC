@@ -1,1 +1,1 @@
-050637	2026-02-08T17:14:46	ci(api): fix incorrect default
+050638	2026-02-08T17:21:35	style(store): move constants to module
