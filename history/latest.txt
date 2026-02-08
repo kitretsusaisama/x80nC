@@ -1,1 +1,1 @@
-050650	2026-02-08T19:23:40	perf(config): shorten critical section
+050651	2026-02-08T19:33:31	refactor(api): add schema version field
