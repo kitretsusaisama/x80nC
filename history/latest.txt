@@ -1,1 +1,1 @@
-050643	2026-02-08T18:11:39	refactor(docs): cache resolved config
+050644	2026-02-08T18:24:40	test(docs): normalise unicode input
