@@ -1,1 +1,1 @@
-050645	2026-02-08T18:28:26	style(config): tighten input validation
+050646	2026-02-08T18:34:59	ci(cli): add timeout to outbound call
