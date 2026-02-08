@@ -1,1 +1,1 @@
-050630	2026-02-08T16:18:31	feat(store): add structured log fields
+050631	2026-02-08T16:30:24	perf(config): fix incorrect default
