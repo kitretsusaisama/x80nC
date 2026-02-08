@@ -1,1 +1,1 @@
-050657	2026-02-08T20:03:35	test(config): add compat shim
+050658	2026-02-08T20:07:24	build(core): add bench for sort path
