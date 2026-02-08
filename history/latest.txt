@@ -1,1 +1,1 @@
-050611	2026-02-08T12:57:59	chore(build): guard against empty payload
+050612	2026-02-08T13:14:41	test(store): surface parse errors early
