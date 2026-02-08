@@ -1,1 +1,1 @@
-050627	2026-02-08T15:36:19	build(config): add schema version field
+050628	2026-02-08T15:50:14	style(runtime): align naming with spec
