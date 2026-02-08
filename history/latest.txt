@@ -1,1 +1,1 @@
-050653	2026-02-08T19:40:58	build(deps): cache resolved config
+050654	2026-02-08T19:49:03	build(config): guard against empty payload
