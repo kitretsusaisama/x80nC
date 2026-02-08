@@ -1,0 +1,3 @@
+2026-02-08T16:18:31 feat(store)
+feat(store): add structured log fields
+synthetic commit 50630/60000
