@@ -1,1 +1,1 @@
-050664	2026-02-08T21:01:25	test(api): cache resolved config
+050665	2026-02-08T21:13:22	chore(config): add compat shim
