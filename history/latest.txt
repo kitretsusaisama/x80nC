@@ -1,1 +1,1 @@
-050651	2026-02-08T19:33:31	refactor(api): add schema version field
+050652	2026-02-08T19:34:28	chore(core): extract shared serializer
