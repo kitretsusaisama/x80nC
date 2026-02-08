@@ -1,1 +1,1 @@
-050642	2026-02-08T18:03:44	fix(runtime): avoid double close
+050643	2026-02-08T18:11:39	refactor(docs): cache resolved config
