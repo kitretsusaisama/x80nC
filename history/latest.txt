@@ -1,1 +1,1 @@
-050638	2026-02-08T17:21:35	style(store): move constants to module
+050639	2026-02-08T17:35:47	chore(docs): add compat shim
