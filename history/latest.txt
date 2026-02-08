@@ -1,1 +1,1 @@
-050610	2026-02-07T20:49:24	fix(cli): add integration fixture
+050611	2026-02-08T12:57:59	chore(build): guard against empty payload
