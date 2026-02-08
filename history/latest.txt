@@ -1,1 +1,1 @@
-050616	2026-02-08T13:51:57	fix(cli): verify checksum before write
+050617	2026-02-08T14:08:36	refactor(docs): add missing null check
