@@ -1,1 +1,1 @@
-050615	2026-02-08T13:42:15	style(core): collapse duplicate helpers
+050616	2026-02-08T13:51:57	fix(cli): verify checksum before write
