@@ -1,1 +1,1 @@
-050668	2026-02-09T14:20:03	docs(api): drop deprecated option alias
+050669	2026-02-09T16:03:13	ci(store): add retry backoff to client
