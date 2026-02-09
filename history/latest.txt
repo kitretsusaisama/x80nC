@@ -1,1 +1,1 @@
-050673	2026-02-09T20:40:45	style(core): bound queue growth
+050674	2026-02-09T22:28:33	ci(ui): batch writes before flush
