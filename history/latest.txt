@@ -1,1 +1,1 @@
-050671	2026-02-09T18:11:48	docs(api): remove dead branch
+050672	2026-02-09T20:40:00	test(core): add missing null check
