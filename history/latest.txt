@@ -1,1 +1,1 @@
-050666	2026-02-08T21:15:25	refactor(store): reduce allocation in hot loop
+050667	2026-02-09T12:14:30	test(core): fix incorrect default
