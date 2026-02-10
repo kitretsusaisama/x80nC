@@ -1,0 +1,3 @@
+2026-02-10T18:49:22 fix(config)
+fix(config): add regression test for parser
+synthetic commit 50710/60000
