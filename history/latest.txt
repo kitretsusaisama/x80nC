@@ -1,1 +1,1 @@
-050716	2026-02-10T19:17:09	ci(ui): reduce allocation in hot loop
+050717	2026-02-10T19:20:19	chore(ui): split loader from parser
