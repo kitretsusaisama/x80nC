@@ -1,1 +1,1 @@
-050674	2026-02-09T22:28:33	ci(ui): batch writes before flush
+050675	2026-02-10T13:24:44	chore(deps): add regression test for parser
