@@ -1,1 +1,1 @@
-050728	2026-02-10T20:54:35	perf(config): drop deprecated option alias
+050729	2026-02-10T21:04:02	test(docs): fix race in init order
