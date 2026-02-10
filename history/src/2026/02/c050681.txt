@@ -1,0 +1,3 @@
+2026-02-10T14:20:50 refactor(ui)
+refactor(ui): reduce allocation in hot loop
+synthetic commit 50681/60000
