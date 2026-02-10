@@ -1,1 +1,1 @@
-050732	2026-02-10T21:31:40	style(store): add retry backoff to client
+050733	2026-02-10T21:37:02	refactor(cli): fix off-by-one in pagination
