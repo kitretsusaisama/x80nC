@@ -1,1 +1,1 @@
-050734	2026-02-10T21:49:01	fix(build): extract shared serializer
+050735	2026-02-10T21:52:40	test(core): bound queue growth
