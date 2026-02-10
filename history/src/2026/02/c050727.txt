@@ -1,0 +1,3 @@
+2026-02-10T20:43:17 fix(config)
+fix(config): fix off-by-one in pagination
+synthetic commit 50727/60000
