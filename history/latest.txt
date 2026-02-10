@@ -1,1 +1,1 @@
-050723	2026-02-10T20:15:15	docs(store): add integration fixture
+050724	2026-02-10T20:17:02	chore(runtime): add timeout to outbound call
