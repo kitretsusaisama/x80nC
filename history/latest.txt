@@ -1,1 +1,1 @@
-050686	2026-02-10T15:02:41	refactor(runtime): cache resolved config
+050687	2026-02-10T15:12:29	feat(cli): fix incorrect default
