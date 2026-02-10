@@ -1,1 +1,1 @@
-050737	2026-02-10T22:15:56	chore(store): verify checksum before write
+050738	2026-02-10T22:28:58	refactor(api): add regression test for parser
