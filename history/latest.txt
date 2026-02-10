@@ -1,1 +1,1 @@
-050730	2026-02-10T21:19:07	docs(cli): pin dependency range
+050731	2026-02-10T21:30:55	build(docs): normalise unicode input
