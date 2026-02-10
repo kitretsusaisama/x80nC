@@ -1,1 +1,1 @@
-050718	2026-02-10T19:28:09	test(build): extract shared serializer
+050719	2026-02-10T19:42:31	style(runtime): add schema version field
