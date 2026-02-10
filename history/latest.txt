@@ -1,1 +1,1 @@
-050678	2026-02-10T13:50:26	feat(core): collapse duplicate helpers
+050679	2026-02-10T13:59:25	ci(api): batch writes before flush
