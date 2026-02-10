@@ -1,1 +1,1 @@
-050701	2026-02-10T17:35:04	test(api): add regression test for parser
+050702	2026-02-10T17:50:12	chore(cli): pin dependency range
