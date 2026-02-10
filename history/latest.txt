@@ -1,1 +1,1 @@
-050681	2026-02-10T14:20:50	refactor(ui): reduce allocation in hot loop
+050682	2026-02-10T14:30:34	style(ui): move constants to module
