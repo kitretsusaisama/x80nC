@@ -1,1 +1,1 @@
-050705	2026-02-10T18:27:01	style(docs): align naming with spec
+050706	2026-02-10T18:30:46	ci(runtime): add structured log fields
