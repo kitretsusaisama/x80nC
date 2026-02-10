@@ -1,0 +1,3 @@
+2026-02-10T18:51:20 chore(docs)
+chore(docs): fix off-by-one in pagination
+synthetic commit 50711/60000

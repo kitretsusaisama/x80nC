@@ -1,1 +1,1 @@
-050710	2026-02-10T18:49:22	fix(config): add regression test for parser
+050711	2026-02-10T18:51:20	chore(docs): fix off-by-one in pagination
