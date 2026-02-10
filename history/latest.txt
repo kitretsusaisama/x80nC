@@ -1,1 +1,1 @@
-050682	2026-02-10T14:30:34	style(ui): move constants to module
+050683	2026-02-10T14:44:02	style(core): cache resolved config
