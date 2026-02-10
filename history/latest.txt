@@ -1,1 +1,1 @@
-050690	2026-02-10T15:40:21	build(config): add regression test for parser
+050691	2026-02-10T15:50:30	style(ui): add structured log fields
