@@ -1,1 +1,1 @@
-050729	2026-02-10T21:04:02	test(docs): fix race in init order
+050730	2026-02-10T21:19:07	docs(cli): pin dependency range
