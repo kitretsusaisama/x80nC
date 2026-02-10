@@ -1,1 +1,1 @@
-050706	2026-02-10T18:30:46	ci(runtime): add structured log fields
+050707	2026-02-10T18:32:02	refactor(core): add compat shim
