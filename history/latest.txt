@@ -1,1 +1,1 @@
-050740	2026-02-11T10:52:50	style(store): add schema version field
+050741	2026-02-11T11:08:39	fix(store): add missing null check
