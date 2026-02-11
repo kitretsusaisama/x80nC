@@ -1,1 +1,1 @@
-050758	2026-02-11T15:50:56	docs(api): clean up unused imports
+050759	2026-02-11T16:12:38	perf(cli): avoid double close
