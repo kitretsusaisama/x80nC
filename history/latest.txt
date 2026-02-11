@@ -1,1 +1,1 @@
-050755	2026-02-11T14:55:37	style(api): bound queue growth
+050756	2026-02-11T15:29:22	fix(core): extract shared serializer
