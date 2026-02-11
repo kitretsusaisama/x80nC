@@ -1,1 +1,1 @@
-050750	2026-02-11T13:20:32	build(api): add compat shim
+050751	2026-02-11T13:48:32	ci(docs): replace magic number with constant
