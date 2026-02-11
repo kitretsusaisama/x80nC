@@ -1,1 +1,1 @@
-050756	2026-02-11T15:29:22	fix(core): extract shared serializer
+050757	2026-02-11T15:35:15	fix(runtime): avoid double close
