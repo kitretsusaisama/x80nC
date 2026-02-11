@@ -1,0 +1,3 @@
+2026-02-11T19:13:52 fix(ui)
+fix(ui): split loader from parser
+synthetic commit 50768/60000
