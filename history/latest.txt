@@ -1,1 +1,1 @@
-050743	2026-02-11T11:43:58	ci(config): document error codes
+050744	2026-02-11T11:49:16	refactor(runtime): simplify state machine
