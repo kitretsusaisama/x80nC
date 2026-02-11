@@ -1,0 +1,3 @@
+2026-02-11T17:55:24 docs(config)
+docs(config): surface parse errors early
+synthetic commit 50763/60000
