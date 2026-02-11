@@ -1,1 +1,1 @@
-050754	2026-02-11T14:30:49	chore(store): add guard for stale cursor
+050755	2026-02-11T14:55:37	style(api): bound queue growth
