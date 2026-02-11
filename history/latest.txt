@@ -1,1 +1,1 @@
-050759	2026-02-11T16:12:38	perf(cli): avoid double close
+050760	2026-02-11T16:31:04	perf(cli): reduce allocation in hot loop
