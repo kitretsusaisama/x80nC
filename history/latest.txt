@@ -1,1 +1,1 @@
-050769	2026-02-11T19:25:37	build(config): add missing null check
+050770	2026-02-11T19:41:22	chore(ui): fix incorrect default
