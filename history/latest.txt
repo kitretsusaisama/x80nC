@@ -1,1 +1,1 @@
-050766	2026-02-11T18:42:04	docs(docs): bound queue growth
+050767	2026-02-11T18:43:49	perf(api): fix incorrect default
