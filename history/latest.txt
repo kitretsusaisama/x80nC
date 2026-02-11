@@ -1,1 +1,1 @@
-050744	2026-02-11T11:49:16	refactor(runtime): simplify state machine
+050745	2026-02-11T11:57:50	chore(runtime): document error codes
