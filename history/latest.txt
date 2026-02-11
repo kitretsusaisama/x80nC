@@ -1,1 +1,1 @@
-050765	2026-02-11T18:32:31	perf(deps): add retry backoff to client
+050766	2026-02-11T18:42:04	docs(docs): bound queue growth
