@@ -1,0 +1,3 @@
+2026-02-11T12:18:50 test(build)
+test(build): tighten input validation
+synthetic commit 50747/60000
