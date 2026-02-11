@@ -1,1 +1,1 @@
-050748	2026-02-11T12:35:53	ci(build): remove dead branch
+050749	2026-02-11T12:49:54	build(cli): fix race in init order
