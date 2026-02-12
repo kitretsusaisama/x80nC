@@ -1,1 +1,1 @@
-050775	2026-02-11T21:15:36	docs(build): stabilise ordering of results
+050776	2026-02-12T09:47:36	build(docs): batch writes before flush
