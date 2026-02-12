@@ -1,1 +1,1 @@
-050780	2026-02-12T13:30:39	feat(config): simplify state machine
+050781	2026-02-12T13:58:40	ci(deps): fix off-by-one in pagination
