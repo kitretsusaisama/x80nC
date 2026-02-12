@@ -1,1 +1,1 @@
-050783	2026-02-12T14:32:46	build(api): normalise unicode input
+050784	2026-02-12T15:33:38	feat(api): replace magic number with constant
