@@ -1,1 +1,1 @@
-050779	2026-02-12T12:15:23	fix(build): clean up unused imports
+050780	2026-02-12T13:30:39	feat(config): simplify state machine
