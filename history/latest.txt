@@ -1,1 +1,1 @@
-050790	2026-02-12T19:23:51	refactor(ui): document error codes
+050791	2026-02-12T20:33:25	perf(config): replace magic number with constant
