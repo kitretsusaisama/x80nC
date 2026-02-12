@@ -1,1 +1,1 @@
-050789	2026-02-12T19:18:33	build(core): verify checksum before write
+050790	2026-02-12T19:23:51	refactor(ui): document error codes
