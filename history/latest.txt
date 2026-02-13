@@ -1,1 +1,1 @@
-050818	2026-02-13T14:43:25	refactor(runtime): guard against empty payload
+050819	2026-02-13T14:54:57	build(build): reduce allocation in hot loop
