@@ -1,1 +1,1 @@
-050819	2026-02-13T14:54:57	build(build): reduce allocation in hot loop
+050820	2026-02-13T15:00:46	feat(cli): add retry backoff to client
