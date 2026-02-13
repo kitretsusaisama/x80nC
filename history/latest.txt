@@ -1,1 +1,1 @@
-050816	2026-02-13T14:23:45	docs(config): add compat shim
+050817	2026-02-13T14:33:46	build(deps): align naming with spec
