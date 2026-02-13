@@ -1,1 +1,1 @@
-050831	2026-02-13T16:30:05	fix(config): document migration steps
+050832	2026-02-13T16:42:12	refactor(deps): harden path normalisation
