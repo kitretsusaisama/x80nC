@@ -1,1 +1,1 @@
-050828	2026-02-13T16:08:14	fix(config): shorten critical section
+050829	2026-02-13T16:18:36	refactor(runtime): extract shared serializer
