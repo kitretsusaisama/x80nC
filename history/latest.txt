@@ -1,1 +1,1 @@
-050813	2026-02-13T14:00:52	chore(ui): move constants to module
+050814	2026-02-13T14:15:23	build(api): pin dependency range
