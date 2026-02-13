@@ -1,1 +1,1 @@
-050846	2026-02-13T18:18:58	perf(runtime): add schema version field
+050847	2026-02-13T18:30:58	feat(cli): add structured log fields
