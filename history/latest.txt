@@ -1,1 +1,1 @@
-050806	2026-02-13T12:59:22	chore(config): surface parse errors early
+050807	2026-02-13T13:04:18	docs(cli): extract shared serializer
