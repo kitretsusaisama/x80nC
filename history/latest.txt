@@ -1,1 +1,1 @@
-050821	2026-02-13T15:09:05	fix(config): normalise unicode input
+050822	2026-02-13T15:20:45	ci(ui): guard against empty payload
