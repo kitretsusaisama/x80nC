@@ -1,1 +1,1 @@
-050800	2026-02-13T12:03:29	refactor(docs): reduce allocation in hot loop
+050801	2026-02-13T12:15:44	test(runtime): surface parse errors early
