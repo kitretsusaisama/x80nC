@@ -1,1 +1,1 @@
-050822	2026-02-13T15:20:45	ci(ui): guard against empty payload
+050823	2026-02-13T15:28:09	refactor(build): drop deprecated option alias
