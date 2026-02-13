@@ -1,1 +1,1 @@
-050812	2026-02-13T13:49:02	refactor(cli): surface parse errors early
+050813	2026-02-13T14:00:52	chore(ui): move constants to module
