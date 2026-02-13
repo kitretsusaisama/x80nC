@@ -1,1 +1,1 @@
-050807	2026-02-13T13:04:18	docs(cli): extract shared serializer
+050808	2026-02-13T13:06:50	build(store): tighten input validation
