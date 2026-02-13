@@ -1,1 +1,1 @@
-050838	2026-02-13T17:25:37	docs(store): remove dead branch
+050839	2026-02-13T17:27:52	fix(config): verify checksum before write
