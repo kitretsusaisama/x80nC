@@ -1,1 +1,1 @@
-050801	2026-02-13T12:15:44	test(runtime): surface parse errors early
+050802	2026-02-13T12:19:12	docs(docs): batch writes before flush
