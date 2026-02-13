@@ -1,1 +1,1 @@
-050792	2026-02-12T22:03:06	ci(config): verify checksum before write
+050793	2026-02-13T11:04:24	chore(docs): make shutdown idempotent
