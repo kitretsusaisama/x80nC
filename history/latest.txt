@@ -1,1 +1,1 @@
-050836	2026-02-13T17:20:22	docs(api): add timeout to outbound call
+050837	2026-02-13T17:23:32	chore(core): pin dependency range
