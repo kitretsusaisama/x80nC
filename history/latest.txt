@@ -1,1 +1,1 @@
-050810	2026-02-13T13:29:12	fix(docs): avoid double close
+050811	2026-02-13T13:34:16	refactor(docs): make shutdown idempotent
