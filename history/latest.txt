@@ -1,1 +1,1 @@
-050808	2026-02-13T13:06:50	build(store): tighten input validation
+050809	2026-02-13T13:21:50	perf(ui): shorten critical section
