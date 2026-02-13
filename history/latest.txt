@@ -1,1 +1,1 @@
-050832	2026-02-13T16:42:12	refactor(deps): harden path normalisation
+050833	2026-02-13T16:48:36	feat(cli): pin dependency range
