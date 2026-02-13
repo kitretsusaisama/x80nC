@@ -1,1 +1,1 @@
-050842	2026-02-13T17:49:06	style(store): add schema version field
+050843	2026-02-13T17:57:54	ci(cli): tighten input validation
