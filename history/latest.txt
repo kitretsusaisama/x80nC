@@ -1,1 +1,1 @@
-050814	2026-02-13T14:15:23	build(api): pin dependency range
+050815	2026-02-13T14:18:13	perf(cli): move constants to module
