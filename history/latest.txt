@@ -1,1 +1,1 @@
-050845	2026-02-13T18:14:13	refactor(core): move constants to module
+050846	2026-02-13T18:18:58	perf(runtime): add schema version field
