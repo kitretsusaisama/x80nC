@@ -1,1 +1,1 @@
-050805	2026-02-13T12:44:50	build(config): add integration fixture
+050806	2026-02-13T12:59:22	chore(config): surface parse errors early
