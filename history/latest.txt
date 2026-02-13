@@ -1,1 +1,1 @@
-050840	2026-02-13T17:34:56	style(store): harden path normalisation
+050841	2026-02-13T17:48:12	test(deps): move constants to module
