@@ -1,1 +1,1 @@
-050833	2026-02-13T16:48:36	feat(cli): pin dependency range
+050834	2026-02-13T16:55:08	docs(runtime): fix off-by-one in pagination
