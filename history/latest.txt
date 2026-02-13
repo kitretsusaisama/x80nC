@@ -1,1 +1,1 @@
-050793	2026-02-13T11:04:24	chore(docs): make shutdown idempotent
+050794	2026-02-13T11:12:07	docs(cli): avoid double close
