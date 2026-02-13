@@ -1,1 +1,1 @@
-050825	2026-02-13T15:42:01	test(docs): move constants to module
+050826	2026-02-13T15:50:45	build(core): fix race in init order
