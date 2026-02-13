@@ -1,1 +1,1 @@
-050827	2026-02-13T15:57:19	ci(build): normalise unicode input
+050828	2026-02-13T16:08:14	fix(config): shorten critical section
