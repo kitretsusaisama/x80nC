@@ -1,1 +1,1 @@
-050795	2026-02-13T11:14:40	style(deps): extract shared serializer
+050796	2026-02-13T11:19:07	chore(docs): normalise unicode input
