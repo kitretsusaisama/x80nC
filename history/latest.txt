@@ -1,1 +1,1 @@
-050809	2026-02-13T13:21:50	perf(ui): shorten critical section
+050810	2026-02-13T13:29:12	fix(docs): avoid double close
