@@ -1,1 +1,1 @@
-050848	2026-02-13T18:32:57	fix(runtime): replace magic number with constant
+050849	2026-02-14T12:20:18	build(ui): surface parse errors early
