@@ -1,1 +1,1 @@
-050849	2026-02-14T12:20:18	build(ui): surface parse errors early
+050850	2026-02-14T14:41:49	ci(build): tighten input validation
