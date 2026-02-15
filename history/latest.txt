@@ -1,1 +1,1 @@
-050910	2026-02-15T17:35:59	test(config): normalise unicode input
+050911	2026-02-15T17:42:52	refactor(config): reduce allocation in hot loop
