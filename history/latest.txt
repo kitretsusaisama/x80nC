@@ -1,1 +1,1 @@
-050879	2026-02-15T14:14:40	ci(store): add bench for sort path
+050880	2026-02-15T14:16:57	chore(build): guard against empty payload
