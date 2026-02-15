@@ -1,1 +1,1 @@
-050884	2026-02-15T14:35:37	fix(deps): make shutdown idempotent
+050885	2026-02-15T14:37:23	fix(core): make shutdown idempotent
