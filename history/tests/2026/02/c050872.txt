@@ -1,0 +1,3 @@
+2026-02-15T13:34:30 test(cli)
+test(cli): move constants to module
+synthetic commit 50872/60000

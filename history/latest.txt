@@ -1,1 +1,1 @@
-050871	2026-02-15T13:29:46	docs(docs): move constants to module
+050872	2026-02-15T13:34:30	test(cli): move constants to module
