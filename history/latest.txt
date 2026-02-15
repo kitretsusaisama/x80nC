@@ -1,1 +1,1 @@
-050911	2026-02-15T17:42:52	refactor(config): reduce allocation in hot loop
+050912	2026-02-15T17:50:43	style(ui): document migration steps
