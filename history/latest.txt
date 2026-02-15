@@ -1,1 +1,1 @@
-050869	2026-02-15T13:17:21	build(api): normalise unicode input
+050870	2026-02-15T13:23:41	test(store): drop deprecated option alias
