@@ -1,1 +1,1 @@
-050905	2026-02-15T17:10:50	test(api): fix race in init order
+050906	2026-02-15T17:17:12	docs(core): align naming with spec
