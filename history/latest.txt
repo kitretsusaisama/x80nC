@@ -1,1 +1,1 @@
-050898	2026-02-15T16:26:35	perf(docs): add compat shim
+050899	2026-02-15T16:30:22	chore(deps): normalise unicode input
