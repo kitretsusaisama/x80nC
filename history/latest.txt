@@ -1,1 +1,1 @@
-050888	2026-02-15T15:07:43	style(cli): pin dependency range
+050889	2026-02-15T15:14:50	ci(cli): avoid double close
