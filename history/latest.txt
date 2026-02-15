@@ -1,1 +1,1 @@
-050883	2026-02-15T14:30:10	fix(config): add missing null check
+050884	2026-02-15T14:35:37	fix(deps): make shutdown idempotent
