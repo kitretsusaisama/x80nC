@@ -1,1 +1,1 @@
-050873	2026-02-15T13:39:49	ci(deps): pin dependency range
+050874	2026-02-15T13:50:17	refactor(core): fix race in init order
