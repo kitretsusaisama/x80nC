@@ -1,1 +1,1 @@
-050895	2026-02-15T16:07:32	refactor(runtime): document migration steps
+050896	2026-02-15T16:13:57	perf(store): replace magic number with constant
