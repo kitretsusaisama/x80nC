@@ -1,1 +1,1 @@
-050872	2026-02-15T13:34:30	test(cli): move constants to module
+050873	2026-02-15T13:39:49	ci(deps): pin dependency range
