@@ -1,1 +1,1 @@
-050876	2026-02-15T13:55:39	ci(store): reduce allocation in hot loop
+050877	2026-02-15T14:01:32	feat(build): tighten input validation
