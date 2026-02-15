@@ -1,1 +1,1 @@
-050854	2026-02-14T22:20:56	test(store): document error codes
+050855	2026-02-15T11:16:23	perf(store): add timeout to outbound call
