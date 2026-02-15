@@ -1,1 +1,1 @@
-050865	2026-02-15T12:39:57	feat(build): add bench for sort path
+050866	2026-02-15T12:42:43	style(cli): verify checksum before write
