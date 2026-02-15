@@ -1,1 +1,1 @@
-050916	2026-02-15T18:20:10	perf(docs): replace magic number with constant
+050917	2026-02-15T18:24:34	refactor(core): add retry backoff to client
