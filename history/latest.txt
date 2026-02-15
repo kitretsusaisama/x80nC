@@ -1,1 +1,1 @@
-050856	2026-02-15T11:22:15	build(build): add schema version field
+050857	2026-02-15T11:31:53	perf(config): replace magic number with constant
