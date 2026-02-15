@@ -1,1 +1,1 @@
-050906	2026-02-15T17:17:12	docs(core): align naming with spec
+050907	2026-02-15T17:22:03	refactor(docs): avoid double close
