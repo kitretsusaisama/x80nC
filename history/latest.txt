@@ -1,1 +1,1 @@
-050903	2026-02-15T16:56:15	feat(docs): add compat shim
+050904	2026-02-15T16:59:22	feat(cli): add guard for stale cursor
