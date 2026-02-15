@@ -1,1 +1,1 @@
-050899	2026-02-15T16:30:22	chore(deps): normalise unicode input
+050900	2026-02-15T16:34:23	perf(api): add regression test for parser
