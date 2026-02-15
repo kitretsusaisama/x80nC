@@ -1,1 +1,1 @@
-050882	2026-02-15T14:24:32	style(build): document migration steps
+050883	2026-02-15T14:30:10	fix(config): add missing null check
