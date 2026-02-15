@@ -1,1 +1,1 @@
-050902	2026-02-15T16:46:14	chore(ui): add retry backoff to client
+050903	2026-02-15T16:56:15	feat(docs): add compat shim
