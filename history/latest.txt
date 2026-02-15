@@ -1,1 +1,1 @@
-050912	2026-02-15T17:50:43	style(ui): document migration steps
+050913	2026-02-15T17:55:24	build(config): simplify state machine
