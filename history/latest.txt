@@ -1,1 +1,1 @@
-050904	2026-02-15T16:59:22	feat(cli): add guard for stale cursor
+050905	2026-02-15T17:10:50	test(api): fix race in init order
