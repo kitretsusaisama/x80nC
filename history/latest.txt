@@ -1,1 +1,1 @@
-050901	2026-02-15T16:40:49	chore(docs): add integration fixture
+050902	2026-02-15T16:46:14	chore(ui): add retry backoff to client
