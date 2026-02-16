@@ -1,1 +1,1 @@
-050918	2026-02-15T18:32:25	test(deps): collapse duplicate helpers
+050919	2026-02-16T13:01:53	ci(cli): fix off-by-one in pagination
