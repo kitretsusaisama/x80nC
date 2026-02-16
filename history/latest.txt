@@ -1,1 +1,1 @@
-050921	2026-02-16T15:06:33	docs(store): simplify state machine
+050922	2026-02-16T16:36:03	ci(cli): move constants to module
