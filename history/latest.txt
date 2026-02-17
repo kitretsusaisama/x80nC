@@ -1,1 +1,1 @@
-050929	2026-02-17T14:32:38	refactor(ui): verify checksum before write
+050930	2026-02-17T14:38:45	perf(build): make shutdown idempotent
