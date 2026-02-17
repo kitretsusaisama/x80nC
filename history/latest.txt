@@ -1,1 +1,1 @@
-050928	2026-02-17T13:43:30	feat(deps): drop deprecated option alias
+050929	2026-02-17T14:32:38	refactor(ui): verify checksum before write

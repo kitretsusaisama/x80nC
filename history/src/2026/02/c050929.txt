@@ -1,0 +1,3 @@
+2026-02-17T14:32:38 refactor(ui)
+refactor(ui): verify checksum before write
+synthetic commit 50929/60000
