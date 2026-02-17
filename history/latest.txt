@@ -1,1 +1,1 @@
-050938	2026-02-17T19:29:32	test(runtime): fix incorrect default
+050939	2026-02-17T20:06:03	build(ui): add structured log fields
