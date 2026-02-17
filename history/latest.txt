@@ -1,1 +1,1 @@
-050927	2026-02-17T13:14:28	style(api): document migration steps
+050928	2026-02-17T13:43:30	feat(deps): drop deprecated option alias
