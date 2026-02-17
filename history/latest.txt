@@ -1,1 +1,1 @@
-050936	2026-02-17T18:37:47	refactor(runtime): verify checksum before write
+050937	2026-02-17T18:54:58	refactor(ui): split loader from parser
