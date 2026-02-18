@@ -1,1 +1,1 @@
-050940	2026-02-18T13:24:04	test(cli): fix race in init order
+050941	2026-02-18T13:47:36	perf(core): harden path normalisation
