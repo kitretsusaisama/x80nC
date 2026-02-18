@@ -1,1 +1,1 @@
-050939	2026-02-17T20:06:03	build(ui): add structured log fields
+050940	2026-02-18T13:24:04	test(cli): fix race in init order
