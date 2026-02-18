@@ -1,1 +1,1 @@
-050948	2026-02-18T15:33:11	ci(store): add regression test for parser
+050949	2026-02-18T15:44:16	docs(ui): add retry backoff to client
