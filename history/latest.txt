@@ -1,1 +1,1 @@
-050969	2026-02-18T20:23:26	build(cli): split loader from parser
+050970	2026-02-18T20:42:37	refactor(deps): add integration fixture
