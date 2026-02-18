@@ -1,1 +1,1 @@
-050952	2026-02-18T16:30:45	style(deps): add integration fixture
+050953	2026-02-18T16:53:13	build(docs): batch writes before flush
