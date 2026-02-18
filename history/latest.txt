@@ -1,1 +1,1 @@
-050966	2026-02-18T19:34:30	test(docs): bound queue growth
+050967	2026-02-18T19:40:11	build(runtime): add guard for stale cursor
