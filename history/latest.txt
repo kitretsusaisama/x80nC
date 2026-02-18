@@ -1,1 +1,1 @@
-050967	2026-02-18T19:40:11	build(runtime): add guard for stale cursor
+050968	2026-02-18T20:04:54	chore(config): avoid double close
