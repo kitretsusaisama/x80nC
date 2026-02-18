@@ -1,1 +1,1 @@
-050943	2026-02-18T14:27:15	refactor(api): add compat shim
+050944	2026-02-18T14:36:32	ci(store): bound queue growth
