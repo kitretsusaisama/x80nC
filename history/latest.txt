@@ -1,1 +1,1 @@
-050961	2026-02-18T18:41:49	build(store): collapse duplicate helpers
+050962	2026-02-18T18:56:10	fix(config): drop deprecated option alias

@@ -1,0 +1,3 @@
+2026-02-18T18:56:10 fix(config)
+fix(config): drop deprecated option alias
+synthetic commit 50962/60000
