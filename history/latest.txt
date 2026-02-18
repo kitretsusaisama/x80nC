@@ -1,1 +1,1 @@
-050945	2026-02-18T14:51:49	ci(docs): move constants to module
+050946	2026-02-18T15:02:30	refactor(api): add missing null check
