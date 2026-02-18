@@ -1,1 +1,1 @@
-050949	2026-02-18T15:44:16	docs(ui): add retry backoff to client
+050950	2026-02-18T16:02:40	fix(store): simplify state machine
