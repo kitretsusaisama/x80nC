@@ -1,1 +1,1 @@
-050953	2026-02-18T16:53:13	build(docs): batch writes before flush
+050954	2026-02-18T16:57:52	style(deps): guard against empty payload
