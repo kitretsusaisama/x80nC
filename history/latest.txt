@@ -1,1 +1,1 @@
-050959	2026-02-18T18:19:18	build(config): bound queue growth
+050960	2026-02-18T18:25:39	chore(api): surface parse errors early
