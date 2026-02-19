@@ -1,1 +1,1 @@
-050973	2026-02-19T12:03:30	style(docs): document error codes
+050974	2026-02-19T12:14:05	style(build): make shutdown idempotent
