@@ -1,1 +1,1 @@
-050976	2026-02-19T14:48:37	test(runtime): cache resolved config
+050977	2026-02-19T15:43:10	fix(config): normalise unicode input
