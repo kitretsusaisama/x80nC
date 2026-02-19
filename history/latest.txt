@@ -1,1 +1,1 @@
-050977	2026-02-19T15:43:10	fix(config): normalise unicode input
+050978	2026-02-19T17:47:57	docs(runtime): reduce allocation in hot loop
