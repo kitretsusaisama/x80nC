@@ -1,1 +1,1 @@
-050975	2026-02-19T12:33:53	ci(api): split loader from parser
+050976	2026-02-19T14:48:37	test(runtime): cache resolved config
