@@ -1,1 +1,1 @@
-050997	2026-02-20T15:47:29	feat(deps): batch writes before flush
+050998	2026-02-20T15:50:06	perf(core): add integration fixture
