@@ -1,1 +1,1 @@
-051005	2026-02-20T18:10:48	chore(store): split loader from parser
+051006	2026-02-20T18:21:15	refactor(api): drop deprecated option alias
