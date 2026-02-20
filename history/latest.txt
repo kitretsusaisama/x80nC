@@ -1,1 +1,1 @@
-050982	2026-02-20T11:35:38	chore(config): normalise unicode input
+050983	2026-02-20T11:55:00	style(ui): drop deprecated option alias
