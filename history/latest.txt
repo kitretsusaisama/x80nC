@@ -1,1 +1,1 @@
-050991	2026-02-20T14:11:29	docs(core): batch writes before flush
+050992	2026-02-20T14:29:01	perf(deps): add integration fixture
