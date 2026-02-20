@@ -1,1 +1,1 @@
-051014	2026-02-20T20:41:39	fix(docs): normalise unicode input
+051015	2026-02-20T20:56:36	docs(core): add guard for stale cursor
