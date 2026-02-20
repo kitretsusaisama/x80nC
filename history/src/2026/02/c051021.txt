@@ -1,0 +1,3 @@
+2026-02-20T22:36:27 fix(api)
+fix(api): fix off-by-one in pagination
+synthetic commit 51021/60000
