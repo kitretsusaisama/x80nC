@@ -1,1 +1,1 @@
-051003	2026-02-20T17:33:13	chore(runtime): remove dead branch
+051004	2026-02-20T17:51:51	fix(ui): add guard for stale cursor
