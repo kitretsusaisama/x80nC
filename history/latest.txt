@@ -1,1 +1,1 @@
-050992	2026-02-20T14:29:01	perf(deps): add integration fixture
+050993	2026-02-20T14:57:17	chore(store): reduce allocation in hot loop
