@@ -1,1 +1,1 @@
-050988	2026-02-20T13:26:11	test(core): add guard for stale cursor
+050989	2026-02-20T13:34:46	style(docs): add regression test for parser
