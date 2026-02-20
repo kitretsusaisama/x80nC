@@ -1,0 +1,3 @@
+2026-02-20T19:23:43 docs(api)
+docs(api): add missing null check
+synthetic commit 51010/60000

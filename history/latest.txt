@@ -1,1 +1,1 @@
-051009	2026-02-20T19:21:30	fix(ui): collapse duplicate helpers
+051010	2026-02-20T19:23:43	docs(api): add missing null check
