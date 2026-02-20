@@ -1,1 +1,1 @@
-051004	2026-02-20T17:51:51	fix(ui): add guard for stale cursor
+051005	2026-02-20T18:10:48	chore(store): split loader from parser
