@@ -1,1 +1,1 @@
-051013	2026-02-20T20:24:37	docs(config): replace magic number with constant
+051014	2026-02-20T20:41:39	fix(docs): normalise unicode input
