@@ -1,1 +1,1 @@
-051012	2026-02-20T20:01:39	build(deps): align naming with spec
+051013	2026-02-20T20:24:37	docs(config): replace magic number with constant
