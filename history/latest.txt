@@ -1,1 +1,1 @@
-051006	2026-02-20T18:21:15	refactor(api): drop deprecated option alias
+051007	2026-02-20T18:28:34	feat(store): add structured log fields
