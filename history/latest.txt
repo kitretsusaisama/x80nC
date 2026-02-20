@@ -1,1 +1,1 @@
-050998	2026-02-20T15:50:06	perf(core): add integration fixture
+050999	2026-02-20T16:19:11	test(build): stabilise ordering of results
