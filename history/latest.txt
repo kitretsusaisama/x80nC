@@ -1,1 +1,1 @@
-050986	2026-02-20T12:40:42	perf(docs): fix incorrect default
+050987	2026-02-20T12:55:22	fix(build): add bench for sort path
