@@ -1,1 +1,1 @@
-050990	2026-02-20T13:43:05	perf(api): add missing null check
+050991	2026-02-20T14:11:29	docs(core): batch writes before flush
