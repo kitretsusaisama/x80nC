@@ -1,1 +1,1 @@
-051031	2026-02-21T14:40:14	perf(store): avoid double close
+051032	2026-02-21T14:51:08	chore(cli): add missing null check
