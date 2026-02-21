@@ -1,1 +1,1 @@
-051046	2026-02-21T18:45:29	style(store): add guard for stale cursor
+051047	2026-02-21T18:53:14	perf(core): pin dependency range
