@@ -1,1 +1,1 @@
-051036	2026-02-21T15:51:06	ci(api): stabilise ordering of results
+051037	2026-02-21T16:13:03	style(api): verify checksum before write
