@@ -1,1 +1,1 @@
-051037	2026-02-21T16:13:03	style(api): verify checksum before write
+051038	2026-02-21T16:23:21	build(config): add structured log fields
