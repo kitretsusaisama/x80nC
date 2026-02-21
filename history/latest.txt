@@ -1,1 +1,1 @@
-051045	2026-02-21T18:35:07	perf(api): extract shared serializer
+051046	2026-02-21T18:45:29	style(store): add guard for stale cursor
