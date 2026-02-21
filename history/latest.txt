@@ -1,1 +1,1 @@
-051030	2026-02-21T14:15:24	refactor(docs): surface parse errors early
+051031	2026-02-21T14:40:14	perf(store): avoid double close
