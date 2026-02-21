@@ -1,1 +1,1 @@
-051050	2026-02-21T19:25:06	ci(core): fix off-by-one in pagination
+051051	2026-02-21T19:31:59	ci(ui): shorten critical section
