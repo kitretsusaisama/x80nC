@@ -1,1 +1,1 @@
-051055	2026-02-21T20:28:17	refactor(docs): add missing null check
+051056	2026-02-21T20:41:50	style(store): replace magic number with constant

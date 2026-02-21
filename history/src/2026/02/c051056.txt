@@ -1,0 +1,3 @@
+2026-02-21T20:41:50 style(store)
+style(store): replace magic number with constant
+synthetic commit 51056/60000
