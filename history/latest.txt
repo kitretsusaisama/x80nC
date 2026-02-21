@@ -1,1 +1,1 @@
-051032	2026-02-21T14:51:08	chore(cli): add missing null check
+051033	2026-02-21T14:55:42	feat(core): collapse duplicate helpers
