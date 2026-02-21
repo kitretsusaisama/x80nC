@@ -1,1 +1,1 @@
-051042	2026-02-21T17:46:32	perf(config): reduce allocation in hot loop
+051043	2026-02-21T18:11:02	build(core): align naming with spec
