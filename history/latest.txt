@@ -1,1 +1,1 @@
-051047	2026-02-21T18:53:14	perf(core): pin dependency range
+051048	2026-02-21T18:54:33	refactor(ui): fix off-by-one in pagination
