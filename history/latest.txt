@@ -1,1 +1,1 @@
-051028	2026-02-21T13:32:55	chore(cli): add integration fixture
+051029	2026-02-21T13:50:48	style(ui): add retry backoff to client
