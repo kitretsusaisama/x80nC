@@ -1,1 +1,1 @@
-051029	2026-02-21T13:50:48	style(ui): add retry backoff to client
+051030	2026-02-21T14:15:24	refactor(docs): surface parse errors early
