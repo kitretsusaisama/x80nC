@@ -1,1 +1,1 @@
-051043	2026-02-21T18:11:02	build(core): align naming with spec
+051044	2026-02-21T18:16:30	fix(runtime): add timeout to outbound call
