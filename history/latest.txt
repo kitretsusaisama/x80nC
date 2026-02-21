@@ -1,1 +1,1 @@
-051044	2026-02-21T18:16:30	fix(runtime): add timeout to outbound call
+051045	2026-02-21T18:35:07	perf(api): extract shared serializer
