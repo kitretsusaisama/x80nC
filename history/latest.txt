@@ -1,1 +1,1 @@
-051060	2026-02-22T12:29:03	chore(runtime): bound queue growth
+051061	2026-02-22T12:43:37	feat(core): verify checksum before write
