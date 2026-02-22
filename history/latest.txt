@@ -1,1 +1,1 @@
-051086	2026-02-22T17:19:36	feat(runtime): remove dead branch
+051087	2026-02-22T17:23:37	fix(ui): guard against empty payload
