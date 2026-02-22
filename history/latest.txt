@@ -1,1 +1,1 @@
-051096	2026-02-22T18:48:09	test(build): extract shared serializer
+051097	2026-02-22T19:05:32	docs(ui): add guard for stale cursor
