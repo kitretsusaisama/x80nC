@@ -1,1 +1,1 @@
-051094	2026-02-22T18:11:58	feat(store): clean up unused imports
+051095	2026-02-22T18:29:55	feat(cli): document error codes
