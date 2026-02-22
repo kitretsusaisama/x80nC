@@ -1,1 +1,1 @@
-051072	2026-02-22T15:06:47	ci(cli): normalise unicode input
+051073	2026-02-22T15:23:44	feat(runtime): drop deprecated option alias
