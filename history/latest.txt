@@ -1,1 +1,1 @@
-051095	2026-02-22T18:29:55	feat(cli): document error codes
+051096	2026-02-22T18:48:09	test(build): extract shared serializer
