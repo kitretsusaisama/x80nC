@@ -1,1 +1,1 @@
-051084	2026-02-22T17:00:26	fix(store): bound queue growth
+051085	2026-02-22T17:02:15	docs(build): add structured log fields
