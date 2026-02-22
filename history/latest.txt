@@ -1,1 +1,1 @@
-051092	2026-02-22T17:58:47	ci(runtime): fix incorrect default
+051093	2026-02-22T18:05:09	refactor(build): add schema version field
