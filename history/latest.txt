@@ -1,1 +1,1 @@
-051100	2026-02-22T19:46:51	refactor(config): add integration fixture
+051101	2026-02-22T19:50:49	perf(runtime): split loader from parser
