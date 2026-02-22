@@ -1,0 +1,3 @@
+2026-02-22T12:54:27 refactor(cli)
+refactor(cli): add compat shim
+synthetic commit 51062/60000

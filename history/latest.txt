@@ -1,1 +1,1 @@
-051061	2026-02-22T12:43:37	feat(core): verify checksum before write
+051062	2026-02-22T12:54:27	refactor(cli): add compat shim
