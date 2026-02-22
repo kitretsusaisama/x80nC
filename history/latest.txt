@@ -1,1 +1,1 @@
-051076	2026-02-22T15:46:51	style(api): align naming with spec
+051077	2026-02-22T15:47:36	feat(store): drop deprecated option alias
