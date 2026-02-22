@@ -1,1 +1,1 @@
-051074	2026-02-22T15:25:51	perf(build): pin dependency range
+051075	2026-02-22T15:35:21	refactor(deps): split loader from parser
