@@ -1,0 +1,3 @@
+2026-02-22T17:00:26 fix(store)
+fix(store): bound queue growth
+synthetic commit 51084/60000

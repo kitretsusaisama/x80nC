@@ -1,1 +1,1 @@
-051083	2026-02-22T16:44:14	perf(ui): align naming with spec
+051084	2026-02-22T17:00:26	fix(store): bound queue growth
