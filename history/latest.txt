@@ -1,1 +1,1 @@
-051070	2026-02-22T14:36:12	chore(cli): document migration steps
+051071	2026-02-22T14:53:52	feat(core): normalise unicode input
