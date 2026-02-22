@@ -1,1 +1,1 @@
-051082	2026-02-22T16:26:26	test(deps): collapse duplicate helpers
+051083	2026-02-22T16:44:14	perf(ui): align naming with spec
