@@ -1,1 +1,1 @@
-051067	2026-02-22T13:51:46	style(ui): add timeout to outbound call
+051068	2026-02-22T14:06:35	refactor(cli): add structured log fields

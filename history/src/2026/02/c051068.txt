@@ -1,0 +1,3 @@
+2026-02-22T14:06:35 refactor(cli)
+refactor(cli): add structured log fields
+synthetic commit 51068/60000
