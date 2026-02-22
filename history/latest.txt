@@ -1,1 +1,1 @@
-051099	2026-02-22T19:34:40	build(config): collapse duplicate helpers
+051100	2026-02-22T19:46:51	refactor(config): add integration fixture
