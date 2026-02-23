@@ -1,1 +1,1 @@
-051107	2026-02-23T21:46:55	feat(runtime): tighten input validation
+051108	2026-02-23T22:59:49	build(cli): extract shared serializer
