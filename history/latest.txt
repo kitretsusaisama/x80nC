@@ -1,1 +1,1 @@
-051148	2026-02-24T16:32:09	ci(cli): bound queue growth
+051149	2026-02-24T16:38:17	chore(config): surface parse errors early
