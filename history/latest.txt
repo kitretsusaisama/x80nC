@@ -1,1 +1,1 @@
-051145	2026-02-24T16:18:33	perf(core): add retry backoff to client
+051146	2026-02-24T16:20:38	feat(cli): tighten input validation
