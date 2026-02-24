@@ -1,1 +1,1 @@
-051139	2026-02-24T15:07:08	perf(build): shorten critical section
+051140	2026-02-24T15:18:23	perf(ui): normalise unicode input
