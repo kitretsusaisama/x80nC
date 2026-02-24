@@ -1,1 +1,1 @@
-051142	2026-02-24T15:45:13	build(api): shorten critical section
+051143	2026-02-24T15:53:21	build(build): simplify state machine
