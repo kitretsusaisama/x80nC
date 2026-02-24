@@ -1,1 +1,1 @@
-051143	2026-02-24T15:53:21	build(build): simplify state machine
+051144	2026-02-24T16:10:41	fix(runtime): split loader from parser
