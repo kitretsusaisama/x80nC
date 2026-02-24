@@ -1,1 +1,1 @@
-051108	2026-02-23T22:59:49	build(cli): extract shared serializer
+051109	2026-02-24T09:19:00	perf(build): avoid double close
