@@ -1,1 +1,1 @@
-051124	2026-02-24T12:17:54	perf(config): avoid double close
+051125	2026-02-24T12:35:01	fix(build): document migration steps
