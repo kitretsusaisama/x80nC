@@ -1,1 +1,1 @@
-051121	2026-02-24T11:43:00	fix(config): document migration steps
+051122	2026-02-24T11:54:50	docs(runtime): add regression test for parser
