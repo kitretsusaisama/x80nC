@@ -1,1 +1,1 @@
-051120	2026-02-24T11:24:23	docs(ui): add missing null check
+051121	2026-02-24T11:43:00	fix(config): document migration steps
