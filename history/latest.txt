@@ -1,1 +1,1 @@
-051128	2026-02-24T13:11:04	style(ui): move constants to module
+051129	2026-02-24T13:21:23	feat(build): fix race in init order
