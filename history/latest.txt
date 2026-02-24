@@ -1,1 +1,1 @@
-051131	2026-02-24T13:46:22	ci(docs): add missing null check
+051132	2026-02-24T14:02:54	refactor(deps): batch writes before flush
