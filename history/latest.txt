@@ -1,1 +1,1 @@
-051159	2026-02-24T17:53:53	docs(deps): add compat shim
+051160	2026-02-24T18:08:04	docs(core): replace magic number with constant
