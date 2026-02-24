@@ -1,1 +1,1 @@
-051135	2026-02-24T14:27:29	feat(store): verify checksum before write
+051136	2026-02-24T14:34:41	build(build): align naming with spec
