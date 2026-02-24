@@ -1,1 +1,1 @@
-051125	2026-02-24T12:35:01	fix(build): document migration steps
+051126	2026-02-24T12:53:04	fix(docs): move constants to module
