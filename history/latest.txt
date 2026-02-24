@@ -1,1 +1,1 @@
-051160	2026-02-24T18:08:04	docs(core): replace magic number with constant
+051161	2026-02-24T18:13:44	ci(cli): split loader from parser
