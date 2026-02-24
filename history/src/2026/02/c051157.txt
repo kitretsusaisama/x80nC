@@ -1,0 +1,3 @@
+2026-02-24T17:45:32 style(runtime)
+style(runtime): surface parse errors early
+synthetic commit 51157/60000
