@@ -1,1 +1,1 @@
-051146	2026-02-24T16:20:38	feat(cli): tighten input validation
+051147	2026-02-24T16:25:21	test(store): guard against empty payload
