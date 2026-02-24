@@ -1,1 +1,1 @@
-051136	2026-02-24T14:34:41	build(build): align naming with spec
+051137	2026-02-24T14:53:12	ci(runtime): drop deprecated option alias
