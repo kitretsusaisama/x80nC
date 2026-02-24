@@ -1,1 +1,1 @@
-051166	2026-02-24T19:04:18	fix(docs): add bench for sort path
+051167	2026-02-24T19:20:18	chore(deps): simplify state machine
