@@ -1,1 +1,1 @@
-051152	2026-02-24T17:10:35	docs(config): add integration fixture
+051153	2026-02-24T17:11:48	feat(docs): replace magic number with constant
