@@ -1,1 +1,1 @@
-051141	2026-02-24T15:31:20	ci(ui): stabilise ordering of results
+051142	2026-02-24T15:45:13	build(api): shorten critical section
