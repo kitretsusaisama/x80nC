@@ -1,1 +1,1 @@
-051134	2026-02-24T14:24:37	fix(docs): document error codes
+051135	2026-02-24T14:27:29	feat(store): verify checksum before write
