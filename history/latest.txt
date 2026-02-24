@@ -1,1 +1,1 @@
-051167	2026-02-24T19:20:18	chore(deps): simplify state machine
+051168	2026-02-24T19:30:29	refactor(cli): fix incorrect default
