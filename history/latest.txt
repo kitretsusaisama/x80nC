@@ -1,1 +1,1 @@
-051138	2026-02-24T15:05:22	docs(runtime): pin dependency range
+051139	2026-02-24T15:07:08	perf(build): shorten critical section
