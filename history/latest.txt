@@ -1,1 +1,1 @@
-051155	2026-02-24T17:25:21	refactor(build): drop deprecated option alias
+051156	2026-02-24T17:40:35	docs(docs): add schema version field
