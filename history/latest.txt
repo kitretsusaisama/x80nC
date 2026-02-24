@@ -1,1 +1,1 @@
-051163	2026-02-24T18:28:33	chore(docs): pin dependency range
+051164	2026-02-24T18:29:46	test(runtime): extract shared serializer
