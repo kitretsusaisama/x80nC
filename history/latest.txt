@@ -1,1 +1,1 @@
-051171	2026-02-24T19:45:34	feat(deps): drop deprecated option alias
+051172	2026-02-24T20:00:04	feat(docs): add structured log fields
