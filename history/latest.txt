@@ -1,1 +1,1 @@
-051116	2026-02-24T10:34:18	fix(build): add missing null check
+051117	2026-02-24T10:52:13	fix(deps): add schema version field
