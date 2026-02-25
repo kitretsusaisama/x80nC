@@ -1,1 +1,1 @@
-051211	2026-02-25T15:55:46	fix(config): simplify state machine
+051212	2026-02-25T16:13:43	fix(core): pin dependency range
