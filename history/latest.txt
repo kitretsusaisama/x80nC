@@ -1,1 +1,1 @@
-051210	2026-02-25T15:44:18	refactor(build): harden path normalisation
+051211	2026-02-25T15:55:46	fix(config): simplify state machine
