@@ -1,1 +1,1 @@
-051173	2026-02-24T20:14:17	ci(docs): replace magic number with constant
+051174	2026-02-25T10:48:33	feat(runtime): reduce allocation in hot loop
