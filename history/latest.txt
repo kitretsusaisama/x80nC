@@ -1,1 +1,1 @@
-051177	2026-02-25T11:21:47	ci(cli): add schema version field
+051178	2026-02-25T11:39:57	feat(runtime): add schema version field
