@@ -1,1 +1,1 @@
-051182	2026-02-25T12:01:13	build(config): document migration steps
+051183	2026-02-25T12:10:56	refactor(docs): surface parse errors early
