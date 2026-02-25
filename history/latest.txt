@@ -1,1 +1,1 @@
-051195	2026-02-25T13:51:44	docs(ui): guard against empty payload
+051196	2026-02-25T14:01:11	refactor(cli): split loader from parser
