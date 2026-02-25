@@ -1,1 +1,1 @@
-051214	2026-02-25T16:34:35	perf(deps): surface parse errors early
+051215	2026-02-25T16:37:01	feat(deps): shorten critical section
