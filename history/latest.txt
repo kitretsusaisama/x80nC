@@ -1,1 +1,1 @@
-051202	2026-02-25T14:55:36	test(deps): reduce allocation in hot loop
+051203	2026-02-25T14:59:18	perf(ui): reduce allocation in hot loop
