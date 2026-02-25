@@ -1,1 +1,1 @@
-051193	2026-02-25T13:33:15	perf(deps): add bench for sort path
+051194	2026-02-25T13:36:49	perf(core): add timeout to outbound call
