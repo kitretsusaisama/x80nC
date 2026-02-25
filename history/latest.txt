@@ -1,1 +1,1 @@
-051207	2026-02-25T15:30:40	style(docs): batch writes before flush
+051208	2026-02-25T15:33:10	docs(config): shorten critical section
