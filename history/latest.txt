@@ -1,1 +1,1 @@
-051217	2026-02-25T17:09:06	docs(deps): align naming with spec
+051218	2026-02-25T17:21:40	test(deps): fix race in init order
