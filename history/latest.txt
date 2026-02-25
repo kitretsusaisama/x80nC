@@ -1,1 +1,1 @@
-051179	2026-02-25T11:45:09	perf(ui): batch writes before flush
+051180	2026-02-25T11:53:23	refactor(runtime): pin dependency range
