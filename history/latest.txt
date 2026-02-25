@@ -1,1 +1,1 @@
-051198	2026-02-25T14:23:15	fix(build): document error codes
+051199	2026-02-25T14:37:11	ci(api): surface parse errors early
