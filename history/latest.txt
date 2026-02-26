@@ -1,1 +1,1 @@
-051222	2026-02-26T12:56:12	perf(docs): avoid double close
+051223	2026-02-26T15:08:02	refactor(ui): fix race in init order
