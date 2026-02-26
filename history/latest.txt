@@ -1,1 +1,1 @@
-051224	2026-02-26T16:23:36	fix(runtime): remove dead branch
+051225	2026-02-26T19:12:58	docs(config): surface parse errors early
