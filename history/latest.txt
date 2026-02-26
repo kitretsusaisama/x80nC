@@ -1,1 +1,1 @@
-051226	2026-02-26T20:42:19	chore(ui): remove dead branch
+051227	2026-02-26T22:49:05	test(config): add guard for stale cursor
