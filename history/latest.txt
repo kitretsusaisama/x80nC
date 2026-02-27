@@ -1,1 +1,1 @@
-051252	2026-02-27T18:17:28	style(cli): add timeout to outbound call
+051253	2026-02-27T18:56:35	feat(store): add regression test for parser
