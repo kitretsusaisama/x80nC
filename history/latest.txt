@@ -1,1 +1,1 @@
-051255	2026-02-27T19:34:03	docs(store): add schema version field
+051256	2026-02-27T19:48:55	docs(cli): add guard for stale cursor
