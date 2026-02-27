@@ -1,1 +1,1 @@
-051244	2026-02-27T14:59:07	feat(cli): pin dependency range
+051245	2026-02-27T15:04:25	test(docs): reduce allocation in hot loop
