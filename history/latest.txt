@@ -1,1 +1,1 @@
-051245	2026-02-27T15:04:25	test(docs): reduce allocation in hot loop
+051246	2026-02-27T15:11:36	perf(core): cache resolved config
