@@ -1,1 +1,1 @@
-051242	2026-02-27T13:53:27	fix(ui): harden path normalisation
+051243	2026-02-27T14:19:25	test(build): stabilise ordering of results
