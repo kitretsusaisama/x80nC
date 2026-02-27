@@ -1,1 +1,1 @@
-051239	2026-02-27T12:53:33	feat(store): add missing null check
+051240	2026-02-27T13:02:10	test(deps): document error codes
