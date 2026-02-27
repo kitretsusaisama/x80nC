@@ -1,1 +1,1 @@
-051259	2026-02-27T20:38:36	fix(config): shorten critical section
+051260	2026-02-27T20:46:51	feat(cli): replace magic number with constant
