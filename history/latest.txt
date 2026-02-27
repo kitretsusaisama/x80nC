@@ -1,1 +1,1 @@
-051254	2026-02-27T19:33:18	feat(api): bound queue growth
+051255	2026-02-27T19:34:03	docs(store): add schema version field
