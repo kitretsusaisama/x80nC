@@ -1,1 +1,1 @@
-051256	2026-02-27T19:48:55	docs(cli): add guard for stale cursor
+051257	2026-02-27T20:08:09	feat(core): fix incorrect default
