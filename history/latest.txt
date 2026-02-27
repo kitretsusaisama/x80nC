@@ -1,1 +1,1 @@
-051236	2026-02-27T11:56:14	build(core): fix off-by-one in pagination
+051237	2026-02-27T12:35:28	docs(config): add compat shim
