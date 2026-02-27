@@ -1,1 +1,1 @@
-051250	2026-02-27T17:22:18	style(store): clean up unused imports
+051251	2026-02-27T17:38:26	ci(docs): add schema version field
