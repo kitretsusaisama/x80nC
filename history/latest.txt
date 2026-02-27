@@ -1,1 +1,1 @@
-051233	2026-02-27T10:59:07	test(build): move constants to module
+051234	2026-02-27T10:59:52	style(api): add structured log fields
