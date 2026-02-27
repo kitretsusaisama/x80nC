@@ -1,1 +1,1 @@
-051237	2026-02-27T12:35:28	docs(config): add compat shim
+051238	2026-02-27T12:44:26	refactor(config): split loader from parser
