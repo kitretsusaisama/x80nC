@@ -1,1 +1,1 @@
-051248	2026-02-27T16:28:24	docs(config): cache resolved config
+051249	2026-02-27T16:54:09	perf(core): tighten input validation
