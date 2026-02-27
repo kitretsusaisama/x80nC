@@ -1,1 +1,1 @@
-051247	2026-02-27T15:51:06	test(ui): guard against empty payload
+051248	2026-02-27T16:28:24	docs(config): cache resolved config
