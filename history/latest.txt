@@ -1,1 +1,1 @@
-051246	2026-02-27T15:11:36	perf(core): cache resolved config
+051247	2026-02-27T15:51:06	test(ui): guard against empty payload
