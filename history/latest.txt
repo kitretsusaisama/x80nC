@@ -1,1 +1,1 @@
-051238	2026-02-27T12:44:26	refactor(config): split loader from parser
+051239	2026-02-27T12:53:33	feat(store): add missing null check
