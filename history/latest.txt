@@ -1,1 +1,1 @@
-051231	2026-02-27T10:54:08	test(config): harden path normalisation
+051232	2026-02-27T10:55:52	test(config): normalise unicode input
