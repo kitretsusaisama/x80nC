@@ -1,1 +1,1 @@
-051232	2026-02-27T10:55:52	test(config): normalise unicode input
+051233	2026-02-27T10:59:07	test(build): move constants to module
