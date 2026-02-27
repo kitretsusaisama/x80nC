@@ -1,1 +1,1 @@
-051260	2026-02-27T20:46:51	feat(cli): replace magic number with constant
+051261	2026-02-27T21:15:31	ci(ui): batch writes before flush
