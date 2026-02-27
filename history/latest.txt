@@ -1,1 +1,1 @@
-051227	2026-02-26T22:49:05	test(config): add guard for stale cursor
+051228	2026-02-27T09:07:14	style(deps): add timeout to outbound call
