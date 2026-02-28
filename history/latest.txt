@@ -1,1 +1,1 @@
-051264	2026-02-28T12:05:51	refactor(docs): clean up unused imports
+051265	2026-02-28T16:26:37	perf(core): add regression test for parser
