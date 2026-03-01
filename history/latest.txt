@@ -1,1 +1,1 @@
-051273	2026-03-01T11:22:29	perf(build): pin dependency range
+051274	2026-03-01T11:37:56	style(ui): add timeout to outbound call
