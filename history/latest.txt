@@ -1,1 +1,1 @@
-051304	2026-03-01T16:00:06	ci(store): add schema version field
+051305	2026-03-01T16:01:53	chore(config): drop deprecated option alias
