@@ -1,1 +1,1 @@
-051271	2026-03-01T11:08:23	feat(docs): make shutdown idempotent
+051272	2026-03-01T11:18:41	chore(runtime): batch writes before flush
