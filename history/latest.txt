@@ -1,1 +1,1 @@
-051305	2026-03-01T16:01:53	chore(config): drop deprecated option alias
+051306	2026-03-01T16:08:57	fix(core): verify checksum before write
