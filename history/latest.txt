@@ -1,1 +1,1 @@
-051298	2026-03-01T15:26:45	chore(store): add retry backoff to client
+051299	2026-03-01T15:32:45	ci(config): move constants to module
