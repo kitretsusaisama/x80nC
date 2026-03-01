@@ -1,1 +1,1 @@
-051293	2026-03-01T14:40:21	ci(build): tighten input validation
+051294	2026-03-01T14:46:12	perf(deps): pin dependency range
