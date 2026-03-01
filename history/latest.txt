@@ -1,1 +1,1 @@
-051278	2026-03-01T12:22:37	refactor(docs): reduce allocation in hot loop
+051279	2026-03-01T12:26:03	test(deps): add guard for stale cursor
