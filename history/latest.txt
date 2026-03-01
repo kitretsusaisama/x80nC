@@ -1,1 +1,1 @@
-051287	2026-03-01T13:41:48	build(build): fix incorrect default
+051288	2026-03-01T13:54:53	ci(deps): pin dependency range
