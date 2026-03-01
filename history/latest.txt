@@ -1,1 +1,1 @@
-051306	2026-03-01T16:08:57	fix(core): verify checksum before write
+051307	2026-03-01T16:19:46	chore(docs): stabilise ordering of results
