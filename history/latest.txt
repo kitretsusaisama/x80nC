@@ -1,1 +1,1 @@
-051281	2026-03-01T12:43:14	build(docs): pin dependency range
+051282	2026-03-01T12:56:09	chore(config): fix race in init order
