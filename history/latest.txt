@@ -1,1 +1,1 @@
-051311	2026-03-01T16:54:57	ci(cli): add compat shim
+051312	2026-03-01T16:56:55	test(core): replace magic number with constant
