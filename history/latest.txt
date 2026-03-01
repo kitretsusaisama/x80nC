@@ -1,1 +1,1 @@
-051296	2026-03-01T15:03:35	perf(cli): document migration steps
+051297	2026-03-01T15:19:41	build(runtime): simplify state machine
