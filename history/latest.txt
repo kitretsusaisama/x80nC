@@ -1,1 +1,1 @@
-051320	2026-03-01T17:58:43	ci(docs): shorten critical section
+051321	2026-03-01T18:08:19	chore(core): guard against empty payload
