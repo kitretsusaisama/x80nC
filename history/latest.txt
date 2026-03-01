@@ -1,1 +1,1 @@
-051310	2026-03-01T16:39:39	chore(runtime): fix incorrect default
+051311	2026-03-01T16:54:57	ci(cli): add compat shim
