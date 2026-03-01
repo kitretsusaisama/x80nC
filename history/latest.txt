@@ -1,1 +1,1 @@
-051319	2026-03-01T17:50:20	style(ui): add retry backoff to client
+051320	2026-03-01T17:58:43	ci(docs): shorten critical section
