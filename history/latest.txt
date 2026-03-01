@@ -1,1 +1,1 @@
-051272	2026-03-01T11:18:41	chore(runtime): batch writes before flush
+051273	2026-03-01T11:22:29	perf(build): pin dependency range
