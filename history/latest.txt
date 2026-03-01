@@ -1,1 +1,1 @@
-051270	2026-03-01T11:00:26	build(deps): fix race in init order
+051271	2026-03-01T11:08:23	feat(docs): make shutdown idempotent
