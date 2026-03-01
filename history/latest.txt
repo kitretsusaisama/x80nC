@@ -1,1 +1,1 @@
-051301	2026-03-01T15:37:53	test(runtime): document error codes
+051302	2026-03-01T15:46:15	feat(core): surface parse errors early
