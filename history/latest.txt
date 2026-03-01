@@ -1,1 +1,1 @@
-051289	2026-03-01T14:04:37	style(store): normalise unicode input
+051290	2026-03-01T14:13:13	perf(deps): add schema version field
