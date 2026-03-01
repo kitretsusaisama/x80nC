@@ -1,1 +1,1 @@
-051300	2026-03-01T15:35:07	build(docs): normalise unicode input
+051301	2026-03-01T15:37:53	test(runtime): document error codes
