@@ -1,1 +1,1 @@
-051279	2026-03-01T12:26:03	test(deps): add guard for stale cursor
+051280	2026-03-01T12:30:20	perf(ui): surface parse errors early

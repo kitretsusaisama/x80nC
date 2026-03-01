@@ -1,0 +1,3 @@
+2026-03-01T12:30:20 perf(ui)
+perf(ui): surface parse errors early
+synthetic commit 51280/60000
