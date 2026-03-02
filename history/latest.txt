@@ -1,1 +1,1 @@
-051351	2026-03-02T14:57:11	perf(store): move constants to module
+051352	2026-03-02T15:06:11	fix(ui): cache resolved config
