@@ -1,1 +1,1 @@
-051334	2026-03-02T13:31:15	style(core): fix off-by-one in pagination
+051335	2026-03-02T13:35:39	chore(runtime): collapse duplicate helpers
