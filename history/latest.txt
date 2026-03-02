@@ -1,1 +1,1 @@
-051367	2026-03-02T16:01:46	style(runtime): add regression test for parser
+051368	2026-03-02T16:04:03	perf(core): drop deprecated option alias
