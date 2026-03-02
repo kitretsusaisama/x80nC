@@ -1,1 +1,1 @@
-051362	2026-03-02T15:50:17	test(cli): extract shared serializer
+051363	2026-03-02T15:53:28	refactor(api): make shutdown idempotent
