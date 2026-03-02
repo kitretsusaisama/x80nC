@@ -1,0 +1,3 @@
+2026-03-02T13:23:40 fix(store)
+fix(store): add compat shim
+synthetic commit 51332/60000
