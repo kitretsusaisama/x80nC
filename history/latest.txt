@@ -1,1 +1,1 @@
-051366	2026-03-02T16:00:20	fix(runtime): surface parse errors early
+051367	2026-03-02T16:01:46	style(runtime): add regression test for parser
