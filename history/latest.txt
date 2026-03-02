@@ -1,1 +1,1 @@
-051368	2026-03-02T16:04:03	perf(core): drop deprecated option alias
+051369	2026-03-02T16:09:06	fix(config): add regression test for parser
