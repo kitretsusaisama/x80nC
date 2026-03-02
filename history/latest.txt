@@ -1,1 +1,1 @@
-051388	2026-03-02T17:47:59	docs(config): cache resolved config
+051389	2026-03-02T17:54:53	build(deps): batch writes before flush
