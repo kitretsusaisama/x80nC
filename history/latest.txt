@@ -1,1 +1,1 @@
-051360	2026-03-02T15:37:56	build(cli): document migration steps
+051361	2026-03-02T15:43:24	feat(runtime): add guard for stale cursor
