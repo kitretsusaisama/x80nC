@@ -1,1 +1,1 @@
-051325	2026-03-02T12:51:01	chore(deps): fix race in init order
+051326	2026-03-02T12:57:24	feat(ui): add missing null check
