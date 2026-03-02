@@ -1,1 +1,1 @@
-051336	2026-03-02T13:44:26	feat(api): add bench for sort path
+051337	2026-03-02T13:49:22	refactor(cli): fix incorrect default
