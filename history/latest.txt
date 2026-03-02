@@ -1,1 +1,1 @@
-051338	2026-03-02T13:53:22	style(core): align naming with spec
+051339	2026-03-02T13:58:48	test(ui): replace magic number with constant
