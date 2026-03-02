@@ -1,1 +1,1 @@
-051373	2026-03-02T16:32:41	perf(api): collapse duplicate helpers
+051374	2026-03-02T16:39:47	feat(core): add structured log fields
