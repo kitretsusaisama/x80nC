@@ -1,1 +1,1 @@
-051348	2026-03-02T14:40:58	refactor(deps): collapse duplicate helpers
+051349	2026-03-02T14:49:20	perf(deps): verify checksum before write
