@@ -1,1 +1,1 @@
-051361	2026-03-02T15:43:24	feat(runtime): add guard for stale cursor
+051362	2026-03-02T15:50:17	test(cli): extract shared serializer
