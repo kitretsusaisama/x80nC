@@ -1,1 +1,1 @@
-051324	2026-03-02T12:46:09	style(deps): make shutdown idempotent
+051325	2026-03-02T12:51:01	chore(deps): fix race in init order
