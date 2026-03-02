@@ -1,0 +1,3 @@
+2026-03-02T13:08:24 perf(runtime)
+perf(runtime): shorten critical section
+synthetic commit 51328/60000
