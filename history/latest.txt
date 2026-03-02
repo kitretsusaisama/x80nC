@@ -1,1 +1,1 @@
-051344	2026-03-02T14:25:05	feat(ui): reduce allocation in hot loop
+051345	2026-03-02T14:30:04	refactor(cli): avoid double close
