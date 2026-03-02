@@ -1,0 +1,3 @@
+2026-03-02T16:54:16 chore(runtime)
+chore(runtime): add guard for stale cursor
+synthetic commit 51377/60000
