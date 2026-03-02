@@ -1,1 +1,1 @@
-051364	2026-03-02T15:56:12	build(core): add retry backoff to client
+051365	2026-03-02T15:57:22	perf(store): replace magic number with constant
