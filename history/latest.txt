@@ -1,1 +1,1 @@
-051357	2026-03-02T15:23:49	refactor(core): stabilise ordering of results
+051358	2026-03-02T15:27:52	refactor(runtime): add integration fixture
