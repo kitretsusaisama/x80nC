@@ -1,1 +1,1 @@
-051349	2026-03-02T14:49:20	perf(deps): verify checksum before write
+051350	2026-03-02T14:51:02	docs(config): cache resolved config
