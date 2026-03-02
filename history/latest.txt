@@ -1,1 +1,1 @@
-051384	2026-03-02T17:30:57	feat(docs): cache resolved config
+051385	2026-03-02T17:34:53	refactor(build): pin dependency range
