@@ -1,1 +1,1 @@
-051381	2026-03-02T17:15:40	refactor(docs): make shutdown idempotent
+051382	2026-03-02T17:20:38	build(store): add schema version field
