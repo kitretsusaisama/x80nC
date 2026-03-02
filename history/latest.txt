@@ -1,1 +1,1 @@
-051356	2026-03-02T15:22:04	chore(store): add timeout to outbound call
+051357	2026-03-02T15:23:49	refactor(core): stabilise ordering of results
