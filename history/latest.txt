@@ -1,1 +1,1 @@
-051359	2026-03-02T15:31:20	build(deps): remove dead branch
+051360	2026-03-02T15:37:56	build(cli): document migration steps
