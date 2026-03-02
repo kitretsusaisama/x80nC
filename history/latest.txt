@@ -1,1 +1,1 @@
-051383	2026-03-02T17:24:17	fix(runtime): fix off-by-one in pagination
+051384	2026-03-02T17:30:57	feat(docs): cache resolved config
