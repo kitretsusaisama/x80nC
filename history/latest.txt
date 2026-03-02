@@ -1,1 +1,1 @@
-051342	2026-03-02T14:16:12	ci(docs): add guard for stale cursor
+051343	2026-03-02T14:22:41	docs(api): bound queue growth
