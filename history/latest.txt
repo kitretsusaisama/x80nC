@@ -1,1 +1,1 @@
-051371	2026-03-02T16:18:14	docs(config): add structured log fields
+051372	2026-03-02T16:26:07	fix(cli): simplify state machine
