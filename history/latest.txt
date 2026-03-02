@@ -1,1 +1,1 @@
-051363	2026-03-02T15:53:28	refactor(api): make shutdown idempotent
+051364	2026-03-02T15:56:12	build(core): add retry backoff to client
