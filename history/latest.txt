@@ -1,1 +1,1 @@
-051326	2026-03-02T12:57:24	feat(ui): add missing null check
+051327	2026-03-02T12:59:47	refactor(deps): shorten critical section
