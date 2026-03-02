@@ -1,1 +1,1 @@
-051339	2026-03-02T13:58:48	test(ui): replace magic number with constant
+051340	2026-03-02T14:07:15	style(runtime): extract shared serializer
