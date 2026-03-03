@@ -1,1 +1,1 @@
-051396	2026-03-03T16:09:37	ci(store): tighten input validation
+051397	2026-03-03T17:07:14	chore(store): add compat shim
