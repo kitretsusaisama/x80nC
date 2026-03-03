@@ -1,1 +1,1 @@
-051399	2026-03-03T19:04:40	test(store): document migration steps
+051400	2026-03-03T20:50:53	ci(config): replace magic number with constant
