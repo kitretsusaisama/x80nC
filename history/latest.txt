@@ -1,1 +1,1 @@
-051394	2026-03-03T13:33:59	refactor(runtime): cache resolved config
+051395	2026-03-03T15:00:08	test(runtime): align naming with spec
