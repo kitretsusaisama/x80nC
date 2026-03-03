@@ -1,1 +1,1 @@
-051393	2026-03-03T12:58:46	chore(ui): drop deprecated option alias
+051394	2026-03-03T13:33:59	refactor(runtime): cache resolved config
