@@ -1,1 +1,1 @@
-051470	2026-03-04T17:47:00	test(docs): fix off-by-one in pagination
+051471	2026-03-04T17:52:57	docs(config): replace magic number with constant
