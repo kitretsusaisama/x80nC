@@ -1,1 +1,1 @@
-051411	2026-03-04T11:58:46	feat(core): remove dead branch
+051412	2026-03-04T12:04:48	refactor(config): batch writes before flush
