@@ -1,1 +1,1 @@
-051402	2026-03-03T22:33:53	feat(config): simplify state machine
+051403	2026-03-04T11:01:28	chore(docs): extract shared serializer
