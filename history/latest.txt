@@ -1,1 +1,1 @@
-051454	2026-03-04T16:07:56	ci(store): replace magic number with constant
+051455	2026-03-04T16:14:04	refactor(ui): tighten input validation
