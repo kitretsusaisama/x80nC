@@ -1,1 +1,1 @@
-051438	2026-03-04T14:41:28	feat(config): fix off-by-one in pagination
+051439	2026-03-04T14:44:13	chore(api): surface parse errors early
