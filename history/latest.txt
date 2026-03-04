@@ -1,1 +1,1 @@
-051448	2026-03-04T15:24:58	refactor(core): fix race in init order
+051449	2026-03-04T15:31:26	docs(cli): align naming with spec
