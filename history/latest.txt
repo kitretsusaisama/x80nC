@@ -1,1 +1,1 @@
-051443	2026-03-04T15:08:10	refactor(config): collapse duplicate helpers
+051444	2026-03-04T15:12:05	refactor(api): add missing null check
