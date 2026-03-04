@@ -1,1 +1,1 @@
-051465	2026-03-04T17:13:53	build(core): move constants to module
+051466	2026-03-04T17:20:26	build(deps): add compat shim
