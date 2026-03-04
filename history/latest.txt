@@ -1,1 +1,1 @@
-051446	2026-03-04T15:21:20	feat(build): add missing null check
+051447	2026-03-04T15:23:37	feat(core): add regression test for parser
