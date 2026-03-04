@@ -1,1 +1,1 @@
-051419	2026-03-04T12:46:32	docs(config): drop deprecated option alias
+051420	2026-03-04T12:51:59	style(store): avoid double close
