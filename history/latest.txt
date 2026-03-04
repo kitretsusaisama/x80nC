@@ -1,1 +1,1 @@
-051414	2026-03-04T12:16:48	test(api): document error codes
+051415	2026-03-04T12:24:13	feat(ui): batch writes before flush
