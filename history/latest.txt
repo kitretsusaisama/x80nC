@@ -1,1 +1,1 @@
-051437	2026-03-04T14:33:20	ci(core): harden path normalisation
+051438	2026-03-04T14:41:28	feat(config): fix off-by-one in pagination
