@@ -1,1 +1,1 @@
-051436	2026-03-04T14:24:29	fix(deps): tighten input validation
+051437	2026-03-04T14:33:20	ci(core): harden path normalisation
