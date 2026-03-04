@@ -1,1 +1,1 @@
-051403	2026-03-04T11:01:28	chore(docs): extract shared serializer
+051404	2026-03-04T11:10:54	test(build): surface parse errors early
