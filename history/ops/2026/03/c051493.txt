@@ -1,0 +1,3 @@
+2026-03-05T13:57:11 build(runtime)
+build(runtime): simplify state machine
+synthetic commit 51493/60000
