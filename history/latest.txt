@@ -1,1 +1,1 @@
-051491	2026-03-05T13:49:04	test(store): remove dead branch
+051492	2026-03-05T13:55:44	refactor(deps): verify checksum before write
