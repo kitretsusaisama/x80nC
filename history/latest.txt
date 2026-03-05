@@ -1,1 +1,1 @@
-051508	2026-03-05T17:11:40	build(store): replace magic number with constant
+051509	2026-03-05T17:25:00	ci(core): align naming with spec
