@@ -1,1 +1,1 @@
-051484	2026-03-05T12:53:21	refactor(config): cache resolved config
+051485	2026-03-05T13:09:16	perf(deps): bound queue growth
