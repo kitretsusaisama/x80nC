@@ -1,1 +1,1 @@
-051495	2026-03-05T14:38:14	build(config): split loader from parser
+051496	2026-03-05T14:43:26	build(cli): fix off-by-one in pagination
