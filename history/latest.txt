@@ -1,1 +1,1 @@
-051509	2026-03-05T17:25:00	ci(core): align naming with spec
+051510	2026-03-05T17:40:09	perf(runtime): bound queue growth
