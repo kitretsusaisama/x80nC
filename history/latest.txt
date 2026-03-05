@@ -1,1 +1,1 @@
-051483	2026-03-05T12:36:37	docs(config): clean up unused imports
+051484	2026-03-05T12:53:21	refactor(config): cache resolved config
