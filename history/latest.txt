@@ -1,1 +1,1 @@
-051503	2026-03-05T16:02:44	chore(core): avoid double close
+051504	2026-03-05T16:13:37	feat(cli): fix incorrect default
