@@ -1,1 +1,1 @@
-051522	2026-03-05T20:08:17	ci(store): replace magic number with constant
+051523	2026-03-05T20:23:57	chore(ui): simplify state machine
