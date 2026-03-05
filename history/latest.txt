@@ -1,1 +1,1 @@
-051481	2026-03-05T12:02:22	refactor(core): tighten input validation
+051482	2026-03-05T12:20:48	feat(core): fix incorrect default
