@@ -1,0 +1,3 @@
+2026-03-05T13:43:02 perf(core)
+perf(core): add compat shim
+synthetic commit 51489/60000

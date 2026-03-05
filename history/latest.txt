@@ -1,1 +1,1 @@
-051488	2026-03-05T13:39:20	docs(config): shorten critical section
+051489	2026-03-05T13:43:02	perf(core): add compat shim
