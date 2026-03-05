@@ -1,1 +1,1 @@
-051519	2026-03-05T19:21:20	test(docs): add retry backoff to client
+051520	2026-03-05T19:42:59	refactor(core): simplify state machine
