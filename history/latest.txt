@@ -1,1 +1,1 @@
-051493	2026-03-05T13:57:11	build(runtime): simplify state machine
+051494	2026-03-05T14:17:05	fix(deps): add missing null check
