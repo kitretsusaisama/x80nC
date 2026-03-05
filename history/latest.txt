@@ -1,1 +1,1 @@
-051485	2026-03-05T13:09:16	perf(deps): bound queue growth
+051486	2026-03-05T13:11:24	feat(docs): add compat shim
