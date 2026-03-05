@@ -1,1 +1,1 @@
-051514	2026-03-05T18:24:58	ci(build): add timeout to outbound call
+051515	2026-03-05T18:44:11	docs(cli): simplify state machine
