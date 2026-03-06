@@ -1,1 +1,1 @@
-051594	2026-03-06T17:13:55	refactor(ui): document error codes
+051595	2026-03-06T17:18:48	fix(ui): add guard for stale cursor
