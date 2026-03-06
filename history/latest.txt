@@ -1,1 +1,1 @@
-051567	2026-03-06T14:38:49	test(api): add bench for sort path
+051568	2026-03-06T14:40:33	feat(build): add guard for stale cursor
