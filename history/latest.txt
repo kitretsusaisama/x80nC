@@ -1,1 +1,1 @@
-051555	2026-03-06T13:30:33	chore(deps): tighten input validation
+051556	2026-03-06T13:32:22	chore(core): make shutdown idempotent
