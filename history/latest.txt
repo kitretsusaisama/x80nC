@@ -1,1 +1,1 @@
-051578	2026-03-06T15:53:16	perf(cli): add guard for stale cursor
+051579	2026-03-06T16:01:15	build(config): fix incorrect default
