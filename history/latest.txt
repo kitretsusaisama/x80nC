@@ -1,1 +1,1 @@
-051557	2026-03-06T13:41:13	fix(cli): add schema version field
+051558	2026-03-06T13:42:38	build(core): extract shared serializer
