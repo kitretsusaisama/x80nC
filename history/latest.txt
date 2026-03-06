@@ -1,1 +1,1 @@
-051538	2026-03-06T11:58:50	feat(docs): add compat shim
+051539	2026-03-06T12:08:12	feat(core): collapse duplicate helpers
