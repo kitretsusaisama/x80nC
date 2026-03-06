@@ -1,1 +1,1 @@
-051562	2026-03-06T14:11:17	feat(deps): fix incorrect default
+051563	2026-03-06T14:15:14	perf(core): fix race in init order
