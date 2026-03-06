@@ -1,1 +1,1 @@
-051526	2026-03-06T10:51:47	docs(api): fix race in init order
+051527	2026-03-06T10:54:13	style(core): add integration fixture
