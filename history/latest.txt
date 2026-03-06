@@ -1,1 +1,1 @@
-051569	2026-03-06T14:49:30	refactor(store): remove dead branch
+051570	2026-03-06T14:56:40	docs(core): add guard for stale cursor
