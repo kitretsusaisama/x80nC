@@ -1,1 +1,1 @@
-051565	2026-03-06T14:26:03	test(cli): surface parse errors early
+051566	2026-03-06T14:34:33	style(core): move constants to module
