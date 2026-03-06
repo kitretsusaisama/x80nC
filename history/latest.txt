@@ -1,1 +1,1 @@
-051530	2026-03-06T11:13:16	refactor(deps): fix incorrect default
+051531	2026-03-06T11:15:21	refactor(cli): add integration fixture
