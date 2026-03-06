@@ -1,1 +1,1 @@
-051574	2026-03-06T15:25:26	docs(store): add regression test for parser
+051575	2026-03-06T15:33:01	chore(api): cache resolved config
