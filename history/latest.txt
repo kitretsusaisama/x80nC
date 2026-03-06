@@ -1,1 +1,1 @@
-051564	2026-03-06T14:18:28	ci(build): add regression test for parser
+051565	2026-03-06T14:26:03	test(cli): surface parse errors early
