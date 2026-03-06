@@ -1,1 +1,1 @@
-051581	2026-03-06T16:05:54	fix(core): reduce allocation in hot loop
+051582	2026-03-06T16:12:03	feat(runtime): cache resolved config
