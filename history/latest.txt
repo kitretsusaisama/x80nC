@@ -1,1 +1,1 @@
-051536	2026-03-06T11:48:11	test(config): cache resolved config
+051537	2026-03-06T11:57:45	docs(docs): fix race in init order
