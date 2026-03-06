@@ -1,1 +1,1 @@
-051580	2026-03-06T16:03:43	fix(deps): align naming with spec
+051581	2026-03-06T16:05:54	fix(core): reduce allocation in hot loop

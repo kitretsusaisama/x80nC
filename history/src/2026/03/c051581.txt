@@ -1,0 +1,3 @@
+2026-03-06T16:05:54 fix(core)
+fix(core): reduce allocation in hot loop
+synthetic commit 51581/60000
