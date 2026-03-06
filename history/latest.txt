@@ -1,1 +1,1 @@
-051590	2026-03-06T17:03:36	chore(docs): guard against empty payload
+051591	2026-03-06T17:05:24	ci(runtime): add guard for stale cursor

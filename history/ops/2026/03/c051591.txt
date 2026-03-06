@@ -1,0 +1,3 @@
+2026-03-06T17:05:24 ci(runtime)
+ci(runtime): add guard for stale cursor
+synthetic commit 51591/60000
