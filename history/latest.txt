@@ -1,1 +1,1 @@
-051525	2026-03-06T10:49:50	build(runtime): reduce allocation in hot loop
+051526	2026-03-06T10:51:47	docs(api): fix race in init order
