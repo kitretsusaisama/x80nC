@@ -1,1 +1,1 @@
-051559	2026-03-06T13:50:32	style(cli): add guard for stale cursor
+051560	2026-03-06T13:58:37	feat(docs): document error codes
