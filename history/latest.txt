@@ -1,1 +1,1 @@
-051558	2026-03-06T13:42:38	build(core): extract shared serializer
+051559	2026-03-06T13:50:32	style(cli): add guard for stale cursor
