@@ -1,1 +1,1 @@
-051563	2026-03-06T14:15:14	perf(core): fix race in init order
+051564	2026-03-06T14:18:28	ci(build): add regression test for parser
