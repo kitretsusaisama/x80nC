@@ -1,1 +1,1 @@
-051550	2026-03-06T12:57:30	ci(docs): extract shared serializer
+051551	2026-03-06T13:04:08	perf(api): move constants to module
