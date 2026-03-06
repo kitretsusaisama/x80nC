@@ -1,1 +1,1 @@
-051583	2026-03-06T16:15:44	docs(config): avoid double close
+051584	2026-03-06T16:23:50	style(api): batch writes before flush
