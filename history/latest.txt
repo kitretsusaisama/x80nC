@@ -1,1 +1,1 @@
-051537	2026-03-06T11:57:45	docs(docs): fix race in init order
+051538	2026-03-06T11:58:50	feat(docs): add compat shim
