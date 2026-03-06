@@ -1,1 +1,1 @@
-051584	2026-03-06T16:23:50	style(api): batch writes before flush
+051585	2026-03-06T16:31:53	feat(config): extract shared serializer
