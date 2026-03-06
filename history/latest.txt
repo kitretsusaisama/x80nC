@@ -1,1 +1,1 @@
-051582	2026-03-06T16:12:03	feat(runtime): cache resolved config
+051583	2026-03-06T16:15:44	docs(config): avoid double close
