@@ -1,1 +1,1 @@
-051528	2026-03-06T11:03:03	docs(ui): harden path normalisation
+051529	2026-03-06T11:06:11	perf(build): add structured log fields
