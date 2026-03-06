@@ -1,1 +1,1 @@
-051554	2026-03-06T13:24:42	feat(store): add timeout to outbound call
+051555	2026-03-06T13:30:33	chore(deps): tighten input validation
