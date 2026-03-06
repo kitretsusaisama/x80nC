@@ -1,1 +1,1 @@
-051588	2026-03-06T16:48:15	docs(docs): collapse duplicate helpers
+051589	2026-03-06T16:55:29	refactor(ui): make shutdown idempotent
