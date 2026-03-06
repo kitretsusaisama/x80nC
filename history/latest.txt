@@ -1,1 +1,1 @@
-051571	2026-03-06T14:59:04	style(deps): split loader from parser
+051572	2026-03-06T15:08:52	build(runtime): move constants to module
