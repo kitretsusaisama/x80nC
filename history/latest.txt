@@ -1,1 +1,1 @@
-051608	2026-03-07T13:19:46	fix(config): document error codes
+051609	2026-03-07T13:35:21	chore(store): guard against empty payload
