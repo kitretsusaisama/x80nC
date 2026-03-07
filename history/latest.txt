@@ -1,1 +1,1 @@
-051623	2026-03-07T15:24:34	feat(store): fix off-by-one in pagination
+051624	2026-03-07T15:36:41	style(store): add integration fixture
