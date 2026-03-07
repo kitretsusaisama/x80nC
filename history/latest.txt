@@ -1,1 +1,1 @@
-051643	2026-03-07T18:27:04	refactor(api): bound queue growth
+051644	2026-03-07T18:36:41	test(core): batch writes before flush
