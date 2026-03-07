@@ -1,1 +1,1 @@
-051641	2026-03-07T18:08:51	chore(config): verify checksum before write
+051642	2026-03-07T18:20:26	docs(ui): add missing null check
