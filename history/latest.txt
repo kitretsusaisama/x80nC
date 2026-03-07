@@ -1,1 +1,1 @@
-051654	2026-03-07T20:00:45	fix(core): normalise unicode input
+051655	2026-03-07T20:07:38	fix(ui): fix incorrect default
