@@ -1,1 +1,1 @@
-051657	2026-03-07T20:16:42	perf(deps): drop deprecated option alias
+051658	2026-03-07T20:22:47	perf(api): shorten critical section
