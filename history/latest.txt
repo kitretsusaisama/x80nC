@@ -1,1 +1,1 @@
-051621	2026-03-07T15:10:03	ci(runtime): remove dead branch
+051622	2026-03-07T15:22:54	perf(config): drop deprecated option alias
