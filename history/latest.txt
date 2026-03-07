@@ -1,1 +1,1 @@
-051614	2026-03-07T14:08:28	feat(store): add compat shim
+051615	2026-03-07T14:19:45	fix(ui): batch writes before flush
