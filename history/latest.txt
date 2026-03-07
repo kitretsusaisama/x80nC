@@ -1,1 +1,1 @@
-051634	2026-03-07T16:54:44	test(docs): verify checksum before write
+051635	2026-03-07T16:56:56	docs(cli): add compat shim
