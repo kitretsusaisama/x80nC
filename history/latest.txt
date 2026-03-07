@@ -1,1 +1,1 @@
-051649	2026-03-07T19:28:26	feat(deps): harden path normalisation
+051650	2026-03-07T19:36:04	build(config): split loader from parser
