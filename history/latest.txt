@@ -1,1 +1,1 @@
-051618	2026-03-07T14:39:18	docs(cli): stabilise ordering of results
+051619	2026-03-07T14:40:56	fix(cli): guard against empty payload

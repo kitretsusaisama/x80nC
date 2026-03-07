@@ -1,0 +1,3 @@
+2026-03-07T14:40:56 fix(cli)
+fix(cli): guard against empty payload
+synthetic commit 51619/60000
