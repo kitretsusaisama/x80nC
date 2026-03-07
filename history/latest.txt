@@ -1,1 +1,1 @@
-051622	2026-03-07T15:22:54	perf(config): drop deprecated option alias
+051623	2026-03-07T15:24:34	feat(store): fix off-by-one in pagination
