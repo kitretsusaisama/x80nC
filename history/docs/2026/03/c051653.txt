@@ -1,0 +1,3 @@
+2026-03-07T19:59:35 docs(config)
+docs(config): guard against empty payload
+synthetic commit 51653/60000
