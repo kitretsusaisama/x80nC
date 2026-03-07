@@ -1,1 +1,1 @@
-051635	2026-03-07T16:56:56	docs(cli): add compat shim
+051636	2026-03-07T17:08:53	build(deps): add retry backoff to client
