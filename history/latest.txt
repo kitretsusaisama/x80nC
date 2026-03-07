@@ -1,1 +1,1 @@
-051626	2026-03-07T15:51:25	chore(config): collapse duplicate helpers
+051627	2026-03-07T16:01:04	chore(cli): extract shared serializer
