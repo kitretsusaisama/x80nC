@@ -1,1 +1,1 @@
-051632	2026-03-07T16:43:11	perf(api): fix race in init order
+051633	2026-03-07T16:45:12	feat(store): avoid double close
