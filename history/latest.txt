@@ -1,1 +1,1 @@
-051630	2026-03-07T16:14:21	build(runtime): document migration steps
+051631	2026-03-07T16:30:25	feat(build): make shutdown idempotent
