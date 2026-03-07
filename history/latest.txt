@@ -1,1 +1,1 @@
-051645	2026-03-07T18:43:04	style(deps): batch writes before flush
+051646	2026-03-07T18:55:17	build(api): add compat shim
