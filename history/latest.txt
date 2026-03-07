@@ -1,1 +1,1 @@
-051638	2026-03-07T17:27:30	build(runtime): tighten input validation
+051639	2026-03-07T17:42:35	test(cli): normalise unicode input
