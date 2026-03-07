@@ -1,1 +1,1 @@
-051616	2026-03-07T14:32:38	perf(store): add compat shim
+051617	2026-03-07T14:34:52	refactor(core): stabilise ordering of results
