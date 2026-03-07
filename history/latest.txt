@@ -1,1 +1,1 @@
-051653	2026-03-07T19:59:35	docs(config): guard against empty payload
+051654	2026-03-07T20:00:45	fix(core): normalise unicode input
