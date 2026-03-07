@@ -1,1 +1,1 @@
-051650	2026-03-07T19:36:04	build(config): split loader from parser
+051651	2026-03-07T19:41:22	perf(config): make shutdown idempotent
