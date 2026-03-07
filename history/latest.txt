@@ -1,1 +1,1 @@
-051658	2026-03-07T20:22:47	perf(api): shorten critical section
+051659	2026-03-07T20:25:27	test(store): move constants to module
