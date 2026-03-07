@@ -1,1 +1,1 @@
-051607	2026-03-07T13:04:44	feat(core): fix off-by-one in pagination
+051608	2026-03-07T13:19:46	fix(config): document error codes
