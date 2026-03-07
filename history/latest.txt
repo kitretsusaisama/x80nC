@@ -1,1 +1,1 @@
-051661	2026-03-07T20:34:16	fix(cli): add regression test for parser
+051662	2026-03-07T20:38:14	test(docs): surface parse errors early
