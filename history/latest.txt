@@ -1,1 +1,1 @@
-051598	2026-03-06T17:41:57	style(store): make shutdown idempotent
+051599	2026-03-07T11:52:13	feat(build): cache resolved config
