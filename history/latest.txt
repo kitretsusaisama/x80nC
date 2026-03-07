@@ -1,1 +1,1 @@
-051599	2026-03-07T11:52:13	feat(build): cache resolved config
+051600	2026-03-07T11:56:10	build(build): shorten critical section
