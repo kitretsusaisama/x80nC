@@ -1,1 +1,1 @@
-051669	2026-03-08T12:04:50	chore(config): add missing null check
+051670	2026-03-08T12:56:37	perf(docs): move constants to module
