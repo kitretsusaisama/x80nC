@@ -1,1 +1,1 @@
-051665	2026-03-07T21:09:34	docs(core): simplify state machine
+051666	2026-03-08T09:08:25	perf(deps): extract shared serializer
