@@ -1,1 +1,1 @@
-051673	2026-03-08T15:25:42	build(cli): add retry backoff to client
+051674	2026-03-08T16:14:21	docs(deps): avoid double close
