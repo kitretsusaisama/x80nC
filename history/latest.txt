@@ -1,1 +1,1 @@
-051674	2026-03-08T16:14:21	docs(deps): avoid double close
+051675	2026-03-08T17:35:17	test(api): fix race in init order
