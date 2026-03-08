@@ -1,1 +1,1 @@
-051666	2026-03-08T09:08:25	perf(deps): extract shared serializer
+051667	2026-03-08T10:10:50	refactor(config): extract shared serializer
