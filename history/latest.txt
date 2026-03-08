@@ -1,1 +1,1 @@
-051668	2026-03-08T11:38:21	ci(docs): tighten input validation
+051669	2026-03-08T12:04:50	chore(config): add missing null check
