@@ -1,1 +1,1 @@
-051676	2026-03-08T17:56:47	docs(build): extract shared serializer
+051677	2026-03-08T18:06:44	fix(store): add regression test for parser
