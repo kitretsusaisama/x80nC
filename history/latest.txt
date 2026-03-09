@@ -1,1 +1,1 @@
-051678	2026-03-08T18:19:51	chore(config): add structured log fields
+051679	2026-03-09T11:26:43	style(deps): add compat shim
