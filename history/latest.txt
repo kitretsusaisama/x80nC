@@ -1,1 +1,1 @@
-051684	2026-03-09T19:57:09	perf(runtime): fix incorrect default
+051685	2026-03-10T13:06:30	fix(core): add guard for stale cursor
