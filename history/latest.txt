@@ -1,1 +1,1 @@
-051693	2026-03-10T18:09:07	feat(core): guard against empty payload
+051694	2026-03-10T18:58:30	chore(ui): extract shared serializer
