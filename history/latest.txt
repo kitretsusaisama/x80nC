@@ -1,1 +1,1 @@
-051685	2026-03-10T13:06:30	fix(core): add guard for stale cursor
+051686	2026-03-10T13:38:38	test(cli): bound queue growth
