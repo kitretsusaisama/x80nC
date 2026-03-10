@@ -1,1 +1,1 @@
-051690	2026-03-10T16:15:07	refactor(ui): fix race in init order
+051691	2026-03-10T16:48:14	refactor(deps): bound queue growth
