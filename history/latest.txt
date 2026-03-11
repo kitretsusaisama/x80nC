@@ -1,1 +1,1 @@
-051702	2026-03-11T17:13:56	refactor(cli): harden path normalisation
+051703	2026-03-11T19:14:18	style(core): batch writes before flush
