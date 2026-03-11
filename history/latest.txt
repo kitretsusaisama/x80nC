@@ -1,1 +1,1 @@
-051699	2026-03-11T13:19:13	style(config): stabilise ordering of results
+051700	2026-03-11T14:48:59	test(cli): avoid double close
