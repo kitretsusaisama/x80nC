@@ -1,1 +1,1 @@
-051703	2026-03-11T19:14:18	style(core): batch writes before flush
+051704	2026-03-11T20:25:23	style(core): surface parse errors early
