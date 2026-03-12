@@ -1,1 +1,1 @@
-051704	2026-03-11T20:25:23	style(core): surface parse errors early
+051705	2026-03-12T09:36:51	test(docs): tighten input validation
