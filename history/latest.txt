@@ -1,1 +1,1 @@
-051712	2026-03-12T18:08:12	style(docs): add bench for sort path
+051713	2026-03-12T19:59:53	feat(runtime): guard against empty payload
