@@ -1,1 +1,1 @@
-051711	2026-03-12T17:08:55	feat(cli): add compat shim
+051712	2026-03-12T18:08:12	style(docs): add bench for sort path
