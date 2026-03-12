@@ -1,1 +1,1 @@
-051710	2026-03-12T15:56:32	style(store): fix incorrect default
+051711	2026-03-12T17:08:55	feat(cli): add compat shim
