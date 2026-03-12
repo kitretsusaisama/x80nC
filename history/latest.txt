@@ -1,1 +1,1 @@
-051713	2026-03-12T19:59:53	feat(runtime): guard against empty payload
+051714	2026-03-12T21:31:44	style(build): add structured log fields
