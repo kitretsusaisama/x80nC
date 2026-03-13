@@ -1,0 +1,3 @@
+2026-03-13T15:02:40 perf(build)
+perf(build): move constants to module
+synthetic commit 51748/60000

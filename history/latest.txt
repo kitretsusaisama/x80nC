@@ -1,1 +1,1 @@
-051747	2026-03-13T14:55:12	fix(api): shorten critical section
+051748	2026-03-13T15:02:40	perf(build): move constants to module
