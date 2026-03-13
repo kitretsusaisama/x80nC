@@ -1,1 +1,1 @@
-051749	2026-03-13T15:14:59	build(docs): fix race in init order
+051750	2026-03-13T15:16:17	ci(ui): document migration steps
