@@ -1,1 +1,1 @@
-051755	2026-03-13T15:34:00	test(runtime): add missing null check
+051756	2026-03-13T15:43:28	docs(ui): align naming with spec
