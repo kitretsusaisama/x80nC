@@ -1,1 +1,1 @@
-051748	2026-03-13T15:02:40	perf(build): move constants to module
+051749	2026-03-13T15:14:59	build(docs): fix race in init order
