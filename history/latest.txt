@@ -1,1 +1,1 @@
-051740	2026-03-13T14:02:17	style(ui): add regression test for parser
+051741	2026-03-13T14:07:26	ci(cli): cache resolved config
