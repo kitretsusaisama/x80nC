@@ -1,1 +1,1 @@
-051788	2026-03-13T20:01:36	style(runtime): split loader from parser
+051789	2026-03-13T20:03:29	fix(cli): document migration steps
