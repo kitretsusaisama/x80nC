@@ -1,1 +1,1 @@
-051762	2026-03-13T16:35:45	refactor(deps): fix incorrect default
+051763	2026-03-13T16:39:57	style(store): reduce allocation in hot loop
