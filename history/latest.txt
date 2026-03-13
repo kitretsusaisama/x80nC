@@ -1,1 +1,1 @@
-051779	2026-03-13T18:40:58	docs(deps): pin dependency range
+051780	2026-03-13T18:47:00	perf(store): shorten critical section
