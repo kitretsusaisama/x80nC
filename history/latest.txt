@@ -1,1 +1,1 @@
-051791	2026-03-13T20:18:46	refactor(deps): make shutdown idempotent
+051792	2026-03-13T20:31:18	fix(runtime): add compat shim
