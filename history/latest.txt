@@ -1,1 +1,1 @@
-051742	2026-03-13T14:09:09	refactor(build): stabilise ordering of results
+051743	2026-03-13T14:19:13	style(build): add compat shim
