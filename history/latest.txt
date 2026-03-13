@@ -1,1 +1,1 @@
-051780	2026-03-13T18:47:00	perf(store): shorten critical section
+051781	2026-03-13T19:00:52	fix(docs): document error codes
