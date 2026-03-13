@@ -1,1 +1,1 @@
-051750	2026-03-13T15:16:17	ci(ui): document migration steps
+051751	2026-03-13T15:19:53	chore(runtime): add regression test for parser

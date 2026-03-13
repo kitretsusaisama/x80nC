@@ -1,0 +1,3 @@
+2026-03-13T15:19:53 chore(runtime)
+chore(runtime): add regression test for parser
+synthetic commit 51751/60000
