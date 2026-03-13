@@ -1,1 +1,1 @@
-051722	2026-03-13T11:52:29	fix(cli): add integration fixture
+051723	2026-03-13T12:00:21	refactor(core): add regression test for parser
