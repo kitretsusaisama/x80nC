@@ -1,1 +1,1 @@
-051746	2026-03-13T14:49:53	style(api): split loader from parser
+051747	2026-03-13T14:55:12	fix(api): shorten critical section
