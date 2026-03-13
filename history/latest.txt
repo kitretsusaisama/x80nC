@@ -1,1 +1,1 @@
-051768	2026-03-13T17:17:23	feat(api): shorten critical section
+051769	2026-03-13T17:28:22	docs(deps): avoid double close
