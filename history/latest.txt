@@ -1,1 +1,1 @@
-051793	2026-03-13T20:35:32	test(deps): drop deprecated option alias
+051794	2026-03-13T20:40:11	build(build): extract shared serializer
