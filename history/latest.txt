@@ -1,1 +1,1 @@
-051738	2026-03-13T13:45:43	fix(docs): shorten critical section
+051739	2026-03-13T13:50:24	feat(core): cache resolved config
