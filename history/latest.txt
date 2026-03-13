@@ -1,1 +1,1 @@
-051756	2026-03-13T15:43:28	docs(ui): align naming with spec
+051757	2026-03-13T15:54:09	perf(build): verify checksum before write
