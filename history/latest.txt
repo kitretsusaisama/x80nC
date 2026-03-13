@@ -1,1 +1,1 @@
-051723	2026-03-13T12:00:21	refactor(core): add regression test for parser
+051724	2026-03-13T12:05:31	test(runtime): reduce allocation in hot loop
