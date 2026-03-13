@@ -1,1 +1,1 @@
-051727	2026-03-13T12:29:40	ci(deps): reduce allocation in hot loop
+051728	2026-03-13T12:34:22	fix(ui): shorten critical section
