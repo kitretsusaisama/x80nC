@@ -1,1 +1,1 @@
-051732	2026-03-13T13:08:54	ci(core): document error codes
+051733	2026-03-13T13:14:59	feat(api): move constants to module
