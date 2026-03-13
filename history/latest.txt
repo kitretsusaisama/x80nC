@@ -1,1 +1,1 @@
-051790	2026-03-13T20:13:38	feat(deps): document migration steps
+051791	2026-03-13T20:18:46	refactor(deps): make shutdown idempotent
