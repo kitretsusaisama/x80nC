@@ -1,1 +1,1 @@
-051753	2026-03-13T15:28:25	test(docs): normalise unicode input
+051754	2026-03-13T15:30:25	perf(store): add guard for stale cursor
