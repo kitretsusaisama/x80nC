@@ -1,1 +1,1 @@
-051739	2026-03-13T13:50:24	feat(core): cache resolved config
+051740	2026-03-13T14:02:17	style(ui): add regression test for parser
