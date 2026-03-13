@@ -1,1 +1,1 @@
-051777	2026-03-13T18:20:37	docs(build): verify checksum before write
+051778	2026-03-13T18:29:41	build(deps): align naming with spec
