@@ -1,1 +1,1 @@
-051783	2026-03-13T19:05:16	feat(deps): fix incorrect default
+051784	2026-03-13T19:17:23	build(docs): cache resolved config
