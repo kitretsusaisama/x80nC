@@ -1,1 +1,1 @@
-051785	2026-03-13T19:26:29	refactor(cli): normalise unicode input
+051786	2026-03-13T19:38:21	refactor(cli): replace magic number with constant
