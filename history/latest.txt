@@ -1,1 +1,1 @@
-051764	2026-03-13T16:43:39	chore(store): avoid double close
+051765	2026-03-13T16:50:29	refactor(config): fix incorrect default
