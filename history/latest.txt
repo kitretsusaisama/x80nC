@@ -1,1 +1,1 @@
-051726	2026-03-13T12:24:34	refactor(ui): add timeout to outbound call
+051727	2026-03-13T12:29:40	ci(deps): reduce allocation in hot loop
