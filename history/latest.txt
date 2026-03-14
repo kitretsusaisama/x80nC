@@ -1,1 +1,1 @@
-051798	2026-03-14T15:20:53	chore(core): add guard for stale cursor
+051799	2026-03-14T17:51:21	build(ui): collapse duplicate helpers
