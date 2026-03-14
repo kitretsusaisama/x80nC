@@ -1,1 +1,1 @@
-051795	2026-03-14T10:16:12	refactor(config): add bench for sort path
+051796	2026-03-14T10:16:57	perf(config): add structured log fields
