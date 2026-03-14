@@ -1,0 +1,3 @@
+2026-03-14T15:20:53 chore(core)
+chore(core): add guard for stale cursor
+synthetic commit 51798/60000
