@@ -1,1 +1,1 @@
-051796	2026-03-14T10:16:57	perf(config): add structured log fields
+051797	2026-03-14T13:12:25	ci(runtime): pin dependency range
