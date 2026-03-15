@@ -1,1 +1,1 @@
-051837	2026-03-15T20:13:12	fix(ui): make shutdown idempotent
+051838	2026-03-15T20:23:32	docs(ui): remove dead branch
