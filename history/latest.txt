@@ -1,1 +1,1 @@
-051829	2026-03-15T17:51:56	feat(build): harden path normalisation
+051830	2026-03-15T18:15:04	perf(runtime): stabilise ordering of results
