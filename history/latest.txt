@@ -1,1 +1,1 @@
-051823	2026-03-15T16:17:58	build(core): add regression test for parser
+051824	2026-03-15T16:21:49	fix(config): normalise unicode input
