@@ -1,1 +1,1 @@
-051806	2026-03-15T11:05:20	chore(api): guard against empty payload
+051807	2026-03-15T11:33:12	docs(build): extract shared serializer
