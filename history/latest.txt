@@ -1,1 +1,1 @@
-051809	2026-03-15T12:06:35	fix(store): add compat shim
+051810	2026-03-15T12:22:02	chore(cli): add schema version field
