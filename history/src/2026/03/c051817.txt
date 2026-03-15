@@ -1,0 +1,3 @@
+2026-03-15T14:29:02 refactor(store)
+refactor(store): replace magic number with constant
+synthetic commit 51817/60000
