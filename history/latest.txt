@@ -1,1 +1,1 @@
-051822	2026-03-15T15:45:31	refactor(docs): bound queue growth
+051823	2026-03-15T16:17:58	build(core): add regression test for parser
