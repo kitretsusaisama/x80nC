@@ -1,1 +1,1 @@
-051830	2026-03-15T18:15:04	perf(runtime): stabilise ordering of results
+051831	2026-03-15T18:18:35	style(build): surface parse errors early
