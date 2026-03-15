@@ -1,1 +1,1 @@
-051810	2026-03-15T12:22:02	chore(cli): add schema version field
+051811	2026-03-15T12:53:05	ci(build): simplify state machine
