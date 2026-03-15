@@ -1,1 +1,1 @@
-051807	2026-03-15T11:33:12	docs(build): extract shared serializer
+051808	2026-03-15T12:02:11	docs(cli): guard against empty payload
