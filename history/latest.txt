@@ -1,1 +1,1 @@
-051812	2026-03-15T13:24:46	build(build): reduce allocation in hot loop
+051813	2026-03-15T13:41:37	fix(cli): split loader from parser

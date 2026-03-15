@@ -1,0 +1,3 @@
+2026-03-15T13:41:37 fix(cli)
+fix(cli): split loader from parser
+synthetic commit 51813/60000
