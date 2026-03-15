@@ -1,1 +1,1 @@
-051803	2026-03-15T10:08:03	ci(core): drop deprecated option alias
+051804	2026-03-15T10:24:55	feat(config): guard against empty payload
