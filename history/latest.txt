@@ -1,1 +1,1 @@
-051835	2026-03-15T19:47:11	style(config): reduce allocation in hot loop
+051836	2026-03-15T19:58:12	refactor(store): make shutdown idempotent
