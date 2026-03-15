@@ -1,1 +1,1 @@
-051840	2026-03-15T20:57:44	refactor(deps): add bench for sort path
+051841	2026-03-15T21:03:02	perf(docs): simplify state machine
