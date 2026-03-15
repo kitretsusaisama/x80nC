@@ -1,1 +1,1 @@
-051824	2026-03-15T16:21:49	fix(config): normalise unicode input
+051825	2026-03-15T16:24:51	build(build): replace magic number with constant
