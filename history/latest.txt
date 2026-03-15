@@ -1,1 +1,1 @@
-051832	2026-03-15T18:37:11	docs(ui): normalise unicode input
+051833	2026-03-15T18:57:06	chore(config): extract shared serializer
