@@ -1,1 +1,1 @@
-051834	2026-03-15T19:16:16	chore(runtime): add retry backoff to client
+051835	2026-03-15T19:47:11	style(config): reduce allocation in hot loop
