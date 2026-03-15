@@ -1,1 +1,1 @@
-051802	2026-03-15T09:45:39	ci(config): fix race in init order
+051803	2026-03-15T10:08:03	ci(core): drop deprecated option alias
