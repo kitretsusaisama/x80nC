@@ -1,1 +1,1 @@
-051836	2026-03-15T19:58:12	refactor(store): make shutdown idempotent
+051837	2026-03-15T20:13:12	fix(ui): make shutdown idempotent
