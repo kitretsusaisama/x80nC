@@ -1,1 +1,1 @@
-051801	2026-03-15T09:36:30	build(deps): simplify state machine
+051802	2026-03-15T09:45:39	ci(config): fix race in init order
