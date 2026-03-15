@@ -1,1 +1,1 @@
-051825	2026-03-15T16:24:51	build(build): replace magic number with constant
+051826	2026-03-15T16:29:00	refactor(deps): cache resolved config
