@@ -1,1 +1,1 @@
-051811	2026-03-15T12:53:05	ci(build): simplify state machine
+051812	2026-03-15T13:24:46	build(build): reduce allocation in hot loop
