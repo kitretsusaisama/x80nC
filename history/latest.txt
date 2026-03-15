@@ -1,1 +1,1 @@
-051804	2026-03-15T10:24:55	feat(config): guard against empty payload
+051805	2026-03-15T10:40:06	test(cli): extract shared serializer
