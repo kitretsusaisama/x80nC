@@ -1,1 +1,1 @@
-051813	2026-03-15T13:41:37	fix(cli): split loader from parser
+051814	2026-03-15T13:45:41	ci(core): guard against empty payload

@@ -1,0 +1,3 @@
+2026-03-15T13:45:41 ci(core)
+ci(core): guard against empty payload
+synthetic commit 51814/60000
