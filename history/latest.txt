@@ -1,1 +1,1 @@
-051826	2026-03-15T16:29:00	refactor(deps): cache resolved config
+051827	2026-03-15T17:01:36	perf(deps): align naming with spec
