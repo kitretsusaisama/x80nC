@@ -1,1 +1,1 @@
-051819	2026-03-15T14:42:54	docs(deps): guard against empty payload
+051820	2026-03-15T15:05:33	chore(store): add retry backoff to client
