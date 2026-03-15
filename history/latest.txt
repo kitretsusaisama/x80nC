@@ -1,1 +1,1 @@
-051808	2026-03-15T12:02:11	docs(cli): guard against empty payload
+051809	2026-03-15T12:06:35	fix(store): add compat shim
