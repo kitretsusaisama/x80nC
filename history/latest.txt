@@ -1,1 +1,1 @@
-051815	2026-03-15T14:17:22	docs(core): drop deprecated option alias
+051816	2026-03-15T14:26:02	ci(docs): bound queue growth
