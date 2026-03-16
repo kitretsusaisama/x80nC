@@ -1,1 +1,1 @@
-051845	2026-03-16T14:53:29	ci(ui): avoid double close
+051846	2026-03-16T15:42:08	perf(runtime): batch writes before flush
