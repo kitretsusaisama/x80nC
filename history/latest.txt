@@ -1,1 +1,1 @@
-051844	2026-03-16T13:21:05	perf(core): add retry backoff to client
+051845	2026-03-16T14:53:29	ci(ui): avoid double close
