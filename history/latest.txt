@@ -1,1 +1,1 @@
-051848	2026-03-16T16:25:11	ci(docs): fix race in init order
+051849	2026-03-16T17:48:04	docs(runtime): guard against empty payload

@@ -1,0 +1,3 @@
+2026-03-16T17:48:04 docs(runtime)
+docs(runtime): guard against empty payload
+synthetic commit 51849/60000
