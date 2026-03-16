@@ -1,1 +1,1 @@
-051846	2026-03-16T15:42:08	perf(runtime): batch writes before flush
+051847	2026-03-16T15:49:20	perf(config): drop deprecated option alias
