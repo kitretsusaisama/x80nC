@@ -1,1 +1,1 @@
-051876	2026-03-17T18:30:55	chore(config): extract shared serializer
+051877	2026-03-17T18:44:47	build(cli): avoid double close

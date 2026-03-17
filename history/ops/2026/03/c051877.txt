@@ -1,0 +1,3 @@
+2026-03-17T18:44:47 build(cli)
+build(cli): avoid double close
+synthetic commit 51877/60000
