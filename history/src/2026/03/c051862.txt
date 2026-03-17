@@ -1,0 +1,3 @@
+2026-03-17T14:24:47 feat(core)
+feat(core): normalise unicode input
+synthetic commit 51862/60000
