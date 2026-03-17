@@ -1,1 +1,1 @@
-051869	2026-03-17T16:28:29	chore(docs): add compat shim
+051870	2026-03-17T16:56:19	refactor(core): add bench for sort path
