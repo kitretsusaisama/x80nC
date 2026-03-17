@@ -1,1 +1,1 @@
-051855	2026-03-17T12:48:03	refactor(docs): document migration steps
+051856	2026-03-17T13:03:47	ci(build): reduce allocation in hot loop
