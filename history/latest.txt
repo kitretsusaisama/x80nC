@@ -1,1 +1,1 @@
-051873	2026-03-17T18:11:25	style(ui): fix race in init order
+051874	2026-03-17T18:21:35	docs(runtime): shorten critical section
