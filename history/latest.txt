@@ -1,1 +1,1 @@
-051860	2026-03-17T13:51:10	perf(store): fix off-by-one in pagination
+051861	2026-03-17T13:54:42	chore(deps): replace magic number with constant
