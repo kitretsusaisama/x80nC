@@ -1,1 +1,1 @@
-051866	2026-03-17T15:27:33	fix(deps): surface parse errors early
+051867	2026-03-17T15:45:37	style(cli): extract shared serializer
