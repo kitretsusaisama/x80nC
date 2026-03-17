@@ -1,1 +1,1 @@
-051874	2026-03-17T18:21:35	docs(runtime): shorten critical section
+051875	2026-03-17T18:23:48	ci(cli): collapse duplicate helpers
