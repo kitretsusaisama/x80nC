@@ -1,1 +1,1 @@
-051878	2026-03-17T18:57:40	perf(deps): tighten input validation
+051879	2026-03-17T19:10:26	test(ui): pin dependency range
