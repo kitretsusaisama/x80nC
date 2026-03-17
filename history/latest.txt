@@ -1,1 +1,1 @@
-051865	2026-03-17T14:56:36	refactor(config): move constants to module
+051866	2026-03-17T15:27:33	fix(deps): surface parse errors early
