@@ -1,1 +1,1 @@
-051872	2026-03-17T17:48:51	feat(ui): normalise unicode input
+051873	2026-03-17T18:11:25	style(ui): fix race in init order
