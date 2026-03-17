@@ -1,1 +1,1 @@
-051849	2026-03-16T17:48:04	docs(runtime): guard against empty payload
+051850	2026-03-17T11:27:55	perf(deps): simplify state machine
