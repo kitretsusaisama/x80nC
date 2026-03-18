@@ -1,1 +1,1 @@
-051882	2026-03-18T15:23:07	ci(runtime): make shutdown idempotent
+051883	2026-03-18T18:40:13	test(build): align naming with spec
