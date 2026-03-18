@@ -1,1 +1,1 @@
-051880	2026-03-18T13:14:31	ci(config): move constants to module
+051881	2026-03-18T14:14:33	chore(core): add guard for stale cursor
