@@ -1,1 +1,1 @@
-051934	2026-03-19T17:26:02	fix(docs): add missing null check
+051935	2026-03-19T17:34:55	fix(config): add compat shim

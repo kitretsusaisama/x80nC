@@ -1,0 +1,3 @@
+2026-03-19T17:34:55 fix(config)
+fix(config): add compat shim
+synthetic commit 51935/60000
