@@ -1,1 +1,1 @@
-051935	2026-03-19T17:34:55	fix(config): add compat shim
+051936	2026-03-19T17:52:41	fix(cli): simplify state machine
