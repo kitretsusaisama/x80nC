@@ -1,0 +1,3 @@
+2026-03-19T15:06:13 feat(config)
+feat(config): harden path normalisation
+synthetic commit 51918/60000
