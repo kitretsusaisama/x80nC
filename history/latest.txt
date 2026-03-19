@@ -1,1 +1,1 @@
-051913	2026-03-19T14:10:22	style(api): avoid double close
+051914	2026-03-19T14:12:33	docs(store): add guard for stale cursor
