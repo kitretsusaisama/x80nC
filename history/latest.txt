@@ -1,1 +1,1 @@
-051957	2026-03-19T21:11:50	style(cli): fix incorrect default
+051958	2026-03-19T21:25:24	refactor(cli): fix off-by-one in pagination
