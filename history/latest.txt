@@ -1,1 +1,1 @@
-051900	2026-03-19T11:56:10	chore(deps): replace magic number with constant
+051901	2026-03-19T12:08:26	feat(build): cache resolved config
