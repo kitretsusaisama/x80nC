@@ -1,0 +1,3 @@
+2026-03-19T19:14:22 fix(config)
+fix(config): add structured log fields
+synthetic commit 51943/60000
