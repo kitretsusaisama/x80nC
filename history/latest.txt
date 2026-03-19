@@ -1,1 +1,1 @@
-051928	2026-03-19T16:32:37	fix(deps): add missing null check
+051929	2026-03-19T16:34:50	refactor(core): surface parse errors early
