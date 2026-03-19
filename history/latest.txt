@@ -1,1 +1,1 @@
-051945	2026-03-19T19:37:44	chore(ui): simplify state machine
+051946	2026-03-19T19:47:47	feat(build): bound queue growth
