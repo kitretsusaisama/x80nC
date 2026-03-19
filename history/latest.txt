@@ -1,1 +1,1 @@
-051964	2026-03-19T22:20:45	fix(config): collapse duplicate helpers
+051965	2026-03-19T22:29:15	perf(build): make shutdown idempotent
