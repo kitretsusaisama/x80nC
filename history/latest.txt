@@ -1,1 +1,1 @@
-051949	2026-03-19T20:11:46	feat(docs): add bench for sort path
+051950	2026-03-19T20:12:50	chore(api): verify checksum before write
