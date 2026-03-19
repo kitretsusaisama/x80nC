@@ -1,1 +1,1 @@
-051963	2026-03-19T22:17:34	perf(core): extract shared serializer
+051964	2026-03-19T22:20:45	fix(config): collapse duplicate helpers
