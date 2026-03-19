@@ -1,1 +1,1 @@
-051902	2026-03-19T12:23:04	refactor(cli): make shutdown idempotent
+051903	2026-03-19T12:26:12	fix(config): drop deprecated option alias
