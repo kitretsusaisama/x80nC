@@ -1,1 +1,1 @@
-051890	2026-03-19T10:17:59	style(runtime): add structured log fields
+051891	2026-03-19T10:31:23	test(config): pin dependency range
