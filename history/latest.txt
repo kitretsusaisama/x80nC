@@ -1,1 +1,1 @@
-051929	2026-03-19T16:34:50	refactor(core): surface parse errors early
+051930	2026-03-19T16:52:04	style(config): move constants to module
