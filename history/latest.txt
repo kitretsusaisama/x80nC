@@ -1,1 +1,1 @@
-051937	2026-03-19T18:10:16	perf(core): stabilise ordering of results
+051938	2026-03-19T18:23:22	refactor(ui): fix off-by-one in pagination
