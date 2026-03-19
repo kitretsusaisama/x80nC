@@ -1,0 +1,3 @@
+2026-03-19T12:23:04 refactor(cli)
+refactor(cli): make shutdown idempotent
+synthetic commit 51902/60000
