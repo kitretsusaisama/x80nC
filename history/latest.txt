@@ -1,1 +1,1 @@
-051922	2026-03-19T15:31:13	chore(config): verify checksum before write
+051923	2026-03-19T15:43:55	test(ui): add regression test for parser
