@@ -1,1 +1,1 @@
-051915	2026-03-19T14:17:52	ci(docs): verify checksum before write
+051916	2026-03-19T14:34:08	chore(config): add compat shim
