@@ -1,1 +1,1 @@
-051944	2026-03-19T19:24:18	fix(core): add retry backoff to client
+051945	2026-03-19T19:37:44	chore(ui): simplify state machine
