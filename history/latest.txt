@@ -1,1 +1,1 @@
-051907	2026-03-19T13:04:22	perf(ui): add timeout to outbound call
+051908	2026-03-19T13:17:58	test(store): split loader from parser
