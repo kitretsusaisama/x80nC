@@ -1,1 +1,1 @@
-051950	2026-03-19T20:12:50	chore(api): verify checksum before write
+051951	2026-03-19T20:21:58	feat(config): normalise unicode input
