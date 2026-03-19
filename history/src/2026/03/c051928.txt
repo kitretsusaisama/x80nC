@@ -1,0 +1,3 @@
+2026-03-19T16:32:37 fix(deps)
+fix(deps): add missing null check
+synthetic commit 51928/60000
