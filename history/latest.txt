@@ -1,1 +1,1 @@
-051911	2026-03-19T13:46:53	perf(ui): add integration fixture
+051912	2026-03-19T14:03:09	ci(config): add guard for stale cursor
