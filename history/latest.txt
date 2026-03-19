@@ -1,1 +1,1 @@
-051891	2026-03-19T10:31:23	test(config): pin dependency range
+051892	2026-03-19T10:48:01	style(store): add schema version field
