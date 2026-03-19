@@ -1,1 +1,1 @@
-051903	2026-03-19T12:26:12	fix(config): drop deprecated option alias
+051904	2026-03-19T12:36:30	perf(runtime): document migration steps
