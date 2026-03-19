@@ -1,1 +1,1 @@
-051909	2026-03-19T13:19:59	build(runtime): document error codes
+051910	2026-03-19T13:34:23	test(runtime): cache resolved config
