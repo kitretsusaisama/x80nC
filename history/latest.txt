@@ -1,1 +1,1 @@
-051960	2026-03-19T21:44:47	style(docs): cache resolved config
+051961	2026-03-19T21:56:55	perf(core): surface parse errors early
