@@ -1,1 +1,1 @@
-051946	2026-03-19T19:47:47	feat(build): bound queue growth
+051947	2026-03-19T20:00:55	perf(docs): guard against empty payload
