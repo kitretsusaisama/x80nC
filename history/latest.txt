@@ -1,1 +1,1 @@
-051897	2026-03-19T11:22:36	ci(core): remove dead branch
+051898	2026-03-19T11:38:06	build(store): simplify state machine
