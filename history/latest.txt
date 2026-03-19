@@ -1,1 +1,1 @@
-051925	2026-03-19T16:00:23	refactor(core): add bench for sort path
+051926	2026-03-19T16:06:32	docs(core): add timeout to outbound call
