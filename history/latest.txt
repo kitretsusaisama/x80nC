@@ -1,1 +1,1 @@
-051916	2026-03-19T14:34:08	chore(config): add compat shim
+051917	2026-03-19T14:49:03	refactor(config): add bench for sort path
