@@ -1,1 +1,1 @@
-051921	2026-03-19T15:28:04	docs(store): document migration steps
+051922	2026-03-19T15:31:13	chore(config): verify checksum before write
