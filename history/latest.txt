@@ -1,1 +1,1 @@
-051923	2026-03-19T15:43:55	test(ui): add regression test for parser
+051924	2026-03-19T15:46:23	chore(core): bound queue growth
