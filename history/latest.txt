@@ -1,1 +1,1 @@
-051936	2026-03-19T17:52:41	fix(cli): simplify state machine
+051937	2026-03-19T18:10:16	perf(core): stabilise ordering of results
