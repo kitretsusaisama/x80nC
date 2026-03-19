@@ -1,1 +1,1 @@
-051951	2026-03-19T20:21:58	feat(config): normalise unicode input
+051952	2026-03-19T20:28:28	feat(runtime): bound queue growth
