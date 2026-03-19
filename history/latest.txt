@@ -1,1 +1,1 @@
-051962	2026-03-19T22:10:01	ci(build): bound queue growth
+051963	2026-03-19T22:17:34	perf(core): extract shared serializer
