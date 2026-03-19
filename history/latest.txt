@@ -1,1 +1,1 @@
-051948	2026-03-19T20:03:10	build(ui): extract shared serializer
+051949	2026-03-19T20:11:46	feat(docs): add bench for sort path
