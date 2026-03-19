@@ -1,1 +1,1 @@
-051905	2026-03-19T12:47:30	style(ui): collapse duplicate helpers
+051906	2026-03-19T12:57:33	docs(build): verify checksum before write
