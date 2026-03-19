@@ -1,1 +1,1 @@
-051953	2026-03-19T20:29:31	style(api): add integration fixture
+051954	2026-03-19T20:45:58	fix(build): move constants to module
