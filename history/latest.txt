@@ -1,1 +1,1 @@
-051885	2026-03-18T20:54:28	chore(deps): add guard for stale cursor
+051886	2026-03-19T09:48:33	fix(core): shorten critical section
