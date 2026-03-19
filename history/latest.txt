@@ -1,1 +1,1 @@
-051932	2026-03-19T17:02:28	docs(docs): reduce allocation in hot loop
+051933	2026-03-19T17:18:17	chore(runtime): pin dependency range
