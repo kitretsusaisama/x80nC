@@ -1,0 +1,3 @@
+2026-03-19T10:17:59 style(runtime)
+style(runtime): add structured log fields
+synthetic commit 51890/60000
