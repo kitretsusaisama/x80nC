@@ -1,1 +1,1 @@
-051931	2026-03-19T17:01:12	build(store): remove dead branch
+051932	2026-03-19T17:02:28	docs(docs): reduce allocation in hot loop
