@@ -1,1 +1,1 @@
-051958	2026-03-19T21:25:24	refactor(cli): fix off-by-one in pagination
+051959	2026-03-19T21:32:14	perf(runtime): simplify state machine
