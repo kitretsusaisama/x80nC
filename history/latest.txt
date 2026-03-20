@@ -1,1 +1,1 @@
-051987	2026-03-20T14:20:34	fix(api): surface parse errors early
+051988	2026-03-20T14:39:47	chore(cli): add regression test for parser
