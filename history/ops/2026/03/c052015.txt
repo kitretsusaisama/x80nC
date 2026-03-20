@@ -1,0 +1,3 @@
+2026-03-20T19:19:52 build(ui)
+build(ui): make shutdown idempotent
+synthetic commit 52015/60000
