@@ -1,1 +1,1 @@
-051994	2026-03-20T15:52:14	build(docs): avoid double close
+051995	2026-03-20T16:08:30	fix(cli): harden path normalisation
