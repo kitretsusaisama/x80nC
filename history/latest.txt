@@ -1,1 +1,1 @@
-051998	2026-03-20T16:33:01	docs(build): simplify state machine
+051999	2026-03-20T16:36:20	docs(core): extract shared serializer
