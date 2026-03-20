@@ -1,1 +1,1 @@
-051978	2026-03-20T12:37:45	build(docs): shorten critical section
+051979	2026-03-20T12:38:54	docs(core): avoid double close
