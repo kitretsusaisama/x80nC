@@ -1,1 +1,1 @@
-051974	2026-03-20T12:07:37	style(config): add bench for sort path
+051975	2026-03-20T12:11:25	fix(docs): harden path normalisation
