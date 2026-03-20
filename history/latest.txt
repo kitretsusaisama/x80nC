@@ -1,1 +1,1 @@
-051999	2026-03-20T16:36:20	docs(core): extract shared serializer
+052000	2026-03-20T16:37:42	ci(build): split loader from parser
