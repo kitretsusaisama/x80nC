@@ -1,1 +1,1 @@
-052005	2026-03-20T17:16:01	perf(docs): replace magic number with constant
+052006	2026-03-20T17:25:42	feat(runtime): add missing null check
