@@ -1,1 +1,1 @@
-051971	2026-03-20T11:44:50	feat(deps): collapse duplicate helpers
+051972	2026-03-20T11:48:02	refactor(cli): fix off-by-one in pagination
