@@ -1,1 +1,1 @@
-051976	2026-03-20T12:14:44	build(config): add timeout to outbound call
+051977	2026-03-20T12:21:44	test(api): drop deprecated option alias
