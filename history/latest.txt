@@ -1,1 +1,1 @@
-052011	2026-03-20T18:22:02	feat(api): add missing null check
+052012	2026-03-20T18:41:16	perf(deps): verify checksum before write
