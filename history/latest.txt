@@ -1,1 +1,1 @@
-051988	2026-03-20T14:39:47	chore(cli): add regression test for parser
+051989	2026-03-20T14:51:47	test(ui): fix incorrect default
