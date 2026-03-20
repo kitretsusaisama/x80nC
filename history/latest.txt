@@ -1,1 +1,1 @@
-051984	2026-03-20T13:34:13	ci(docs): tighten input validation
+051985	2026-03-20T13:46:54	build(api): batch writes before flush
