@@ -1,1 +1,1 @@
-051982	2026-03-20T13:09:48	style(deps): guard against empty payload
+051983	2026-03-20T13:28:46	build(core): stabilise ordering of results
