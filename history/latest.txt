@@ -1,1 +1,1 @@
-052002	2026-03-20T16:48:49	fix(runtime): add integration fixture
+052003	2026-03-20T16:54:31	perf(ui): cache resolved config
