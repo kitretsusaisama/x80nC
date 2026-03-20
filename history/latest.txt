@@ -1,1 +1,1 @@
-052001	2026-03-20T16:46:17	chore(core): stabilise ordering of results
+052002	2026-03-20T16:48:49	fix(runtime): add integration fixture
