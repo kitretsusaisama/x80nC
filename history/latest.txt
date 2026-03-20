@@ -1,1 +1,1 @@
-051979	2026-03-20T12:38:54	docs(core): avoid double close
+051980	2026-03-20T12:56:39	perf(cli): cache resolved config
