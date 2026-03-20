@@ -1,1 +1,1 @@
-052007	2026-03-20T17:29:31	feat(build): add schema version field
+052008	2026-03-20T17:46:11	style(runtime): simplify state machine
