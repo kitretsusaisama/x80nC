@@ -1,1 +1,1 @@
-052017	2026-03-20T19:39:51	docs(api): normalise unicode input
+052018	2026-03-20T19:51:52	perf(deps): fix off-by-one in pagination
