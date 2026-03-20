@@ -1,1 +1,1 @@
-051989	2026-03-20T14:51:47	test(ui): fix incorrect default
+051990	2026-03-20T15:11:11	feat(build): batch writes before flush
