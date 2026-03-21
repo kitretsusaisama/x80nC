@@ -1,1 +1,1 @@
-052041	2026-03-21T15:03:32	test(ui): guard against empty payload
+052042	2026-03-21T15:19:07	perf(api): fix race in init order
