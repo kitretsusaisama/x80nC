@@ -1,1 +1,1 @@
-052051	2026-03-21T16:53:13	feat(ui): harden path normalisation
+052052	2026-03-21T17:04:32	chore(runtime): drop deprecated option alias
