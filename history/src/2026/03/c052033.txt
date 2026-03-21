@@ -1,0 +1,3 @@
+2026-03-21T14:11:18 fix(store)
+fix(store): move constants to module
+synthetic commit 52033/60000

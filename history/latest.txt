@@ -1,1 +1,1 @@
-052032	2026-03-21T14:10:30	perf(core): fix incorrect default
+052033	2026-03-21T14:11:18	fix(store): move constants to module
