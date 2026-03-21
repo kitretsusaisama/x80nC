@@ -1,1 +1,1 @@
-052056	2026-03-21T17:38:58	refactor(config): batch writes before flush
+052057	2026-03-21T17:57:43	build(build): simplify state machine
