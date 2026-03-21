@@ -1,1 +1,1 @@
-052042	2026-03-21T15:19:07	perf(api): fix race in init order
+052043	2026-03-21T15:22:40	docs(store): replace magic number with constant
