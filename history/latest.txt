@@ -1,1 +1,1 @@
-052038	2026-03-21T14:41:04	fix(core): tighten input validation
+052039	2026-03-21T14:56:03	feat(build): bound queue growth
