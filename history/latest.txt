@@ -1,1 +1,1 @@
-052043	2026-03-21T15:22:40	docs(store): replace magic number with constant
+052044	2026-03-21T15:38:59	fix(config): add schema version field
