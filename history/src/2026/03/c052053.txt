@@ -1,0 +1,3 @@
+2026-03-21T17:20:21 style(ui)
+style(ui): guard against empty payload
+synthetic commit 52053/60000

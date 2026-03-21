@@ -1,1 +1,1 @@
-052052	2026-03-21T17:04:32	chore(runtime): drop deprecated option alias
+052053	2026-03-21T17:20:21	style(ui): guard against empty payload
