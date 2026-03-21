@@ -1,1 +1,1 @@
-052036	2026-03-21T14:25:51	perf(config): avoid double close
+052037	2026-03-21T14:29:04	ci(store): shorten critical section
