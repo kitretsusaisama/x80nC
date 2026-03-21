@@ -1,1 +1,1 @@
-052027	2026-03-21T12:59:07	docs(config): stabilise ordering of results
+052028	2026-03-21T13:13:36	docs(store): move constants to module
