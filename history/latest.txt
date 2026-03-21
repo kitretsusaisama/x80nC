@@ -1,1 +1,1 @@
-052025	2026-03-21T12:32:26	test(store): add schema version field
+052026	2026-03-21T12:44:58	fix(store): shorten critical section
