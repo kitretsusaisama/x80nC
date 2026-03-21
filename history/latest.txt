@@ -1,1 +1,1 @@
-052045	2026-03-21T15:49:44	build(build): surface parse errors early
+052046	2026-03-21T16:03:52	test(store): harden path normalisation
