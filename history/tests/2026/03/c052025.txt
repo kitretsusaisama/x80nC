@@ -1,0 +1,3 @@
+2026-03-21T12:32:26 test(store)
+test(store): add schema version field
+synthetic commit 52025/60000
