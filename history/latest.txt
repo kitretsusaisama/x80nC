@@ -1,1 +1,1 @@
-052026	2026-03-21T12:44:58	fix(store): shorten critical section
+052027	2026-03-21T12:59:07	docs(config): stabilise ordering of results
