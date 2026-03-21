@@ -1,1 +1,1 @@
-052048	2026-03-21T16:09:00	fix(deps): tighten input validation
+052049	2026-03-21T16:27:00	build(config): avoid double close
