@@ -1,1 +1,1 @@
-052034	2026-03-21T14:20:01	chore(ui): bound queue growth
+052035	2026-03-21T14:25:05	chore(api): extract shared serializer
