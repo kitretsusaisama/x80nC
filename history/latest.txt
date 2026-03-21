@@ -1,1 +1,1 @@
-052037	2026-03-21T14:29:04	ci(store): shorten critical section
+052038	2026-03-21T14:41:04	fix(core): tighten input validation
