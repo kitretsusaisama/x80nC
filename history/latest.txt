@@ -1,1 +1,1 @@
-052060	2026-03-22T15:16:02	refactor(runtime): document error codes
+052061	2026-03-22T16:11:44	style(runtime): collapse duplicate helpers
