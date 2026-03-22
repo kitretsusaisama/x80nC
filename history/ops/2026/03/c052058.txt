@@ -1,0 +1,3 @@
+2026-03-22T12:38:22 build(deps)
+build(deps): drop deprecated option alias
+synthetic commit 52058/60000

@@ -1,1 +1,1 @@
-052057	2026-03-21T17:57:43	build(build): simplify state machine
+052058	2026-03-22T12:38:22	build(deps): drop deprecated option alias
