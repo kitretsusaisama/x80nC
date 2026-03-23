@@ -1,1 +1,1 @@
-052129	2026-03-23T19:39:56	test(ui): remove dead branch
+052130	2026-03-23T19:48:45	test(ui): make shutdown idempotent
