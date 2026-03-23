@@ -1,1 +1,1 @@
-052080	2026-03-23T11:50:35	fix(store): move constants to module
+052081	2026-03-23T11:54:13	chore(api): add compat shim
