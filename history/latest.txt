@@ -1,1 +1,1 @@
-052113	2026-03-23T17:12:36	fix(core): simplify state machine
+052114	2026-03-23T17:19:19	fix(api): fix race in init order
