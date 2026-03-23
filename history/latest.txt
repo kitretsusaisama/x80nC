@@ -1,1 +1,1 @@
-052084	2026-03-23T12:30:15	ci(config): document migration steps
+052085	2026-03-23T12:38:44	build(runtime): add guard for stale cursor
