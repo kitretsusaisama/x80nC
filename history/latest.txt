@@ -1,1 +1,1 @@
-052079	2026-03-23T11:32:29	style(docs): document migration steps
+052080	2026-03-23T11:50:35	fix(store): move constants to module
