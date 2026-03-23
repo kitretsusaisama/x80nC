@@ -1,1 +1,1 @@
-052112	2026-03-23T16:56:41	perf(config): stabilise ordering of results
+052113	2026-03-23T17:12:36	fix(core): simplify state machine
