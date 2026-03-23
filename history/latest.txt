@@ -1,1 +1,1 @@
-052089	2026-03-23T12:49:51	build(docs): fix race in init order
+052090	2026-03-23T13:07:22	docs(runtime): cache resolved config
