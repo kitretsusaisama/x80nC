@@ -1,1 +1,1 @@
-052146	2026-03-23T22:41:54	build(api): surface parse errors early
+052147	2026-03-23T22:47:45	fix(build): normalise unicode input
