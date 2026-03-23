@@ -1,1 +1,1 @@
-052125	2026-03-23T18:45:00	style(config): harden path normalisation
+052126	2026-03-23T19:03:53	feat(ui): add timeout to outbound call
