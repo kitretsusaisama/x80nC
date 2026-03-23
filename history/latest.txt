@@ -1,1 +1,1 @@
-052095	2026-03-23T14:06:45	refactor(runtime): add retry backoff to client
+052096	2026-03-23T14:09:39	refactor(ui): make shutdown idempotent
