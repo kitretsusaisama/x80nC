@@ -1,1 +1,1 @@
-052120	2026-03-23T17:53:11	refactor(store): replace magic number with constant
+052121	2026-03-23T18:09:44	docs(runtime): align naming with spec
