@@ -1,1 +1,1 @@
-052133	2026-03-23T20:28:56	build(core): pin dependency range
+052134	2026-03-23T20:45:32	ci(runtime): fix off-by-one in pagination
