@@ -1,1 +1,1 @@
-052072	2026-03-23T10:19:18	fix(ui): document error codes
+052073	2026-03-23T10:33:40	perf(core): batch writes before flush
