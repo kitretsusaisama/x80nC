@@ -1,1 +1,1 @@
-052064	2026-03-23T09:03:15	style(docs): align naming with spec
+052065	2026-03-23T09:14:41	feat(runtime): surface parse errors early
