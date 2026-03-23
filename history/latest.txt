@@ -1,1 +1,1 @@
-052106	2026-03-23T15:52:34	feat(deps): extract shared serializer
+052107	2026-03-23T16:07:46	test(docs): replace magic number with constant
