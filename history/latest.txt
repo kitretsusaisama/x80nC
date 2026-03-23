@@ -1,1 +1,1 @@
-052082	2026-03-23T12:07:18	ci(ui): add timeout to outbound call
+052083	2026-03-23T12:26:18	style(deps): align naming with spec
