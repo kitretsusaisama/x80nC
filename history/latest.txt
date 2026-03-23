@@ -1,1 +1,1 @@
-052100	2026-03-23T14:46:20	style(api): add regression test for parser
+052101	2026-03-23T14:49:20	style(config): extract shared serializer
