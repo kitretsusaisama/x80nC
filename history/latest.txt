@@ -1,1 +1,1 @@
-052145	2026-03-23T22:35:14	style(ui): shorten critical section
+052146	2026-03-23T22:41:54	build(api): surface parse errors early
