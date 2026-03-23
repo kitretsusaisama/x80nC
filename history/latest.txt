@@ -1,1 +1,1 @@
-052068	2026-03-23T09:34:22	fix(core): document migration steps
+052069	2026-03-23T09:45:11	chore(core): cache resolved config
