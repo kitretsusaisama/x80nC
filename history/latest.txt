@@ -1,1 +1,1 @@
-052069	2026-03-23T09:45:11	chore(core): cache resolved config
+052070	2026-03-23T09:53:20	fix(store): add regression test for parser
