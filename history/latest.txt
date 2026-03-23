@@ -1,1 +1,1 @@
-052065	2026-03-23T09:14:41	feat(runtime): surface parse errors early
+052066	2026-03-23T09:19:30	fix(docs): make shutdown idempotent
