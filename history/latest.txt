@@ -1,1 +1,1 @@
-052105	2026-03-23T15:43:58	fix(ui): batch writes before flush
+052106	2026-03-23T15:52:34	feat(deps): extract shared serializer
