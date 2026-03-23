@@ -1,1 +1,1 @@
-052085	2026-03-23T12:38:44	build(runtime): add guard for stale cursor
+052086	2026-03-23T12:44:17	refactor(core): harden path normalisation
