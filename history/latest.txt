@@ -1,1 +1,1 @@
-052066	2026-03-23T09:19:30	fix(docs): make shutdown idempotent
+052067	2026-03-23T09:30:18	ci(api): split loader from parser
