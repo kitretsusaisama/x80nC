@@ -1,1 +1,1 @@
-052153	2026-03-24T12:42:49	fix(build): fix race in init order
+052154	2026-03-24T13:22:43	style(store): simplify state machine
