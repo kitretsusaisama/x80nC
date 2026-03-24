@@ -1,1 +1,1 @@
-052159	2026-03-24T16:40:31	ci(runtime): bound queue growth
+052160	2026-03-24T17:15:47	chore(cli): add missing null check
