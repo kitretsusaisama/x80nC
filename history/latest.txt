@@ -1,1 +1,1 @@
-052155	2026-03-24T13:43:46	style(core): align naming with spec
+052156	2026-03-24T14:47:01	build(store): fix off-by-one in pagination
