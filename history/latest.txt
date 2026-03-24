@@ -1,1 +1,1 @@
-052151	2026-03-24T11:54:03	fix(api): collapse duplicate helpers
+052152	2026-03-24T12:14:37	feat(core): add structured log fields
