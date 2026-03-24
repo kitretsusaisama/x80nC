@@ -1,1 +1,1 @@
-052150	2026-03-24T11:25:47	build(api): guard against empty payload
+052151	2026-03-24T11:54:03	fix(api): collapse duplicate helpers
