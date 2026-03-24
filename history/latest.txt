@@ -1,1 +1,1 @@
-052156	2026-03-24T14:47:01	build(store): fix off-by-one in pagination
+052157	2026-03-24T15:35:33	perf(deps): drop deprecated option alias
