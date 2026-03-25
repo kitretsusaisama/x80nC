@@ -1,1 +1,1 @@
-052199	2026-03-25T18:45:23	perf(cli): tighten input validation
+052200	2026-03-25T18:53:07	docs(config): avoid double close
