@@ -1,1 +1,1 @@
-052201	2026-03-25T18:53:52	refactor(build): add missing null check
+052202	2026-03-25T19:02:11	feat(deps): extract shared serializer
