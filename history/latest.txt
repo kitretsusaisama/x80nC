@@ -1,1 +1,1 @@
-052188	2026-03-25T16:36:34	ci(ui): fix off-by-one in pagination
+052189	2026-03-25T16:45:14	build(store): make shutdown idempotent

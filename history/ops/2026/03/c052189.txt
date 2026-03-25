@@ -1,0 +1,3 @@
+2026-03-25T16:45:14 build(store)
+build(store): make shutdown idempotent
+synthetic commit 52189/60000
