@@ -1,1 +1,1 @@
-052168	2026-03-25T12:55:47	refactor(config): fix off-by-one in pagination
+052169	2026-03-25T13:05:00	test(config): surface parse errors early
