@@ -1,1 +1,1 @@
-052164	2026-03-25T12:11:03	chore(cli): extract shared serializer
+052165	2026-03-25T12:18:56	test(config): fix race in init order
