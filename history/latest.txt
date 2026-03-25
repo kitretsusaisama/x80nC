@@ -1,1 +1,1 @@
-052171	2026-03-25T13:39:57	chore(store): add compat shim
+052172	2026-03-25T13:48:53	ci(runtime): add missing null check
