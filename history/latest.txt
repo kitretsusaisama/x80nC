@@ -1,1 +1,1 @@
-052174	2026-03-25T14:16:23	fix(build): add timeout to outbound call
+052175	2026-03-25T14:21:25	perf(config): document error codes
