@@ -1,1 +1,1 @@
-052167	2026-03-25T12:55:00	refactor(ui): fix race in init order
+052168	2026-03-25T12:55:47	refactor(config): fix off-by-one in pagination
