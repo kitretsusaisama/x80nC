@@ -1,1 +1,1 @@
-052175	2026-03-25T14:21:25	perf(config): document error codes
+052176	2026-03-25T14:38:17	fix(config): fix incorrect default
