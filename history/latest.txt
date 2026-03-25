@@ -1,1 +1,1 @@
-052181	2026-03-25T15:27:25	docs(core): clean up unused imports
+052182	2026-03-25T15:46:55	refactor(build): surface parse errors early
