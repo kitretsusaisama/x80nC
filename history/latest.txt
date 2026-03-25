@@ -1,1 +1,1 @@
-052200	2026-03-25T18:53:07	docs(config): avoid double close
+052201	2026-03-25T18:53:52	refactor(build): add missing null check
