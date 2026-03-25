@@ -1,1 +1,1 @@
-052163	2026-03-25T11:57:21	refactor(ui): remove dead branch
+052164	2026-03-25T12:11:03	chore(cli): extract shared serializer
