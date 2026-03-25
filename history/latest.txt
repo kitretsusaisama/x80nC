@@ -1,1 +1,1 @@
-052194	2026-03-25T17:38:32	docs(store): move constants to module
+052195	2026-03-25T17:52:10	fix(config): extract shared serializer
