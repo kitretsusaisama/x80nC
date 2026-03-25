@@ -1,1 +1,1 @@
-052169	2026-03-25T13:05:00	test(config): surface parse errors early
+052170	2026-03-25T13:20:31	fix(ui): add regression test for parser

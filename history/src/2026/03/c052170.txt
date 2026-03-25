@@ -1,0 +1,3 @@
+2026-03-25T13:20:31 fix(ui)
+fix(ui): add regression test for parser
+synthetic commit 52170/60000
