@@ -1,1 +1,1 @@
-052170	2026-03-25T13:20:31	fix(ui): add regression test for parser
+052171	2026-03-25T13:39:57	chore(store): add compat shim
