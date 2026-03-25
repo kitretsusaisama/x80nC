@@ -1,1 +1,1 @@
-052179	2026-03-25T15:05:27	build(deps): document migration steps
+052180	2026-03-25T15:09:22	ci(build): tighten input validation
