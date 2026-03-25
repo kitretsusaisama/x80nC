@@ -1,1 +1,1 @@
-052198	2026-03-25T18:37:32	chore(runtime): drop deprecated option alias
+052199	2026-03-25T18:45:23	perf(cli): tighten input validation
