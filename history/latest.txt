@@ -1,1 +1,1 @@
-052165	2026-03-25T12:18:56	test(config): fix race in init order
+052166	2026-03-25T12:35:30	refactor(config): batch writes before flush
