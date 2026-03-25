@@ -1,1 +1,1 @@
-052196	2026-03-25T18:09:51	test(config): clean up unused imports
+052197	2026-03-25T18:18:58	docs(core): surface parse errors early
