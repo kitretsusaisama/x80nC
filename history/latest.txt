@@ -1,1 +1,1 @@
-052185	2026-03-25T16:12:23	fix(runtime): document migration steps
+052186	2026-03-25T16:23:45	style(build): add integration fixture
