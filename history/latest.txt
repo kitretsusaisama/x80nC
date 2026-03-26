@@ -1,1 +1,1 @@
-052213	2026-03-26T18:18:51	chore(ui): add timeout to outbound call
+052214	2026-03-26T18:34:46	chore(cli): fix incorrect default
