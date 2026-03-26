@@ -1,1 +1,1 @@
-052207	2026-03-26T14:04:29	docs(build): drop deprecated option alias
+052208	2026-03-26T14:48:36	refactor(config): add bench for sort path
