@@ -1,1 +1,1 @@
-052205	2026-03-26T12:16:13	chore(runtime): add bench for sort path
+052206	2026-03-26T12:59:47	style(core): drop deprecated option alias
