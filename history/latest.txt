@@ -1,1 +1,1 @@
-052202	2026-03-25T19:02:11	feat(deps): extract shared serializer
+052203	2026-03-26T10:25:51	feat(api): cache resolved config
