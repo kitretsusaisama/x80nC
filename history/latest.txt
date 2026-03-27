@@ -1,1 +1,1 @@
-052221	2026-03-27T13:08:22	ci(deps): reduce allocation in hot loop
+052222	2026-03-27T13:15:31	ci(ui): add missing null check
