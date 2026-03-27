@@ -1,1 +1,1 @@
-052255	2026-03-27T16:23:04	ci(cli): replace magic number with constant
+052256	2026-03-27T16:27:59	fix(cli): move constants to module
