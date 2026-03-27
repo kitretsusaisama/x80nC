@@ -1,1 +1,1 @@
-052250	2026-03-27T15:53:28	feat(api): make shutdown idempotent
+052251	2026-03-27T16:01:23	style(core): reduce allocation in hot loop
