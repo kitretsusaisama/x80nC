@@ -1,1 +1,1 @@
-052220	2026-03-27T13:04:15	feat(config): fix incorrect default
+052221	2026-03-27T13:08:22	ci(deps): reduce allocation in hot loop
