@@ -1,1 +1,1 @@
-052268	2026-03-27T17:40:54	fix(docs): add guard for stale cursor
+052269	2026-03-27T17:42:57	fix(build): fix incorrect default
