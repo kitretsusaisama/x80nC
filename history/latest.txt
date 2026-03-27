@@ -1,1 +1,1 @@
-052240	2026-03-27T14:56:33	refactor(runtime): stabilise ordering of results
+052241	2026-03-27T15:00:01	docs(docs): add guard for stale cursor
