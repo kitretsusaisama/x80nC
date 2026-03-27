@@ -1,1 +1,1 @@
-052265	2026-03-27T17:13:35	style(deps): replace magic number with constant
+052266	2026-03-27T17:21:46	fix(ui): pin dependency range
