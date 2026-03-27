@@ -1,1 +1,1 @@
-052257	2026-03-27T16:36:12	chore(store): add timeout to outbound call
+052258	2026-03-27T16:45:13	perf(core): add regression test for parser
