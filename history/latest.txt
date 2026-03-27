@@ -1,1 +1,1 @@
-052253	2026-03-27T16:15:41	perf(config): batch writes before flush
+052254	2026-03-27T16:16:26	fix(docs): replace magic number with constant
