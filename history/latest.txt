@@ -1,1 +1,1 @@
-052230	2026-03-27T14:00:35	test(docs): bound queue growth
+052231	2026-03-27T14:01:42	build(deps): fix incorrect default
