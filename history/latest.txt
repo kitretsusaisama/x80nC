@@ -1,1 +1,1 @@
-052232	2026-03-27T14:05:54	refactor(runtime): guard against empty payload
+052233	2026-03-27T14:09:13	fix(docs): shorten critical section
