@@ -1,1 +1,1 @@
-052222	2026-03-27T13:15:31	ci(ui): add missing null check
+052223	2026-03-27T13:24:51	chore(cli): add structured log fields
