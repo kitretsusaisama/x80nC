@@ -1,1 +1,1 @@
-052239	2026-03-27T14:46:53	build(store): replace magic number with constant
+052240	2026-03-27T14:56:33	refactor(runtime): stabilise ordering of results
