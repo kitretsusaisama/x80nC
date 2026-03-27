@@ -1,1 +1,1 @@
-052251	2026-03-27T16:01:23	style(core): reduce allocation in hot loop
+052252	2026-03-27T16:10:14	refactor(runtime): batch writes before flush
