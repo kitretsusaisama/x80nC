@@ -1,1 +1,1 @@
-052234	2026-03-27T14:12:44	feat(cli): extract shared serializer
+052235	2026-03-27T14:19:07	feat(docs): cache resolved config
