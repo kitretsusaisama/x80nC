@@ -1,1 +1,1 @@
-052247	2026-03-27T15:38:44	ci(runtime): make shutdown idempotent
+052248	2026-03-27T15:43:02	feat(store): make shutdown idempotent
