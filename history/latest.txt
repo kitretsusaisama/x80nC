@@ -1,1 +1,1 @@
-052217	2026-03-26T20:30:33	build(store): add retry backoff to client
+052218	2026-03-27T13:02:30	fix(docs): fix off-by-one in pagination
