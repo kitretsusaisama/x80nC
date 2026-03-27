@@ -1,1 +1,1 @@
-052243	2026-03-27T15:17:19	build(build): normalise unicode input
+052244	2026-03-27T15:23:43	build(runtime): stabilise ordering of results
