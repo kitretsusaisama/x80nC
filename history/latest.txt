@@ -1,1 +1,1 @@
-052264	2026-03-27T17:11:51	feat(core): add guard for stale cursor
+052265	2026-03-27T17:13:35	style(deps): replace magic number with constant
