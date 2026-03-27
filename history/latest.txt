@@ -1,1 +1,1 @@
-052224	2026-03-27T13:34:00	docs(runtime): add timeout to outbound call
+052225	2026-03-27T13:39:44	refactor(core): guard against empty payload
