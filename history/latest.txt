@@ -1,1 +1,1 @@
-052248	2026-03-27T15:43:02	feat(store): make shutdown idempotent
+052249	2026-03-27T15:45:06	feat(build): stabilise ordering of results
