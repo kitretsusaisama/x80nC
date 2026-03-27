@@ -1,0 +1,3 @@
+2026-03-27T14:12:44 feat(cli)
+feat(cli): extract shared serializer
+synthetic commit 52234/60000

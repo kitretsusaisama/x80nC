@@ -1,1 +1,1 @@
-052233	2026-03-27T14:09:13	fix(docs): shorten critical section
+052234	2026-03-27T14:12:44	feat(cli): extract shared serializer
