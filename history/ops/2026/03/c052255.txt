@@ -1,0 +1,3 @@
+2026-03-27T16:23:04 ci(cli)
+ci(cli): replace magic number with constant
+synthetic commit 52255/60000

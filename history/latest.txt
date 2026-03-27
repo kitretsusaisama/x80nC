@@ -1,1 +1,1 @@
-052254	2026-03-27T16:16:26	fix(docs): replace magic number with constant
+052255	2026-03-27T16:23:04	ci(cli): replace magic number with constant
