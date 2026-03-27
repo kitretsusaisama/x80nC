@@ -1,1 +1,1 @@
-052246	2026-03-27T15:36:43	ci(deps): add bench for sort path
+052247	2026-03-27T15:38:44	ci(runtime): make shutdown idempotent
