@@ -1,1 +1,1 @@
-052219	2026-03-27T13:03:30	build(cli): reduce allocation in hot loop
+052220	2026-03-27T13:04:15	feat(config): fix incorrect default
