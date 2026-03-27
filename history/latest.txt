@@ -1,1 +1,1 @@
-052238	2026-03-27T14:38:57	chore(runtime): simplify state machine
+052239	2026-03-27T14:46:53	build(store): replace magic number with constant
