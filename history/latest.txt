@@ -1,1 +1,1 @@
-052258	2026-03-27T16:45:13	perf(core): add regression test for parser
+052259	2026-03-27T16:52:24	refactor(config): guard against empty payload
