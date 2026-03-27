@@ -1,1 +1,1 @@
-052226	2026-03-27T13:40:29	ci(store): surface parse errors early
+052227	2026-03-27T13:47:49	fix(store): split loader from parser
