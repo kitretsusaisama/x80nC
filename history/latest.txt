@@ -1,1 +1,1 @@
-052270	2026-03-27T17:53:06	chore(cli): document migration steps
+052271	2026-03-27T17:59:24	refactor(cli): surface parse errors early
