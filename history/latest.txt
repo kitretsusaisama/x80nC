@@ -1,1 +1,1 @@
-052308	2026-03-28T14:55:15	ci(core): add integration fixture
+052309	2026-03-28T15:01:27	feat(runtime): add compat shim
