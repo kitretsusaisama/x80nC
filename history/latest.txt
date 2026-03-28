@@ -1,1 +1,1 @@
-052280	2026-03-28T11:12:35	test(build): replace magic number with constant
+052281	2026-03-28T11:21:56	chore(core): avoid double close
