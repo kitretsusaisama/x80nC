@@ -1,1 +1,1 @@
-052292	2026-03-28T12:55:10	style(deps): collapse duplicate helpers
+052293	2026-03-28T12:58:59	chore(deps): guard against empty payload
