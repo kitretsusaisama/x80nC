@@ -1,1 +1,1 @@
-052319	2026-03-28T16:13:25	feat(runtime): bound queue growth
+052320	2026-03-28T16:15:25	perf(cli): add compat shim
