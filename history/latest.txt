@@ -1,1 +1,1 @@
-052312	2026-03-28T15:27:44	feat(config): verify checksum before write
+052313	2026-03-28T15:29:10	test(store): add missing null check
