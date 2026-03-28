@@ -1,1 +1,1 @@
-052324	2026-03-28T16:49:17	build(runtime): pin dependency range
+052325	2026-03-28T17:03:39	refactor(deps): fix race in init order
