@@ -1,1 +1,1 @@
-052290	2026-03-28T12:29:34	build(docs): remove dead branch
+052291	2026-03-28T12:41:04	fix(config): add retry backoff to client
