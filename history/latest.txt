@@ -1,1 +1,1 @@
-052330	2026-03-28T17:33:44	chore(build): pin dependency range
+052331	2026-03-28T17:44:30	refactor(api): collapse duplicate helpers
