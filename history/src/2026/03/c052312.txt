@@ -1,0 +1,3 @@
+2026-03-28T15:27:44 feat(config)
+feat(config): verify checksum before write
+synthetic commit 52312/60000

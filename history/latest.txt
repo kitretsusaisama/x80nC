@@ -1,1 +1,1 @@
-052311	2026-03-28T15:14:48	test(config): document error codes
+052312	2026-03-28T15:27:44	feat(config): verify checksum before write
