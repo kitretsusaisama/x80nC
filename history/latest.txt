@@ -1,1 +1,1 @@
-052304	2026-03-28T14:23:41	style(build): fix incorrect default
+052305	2026-03-28T14:28:16	feat(build): extract shared serializer
