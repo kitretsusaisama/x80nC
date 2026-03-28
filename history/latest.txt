@@ -1,1 +1,1 @@
-052294	2026-03-28T13:09:27	fix(cli): bound queue growth
+052295	2026-03-28T13:21:56	chore(build): verify checksum before write
