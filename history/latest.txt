@@ -1,1 +1,1 @@
-052282	2026-03-28T11:23:53	perf(deps): add bench for sort path
+052283	2026-03-28T11:26:02	ci(build): shorten critical section
