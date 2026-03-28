@@ -1,1 +1,1 @@
-052278	2026-03-28T10:53:58	refactor(store): normalise unicode input
+052279	2026-03-28T11:00:14	ci(deps): fix off-by-one in pagination
