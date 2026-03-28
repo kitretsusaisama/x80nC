@@ -1,1 +1,1 @@
-052305	2026-03-28T14:28:16	feat(build): extract shared serializer
+052306	2026-03-28T14:31:44	style(config): harden path normalisation
