@@ -1,1 +1,1 @@
-052317	2026-03-28T15:57:57	build(store): extract shared serializer
+052318	2026-03-28T16:10:36	refactor(cli): fix off-by-one in pagination
