@@ -1,0 +1,3 @@
+2026-03-28T16:27:23 fix(ui)
+fix(ui): add retry backoff to client
+synthetic commit 52322/60000
