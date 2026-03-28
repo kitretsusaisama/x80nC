@@ -1,1 +1,1 @@
-052325	2026-03-28T17:03:39	refactor(deps): fix race in init order
+052326	2026-03-28T17:10:09	perf(build): cache resolved config
