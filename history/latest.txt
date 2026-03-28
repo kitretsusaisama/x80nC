@@ -1,1 +1,1 @@
-052328	2026-03-28T17:25:36	fix(deps): bound queue growth
+052329	2026-03-28T17:28:36	chore(docs): add bench for sort path
