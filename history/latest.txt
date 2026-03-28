@@ -1,1 +1,1 @@
-052316	2026-03-28T15:50:56	feat(deps): add retry backoff to client
+052317	2026-03-28T15:57:57	build(store): extract shared serializer
