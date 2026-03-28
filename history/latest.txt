@@ -1,1 +1,1 @@
-052314	2026-03-28T15:39:38	chore(docs): add regression test for parser
+052315	2026-03-28T15:49:09	style(core): add retry backoff to client
