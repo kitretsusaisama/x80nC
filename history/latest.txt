@@ -1,1 +1,1 @@
-052283	2026-03-28T11:26:02	ci(build): shorten critical section
+052284	2026-03-28T11:40:30	ci(api): make shutdown idempotent
