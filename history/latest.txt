@@ -1,1 +1,1 @@
-052333	2026-03-28T18:11:03	chore(config): pin dependency range
+052334	2026-03-28T18:16:12	style(core): fix off-by-one in pagination
