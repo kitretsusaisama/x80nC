@@ -1,1 +1,1 @@
-052286	2026-03-28T11:51:32	docs(deps): document error codes
+052287	2026-03-28T11:58:03	feat(build): surface parse errors early
