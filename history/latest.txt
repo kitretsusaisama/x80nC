@@ -1,1 +1,1 @@
-052334	2026-03-28T18:16:12	style(core): fix off-by-one in pagination
+052335	2026-03-28T18:21:25	feat(runtime): verify checksum before write
