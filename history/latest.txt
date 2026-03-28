@@ -1,1 +1,1 @@
-052322	2026-03-28T16:27:23	fix(ui): add retry backoff to client
+052323	2026-03-28T16:34:13	feat(docs): make shutdown idempotent
