@@ -1,1 +1,1 @@
-052307	2026-03-28T14:41:36	style(store): add schema version field
+052308	2026-03-28T14:55:15	ci(core): add integration fixture
