@@ -1,1 +1,1 @@
-052302	2026-03-28T13:57:40	chore(cli): fix off-by-one in pagination
+052303	2026-03-28T14:11:03	feat(deps): fix incorrect default
