@@ -1,1 +1,1 @@
-052299	2026-03-28T13:42:57	feat(store): stabilise ordering of results
+052300	2026-03-28T13:53:48	chore(store): surface parse errors early
