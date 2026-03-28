@@ -1,1 +1,1 @@
-052293	2026-03-28T12:58:59	chore(deps): guard against empty payload
+052294	2026-03-28T13:09:27	fix(cli): bound queue growth
