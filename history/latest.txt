@@ -1,1 +1,1 @@
-052344	2026-03-29T13:40:11	test(core): add schema version field
+052345	2026-03-29T13:44:49	test(store): batch writes before flush
