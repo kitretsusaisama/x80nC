@@ -1,1 +1,1 @@
-052380	2026-03-29T19:30:14	fix(api): add regression test for parser
+052381	2026-03-29T19:46:01	build(docs): align naming with spec
