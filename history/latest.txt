@@ -1,1 +1,1 @@
-052387	2026-03-29T20:44:25	chore(docs): move constants to module
+052388	2026-03-29T20:55:53	refactor(core): surface parse errors early
