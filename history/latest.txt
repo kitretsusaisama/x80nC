@@ -1,1 +1,1 @@
-052370	2026-03-29T17:43:23	feat(docs): bound queue growth
+052371	2026-03-29T17:57:06	refactor(cli): extract shared serializer
