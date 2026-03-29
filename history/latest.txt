@@ -1,1 +1,1 @@
-052364	2026-03-29T16:41:58	perf(deps): add regression test for parser
+052365	2026-03-29T16:45:52	style(config): replace magic number with constant
