@@ -1,1 +1,1 @@
-052379	2026-03-29T19:14:10	docs(runtime): replace magic number with constant
+052380	2026-03-29T19:30:14	fix(api): add regression test for parser
