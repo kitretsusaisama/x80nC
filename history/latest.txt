@@ -1,1 +1,1 @@
-052366	2026-03-29T16:50:10	feat(deps): add missing null check
+052367	2026-03-29T17:05:27	perf(deps): cache resolved config
