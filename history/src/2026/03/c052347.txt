@@ -1,0 +1,3 @@
+2026-03-29T14:02:14 perf(cli)
+perf(cli): batch writes before flush
+synthetic commit 52347/60000
