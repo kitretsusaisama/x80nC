@@ -1,1 +1,1 @@
-052360	2026-03-29T15:57:33	style(docs): add compat shim
+052361	2026-03-29T16:09:17	perf(api): split loader from parser
