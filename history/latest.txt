@@ -1,1 +1,1 @@
-052361	2026-03-29T16:09:17	perf(api): split loader from parser
+052362	2026-03-29T16:24:17	test(cli): normalise unicode input
