@@ -1,1 +1,1 @@
-052389	2026-03-30T10:10:59	style(ui): extract shared serializer
+052390	2026-03-30T11:43:54	fix(runtime): replace magic number with constant
