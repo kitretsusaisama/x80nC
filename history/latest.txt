@@ -1,1 +1,1 @@
-052396	2026-03-31T10:42:52	build(runtime): add integration fixture
+052397	2026-03-31T13:28:41	refactor(core): fix incorrect default
