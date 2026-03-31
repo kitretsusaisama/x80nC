@@ -1,1 +1,1 @@
-052398	2026-03-31T15:02:57	feat(store): document error codes
+052399	2026-03-31T16:07:49	perf(core): tighten input validation
