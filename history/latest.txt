@@ -1,1 +1,1 @@
-052400	2026-03-31T18:22:26	style(docs): pin dependency range
+052401	2026-03-31T19:20:49	chore(runtime): bound queue growth
