@@ -1,1 +1,1 @@
-052405	2026-04-01T13:55:12	perf(runtime): collapse duplicate helpers
+052406	2026-04-01T14:56:15	style(store): add guard for stale cursor
