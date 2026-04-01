@@ -1,1 +1,1 @@
-052407	2026-04-01T16:18:48	docs(config): tighten input validation
+052408	2026-04-01T16:41:47	docs(config): split loader from parser
