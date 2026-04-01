@@ -1,1 +1,1 @@
-052409	2026-04-01T18:03:33	fix(store): align naming with spec
+052410	2026-04-01T18:08:57	ci(cli): collapse duplicate helpers
