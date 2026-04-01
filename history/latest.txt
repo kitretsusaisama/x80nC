@@ -1,1 +1,1 @@
-052404	2026-04-01T12:41:49	docs(deps): add schema version field
+052405	2026-04-01T13:55:12	perf(runtime): collapse duplicate helpers
