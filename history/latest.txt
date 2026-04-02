@@ -1,1 +1,1 @@
-052415	2026-04-02T09:43:12	perf(api): avoid double close
+052416	2026-04-02T11:10:39	feat(build): fix race in init order
