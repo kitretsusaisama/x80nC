@@ -1,1 +1,1 @@
-052416	2026-04-02T11:10:39	feat(build): fix race in init order
+052417	2026-04-02T13:23:51	chore(core): document migration steps
