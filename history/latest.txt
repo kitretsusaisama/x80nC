@@ -1,1 +1,1 @@
-052419	2026-04-02T19:03:45	refactor(config): bound queue growth
+052420	2026-04-02T19:04:30	ci(api): reduce allocation in hot loop
