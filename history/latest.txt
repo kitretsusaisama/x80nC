@@ -1,1 +1,1 @@
-052414	2026-04-01T20:41:56	ci(api): pin dependency range
+052415	2026-04-02T09:43:12	perf(api): avoid double close
