@@ -1,1 +1,1 @@
-052417	2026-04-02T13:23:51	chore(core): document migration steps
+052418	2026-04-02T16:32:46	style(build): add guard for stale cursor
