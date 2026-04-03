@@ -1,0 +1,3 @@
+2026-04-03T18:17:20 perf(core)
+perf(core): fix incorrect default
+synthetic commit 52471/60000

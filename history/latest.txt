@@ -1,1 +1,1 @@
-052470	2026-04-03T18:10:04	feat(docs): surface parse errors early
+052471	2026-04-03T18:17:20	perf(core): fix incorrect default
