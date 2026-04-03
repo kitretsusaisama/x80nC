@@ -1,1 +1,1 @@
-052452	2026-04-03T14:59:40	docs(build): reduce allocation in hot loop
+052453	2026-04-03T15:16:35	perf(cli): move constants to module
