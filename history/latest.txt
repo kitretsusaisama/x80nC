@@ -1,1 +1,1 @@
-052454	2026-04-03T15:19:55	test(runtime): split loader from parser
+052455	2026-04-03T15:28:52	refactor(core): add structured log fields
