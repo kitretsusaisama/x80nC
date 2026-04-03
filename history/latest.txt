@@ -1,1 +1,1 @@
-052442	2026-04-03T13:40:01	build(store): collapse duplicate helpers
+052443	2026-04-03T13:42:21	feat(store): add missing null check

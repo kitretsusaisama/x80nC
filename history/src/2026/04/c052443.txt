@@ -1,0 +1,3 @@
+2026-04-03T13:42:21 feat(store)
+feat(store): add missing null check
+synthetic commit 52443/60000
