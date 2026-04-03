@@ -1,1 +1,1 @@
-052434	2026-04-03T12:03:03	perf(config): harden path normalisation
+052435	2026-04-03T12:17:44	refactor(runtime): guard against empty payload
