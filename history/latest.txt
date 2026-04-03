@@ -1,1 +1,1 @@
-052469	2026-04-03T17:54:18	refactor(ui): add structured log fields
+052470	2026-04-03T18:10:04	feat(docs): surface parse errors early
