@@ -1,1 +1,1 @@
-052467	2026-04-03T17:28:50	feat(cli): add missing null check
+052468	2026-04-03T17:33:15	style(deps): move constants to module
