@@ -1,1 +1,1 @@
-052426	2026-04-03T10:27:30	feat(docs): split loader from parser
+052427	2026-04-03T10:47:29	chore(ui): add regression test for parser
