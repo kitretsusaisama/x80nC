@@ -1,0 +1,3 @@
+2026-04-03T11:22:28 style(cli)
+style(cli): tighten input validation
+synthetic commit 52430/60000
