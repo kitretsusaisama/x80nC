@@ -1,1 +1,1 @@
-052436	2026-04-03T12:33:30	refactor(cli): add schema version field
+052437	2026-04-03T12:37:11	refactor(store): verify checksum before write
