@@ -1,1 +1,1 @@
-052462	2026-04-03T16:48:26	build(core): reduce allocation in hot loop
+052463	2026-04-03T16:57:55	docs(core): make shutdown idempotent
