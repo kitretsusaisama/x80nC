@@ -1,1 +1,1 @@
-052439	2026-04-03T12:57:07	perf(store): fix race in init order
+052440	2026-04-03T13:02:31	chore(build): bound queue growth
