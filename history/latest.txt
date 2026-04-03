@@ -1,1 +1,1 @@
-052466	2026-04-03T17:21:23	test(build): add compat shim
+052467	2026-04-03T17:28:50	feat(cli): add missing null check
