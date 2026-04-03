@@ -1,1 +1,1 @@
-052446	2026-04-03T14:05:39	perf(build): align naming with spec
+052447	2026-04-03T14:10:46	feat(runtime): add regression test for parser
