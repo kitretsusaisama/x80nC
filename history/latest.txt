@@ -1,1 +1,1 @@
-052430	2026-04-03T11:22:28	style(cli): tighten input validation
+052431	2026-04-03T11:33:00	docs(runtime): add timeout to outbound call
