@@ -1,1 +1,1 @@
-052440	2026-04-03T13:02:31	chore(build): bound queue growth
+052441	2026-04-03T13:23:20	style(cli): pin dependency range
