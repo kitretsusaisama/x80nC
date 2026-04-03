@@ -1,1 +1,1 @@
-052449	2026-04-03T14:43:03	fix(cli): extract shared serializer
+052450	2026-04-03T14:46:11	style(build): document migration steps
