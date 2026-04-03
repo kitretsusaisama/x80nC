@@ -1,1 +1,1 @@
-052456	2026-04-03T15:38:03	chore(docs): align naming with spec
+052457	2026-04-03T15:51:01	perf(build): replace magic number with constant
