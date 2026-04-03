@@ -1,1 +1,1 @@
-052453	2026-04-03T15:16:35	perf(cli): move constants to module
+052454	2026-04-03T15:19:55	test(runtime): split loader from parser
