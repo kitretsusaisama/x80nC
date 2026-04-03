@@ -1,1 +1,1 @@
-052420	2026-04-02T19:04:30	ci(api): reduce allocation in hot loop
+052421	2026-04-03T09:43:59	refactor(core): fix incorrect default
