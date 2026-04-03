@@ -1,1 +1,1 @@
-052444	2026-04-03T13:45:07	build(runtime): add schema version field
+052445	2026-04-03T13:55:07	perf(deps): shorten critical section
