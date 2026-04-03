@@ -1,1 +1,1 @@
-052435	2026-04-03T12:17:44	refactor(runtime): guard against empty payload
+052436	2026-04-03T12:33:30	refactor(cli): add schema version field
