@@ -1,1 +1,1 @@
-052443	2026-04-03T13:42:21	feat(store): add missing null check
+052444	2026-04-03T13:45:07	build(runtime): add schema version field
