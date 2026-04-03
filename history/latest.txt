@@ -1,1 +1,1 @@
-052437	2026-04-03T12:37:11	refactor(store): verify checksum before write
+052438	2026-04-03T12:51:40	ci(api): document error codes
