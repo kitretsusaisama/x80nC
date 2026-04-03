@@ -1,1 +1,1 @@
-052433	2026-04-03T11:57:58	fix(build): add structured log fields
+052434	2026-04-03T12:03:03	perf(config): harden path normalisation

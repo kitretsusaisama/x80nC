@@ -1,0 +1,3 @@
+2026-04-03T12:03:03 perf(config)
+perf(config): harden path normalisation
+synthetic commit 52434/60000
