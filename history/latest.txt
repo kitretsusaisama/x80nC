@@ -1,1 +1,1 @@
-052432	2026-04-03T11:46:57	test(deps): fix incorrect default
+052433	2026-04-03T11:57:58	fix(build): add structured log fields
