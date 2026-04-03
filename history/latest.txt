@@ -1,1 +1,1 @@
-052461	2026-04-03T16:28:36	ci(runtime): add structured log fields
+052462	2026-04-03T16:48:26	build(core): reduce allocation in hot loop

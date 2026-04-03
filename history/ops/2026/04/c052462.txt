@@ -1,0 +1,3 @@
+2026-04-03T16:48:26 build(core)
+build(core): reduce allocation in hot loop
+synthetic commit 52462/60000
