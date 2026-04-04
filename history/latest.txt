@@ -1,1 +1,1 @@
-052476	2026-04-04T15:11:32	ci(cli): fix off-by-one in pagination
+052477	2026-04-04T15:41:04	ci(cli): move constants to module
