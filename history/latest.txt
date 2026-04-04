@@ -1,1 +1,1 @@
-052479	2026-04-04T18:31:21	chore(config): fix off-by-one in pagination
+052480	2026-04-04T18:57:37	feat(deps): document error codes
