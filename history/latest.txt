@@ -1,1 +1,1 @@
-052473	2026-04-03T18:50:35	feat(deps): add missing null check
+052474	2026-04-04T11:57:28	test(cli): surface parse errors early

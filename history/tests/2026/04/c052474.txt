@@ -1,0 +1,3 @@
+2026-04-04T11:57:28 test(cli)
+test(cli): surface parse errors early
+synthetic commit 52474/60000
