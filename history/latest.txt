@@ -1,1 +1,1 @@
-052484	2026-04-05T12:46:53	perf(deps): remove dead branch
+052485	2026-04-05T12:55:38	ci(core): make shutdown idempotent
