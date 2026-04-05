@@ -1,1 +1,1 @@
-052537	2026-04-05T22:05:51	style(store): drop deprecated option alias
+052538	2026-04-05T22:15:34	chore(core): add missing null check
