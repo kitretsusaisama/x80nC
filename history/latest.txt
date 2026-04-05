@@ -1,1 +1,1 @@
-052540	2026-04-05T22:22:58	ci(build): document error codes
+052541	2026-04-05T22:24:21	ci(cli): batch writes before flush
