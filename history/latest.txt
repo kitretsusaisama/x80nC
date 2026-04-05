@@ -1,1 +1,1 @@
-052500	2026-04-05T15:38:42	refactor(build): drop deprecated option alias
+052501	2026-04-05T15:39:50	test(ui): replace magic number with constant
