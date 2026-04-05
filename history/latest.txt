@@ -1,1 +1,1 @@
-052530	2026-04-05T20:47:02	ci(build): add guard for stale cursor
+052531	2026-04-05T21:02:12	fix(docs): align naming with spec
