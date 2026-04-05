@@ -1,1 +1,1 @@
-052509	2026-04-05T17:14:14	fix(deps): simplify state machine
+052510	2026-04-05T17:20:18	build(cli): make shutdown idempotent
