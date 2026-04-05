@@ -1,1 +1,1 @@
-052504	2026-04-05T16:05:47	feat(docs): add missing null check
+052505	2026-04-05T16:17:18	fix(core): add schema version field
