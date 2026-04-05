@@ -1,1 +1,1 @@
-052485	2026-04-05T12:55:38	ci(core): make shutdown idempotent
+052486	2026-04-05T13:03:05	refactor(docs): guard against empty payload

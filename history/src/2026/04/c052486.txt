@@ -1,0 +1,3 @@
+2026-04-05T13:03:05 refactor(docs)
+refactor(docs): guard against empty payload
+synthetic commit 52486/60000
