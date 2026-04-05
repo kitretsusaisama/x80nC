@@ -1,1 +1,1 @@
-052515	2026-04-05T18:04:13	ci(docs): add missing null check
+052516	2026-04-05T18:10:56	docs(deps): tighten input validation
