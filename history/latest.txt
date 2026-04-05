@@ -1,1 +1,1 @@
-052493	2026-04-05T14:32:12	test(ui): add schema version field
+052494	2026-04-05T14:42:48	build(core): add retry backoff to client
