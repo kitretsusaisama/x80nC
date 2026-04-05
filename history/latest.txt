@@ -1,1 +1,1 @@
-052531	2026-04-05T21:02:12	fix(docs): align naming with spec
+052532	2026-04-05T21:08:55	build(build): drop deprecated option alias
