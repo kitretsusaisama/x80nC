@@ -1,0 +1,3 @@
+2026-04-05T17:01:57 refactor(ui)
+refactor(ui): batch writes before flush
+synthetic commit 52508/60000
