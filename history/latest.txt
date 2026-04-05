@@ -1,1 +1,1 @@
-052510	2026-04-05T17:20:18	build(cli): make shutdown idempotent
+052511	2026-04-05T17:24:07	style(deps): fix race in init order
