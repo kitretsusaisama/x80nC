@@ -1,1 +1,1 @@
-052486	2026-04-05T13:03:05	refactor(docs): guard against empty payload
+052487	2026-04-05T13:21:57	chore(runtime): fix race in init order
