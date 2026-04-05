@@ -1,1 +1,1 @@
-052494	2026-04-05T14:42:48	build(core): add retry backoff to client
+052495	2026-04-05T14:53:55	fix(api): verify checksum before write
