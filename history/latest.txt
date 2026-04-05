@@ -1,1 +1,1 @@
-052498	2026-04-05T15:25:25	build(docs): simplify state machine
+052499	2026-04-05T15:37:38	feat(api): tighten input validation
