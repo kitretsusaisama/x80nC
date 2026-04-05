@@ -1,1 +1,1 @@
-052528	2026-04-05T20:21:12	refactor(ui): normalise unicode input
+052529	2026-04-05T20:37:26	perf(cli): add schema version field
