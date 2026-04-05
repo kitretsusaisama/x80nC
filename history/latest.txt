@@ -1,1 +1,1 @@
-052492	2026-04-05T14:26:50	chore(cli): surface parse errors early
+052493	2026-04-05T14:32:12	test(ui): add schema version field
