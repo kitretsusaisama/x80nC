@@ -1,1 +1,1 @@
-052496	2026-04-05T15:07:29	chore(config): stabilise ordering of results
+052497	2026-04-05T15:21:31	feat(docs): bound queue growth
