@@ -1,1 +1,1 @@
-052491	2026-04-05T14:15:33	build(ui): document migration steps
+052492	2026-04-05T14:26:50	chore(cli): surface parse errors early
