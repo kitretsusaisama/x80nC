@@ -1,1 +1,1 @@
-052529	2026-04-05T20:37:26	perf(cli): add schema version field
+052530	2026-04-05T20:47:02	ci(build): add guard for stale cursor
