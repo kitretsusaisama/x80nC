@@ -1,1 +1,1 @@
-052556	2026-04-06T15:03:33	style(ui): fix off-by-one in pagination
+052557	2026-04-06T15:10:58	refactor(cli): cache resolved config
