@@ -1,1 +1,1 @@
-052580	2026-04-06T20:47:14	fix(core): remove dead branch
+052581	2026-04-06T20:58:51	chore(config): add regression test for parser
