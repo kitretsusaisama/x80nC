@@ -1,1 +1,1 @@
-052551	2026-04-06T14:00:36	fix(store): add timeout to outbound call
+052552	2026-04-06T14:21:05	build(cli): verify checksum before write
