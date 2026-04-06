@@ -1,1 +1,1 @@
-052547	2026-04-06T13:26:25	docs(build): avoid double close
+052548	2026-04-06T13:32:40	feat(ui): extract shared serializer
