@@ -1,1 +1,1 @@
-052545	2026-04-06T12:54:43	ci(build): document error codes
+052546	2026-04-06T13:15:11	chore(docs): add timeout to outbound call
