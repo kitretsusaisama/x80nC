@@ -1,1 +1,1 @@
-052544	2026-04-06T12:29:56	feat(api): normalise unicode input
+052545	2026-04-06T12:54:43	ci(build): document error codes
