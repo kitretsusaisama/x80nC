@@ -1,1 +1,1 @@
-052578	2026-04-06T20:13:57	refactor(cli): extract shared serializer
+052579	2026-04-06T20:31:14	ci(docs): add schema version field
