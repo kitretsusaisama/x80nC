@@ -1,1 +1,1 @@
-052552	2026-04-06T14:21:05	build(cli): verify checksum before write
+052553	2026-04-06T14:22:47	perf(config): align naming with spec
