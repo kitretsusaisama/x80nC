@@ -1,1 +1,1 @@
-052555	2026-04-06T14:57:59	feat(config): add compat shim
+052556	2026-04-06T15:03:33	style(ui): fix off-by-one in pagination
