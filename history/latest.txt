@@ -1,1 +1,1 @@
-052571	2026-04-06T18:46:55	perf(deps): add bench for sort path
+052572	2026-04-06T18:56:20	test(core): surface parse errors early
