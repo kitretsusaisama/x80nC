@@ -1,1 +1,1 @@
-052558	2026-04-06T15:29:56	chore(ui): replace magic number with constant
+052559	2026-04-06T15:38:02	fix(config): batch writes before flush
