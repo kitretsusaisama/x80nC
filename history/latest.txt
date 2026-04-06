@@ -1,1 +1,1 @@
-052568	2026-04-06T17:57:29	test(config): avoid double close
+052569	2026-04-06T18:02:26	refactor(docs): add regression test for parser
