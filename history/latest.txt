@@ -1,1 +1,1 @@
-052582	2026-04-06T21:25:58	feat(runtime): tighten input validation
+052583	2026-04-06T21:29:28	test(core): make shutdown idempotent
