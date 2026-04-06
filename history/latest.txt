@@ -1,1 +1,1 @@
-052573	2026-04-06T19:12:35	refactor(ui): tighten input validation
+052574	2026-04-06T19:28:34	style(api): fix race in init order
