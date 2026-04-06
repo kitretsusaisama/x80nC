@@ -1,1 +1,1 @@
-052575	2026-04-06T19:38:22	docs(docs): drop deprecated option alias
+052576	2026-04-06T19:42:46	build(api): make shutdown idempotent
