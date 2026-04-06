@@ -1,1 +1,1 @@
-052576	2026-04-06T19:42:46	build(api): make shutdown idempotent
+052577	2026-04-06T19:53:05	test(config): surface parse errors early
