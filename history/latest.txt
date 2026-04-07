@@ -1,1 +1,1 @@
-052622	2026-04-07T19:56:18	test(ui): fix race in init order
+052623	2026-04-07T20:00:43	chore(runtime): shorten critical section
