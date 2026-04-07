@@ -1,1 +1,1 @@
-052625	2026-04-07T20:18:16	perf(core): align naming with spec
+052626	2026-04-07T20:30:58	build(deps): split loader from parser
