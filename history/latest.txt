@@ -1,1 +1,1 @@
-052603	2026-04-07T15:57:59	build(api): make shutdown idempotent
+052604	2026-04-07T16:16:25	test(ui): align naming with spec
