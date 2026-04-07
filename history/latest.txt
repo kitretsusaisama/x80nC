@@ -1,1 +1,1 @@
-052595	2026-04-07T14:36:10	chore(api): add timeout to outbound call
+052596	2026-04-07T14:47:07	fix(config): tighten input validation
