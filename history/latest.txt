@@ -1,1 +1,1 @@
-052618	2026-04-07T19:28:55	perf(cli): add retry backoff to client
+052619	2026-04-07T19:38:17	style(runtime): simplify state machine
