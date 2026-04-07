@@ -1,0 +1,3 @@
+2026-04-07T19:28:55 perf(cli)
+perf(cli): add retry backoff to client
+synthetic commit 52618/60000
