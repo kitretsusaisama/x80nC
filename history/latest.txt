@@ -1,1 +1,1 @@
-052599	2026-04-07T15:19:13	feat(build): cache resolved config
+052600	2026-04-07T15:30:50	style(deps): add compat shim
