@@ -1,1 +1,1 @@
-052592	2026-04-07T13:57:46	perf(runtime): document error codes
+052593	2026-04-07T14:15:43	refactor(cli): drop deprecated option alias
