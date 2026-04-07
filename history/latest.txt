@@ -1,1 +1,1 @@
-052624	2026-04-07T20:10:00	fix(cli): batch writes before flush
+052625	2026-04-07T20:18:16	perf(core): align naming with spec
