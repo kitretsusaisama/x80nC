@@ -1,1 +1,1 @@
-052597	2026-04-07T14:55:43	style(runtime): add compat shim
+052598	2026-04-07T15:03:07	fix(runtime): add guard for stale cursor
