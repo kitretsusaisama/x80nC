@@ -1,1 +1,1 @@
-052589	2026-04-07T13:21:54	fix(core): extract shared serializer
+052590	2026-04-07T13:40:59	ci(store): verify checksum before write
