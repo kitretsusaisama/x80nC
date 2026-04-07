@@ -1,1 +1,1 @@
-052600	2026-04-07T15:30:50	style(deps): add compat shim
+052601	2026-04-07T15:39:24	test(docs): add retry backoff to client
