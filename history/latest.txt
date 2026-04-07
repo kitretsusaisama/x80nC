@@ -1,1 +1,1 @@
-052619	2026-04-07T19:38:17	style(runtime): simplify state machine
+052620	2026-04-07T19:41:05	docs(deps): add schema version field
