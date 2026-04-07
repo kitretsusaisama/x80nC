@@ -1,1 +1,1 @@
-052598	2026-04-07T15:03:07	fix(runtime): add guard for stale cursor
+052599	2026-04-07T15:19:13	feat(build): cache resolved config
