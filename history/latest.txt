@@ -1,1 +1,1 @@
-052606	2026-04-07T16:33:01	test(deps): add compat shim
+052607	2026-04-07T16:42:46	docs(build): add missing null check
