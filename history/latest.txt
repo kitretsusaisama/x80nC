@@ -1,1 +1,1 @@
-052616	2026-04-07T19:02:52	refactor(config): clean up unused imports
+052617	2026-04-07T19:08:34	docs(docs): extract shared serializer
