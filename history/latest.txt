@@ -1,1 +1,1 @@
-052602	2026-04-07T15:46:49	ci(core): avoid double close
+052603	2026-04-07T15:57:59	build(api): make shutdown idempotent
