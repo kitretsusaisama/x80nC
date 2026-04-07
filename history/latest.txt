@@ -1,1 +1,1 @@
-052591	2026-04-07T13:57:01	build(build): add structured log fields
+052592	2026-04-07T13:57:46	perf(runtime): document error codes
