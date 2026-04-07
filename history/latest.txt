@@ -1,1 +1,1 @@
-052596	2026-04-07T14:47:07	fix(config): tighten input validation
+052597	2026-04-07T14:55:43	style(runtime): add compat shim
