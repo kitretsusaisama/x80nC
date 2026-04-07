@@ -1,1 +1,1 @@
-052610	2026-04-07T17:30:42	style(api): simplify state machine
+052611	2026-04-07T17:40:42	fix(ui): add regression test for parser
