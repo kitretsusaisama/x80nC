@@ -1,1 +1,1 @@
-052607	2026-04-07T16:42:46	docs(build): add missing null check
+052608	2026-04-07T16:57:32	refactor(build): make shutdown idempotent
