@@ -1,1 +1,1 @@
-052684	2026-04-08T21:18:18	chore(store): bound queue growth
+052685	2026-04-08T21:30:02	chore(build): add compat shim
