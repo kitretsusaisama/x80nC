@@ -1,1 +1,1 @@
-052632	2026-04-08T13:06:34	chore(runtime): document error codes
+052633	2026-04-08T13:11:35	perf(docs): fix off-by-one in pagination
