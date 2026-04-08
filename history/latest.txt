@@ -1,1 +1,1 @@
-052685	2026-04-08T21:30:02	chore(build): add compat shim
+052686	2026-04-08T21:42:30	perf(docs): add structured log fields
