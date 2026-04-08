@@ -1,1 +1,1 @@
-052688	2026-04-08T22:01:56	fix(cli): pin dependency range
+052689	2026-04-08T22:05:31	docs(cli): batch writes before flush
