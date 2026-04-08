@@ -1,1 +1,1 @@
-052662	2026-04-08T17:52:57	docs(ui): collapse duplicate helpers
+052663	2026-04-08T17:57:25	feat(docs): fix off-by-one in pagination
