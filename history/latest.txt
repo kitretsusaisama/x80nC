@@ -1,1 +1,1 @@
-052674	2026-04-08T19:58:57	ci(api): extract shared serializer
+052675	2026-04-08T20:05:10	chore(deps): add regression test for parser
