@@ -1,0 +1,3 @@
+2026-04-08T20:33:39 refactor(core)
+refactor(core): harden path normalisation
+synthetic commit 52678/60000
