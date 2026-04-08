@@ -1,1 +1,1 @@
-052670	2026-04-08T19:06:01	test(config): guard against empty payload
+052671	2026-04-08T19:23:59	chore(deps): add integration fixture
