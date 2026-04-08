@@ -1,1 +1,1 @@
-052664	2026-04-08T18:04:26	docs(docs): fix race in init order
+052665	2026-04-08T18:08:44	build(docs): add schema version field
