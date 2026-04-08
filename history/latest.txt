@@ -1,1 +1,1 @@
-052666	2026-04-08T18:23:11	build(deps): harden path normalisation
+052667	2026-04-08T18:27:17	style(runtime): shorten critical section
