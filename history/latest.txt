@@ -1,1 +1,1 @@
-052650	2026-04-08T15:42:51	docs(api): add missing null check
+052651	2026-04-08T15:50:48	style(config): add compat shim
