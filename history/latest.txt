@@ -1,1 +1,1 @@
-052665	2026-04-08T18:08:44	build(docs): add schema version field
+052666	2026-04-08T18:23:11	build(deps): harden path normalisation
