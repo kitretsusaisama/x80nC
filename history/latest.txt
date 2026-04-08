@@ -1,1 +1,1 @@
-052681	2026-04-08T20:51:00	build(store): extract shared serializer
+052682	2026-04-08T20:57:39	fix(api): add retry backoff to client
