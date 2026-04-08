@@ -1,1 +1,1 @@
-052644	2026-04-08T14:48:02	perf(ui): cache resolved config
+052645	2026-04-08T15:04:24	perf(docs): harden path normalisation

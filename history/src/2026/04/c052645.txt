@@ -1,0 +1,3 @@
+2026-04-08T15:04:24 perf(docs)
+perf(docs): harden path normalisation
+synthetic commit 52645/60000
