@@ -1,1 +1,1 @@
-052643	2026-04-08T14:40:29	build(api): add compat shim
+052644	2026-04-08T14:48:02	perf(ui): cache resolved config
