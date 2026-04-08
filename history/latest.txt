@@ -1,1 +1,1 @@
-052638	2026-04-08T13:44:46	perf(runtime): replace magic number with constant
+052639	2026-04-08T14:00:42	refactor(deps): shorten critical section
