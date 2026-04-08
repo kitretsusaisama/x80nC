@@ -1,1 +1,1 @@
-052655	2026-04-08T16:36:52	test(store): avoid double close
+052656	2026-04-08T16:40:31	style(runtime): fix off-by-one in pagination
