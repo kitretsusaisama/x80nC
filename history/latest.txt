@@ -1,1 +1,1 @@
-052646	2026-04-08T15:12:43	feat(api): batch writes before flush
+052647	2026-04-08T15:28:13	feat(ui): tighten input validation
