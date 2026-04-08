@@ -1,1 +1,1 @@
-052654	2026-04-08T16:22:47	test(runtime): add guard for stale cursor
+052655	2026-04-08T16:36:52	test(store): avoid double close
