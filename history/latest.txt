@@ -1,1 +1,1 @@
-052630	2026-04-08T12:43:20	docs(deps): bound queue growth
+052631	2026-04-08T12:49:19	build(core): add structured log fields

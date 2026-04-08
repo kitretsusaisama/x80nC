@@ -1,0 +1,3 @@
+2026-04-08T12:49:19 build(core)
+build(core): add structured log fields
+synthetic commit 52631/60000
