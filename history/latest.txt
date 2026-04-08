@@ -1,1 +1,1 @@
-052633	2026-04-08T13:11:35	perf(docs): fix off-by-one in pagination
+052634	2026-04-08T13:13:05	ci(deps): avoid double close
