@@ -1,1 +1,1 @@
-052634	2026-04-08T13:13:05	ci(deps): avoid double close
+052635	2026-04-08T13:28:42	fix(docs): tighten input validation
