@@ -1,1 +1,1 @@
-052631	2026-04-08T12:49:19	build(core): add structured log fields
+052632	2026-04-08T13:06:34	chore(runtime): document error codes
