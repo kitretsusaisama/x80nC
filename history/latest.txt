@@ -1,1 +1,1 @@
-052629	2026-04-08T12:25:57	build(docs): fix off-by-one in pagination
+052630	2026-04-08T12:43:20	docs(deps): bound queue growth
