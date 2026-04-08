@@ -1,1 +1,1 @@
-052639	2026-04-08T14:00:42	refactor(deps): shorten critical section
+052640	2026-04-08T14:08:01	refactor(build): add compat shim
