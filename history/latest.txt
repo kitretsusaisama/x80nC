@@ -1,1 +1,1 @@
-052675	2026-04-08T20:05:10	chore(deps): add regression test for parser
+052676	2026-04-08T20:07:58	test(store): pin dependency range
