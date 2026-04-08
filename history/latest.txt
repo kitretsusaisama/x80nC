@@ -1,1 +1,1 @@
-052642	2026-04-08T14:31:23	chore(runtime): surface parse errors early
+052643	2026-04-08T14:40:29	build(api): add compat shim
