@@ -1,1 +1,1 @@
-052653	2026-04-08T16:10:06	chore(runtime): add schema version field
+052654	2026-04-08T16:22:47	test(runtime): add guard for stale cursor
