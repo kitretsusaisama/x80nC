@@ -1,1 +1,1 @@
-052679	2026-04-08T20:36:05	feat(docs): clean up unused imports
+052680	2026-04-08T20:41:53	perf(deps): reduce allocation in hot loop
