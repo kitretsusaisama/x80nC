@@ -1,1 +1,1 @@
-052652	2026-04-08T16:06:57	docs(store): document error codes
+052653	2026-04-08T16:10:06	chore(runtime): add schema version field
