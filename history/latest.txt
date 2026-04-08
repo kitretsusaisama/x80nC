@@ -1,1 +1,1 @@
-052636	2026-04-08T13:35:40	fix(deps): document migration steps
+052637	2026-04-08T13:38:28	docs(core): harden path normalisation
