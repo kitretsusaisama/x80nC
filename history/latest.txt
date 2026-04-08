@@ -1,1 +1,1 @@
-052647	2026-04-08T15:28:13	feat(ui): tighten input validation
+052648	2026-04-08T15:34:17	ci(store): extract shared serializer
