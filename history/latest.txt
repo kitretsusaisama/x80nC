@@ -1,1 +1,1 @@
-052669	2026-04-08T18:58:41	docs(runtime): harden path normalisation
+052670	2026-04-08T19:06:01	test(config): guard against empty payload
