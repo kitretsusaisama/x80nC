@@ -1,1 +1,1 @@
-052640	2026-04-08T14:08:01	refactor(build): add compat shim
+052641	2026-04-08T14:14:15	perf(ui): add bench for sort path
