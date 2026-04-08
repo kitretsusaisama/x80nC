@@ -1,1 +1,1 @@
-052637	2026-04-08T13:38:28	docs(core): harden path normalisation
+052638	2026-04-08T13:44:46	perf(runtime): replace magic number with constant
