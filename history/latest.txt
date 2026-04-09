@@ -1,1 +1,1 @@
-052689	2026-04-08T22:05:31	docs(cli): batch writes before flush
+052690	2026-04-09T09:17:30	fix(cli): add regression test for parser
