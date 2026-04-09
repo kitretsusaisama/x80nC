@@ -1,1 +1,1 @@
-052695	2026-04-09T14:43:57	style(cli): reduce allocation in hot loop
+052696	2026-04-09T15:00:39	docs(build): add bench for sort path
