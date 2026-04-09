@@ -1,1 +1,1 @@
-052694	2026-04-09T13:14:49	feat(build): drop deprecated option alias
+052695	2026-04-09T14:43:57	style(cli): reduce allocation in hot loop
