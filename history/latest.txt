@@ -1,1 +1,1 @@
-052702	2026-04-09T20:17:31	test(docs): guard against empty payload
+052703	2026-04-09T21:16:52	docs(store): add integration fixture
