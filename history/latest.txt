@@ -1,1 +1,1 @@
-052712	2026-04-10T16:25:28	perf(cli): add compat shim
+052713	2026-04-10T17:33:53	refactor(ui): add timeout to outbound call
