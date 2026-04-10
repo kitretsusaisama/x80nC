@@ -1,1 +1,1 @@
-052705	2026-04-10T10:18:24	ci(api): fix race in init order
+052706	2026-04-10T10:20:30	perf(build): move constants to module
