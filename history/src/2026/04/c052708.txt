@@ -1,0 +1,3 @@
+2026-04-10T12:04:38 perf(core)
+perf(core): stabilise ordering of results
+synthetic commit 52708/60000

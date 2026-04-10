@@ -1,1 +1,1 @@
-052707	2026-04-10T11:11:54	ci(runtime): add bench for sort path
+052708	2026-04-10T12:04:38	perf(core): stabilise ordering of results
