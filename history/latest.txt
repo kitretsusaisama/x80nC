@@ -1,1 +1,1 @@
-052709	2026-04-10T13:42:41	refactor(runtime): move constants to module
+052710	2026-04-10T13:44:18	build(core): split loader from parser

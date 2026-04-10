@@ -1,0 +1,3 @@
+2026-04-10T13:44:18 build(core)
+build(core): split loader from parser
+synthetic commit 52710/60000
