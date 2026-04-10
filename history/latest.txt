@@ -1,1 +1,1 @@
-052708	2026-04-10T12:04:38	perf(core): stabilise ordering of results
+052709	2026-04-10T13:42:41	refactor(runtime): move constants to module
