@@ -1,1 +1,1 @@
-052715	2026-04-11T10:18:45	docs(deps): extract shared serializer
+052716	2026-04-11T15:16:24	perf(api): extract shared serializer
