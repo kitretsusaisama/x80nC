@@ -1,1 +1,1 @@
-052782	2026-04-12T17:44:19	build(docs): guard against empty payload
+052783	2026-04-12T17:58:53	perf(core): add integration fixture
