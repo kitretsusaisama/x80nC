@@ -1,1 +1,1 @@
-052785	2026-04-12T18:30:29	chore(build): fix incorrect default
+052786	2026-04-12T18:45:56	style(config): replace magic number with constant
