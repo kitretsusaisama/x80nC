@@ -1,1 +1,1 @@
-052727	2026-04-12T10:44:37	refactor(docs): add regression test for parser
+052728	2026-04-12T10:46:05	perf(store): simplify state machine
