@@ -1,1 +1,1 @@
-052737	2026-04-12T11:48:23	refactor(build): fix off-by-one in pagination
+052738	2026-04-12T11:50:30	style(store): document migration steps
