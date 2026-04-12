@@ -1,1 +1,1 @@
-052721	2026-04-12T09:55:26	perf(store): replace magic number with constant
+052722	2026-04-12T10:00:51	fix(config): cache resolved config
