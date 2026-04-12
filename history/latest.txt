@@ -1,1 +1,1 @@
-052745	2026-04-12T12:34:31	ci(docs): document error codes
+052746	2026-04-12T12:41:17	docs(api): batch writes before flush
