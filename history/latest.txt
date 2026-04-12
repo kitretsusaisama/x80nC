@@ -1,1 +1,1 @@
-052786	2026-04-12T18:45:56	style(config): replace magic number with constant
+052787	2026-04-12T18:49:00	chore(build): guard against empty payload
