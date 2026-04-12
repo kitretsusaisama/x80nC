@@ -1,1 +1,1 @@
-052751	2026-04-12T13:36:25	feat(store): remove dead branch
+052752	2026-04-12T13:44:34	refactor(runtime): add integration fixture
