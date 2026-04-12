@@ -1,1 +1,1 @@
-052752	2026-04-12T13:44:34	refactor(runtime): add integration fixture
+052753	2026-04-12T14:00:27	test(ui): add compat shim
