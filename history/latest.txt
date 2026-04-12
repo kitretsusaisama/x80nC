@@ -1,1 +1,1 @@
-052766	2026-04-12T15:29:35	test(docs): bound queue growth
+052767	2026-04-12T15:34:49	fix(runtime): reduce allocation in hot loop
