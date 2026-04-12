@@ -1,1 +1,1 @@
-052760	2026-04-12T14:44:44	docs(ui): clean up unused imports
+052761	2026-04-12T14:51:39	perf(runtime): add structured log fields
