@@ -1,1 +1,1 @@
-052763	2026-04-12T15:07:20	feat(ui): add missing null check
+052764	2026-04-12T15:22:45	chore(runtime): tighten input validation
