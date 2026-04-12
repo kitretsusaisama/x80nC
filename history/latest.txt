@@ -1,1 +1,1 @@
-052756	2026-04-12T14:21:54	style(store): harden path normalisation
+052757	2026-04-12T14:29:00	feat(deps): add integration fixture
