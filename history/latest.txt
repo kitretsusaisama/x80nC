@@ -1,1 +1,1 @@
-052787	2026-04-12T18:49:00	chore(build): guard against empty payload
+052788	2026-04-12T18:55:28	perf(docs): harden path normalisation
