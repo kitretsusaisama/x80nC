@@ -1,1 +1,1 @@
-052778	2026-04-12T17:02:25	perf(runtime): add regression test for parser
+052779	2026-04-12T17:05:25	fix(core): replace magic number with constant
