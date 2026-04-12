@@ -1,1 +1,1 @@
-052758	2026-04-12T14:34:51	feat(deps): pin dependency range
+052759	2026-04-12T14:40:54	style(runtime): cache resolved config
