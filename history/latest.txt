@@ -1,1 +1,1 @@
-052781	2026-04-12T17:29:42	chore(api): remove dead branch
+052782	2026-04-12T17:44:19	build(docs): guard against empty payload
