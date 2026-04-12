@@ -1,1 +1,1 @@
-052728	2026-04-12T10:46:05	perf(store): simplify state machine
+052729	2026-04-12T10:56:30	fix(build): harden path normalisation
