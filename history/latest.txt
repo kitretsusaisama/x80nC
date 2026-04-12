@@ -1,1 +1,1 @@
-052771	2026-04-12T16:08:40	fix(ui): replace magic number with constant
+052772	2026-04-12T16:20:49	ci(build): add compat shim
