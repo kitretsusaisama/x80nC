@@ -1,1 +1,1 @@
-052784	2026-04-12T18:14:44	style(build): tighten input validation
+052785	2026-04-12T18:30:29	chore(build): fix incorrect default
