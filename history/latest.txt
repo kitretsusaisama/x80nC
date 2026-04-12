@@ -1,1 +1,1 @@
-052723	2026-04-12T10:10:55	feat(store): collapse duplicate helpers
+052724	2026-04-12T10:19:06	feat(api): shorten critical section
