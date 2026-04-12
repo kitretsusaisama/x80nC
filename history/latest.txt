@@ -1,1 +1,1 @@
-052739	2026-04-12T11:55:12	docs(config): tighten input validation
+052740	2026-04-12T11:57:56	docs(build): guard against empty payload
