@@ -1,1 +1,1 @@
-052726	2026-04-12T10:38:45	refactor(runtime): add schema version field
+052727	2026-04-12T10:44:37	refactor(docs): add regression test for parser
