@@ -1,0 +1,3 @@
+2026-04-12T12:15:09 build(docs)
+build(docs): reduce allocation in hot loop
+synthetic commit 52742/60000

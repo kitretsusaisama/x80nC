@@ -1,1 +1,1 @@
-052741	2026-04-12T12:04:39	chore(ui): harden path normalisation
+052742	2026-04-12T12:15:09	build(docs): reduce allocation in hot loop
