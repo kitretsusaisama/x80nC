@@ -1,1 +1,1 @@
-052742	2026-04-12T12:15:09	build(docs): reduce allocation in hot loop
+052743	2026-04-12T12:17:38	build(config): batch writes before flush
