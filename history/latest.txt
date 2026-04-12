@@ -1,1 +1,1 @@
-052733	2026-04-12T11:21:56	build(build): add guard for stale cursor
+052734	2026-04-12T11:24:00	test(build): add integration fixture
