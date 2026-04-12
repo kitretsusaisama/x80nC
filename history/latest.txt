@@ -1,1 +1,1 @@
-052743	2026-04-12T12:17:38	build(config): batch writes before flush
+052744	2026-04-12T12:26:03	perf(store): add compat shim

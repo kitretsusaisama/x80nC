@@ -1,0 +1,3 @@
+2026-04-12T12:26:03 perf(store)
+perf(store): add compat shim
+synthetic commit 52744/60000
