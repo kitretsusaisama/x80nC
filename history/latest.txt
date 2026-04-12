@@ -1,1 +1,1 @@
-052776	2026-04-12T16:55:25	test(config): stabilise ordering of results
+052777	2026-04-12T16:59:47	refactor(deps): verify checksum before write
