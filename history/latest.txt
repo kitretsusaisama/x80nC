@@ -1,1 +1,1 @@
-052725	2026-04-12T10:22:47	fix(docs): add structured log fields
+052726	2026-04-12T10:38:45	refactor(runtime): add schema version field
