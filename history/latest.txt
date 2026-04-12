@@ -1,1 +1,1 @@
-052724	2026-04-12T10:19:06	feat(api): shorten critical section
+052725	2026-04-12T10:22:47	fix(docs): add structured log fields
