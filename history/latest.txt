@@ -1,1 +1,1 @@
-052801	2026-04-13T16:50:18	fix(store): remove dead branch
+052802	2026-04-13T17:41:45	build(docs): move constants to module
