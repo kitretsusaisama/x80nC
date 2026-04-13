@@ -1,1 +1,1 @@
-052796	2026-04-12T20:03:55	docs(config): replace magic number with constant
+052797	2026-04-13T11:51:10	style(core): add schema version field
