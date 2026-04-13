@@ -1,1 +1,1 @@
-052799	2026-04-13T14:22:53	docs(build): surface parse errors early
+052800	2026-04-13T15:13:19	perf(api): move constants to module
