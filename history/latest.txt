@@ -1,1 +1,1 @@
-052798	2026-04-13T12:43:58	feat(ui): tighten input validation
+052799	2026-04-13T14:22:53	docs(build): surface parse errors early
