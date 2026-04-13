@@ -1,1 +1,1 @@
-052797	2026-04-13T11:51:10	style(core): add schema version field
+052798	2026-04-13T12:43:58	feat(ui): tighten input validation
