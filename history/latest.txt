@@ -1,1 +1,1 @@
-052841	2026-04-14T19:06:51	refactor(core): drop deprecated option alias
+052842	2026-04-14T19:15:41	build(docs): collapse duplicate helpers
