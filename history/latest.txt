@@ -1,1 +1,1 @@
-052821	2026-04-14T15:43:57	fix(config): clean up unused imports
+052822	2026-04-14T16:02:49	build(api): add guard for stale cursor
