@@ -1,1 +1,1 @@
-052813	2026-04-14T13:36:28	refactor(core): fix incorrect default
+052814	2026-04-14T13:51:38	perf(store): fix race in init order
