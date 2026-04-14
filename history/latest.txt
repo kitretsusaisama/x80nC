@@ -1,1 +1,1 @@
-052818	2026-04-14T14:49:21	chore(build): surface parse errors early
+052819	2026-04-14T15:09:57	ci(api): add structured log fields
