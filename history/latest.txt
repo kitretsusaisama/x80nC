@@ -1,1 +1,1 @@
-052805	2026-04-14T12:19:02	feat(store): add retry backoff to client
+052806	2026-04-14T12:22:26	style(cli): add timeout to outbound call
