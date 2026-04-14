@@ -1,1 +1,1 @@
-052814	2026-04-14T13:51:38	perf(store): fix race in init order
+052815	2026-04-14T14:08:52	style(deps): replace magic number with constant
