@@ -1,1 +1,1 @@
-052823	2026-04-14T16:18:05	refactor(core): verify checksum before write
+052824	2026-04-14T16:18:50	docs(runtime): simplify state machine
