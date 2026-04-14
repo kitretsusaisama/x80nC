@@ -1,1 +1,1 @@
-052842	2026-04-14T19:15:41	build(docs): collapse duplicate helpers
+052843	2026-04-14T19:35:54	ci(core): drop deprecated option alias
