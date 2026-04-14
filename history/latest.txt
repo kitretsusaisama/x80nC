@@ -1,1 +1,1 @@
-052836	2026-04-14T17:57:05	style(core): add structured log fields
+052837	2026-04-14T18:00:45	test(store): add integration fixture
