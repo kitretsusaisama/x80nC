@@ -1,1 +1,1 @@
-052834	2026-04-14T17:29:27	ci(build): add compat shim
+052835	2026-04-14T17:47:52	test(store): batch writes before flush
