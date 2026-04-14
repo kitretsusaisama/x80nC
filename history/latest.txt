@@ -1,1 +1,1 @@
-052827	2026-04-14T16:40:16	feat(api): add compat shim
+052828	2026-04-14T16:41:06	style(ui): fix off-by-one in pagination
