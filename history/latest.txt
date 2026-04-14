@@ -1,1 +1,1 @@
-052839	2026-04-14T18:29:12	docs(config): fix off-by-one in pagination
+052840	2026-04-14T18:47:27	style(ui): replace magic number with constant
