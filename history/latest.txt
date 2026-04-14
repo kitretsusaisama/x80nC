@@ -1,1 +1,1 @@
-052826	2026-04-14T16:39:31	chore(core): cache resolved config
+052827	2026-04-14T16:40:16	feat(api): add compat shim
