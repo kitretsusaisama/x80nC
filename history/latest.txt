@@ -1,1 +1,1 @@
-052819	2026-04-14T15:09:57	ci(api): add structured log fields
+052820	2026-04-14T15:24:11	refactor(deps): document error codes
