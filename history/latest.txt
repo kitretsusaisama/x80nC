@@ -1,1 +1,1 @@
-052817	2026-04-14T14:31:58	build(config): add guard for stale cursor
+052818	2026-04-14T14:49:21	chore(build): surface parse errors early
