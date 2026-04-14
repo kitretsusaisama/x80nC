@@ -1,1 +1,1 @@
-052802	2026-04-13T17:41:45	build(docs): move constants to module
+052803	2026-04-14T11:46:00	perf(ui): guard against empty payload
