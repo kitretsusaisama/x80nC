@@ -1,1 +1,1 @@
-052830	2026-04-14T16:58:25	build(ui): add retry backoff to client
+052831	2026-04-14T17:12:49	build(cli): surface parse errors early
