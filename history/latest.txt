@@ -1,1 +1,1 @@
-052850	2026-04-15T14:42:48	ci(deps): add timeout to outbound call
+052851	2026-04-15T16:42:35	feat(build): extract shared serializer
