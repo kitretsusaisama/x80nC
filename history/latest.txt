@@ -1,1 +1,1 @@
-052847	2026-04-15T11:51:17	docs(cli): harden path normalisation
+052848	2026-04-15T12:10:16	test(store): guard against empty payload
