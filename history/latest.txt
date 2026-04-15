@@ -1,1 +1,1 @@
-052848	2026-04-15T12:10:16	test(store): guard against empty payload
+052849	2026-04-15T14:19:37	style(cli): fix incorrect default
