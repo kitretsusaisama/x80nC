@@ -1,1 +1,1 @@
-052851	2026-04-15T16:42:35	feat(build): extract shared serializer
+052852	2026-04-15T18:29:02	docs(build): add missing null check
