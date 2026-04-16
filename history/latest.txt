@@ -1,1 +1,1 @@
-052878	2026-04-16T17:14:34	perf(cli): normalise unicode input
+052879	2026-04-16T17:27:46	chore(cli): align naming with spec
