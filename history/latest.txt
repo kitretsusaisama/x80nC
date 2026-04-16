@@ -1,1 +1,1 @@
-052854	2026-04-16T11:30:47	build(config): remove dead branch
+052855	2026-04-16T11:55:34	refactor(docs): add structured log fields
