@@ -1,1 +1,1 @@
-052868	2026-04-16T14:49:05	perf(build): reduce allocation in hot loop
+052869	2026-04-16T15:01:01	test(cli): collapse duplicate helpers
