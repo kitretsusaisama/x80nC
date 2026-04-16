@@ -1,1 +1,1 @@
-052875	2026-04-16T16:18:44	perf(deps): guard against empty payload
+052876	2026-04-16T16:44:56	fix(docs): add structured log fields
