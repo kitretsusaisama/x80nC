@@ -1,1 +1,1 @@
-052864	2026-04-16T14:05:10	feat(runtime): bound queue growth
+052865	2026-04-16T14:10:40	fix(api): simplify state machine
