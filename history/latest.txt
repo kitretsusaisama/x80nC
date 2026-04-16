@@ -1,1 +1,1 @@
-052861	2026-04-16T13:23:51	docs(api): add missing null check
+052862	2026-04-16T13:30:54	style(core): fix off-by-one in pagination
