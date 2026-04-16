@@ -1,1 +1,1 @@
-052855	2026-04-16T11:55:34	refactor(docs): add structured log fields
+052856	2026-04-16T12:24:32	feat(docs): reduce allocation in hot loop
