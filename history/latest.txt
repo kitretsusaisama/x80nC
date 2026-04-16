@@ -1,1 +1,1 @@
-052858	2026-04-16T12:38:55	refactor(deps): replace magic number with constant
+052859	2026-04-16T12:50:49	docs(cli): document migration steps
