@@ -1,1 +1,1 @@
-052859	2026-04-16T12:50:49	docs(cli): document migration steps
+052860	2026-04-16T13:08:03	feat(ui): harden path normalisation
