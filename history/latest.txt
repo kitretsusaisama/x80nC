@@ -1,1 +1,1 @@
-052857	2026-04-16T12:25:57	build(ui): tighten input validation
+052858	2026-04-16T12:38:55	refactor(deps): replace magic number with constant
