@@ -1,1 +1,1 @@
-052867	2026-04-16T14:38:23	feat(deps): add compat shim
+052868	2026-04-16T14:49:05	perf(build): reduce allocation in hot loop
