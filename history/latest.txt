@@ -1,1 +1,1 @@
-052871	2026-04-16T15:18:53	test(deps): surface parse errors early
+052872	2026-04-16T15:38:58	feat(ui): stabilise ordering of results
