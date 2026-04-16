@@ -1,1 +1,1 @@
-052885	2026-04-16T19:03:44	ci(config): guard against empty payload
+052886	2026-04-16T19:21:07	build(store): add schema version field
