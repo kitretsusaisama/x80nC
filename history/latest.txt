@@ -1,1 +1,1 @@
-052865	2026-04-16T14:10:40	fix(api): simplify state machine
+052866	2026-04-16T14:34:37	docs(cli): verify checksum before write
