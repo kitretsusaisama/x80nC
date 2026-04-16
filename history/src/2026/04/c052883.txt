@@ -1,0 +1,3 @@
+2026-04-16T18:30:25 perf(cli)
+perf(cli): pin dependency range
+synthetic commit 52883/60000

@@ -1,1 +1,1 @@
-052882	2026-04-16T18:28:10	test(cli): document migration steps
+052883	2026-04-16T18:30:25	perf(cli): pin dependency range
