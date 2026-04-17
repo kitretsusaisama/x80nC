@@ -1,1 +1,1 @@
-052898	2026-04-17T16:55:18	build(cli): add bench for sort path
+052899	2026-04-17T17:26:46	docs(core): surface parse errors early
