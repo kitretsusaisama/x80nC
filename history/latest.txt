@@ -1,1 +1,1 @@
-052893	2026-04-17T14:34:20	perf(runtime): guard against empty payload
+052894	2026-04-17T15:16:02	chore(cli): surface parse errors early
