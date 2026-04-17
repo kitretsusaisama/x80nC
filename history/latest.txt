@@ -1,1 +1,1 @@
-052896	2026-04-17T16:10:26	style(cli): add bench for sort path
+052897	2026-04-17T16:28:09	build(runtime): extract shared serializer
