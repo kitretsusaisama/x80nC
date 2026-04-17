@@ -1,1 +1,1 @@
-052892	2026-04-17T14:28:08	fix(runtime): document migration steps
+052893	2026-04-17T14:34:20	perf(runtime): guard against empty payload
