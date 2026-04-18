@@ -1,1 +1,1 @@
-052908	2026-04-18T10:30:05	style(build): guard against empty payload
+052909	2026-04-18T10:56:59	fix(ui): add missing null check
