@@ -1,1 +1,1 @@
-052915	2026-04-18T14:53:29	style(ui): add integration fixture
+052916	2026-04-18T15:04:29	feat(core): add schema version field
