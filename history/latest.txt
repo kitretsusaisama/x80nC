@@ -1,1 +1,1 @@
-052920	2026-04-18T17:57:34	style(runtime): verify checksum before write
+052921	2026-04-18T18:30:40	ci(store): add schema version field

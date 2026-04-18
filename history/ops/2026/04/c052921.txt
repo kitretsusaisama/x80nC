@@ -1,0 +1,3 @@
+2026-04-18T18:30:40 ci(store)
+ci(store): add schema version field
+synthetic commit 52921/60000
