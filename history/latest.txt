@@ -1,1 +1,1 @@
-052912	2026-04-18T12:04:26	perf(cli): add regression test for parser
+052913	2026-04-18T13:18:44	style(core): add guard for stale cursor
