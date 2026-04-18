@@ -1,1 +1,1 @@
-052914	2026-04-18T14:33:14	feat(core): make shutdown idempotent
+052915	2026-04-18T14:53:29	style(ui): add integration fixture
