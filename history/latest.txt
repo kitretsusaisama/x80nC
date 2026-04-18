@@ -1,1 +1,1 @@
-052911	2026-04-18T11:41:00	chore(runtime): batch writes before flush
+052912	2026-04-18T12:04:26	perf(cli): add regression test for parser
