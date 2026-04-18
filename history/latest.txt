@@ -1,1 +1,1 @@
-052918	2026-04-18T16:38:57	perf(runtime): verify checksum before write
+052919	2026-04-18T17:44:03	chore(config): collapse duplicate helpers
