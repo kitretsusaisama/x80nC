@@ -1,1 +1,1 @@
-052945	2026-04-19T20:45:21	docs(api): cache resolved config
+052946	2026-04-19T21:11:47	build(config): add retry backoff to client
