@@ -1,1 +1,1 @@
-052943	2026-04-19T20:01:49	feat(api): add compat shim
+052944	2026-04-19T20:28:52	build(build): add missing null check
