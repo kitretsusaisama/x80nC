@@ -1,1 +1,1 @@
-052928	2026-04-19T13:59:44	ci(build): replace magic number with constant
+052929	2026-04-19T14:08:35	build(config): fix race in init order
