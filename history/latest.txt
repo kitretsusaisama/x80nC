@@ -1,1 +1,1 @@
-052924	2026-04-19T12:53:12	feat(api): split loader from parser
+052925	2026-04-19T13:02:27	ci(cli): drop deprecated option alias
