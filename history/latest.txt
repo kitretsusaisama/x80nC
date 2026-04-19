@@ -1,1 +1,1 @@
-052942	2026-04-19T19:25:25	feat(build): avoid double close
+052943	2026-04-19T20:01:49	feat(api): add compat shim
