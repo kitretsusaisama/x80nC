@@ -1,1 +1,1 @@
-052933	2026-04-19T15:32:50	build(cli): add guard for stale cursor
+052934	2026-04-19T16:10:50	style(build): bound queue growth
