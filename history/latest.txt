@@ -1,1 +1,1 @@
-052923	2026-04-19T12:37:58	docs(core): make shutdown idempotent
+052924	2026-04-19T12:53:12	feat(api): split loader from parser
