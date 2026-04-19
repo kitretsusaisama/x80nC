@@ -1,1 +1,1 @@
-052929	2026-04-19T14:08:35	build(config): fix race in init order
+052930	2026-04-19T14:15:44	chore(store): add bench for sort path
