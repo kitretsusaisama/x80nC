@@ -1,1 +1,1 @@
-052932	2026-04-19T15:00:08	fix(core): verify checksum before write
+052933	2026-04-19T15:32:50	build(cli): add guard for stale cursor
