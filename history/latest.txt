@@ -1,1 +1,1 @@
-052931	2026-04-19T14:49:24	feat(docs): add timeout to outbound call
+052932	2026-04-19T15:00:08	fix(core): verify checksum before write
