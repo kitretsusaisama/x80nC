@@ -1,1 +1,1 @@
-052935	2026-04-19T16:44:17	style(docs): extract shared serializer
+052936	2026-04-19T17:19:12	chore(store): split loader from parser
