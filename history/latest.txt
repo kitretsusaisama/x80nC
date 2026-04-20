@@ -1,1 +1,1 @@
-053021	2026-04-20T21:29:04	chore(config): align naming with spec
+053022	2026-04-20T21:44:56	style(core): add compat shim
