@@ -1,1 +1,1 @@
-052976	2026-04-20T14:06:42	fix(api): add missing null check
+052977	2026-04-20T14:14:58	perf(build): harden path normalisation
