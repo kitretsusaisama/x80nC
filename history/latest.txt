@@ -1,1 +1,1 @@
-052994	2026-04-20T16:43:21	style(deps): add regression test for parser
+052995	2026-04-20T16:48:54	feat(store): surface parse errors early
