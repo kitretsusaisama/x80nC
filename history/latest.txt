@@ -1,1 +1,1 @@
-052988	2026-04-20T15:50:28	ci(core): pin dependency range
+052989	2026-04-20T16:07:45	ci(store): add timeout to outbound call
