@@ -1,1 +1,1 @@
-052953	2026-04-20T11:08:07	style(core): add compat shim
+052954	2026-04-20T11:11:09	refactor(core): add regression test for parser
