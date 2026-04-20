@@ -1,1 +1,1 @@
-052998	2026-04-20T17:18:21	docs(docs): add structured log fields
+052999	2026-04-20T17:32:59	test(build): fix incorrect default
