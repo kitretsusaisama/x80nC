@@ -1,1 +1,1 @@
-052983	2026-04-20T15:09:56	refactor(build): add schema version field
+052984	2026-04-20T15:17:29	perf(deps): surface parse errors early
