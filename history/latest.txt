@@ -1,1 +1,1 @@
-052957	2026-04-20T11:41:57	chore(ui): bound queue growth
+052958	2026-04-20T11:51:35	feat(build): extract shared serializer
