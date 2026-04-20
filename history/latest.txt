@@ -1,1 +1,1 @@
-053010	2026-04-20T19:34:53	feat(store): bound queue growth
+053011	2026-04-20T19:43:39	feat(cli): add retry backoff to client
