@@ -1,1 +1,1 @@
-052996	2026-04-20T16:52:55	docs(store): surface parse errors early
+052997	2026-04-20T17:00:43	refactor(api): drop deprecated option alias
