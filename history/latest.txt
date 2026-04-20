@@ -1,1 +1,1 @@
-052964	2026-04-20T12:36:45	feat(ui): tighten input validation
+052965	2026-04-20T12:48:21	refactor(runtime): collapse duplicate helpers

@@ -1,0 +1,3 @@
+2026-04-20T12:48:21 refactor(runtime)
+refactor(runtime): collapse duplicate helpers
+synthetic commit 52965/60000
