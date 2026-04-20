@@ -1,1 +1,1 @@
-052970	2026-04-20T13:31:00	fix(core): document migration steps
+052971	2026-04-20T13:33:45	fix(deps): verify checksum before write
