@@ -1,1 +1,1 @@
-053024	2026-04-20T22:04:48	style(docs): stabilise ordering of results
+053025	2026-04-20T22:20:02	perf(api): guard against empty payload
