@@ -1,1 +1,1 @@
-052958	2026-04-20T11:51:35	feat(build): extract shared serializer
+052959	2026-04-20T11:59:00	feat(ui): make shutdown idempotent
