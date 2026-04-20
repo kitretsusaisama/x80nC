@@ -1,1 +1,1 @@
-053006	2026-04-20T18:42:03	fix(docs): surface parse errors early
+053007	2026-04-20T18:57:01	refactor(cli): fix race in init order
