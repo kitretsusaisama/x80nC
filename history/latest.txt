@@ -1,1 +1,1 @@
-052991	2026-04-20T16:25:47	docs(store): align naming with spec
+052992	2026-04-20T16:37:21	refactor(cli): move constants to module
