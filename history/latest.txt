@@ -1,1 +1,1 @@
-052999	2026-04-20T17:32:59	test(build): fix incorrect default
+053000	2026-04-20T17:49:49	feat(store): guard against empty payload
