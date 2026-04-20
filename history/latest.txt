@@ -1,1 +1,1 @@
-052978	2026-04-20T14:25:01	docs(docs): reduce allocation in hot loop
+052979	2026-04-20T14:40:52	test(core): drop deprecated option alias
