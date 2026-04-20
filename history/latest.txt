@@ -1,1 +1,1 @@
-053016	2026-04-20T20:42:21	refactor(core): align naming with spec
+053017	2026-04-20T20:59:59	fix(api): surface parse errors early
