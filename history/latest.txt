@@ -1,1 +1,1 @@
-053012	2026-04-20T19:56:46	refactor(runtime): add guard for stale cursor
+053013	2026-04-20T20:06:48	chore(build): simplify state machine
