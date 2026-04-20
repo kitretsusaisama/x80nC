@@ -1,1 +1,1 @@
-053014	2026-04-20T20:20:26	feat(cli): tighten input validation
+053015	2026-04-20T20:25:50	build(docs): add regression test for parser
