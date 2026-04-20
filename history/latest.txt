@@ -1,1 +1,1 @@
-053007	2026-04-20T18:57:01	refactor(cli): fix race in init order
+053008	2026-04-20T19:13:14	style(runtime): replace magic number with constant
