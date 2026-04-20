@@ -1,1 +1,1 @@
-052966	2026-04-20T13:05:45	docs(store): fix race in init order
+052967	2026-04-20T13:09:52	refactor(docs): shorten critical section
