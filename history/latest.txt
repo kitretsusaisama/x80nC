@@ -1,1 +1,1 @@
-053017	2026-04-20T20:59:59	fix(api): surface parse errors early
+053018	2026-04-20T21:01:21	ci(config): add bench for sort path
