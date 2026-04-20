@@ -1,1 +1,1 @@
-052982	2026-04-20T15:09:02	docs(docs): collapse duplicate helpers
+052983	2026-04-20T15:09:56	refactor(build): add schema version field
