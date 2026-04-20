@@ -1,1 +1,1 @@
-052977	2026-04-20T14:14:58	perf(build): harden path normalisation
+052978	2026-04-20T14:25:01	docs(docs): reduce allocation in hot loop
