@@ -1,1 +1,1 @@
-053001	2026-04-20T17:58:13	style(runtime): add compat shim
+053002	2026-04-20T18:03:17	test(runtime): shorten critical section
