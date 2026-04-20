@@ -1,1 +1,1 @@
-053011	2026-04-20T19:43:39	feat(cli): add retry backoff to client
+053012	2026-04-20T19:56:46	refactor(runtime): add guard for stale cursor
