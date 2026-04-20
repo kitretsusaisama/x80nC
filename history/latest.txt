@@ -1,1 +1,1 @@
-052992	2026-04-20T16:37:21	refactor(cli): move constants to module
+052993	2026-04-20T16:38:13	chore(config): add structured log fields
