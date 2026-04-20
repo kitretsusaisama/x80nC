@@ -1,1 +1,1 @@
-052986	2026-04-20T15:38:15	perf(runtime): remove dead branch
+052987	2026-04-20T15:49:43	chore(config): tighten input validation
