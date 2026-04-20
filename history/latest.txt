@@ -1,1 +1,1 @@
-052989	2026-04-20T16:07:45	ci(store): add timeout to outbound call
+052990	2026-04-20T16:23:02	ci(docs): add compat shim
