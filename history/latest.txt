@@ -1,1 +1,1 @@
-052997	2026-04-20T17:00:43	refactor(api): drop deprecated option alias
+052998	2026-04-20T17:18:21	docs(docs): add structured log fields
