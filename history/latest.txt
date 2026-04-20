@@ -1,1 +1,1 @@
-052950	2026-04-20T10:38:26	chore(runtime): add missing null check
+052951	2026-04-20T10:39:53	perf(build): document error codes
