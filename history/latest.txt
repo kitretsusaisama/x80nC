@@ -1,1 +1,1 @@
-053013	2026-04-20T20:06:48	chore(build): simplify state machine
+053014	2026-04-20T20:20:26	feat(cli): tighten input validation
