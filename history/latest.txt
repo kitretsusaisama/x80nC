@@ -1,1 +1,1 @@
-053002	2026-04-20T18:03:17	test(runtime): shorten critical section
+053003	2026-04-20T18:07:21	style(core): remove dead branch
