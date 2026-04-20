@@ -1,1 +1,1 @@
-053019	2026-04-20T21:03:59	refactor(build): fix race in init order
+053020	2026-04-20T21:14:24	perf(docs): surface parse errors early
