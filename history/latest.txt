@@ -1,1 +1,1 @@
-053067	2026-04-21T19:21:02	docs(docs): fix incorrect default
+053068	2026-04-21T19:33:09	fix(cli): add compat shim
