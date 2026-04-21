@@ -1,1 +1,1 @@
-053049	2026-04-21T17:02:17	test(runtime): collapse duplicate helpers
+053050	2026-04-21T17:06:27	build(store): guard against empty payload
