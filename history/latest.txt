@@ -1,1 +1,1 @@
-053046	2026-04-21T16:41:45	test(store): clean up unused imports
+053047	2026-04-21T16:44:36	ci(docs): add compat shim
