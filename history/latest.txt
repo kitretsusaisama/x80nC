@@ -1,1 +1,1 @@
-053055	2026-04-21T17:44:09	feat(core): add structured log fields
+053056	2026-04-21T17:58:14	feat(ui): split loader from parser

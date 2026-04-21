@@ -1,0 +1,3 @@
+2026-04-21T17:58:14 feat(ui)
+feat(ui): split loader from parser
+synthetic commit 53056/60000
