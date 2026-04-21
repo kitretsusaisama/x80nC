@@ -1,1 +1,1 @@
-053080	2026-04-21T21:26:18	test(runtime): make shutdown idempotent
+053081	2026-04-21T21:28:50	fix(cli): add compat shim
