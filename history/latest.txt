@@ -1,1 +1,1 @@
-053038	2026-04-21T15:11:02	fix(deps): replace magic number with constant
+053039	2026-04-21T15:21:31	test(ui): document migration steps
