@@ -1,1 +1,1 @@
-053071	2026-04-21T19:55:51	feat(cli): add retry backoff to client
+053072	2026-04-21T20:11:51	perf(docs): fix race in init order
