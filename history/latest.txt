@@ -1,1 +1,1 @@
-053074	2026-04-21T20:43:14	fix(docs): add bench for sort path
+053075	2026-04-21T20:55:59	refactor(cli): document error codes
