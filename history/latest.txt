@@ -1,1 +1,1 @@
-053056	2026-04-21T17:58:14	feat(ui): split loader from parser
+053057	2026-04-21T18:06:18	perf(ui): fix incorrect default

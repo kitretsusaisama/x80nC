@@ -1,0 +1,3 @@
+2026-04-21T18:06:18 perf(ui)
+perf(ui): fix incorrect default
+synthetic commit 53057/60000
