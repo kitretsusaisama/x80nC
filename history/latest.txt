@@ -1,1 +1,1 @@
-053078	2026-04-21T21:16:39	build(store): collapse duplicate helpers
+053079	2026-04-21T21:22:06	docs(build): add retry backoff to client
