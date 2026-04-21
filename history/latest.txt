@@ -1,1 +1,1 @@
-053068	2026-04-21T19:33:09	fix(cli): add compat shim
+053069	2026-04-21T19:36:23	ci(cli): pin dependency range
