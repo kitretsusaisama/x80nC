@@ -1,1 +1,1 @@
-053084	2026-04-21T22:04:40	ci(store): document migration steps
+053085	2026-04-21T22:17:15	test(core): verify checksum before write
