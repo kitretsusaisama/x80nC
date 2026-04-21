@@ -1,1 +1,1 @@
-053051	2026-04-21T17:16:15	docs(build): add bench for sort path
+053052	2026-04-21T17:20:50	style(api): extract shared serializer
