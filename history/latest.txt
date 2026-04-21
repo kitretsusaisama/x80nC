@@ -1,1 +1,1 @@
-053042	2026-04-21T15:47:40	fix(ui): normalise unicode input
+053043	2026-04-21T15:58:49	fix(store): bound queue growth
