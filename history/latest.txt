@@ -1,1 +1,1 @@
-053059	2026-04-21T18:23:59	feat(deps): harden path normalisation
+053060	2026-04-21T18:26:39	test(docs): document migration steps
