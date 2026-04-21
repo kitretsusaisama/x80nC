@@ -1,1 +1,1 @@
-053063	2026-04-21T18:53:52	build(store): harden path normalisation
+053064	2026-04-21T18:59:47	test(cli): add compat shim
