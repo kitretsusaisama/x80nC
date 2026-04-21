@@ -1,1 +1,1 @@
-053070	2026-04-21T19:40:10	ci(store): document migration steps
+053071	2026-04-21T19:55:51	feat(cli): add retry backoff to client
