@@ -1,1 +1,1 @@
-053064	2026-04-21T18:59:47	test(cli): add compat shim
+053065	2026-04-21T19:04:03	feat(store): pin dependency range
