@@ -1,1 +1,1 @@
-053053	2026-04-21T17:32:58	refactor(store): add missing null check
+053054	2026-04-21T17:39:51	test(cli): simplify state machine
