@@ -1,1 +1,1 @@
-053025	2026-04-20T22:20:02	perf(api): guard against empty payload
+053026	2026-04-21T13:07:18	chore(runtime): fix race in init order
