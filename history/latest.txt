@@ -1,1 +1,1 @@
-053048	2026-04-21T16:50:47	chore(api): avoid double close
+053049	2026-04-21T17:02:17	test(runtime): collapse duplicate helpers
