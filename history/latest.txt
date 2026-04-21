@@ -1,1 +1,1 @@
-053054	2026-04-21T17:39:51	test(cli): simplify state machine
+053055	2026-04-21T17:44:09	feat(core): add structured log fields

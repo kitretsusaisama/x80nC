@@ -1,0 +1,3 @@
+2026-04-21T17:44:09 feat(core)
+feat(core): add structured log fields
+synthetic commit 53055/60000
