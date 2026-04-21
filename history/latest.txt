@@ -1,1 +1,1 @@
-053031	2026-04-21T13:49:39	docs(cli): add bench for sort path
+053032	2026-04-21T13:57:21	feat(cli): tighten input validation
