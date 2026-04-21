@@ -1,1 +1,1 @@
-053032	2026-04-21T13:57:21	feat(cli): tighten input validation
+053033	2026-04-21T13:59:31	feat(core): shorten critical section
