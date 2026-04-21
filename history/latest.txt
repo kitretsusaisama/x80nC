@@ -1,1 +1,1 @@
-053083	2026-04-21T21:48:37	test(build): make shutdown idempotent
+053084	2026-04-21T22:04:40	ci(store): document migration steps
