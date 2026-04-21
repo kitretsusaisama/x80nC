@@ -1,1 +1,1 @@
-053047	2026-04-21T16:44:36	ci(docs): add compat shim
+053048	2026-04-21T16:50:47	chore(api): avoid double close

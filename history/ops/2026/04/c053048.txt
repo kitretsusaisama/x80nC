@@ -1,0 +1,3 @@
+2026-04-21T16:50:47 chore(api)
+chore(api): avoid double close
+synthetic commit 53048/60000
