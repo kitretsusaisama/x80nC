@@ -1,1 +1,1 @@
-053028	2026-04-21T13:21:53	chore(runtime): verify checksum before write
+053029	2026-04-21T13:29:13	fix(ui): split loader from parser
