@@ -1,1 +1,1 @@
-053029	2026-04-21T13:29:13	fix(ui): split loader from parser
+053030	2026-04-21T13:37:38	chore(cli): document migration steps
