@@ -1,1 +1,1 @@
-053075	2026-04-21T20:55:59	refactor(cli): document error codes
+053076	2026-04-21T21:11:31	refactor(core): normalise unicode input
