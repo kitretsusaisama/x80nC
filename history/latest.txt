@@ -1,1 +1,1 @@
-053077	2026-04-21T21:13:54	test(api): add guard for stale cursor
+053078	2026-04-21T21:16:39	build(store): collapse duplicate helpers
