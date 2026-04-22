@@ -1,1 +1,1 @@
-053091	2026-04-22T10:57:36	feat(ui): stabilise ordering of results
+053092	2026-04-22T11:09:04	style(api): verify checksum before write
