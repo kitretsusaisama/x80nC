@@ -1,1 +1,1 @@
-053137	2026-04-22T17:27:38	refactor(config): add regression test for parser
+053138	2026-04-22T17:37:10	feat(config): pin dependency range
