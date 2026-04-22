@@ -1,0 +1,3 @@
+2026-04-22T11:36:43 fix(core)
+fix(core): avoid double close
+synthetic commit 53096/60000
