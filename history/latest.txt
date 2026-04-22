@@ -1,1 +1,1 @@
-053113	2026-04-22T14:12:57	test(build): fix race in init order
+053114	2026-04-22T14:14:13	feat(core): pin dependency range
