@@ -1,1 +1,1 @@
-053110	2026-04-22T13:50:20	perf(api): shorten critical section
+053111	2026-04-22T13:58:30	build(deps): add missing null check
