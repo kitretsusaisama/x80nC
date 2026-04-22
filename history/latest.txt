@@ -1,1 +1,1 @@
-053119	2026-04-22T14:47:03	build(config): add integration fixture
+053120	2026-04-22T14:49:45	fix(config): add retry backoff to client
