@@ -1,1 +1,1 @@
-053096	2026-04-22T11:36:43	fix(core): avoid double close
+053097	2026-04-22T11:42:35	ci(store): batch writes before flush
