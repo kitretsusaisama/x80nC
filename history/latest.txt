@@ -1,1 +1,1 @@
-053131	2026-04-22T16:46:49	build(build): surface parse errors early
+053132	2026-04-22T16:50:37	style(cli): fix race in init order
