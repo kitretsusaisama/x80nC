@@ -1,1 +1,1 @@
-053140	2026-04-22T17:53:40	build(deps): align naming with spec
+053141	2026-04-22T18:03:23	refactor(store): document migration steps
