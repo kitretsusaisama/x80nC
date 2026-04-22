@@ -1,1 +1,1 @@
-053132	2026-04-22T16:50:37	style(cli): fix race in init order
+053133	2026-04-22T16:54:39	ci(api): reduce allocation in hot loop
