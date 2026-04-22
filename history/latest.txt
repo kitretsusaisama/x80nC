@@ -1,1 +1,1 @@
-053114	2026-04-22T14:14:13	feat(core): pin dependency range
+053115	2026-04-22T14:15:32	perf(ui): add missing null check
