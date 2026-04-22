@@ -1,1 +1,1 @@
-053128	2026-04-22T16:12:40	refactor(cli): move constants to module
+053129	2026-04-22T16:23:11	refactor(core): drop deprecated option alias
