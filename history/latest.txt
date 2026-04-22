@@ -1,1 +1,1 @@
-053129	2026-04-22T16:23:11	refactor(core): drop deprecated option alias
+053130	2026-04-22T16:31:40	build(deps): fix off-by-one in pagination
