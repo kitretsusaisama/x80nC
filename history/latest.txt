@@ -1,1 +1,1 @@
-053139	2026-04-22T17:43:16	test(api): reduce allocation in hot loop
+053140	2026-04-22T17:53:40	build(deps): align naming with spec
