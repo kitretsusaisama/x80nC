@@ -1,1 +1,1 @@
-053100	2026-04-22T12:09:13	perf(core): batch writes before flush
+053101	2026-04-22T12:19:23	test(core): fix race in init order
