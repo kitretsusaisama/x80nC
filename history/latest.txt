@@ -1,1 +1,1 @@
-053102	2026-04-22T12:32:00	refactor(config): align naming with spec
+053103	2026-04-22T12:38:50	fix(runtime): shorten critical section
