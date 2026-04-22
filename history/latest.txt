@@ -1,1 +1,1 @@
-053094	2026-04-22T11:24:46	build(config): add structured log fields
+053095	2026-04-22T11:34:50	perf(cli): simplify state machine
