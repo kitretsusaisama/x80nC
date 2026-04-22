@@ -1,1 +1,1 @@
-053118	2026-04-22T14:35:57	docs(store): replace magic number with constant
+053119	2026-04-22T14:47:03	build(config): add integration fixture
