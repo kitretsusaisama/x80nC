@@ -1,1 +1,1 @@
-053126	2026-04-22T16:03:17	style(docs): fix incorrect default
+053127	2026-04-22T16:06:47	build(deps): avoid double close
