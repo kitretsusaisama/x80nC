@@ -1,1 +1,1 @@
-053125	2026-04-22T15:52:27	test(store): batch writes before flush
+053126	2026-04-22T16:03:17	style(docs): fix incorrect default
