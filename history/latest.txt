@@ -1,1 +1,1 @@
-053097	2026-04-22T11:42:35	ci(store): batch writes before flush
+053098	2026-04-22T11:50:47	build(api): add integration fixture
