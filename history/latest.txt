@@ -1,1 +1,1 @@
-053101	2026-04-22T12:19:23	test(core): fix race in init order
+053102	2026-04-22T12:32:00	refactor(config): align naming with spec
