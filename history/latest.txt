@@ -1,1 +1,1 @@
-053138	2026-04-22T17:37:10	feat(config): pin dependency range
+053139	2026-04-22T17:43:16	test(api): reduce allocation in hot loop
