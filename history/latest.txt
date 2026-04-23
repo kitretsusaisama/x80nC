@@ -1,1 +1,1 @@
-053142	2026-04-23T10:15:37	docs(deps): avoid double close
+053143	2026-04-23T12:05:41	test(store): split loader from parser
