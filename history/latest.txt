@@ -1,1 +1,1 @@
-053141	2026-04-22T18:03:23	refactor(store): document migration steps
+053142	2026-04-23T10:15:37	docs(deps): avoid double close
