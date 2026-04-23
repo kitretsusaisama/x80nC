@@ -1,1 +1,1 @@
-053146	2026-04-23T18:26:19	fix(ui): align naming with spec
+053147	2026-04-23T19:49:09	build(runtime): batch writes before flush
