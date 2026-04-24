@@ -1,1 +1,1 @@
-053155	2026-04-24T15:27:27	docs(build): cache resolved config
+053156	2026-04-24T15:28:12	feat(api): verify checksum before write
