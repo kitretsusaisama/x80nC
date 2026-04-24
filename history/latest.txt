@@ -1,1 +1,1 @@
-053168	2026-04-24T20:12:12	ci(store): surface parse errors early
+053169	2026-04-24T20:18:37	refactor(config): harden path normalisation
