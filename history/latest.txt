@@ -1,1 +1,1 @@
-053164	2026-04-24T18:31:03	test(ui): replace magic number with constant
+053165	2026-04-24T18:55:38	perf(deps): extract shared serializer
