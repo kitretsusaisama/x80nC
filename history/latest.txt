@@ -1,1 +1,1 @@
-053150	2026-04-24T14:07:38	docs(config): add compat shim
+053151	2026-04-24T14:30:09	fix(runtime): harden path normalisation
