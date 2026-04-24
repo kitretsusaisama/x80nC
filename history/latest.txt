@@ -1,1 +1,1 @@
-053160	2026-04-24T16:59:33	test(config): fix race in init order
+053161	2026-04-24T17:20:06	perf(runtime): guard against empty payload
