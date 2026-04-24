@@ -1,1 +1,1 @@
-053153	2026-04-24T14:53:30	refactor(config): cache resolved config
+053154	2026-04-24T15:09:56	style(store): fix off-by-one in pagination
