@@ -1,1 +1,1 @@
-053167	2026-04-24T19:41:46	perf(cli): add guard for stale cursor
+053168	2026-04-24T20:12:12	ci(store): surface parse errors early
