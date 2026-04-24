@@ -1,1 +1,1 @@
-053152	2026-04-24T14:46:14	build(runtime): extract shared serializer
+053153	2026-04-24T14:53:30	refactor(config): cache resolved config
