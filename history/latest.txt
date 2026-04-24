@@ -1,1 +1,1 @@
-053161	2026-04-24T17:20:06	perf(runtime): guard against empty payload
+053162	2026-04-24T17:46:01	perf(config): add bench for sort path
