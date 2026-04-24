@@ -1,1 +1,1 @@
-053165	2026-04-24T18:55:38	perf(deps): extract shared serializer
+053166	2026-04-24T19:08:42	chore(config): simplify state machine
