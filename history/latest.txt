@@ -1,1 +1,1 @@
-053176	2026-04-25T18:12:07	build(cli): surface parse errors early
+053177	2026-04-25T18:20:39	refactor(core): reduce allocation in hot loop
