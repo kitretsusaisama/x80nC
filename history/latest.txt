@@ -1,1 +1,1 @@
-053174	2026-04-25T15:26:15	test(ui): replace magic number with constant
+053175	2026-04-25T16:51:56	perf(core): harden path normalisation
