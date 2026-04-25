@@ -1,1 +1,1 @@
-053175	2026-04-25T16:51:56	perf(core): harden path normalisation
+053176	2026-04-25T18:12:07	build(cli): surface parse errors early
