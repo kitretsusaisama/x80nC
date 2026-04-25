@@ -1,1 +1,1 @@
-053173	2026-04-25T14:03:21	docs(store): add integration fixture
+053174	2026-04-25T15:26:15	test(ui): replace magic number with constant
