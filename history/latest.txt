@@ -1,1 +1,1 @@
-053178	2026-04-26T13:03:16	fix(ui): add retry backoff to client
+053179	2026-04-26T13:49:35	feat(docs): move constants to module
