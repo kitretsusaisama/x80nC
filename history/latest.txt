@@ -1,1 +1,1 @@
-053184	2026-04-26T18:24:51	feat(build): harden path normalisation
+053185	2026-04-26T20:13:25	perf(store): add guard for stale cursor
