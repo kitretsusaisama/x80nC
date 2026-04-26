@@ -1,1 +1,1 @@
-053182	2026-04-26T16:39:02	fix(config): add retry backoff to client
+053183	2026-04-26T17:19:07	refactor(ui): align naming with spec
