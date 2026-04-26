@@ -1,1 +1,1 @@
-053177	2026-04-25T18:20:39	refactor(core): reduce allocation in hot loop
+053178	2026-04-26T13:03:16	fix(ui): add retry backoff to client
