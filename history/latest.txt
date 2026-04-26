@@ -1,1 +1,1 @@
-053185	2026-04-26T20:13:25	perf(store): add guard for stale cursor
+053186	2026-04-26T22:27:03	feat(docs): move constants to module
