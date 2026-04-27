@@ -1,1 +1,1 @@
-053191	2026-04-27T11:51:42	perf(api): move constants to module
+053192	2026-04-27T12:31:28	chore(build): pin dependency range
