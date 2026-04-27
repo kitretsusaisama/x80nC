@@ -1,1 +1,1 @@
-053206	2026-04-27T17:56:02	docs(cli): add bench for sort path
+053207	2026-04-27T18:04:57	feat(api): avoid double close
