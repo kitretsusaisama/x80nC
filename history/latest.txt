@@ -1,1 +1,1 @@
-053205	2026-04-27T17:31:28	test(cli): add schema version field
+053206	2026-04-27T17:56:02	docs(cli): add bench for sort path
