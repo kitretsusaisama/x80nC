@@ -1,1 +1,1 @@
-053189	2026-04-27T11:19:59	test(cli): make shutdown idempotent
+053190	2026-04-27T11:44:27	perf(runtime): add integration fixture
