@@ -1,1 +1,1 @@
-053203	2026-04-27T16:52:25	fix(build): fix incorrect default
+053204	2026-04-27T17:04:27	fix(ui): verify checksum before write
