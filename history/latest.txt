@@ -1,1 +1,1 @@
-053204	2026-04-27T17:04:27	fix(ui): verify checksum before write
+053205	2026-04-27T17:31:28	test(cli): add schema version field
