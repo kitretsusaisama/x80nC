@@ -1,1 +1,1 @@
-053190	2026-04-27T11:44:27	perf(runtime): add integration fixture
+053191	2026-04-27T11:51:42	perf(api): move constants to module
