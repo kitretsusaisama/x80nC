@@ -1,1 +1,1 @@
-053208	2026-04-28T09:44:17	feat(cli): document migration steps
+053209	2026-04-28T10:54:19	perf(docs): add missing null check
