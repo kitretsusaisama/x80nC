@@ -1,1 +1,1 @@
-053210	2026-04-28T15:08:00	docs(docs): extract shared serializer
+053211	2026-04-28T16:46:03	feat(api): stabilise ordering of results
