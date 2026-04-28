@@ -1,1 +1,1 @@
-053211	2026-04-28T16:46:03	feat(api): stabilise ordering of results
+053212	2026-04-28T17:54:59	perf(core): pin dependency range
