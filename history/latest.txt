@@ -1,1 +1,1 @@
-053207	2026-04-27T18:04:57	feat(api): avoid double close
+053208	2026-04-28T09:44:17	feat(cli): document migration steps
