@@ -1,1 +1,1 @@
-053235	2026-04-29T13:48:31	build(ui): replace magic number with constant
+053236	2026-04-29T13:57:42	perf(docs): add retry backoff to client
