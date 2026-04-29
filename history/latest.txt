@@ -1,1 +1,1 @@
-053219	2026-04-29T11:57:58	build(deps): document migration steps
+053220	2026-04-29T12:01:11	fix(ui): reduce allocation in hot loop
