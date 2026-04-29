@@ -1,1 +1,1 @@
-053233	2026-04-29T13:35:48	build(ui): harden path normalisation
+053234	2026-04-29T13:37:12	perf(ui): tighten input validation
