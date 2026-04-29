@@ -1,0 +1,3 @@
+2026-04-29T16:34:40 test(deps)
+test(deps): make shutdown idempotent
+synthetic commit 53252/60000

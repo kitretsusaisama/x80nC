@@ -1,1 +1,1 @@
-053251	2026-04-29T16:30:09	feat(store): add schema version field
+053252	2026-04-29T16:34:40	test(deps): make shutdown idempotent
