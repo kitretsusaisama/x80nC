@@ -1,1 +1,1 @@
-053261	2026-04-29T18:28:27	docs(deps): extract shared serializer
+053262	2026-04-29T18:30:04	test(config): add structured log fields
