@@ -1,1 +1,1 @@
-053243	2026-04-29T15:21:52	fix(runtime): document migration steps
+053244	2026-04-29T15:23:33	refactor(core): bound queue growth
