@@ -1,1 +1,1 @@
-053246	2026-04-29T15:45:48	docs(docs): split loader from parser
+053247	2026-04-29T16:02:54	feat(config): add regression test for parser
