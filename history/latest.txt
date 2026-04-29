@@ -1,1 +1,1 @@
-053232	2026-04-29T13:30:49	perf(cli): add integration fixture
+053233	2026-04-29T13:35:48	build(ui): harden path normalisation
