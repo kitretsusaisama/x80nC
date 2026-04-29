@@ -1,1 +1,1 @@
-053258	2026-04-29T17:49:04	ci(runtime): fix incorrect default
+053259	2026-04-29T18:05:25	test(runtime): add regression test for parser
