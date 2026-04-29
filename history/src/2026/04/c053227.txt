@@ -1,0 +1,3 @@
+2026-04-29T13:08:33 feat(cli)
+feat(cli): verify checksum before write
+synthetic commit 53227/60000

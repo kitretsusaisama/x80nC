@@ -1,1 +1,1 @@
-053226	2026-04-29T13:04:01	docs(config): clean up unused imports
+053227	2026-04-29T13:08:33	feat(cli): verify checksum before write
