@@ -1,1 +1,1 @@
-053245	2026-04-29T15:29:56	feat(runtime): simplify state machine
+053246	2026-04-29T15:45:48	docs(docs): split loader from parser
