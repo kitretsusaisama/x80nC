@@ -1,1 +1,1 @@
-053220	2026-04-29T12:01:11	fix(ui): reduce allocation in hot loop
+053221	2026-04-29T12:14:13	fix(config): batch writes before flush
