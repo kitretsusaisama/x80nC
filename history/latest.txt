@@ -1,1 +1,1 @@
-053217	2026-04-29T11:51:45	perf(build): move constants to module
+053218	2026-04-29T11:56:19	ci(ui): fix race in init order
