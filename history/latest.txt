@@ -1,1 +1,1 @@
-053224	2026-04-29T12:51:38	style(docs): make shutdown idempotent
+053225	2026-04-29T12:52:48	perf(deps): harden path normalisation
