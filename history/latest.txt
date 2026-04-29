@@ -1,1 +1,1 @@
-053228	2026-04-29T13:10:25	fix(runtime): collapse duplicate helpers
+053229	2026-04-29T13:15:45	fix(build): fix race in init order
