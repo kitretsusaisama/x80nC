@@ -1,1 +1,1 @@
-053214	2026-04-29T11:12:07	docs(core): stabilise ordering of results
+053215	2026-04-29T11:26:20	fix(store): add guard for stale cursor
