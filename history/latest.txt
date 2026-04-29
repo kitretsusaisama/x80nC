@@ -1,1 +1,1 @@
-053241	2026-04-29T14:56:04	chore(core): make shutdown idempotent
+053242	2026-04-29T15:07:23	style(store): align naming with spec
