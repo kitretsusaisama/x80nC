@@ -1,1 +1,1 @@
-053237	2026-04-29T14:03:56	fix(store): align naming with spec
+053238	2026-04-29T14:21:19	refactor(runtime): add regression test for parser
