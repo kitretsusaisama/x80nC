@@ -1,1 +1,1 @@
-053213	2026-04-28T19:12:32	fix(config): reduce allocation in hot loop
+053214	2026-04-29T11:12:07	docs(core): stabilise ordering of results
