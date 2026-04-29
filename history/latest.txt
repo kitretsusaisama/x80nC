@@ -1,1 +1,1 @@
-053223	2026-04-29T12:39:14	refactor(build): stabilise ordering of results
+053224	2026-04-29T12:51:38	style(docs): make shutdown idempotent
