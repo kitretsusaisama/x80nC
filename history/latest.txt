@@ -1,1 +1,1 @@
-053239	2026-04-29T14:23:23	test(deps): batch writes before flush
+053240	2026-04-29T14:39:09	feat(config): add structured log fields
