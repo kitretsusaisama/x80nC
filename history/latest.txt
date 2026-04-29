@@ -1,1 +1,1 @@
-053252	2026-04-29T16:34:40	test(deps): make shutdown idempotent
+053253	2026-04-29T16:36:42	build(store): reduce allocation in hot loop
