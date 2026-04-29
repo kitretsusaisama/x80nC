@@ -1,1 +1,1 @@
-053253	2026-04-29T16:36:42	build(store): reduce allocation in hot loop
+053254	2026-04-29T16:53:05	perf(runtime): avoid double close
