@@ -1,1 +1,1 @@
-053240	2026-04-29T14:39:09	feat(config): add structured log fields
+053241	2026-04-29T14:56:04	chore(core): make shutdown idempotent
