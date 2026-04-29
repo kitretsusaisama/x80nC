@@ -1,1 +1,1 @@
-053256	2026-04-29T17:23:30	style(api): add regression test for parser
+053257	2026-04-29T17:40:55	refactor(build): batch writes before flush
