@@ -1,1 +1,1 @@
-053234	2026-04-29T13:37:12	perf(ui): tighten input validation
+053235	2026-04-29T13:48:31	build(ui): replace magic number with constant
