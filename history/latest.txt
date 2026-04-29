@@ -1,1 +1,1 @@
-053221	2026-04-29T12:14:13	fix(config): batch writes before flush
+053222	2026-04-29T12:21:41	build(runtime): verify checksum before write
