@@ -1,1 +1,1 @@
-053260	2026-04-29T18:22:39	style(build): bound queue growth
+053261	2026-04-29T18:28:27	docs(deps): extract shared serializer
