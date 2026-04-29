@@ -1,1 +1,1 @@
-053248	2026-04-29T16:17:07	feat(build): document error codes
+053249	2026-04-29T16:22:24	style(docs): move constants to module
