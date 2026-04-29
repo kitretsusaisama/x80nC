@@ -1,1 +1,1 @@
-053250	2026-04-29T16:25:47	refactor(api): clean up unused imports
+053251	2026-04-29T16:30:09	feat(store): add schema version field
