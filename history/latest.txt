@@ -1,1 +1,1 @@
-053230	2026-04-29T13:20:43	perf(cli): add timeout to outbound call
+053231	2026-04-29T13:27:29	chore(store): align naming with spec
