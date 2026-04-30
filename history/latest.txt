@@ -1,1 +1,1 @@
-053288	2026-04-30T21:36:50	style(core): surface parse errors early
+053289	2026-04-30T21:56:28	style(docs): move constants to module
