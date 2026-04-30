@@ -1,1 +1,1 @@
-053278	2026-04-30T18:10:12	docs(ui): fix incorrect default
+053279	2026-04-30T18:14:30	ci(ui): verify checksum before write
