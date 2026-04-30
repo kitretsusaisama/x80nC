@@ -1,1 +1,1 @@
-053281	2026-04-30T19:12:21	docs(config): fix incorrect default
+053282	2026-04-30T19:43:39	test(cli): reduce allocation in hot loop
