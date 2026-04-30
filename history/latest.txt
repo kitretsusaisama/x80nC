@@ -1,1 +1,1 @@
-053267	2026-04-30T12:19:35	build(runtime): avoid double close
+053268	2026-04-30T12:38:24	style(runtime): add timeout to outbound call
