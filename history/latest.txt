@@ -1,1 +1,1 @@
-053270	2026-04-30T13:52:02	chore(deps): add timeout to outbound call
+053271	2026-04-30T14:37:06	style(store): batch writes before flush
