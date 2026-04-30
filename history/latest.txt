@@ -1,1 +1,1 @@
-053287	2026-04-30T21:20:59	style(store): align naming with spec
+053288	2026-04-30T21:36:50	style(core): surface parse errors early
