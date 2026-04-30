@@ -1,1 +1,1 @@
-053271	2026-04-30T14:37:06	style(store): batch writes before flush
+053272	2026-04-30T14:40:42	ci(config): add retry backoff to client
