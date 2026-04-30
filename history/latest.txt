@@ -1,1 +1,1 @@
-053283	2026-04-30T20:03:41	feat(store): simplify state machine
+053284	2026-04-30T20:11:16	fix(store): fix race in init order
