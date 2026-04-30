@@ -1,1 +1,1 @@
-053279	2026-04-30T18:14:30	ci(ui): verify checksum before write
+053280	2026-04-30T18:39:59	build(runtime): surface parse errors early
