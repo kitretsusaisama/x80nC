@@ -1,1 +1,1 @@
-053276	2026-04-30T16:42:27	perf(deps): reduce allocation in hot loop
+053277	2026-04-30T17:22:28	chore(ui): simplify state machine
