@@ -1,1 +1,1 @@
-053290	2026-04-30T22:24:11	fix(runtime): bound queue growth
+053291	2026-04-30T22:37:54	fix(store): surface parse errors early
