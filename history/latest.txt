@@ -1,1 +1,1 @@
-053282	2026-04-30T19:43:39	test(cli): reduce allocation in hot loop
+053283	2026-04-30T20:03:41	feat(store): simplify state machine
