@@ -1,1 +1,1 @@
-053299	2026-05-01T12:12:29	fix(api): simplify state machine
+053300	2026-05-01T12:31:32	ci(runtime): tighten input validation
