@@ -1,1 +1,1 @@
-053301	2026-05-01T12:35:08	perf(build): batch writes before flush
+053302	2026-05-01T12:49:40	build(docs): make shutdown idempotent
