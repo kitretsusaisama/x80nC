@@ -1,0 +1,3 @@
+2026-05-01T10:40:46 style(config)
+style(config): avoid double close
+synthetic commit 53293/60000

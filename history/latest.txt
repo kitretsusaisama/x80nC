@@ -1,1 +1,1 @@
-053292	2026-05-01T10:30:22	build(api): add guard for stale cursor
+053293	2026-05-01T10:40:46	style(config): avoid double close
