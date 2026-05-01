@@ -1,1 +1,1 @@
-053300	2026-05-01T12:31:32	ci(runtime): tighten input validation
+053301	2026-05-01T12:35:08	perf(build): batch writes before flush
