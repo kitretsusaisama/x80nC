@@ -1,1 +1,1 @@
-053312	2026-05-01T15:03:43	style(store): harden path normalisation
+053313	2026-05-01T15:28:27	refactor(ui): avoid double close
