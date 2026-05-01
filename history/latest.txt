@@ -1,1 +1,1 @@
-053303	2026-05-01T13:02:18	ci(ui): split loader from parser
+053304	2026-05-01T13:14:02	build(config): surface parse errors early
