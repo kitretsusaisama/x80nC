@@ -1,1 +1,1 @@
-053291	2026-04-30T22:37:54	fix(store): surface parse errors early
+053292	2026-05-01T10:30:22	build(api): add guard for stale cursor
