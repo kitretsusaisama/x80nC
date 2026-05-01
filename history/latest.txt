@@ -1,1 +1,1 @@
-053310	2026-05-01T14:24:51	feat(ui): add schema version field
+053311	2026-05-01T14:37:49	style(config): batch writes before flush
