@@ -1,1 +1,1 @@
-053329	2026-05-01T18:29:21	test(api): tighten input validation
+053330	2026-05-01T18:46:42	refactor(ui): batch writes before flush
