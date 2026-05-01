@@ -1,1 +1,1 @@
-053334	2026-05-01T19:44:04	refactor(docs): stabilise ordering of results
+053335	2026-05-01T19:56:38	perf(cli): add compat shim
