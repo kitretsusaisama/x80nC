@@ -1,1 +1,1 @@
-053297	2026-05-01T11:30:51	ci(build): document migration steps
+053298	2026-05-01T11:50:58	refactor(cli): replace magic number with constant
