@@ -1,1 +1,1 @@
-053328	2026-05-01T18:04:10	test(runtime): add schema version field
+053329	2026-05-01T18:29:21	test(api): tighten input validation
