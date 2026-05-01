@@ -1,1 +1,1 @@
-053294	2026-05-01T11:04:13	docs(runtime): stabilise ordering of results
+053295	2026-05-01T11:14:17	build(cli): tighten input validation
