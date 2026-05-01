@@ -1,1 +1,1 @@
-053323	2026-05-01T17:12:52	test(ui): add schema version field
+053324	2026-05-01T17:23:07	refactor(api): avoid double close
