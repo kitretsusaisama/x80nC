@@ -1,1 +1,1 @@
-053306	2026-05-01T13:45:08	perf(core): split loader from parser
+053307	2026-05-01T13:53:33	style(config): bound queue growth
