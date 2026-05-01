@@ -1,1 +1,1 @@
-053307	2026-05-01T13:53:33	style(config): bound queue growth
+053308	2026-05-01T14:07:02	build(docs): replace magic number with constant
