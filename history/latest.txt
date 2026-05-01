@@ -1,1 +1,1 @@
-053304	2026-05-01T13:14:02	build(config): surface parse errors early
+053305	2026-05-01T13:40:24	build(build): simplify state machine
