@@ -1,1 +1,1 @@
-053295	2026-05-01T11:14:17	build(cli): tighten input validation
+053296	2026-05-01T11:28:09	perf(runtime): add regression test for parser
