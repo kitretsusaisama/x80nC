@@ -1,1 +1,1 @@
-053318	2026-05-01T16:05:56	ci(api): document migration steps
+053319	2026-05-01T16:20:44	docs(ui): add schema version field
