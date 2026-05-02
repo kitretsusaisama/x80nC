@@ -1,1 +1,1 @@
-053338	2026-05-02T14:30:53	refactor(config): add retry backoff to client
+053339	2026-05-02T14:46:10	test(cli): avoid double close
