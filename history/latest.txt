@@ -1,1 +1,1 @@
-053336	2026-05-01T20:08:32	fix(api): align naming with spec
+053337	2026-05-02T12:28:34	fix(api): guard against empty payload

@@ -1,0 +1,3 @@
+2026-05-02T12:28:34 fix(api)
+fix(api): guard against empty payload
+synthetic commit 53337/60000
