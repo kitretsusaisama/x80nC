@@ -1,1 +1,1 @@
-053337	2026-05-02T12:28:34	fix(api): guard against empty payload
+053338	2026-05-02T14:30:53	refactor(config): add retry backoff to client
