@@ -1,1 +1,1 @@
-053339	2026-05-02T14:46:10	test(cli): avoid double close
+053340	2026-05-02T16:57:17	style(core): add guard for stale cursor
