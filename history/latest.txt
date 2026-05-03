@@ -1,1 +1,1 @@
-053357	2026-05-03T18:37:05	perf(cli): replace magic number with constant
+053358	2026-05-03T19:32:51	chore(core): extract shared serializer
