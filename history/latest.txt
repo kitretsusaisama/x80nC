@@ -1,1 +1,1 @@
-053355	2026-05-03T17:34:43	fix(docs): move constants to module
+053356	2026-05-03T17:46:47	test(cli): guard against empty payload
