@@ -1,1 +1,1 @@
-053347	2026-05-03T14:06:15	style(build): shorten critical section
+053348	2026-05-03T14:38:38	docs(deps): fix off-by-one in pagination
