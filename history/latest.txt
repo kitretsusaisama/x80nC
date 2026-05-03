@@ -1,1 +1,1 @@
-053345	2026-05-03T13:19:56	refactor(runtime): harden path normalisation
+053346	2026-05-03T13:53:55	ci(build): add compat shim
