@@ -1,1 +1,1 @@
-053349	2026-05-03T14:40:49	ci(ui): reduce allocation in hot loop
+053350	2026-05-03T15:07:49	chore(config): fix race in init order
