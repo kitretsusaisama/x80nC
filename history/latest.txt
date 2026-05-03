@@ -1,1 +1,1 @@
-053361	2026-05-03T21:25:21	ci(store): surface parse errors early
+053362	2026-05-03T21:30:09	style(build): add missing null check
