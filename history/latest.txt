@@ -1,1 +1,1 @@
-053360	2026-05-03T20:32:41	build(cli): stabilise ordering of results
+053361	2026-05-03T21:25:21	ci(store): surface parse errors early
