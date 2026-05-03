@@ -1,1 +1,1 @@
-053348	2026-05-03T14:38:38	docs(deps): fix off-by-one in pagination
+053349	2026-05-03T14:40:49	ci(ui): reduce allocation in hot loop
