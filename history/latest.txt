@@ -1,1 +1,1 @@
-053353	2026-05-03T16:35:00	ci(runtime): tighten input validation
+053354	2026-05-03T16:41:01	perf(config): extract shared serializer
