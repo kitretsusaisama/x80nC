@@ -1,1 +1,1 @@
-053369	2026-05-04T13:30:17	feat(docs): shorten critical section
+053370	2026-05-04T13:48:14	fix(store): drop deprecated option alias
