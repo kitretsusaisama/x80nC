@@ -1,1 +1,1 @@
-053364	2026-05-04T12:39:08	feat(ui): bound queue growth
+053365	2026-05-04T12:51:04	style(store): verify checksum before write
