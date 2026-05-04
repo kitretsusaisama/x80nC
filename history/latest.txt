@@ -1,1 +1,1 @@
-053373	2026-05-04T14:48:34	refactor(deps): make shutdown idempotent
+053374	2026-05-04T14:53:19	build(store): fix off-by-one in pagination
