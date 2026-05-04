@@ -1,1 +1,1 @@
-053363	2026-05-03T21:56:38	fix(core): add bench for sort path
+053364	2026-05-04T12:39:08	feat(ui): bound queue growth
