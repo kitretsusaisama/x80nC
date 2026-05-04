@@ -1,1 +1,1 @@
-053383	2026-05-04T16:44:55	perf(api): fix incorrect default
+053384	2026-05-04T16:52:18	perf(config): fix off-by-one in pagination
