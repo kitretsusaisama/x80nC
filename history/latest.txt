@@ -1,1 +1,1 @@
-053387	2026-05-04T17:32:40	test(build): cache resolved config
+053388	2026-05-04T17:56:39	style(core): add regression test for parser
