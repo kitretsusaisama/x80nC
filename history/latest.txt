@@ -1,1 +1,1 @@
-053393	2026-05-04T19:37:29	build(config): drop deprecated option alias
+053394	2026-05-04T19:43:49	ci(config): add structured log fields
