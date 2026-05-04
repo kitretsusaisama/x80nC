@@ -1,1 +1,1 @@
-053399	2026-05-04T20:39:03	build(core): add timeout to outbound call
+053400	2026-05-04T20:55:20	ci(build): reduce allocation in hot loop
