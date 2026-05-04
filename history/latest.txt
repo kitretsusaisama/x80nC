@@ -1,1 +1,1 @@
-053392	2026-05-04T19:16:47	build(runtime): avoid double close
+053393	2026-05-04T19:37:29	build(config): drop deprecated option alias
