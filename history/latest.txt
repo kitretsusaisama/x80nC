@@ -1,1 +1,1 @@
-053400	2026-05-04T20:55:20	ci(build): reduce allocation in hot loop
+053401	2026-05-04T20:58:01	feat(deps): shorten critical section
