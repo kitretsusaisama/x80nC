@@ -1,1 +1,1 @@
-053389	2026-05-04T18:15:42	ci(cli): simplify state machine
+053390	2026-05-04T18:34:20	chore(build): split loader from parser
