@@ -1,1 +1,1 @@
-053382	2026-05-04T16:41:52	refactor(docs): replace magic number with constant
+053383	2026-05-04T16:44:55	perf(api): fix incorrect default
