@@ -1,1 +1,1 @@
-053370	2026-05-04T13:48:14	fix(store): drop deprecated option alias
+053371	2026-05-04T14:12:00	docs(core): pin dependency range
