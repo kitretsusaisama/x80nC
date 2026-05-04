@@ -1,1 +1,1 @@
-053384	2026-05-04T16:52:18	perf(config): fix off-by-one in pagination
+053385	2026-05-04T17:17:28	fix(deps): add schema version field
