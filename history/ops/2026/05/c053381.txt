@@ -1,0 +1,3 @@
+2026-05-04T16:27:34 chore(api)
+chore(api): fix race in init order
+synthetic commit 53381/60000

@@ -1,1 +1,1 @@
-053380	2026-05-04T16:09:12	ci(store): document migration steps
+053381	2026-05-04T16:27:34	chore(api): fix race in init order
