@@ -1,1 +1,1 @@
-053401	2026-05-04T20:58:01	feat(deps): shorten critical section
+053402	2026-05-04T21:00:55	refactor(core): surface parse errors early
