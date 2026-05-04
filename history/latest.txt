@@ -1,1 +1,1 @@
-053366	2026-05-04T12:57:04	docs(api): split loader from parser
+053367	2026-05-04T13:08:03	fix(api): document migration steps
