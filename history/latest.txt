@@ -1,1 +1,1 @@
-053378	2026-05-04T15:24:09	test(docs): clean up unused imports
+053379	2026-05-04T15:46:15	fix(ui): add schema version field
