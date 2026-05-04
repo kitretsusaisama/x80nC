@@ -1,1 +1,1 @@
-053388	2026-05-04T17:56:39	style(core): add regression test for parser
+053389	2026-05-04T18:15:42	ci(cli): simplify state machine
