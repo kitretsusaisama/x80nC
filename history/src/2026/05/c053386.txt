@@ -1,0 +1,3 @@
+2026-05-04T17:28:44 fix(config)
+fix(config): pin dependency range
+synthetic commit 53386/60000

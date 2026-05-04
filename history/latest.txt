@@ -1,1 +1,1 @@
-053385	2026-05-04T17:17:28	fix(deps): add schema version field
+053386	2026-05-04T17:28:44	fix(config): pin dependency range
