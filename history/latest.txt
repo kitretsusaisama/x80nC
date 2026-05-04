@@ -1,1 +1,1 @@
-053390	2026-05-04T18:34:20	chore(build): split loader from parser
+053391	2026-05-04T18:59:28	ci(api): add guard for stale cursor
