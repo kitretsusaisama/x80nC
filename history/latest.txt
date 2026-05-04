@@ -1,1 +1,1 @@
-053365	2026-05-04T12:51:04	style(store): verify checksum before write
+053366	2026-05-04T12:57:04	docs(api): split loader from parser
