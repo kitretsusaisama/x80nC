@@ -1,1 +1,1 @@
-053386	2026-05-04T17:28:44	fix(config): pin dependency range
+053387	2026-05-04T17:32:40	test(build): cache resolved config
