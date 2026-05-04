@@ -1,1 +1,1 @@
-053374	2026-05-04T14:53:19	build(store): fix off-by-one in pagination
+053375	2026-05-04T14:59:07	refactor(config): replace magic number with constant
