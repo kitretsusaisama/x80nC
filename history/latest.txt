@@ -1,1 +1,1 @@
-053379	2026-05-04T15:46:15	fix(ui): add schema version field
+053380	2026-05-04T16:09:12	ci(store): document migration steps
