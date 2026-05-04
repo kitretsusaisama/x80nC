@@ -1,1 +1,1 @@
-053372	2026-05-04T14:23:43	perf(store): stabilise ordering of results
+053373	2026-05-04T14:48:34	refactor(deps): make shutdown idempotent
