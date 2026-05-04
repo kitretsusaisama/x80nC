@@ -1,1 +1,1 @@
-053381	2026-05-04T16:27:34	chore(api): fix race in init order
+053382	2026-05-04T16:41:52	refactor(docs): replace magic number with constant
