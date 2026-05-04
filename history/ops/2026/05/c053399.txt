@@ -1,0 +1,3 @@
+2026-05-04T20:39:03 build(core)
+build(core): add timeout to outbound call
+synthetic commit 53399/60000

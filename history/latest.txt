@@ -1,1 +1,1 @@
-053398	2026-05-04T20:35:04	style(api): add guard for stale cursor
+053399	2026-05-04T20:39:03	build(core): add timeout to outbound call
