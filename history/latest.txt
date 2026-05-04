@@ -1,1 +1,1 @@
-053395	2026-05-04T19:57:52	feat(api): remove dead branch
+053396	2026-05-04T20:01:37	perf(core): batch writes before flush
