@@ -1,1 +1,1 @@
-053435	2026-05-05T20:24:10	test(cli): add regression test for parser
+053436	2026-05-05T20:27:50	chore(build): collapse duplicate helpers
