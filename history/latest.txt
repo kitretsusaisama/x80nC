@@ -1,1 +1,1 @@
-053419	2026-05-05T15:55:33	style(core): add bench for sort path
+053420	2026-05-05T16:16:18	ci(core): make shutdown idempotent
