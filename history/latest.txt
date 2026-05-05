@@ -1,1 +1,1 @@
-053429	2026-05-05T18:50:41	feat(cli): stabilise ordering of results
+053430	2026-05-05T18:54:25	build(deps): surface parse errors early
