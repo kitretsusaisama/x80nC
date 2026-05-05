@@ -1,1 +1,1 @@
-053437	2026-05-05T20:44:15	refactor(docs): add integration fixture
+053438	2026-05-05T20:54:24	fix(docs): add retry backoff to client
