@@ -1,1 +1,1 @@
-053405	2026-05-05T12:36:57	refactor(store): make shutdown idempotent
+053406	2026-05-05T12:40:05	perf(ui): shorten critical section

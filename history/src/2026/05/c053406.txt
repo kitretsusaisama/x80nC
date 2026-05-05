@@ -1,0 +1,3 @@
+2026-05-05T12:40:05 perf(ui)
+perf(ui): shorten critical section
+synthetic commit 53406/60000
