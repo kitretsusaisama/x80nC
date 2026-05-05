@@ -1,1 +1,1 @@
-053441	2026-05-05T21:58:23	feat(api): simplify state machine
+053442	2026-05-05T22:28:59	build(api): cache resolved config
