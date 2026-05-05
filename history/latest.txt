@@ -1,1 +1,1 @@
-053430	2026-05-05T18:54:25	build(deps): surface parse errors early
+053431	2026-05-05T19:14:59	chore(cli): batch writes before flush
