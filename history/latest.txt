@@ -1,1 +1,1 @@
-053420	2026-05-05T16:16:18	ci(core): make shutdown idempotent
+053421	2026-05-05T16:42:02	ci(api): guard against empty payload

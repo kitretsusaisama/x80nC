@@ -1,0 +1,3 @@
+2026-05-05T16:42:02 ci(api)
+ci(api): guard against empty payload
+synthetic commit 53421/60000
