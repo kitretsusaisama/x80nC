@@ -1,1 +1,1 @@
-053423	2026-05-05T17:23:18	build(config): add guard for stale cursor
+053424	2026-05-05T17:34:08	test(ui): verify checksum before write
