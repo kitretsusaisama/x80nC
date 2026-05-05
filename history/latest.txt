@@ -1,1 +1,1 @@
-053431	2026-05-05T19:14:59	chore(cli): batch writes before flush
+053432	2026-05-05T19:24:35	perf(docs): harden path normalisation
