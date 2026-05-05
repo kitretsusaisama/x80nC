@@ -1,1 +1,1 @@
-053407	2026-05-05T12:46:28	build(store): remove dead branch
+053408	2026-05-05T12:51:02	refactor(config): add compat shim
