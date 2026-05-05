@@ -1,1 +1,1 @@
-053410	2026-05-05T13:36:14	fix(runtime): remove dead branch
+053411	2026-05-05T13:53:04	feat(config): avoid double close
