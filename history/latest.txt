@@ -1,1 +1,1 @@
-053415	2026-05-05T15:06:27	build(ui): extract shared serializer
+053416	2026-05-05T15:11:32	perf(docs): fix race in init order
