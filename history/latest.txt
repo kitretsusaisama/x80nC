@@ -1,1 +1,1 @@
-053432	2026-05-05T19:24:35	perf(docs): harden path normalisation
+053433	2026-05-05T19:54:16	fix(build): shorten critical section
