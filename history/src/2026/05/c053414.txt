@@ -1,0 +1,3 @@
+2026-05-05T14:45:50 refactor(config)
+refactor(config): batch writes before flush
+synthetic commit 53414/60000
