@@ -1,1 +1,1 @@
-053402	2026-05-04T21:00:55	refactor(core): surface parse errors early
+053403	2026-05-05T12:10:00	test(store): normalise unicode input
