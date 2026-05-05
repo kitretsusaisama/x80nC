@@ -1,1 +1,1 @@
-053425	2026-05-05T17:47:22	docs(config): avoid double close
+053426	2026-05-05T17:56:52	perf(build): batch writes before flush
