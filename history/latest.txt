@@ -1,1 +1,1 @@
-053411	2026-05-05T13:53:04	feat(config): avoid double close
+053412	2026-05-05T14:06:38	feat(api): cache resolved config
