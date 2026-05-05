@@ -1,1 +1,1 @@
-053421	2026-05-05T16:42:02	ci(api): guard against empty payload
+053422	2026-05-05T16:53:55	docs(store): fix incorrect default
