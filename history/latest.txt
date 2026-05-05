@@ -1,1 +1,1 @@
-053416	2026-05-05T15:11:32	perf(docs): fix race in init order
+053417	2026-05-05T15:29:15	test(docs): add integration fixture
