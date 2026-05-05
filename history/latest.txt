@@ -1,1 +1,1 @@
-053424	2026-05-05T17:34:08	test(ui): verify checksum before write
+053425	2026-05-05T17:47:22	docs(config): avoid double close
