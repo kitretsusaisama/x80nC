@@ -1,1 +1,1 @@
-053414	2026-05-05T14:45:50	refactor(config): batch writes before flush
+053415	2026-05-05T15:06:27	build(ui): extract shared serializer
