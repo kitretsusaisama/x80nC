@@ -1,1 +1,1 @@
-053449	2026-05-06T16:26:22	docs(docs): normalise unicode input
+053450	2026-05-06T17:16:54	style(store): split loader from parser
