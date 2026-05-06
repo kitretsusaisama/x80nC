@@ -1,1 +1,1 @@
-053443	2026-05-05T22:35:04	fix(deps): fix off-by-one in pagination
+053444	2026-05-06T12:21:45	perf(deps): add structured log fields
