@@ -1,1 +1,1 @@
-053447	2026-05-06T15:23:39	docs(build): align naming with spec
+053448	2026-05-06T15:58:27	perf(ui): move constants to module
