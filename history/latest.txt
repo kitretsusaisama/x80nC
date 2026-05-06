@@ -1,1 +1,1 @@
-053451	2026-05-06T19:01:19	perf(docs): stabilise ordering of results
+053452	2026-05-06T19:45:59	style(build): surface parse errors early
