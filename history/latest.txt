@@ -1,1 +1,1 @@
-053450	2026-05-06T17:16:54	style(store): split loader from parser
+053451	2026-05-06T19:01:19	perf(docs): stabilise ordering of results
