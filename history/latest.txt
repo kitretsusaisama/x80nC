@@ -1,1 +1,1 @@
-053461	2026-05-07T12:11:04	build(core): add regression test for parser
+053462	2026-05-07T12:46:12	test(runtime): normalise unicode input
