@@ -1,1 +1,1 @@
-053486	2026-05-07T21:54:11	perf(cli): drop deprecated option alias
+053487	2026-05-07T22:25:22	ci(config): normalise unicode input
