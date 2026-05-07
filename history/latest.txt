@@ -1,1 +1,1 @@
-053480	2026-05-07T20:21:52	test(build): add missing null check
+053481	2026-05-07T20:25:12	ci(cli): batch writes before flush
