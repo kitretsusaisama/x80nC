@@ -1,1 +1,1 @@
-053464	2026-05-07T13:38:09	fix(cli): add guard for stale cursor
+053465	2026-05-07T14:03:27	docs(cli): add structured log fields
