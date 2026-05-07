@@ -1,1 +1,1 @@
-053453	2026-05-07T10:00:37	perf(store): fix incorrect default
+053454	2026-05-07T10:20:09	perf(store): collapse duplicate helpers
