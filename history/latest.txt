@@ -1,1 +1,1 @@
-053477	2026-05-07T19:20:33	test(core): add structured log fields
+053478	2026-05-07T19:49:17	refactor(ui): avoid double close
