@@ -1,1 +1,1 @@
-053471	2026-05-07T16:59:14	refactor(config): reduce allocation in hot loop
+053472	2026-05-07T17:28:43	build(runtime): align naming with spec
