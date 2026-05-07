@@ -1,1 +1,1 @@
-053472	2026-05-07T17:28:43	build(runtime): align naming with spec
+053473	2026-05-07T17:48:59	style(store): fix race in init order
