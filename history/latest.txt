@@ -1,1 +1,1 @@
-053463	2026-05-07T13:13:36	fix(api): collapse duplicate helpers
+053464	2026-05-07T13:38:09	fix(cli): add guard for stale cursor
