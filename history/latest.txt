@@ -1,1 +1,1 @@
-053483	2026-05-07T21:24:16	feat(core): remove dead branch
+053484	2026-05-07T21:28:01	build(config): add guard for stale cursor
