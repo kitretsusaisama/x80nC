@@ -1,1 +1,1 @@
-053478	2026-05-07T19:49:17	refactor(ui): avoid double close
+053479	2026-05-07T20:06:22	feat(core): move constants to module
