@@ -1,1 +1,1 @@
-053485	2026-05-07T21:49:04	chore(docs): collapse duplicate helpers
+053486	2026-05-07T21:54:11	perf(cli): drop deprecated option alias
