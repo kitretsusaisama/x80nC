@@ -1,1 +1,1 @@
-053481	2026-05-07T20:25:12	ci(cli): batch writes before flush
+053482	2026-05-07T21:06:06	fix(cli): cache resolved config
