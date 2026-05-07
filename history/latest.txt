@@ -1,1 +1,1 @@
-053476	2026-05-07T18:48:17	feat(cli): add compat shim
+053477	2026-05-07T19:20:33	test(core): add structured log fields
