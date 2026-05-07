@@ -1,1 +1,1 @@
-053474	2026-05-07T18:24:32	feat(build): cache resolved config
+053475	2026-05-07T18:32:01	chore(runtime): batch writes before flush
