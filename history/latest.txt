@@ -1,1 +1,1 @@
-053473	2026-05-07T17:48:59	style(store): fix race in init order
+053474	2026-05-07T18:24:32	feat(build): cache resolved config
