@@ -1,1 +1,1 @@
-053457	2026-05-07T11:22:42	fix(cli): move constants to module
+053458	2026-05-07T11:24:50	style(cli): add integration fixture
