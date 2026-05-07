@@ -1,1 +1,1 @@
-053482	2026-05-07T21:06:06	fix(cli): cache resolved config
+053483	2026-05-07T21:24:16	feat(core): remove dead branch
