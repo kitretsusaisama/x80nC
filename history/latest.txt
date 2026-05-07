@@ -1,1 +1,1 @@
-053479	2026-05-07T20:06:22	feat(core): move constants to module
+053480	2026-05-07T20:21:52	test(build): add missing null check
