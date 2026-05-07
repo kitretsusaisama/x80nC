@@ -1,1 +1,1 @@
-053484	2026-05-07T21:28:01	build(config): add guard for stale cursor
+053485	2026-05-07T21:49:04	chore(docs): collapse duplicate helpers
