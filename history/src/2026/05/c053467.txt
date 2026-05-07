@@ -1,0 +1,3 @@
+2026-05-07T15:05:37 perf(api)
+perf(api): add structured log fields
+synthetic commit 53467/60000
