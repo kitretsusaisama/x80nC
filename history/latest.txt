@@ -1,1 +1,1 @@
-053452	2026-05-06T19:45:59	style(build): surface parse errors early
+053453	2026-05-07T10:00:37	perf(store): fix incorrect default
