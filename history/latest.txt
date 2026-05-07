@@ -1,1 +1,1 @@
-053487	2026-05-07T22:25:22	ci(config): normalise unicode input
+053488	2026-05-07T22:30:50	style(core): extract shared serializer
