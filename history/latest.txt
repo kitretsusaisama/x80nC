@@ -1,1 +1,1 @@
-053505	2026-05-08T15:16:42	ci(build): add structured log fields
+053506	2026-05-08T15:23:41	build(api): tighten input validation
