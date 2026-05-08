@@ -1,1 +1,1 @@
-053537	2026-05-08T22:04:07	refactor(ui): fix incorrect default
+053538	2026-05-08T22:22:31	chore(config): add regression test for parser
