@@ -1,1 +1,1 @@
-053512	2026-05-08T16:55:47	build(deps): simplify state machine
+053513	2026-05-08T17:12:44	fix(ui): drop deprecated option alias
