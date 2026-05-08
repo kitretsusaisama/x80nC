@@ -1,1 +1,1 @@
-053513	2026-05-08T17:12:44	fix(ui): drop deprecated option alias
+053514	2026-05-08T17:34:57	build(runtime): avoid double close
