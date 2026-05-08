@@ -1,1 +1,1 @@
-053521	2026-05-08T18:56:47	docs(store): fix race in init order
+053522	2026-05-08T19:02:45	style(api): add missing null check
