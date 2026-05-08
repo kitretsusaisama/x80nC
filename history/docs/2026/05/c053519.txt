@@ -1,0 +1,3 @@
+2026-05-08T18:48:38 docs(runtime)
+docs(runtime): verify checksum before write
+synthetic commit 53519/60000

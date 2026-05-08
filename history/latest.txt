@@ -1,1 +1,1 @@
-053518	2026-05-08T18:27:54	perf(runtime): normalise unicode input
+053519	2026-05-08T18:48:38	docs(runtime): verify checksum before write
