@@ -1,1 +1,1 @@
-053532	2026-05-08T21:21:00	perf(cli): remove dead branch
+053533	2026-05-08T21:33:51	style(core): make shutdown idempotent
