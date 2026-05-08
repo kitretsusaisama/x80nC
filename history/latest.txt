@@ -1,1 +1,1 @@
-053491	2026-05-08T12:49:08	fix(core): normalise unicode input
+053492	2026-05-08T12:53:03	perf(core): add regression test for parser
