@@ -1,1 +1,1 @@
-053504	2026-05-08T15:10:43	ci(deps): add integration fixture
+053505	2026-05-08T15:16:42	ci(build): add structured log fields
