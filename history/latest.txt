@@ -1,1 +1,1 @@
-053530	2026-05-08T20:43:05	refactor(build): add structured log fields
+053531	2026-05-08T20:59:50	perf(config): make shutdown idempotent
