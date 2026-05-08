@@ -1,1 +1,1 @@
-053533	2026-05-08T21:33:51	style(core): make shutdown idempotent
+053534	2026-05-08T21:39:49	test(api): verify checksum before write
