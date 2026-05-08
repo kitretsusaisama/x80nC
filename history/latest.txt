@@ -1,1 +1,1 @@
-053511	2026-05-08T16:48:54	fix(docs): reduce allocation in hot loop
+053512	2026-05-08T16:55:47	build(deps): simplify state machine
