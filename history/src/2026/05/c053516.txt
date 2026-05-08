@@ -1,0 +1,3 @@
+2026-05-08T17:50:43 refactor(config)
+refactor(config): add structured log fields
+synthetic commit 53516/60000

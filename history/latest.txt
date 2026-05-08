@@ -1,1 +1,1 @@
-053515	2026-05-08T17:41:24	docs(deps): pin dependency range
+053516	2026-05-08T17:50:43	refactor(config): add structured log fields
