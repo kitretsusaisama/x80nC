@@ -1,1 +1,1 @@
-053510	2026-05-08T16:46:36	refactor(docs): clean up unused imports
+053511	2026-05-08T16:48:54	fix(docs): reduce allocation in hot loop
