@@ -1,1 +1,1 @@
-053527	2026-05-08T20:02:44	feat(build): reduce allocation in hot loop
+053528	2026-05-08T20:14:31	test(store): drop deprecated option alias
