@@ -1,1 +1,1 @@
-053501	2026-05-08T14:49:34	build(core): simplify state machine
+053502	2026-05-08T15:01:06	build(build): add missing null check
