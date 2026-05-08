@@ -1,1 +1,1 @@
-053492	2026-05-08T12:53:03	perf(core): add regression test for parser
+053493	2026-05-08T12:59:25	feat(docs): add regression test for parser
