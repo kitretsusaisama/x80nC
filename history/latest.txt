@@ -1,1 +1,1 @@
-053503	2026-05-08T15:01:51	style(store): remove dead branch
+053504	2026-05-08T15:10:43	ci(deps): add integration fixture
