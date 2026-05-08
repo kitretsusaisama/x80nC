@@ -1,1 +1,1 @@
-053500	2026-05-08T14:30:25	chore(docs): split loader from parser
+053501	2026-05-08T14:49:34	build(core): simplify state machine
