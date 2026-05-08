@@ -1,1 +1,1 @@
-053489	2026-05-08T12:37:11	docs(core): simplify state machine
+053490	2026-05-08T12:39:39	ci(docs): add schema version field
