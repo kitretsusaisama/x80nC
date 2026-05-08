@@ -1,1 +1,1 @@
-053506	2026-05-08T15:23:41	build(api): tighten input validation
+053507	2026-05-08T15:44:29	feat(deps): bound queue growth
