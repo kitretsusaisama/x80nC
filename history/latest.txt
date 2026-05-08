@@ -1,1 +1,1 @@
-053524	2026-05-08T19:30:43	style(deps): pin dependency range
+053525	2026-05-08T19:33:55	build(store): add structured log fields
