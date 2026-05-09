@@ -1,1 +1,1 @@
-053551	2026-05-09T14:18:33	perf(docs): clean up unused imports
+053552	2026-05-09T14:42:42	chore(cli): add missing null check
