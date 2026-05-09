@@ -1,1 +1,1 @@
-053541	2026-05-09T12:12:57	build(config): move constants to module
+053542	2026-05-09T12:25:13	test(core): batch writes before flush
