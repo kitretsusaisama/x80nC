@@ -1,1 +1,1 @@
-053576	2026-05-09T19:57:31	fix(core): batch writes before flush
+053577	2026-05-09T20:21:24	build(build): avoid double close
