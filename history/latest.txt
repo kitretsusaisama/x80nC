@@ -1,1 +1,1 @@
-053568	2026-05-09T17:23:25	feat(store): make shutdown idempotent
+053569	2026-05-09T17:40:00	test(api): make shutdown idempotent
