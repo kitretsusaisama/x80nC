@@ -1,1 +1,1 @@
-053567	2026-05-09T17:18:38	ci(core): verify checksum before write
+053568	2026-05-09T17:23:25	feat(store): make shutdown idempotent
