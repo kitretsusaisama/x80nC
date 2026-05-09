@@ -1,1 +1,1 @@
-053549	2026-05-09T14:10:43	style(cli): make shutdown idempotent
+053550	2026-05-09T14:12:18	style(docs): extract shared serializer
