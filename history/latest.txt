@@ -1,1 +1,1 @@
-053546	2026-05-09T13:21:42	style(config): fix incorrect default
+053547	2026-05-09T13:41:12	docs(ui): batch writes before flush
