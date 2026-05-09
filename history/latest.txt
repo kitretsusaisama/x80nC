@@ -1,1 +1,1 @@
-053570	2026-05-09T18:01:43	docs(deps): add regression test for parser
+053571	2026-05-09T18:23:53	style(ui): add guard for stale cursor
