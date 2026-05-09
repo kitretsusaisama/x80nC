@@ -1,1 +1,1 @@
-053566	2026-05-09T17:07:37	test(store): remove dead branch
+053567	2026-05-09T17:18:38	ci(core): verify checksum before write
