@@ -1,1 +1,1 @@
-053558	2026-05-09T15:41:51	fix(cli): fix incorrect default
+053559	2026-05-09T15:48:14	perf(store): reduce allocation in hot loop
