@@ -1,1 +1,1 @@
-053545	2026-05-09T13:12:05	refactor(store): add regression test for parser
+053546	2026-05-09T13:21:42	style(config): fix incorrect default
