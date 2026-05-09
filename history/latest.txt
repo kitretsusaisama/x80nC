@@ -1,1 +1,1 @@
-053573	2026-05-09T18:52:26	chore(ui): add regression test for parser
+053574	2026-05-09T19:18:58	build(api): add schema version field
