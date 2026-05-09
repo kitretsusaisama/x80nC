@@ -1,1 +1,1 @@
-053561	2026-05-09T16:13:56	refactor(cli): avoid double close
+053562	2026-05-09T16:40:47	docs(docs): add timeout to outbound call
