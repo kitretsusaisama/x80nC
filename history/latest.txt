@@ -1,1 +1,1 @@
-053572	2026-05-09T18:32:13	refactor(core): reduce allocation in hot loop
+053573	2026-05-09T18:52:26	chore(ui): add regression test for parser
