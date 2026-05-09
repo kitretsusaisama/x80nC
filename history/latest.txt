@@ -1,1 +1,1 @@
-053577	2026-05-09T20:21:24	build(build): avoid double close
+053578	2026-05-09T20:35:36	refactor(runtime): move constants to module
