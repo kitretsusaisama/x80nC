@@ -1,1 +1,1 @@
-053574	2026-05-09T19:18:58	build(api): add schema version field
+053575	2026-05-09T19:36:02	chore(ui): surface parse errors early
