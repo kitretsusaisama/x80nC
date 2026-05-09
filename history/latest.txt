@@ -1,1 +1,1 @@
-053542	2026-05-09T12:25:13	test(core): batch writes before flush
+053543	2026-05-09T12:30:53	test(docs): drop deprecated option alias
