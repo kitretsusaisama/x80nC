@@ -1,0 +1,3 @@
+2026-05-09T17:00:42 style(api)
+style(api): add schema version field
+synthetic commit 53565/60000
