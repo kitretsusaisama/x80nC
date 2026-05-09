@@ -1,1 +1,1 @@
-053563	2026-05-09T16:42:28	refactor(store): harden path normalisation
+053564	2026-05-09T16:50:34	chore(core): drop deprecated option alias
