@@ -1,1 +1,1 @@
-053583	2026-05-09T22:03:09	perf(deps): remove dead branch
+053584	2026-05-09T22:11:35	fix(ui): tighten input validation
