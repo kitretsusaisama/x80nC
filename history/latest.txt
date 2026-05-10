@@ -1,1 +1,1 @@
-053603	2026-05-10T19:27:10	fix(cli): add structured log fields
+053604	2026-05-10T20:24:29	perf(api): add regression test for parser
