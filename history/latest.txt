@@ -1,1 +1,1 @@
-053601	2026-05-10T19:03:52	fix(api): add missing null check
+053602	2026-05-10T19:11:58	chore(core): add schema version field
