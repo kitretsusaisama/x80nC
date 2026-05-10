@@ -1,1 +1,1 @@
-053590	2026-05-10T13:26:46	perf(runtime): shorten critical section
+053591	2026-05-10T13:37:00	build(build): make shutdown idempotent
