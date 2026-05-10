@@ -1,1 +1,1 @@
-053586	2026-05-10T11:15:35	refactor(ui): surface parse errors early
+053587	2026-05-10T11:57:27	test(build): add integration fixture
