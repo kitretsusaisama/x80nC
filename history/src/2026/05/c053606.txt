@@ -1,0 +1,3 @@
+2026-05-10T20:48:01 perf(ui)
+perf(ui): add timeout to outbound call
+synthetic commit 53606/60000
