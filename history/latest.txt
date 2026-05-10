@@ -1,1 +1,1 @@
-053585	2026-05-09T22:25:44	docs(api): align naming with spec
+053586	2026-05-10T11:15:35	refactor(ui): surface parse errors early
