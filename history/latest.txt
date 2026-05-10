@@ -1,1 +1,1 @@
-053597	2026-05-10T17:01:29	test(config): fix race in init order
+053598	2026-05-10T17:38:36	build(core): add bench for sort path
