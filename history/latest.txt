@@ -1,1 +1,1 @@
-053596	2026-05-10T16:20:06	refactor(runtime): add structured log fields
+053597	2026-05-10T17:01:29	test(config): fix race in init order
