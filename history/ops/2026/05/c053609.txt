@@ -1,0 +1,3 @@
+2026-05-10T22:12:45 build(store)
+build(store): drop deprecated option alias
+synthetic commit 53609/60000

@@ -1,1 +1,1 @@
-053608	2026-05-10T22:03:52	test(api): harden path normalisation
+053609	2026-05-10T22:12:45	build(store): drop deprecated option alias
