@@ -1,0 +1,3 @@
+2026-05-10T16:20:06 refactor(runtime)
+refactor(runtime): add structured log fields
+synthetic commit 53596/60000

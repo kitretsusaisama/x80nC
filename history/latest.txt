@@ -1,1 +1,1 @@
-053595	2026-05-10T15:24:07	docs(runtime): drop deprecated option alias
+053596	2026-05-10T16:20:06	refactor(runtime): add structured log fields
