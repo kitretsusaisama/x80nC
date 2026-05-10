@@ -1,1 +1,1 @@
-053591	2026-05-10T13:37:00	build(build): make shutdown idempotent
+053592	2026-05-10T13:56:13	build(cli): add retry backoff to client
