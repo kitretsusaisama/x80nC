@@ -1,1 +1,1 @@
-053592	2026-05-10T13:56:13	build(cli): add retry backoff to client
+053593	2026-05-10T14:52:12	feat(deps): align naming with spec
