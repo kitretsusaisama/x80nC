@@ -1,0 +1,3 @@
+2026-05-10T19:27:10 fix(cli)
+fix(cli): add structured log fields
+synthetic commit 53603/60000
