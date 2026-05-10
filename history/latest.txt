@@ -1,1 +1,1 @@
-053600	2026-05-10T18:34:42	build(docs): avoid double close
+053601	2026-05-10T19:03:52	fix(api): add missing null check
