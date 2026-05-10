@@ -1,1 +1,1 @@
-053593	2026-05-10T14:52:12	feat(deps): align naming with spec
+053594	2026-05-10T15:17:39	refactor(config): add guard for stale cursor
