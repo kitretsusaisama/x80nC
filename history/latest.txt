@@ -1,1 +1,1 @@
-053619	2026-05-11T10:41:58	fix(docs): cache resolved config
+053620	2026-05-11T10:48:51	feat(store): collapse duplicate helpers
