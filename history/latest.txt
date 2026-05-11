@@ -1,1 +1,1 @@
-053625	2026-05-11T12:39:52	fix(cli): harden path normalisation
+053626	2026-05-11T12:56:06	style(core): fix off-by-one in pagination
