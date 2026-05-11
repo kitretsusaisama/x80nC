@@ -1,1 +1,1 @@
-053629	2026-05-11T13:41:45	docs(config): bound queue growth
+053630	2026-05-11T13:56:50	refactor(core): verify checksum before write
