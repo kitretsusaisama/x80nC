@@ -1,0 +1,3 @@
+2026-05-11T14:44:53 test(store)
+test(store): avoid double close
+synthetic commit 53633/60000

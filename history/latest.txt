@@ -1,1 +1,1 @@
-053632	2026-05-11T14:44:08	refactor(core): make shutdown idempotent
+053633	2026-05-11T14:44:53	test(store): avoid double close
