@@ -1,0 +1,3 @@
+2026-05-11T12:39:52 fix(cli)
+fix(cli): harden path normalisation
+synthetic commit 53625/60000
