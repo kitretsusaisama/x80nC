@@ -1,1 +1,1 @@
-053623	2026-05-11T12:03:45	perf(store): align naming with spec
+053624	2026-05-11T12:26:22	chore(ui): add schema version field
