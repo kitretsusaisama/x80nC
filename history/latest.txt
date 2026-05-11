@@ -1,1 +1,1 @@
-053612	2026-05-11T09:15:12	style(ui): split loader from parser
+053613	2026-05-11T09:20:44	test(core): bound queue growth
