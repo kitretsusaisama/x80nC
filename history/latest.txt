@@ -1,1 +1,1 @@
-053637	2026-05-11T15:51:33	build(core): replace magic number with constant
+053638	2026-05-11T16:04:34	style(store): add integration fixture
