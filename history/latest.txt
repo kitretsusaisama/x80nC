@@ -1,1 +1,1 @@
-053622	2026-05-11T11:42:59	style(cli): tighten input validation
+053623	2026-05-11T12:03:45	perf(store): align naming with spec
