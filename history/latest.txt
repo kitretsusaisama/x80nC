@@ -1,1 +1,1 @@
-053616	2026-05-11T09:54:05	build(store): fix incorrect default
+053617	2026-05-11T10:04:23	docs(deps): cache resolved config
