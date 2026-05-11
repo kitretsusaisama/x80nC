@@ -1,1 +1,1 @@
-053614	2026-05-11T09:49:19	build(core): add missing null check
+053615	2026-05-11T09:51:59	test(build): fix race in init order
