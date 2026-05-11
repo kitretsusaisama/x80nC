@@ -1,1 +1,1 @@
-053642	2026-05-11T17:14:07	docs(api): collapse duplicate helpers
+053643	2026-05-11T17:35:30	docs(config): make shutdown idempotent
