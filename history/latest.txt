@@ -1,1 +1,1 @@
-053640	2026-05-11T16:29:53	feat(config): clean up unused imports
+053641	2026-05-11T16:55:10	perf(core): add structured log fields
