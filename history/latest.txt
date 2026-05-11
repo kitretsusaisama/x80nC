@@ -1,1 +1,1 @@
-053635	2026-05-11T15:23:04	style(docs): stabilise ordering of results
+053636	2026-05-11T15:45:45	fix(build): batch writes before flush
