@@ -1,1 +1,1 @@
-053631	2026-05-11T14:20:09	docs(docs): replace magic number with constant
+053632	2026-05-11T14:44:08	refactor(core): make shutdown idempotent
