@@ -1,1 +1,1 @@
-053636	2026-05-11T15:45:45	fix(build): batch writes before flush
+053637	2026-05-11T15:51:33	build(core): replace magic number with constant
