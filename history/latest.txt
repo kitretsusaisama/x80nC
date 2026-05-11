@@ -1,1 +1,1 @@
-053613	2026-05-11T09:20:44	test(core): bound queue growth
+053614	2026-05-11T09:49:19	build(core): add missing null check

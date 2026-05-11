@@ -1,0 +1,3 @@
+2026-05-11T09:49:19 build(core)
+build(core): add missing null check
+synthetic commit 53614/60000
