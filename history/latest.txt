@@ -1,1 +1,1 @@
-053657	2026-05-12T13:43:18	test(core): bound queue growth
+053658	2026-05-12T13:45:42	chore(runtime): stabilise ordering of results
