@@ -1,1 +1,1 @@
-053647	2026-05-12T10:50:29	refactor(core): harden path normalisation
+053648	2026-05-12T10:55:26	style(config): simplify state machine
