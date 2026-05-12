@@ -1,1 +1,1 @@
-053645	2026-05-11T18:02:05	build(store): split loader from parser
+053646	2026-05-12T10:44:34	feat(deps): move constants to module
