@@ -1,1 +1,1 @@
-053653	2026-05-12T12:39:40	test(store): split loader from parser
+053654	2026-05-12T12:44:05	feat(cli): drop deprecated option alias
