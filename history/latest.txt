@@ -1,1 +1,1 @@
-053661	2026-05-12T14:29:58	fix(cli): add schema version field
+053662	2026-05-12T14:39:51	feat(config): bound queue growth
