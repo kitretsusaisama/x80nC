@@ -1,1 +1,1 @@
-053668	2026-05-12T17:04:56	test(config): guard against empty payload
+053669	2026-05-12T17:20:18	fix(runtime): collapse duplicate helpers
