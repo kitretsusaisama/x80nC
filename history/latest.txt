@@ -1,1 +1,1 @@
-053649	2026-05-12T11:16:24	refactor(cli): bound queue growth
+053650	2026-05-12T11:36:16	refactor(api): fix incorrect default
