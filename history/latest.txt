@@ -1,1 +1,1 @@
-053664	2026-05-12T15:26:34	fix(runtime): add structured log fields
+053665	2026-05-12T15:59:22	feat(store): extract shared serializer
