@@ -1,1 +1,1 @@
-053648	2026-05-12T10:55:26	style(config): simplify state machine
+053649	2026-05-12T11:16:24	refactor(cli): bound queue growth
