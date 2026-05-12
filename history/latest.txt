@@ -1,1 +1,1 @@
-053654	2026-05-12T12:44:05	feat(cli): drop deprecated option alias
+053655	2026-05-12T12:58:48	docs(docs): verify checksum before write
