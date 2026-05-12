@@ -1,1 +1,1 @@
-053669	2026-05-12T17:20:18	fix(runtime): collapse duplicate helpers
+053670	2026-05-12T17:49:53	style(config): bound queue growth
