@@ -1,1 +1,1 @@
-053650	2026-05-12T11:36:16	refactor(api): fix incorrect default
+053651	2026-05-12T11:57:56	chore(config): replace magic number with constant
