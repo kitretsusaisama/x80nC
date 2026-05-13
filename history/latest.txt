@@ -1,1 +1,1 @@
-053677	2026-05-13T12:45:32	perf(ui): shorten critical section
+053678	2026-05-13T13:18:26	test(core): remove dead branch
