@@ -1,1 +1,1 @@
-053688	2026-05-13T19:31:32	feat(docs): document error codes
+053689	2026-05-13T20:10:06	build(build): surface parse errors early
