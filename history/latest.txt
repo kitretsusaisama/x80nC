@@ -1,1 +1,1 @@
-053684	2026-05-13T17:03:25	fix(store): move constants to module
+053685	2026-05-13T17:22:33	test(store): batch writes before flush
