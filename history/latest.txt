@@ -1,1 +1,1 @@
-053672	2026-05-13T09:48:03	chore(ui): verify checksum before write
+053673	2026-05-13T10:05:48	fix(core): add guard for stale cursor
