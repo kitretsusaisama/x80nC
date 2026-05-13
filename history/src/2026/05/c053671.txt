@@ -1,0 +1,3 @@
+2026-05-13T09:17:57 refactor(build)
+refactor(build): split loader from parser
+synthetic commit 53671/60000
