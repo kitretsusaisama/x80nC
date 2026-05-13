@@ -1,1 +1,1 @@
-053671	2026-05-13T09:17:57	refactor(build): split loader from parser
+053672	2026-05-13T09:48:03	chore(ui): verify checksum before write
