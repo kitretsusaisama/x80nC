@@ -1,1 +1,1 @@
-053686	2026-05-13T18:19:38	build(ui): add compat shim
+053687	2026-05-13T19:08:09	build(runtime): normalise unicode input
