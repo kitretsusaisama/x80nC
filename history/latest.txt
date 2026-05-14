@@ -1,1 +1,1 @@
-053689	2026-05-13T20:10:06	build(build): surface parse errors early
+053690	2026-05-14T12:08:24	build(api): extract shared serializer
