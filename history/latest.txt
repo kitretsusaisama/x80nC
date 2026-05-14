@@ -1,1 +1,1 @@
-053696	2026-05-14T13:43:39	fix(runtime): add regression test for parser
+053697	2026-05-14T13:52:32	fix(cli): pin dependency range
