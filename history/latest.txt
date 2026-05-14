@@ -1,1 +1,1 @@
-053712	2026-05-14T16:04:55	feat(store): collapse duplicate helpers
+053713	2026-05-14T16:18:26	docs(build): verify checksum before write
