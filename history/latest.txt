@@ -1,1 +1,1 @@
-053731	2026-05-14T19:51:40	fix(deps): add structured log fields
+053732	2026-05-14T19:57:39	docs(runtime): tighten input validation
