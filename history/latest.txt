@@ -1,1 +1,1 @@
-053728	2026-05-14T18:58:36	feat(api): add bench for sort path
+053729	2026-05-14T19:20:28	fix(core): add schema version field
