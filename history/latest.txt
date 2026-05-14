@@ -1,1 +1,1 @@
-053733	2026-05-14T20:17:56	perf(store): align naming with spec
+053734	2026-05-14T20:25:04	docs(build): add retry backoff to client
