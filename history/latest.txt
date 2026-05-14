@@ -1,1 +1,1 @@
-053732	2026-05-14T19:57:39	docs(runtime): tighten input validation
+053733	2026-05-14T20:17:56	perf(store): align naming with spec
