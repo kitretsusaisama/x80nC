@@ -1,1 +1,1 @@
-053705	2026-05-14T15:14:01	perf(runtime): collapse duplicate helpers
+053706	2026-05-14T15:27:05	style(runtime): pin dependency range
