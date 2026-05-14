@@ -1,1 +1,1 @@
-053704	2026-05-14T15:13:01	build(build): document migration steps
+053705	2026-05-14T15:14:01	perf(runtime): collapse duplicate helpers
