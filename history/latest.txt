@@ -1,1 +1,1 @@
-053690	2026-05-14T12:08:24	build(api): extract shared serializer
+053691	2026-05-14T12:21:51	fix(docs): add timeout to outbound call
