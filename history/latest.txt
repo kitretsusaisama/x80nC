@@ -1,1 +1,1 @@
-053707	2026-05-14T15:28:08	chore(store): document migration steps
+053708	2026-05-14T15:35:02	test(runtime): add missing null check
