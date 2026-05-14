@@ -1,1 +1,1 @@
-053709	2026-05-14T15:43:53	style(store): add integration fixture
+053710	2026-05-14T15:48:58	style(cli): drop deprecated option alias
