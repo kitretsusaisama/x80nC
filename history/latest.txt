@@ -1,1 +1,1 @@
-053695	2026-05-14T13:28:21	style(deps): replace magic number with constant
+053696	2026-05-14T13:43:39	fix(runtime): add regression test for parser
