@@ -1,1 +1,1 @@
-053693	2026-05-14T12:49:15	refactor(cli): tighten input validation
+053694	2026-05-14T13:09:46	fix(build): normalise unicode input
