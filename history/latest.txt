@@ -1,1 +1,1 @@
-053713	2026-05-14T16:18:26	docs(build): verify checksum before write
+053714	2026-05-14T16:36:13	test(runtime): harden path normalisation
