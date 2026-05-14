@@ -1,1 +1,1 @@
-053708	2026-05-14T15:35:02	test(runtime): add missing null check
+053709	2026-05-14T15:43:53	style(store): add integration fixture
