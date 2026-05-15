@@ -1,1 +1,1 @@
-053748	2026-05-15T15:44:05	feat(runtime): guard against empty payload
+053749	2026-05-15T16:02:37	refactor(build): align naming with spec
