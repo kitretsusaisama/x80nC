@@ -1,1 +1,1 @@
-053744	2026-05-15T14:39:59	perf(cli): harden path normalisation
+053745	2026-05-15T14:42:53	ci(runtime): add missing null check
