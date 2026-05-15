@@ -1,1 +1,1 @@
-053747	2026-05-15T15:24:43	test(core): document migration steps
+053748	2026-05-15T15:44:05	feat(runtime): guard against empty payload
