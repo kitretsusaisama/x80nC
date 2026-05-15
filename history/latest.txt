@@ -1,1 +1,1 @@
-053749	2026-05-15T16:02:37	refactor(build): align naming with spec
+053750	2026-05-15T16:34:55	fix(build): batch writes before flush
