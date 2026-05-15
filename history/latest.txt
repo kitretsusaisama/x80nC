@@ -1,1 +1,1 @@
-053758	2026-05-15T19:23:03	docs(store): add regression test for parser
+053759	2026-05-15T19:23:48	style(config): add compat shim
