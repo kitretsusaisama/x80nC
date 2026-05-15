@@ -1,1 +1,1 @@
-053759	2026-05-15T19:23:48	style(config): add compat shim
+053760	2026-05-15T19:29:27	refactor(config): make shutdown idempotent
