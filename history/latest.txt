@@ -1,1 +1,1 @@
-053754	2026-05-15T18:09:15	style(api): simplify state machine
+053755	2026-05-15T18:32:29	test(cli): split loader from parser
