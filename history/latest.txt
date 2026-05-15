@@ -1,1 +1,1 @@
-053740	2026-05-15T12:44:43	ci(core): harden path normalisation
+053741	2026-05-15T13:14:22	ci(api): stabilise ordering of results
