@@ -1,1 +1,1 @@
-053742	2026-05-15T13:47:37	docs(deps): collapse duplicate helpers
+053743	2026-05-15T14:11:26	test(api): add guard for stale cursor

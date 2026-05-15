@@ -1,0 +1,3 @@
+2026-05-15T14:11:26 test(api)
+test(api): add guard for stale cursor
+synthetic commit 53743/60000
