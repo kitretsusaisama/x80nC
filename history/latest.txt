@@ -1,1 +1,1 @@
-053745	2026-05-15T14:42:53	ci(runtime): add missing null check
+053746	2026-05-15T15:13:41	docs(store): bound queue growth
