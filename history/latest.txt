@@ -1,1 +1,1 @@
-053761	2026-05-15T19:49:08	docs(config): add guard for stale cursor
+053762	2026-05-15T20:07:13	docs(cli): tighten input validation
