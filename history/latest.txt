@@ -1,1 +1,1 @@
-053753	2026-05-15T17:54:49	refactor(store): fix race in init order
+053754	2026-05-15T18:09:15	style(api): simplify state machine
