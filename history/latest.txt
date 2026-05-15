@@ -1,1 +1,1 @@
-053755	2026-05-15T18:32:29	test(cli): split loader from parser
+053756	2026-05-15T18:52:20	perf(build): document migration steps
