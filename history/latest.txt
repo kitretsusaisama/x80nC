@@ -1,1 +1,1 @@
-053762	2026-05-15T20:07:13	docs(cli): tighten input validation
+053763	2026-05-15T20:07:58	build(cli): verify checksum before write
