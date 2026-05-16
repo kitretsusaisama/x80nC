@@ -1,1 +1,1 @@
-053764	2026-05-16T09:58:21	test(deps): reduce allocation in hot loop
+053765	2026-05-16T10:16:51	ci(cli): simplify state machine
