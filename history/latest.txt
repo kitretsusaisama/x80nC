@@ -1,1 +1,1 @@
-053770	2026-05-16T14:26:57	ci(core): clean up unused imports
+053771	2026-05-16T16:23:00	test(deps): batch writes before flush
