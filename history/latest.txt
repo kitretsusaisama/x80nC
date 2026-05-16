@@ -1,1 +1,1 @@
-053771	2026-05-16T16:23:00	test(deps): batch writes before flush
+053772	2026-05-16T16:47:08	ci(cli): fix race in init order
