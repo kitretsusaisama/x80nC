@@ -1,1 +1,1 @@
-053765	2026-05-16T10:16:51	ci(cli): simplify state machine
+053766	2026-05-16T11:00:32	test(cli): pin dependency range
