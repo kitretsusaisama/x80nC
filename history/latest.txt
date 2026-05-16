@@ -1,1 +1,1 @@
-053768	2026-05-16T13:25:22	test(store): add retry backoff to client
+053769	2026-05-16T13:57:31	build(config): add integration fixture
