@@ -1,0 +1,3 @@
+2026-05-16T18:05:07 feat(config)
+feat(config): guard against empty payload
+synthetic commit 53773/60000
