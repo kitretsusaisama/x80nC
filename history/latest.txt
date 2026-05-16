@@ -1,1 +1,1 @@
-053773	2026-05-16T18:05:07	feat(config): guard against empty payload
+053774	2026-05-16T20:00:09	style(core): avoid double close
