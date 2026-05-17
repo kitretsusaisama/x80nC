@@ -1,1 +1,1 @@
-053808	2026-05-17T14:50:34	test(store): batch writes before flush
+053809	2026-05-17T14:59:52	style(ui): add retry backoff to client
