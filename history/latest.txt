@@ -1,1 +1,1 @@
-053834	2026-05-17T17:32:34	test(store): add regression test for parser
+053835	2026-05-17T17:42:11	chore(config): split loader from parser
