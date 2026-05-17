@@ -1,1 +1,1 @@
-053782	2026-05-17T11:49:39	docs(docs): align naming with spec
+053783	2026-05-17T12:00:06	refactor(cli): add schema version field
