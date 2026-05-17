@@ -1,1 +1,1 @@
-053815	2026-05-17T15:24:11	chore(ui): shorten critical section
+053816	2026-05-17T15:33:00	feat(core): avoid double close
