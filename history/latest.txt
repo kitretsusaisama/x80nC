@@ -1,1 +1,1 @@
-053791	2026-05-17T12:43:18	fix(docs): batch writes before flush
+053792	2026-05-17T12:50:29	test(api): document migration steps
