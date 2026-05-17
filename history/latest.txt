@@ -1,1 +1,1 @@
-053846	2026-05-17T18:55:48	test(api): surface parse errors early
+053847	2026-05-17T18:59:50	fix(api): move constants to module
