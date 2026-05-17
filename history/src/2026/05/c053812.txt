@@ -1,0 +1,3 @@
+2026-05-17T15:10:33 perf(deps)
+perf(deps): fix race in init order
+synthetic commit 53812/60000
