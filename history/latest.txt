@@ -1,1 +1,1 @@
-053833	2026-05-17T17:31:15	style(deps): stabilise ordering of results
+053834	2026-05-17T17:32:34	test(store): add regression test for parser
