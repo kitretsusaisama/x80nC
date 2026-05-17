@@ -1,1 +1,1 @@
-053783	2026-05-17T12:00:06	refactor(cli): add schema version field
+053784	2026-05-17T12:00:51	fix(runtime): add schema version field
