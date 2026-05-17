@@ -1,0 +1,3 @@
+2026-05-17T16:52:36 style(cli)
+style(cli): avoid double close
+synthetic commit 53828/60000

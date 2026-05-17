@@ -1,1 +1,1 @@
-053827	2026-05-17T16:40:41	test(core): align naming with spec
+053828	2026-05-17T16:52:36	style(cli): avoid double close
