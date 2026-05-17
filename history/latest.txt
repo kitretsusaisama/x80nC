@@ -1,1 +1,1 @@
-053807	2026-05-17T14:41:00	fix(config): stabilise ordering of results
+053808	2026-05-17T14:50:34	test(store): batch writes before flush
