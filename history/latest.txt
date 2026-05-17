@@ -1,1 +1,1 @@
-053799	2026-05-17T13:48:25	refactor(runtime): move constants to module
+053800	2026-05-17T13:51:22	perf(store): reduce allocation in hot loop
