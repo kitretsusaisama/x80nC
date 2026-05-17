@@ -1,1 +1,1 @@
-053804	2026-05-17T14:12:35	perf(core): add missing null check
+053805	2026-05-17T14:22:03	ci(api): fix incorrect default
