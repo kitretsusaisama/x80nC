@@ -1,1 +1,1 @@
-053828	2026-05-17T16:52:36	style(cli): avoid double close
+053829	2026-05-17T17:00:03	test(store): add schema version field
