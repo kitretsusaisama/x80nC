@@ -1,1 +1,1 @@
-053829	2026-05-17T17:00:03	test(store): add schema version field
+053830	2026-05-17T17:09:10	ci(docs): replace magic number with constant
