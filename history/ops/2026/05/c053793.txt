@@ -1,0 +1,3 @@
+2026-05-17T13:02:22 chore(api)
+chore(api): add missing null check
+synthetic commit 53793/60000

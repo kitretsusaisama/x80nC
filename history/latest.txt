@@ -1,1 +1,1 @@
-053792	2026-05-17T12:50:29	test(api): document migration steps
+053793	2026-05-17T13:02:22	chore(api): add missing null check
