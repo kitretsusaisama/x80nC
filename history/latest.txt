@@ -1,1 +1,1 @@
-053845	2026-05-17T18:49:25	test(cli): fix race in init order
+053846	2026-05-17T18:55:48	test(api): surface parse errors early
