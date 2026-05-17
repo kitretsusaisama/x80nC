@@ -1,1 +1,1 @@
-053849	2026-05-17T19:20:03	build(cli): fix off-by-one in pagination
+053850	2026-05-17T19:24:44	chore(docs): surface parse errors early
