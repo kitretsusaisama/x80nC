@@ -1,0 +1,3 @@
+2026-05-17T18:03:57 docs(build)
+docs(build): add guard for stale cursor
+synthetic commit 53838/60000
