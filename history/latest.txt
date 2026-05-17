@@ -1,1 +1,1 @@
-053838	2026-05-17T18:03:57	docs(build): add guard for stale cursor
+053839	2026-05-17T18:15:53	chore(config): align naming with spec
