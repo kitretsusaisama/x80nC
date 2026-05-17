@@ -1,1 +1,1 @@
-053797	2026-05-17T13:35:18	perf(cli): shorten critical section
+053798	2026-05-17T13:41:29	perf(runtime): add guard for stale cursor
