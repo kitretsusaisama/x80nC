@@ -1,0 +1,3 @@
+2026-05-17T17:22:30 feat(store)
+feat(store): add guard for stale cursor
+synthetic commit 53832/60000

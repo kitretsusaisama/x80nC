@@ -1,1 +1,1 @@
-053831	2026-05-17T17:16:13	style(config): cache resolved config
+053832	2026-05-17T17:22:30	feat(store): add guard for stale cursor
