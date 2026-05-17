@@ -1,1 +1,1 @@
-053816	2026-05-17T15:33:00	feat(core): avoid double close
+053817	2026-05-17T15:44:57	feat(deps): replace magic number with constant
