@@ -1,1 +1,1 @@
-053788	2026-05-17T12:22:41	ci(config): add missing null check
+053789	2026-05-17T12:29:26	chore(config): add compat shim
