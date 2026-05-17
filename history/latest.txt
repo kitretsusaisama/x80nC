@@ -1,1 +1,1 @@
-053784	2026-05-17T12:00:51	fix(runtime): add schema version field
+053785	2026-05-17T12:02:26	ci(deps): fix incorrect default
