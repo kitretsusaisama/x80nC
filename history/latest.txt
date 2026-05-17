@@ -1,1 +1,1 @@
-053779	2026-05-17T11:20:13	refactor(config): avoid double close
+053780	2026-05-17T11:28:48	ci(cli): harden path normalisation

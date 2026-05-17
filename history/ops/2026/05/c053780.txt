@@ -1,0 +1,3 @@
+2026-05-17T11:28:48 ci(cli)
+ci(cli): harden path normalisation
+synthetic commit 53780/60000
