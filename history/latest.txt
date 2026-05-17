@@ -1,1 +1,1 @@
-053850	2026-05-17T19:24:44	chore(docs): surface parse errors early
+053851	2026-05-17T19:28:24	fix(api): reduce allocation in hot loop
