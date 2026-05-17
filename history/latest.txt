@@ -1,1 +1,1 @@
-053796	2026-05-17T13:23:52	perf(store): drop deprecated option alias
+053797	2026-05-17T13:35:18	perf(cli): shorten critical section
