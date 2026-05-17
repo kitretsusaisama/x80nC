@@ -1,1 +1,1 @@
-053809	2026-05-17T14:59:52	style(ui): add retry backoff to client
+053810	2026-05-17T15:03:49	ci(config): fix incorrect default
