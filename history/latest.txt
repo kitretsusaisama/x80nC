@@ -1,1 +1,1 @@
-053830	2026-05-17T17:09:10	ci(docs): replace magic number with constant
+053831	2026-05-17T17:16:13	style(config): cache resolved config
