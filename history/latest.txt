@@ -1,1 +1,1 @@
-053835	2026-05-17T17:42:11	chore(config): split loader from parser
+053836	2026-05-17T17:49:19	refactor(config): drop deprecated option alias
