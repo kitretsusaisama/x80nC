@@ -1,1 +1,1 @@
-053839	2026-05-17T18:15:53	chore(config): align naming with spec
+053840	2026-05-17T18:19:43	test(runtime): harden path normalisation
