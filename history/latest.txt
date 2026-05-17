@@ -1,1 +1,1 @@
-053803	2026-05-17T14:10:41	build(build): reduce allocation in hot loop
+053804	2026-05-17T14:12:35	perf(core): add missing null check
