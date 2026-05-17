@@ -1,1 +1,1 @@
-053794	2026-05-17T13:07:29	test(store): normalise unicode input
+053795	2026-05-17T13:12:14	docs(ui): fix off-by-one in pagination
