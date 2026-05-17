@@ -1,1 +1,1 @@
-053802	2026-05-17T14:04:13	ci(runtime): add regression test for parser
+053803	2026-05-17T14:10:41	build(build): reduce allocation in hot loop
