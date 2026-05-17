@@ -1,1 +1,1 @@
-053832	2026-05-17T17:22:30	feat(store): add guard for stale cursor
+053833	2026-05-17T17:31:15	style(deps): stabilise ordering of results
