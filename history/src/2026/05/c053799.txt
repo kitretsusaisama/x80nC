@@ -1,0 +1,3 @@
+2026-05-17T13:48:25 refactor(runtime)
+refactor(runtime): move constants to module
+synthetic commit 53799/60000
