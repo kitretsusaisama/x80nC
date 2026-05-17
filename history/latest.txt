@@ -1,1 +1,1 @@
-053841	2026-05-17T18:20:54	chore(cli): fix incorrect default
+053842	2026-05-17T18:27:30	perf(deps): add structured log fields
