@@ -1,1 +1,1 @@
-053806	2026-05-17T14:33:30	test(cli): drop deprecated option alias
+053807	2026-05-17T14:41:00	fix(config): stabilise ordering of results
