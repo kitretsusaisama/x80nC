@@ -1,1 +1,1 @@
-053805	2026-05-17T14:22:03	ci(api): fix incorrect default
+053806	2026-05-17T14:33:30	test(cli): drop deprecated option alias
