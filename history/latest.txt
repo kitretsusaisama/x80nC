@@ -1,1 +1,1 @@
-053825	2026-05-17T16:18:19	refactor(ui): document error codes
+053826	2026-05-17T16:29:22	test(ui): guard against empty payload
