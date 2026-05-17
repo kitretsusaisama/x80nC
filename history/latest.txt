@@ -1,1 +1,1 @@
-053826	2026-05-17T16:29:22	test(ui): guard against empty payload
+053827	2026-05-17T16:40:41	test(core): align naming with spec
