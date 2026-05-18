@@ -1,1 +1,1 @@
-053854	2026-05-18T17:55:37	ci(ui): remove dead branch
+053855	2026-05-18T19:05:48	feat(core): drop deprecated option alias
