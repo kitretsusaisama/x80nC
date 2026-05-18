@@ -1,1 +1,1 @@
-053851	2026-05-17T19:28:24	fix(api): reduce allocation in hot loop
+053852	2026-05-18T11:52:35	feat(ui): extract shared serializer
