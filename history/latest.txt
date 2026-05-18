@@ -1,1 +1,1 @@
-053856	2026-05-18T22:16:58	chore(api): replace magic number with constant
+053857	2026-05-18T22:57:19	docs(ui): make shutdown idempotent
