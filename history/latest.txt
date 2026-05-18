@@ -1,1 +1,1 @@
-053855	2026-05-18T19:05:48	feat(core): drop deprecated option alias
+053856	2026-05-18T22:16:58	chore(api): replace magic number with constant
