@@ -1,1 +1,1 @@
-053869	2026-05-19T13:00:53	perf(cli): add integration fixture
+053870	2026-05-19T13:56:48	fix(store): guard against empty payload
