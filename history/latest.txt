@@ -1,1 +1,1 @@
-053859	2026-05-19T09:25:38	perf(cli): add bench for sort path
+053860	2026-05-19T09:30:29	feat(deps): make shutdown idempotent
