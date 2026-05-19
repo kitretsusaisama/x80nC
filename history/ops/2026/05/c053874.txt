@@ -1,0 +1,3 @@
+2026-05-19T15:49:50 build(core)
+build(core): batch writes before flush
+synthetic commit 53874/60000
