@@ -1,1 +1,1 @@
-053865	2026-05-19T11:35:09	chore(ui): remove dead branch
+053866	2026-05-19T12:16:35	perf(core): bound queue growth
