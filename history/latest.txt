@@ -1,1 +1,1 @@
-053868	2026-05-19T12:41:56	refactor(deps): shorten critical section
+053869	2026-05-19T13:00:53	perf(cli): add integration fixture
