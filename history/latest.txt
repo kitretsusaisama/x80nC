@@ -1,1 +1,1 @@
-053884	2026-05-19T20:38:16	refactor(cli): normalise unicode input
+053885	2026-05-19T21:20:40	docs(runtime): surface parse errors early
