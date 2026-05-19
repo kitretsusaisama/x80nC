@@ -1,1 +1,1 @@
-053860	2026-05-19T09:30:29	feat(deps): make shutdown idempotent
+053861	2026-05-19T09:49:23	docs(store): fix race in init order
