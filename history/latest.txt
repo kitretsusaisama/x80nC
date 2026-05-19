@@ -1,1 +1,1 @@
-053880	2026-05-19T18:41:53	build(core): reduce allocation in hot loop
+053881	2026-05-19T19:33:13	style(cli): bound queue growth
