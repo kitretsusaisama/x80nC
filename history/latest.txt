@@ -1,1 +1,1 @@
-053881	2026-05-19T19:33:13	style(cli): bound queue growth
+053882	2026-05-19T20:19:46	refactor(docs): move constants to module
