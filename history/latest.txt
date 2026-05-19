@@ -1,1 +1,1 @@
-053883	2026-05-19T20:35:02	refactor(ui): remove dead branch
+053884	2026-05-19T20:38:16	refactor(cli): normalise unicode input
