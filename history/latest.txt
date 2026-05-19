@@ -1,1 +1,1 @@
-053874	2026-05-19T15:49:50	build(core): batch writes before flush
+053875	2026-05-19T16:35:28	refactor(docs): split loader from parser
