@@ -1,1 +1,1 @@
-053858	2026-05-19T09:09:54	ci(core): replace magic number with constant
+053859	2026-05-19T09:25:38	perf(cli): add bench for sort path
