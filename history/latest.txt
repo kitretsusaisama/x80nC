@@ -1,1 +1,1 @@
-053861	2026-05-19T09:49:23	docs(store): fix race in init order
+053862	2026-05-19T10:27:07	test(core): add integration fixture
