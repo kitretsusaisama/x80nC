@@ -1,1 +1,1 @@
-053877	2026-05-19T17:38:42	feat(store): replace magic number with constant
+053878	2026-05-19T18:01:59	ci(deps): shorten critical section
