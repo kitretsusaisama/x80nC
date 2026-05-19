@@ -1,1 +1,1 @@
-053863	2026-05-19T10:59:11	build(runtime): add bench for sort path
+053864	2026-05-19T11:11:46	style(store): add integration fixture
