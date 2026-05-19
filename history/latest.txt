@@ -1,1 +1,1 @@
-053882	2026-05-19T20:19:46	refactor(docs): move constants to module
+053883	2026-05-19T20:35:02	refactor(ui): remove dead branch
