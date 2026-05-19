@@ -1,1 +1,1 @@
-053876	2026-05-19T16:54:03	ci(docs): verify checksum before write
+053877	2026-05-19T17:38:42	feat(store): replace magic number with constant
