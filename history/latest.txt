@@ -1,1 +1,1 @@
-053895	2026-05-20T17:01:42	build(deps): replace magic number with constant
+053896	2026-05-20T17:02:27	chore(build): add guard for stale cursor
