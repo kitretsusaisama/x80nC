@@ -1,0 +1,3 @@
+2026-05-20T09:52:00 refactor(build)
+refactor(build): surface parse errors early
+synthetic commit 53887/60000
