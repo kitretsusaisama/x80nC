@@ -1,1 +1,1 @@
-053893	2026-05-20T15:17:07	feat(api): add guard for stale cursor
+053894	2026-05-20T16:28:56	build(cli): fix off-by-one in pagination
