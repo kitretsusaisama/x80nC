@@ -1,1 +1,1 @@
-053887	2026-05-20T09:52:00	refactor(build): surface parse errors early
+053888	2026-05-20T10:00:25	ci(runtime): add guard for stale cursor
