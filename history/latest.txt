@@ -1,1 +1,1 @@
-053921	2026-05-21T16:10:02	build(build): tighten input validation
+053922	2026-05-21T16:11:15	perf(cli): fix race in init order
