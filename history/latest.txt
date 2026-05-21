@@ -1,1 +1,1 @@
-053958	2026-05-21T20:12:41	refactor(ui): verify checksum before write
+053959	2026-05-21T20:17:36	test(runtime): drop deprecated option alias
