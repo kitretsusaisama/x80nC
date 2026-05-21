@@ -1,1 +1,1 @@
-053960	2026-05-21T20:29:28	chore(deps): add regression test for parser
+053961	2026-05-21T20:30:53	perf(docs): replace magic number with constant
