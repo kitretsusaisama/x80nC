@@ -1,1 +1,1 @@
-053951	2026-05-21T19:40:28	docs(docs): harden path normalisation
+053952	2026-05-21T19:42:03	build(cli): add regression test for parser
