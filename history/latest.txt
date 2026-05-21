@@ -1,1 +1,1 @@
-053963	2026-05-21T20:41:03	refactor(build): pin dependency range
+053964	2026-05-21T20:51:58	perf(deps): add bench for sort path
