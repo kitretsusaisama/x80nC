@@ -1,1 +1,1 @@
-053973	2026-05-21T21:50:33	chore(ui): document error codes
+053974	2026-05-21T21:58:03	ci(docs): batch writes before flush
