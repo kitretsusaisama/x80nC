@@ -1,1 +1,1 @@
-053923	2026-05-21T16:13:54	chore(deps): add retry backoff to client
+053924	2026-05-21T16:23:51	refactor(deps): tighten input validation
