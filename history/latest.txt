@@ -1,1 +1,1 @@
-053925	2026-05-21T16:36:26	refactor(build): split loader from parser
+053926	2026-05-21T16:46:06	perf(core): align naming with spec
