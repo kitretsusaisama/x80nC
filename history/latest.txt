@@ -1,1 +1,1 @@
-053915	2026-05-21T15:29:44	fix(ui): add retry backoff to client
+053916	2026-05-21T15:33:58	feat(ui): bound queue growth
