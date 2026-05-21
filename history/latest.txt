@@ -1,1 +1,1 @@
-053905	2026-05-21T14:17:53	feat(core): fix race in init order
+053906	2026-05-21T14:23:04	test(api): make shutdown idempotent
