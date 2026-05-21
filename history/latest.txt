@@ -1,1 +1,1 @@
-053899	2026-05-21T13:21:22	fix(api): document error codes
+053900	2026-05-21T13:27:47	style(core): batch writes before flush
