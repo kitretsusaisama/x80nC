@@ -1,1 +1,1 @@
-053922	2026-05-21T16:11:15	perf(cli): fix race in init order
+053923	2026-05-21T16:13:54	chore(deps): add retry backoff to client
