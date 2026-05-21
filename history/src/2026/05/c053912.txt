@@ -1,0 +1,3 @@
+2026-05-21T15:09:56 fix(ui)
+fix(ui): add timeout to outbound call
+synthetic commit 53912/60000

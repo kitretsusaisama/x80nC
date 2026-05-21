@@ -1,1 +1,1 @@
-053911	2026-05-21T15:07:12	ci(cli): avoid double close
+053912	2026-05-21T15:09:56	fix(ui): add timeout to outbound call
