@@ -1,1 +1,1 @@
-053955	2026-05-21T20:02:56	fix(core): add schema version field
+053956	2026-05-21T20:06:55	feat(runtime): pin dependency range
