@@ -1,1 +1,1 @@
-053954	2026-05-21T19:56:39	fix(core): reduce allocation in hot loop
+053955	2026-05-21T20:02:56	fix(core): add schema version field
