@@ -1,1 +1,1 @@
-053941	2026-05-21T18:23:34	refactor(cli): add missing null check
+053942	2026-05-21T18:33:18	perf(config): add bench for sort path
