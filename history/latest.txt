@@ -1,1 +1,1 @@
-053934	2026-05-21T17:45:59	style(build): add compat shim
+053935	2026-05-21T17:57:38	build(runtime): fix off-by-one in pagination
