@@ -1,1 +1,1 @@
-053946	2026-05-21T18:58:33	test(cli): stabilise ordering of results
+053947	2026-05-21T19:03:42	refactor(deps): batch writes before flush
