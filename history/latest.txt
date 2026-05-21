@@ -1,1 +1,1 @@
-053903	2026-05-21T14:00:58	style(ui): add integration fixture
+053904	2026-05-21T14:08:13	ci(runtime): add guard for stale cursor
