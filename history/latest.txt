@@ -1,1 +1,1 @@
-053953	2026-05-21T19:48:47	ci(build): tighten input validation
+053954	2026-05-21T19:56:39	fix(core): reduce allocation in hot loop
