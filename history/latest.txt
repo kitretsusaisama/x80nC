@@ -1,1 +1,1 @@
-053912	2026-05-21T15:09:56	fix(ui): add timeout to outbound call
+053913	2026-05-21T15:15:25	refactor(cli): document error codes
