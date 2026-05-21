@@ -1,1 +1,1 @@
-053942	2026-05-21T18:33:18	perf(config): add bench for sort path
+053943	2026-05-21T18:42:29	feat(config): add compat shim
