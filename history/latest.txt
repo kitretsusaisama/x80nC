@@ -1,1 +1,1 @@
-053962	2026-05-21T20:35:48	feat(config): remove dead branch
+053963	2026-05-21T20:41:03	refactor(build): pin dependency range
