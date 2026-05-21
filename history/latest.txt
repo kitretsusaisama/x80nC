@@ -1,1 +1,1 @@
-053975	2026-05-21T22:01:00	test(docs): batch writes before flush
+053976	2026-05-21T22:01:49	refactor(build): extract shared serializer
