@@ -1,0 +1,3 @@
+2026-05-21T16:58:40 test(cli)
+test(cli): harden path normalisation
+synthetic commit 53927/60000

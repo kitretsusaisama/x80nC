@@ -1,1 +1,1 @@
-053926	2026-05-21T16:46:06	perf(core): align naming with spec
+053927	2026-05-21T16:58:40	test(cli): harden path normalisation
