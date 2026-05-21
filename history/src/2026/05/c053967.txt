@@ -1,0 +1,3 @@
+2026-05-21T21:14:04 perf(core)
+perf(core): replace magic number with constant
+synthetic commit 53967/60000
