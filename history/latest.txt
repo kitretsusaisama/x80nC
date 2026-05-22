@@ -1,1 +1,1 @@
-053978	2026-05-22T14:18:41	perf(runtime): add retry backoff to client
+053979	2026-05-22T14:30:38	chore(ui): replace magic number with constant
