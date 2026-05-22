@@ -1,0 +1,3 @@
+2026-05-22T16:42:59 refactor(config)
+refactor(config): verify checksum before write
+synthetic commit 53980/60000
