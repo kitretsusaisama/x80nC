@@ -1,1 +1,1 @@
-053977	2026-05-22T13:16:19	refactor(build): drop deprecated option alias
+053978	2026-05-22T14:18:41	perf(runtime): add retry backoff to client
