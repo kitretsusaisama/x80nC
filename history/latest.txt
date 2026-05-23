@@ -1,1 +1,1 @@
-053985	2026-05-23T11:03:48	style(deps): extract shared serializer
+053986	2026-05-23T11:27:39	refactor(ui): extract shared serializer
