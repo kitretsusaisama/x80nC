@@ -1,1 +1,1 @@
-053994	2026-05-23T13:15:12	feat(core): add timeout to outbound call
+053995	2026-05-23T13:23:05	fix(deps): extract shared serializer
