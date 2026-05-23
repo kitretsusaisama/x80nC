@@ -1,1 +1,1 @@
-053982	2026-05-22T21:26:01	style(core): document migration steps
+053983	2026-05-23T10:47:56	build(ui): collapse duplicate helpers
