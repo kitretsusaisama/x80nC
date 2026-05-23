@@ -1,1 +1,1 @@
-054009	2026-05-23T18:10:22	chore(cli): collapse duplicate helpers
+054010	2026-05-23T18:23:33	refactor(deps): add structured log fields
