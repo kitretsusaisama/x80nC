@@ -1,1 +1,1 @@
-053989	2026-05-23T12:00:15	refactor(api): add regression test for parser
+053990	2026-05-23T12:07:42	feat(core): split loader from parser
