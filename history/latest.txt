@@ -1,1 +1,1 @@
-054002	2026-05-23T15:26:01	perf(cli): reduce allocation in hot loop
+054003	2026-05-23T15:36:24	ci(docs): cache resolved config
