@@ -1,1 +1,1 @@
-054000	2026-05-23T14:36:58	ci(docs): guard against empty payload
+054001	2026-05-23T14:52:20	feat(build): replace magic number with constant
