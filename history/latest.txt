@@ -1,1 +1,1 @@
-053999	2026-05-23T14:33:12	chore(ui): document error codes
+054000	2026-05-23T14:36:58	ci(docs): guard against empty payload
