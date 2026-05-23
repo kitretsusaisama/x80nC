@@ -1,1 +1,1 @@
-053984	2026-05-23T10:52:59	perf(deps): bound queue growth
+053985	2026-05-23T11:03:48	style(deps): extract shared serializer
