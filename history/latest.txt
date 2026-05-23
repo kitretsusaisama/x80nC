@@ -1,1 +1,1 @@
-053991	2026-05-23T12:37:02	refactor(deps): shorten critical section
+053992	2026-05-23T12:48:35	build(api): add retry backoff to client
