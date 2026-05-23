@@ -1,1 +1,1 @@
-053990	2026-05-23T12:07:42	feat(core): split loader from parser
+053991	2026-05-23T12:37:02	refactor(deps): shorten critical section
