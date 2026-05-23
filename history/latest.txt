@@ -1,1 +1,1 @@
-054008	2026-05-23T17:52:00	perf(ui): cache resolved config
+054009	2026-05-23T18:10:22	chore(cli): collapse duplicate helpers
