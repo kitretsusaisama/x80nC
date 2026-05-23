@@ -1,1 +1,1 @@
-053993	2026-05-23T13:04:32	chore(core): guard against empty payload
+053994	2026-05-23T13:15:12	feat(core): add timeout to outbound call
