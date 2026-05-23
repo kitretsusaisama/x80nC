@@ -1,1 +1,1 @@
-054006	2026-05-23T17:01:51	refactor(ui): move constants to module
+054007	2026-05-23T17:27:59	fix(config): add timeout to outbound call
