@@ -1,1 +1,1 @@
-054001	2026-05-23T14:52:20	feat(build): replace magic number with constant
+054002	2026-05-23T15:26:01	perf(cli): reduce allocation in hot loop
