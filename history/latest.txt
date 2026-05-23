@@ -1,1 +1,1 @@
-054003	2026-05-23T15:36:24	ci(docs): cache resolved config
+054004	2026-05-23T15:56:58	test(ui): move constants to module

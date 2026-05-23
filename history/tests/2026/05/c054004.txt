@@ -1,0 +1,3 @@
+2026-05-23T15:56:58 test(ui)
+test(ui): move constants to module
+synthetic commit 54004/60000
