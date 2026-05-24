@@ -1,1 +1,1 @@
-054086	2026-05-24T19:20:07	refactor(config): cache resolved config
+054087	2026-05-24T19:24:05	feat(build): extract shared serializer
