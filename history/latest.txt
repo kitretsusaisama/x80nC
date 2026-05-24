@@ -1,1 +1,1 @@
-054041	2026-05-24T14:13:27	test(runtime): stabilise ordering of results
+054042	2026-05-24T14:25:00	perf(deps): reduce allocation in hot loop
