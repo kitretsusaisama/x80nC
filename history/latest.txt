@@ -1,1 +1,1 @@
-054067	2026-05-24T17:05:55	perf(build): add schema version field
+054068	2026-05-24T17:17:12	refactor(store): add compat shim
