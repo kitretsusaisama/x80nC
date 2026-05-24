@@ -1,1 +1,1 @@
-054039	2026-05-24T14:07:05	build(runtime): add compat shim
+054040	2026-05-24T14:09:18	refactor(core): align naming with spec
