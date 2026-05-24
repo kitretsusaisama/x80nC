@@ -1,1 +1,1 @@
-054048	2026-05-24T15:09:26	feat(core): move constants to module
+054049	2026-05-24T15:19:58	fix(store): stabilise ordering of results
