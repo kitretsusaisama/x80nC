@@ -1,1 +1,1 @@
-054052	2026-05-24T15:49:11	docs(cli): replace magic number with constant
+054053	2026-05-24T15:54:33	build(ui): align naming with spec
