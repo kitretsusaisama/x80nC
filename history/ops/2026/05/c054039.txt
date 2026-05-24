@@ -1,0 +1,3 @@
+2026-05-24T14:07:05 build(runtime)
+build(runtime): add compat shim
+synthetic commit 54039/60000

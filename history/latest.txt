@@ -1,1 +1,1 @@
-054038	2026-05-24T13:55:04	ci(build): shorten critical section
+054039	2026-05-24T14:07:05	build(runtime): add compat shim
