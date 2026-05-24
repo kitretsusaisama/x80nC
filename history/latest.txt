@@ -1,1 +1,1 @@
-054084	2026-05-24T18:55:25	style(cli): add regression test for parser
+054085	2026-05-24T19:07:58	refactor(core): replace magic number with constant
