@@ -1,1 +1,1 @@
-054023	2026-05-24T12:24:08	style(core): move constants to module
+054024	2026-05-24T12:35:56	refactor(store): add schema version field
