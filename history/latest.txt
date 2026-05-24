@@ -1,1 +1,1 @@
-054065	2026-05-24T16:51:58	chore(build): cache resolved config
+054066	2026-05-24T16:59:32	docs(ui): guard against empty payload
