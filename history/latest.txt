@@ -1,1 +1,1 @@
-054015	2026-05-23T19:46:01	docs(docs): add bench for sort path
+054016	2026-05-24T11:36:04	test(deps): verify checksum before write
