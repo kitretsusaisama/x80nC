@@ -1,1 +1,1 @@
-054058	2026-05-24T16:19:50	chore(cli): cache resolved config
+054059	2026-05-24T16:21:08	feat(runtime): add compat shim
