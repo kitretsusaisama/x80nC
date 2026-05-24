@@ -1,1 +1,1 @@
-054066	2026-05-24T16:59:32	docs(ui): guard against empty payload
+054067	2026-05-24T17:05:55	perf(build): add schema version field
