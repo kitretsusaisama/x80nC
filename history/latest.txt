@@ -1,1 +1,1 @@
-054031	2026-05-24T13:10:42	perf(cli): shorten critical section
+054032	2026-05-24T13:16:36	style(core): extract shared serializer
