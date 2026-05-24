@@ -1,1 +1,1 @@
-054032	2026-05-24T13:16:36	style(core): extract shared serializer
+054033	2026-05-24T13:27:13	docs(runtime): move constants to module
