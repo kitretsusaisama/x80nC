@@ -1,1 +1,1 @@
-054020	2026-05-24T12:09:11	perf(core): add structured log fields
+054021	2026-05-24T12:15:18	feat(deps): bound queue growth
