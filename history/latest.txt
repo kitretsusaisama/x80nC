@@ -1,1 +1,1 @@
-054055	2026-05-24T16:04:18	fix(runtime): extract shared serializer
+054056	2026-05-24T16:08:41	perf(api): surface parse errors early
