@@ -1,1 +1,1 @@
-054064	2026-05-24T16:47:35	refactor(config): tighten input validation
+054065	2026-05-24T16:51:58	chore(build): cache resolved config
