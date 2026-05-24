@@ -1,1 +1,1 @@
-054087	2026-05-24T19:24:05	feat(build): extract shared serializer
+054088	2026-05-24T19:26:16	refactor(core): add structured log fields
