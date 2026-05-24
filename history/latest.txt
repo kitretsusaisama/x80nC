@@ -1,1 +1,1 @@
-054051	2026-05-24T15:39:54	refactor(config): add compat shim
+054052	2026-05-24T15:49:11	docs(cli): replace magic number with constant
