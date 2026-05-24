@@ -1,1 +1,1 @@
-054037	2026-05-24T13:52:25	build(deps): bound queue growth
+054038	2026-05-24T13:55:04	ci(build): shorten critical section
