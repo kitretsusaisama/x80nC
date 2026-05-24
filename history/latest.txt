@@ -1,1 +1,1 @@
-054080	2026-05-24T18:30:48	test(store): batch writes before flush
+054081	2026-05-24T18:37:48	style(store): fix off-by-one in pagination
