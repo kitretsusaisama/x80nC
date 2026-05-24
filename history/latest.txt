@@ -1,1 +1,1 @@
-054030	2026-05-24T13:08:50	test(store): verify checksum before write
+054031	2026-05-24T13:10:42	perf(cli): shorten critical section

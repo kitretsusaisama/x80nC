@@ -1,0 +1,3 @@
+2026-05-24T13:10:42 perf(cli)
+perf(cli): shorten critical section
+synthetic commit 54031/60000
