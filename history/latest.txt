@@ -1,1 +1,1 @@
-054029	2026-05-24T13:07:04	chore(core): remove dead branch
+054030	2026-05-24T13:08:50	test(store): verify checksum before write
