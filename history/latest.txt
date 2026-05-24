@@ -1,1 +1,1 @@
-054074	2026-05-24T17:55:15	fix(config): add timeout to outbound call
+054075	2026-05-24T17:57:51	docs(store): batch writes before flush
