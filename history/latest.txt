@@ -1,1 +1,1 @@
-054075	2026-05-24T17:57:51	docs(store): batch writes before flush
+054076	2026-05-24T18:00:30	perf(config): align naming with spec
