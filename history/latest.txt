@@ -1,1 +1,1 @@
-054056	2026-05-24T16:08:41	perf(api): surface parse errors early
+054057	2026-05-24T16:12:41	perf(store): fix off-by-one in pagination
