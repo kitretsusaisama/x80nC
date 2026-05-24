@@ -1,1 +1,1 @@
-054040	2026-05-24T14:09:18	refactor(core): align naming with spec
+054041	2026-05-24T14:13:27	test(runtime): stabilise ordering of results
