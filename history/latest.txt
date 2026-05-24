@@ -1,1 +1,1 @@
-054021	2026-05-24T12:15:18	feat(deps): bound queue growth
+054022	2026-05-24T12:16:36	test(cli): extract shared serializer
