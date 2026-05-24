@@ -1,1 +1,1 @@
-054071	2026-05-24T17:35:26	build(runtime): harden path normalisation
+054072	2026-05-24T17:47:40	ci(cli): reduce allocation in hot loop
