@@ -1,1 +1,1 @@
-054022	2026-05-24T12:16:36	test(cli): extract shared serializer
+054023	2026-05-24T12:24:08	style(core): move constants to module
