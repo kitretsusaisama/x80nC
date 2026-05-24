@@ -1,1 +1,1 @@
-054044	2026-05-24T14:45:12	test(docs): surface parse errors early
+054045	2026-05-24T14:48:48	perf(core): add compat shim
