@@ -1,1 +1,1 @@
-054083	2026-05-24T18:49:57	ci(deps): harden path normalisation
+054084	2026-05-24T18:55:25	style(cli): add regression test for parser
