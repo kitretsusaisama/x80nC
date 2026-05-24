@@ -1,1 +1,1 @@
-054054	2026-05-24T15:59:03	build(ui): collapse duplicate helpers
+054055	2026-05-24T16:04:18	fix(runtime): extract shared serializer
