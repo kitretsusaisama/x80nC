@@ -1,1 +1,1 @@
-054027	2026-05-24T13:00:52	perf(config): normalise unicode input
+054028	2026-05-24T13:03:15	perf(deps): make shutdown idempotent
