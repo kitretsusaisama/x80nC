@@ -1,0 +1,3 @@
+2026-05-24T17:55:15 fix(config)
+fix(config): add timeout to outbound call
+synthetic commit 54074/60000
