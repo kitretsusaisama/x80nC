@@ -1,1 +1,1 @@
-054077	2026-05-24T18:12:05	style(deps): cache resolved config
+054078	2026-05-24T18:14:10	build(ui): add schema version field
