@@ -1,1 +1,1 @@
-054097	2026-05-25T11:55:40	ci(store): tighten input validation
+054098	2026-05-25T12:28:18	chore(docs): batch writes before flush
