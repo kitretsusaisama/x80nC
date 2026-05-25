@@ -1,1 +1,1 @@
-054109	2026-05-25T15:51:37	style(deps): add schema version field
+054110	2026-05-25T16:24:08	perf(cli): add compat shim
