@@ -1,1 +1,1 @@
-054103	2026-05-25T13:37:56	perf(deps): shorten critical section
+054104	2026-05-25T13:56:10	style(core): add compat shim
