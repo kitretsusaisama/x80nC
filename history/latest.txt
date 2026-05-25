@@ -1,1 +1,1 @@
-054114	2026-05-25T17:07:58	style(docs): align naming with spec
+054115	2026-05-25T17:12:04	chore(api): add schema version field
