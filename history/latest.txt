@@ -1,1 +1,1 @@
-054089	2026-05-24T19:30:42	style(api): add regression test for parser
+054090	2026-05-25T10:25:38	feat(core): drop deprecated option alias
