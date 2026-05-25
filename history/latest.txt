@@ -1,1 +1,1 @@
-054115	2026-05-25T17:12:04	chore(api): add schema version field
+054116	2026-05-25T17:28:41	docs(runtime): fix race in init order
