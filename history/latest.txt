@@ -1,1 +1,1 @@
-054091	2026-05-25T10:40:44	test(api): reduce allocation in hot loop
+054092	2026-05-25T10:49:08	ci(core): collapse duplicate helpers
