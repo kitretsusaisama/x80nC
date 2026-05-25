@@ -1,1 +1,1 @@
-054117	2026-05-25T17:58:40	refactor(api): split loader from parser
+054118	2026-05-25T18:27:52	docs(api): simplify state machine
