@@ -1,1 +1,1 @@
-054090	2026-05-25T10:25:38	feat(core): drop deprecated option alias
+054091	2026-05-25T10:40:44	test(api): reduce allocation in hot loop
