@@ -1,1 +1,1 @@
-054105	2026-05-25T14:25:50	fix(core): add schema version field
+054106	2026-05-25T14:48:38	ci(ui): fix off-by-one in pagination
