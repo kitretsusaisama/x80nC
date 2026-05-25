@@ -1,1 +1,1 @@
-054119	2026-05-25T18:32:45	fix(cli): document migration steps
+054120	2026-05-25T18:48:48	feat(cli): fix incorrect default
