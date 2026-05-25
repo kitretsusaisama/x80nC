@@ -1,1 +1,1 @@
-054094	2026-05-25T11:27:23	docs(docs): harden path normalisation
+054095	2026-05-25T11:34:43	test(ui): add missing null check
