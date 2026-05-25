@@ -1,1 +1,1 @@
-054110	2026-05-25T16:24:08	perf(cli): add compat shim
+054111	2026-05-25T16:41:21	style(core): extract shared serializer
