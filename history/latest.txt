@@ -1,1 +1,1 @@
-054106	2026-05-25T14:48:38	ci(ui): fix off-by-one in pagination
+054107	2026-05-25T15:05:07	ci(build): normalise unicode input
