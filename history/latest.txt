@@ -1,1 +1,1 @@
-054100	2026-05-25T12:59:35	chore(build): align naming with spec
+054101	2026-05-25T13:03:36	refactor(build): fix incorrect default
