@@ -1,1 +1,1 @@
-054129	2026-05-26T15:03:57	feat(docs): replace magic number with constant
+054130	2026-05-26T15:04:42	style(build): make shutdown idempotent
