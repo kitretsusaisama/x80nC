@@ -1,1 +1,1 @@
-054142	2026-05-26T19:11:45	test(store): add timeout to outbound call
+054143	2026-05-26T19:46:10	style(cli): verify checksum before write
