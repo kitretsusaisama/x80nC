@@ -1,1 +1,1 @@
-054149	2026-05-26T22:17:46	ci(api): add integration fixture
+054150	2026-05-26T22:30:17	feat(api): add structured log fields
