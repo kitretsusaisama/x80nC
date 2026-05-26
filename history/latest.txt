@@ -1,1 +1,1 @@
-054123	2026-05-26T12:20:41	build(api): tighten input validation
+054124	2026-05-26T12:56:58	style(deps): bound queue growth
