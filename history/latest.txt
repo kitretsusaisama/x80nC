@@ -1,1 +1,1 @@
-054143	2026-05-26T19:46:10	style(cli): verify checksum before write
+054144	2026-05-26T20:08:36	perf(ui): replace magic number with constant
