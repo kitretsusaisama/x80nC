@@ -1,1 +1,1 @@
-054144	2026-05-26T20:08:36	perf(ui): replace magic number with constant
+054145	2026-05-26T20:38:44	ci(cli): guard against empty payload
