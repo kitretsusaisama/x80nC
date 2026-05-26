@@ -1,1 +1,1 @@
-054122	2026-05-26T11:50:39	build(config): bound queue growth
+054123	2026-05-26T12:20:41	build(api): tighten input validation
