@@ -1,1 +1,1 @@
-054128	2026-05-26T14:55:55	ci(build): surface parse errors early
+054129	2026-05-26T15:03:57	feat(docs): replace magic number with constant
