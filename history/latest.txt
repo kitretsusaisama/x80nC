@@ -1,1 +1,1 @@
-054138	2026-05-26T17:16:36	ci(store): normalise unicode input
+054139	2026-05-26T17:58:28	ci(cli): add integration fixture
