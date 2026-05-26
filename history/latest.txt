@@ -1,1 +1,1 @@
-054145	2026-05-26T20:38:44	ci(cli): guard against empty payload
+054146	2026-05-26T21:16:14	style(docs): stabilise ordering of results
