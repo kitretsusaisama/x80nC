@@ -1,1 +1,1 @@
-054126	2026-05-26T14:04:41	fix(store): add bench for sort path
+054127	2026-05-26T14:41:07	build(cli): harden path normalisation
