@@ -1,1 +1,1 @@
-054135	2026-05-26T16:40:25	ci(store): add guard for stale cursor
+054136	2026-05-26T17:07:23	build(config): extract shared serializer
