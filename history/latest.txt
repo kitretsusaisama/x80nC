@@ -1,1 +1,1 @@
-054151	2026-05-27T09:48:11	chore(core): align naming with spec
+054152	2026-05-27T11:29:36	refactor(ui): add schema version field
