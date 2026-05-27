@@ -1,0 +1,3 @@
+2026-05-27T18:07:18 test(runtime)
+test(runtime): guard against empty payload
+synthetic commit 54160/60000
