@@ -1,1 +1,1 @@
-054157	2026-05-27T15:08:36	docs(deps): move constants to module
+054158	2026-05-27T16:14:56	chore(deps): fix race in init order
