@@ -1,1 +1,1 @@
-054156	2026-05-27T14:04:20	fix(deps): align naming with spec
+054157	2026-05-27T15:08:36	docs(deps): move constants to module
