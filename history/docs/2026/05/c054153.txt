@@ -1,0 +1,3 @@
+2026-05-27T11:56:08 docs(cli)
+docs(cli): fix race in init order
+synthetic commit 54153/60000
