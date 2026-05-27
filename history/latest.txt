@@ -1,1 +1,1 @@
-054154	2026-05-27T12:18:13	test(build): add schema version field
+054155	2026-05-27T13:09:34	fix(docs): extract shared serializer
