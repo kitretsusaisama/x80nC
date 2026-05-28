@@ -1,1 +1,1 @@
-054178	2026-05-28T15:39:03	build(core): verify checksum before write
+054179	2026-05-28T15:42:03	chore(config): add timeout to outbound call
