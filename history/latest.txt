@@ -1,1 +1,1 @@
-054169	2026-05-28T13:49:24	chore(build): move constants to module
+054170	2026-05-28T13:50:09	test(deps): extract shared serializer
