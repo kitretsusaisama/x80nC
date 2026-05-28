@@ -1,1 +1,1 @@
-054170	2026-05-28T13:50:09	test(deps): extract shared serializer
+054171	2026-05-28T14:08:29	build(store): tighten input validation
