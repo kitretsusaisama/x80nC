@@ -1,1 +1,1 @@
-054165	2026-05-28T12:50:38	refactor(api): drop deprecated option alias
+054166	2026-05-28T13:06:10	ci(ui): harden path normalisation
