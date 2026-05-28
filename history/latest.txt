@@ -1,1 +1,1 @@
-054171	2026-05-28T14:08:29	build(store): tighten input validation
+054172	2026-05-28T14:26:46	build(runtime): drop deprecated option alias
