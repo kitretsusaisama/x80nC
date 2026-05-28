@@ -1,1 +1,1 @@
-054179	2026-05-28T15:42:03	chore(config): add timeout to outbound call
+054180	2026-05-28T16:02:08	test(store): surface parse errors early
