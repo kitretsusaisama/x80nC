@@ -1,1 +1,1 @@
-054184	2026-05-28T17:03:49	chore(api): pin dependency range
+054185	2026-05-28T17:23:58	ci(store): add regression test for parser
