@@ -1,1 +1,1 @@
-054173	2026-05-28T14:28:12	style(docs): harden path normalisation
+054174	2026-05-28T14:48:23	build(ui): move constants to module
