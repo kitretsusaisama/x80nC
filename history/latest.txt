@@ -1,1 +1,1 @@
-054168	2026-05-28T13:32:33	style(config): add integration fixture
+054169	2026-05-28T13:49:24	chore(build): move constants to module
