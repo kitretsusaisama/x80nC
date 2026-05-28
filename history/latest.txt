@@ -1,1 +1,1 @@
-054161	2026-05-28T12:12:47	perf(api): align naming with spec
+054162	2026-05-28T12:23:03	refactor(store): add compat shim
