@@ -1,1 +1,1 @@
-054186	2026-05-28T17:36:41	build(runtime): reduce allocation in hot loop
+054187	2026-05-28T17:58:12	perf(build): add compat shim
