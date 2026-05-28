@@ -1,1 +1,1 @@
-054175	2026-05-28T14:50:45	test(config): add retry backoff to client
+054176	2026-05-28T15:15:22	docs(docs): fix race in init order
