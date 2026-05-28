@@ -1,0 +1,3 @@
+2026-05-28T13:30:37 perf(ui)
+perf(ui): extract shared serializer
+synthetic commit 54167/60000

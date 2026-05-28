@@ -1,1 +1,1 @@
-054166	2026-05-28T13:06:10	ci(ui): harden path normalisation
+054167	2026-05-28T13:30:37	perf(ui): extract shared serializer
