@@ -1,1 +1,1 @@
-054163	2026-05-28T12:30:19	ci(build): harden path normalisation
+054164	2026-05-28T12:35:29	ci(store): add integration fixture
