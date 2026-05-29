@@ -1,1 +1,1 @@
-054198	2026-05-29T13:22:13	chore(build): move constants to module
+054199	2026-05-29T13:24:39	refactor(core): avoid double close
