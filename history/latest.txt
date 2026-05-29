@@ -1,1 +1,1 @@
-054211	2026-05-29T16:00:07	docs(api): normalise unicode input
+054212	2026-05-29T16:00:52	perf(store): collapse duplicate helpers
