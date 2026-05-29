@@ -1,0 +1,3 @@
+2026-05-29T13:22:13 chore(build)
+chore(build): move constants to module
+synthetic commit 54198/60000

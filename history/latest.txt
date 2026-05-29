@@ -1,1 +1,1 @@
-054197	2026-05-29T13:02:58	build(core): reduce allocation in hot loop
+054198	2026-05-29T13:22:13	chore(build): move constants to module
