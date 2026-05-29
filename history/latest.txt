@@ -1,1 +1,1 @@
-054209	2026-05-29T15:21:22	chore(config): extract shared serializer
+054210	2026-05-29T15:37:35	fix(config): add bench for sort path
