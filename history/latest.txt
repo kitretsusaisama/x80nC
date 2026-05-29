@@ -1,1 +1,1 @@
-054214	2026-05-29T16:35:19	docs(deps): extract shared serializer
+054215	2026-05-29T16:36:08	style(deps): make shutdown idempotent
