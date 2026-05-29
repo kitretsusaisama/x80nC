@@ -1,1 +1,1 @@
-054200	2026-05-29T13:29:38	perf(config): fix incorrect default
+054201	2026-05-29T13:48:57	refactor(docs): verify checksum before write
