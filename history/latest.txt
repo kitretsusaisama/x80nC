@@ -1,1 +1,1 @@
-054208	2026-05-29T15:18:54	feat(runtime): document migration steps
+054209	2026-05-29T15:21:22	chore(config): extract shared serializer
