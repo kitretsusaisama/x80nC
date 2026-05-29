@@ -1,1 +1,1 @@
-054189	2026-05-29T11:27:53	ci(ui): bound queue growth
+054190	2026-05-29T11:38:14	style(runtime): reduce allocation in hot loop
