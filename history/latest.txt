@@ -1,1 +1,1 @@
-054199	2026-05-29T13:24:39	refactor(core): avoid double close
+054200	2026-05-29T13:29:38	perf(config): fix incorrect default
