@@ -1,1 +1,1 @@
-054192	2026-05-29T11:54:18	chore(ui): add missing null check
+054193	2026-05-29T12:02:21	style(runtime): guard against empty payload
