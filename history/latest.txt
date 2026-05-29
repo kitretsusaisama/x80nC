@@ -1,1 +1,1 @@
-054223	2026-05-29T18:29:39	test(build): remove dead branch
+054224	2026-05-29T18:48:45	chore(build): add schema version field
