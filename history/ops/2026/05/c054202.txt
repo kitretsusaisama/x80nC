@@ -1,0 +1,3 @@
+2026-05-29T13:58:04 build(runtime)
+build(runtime): collapse duplicate helpers
+synthetic commit 54202/60000
