@@ -1,1 +1,1 @@
-054215	2026-05-29T16:36:08	style(deps): make shutdown idempotent
+054216	2026-05-29T16:43:01	fix(core): normalise unicode input
