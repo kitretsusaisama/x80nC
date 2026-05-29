@@ -1,0 +1,3 @@
+2026-05-29T16:16:24 style(ui)
+style(ui): add schema version field
+synthetic commit 54213/60000

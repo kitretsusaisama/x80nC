@@ -1,1 +1,1 @@
-054212	2026-05-29T16:00:52	perf(store): collapse duplicate helpers
+054213	2026-05-29T16:16:24	style(ui): add schema version field
