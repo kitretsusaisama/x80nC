@@ -1,1 +1,1 @@
-054202	2026-05-29T13:58:04	build(runtime): collapse duplicate helpers
+054203	2026-05-29T14:12:24	refactor(deps): add guard for stale cursor
