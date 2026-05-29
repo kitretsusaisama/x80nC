@@ -1,1 +1,1 @@
-054213	2026-05-29T16:16:24	style(ui): add schema version field
+054214	2026-05-29T16:35:19	docs(deps): extract shared serializer
