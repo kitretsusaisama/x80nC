@@ -1,1 +1,1 @@
-054188	2026-05-29T11:05:37	perf(build): add retry backoff to client
+054189	2026-05-29T11:27:53	ci(ui): bound queue growth
