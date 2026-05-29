@@ -1,1 +1,1 @@
-054190	2026-05-29T11:38:14	style(runtime): reduce allocation in hot loop
+054191	2026-05-29T11:38:59	style(docs): add integration fixture
