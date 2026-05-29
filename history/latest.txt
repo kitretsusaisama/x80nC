@@ -1,1 +1,1 @@
-054220	2026-05-29T17:39:35	refactor(deps): add bench for sort path
+054221	2026-05-29T18:00:25	chore(store): extract shared serializer
