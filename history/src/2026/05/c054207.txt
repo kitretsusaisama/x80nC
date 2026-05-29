@@ -1,0 +1,3 @@
+2026-05-29T15:16:07 perf(runtime)
+perf(runtime): pin dependency range
+synthetic commit 54207/60000
