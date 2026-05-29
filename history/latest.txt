@@ -1,1 +1,1 @@
-054203	2026-05-29T14:12:24	refactor(deps): add guard for stale cursor
+054204	2026-05-29T14:19:40	perf(build): cache resolved config
