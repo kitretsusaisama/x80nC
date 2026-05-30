@@ -1,1 +1,1 @@
-054227	2026-05-30T13:37:40	style(runtime): fix race in init order
+054228	2026-05-30T16:34:25	style(ui): document error codes
