@@ -1,1 +1,1 @@
-054225	2026-05-30T09:38:37	refactor(api): add missing null check
+054226	2026-05-30T12:48:02	docs(core): pin dependency range
