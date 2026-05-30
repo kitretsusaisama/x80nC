@@ -1,1 +1,1 @@
-054229	2026-05-30T16:39:16	fix(docs): bound queue growth
+054230	2026-05-30T19:24:52	chore(runtime): add retry backoff to client
