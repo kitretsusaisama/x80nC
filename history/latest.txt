@@ -1,1 +1,1 @@
-054231	2026-05-31T09:48:38	perf(docs): fix incorrect default
+054232	2026-05-31T10:09:06	style(ui): add retry backoff to client
