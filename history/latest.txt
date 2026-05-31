@@ -1,1 +1,1 @@
-054251	2026-05-31T17:03:05	docs(store): document migration steps
+054252	2026-05-31T17:29:45	refactor(api): add schema version field
