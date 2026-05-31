@@ -1,1 +1,1 @@
-054244	2026-05-31T13:46:36	build(api): collapse duplicate helpers
+054245	2026-05-31T14:24:45	perf(core): reduce allocation in hot loop

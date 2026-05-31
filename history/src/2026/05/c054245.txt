@@ -1,0 +1,3 @@
+2026-05-31T14:24:45 perf(core)
+perf(core): reduce allocation in hot loop
+synthetic commit 54245/60000
