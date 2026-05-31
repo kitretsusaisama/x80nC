@@ -1,1 +1,1 @@
-054237	2026-05-31T11:46:52	chore(runtime): add missing null check
+054238	2026-05-31T12:09:32	feat(build): simplify state machine
