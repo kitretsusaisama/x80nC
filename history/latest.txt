@@ -1,1 +1,1 @@
-054258	2026-05-31T20:15:45	ci(store): add structured log fields
+054259	2026-05-31T20:53:05	build(core): move constants to module
