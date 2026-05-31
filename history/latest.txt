@@ -1,1 +1,1 @@
-054233	2026-05-31T10:21:13	refactor(docs): fix race in init order
+054234	2026-05-31T10:25:51	ci(ui): document error codes
