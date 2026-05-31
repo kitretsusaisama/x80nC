@@ -1,1 +1,1 @@
-054235	2026-05-31T11:04:36	style(cli): add schema version field
+054236	2026-05-31T11:36:12	refactor(ui): stabilise ordering of results
