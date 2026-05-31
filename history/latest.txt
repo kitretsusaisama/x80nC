@@ -1,1 +1,1 @@
-054246	2026-05-31T14:41:59	build(api): pin dependency range
+054247	2026-05-31T15:03:58	perf(docs): make shutdown idempotent
