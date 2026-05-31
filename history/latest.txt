@@ -1,1 +1,1 @@
-054249	2026-05-31T16:04:04	chore(ui): add schema version field
+054250	2026-05-31T16:41:57	test(deps): split loader from parser
