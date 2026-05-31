@@ -1,1 +1,1 @@
-054252	2026-05-31T17:29:45	refactor(api): add schema version field
+054253	2026-05-31T17:35:37	perf(ui): verify checksum before write
