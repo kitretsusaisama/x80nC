@@ -1,1 +1,1 @@
-054245	2026-05-31T14:24:45	perf(core): reduce allocation in hot loop
+054246	2026-05-31T14:41:59	build(api): pin dependency range
