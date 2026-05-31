@@ -1,1 +1,1 @@
-054248	2026-05-31T15:41:16	test(docs): tighten input validation
+054249	2026-05-31T16:04:04	chore(ui): add schema version field
