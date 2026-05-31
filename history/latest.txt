@@ -1,1 +1,1 @@
-054255	2026-05-31T18:32:32	feat(build): extract shared serializer
+054256	2026-05-31T19:19:09	style(runtime): shorten critical section
