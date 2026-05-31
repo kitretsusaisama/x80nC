@@ -1,1 +1,1 @@
-054236	2026-05-31T11:36:12	refactor(ui): stabilise ordering of results
+054237	2026-05-31T11:46:52	chore(runtime): add missing null check
