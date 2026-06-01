@@ -1,1 +1,1 @@
-054262	2026-06-01T15:35:27	feat(core): fix off-by-one in pagination
+054263	2026-06-01T17:24:57	fix(config): add schema version field
