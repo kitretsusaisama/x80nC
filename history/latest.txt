@@ -1,1 +1,1 @@
-054259	2026-05-31T20:53:05	build(core): move constants to module
+054260	2026-06-01T12:50:45	refactor(store): normalise unicode input
