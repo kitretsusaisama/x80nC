@@ -1,1 +1,1 @@
-054260	2026-06-01T12:50:45	refactor(store): normalise unicode input
+054261	2026-06-01T14:45:13	feat(runtime): normalise unicode input
