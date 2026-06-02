@@ -1,1 +1,1 @@
-054304	2026-06-02T15:37:18	build(build): add retry backoff to client
+054305	2026-06-02T15:45:51	refactor(config): bound queue growth
