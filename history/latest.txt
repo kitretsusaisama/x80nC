@@ -1,1 +1,1 @@
-054272	2026-06-02T11:50:38	ci(cli): extract shared serializer
+054273	2026-06-02T11:53:11	build(store): replace magic number with constant
