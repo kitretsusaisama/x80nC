@@ -1,1 +1,1 @@
-054314	2026-06-02T16:48:41	feat(runtime): simplify state machine
+054315	2026-06-02T16:56:45	fix(cli): pin dependency range
