@@ -1,1 +1,1 @@
-054306	2026-06-02T15:52:43	test(store): cache resolved config
+054307	2026-06-02T15:57:04	feat(store): batch writes before flush
