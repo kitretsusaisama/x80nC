@@ -1,1 +1,1 @@
-054291	2026-06-02T13:43:11	style(build): simplify state machine
+054292	2026-06-02T13:51:07	perf(store): add guard for stale cursor
