@@ -1,1 +1,1 @@
-054305	2026-06-02T15:45:51	refactor(config): bound queue growth
+054306	2026-06-02T15:52:43	test(store): cache resolved config
