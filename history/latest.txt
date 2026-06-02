@@ -1,1 +1,1 @@
-054320	2026-06-02T17:30:36	perf(ui): stabilise ordering of results
+054321	2026-06-02T17:37:32	perf(ui): shorten critical section
