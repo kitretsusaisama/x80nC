@@ -1,1 +1,1 @@
-054271	2026-06-02T11:42:03	build(ui): fix race in init order
+054272	2026-06-02T11:50:38	ci(cli): extract shared serializer
