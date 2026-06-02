@@ -1,1 +1,1 @@
-054301	2026-06-02T15:08:11	test(store): normalise unicode input
+054302	2026-06-02T15:19:32	build(deps): replace magic number with constant
