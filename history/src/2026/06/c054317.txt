@@ -1,0 +1,3 @@
+2026-06-02T17:07:38 feat(store)
+feat(store): add schema version field
+synthetic commit 54317/60000

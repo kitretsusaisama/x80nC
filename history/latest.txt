@@ -1,1 +1,1 @@
-054316	2026-06-02T16:58:37	fix(docs): guard against empty payload
+054317	2026-06-02T17:07:38	feat(store): add schema version field
