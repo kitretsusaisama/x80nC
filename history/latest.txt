@@ -1,1 +1,1 @@
-054287	2026-06-02T13:23:46	test(api): guard against empty payload
+054288	2026-06-02T13:28:11	ci(config): pin dependency range
