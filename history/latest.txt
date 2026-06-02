@@ -1,1 +1,1 @@
-054275	2026-06-02T12:05:30	style(runtime): add missing null check
+054276	2026-06-02T12:07:43	style(build): simplify state machine
