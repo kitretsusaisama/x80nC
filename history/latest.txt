@@ -1,1 +1,1 @@
-054328	2026-06-02T18:19:19	perf(ui): move constants to module
+054329	2026-06-02T18:27:48	chore(config): add structured log fields
