@@ -1,1 +1,1 @@
-054315	2026-06-02T16:56:45	fix(cli): pin dependency range
+054316	2026-06-02T16:58:37	fix(docs): guard against empty payload
