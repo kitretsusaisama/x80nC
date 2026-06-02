@@ -1,0 +1,3 @@
+2026-06-02T16:28:39 style(cli)
+style(cli): split loader from parser
+synthetic commit 54311/60000

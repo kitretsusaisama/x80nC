@@ -1,1 +1,1 @@
-054310	2026-06-02T16:24:10	feat(config): add compat shim
+054311	2026-06-02T16:28:39	style(cli): split loader from parser
