@@ -1,1 +1,1 @@
-054267	2026-06-02T11:04:02	docs(build): document error codes
+054268	2026-06-02T11:17:04	build(cli): split loader from parser
