@@ -1,1 +1,1 @@
-054311	2026-06-02T16:28:39	style(cli): split loader from parser
+054312	2026-06-02T16:39:09	style(cli): add structured log fields
