@@ -1,1 +1,1 @@
-054283	2026-06-02T12:52:30	ci(cli): pin dependency range
+054284	2026-06-02T12:56:31	refactor(deps): remove dead branch
