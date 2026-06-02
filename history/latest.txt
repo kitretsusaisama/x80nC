@@ -1,1 +1,1 @@
-054326	2026-06-02T18:08:22	refactor(deps): add guard for stale cursor
+054327	2026-06-02T18:12:50	refactor(store): harden path normalisation
