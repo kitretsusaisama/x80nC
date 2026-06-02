@@ -1,1 +1,1 @@
-054325	2026-06-02T18:04:50	build(cli): add structured log fields
+054326	2026-06-02T18:08:22	refactor(deps): add guard for stale cursor
