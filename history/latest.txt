@@ -1,1 +1,1 @@
-054331	2026-06-02T18:42:45	test(build): align naming with spec
+054332	2026-06-02T18:52:22	perf(config): bound queue growth
