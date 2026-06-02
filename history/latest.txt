@@ -1,1 +1,1 @@
-054324	2026-06-02T18:00:37	feat(store): add regression test for parser
+054325	2026-06-02T18:04:50	build(cli): add structured log fields
