@@ -1,1 +1,1 @@
-054303	2026-06-02T15:26:45	style(ui): document migration steps
+054304	2026-06-02T15:37:18	build(build): add retry backoff to client
