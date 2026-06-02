@@ -1,1 +1,1 @@
-054298	2026-06-02T14:43:56	fix(store): tighten input validation
+054299	2026-06-02T14:47:39	fix(store): fix race in init order
