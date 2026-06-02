@@ -1,1 +1,1 @@
-054284	2026-06-02T12:56:31	refactor(deps): remove dead branch
+054285	2026-06-02T13:09:35	fix(docs): add schema version field
