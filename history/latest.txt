@@ -1,1 +1,1 @@
-054313	2026-06-02T16:45:30	build(ui): add guard for stale cursor
+054314	2026-06-02T16:48:41	feat(runtime): simplify state machine
