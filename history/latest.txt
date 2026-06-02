@@ -1,1 +1,1 @@
-054327	2026-06-02T18:12:50	refactor(store): harden path normalisation
+054328	2026-06-02T18:19:19	perf(ui): move constants to module
