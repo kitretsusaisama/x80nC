@@ -1,1 +1,1 @@
-054278	2026-06-02T12:22:42	chore(deps): move constants to module
+054279	2026-06-02T12:32:56	style(store): fix incorrect default
