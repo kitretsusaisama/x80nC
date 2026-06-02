@@ -1,1 +1,1 @@
-054319	2026-06-02T17:21:36	refactor(store): normalise unicode input
+054320	2026-06-02T17:30:36	perf(ui): stabilise ordering of results
