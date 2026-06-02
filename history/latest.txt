@@ -1,1 +1,1 @@
-054300	2026-06-02T14:57:08	chore(cli): add missing null check
+054301	2026-06-02T15:08:11	test(store): normalise unicode input
