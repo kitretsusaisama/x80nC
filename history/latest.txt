@@ -1,1 +1,1 @@
-054268	2026-06-02T11:17:04	build(cli): split loader from parser
+054269	2026-06-02T11:25:08	feat(docs): add guard for stale cursor
