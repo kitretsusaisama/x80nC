@@ -1,1 +1,1 @@
-054276	2026-06-02T12:07:43	style(build): simplify state machine
+054277	2026-06-02T12:18:17	chore(api): add missing null check
