@@ -1,1 +1,1 @@
-054297	2026-06-02T14:32:03	chore(config): stabilise ordering of results
+054298	2026-06-02T14:43:56	fix(store): tighten input validation
