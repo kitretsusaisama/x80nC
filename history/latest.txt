@@ -1,1 +1,1 @@
-054323	2026-06-02T17:56:38	docs(ui): tighten input validation
+054324	2026-06-02T18:00:37	feat(store): add regression test for parser
