@@ -1,1 +1,1 @@
-054293	2026-06-02T13:58:11	test(config): stabilise ordering of results
+054294	2026-06-02T14:11:32	style(cli): add timeout to outbound call

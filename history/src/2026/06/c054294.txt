@@ -1,0 +1,3 @@
+2026-06-02T14:11:32 style(cli)
+style(cli): add timeout to outbound call
+synthetic commit 54294/60000
