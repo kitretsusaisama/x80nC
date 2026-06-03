@@ -1,0 +1,3 @@
+2026-06-03T19:31:38 feat(store)
+feat(store): reduce allocation in hot loop
+synthetic commit 54364/60000

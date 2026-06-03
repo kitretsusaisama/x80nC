@@ -1,1 +1,1 @@
-054363	2026-06-03T19:06:30	feat(runtime): fix race in init order
+054364	2026-06-03T19:31:38	feat(store): reduce allocation in hot loop
