@@ -1,1 +1,1 @@
-054368	2026-06-03T20:37:24	fix(config): surface parse errors early
+054369	2026-06-03T21:05:53	docs(deps): split loader from parser
