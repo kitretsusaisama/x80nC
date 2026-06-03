@@ -1,1 +1,1 @@
-054357	2026-06-03T16:57:41	ci(store): clean up unused imports
+054358	2026-06-03T17:26:16	refactor(core): add schema version field
