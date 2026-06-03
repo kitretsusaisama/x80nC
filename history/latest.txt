@@ -1,1 +1,1 @@
-054364	2026-06-03T19:31:38	feat(store): reduce allocation in hot loop
+054365	2026-06-03T19:56:52	refactor(docs): reduce allocation in hot loop
