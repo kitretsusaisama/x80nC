@@ -1,1 +1,1 @@
-054334	2026-06-03T10:33:07	ci(config): fix off-by-one in pagination
+054335	2026-06-03T10:36:17	perf(docs): batch writes before flush
