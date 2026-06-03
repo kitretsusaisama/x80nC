@@ -1,1 +1,1 @@
-054340	2026-06-03T11:57:08	docs(api): guard against empty payload
+054341	2026-06-03T12:08:39	feat(api): align naming with spec
