@@ -1,1 +1,1 @@
-054350	2026-06-03T14:55:03	test(build): remove dead branch
+054351	2026-06-03T15:03:38	perf(ui): add missing null check
