@@ -1,1 +1,1 @@
-054348	2026-06-03T14:41:25	fix(deps): guard against empty payload
+054349	2026-06-03T14:52:30	ci(cli): add bench for sort path
