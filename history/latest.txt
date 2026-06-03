@@ -1,1 +1,1 @@
-054352	2026-06-03T15:20:30	docs(deps): document error codes
+054353	2026-06-03T15:22:24	perf(cli): guard against empty payload
