@@ -1,1 +1,1 @@
-054353	2026-06-03T15:22:24	perf(cli): guard against empty payload
+054354	2026-06-03T15:42:53	ci(docs): normalise unicode input
