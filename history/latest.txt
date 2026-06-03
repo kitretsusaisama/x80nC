@@ -1,1 +1,1 @@
-054355	2026-06-03T16:03:22	refactor(config): cache resolved config
+054356	2026-06-03T16:33:09	test(core): avoid double close
