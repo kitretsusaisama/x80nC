@@ -1,1 +1,1 @@
-054362	2026-06-03T18:50:38	refactor(store): document migration steps
+054363	2026-06-03T19:06:30	feat(runtime): fix race in init order
