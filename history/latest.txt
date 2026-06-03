@@ -1,1 +1,1 @@
-054361	2026-06-03T18:33:35	ci(build): harden path normalisation
+054362	2026-06-03T18:50:38	refactor(store): document migration steps
