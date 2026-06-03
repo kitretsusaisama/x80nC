@@ -1,1 +1,1 @@
-054333	2026-06-02T18:53:50	style(docs): shorten critical section
+054334	2026-06-03T10:33:07	ci(config): fix off-by-one in pagination
