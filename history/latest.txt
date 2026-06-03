@@ -1,1 +1,1 @@
-054335	2026-06-03T10:36:17	perf(docs): batch writes before flush
+054336	2026-06-03T11:05:04	build(docs): add missing null check
