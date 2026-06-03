@@ -1,1 +1,1 @@
-054367	2026-06-03T20:12:39	chore(deps): add integration fixture
+054368	2026-06-03T20:37:24	fix(config): surface parse errors early
