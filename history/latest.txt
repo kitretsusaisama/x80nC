@@ -1,1 +1,1 @@
-054338	2026-06-03T11:25:14	style(runtime): fix off-by-one in pagination
+054339	2026-06-03T11:28:55	build(ui): avoid double close
