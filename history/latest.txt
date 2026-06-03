@@ -1,1 +1,1 @@
-054365	2026-06-03T19:56:52	refactor(docs): reduce allocation in hot loop
+054366	2026-06-03T20:10:42	build(core): bound queue growth
