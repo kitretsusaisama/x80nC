@@ -1,1 +1,1 @@
-054369	2026-06-03T21:05:53	docs(deps): split loader from parser
+054370	2026-06-04T09:23:08	refactor(store): surface parse errors early
