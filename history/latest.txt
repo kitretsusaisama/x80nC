@@ -1,1 +1,1 @@
-054373	2026-06-04T17:07:11	feat(store): simplify state machine
+054374	2026-06-04T18:24:35	perf(config): add guard for stale cursor
