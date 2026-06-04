@@ -1,1 +1,1 @@
-054372	2026-06-04T13:39:39	perf(build): document migration steps
+054373	2026-06-04T17:07:11	feat(store): simplify state machine
