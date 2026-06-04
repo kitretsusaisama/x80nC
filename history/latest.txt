@@ -1,1 +1,1 @@
-054370	2026-06-04T09:23:08	refactor(store): surface parse errors early
+054371	2026-06-04T12:03:59	build(cli): add guard for stale cursor
