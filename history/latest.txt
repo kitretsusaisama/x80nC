@@ -1,1 +1,1 @@
-054389	2026-06-05T13:57:24	feat(cli): fix off-by-one in pagination
+054390	2026-06-05T14:00:17	ci(core): extract shared serializer
