@@ -1,1 +1,1 @@
-054428	2026-06-05T17:36:49	chore(api): harden path normalisation
+054429	2026-06-05T17:37:48	feat(api): simplify state machine
