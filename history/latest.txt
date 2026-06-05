@@ -1,1 +1,1 @@
-054379	2026-06-05T13:14:23	feat(store): add retry backoff to client
+054380	2026-06-05T13:19:34	test(ui): tighten input validation
