@@ -1,1 +1,1 @@
-054456	2026-06-05T19:58:05	test(core): fix incorrect default
+054457	2026-06-05T20:06:01	feat(core): collapse duplicate helpers
