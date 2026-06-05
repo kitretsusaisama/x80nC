@@ -1,1 +1,1 @@
-054392	2026-06-05T14:08:33	feat(core): avoid double close
+054393	2026-06-05T14:16:18	perf(runtime): add schema version field

@@ -1,0 +1,3 @@
+2026-06-05T14:16:18 perf(runtime)
+perf(runtime): add schema version field
+synthetic commit 54393/60000
