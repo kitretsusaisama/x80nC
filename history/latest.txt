@@ -1,1 +1,1 @@
-054384	2026-06-05T13:35:21	build(config): clean up unused imports
+054385	2026-06-05T13:38:06	build(runtime): add integration fixture
