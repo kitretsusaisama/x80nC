@@ -1,1 +1,1 @@
-054432	2026-06-05T17:50:24	build(api): document migration steps
+054433	2026-06-05T17:58:07	feat(deps): batch writes before flush

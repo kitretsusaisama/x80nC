@@ -1,0 +1,3 @@
+2026-06-05T17:58:07 feat(deps)
+feat(deps): batch writes before flush
+synthetic commit 54433/60000
