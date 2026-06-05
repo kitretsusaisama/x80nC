@@ -1,1 +1,1 @@
-054412	2026-06-05T16:01:14	docs(runtime): make shutdown idempotent
+054413	2026-06-05T16:02:31	perf(api): make shutdown idempotent
