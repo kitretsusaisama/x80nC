@@ -1,0 +1,3 @@
+2026-06-05T17:00:11 refactor(ui)
+refactor(ui): make shutdown idempotent
+synthetic commit 54422/60000
