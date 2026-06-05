@@ -1,1 +1,1 @@
-054449	2026-06-05T19:18:22	chore(api): fix incorrect default
+054450	2026-06-05T19:24:47	build(store): tighten input validation

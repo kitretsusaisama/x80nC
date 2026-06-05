@@ -1,0 +1,3 @@
+2026-06-05T19:24:47 build(store)
+build(store): tighten input validation
+synthetic commit 54450/60000
