@@ -1,1 +1,1 @@
-054453	2026-06-05T19:44:11	test(runtime): normalise unicode input
+054454	2026-06-05T19:46:37	ci(docs): surface parse errors early
