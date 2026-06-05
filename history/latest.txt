@@ -1,1 +1,1 @@
-054441	2026-06-05T18:38:40	feat(runtime): make shutdown idempotent
+054442	2026-06-05T18:42:06	style(build): batch writes before flush
