@@ -1,1 +1,1 @@
-054425	2026-06-05T17:21:24	chore(api): add guard for stale cursor
+054426	2026-06-05T17:25:07	style(core): document migration steps
