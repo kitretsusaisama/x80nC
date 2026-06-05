@@ -1,1 +1,1 @@
-054426	2026-06-05T17:25:07	style(core): document migration steps
+054427	2026-06-05T17:32:28	fix(cli): add compat shim
