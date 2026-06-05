@@ -1,1 +1,1 @@
-054455	2026-06-05T19:50:44	chore(ui): surface parse errors early
+054456	2026-06-05T19:58:05	test(core): fix incorrect default
