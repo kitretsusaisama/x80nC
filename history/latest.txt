@@ -1,1 +1,1 @@
-054393	2026-06-05T14:16:18	perf(runtime): add schema version field
+054394	2026-06-05T14:19:43	build(api): document migration steps
