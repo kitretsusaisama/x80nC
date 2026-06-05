@@ -1,0 +1,3 @@
+2026-06-05T16:07:27 feat(store)
+feat(store): add regression test for parser
+synthetic commit 54414/60000

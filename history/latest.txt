@@ -1,1 +1,1 @@
-054413	2026-06-05T16:02:31	perf(api): make shutdown idempotent
+054414	2026-06-05T16:07:27	feat(store): add regression test for parser
