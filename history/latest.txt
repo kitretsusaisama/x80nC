@@ -1,1 +1,1 @@
-054396	2026-06-05T14:34:07	perf(config): add structured log fields
+054397	2026-06-05T14:41:34	docs(build): extract shared serializer
