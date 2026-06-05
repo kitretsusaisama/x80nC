@@ -1,0 +1,3 @@
+2026-06-05T13:57:24 feat(cli)
+feat(cli): fix off-by-one in pagination
+synthetic commit 54389/60000
