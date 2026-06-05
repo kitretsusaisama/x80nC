@@ -1,1 +1,1 @@
-054434	2026-06-05T18:04:22	fix(docs): extract shared serializer
+054435	2026-06-05T18:10:36	chore(store): batch writes before flush
