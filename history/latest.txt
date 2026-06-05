@@ -1,1 +1,1 @@
-054391	2026-06-05T14:03:03	perf(ui): add bench for sort path
+054392	2026-06-05T14:08:33	feat(core): avoid double close
