@@ -1,1 +1,1 @@
-054438	2026-06-05T18:22:36	style(ui): cache resolved config
+054439	2026-06-05T18:27:43	chore(ui): add guard for stale cursor
