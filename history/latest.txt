@@ -1,1 +1,1 @@
-054442	2026-06-05T18:42:06	style(build): batch writes before flush
+054443	2026-06-05T18:43:19	style(api): add compat shim
