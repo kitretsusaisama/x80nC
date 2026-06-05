@@ -1,1 +1,1 @@
-054399	2026-06-05T14:55:06	ci(store): cache resolved config
+054400	2026-06-05T15:03:29	refactor(runtime): replace magic number with constant
