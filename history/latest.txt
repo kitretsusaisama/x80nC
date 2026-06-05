@@ -1,1 +1,1 @@
-054377	2026-06-05T13:01:34	perf(docs): batch writes before flush
+054378	2026-06-05T13:09:19	style(api): remove dead branch
