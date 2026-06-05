@@ -1,1 +1,1 @@
-054457	2026-06-05T20:06:01	feat(core): collapse duplicate helpers
+054458	2026-06-05T20:15:32	chore(ui): batch writes before flush
