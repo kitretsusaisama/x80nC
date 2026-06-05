@@ -1,1 +1,1 @@
-054420	2026-06-05T16:43:19	ci(runtime): move constants to module
+054421	2026-06-05T16:52:53	style(store): stabilise ordering of results
