@@ -1,1 +1,1 @@
-054405	2026-06-05T15:19:02	feat(ui): cache resolved config
+054406	2026-06-05T15:23:57	chore(api): guard against empty payload
