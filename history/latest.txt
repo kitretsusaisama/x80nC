@@ -1,1 +1,1 @@
-054422	2026-06-05T17:00:11	refactor(ui): make shutdown idempotent
+054423	2026-06-05T17:08:55	fix(config): batch writes before flush
