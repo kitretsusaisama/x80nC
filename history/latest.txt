@@ -1,1 +1,1 @@
-054404	2026-06-05T15:14:12	test(ui): collapse duplicate helpers
+054405	2026-06-05T15:19:02	feat(ui): cache resolved config
