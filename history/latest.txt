@@ -1,1 +1,1 @@
-054394	2026-06-05T14:19:43	build(api): document migration steps
+054395	2026-06-05T14:26:25	perf(api): normalise unicode input
