@@ -1,1 +1,1 @@
-054410	2026-06-05T15:45:40	ci(cli): shorten critical section
+054411	2026-06-05T15:51:33	fix(store): normalise unicode input
