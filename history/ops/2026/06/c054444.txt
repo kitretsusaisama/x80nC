@@ -1,0 +1,3 @@
+2026-06-05T18:52:25 chore(cli)
+chore(cli): split loader from parser
+synthetic commit 54444/60000
