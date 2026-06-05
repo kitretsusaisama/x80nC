@@ -1,1 +1,1 @@
-054395	2026-06-05T14:26:25	perf(api): normalise unicode input
+054396	2026-06-05T14:34:07	perf(config): add structured log fields
