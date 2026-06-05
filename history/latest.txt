@@ -1,1 +1,1 @@
-054382	2026-06-05T13:28:02	style(config): shorten critical section
+054383	2026-06-05T13:33:28	refactor(ui): collapse duplicate helpers
