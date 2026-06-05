@@ -1,1 +1,1 @@
-054417	2026-06-05T16:19:13	build(deps): cache resolved config
+054418	2026-06-05T16:28:03	refactor(config): pin dependency range
