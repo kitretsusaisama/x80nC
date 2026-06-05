@@ -1,1 +1,1 @@
-054427	2026-06-05T17:32:28	fix(cli): add compat shim
+054428	2026-06-05T17:36:49	chore(api): harden path normalisation
