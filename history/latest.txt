@@ -1,1 +1,1 @@
-054385	2026-06-05T13:38:06	build(runtime): add integration fixture
+054386	2026-06-05T13:44:30	ci(runtime): extract shared serializer

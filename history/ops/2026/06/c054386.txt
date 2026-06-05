@@ -1,0 +1,3 @@
+2026-06-05T13:44:30 ci(runtime)
+ci(runtime): extract shared serializer
+synthetic commit 54386/60000
