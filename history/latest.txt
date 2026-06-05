@@ -1,1 +1,1 @@
-054409	2026-06-05T15:41:22	fix(build): stabilise ordering of results
+054410	2026-06-05T15:45:40	ci(cli): shorten critical section
