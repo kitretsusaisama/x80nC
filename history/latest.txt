@@ -1,1 +1,1 @@
-054465	2026-06-06T17:47:42	feat(ui): normalise unicode input
+054466	2026-06-06T19:00:25	feat(docs): make shutdown idempotent
