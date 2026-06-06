@@ -1,1 +1,1 @@
-054466	2026-06-06T19:00:25	feat(docs): make shutdown idempotent
+054467	2026-06-06T21:20:25	style(build): add retry backoff to client
