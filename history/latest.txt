@@ -1,1 +1,1 @@
-054474	2026-06-07T13:09:07	chore(api): add regression test for parser
+054475	2026-06-07T13:28:50	ci(ui): tighten input validation
