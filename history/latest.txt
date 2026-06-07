@@ -1,1 +1,1 @@
-054470	2026-06-07T12:28:37	fix(config): normalise unicode input
+054471	2026-06-07T12:49:07	feat(docs): avoid double close
