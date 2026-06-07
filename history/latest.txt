@@ -1,1 +1,1 @@
-054488	2026-06-07T15:50:36	feat(config): split loader from parser
+054489	2026-06-07T16:03:20	perf(core): surface parse errors early
