@@ -1,1 +1,1 @@
-054480	2026-06-07T14:41:20	style(ui): drop deprecated option alias
+054481	2026-06-07T14:45:10	chore(runtime): add compat shim
