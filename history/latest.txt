@@ -1,1 +1,1 @@
-054478	2026-06-07T14:06:53	docs(runtime): tighten input validation
+054479	2026-06-07T14:21:24	style(core): add missing null check
