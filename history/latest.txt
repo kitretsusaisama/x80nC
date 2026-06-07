@@ -1,1 +1,1 @@
-054486	2026-06-07T15:43:21	test(core): add regression test for parser
+054487	2026-06-07T15:49:36	test(runtime): add integration fixture
