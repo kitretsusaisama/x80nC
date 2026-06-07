@@ -1,1 +1,1 @@
-054471	2026-06-07T12:49:07	feat(docs): avoid double close
+054472	2026-06-07T12:50:16	chore(api): add retry backoff to client
