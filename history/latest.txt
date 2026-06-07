@@ -1,1 +1,1 @@
-054485	2026-06-07T15:21:31	test(build): bound queue growth
+054486	2026-06-07T15:43:21	test(core): add regression test for parser
