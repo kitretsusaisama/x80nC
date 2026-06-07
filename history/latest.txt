@@ -1,1 +1,1 @@
-054494	2026-06-07T17:06:34	docs(runtime): split loader from parser
+054495	2026-06-07T17:29:36	chore(store): add structured log fields
