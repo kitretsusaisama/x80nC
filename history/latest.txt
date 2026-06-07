@@ -1,1 +1,1 @@
-054475	2026-06-07T13:28:50	ci(ui): tighten input validation
+054476	2026-06-07T13:42:19	refactor(core): simplify state machine
