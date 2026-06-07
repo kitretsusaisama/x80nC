@@ -1,1 +1,1 @@
-054490	2026-06-07T16:05:33	chore(core): clean up unused imports
+054491	2026-06-07T16:26:01	feat(deps): fix race in init order
