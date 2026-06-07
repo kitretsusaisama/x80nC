@@ -1,1 +1,1 @@
-054491	2026-06-07T16:26:01	feat(deps): fix race in init order
+054492	2026-06-07T16:40:36	test(docs): cache resolved config
