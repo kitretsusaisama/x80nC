@@ -1,0 +1,3 @@
+2026-06-07T12:28:37 fix(config)
+fix(config): normalise unicode input
+synthetic commit 54470/60000
