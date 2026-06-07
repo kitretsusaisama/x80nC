@@ -1,1 +1,1 @@
-054496	2026-06-07T17:40:26	build(deps): make shutdown idempotent
+054497	2026-06-07T17:54:50	perf(store): add regression test for parser
