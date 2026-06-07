@@ -1,0 +1,3 @@
+2026-06-07T15:50:36 feat(config)
+feat(config): split loader from parser
+synthetic commit 54488/60000

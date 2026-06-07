@@ -1,1 +1,1 @@
-054487	2026-06-07T15:49:36	test(runtime): add integration fixture
+054488	2026-06-07T15:50:36	feat(config): split loader from parser
