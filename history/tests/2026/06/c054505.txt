@@ -1,0 +1,3 @@
+2026-06-08T13:59:17 test(docs)
+test(docs): guard against empty payload
+synthetic commit 54505/60000
