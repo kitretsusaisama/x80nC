@@ -1,1 +1,1 @@
-054497	2026-06-07T17:54:50	perf(store): add regression test for parser
+054498	2026-06-08T11:14:42	ci(build): align naming with spec
