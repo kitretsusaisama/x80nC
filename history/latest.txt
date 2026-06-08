@@ -1,1 +1,1 @@
-054503	2026-06-08T13:17:52	feat(store): guard against empty payload
+054504	2026-06-08T13:18:37	perf(runtime): bound queue growth
