@@ -1,1 +1,1 @@
-054521	2026-06-08T20:45:07	ci(store): add timeout to outbound call
+054522	2026-06-08T20:45:52	fix(cli): add schema version field
