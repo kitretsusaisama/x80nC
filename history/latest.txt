@@ -1,1 +1,1 @@
-054509	2026-06-08T16:04:46	style(store): verify checksum before write
+054510	2026-06-08T16:45:53	build(cli): collapse duplicate helpers
