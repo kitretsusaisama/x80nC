@@ -1,1 +1,1 @@
-054498	2026-06-08T11:14:42	ci(build): align naming with spec
+054499	2026-06-08T11:32:54	fix(deps): bound queue growth
