@@ -1,1 +1,1 @@
-054500	2026-06-08T12:07:03	build(runtime): guard against empty payload
+054501	2026-06-08T12:38:59	ci(docs): shorten critical section
