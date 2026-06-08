@@ -1,1 +1,1 @@
-054519	2026-06-08T20:13:32	refactor(store): add compat shim
+054520	2026-06-08T20:20:50	style(build): replace magic number with constant
