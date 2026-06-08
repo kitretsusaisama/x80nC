@@ -1,1 +1,1 @@
-054506	2026-06-08T14:18:29	ci(build): align naming with spec
+054507	2026-06-08T14:59:25	ci(ui): replace magic number with constant
