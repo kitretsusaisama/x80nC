@@ -1,1 +1,1 @@
-054505	2026-06-08T13:59:17	test(docs): guard against empty payload
+054506	2026-06-08T14:18:29	ci(build): align naming with spec
