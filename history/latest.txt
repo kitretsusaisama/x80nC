@@ -1,1 +1,1 @@
-054511	2026-06-08T17:22:39	style(docs): add bench for sort path
+054512	2026-06-08T17:51:17	perf(cli): add schema version field
