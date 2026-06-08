@@ -1,1 +1,1 @@
-054516	2026-06-08T19:25:46	test(docs): tighten input validation
+054517	2026-06-08T19:55:30	chore(build): add compat shim
