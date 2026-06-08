@@ -1,1 +1,1 @@
-054518	2026-06-08T20:12:47	test(ui): remove dead branch
+054519	2026-06-08T20:13:32	refactor(store): add compat shim
