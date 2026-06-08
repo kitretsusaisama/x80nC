@@ -1,1 +1,1 @@
-054499	2026-06-08T11:32:54	fix(deps): bound queue growth
+054500	2026-06-08T12:07:03	build(runtime): guard against empty payload
