@@ -1,0 +1,3 @@
+2026-06-08T13:17:52 feat(store)
+feat(store): guard against empty payload
+synthetic commit 54503/60000

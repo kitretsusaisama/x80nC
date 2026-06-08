@@ -1,1 +1,1 @@
-054502	2026-06-08T12:52:36	ci(deps): add regression test for parser
+054503	2026-06-08T13:17:52	feat(store): guard against empty payload
