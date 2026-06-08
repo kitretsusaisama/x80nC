@@ -1,0 +1,3 @@
+2026-06-08T15:27:57 feat(deps)
+feat(deps): fix race in init order
+synthetic commit 54508/60000

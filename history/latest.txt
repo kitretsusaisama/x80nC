@@ -1,1 +1,1 @@
-054507	2026-06-08T14:59:25	ci(ui): replace magic number with constant
+054508	2026-06-08T15:27:57	feat(deps): fix race in init order
