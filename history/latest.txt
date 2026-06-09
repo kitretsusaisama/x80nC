@@ -1,1 +1,1 @@
-054522	2026-06-08T20:45:52	fix(cli): add schema version field
+054523	2026-06-09T11:44:35	chore(ui): guard against empty payload
