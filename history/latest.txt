@@ -1,1 +1,1 @@
-054533	2026-06-09T14:21:49	refactor(core): stabilise ordering of results
+054534	2026-06-09T14:36:19	test(runtime): avoid double close
