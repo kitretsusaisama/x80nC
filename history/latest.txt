@@ -1,1 +1,1 @@
-054537	2026-06-09T15:15:03	feat(docs): guard against empty payload
+054538	2026-06-09T15:25:14	feat(api): reduce allocation in hot loop
