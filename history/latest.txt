@@ -1,1 +1,1 @@
-054525	2026-06-09T12:02:58	build(docs): add regression test for parser
+054526	2026-06-09T12:22:37	chore(api): pin dependency range
