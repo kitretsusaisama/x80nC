@@ -1,1 +1,1 @@
-054531	2026-06-09T13:56:07	perf(core): add regression test for parser
+054532	2026-06-09T14:17:03	perf(runtime): add structured log fields
