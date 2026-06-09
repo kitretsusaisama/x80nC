@@ -1,1 +1,1 @@
-054542	2026-06-09T16:38:36	chore(core): add guard for stale cursor
+054543	2026-06-09T16:57:44	style(store): normalise unicode input
