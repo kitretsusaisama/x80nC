@@ -1,1 +1,1 @@
-054543	2026-06-09T16:57:44	style(store): normalise unicode input
+054544	2026-06-09T17:18:56	test(api): drop deprecated option alias
