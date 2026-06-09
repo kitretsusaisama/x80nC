@@ -1,1 +1,1 @@
-054540	2026-06-09T16:00:33	perf(runtime): shorten critical section
+054541	2026-06-09T16:17:04	perf(core): fix off-by-one in pagination
