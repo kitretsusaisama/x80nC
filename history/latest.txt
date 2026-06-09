@@ -1,1 +1,1 @@
-054530	2026-06-09T13:34:17	docs(config): add missing null check
+054531	2026-06-09T13:56:07	perf(core): add regression test for parser

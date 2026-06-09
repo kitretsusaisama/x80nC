@@ -1,0 +1,3 @@
+2026-06-09T13:56:07 perf(core)
+perf(core): add regression test for parser
+synthetic commit 54531/60000
