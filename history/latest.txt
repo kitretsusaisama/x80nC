@@ -1,1 +1,1 @@
-054547	2026-06-09T17:43:09	build(store): replace magic number with constant
+054548	2026-06-09T17:48:57	test(store): fix off-by-one in pagination
