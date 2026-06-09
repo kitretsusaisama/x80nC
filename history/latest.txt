@@ -1,1 +1,1 @@
-054536	2026-06-09T15:01:08	style(core): batch writes before flush
+054537	2026-06-09T15:15:03	feat(docs): guard against empty payload
