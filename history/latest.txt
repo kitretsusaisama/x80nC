@@ -1,1 +1,1 @@
-054532	2026-06-09T14:17:03	perf(runtime): add structured log fields
+054533	2026-06-09T14:21:49	refactor(core): stabilise ordering of results
