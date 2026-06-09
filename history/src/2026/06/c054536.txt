@@ -1,0 +1,3 @@
+2026-06-09T15:01:08 style(core)
+style(core): batch writes before flush
+synthetic commit 54536/60000
