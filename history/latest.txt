@@ -1,1 +1,1 @@
-054541	2026-06-09T16:17:04	perf(core): fix off-by-one in pagination
+054542	2026-06-09T16:38:36	chore(core): add guard for stale cursor
