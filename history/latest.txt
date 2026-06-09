@@ -1,1 +1,1 @@
-054523	2026-06-09T11:44:35	chore(ui): guard against empty payload
+054524	2026-06-09T11:49:06	perf(cli): move constants to module
