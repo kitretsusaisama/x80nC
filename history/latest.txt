@@ -1,1 +1,1 @@
-054539	2026-06-09T15:46:31	feat(cli): normalise unicode input
+054540	2026-06-09T16:00:33	perf(runtime): shorten critical section
