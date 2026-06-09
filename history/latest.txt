@@ -1,1 +1,1 @@
-054538	2026-06-09T15:25:14	feat(api): reduce allocation in hot loop
+054539	2026-06-09T15:46:31	feat(cli): normalise unicode input
