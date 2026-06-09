@@ -1,1 +1,1 @@
-054529	2026-06-09T13:23:29	style(core): split loader from parser
+054530	2026-06-09T13:34:17	docs(config): add missing null check
