@@ -1,1 +1,1 @@
-054576	2026-06-10T19:33:36	perf(api): make shutdown idempotent
+054577	2026-06-10T20:02:34	feat(build): avoid double close
