@@ -1,0 +1,3 @@
+2026-06-10T12:44:19 perf(core)
+perf(core): add guard for stale cursor
+synthetic commit 54555/60000
