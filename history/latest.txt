@@ -1,1 +1,1 @@
-054558	2026-06-10T14:06:48	test(config): add compat shim
+054559	2026-06-10T14:26:27	refactor(config): extract shared serializer
