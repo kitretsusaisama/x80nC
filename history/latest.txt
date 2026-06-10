@@ -1,1 +1,1 @@
-054551	2026-06-10T11:36:34	perf(core): add timeout to outbound call
+054552	2026-06-10T11:43:44	ci(core): drop deprecated option alias
