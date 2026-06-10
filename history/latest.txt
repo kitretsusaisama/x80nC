@@ -1,1 +1,1 @@
-054582	2026-06-10T21:53:31	docs(deps): collapse duplicate helpers
+054583	2026-06-10T22:29:43	feat(core): fix race in init order
