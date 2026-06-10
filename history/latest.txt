@@ -1,1 +1,1 @@
-054565	2026-06-10T16:34:14	chore(core): bound queue growth
+054566	2026-06-10T16:59:01	perf(docs): reduce allocation in hot loop
