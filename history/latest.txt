@@ -1,1 +1,1 @@
-054566	2026-06-10T16:59:01	perf(docs): reduce allocation in hot loop
+054567	2026-06-10T17:26:19	chore(config): normalise unicode input
