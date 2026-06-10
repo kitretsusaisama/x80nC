@@ -1,1 +1,1 @@
-054575	2026-06-10T19:15:21	style(ui): add bench for sort path
+054576	2026-06-10T19:33:36	perf(api): make shutdown idempotent
