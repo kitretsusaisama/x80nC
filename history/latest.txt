@@ -1,1 +1,1 @@
-054578	2026-06-10T20:36:51	refactor(api): reduce allocation in hot loop
+054579	2026-06-10T20:52:52	perf(core): add schema version field
