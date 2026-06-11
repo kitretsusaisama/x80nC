@@ -1,1 +1,1 @@
-054594	2026-06-11T12:22:21	build(cli): add guard for stale cursor
+054595	2026-06-11T12:35:28	docs(deps): move constants to module
