@@ -1,1 +1,1 @@
-054603	2026-06-11T14:29:55	feat(store): bound queue growth
+054604	2026-06-11T14:56:23	feat(config): verify checksum before write
