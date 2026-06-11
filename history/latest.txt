@@ -1,1 +1,1 @@
-054599	2026-06-11T13:55:49	fix(config): split loader from parser
+054600	2026-06-11T14:08:17	perf(ui): replace magic number with constant
