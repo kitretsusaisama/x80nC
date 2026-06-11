@@ -1,1 +1,1 @@
-054609	2026-06-11T15:46:10	perf(ui): add schema version field
+054610	2026-06-11T16:11:58	chore(api): add compat shim
