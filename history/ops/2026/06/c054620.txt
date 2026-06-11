@@ -1,0 +1,3 @@
+2026-06-11T18:33:45 chore(cli)
+chore(cli): guard against empty payload
+synthetic commit 54620/60000
