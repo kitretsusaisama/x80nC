@@ -1,1 +1,1 @@
-054598	2026-06-11T13:39:48	fix(build): cache resolved config
+054599	2026-06-11T13:55:49	fix(config): split loader from parser
