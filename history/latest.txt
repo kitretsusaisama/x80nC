@@ -1,1 +1,1 @@
-054589	2026-06-11T10:53:22	docs(ui): add structured log fields
+054590	2026-06-11T11:12:59	build(core): drop deprecated option alias
