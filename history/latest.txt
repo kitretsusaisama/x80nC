@@ -1,1 +1,1 @@
-054605	2026-06-11T15:01:44	perf(api): make shutdown idempotent
+054606	2026-06-11T15:03:54	test(build): add missing null check
