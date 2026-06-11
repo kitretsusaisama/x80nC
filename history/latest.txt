@@ -1,1 +1,1 @@
-054593	2026-06-11T12:02:34	perf(store): tighten input validation
+054594	2026-06-11T12:22:21	build(cli): add guard for stale cursor
