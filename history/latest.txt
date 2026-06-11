@@ -1,1 +1,1 @@
-054623	2026-06-11T18:59:06	test(cli): fix off-by-one in pagination
+054624	2026-06-11T19:18:26	test(cli): bound queue growth
