@@ -1,1 +1,1 @@
-054622	2026-06-11T18:55:02	style(runtime): normalise unicode input
+054623	2026-06-11T18:59:06	test(cli): fix off-by-one in pagination
