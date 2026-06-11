@@ -1,1 +1,1 @@
-054613	2026-06-11T16:46:24	feat(core): add regression test for parser
+054614	2026-06-11T17:09:12	chore(config): collapse duplicate helpers
