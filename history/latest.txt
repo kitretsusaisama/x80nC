@@ -1,1 +1,1 @@
-054617	2026-06-11T17:57:03	chore(store): drop deprecated option alias
+054618	2026-06-11T18:14:27	fix(deps): verify checksum before write
