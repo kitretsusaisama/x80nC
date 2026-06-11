@@ -1,1 +1,1 @@
-054601	2026-06-11T14:17:48	fix(build): add bench for sort path
+054602	2026-06-11T14:23:09	docs(core): add schema version field
