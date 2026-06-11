@@ -1,1 +1,1 @@
-054585	2026-06-11T10:07:24	feat(deps): surface parse errors early
+054586	2026-06-11T10:20:27	fix(config): document migration steps
