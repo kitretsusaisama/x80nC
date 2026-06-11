@@ -1,1 +1,1 @@
-054618	2026-06-11T18:14:27	fix(deps): verify checksum before write
+054619	2026-06-11T18:17:47	test(runtime): collapse duplicate helpers
