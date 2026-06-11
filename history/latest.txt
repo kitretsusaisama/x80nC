@@ -1,1 +1,1 @@
-054590	2026-06-11T11:12:59	build(core): drop deprecated option alias
+054591	2026-06-11T11:15:41	test(api): stabilise ordering of results
