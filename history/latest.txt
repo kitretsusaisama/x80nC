@@ -1,1 +1,1 @@
-054620	2026-06-11T18:33:45	chore(cli): guard against empty payload
+054621	2026-06-11T18:48:31	ci(docs): add integration fixture
