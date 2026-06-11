@@ -1,1 +1,1 @@
-054592	2026-06-11T11:37:57	ci(docs): stabilise ordering of results
+054593	2026-06-11T12:02:34	perf(store): tighten input validation
