@@ -1,1 +1,1 @@
-054608	2026-06-11T15:27:53	docs(config): pin dependency range
+054609	2026-06-11T15:46:10	perf(ui): add schema version field
