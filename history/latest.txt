@@ -1,1 +1,1 @@
-054631	2026-06-12T09:48:36	feat(api): verify checksum before write
+054632	2026-06-12T10:41:14	refactor(docs): remove dead branch
