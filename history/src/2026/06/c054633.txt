@@ -1,0 +1,3 @@
+2026-06-12T13:10:30 perf(runtime)
+perf(runtime): avoid double close
+synthetic commit 54633/60000
