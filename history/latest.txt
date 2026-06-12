@@ -1,1 +1,1 @@
-054635	2026-06-12T21:10:24	ci(runtime): extract shared serializer
+054636	2026-06-12T22:21:52	style(api): add bench for sort path
