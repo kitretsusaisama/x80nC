@@ -1,1 +1,1 @@
-054645	2026-06-13T18:44:41	build(ui): add structured log fields
+054646	2026-06-13T20:03:25	ci(config): pin dependency range
