@@ -1,1 +1,1 @@
-054643	2026-06-13T16:55:22	perf(deps): add bench for sort path
+054644	2026-06-13T17:12:18	build(core): add schema version field
