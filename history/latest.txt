@@ -1,1 +1,1 @@
-054641	2026-06-13T15:13:53	perf(docs): extract shared serializer
+054642	2026-06-13T16:35:29	ci(deps): add retry backoff to client
