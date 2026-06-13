@@ -1,1 +1,1 @@
-054644	2026-06-13T17:12:18	build(core): add schema version field
+054645	2026-06-13T18:44:41	build(ui): add structured log fields
