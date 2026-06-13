@@ -1,1 +1,1 @@
-054640	2026-06-13T15:02:56	docs(deps): clean up unused imports
+054641	2026-06-13T15:13:53	perf(docs): extract shared serializer
