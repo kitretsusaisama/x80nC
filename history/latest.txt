@@ -1,1 +1,1 @@
-054647	2026-06-13T21:27:00	style(ui): add retry backoff to client
+054648	2026-06-14T10:17:08	perf(build): verify checksum before write
