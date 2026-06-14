@@ -1,1 +1,1 @@
-054655	2026-06-14T15:06:27	docs(ui): harden path normalisation
+054656	2026-06-14T15:48:18	ci(core): reduce allocation in hot loop
