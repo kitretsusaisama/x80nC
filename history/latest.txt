@@ -1,1 +1,1 @@
-054660	2026-06-14T19:15:26	ci(deps): align naming with spec
+054661	2026-06-14T19:31:12	fix(docs): add schema version field
