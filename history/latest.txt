@@ -1,1 +1,1 @@
-054659	2026-06-14T18:39:12	feat(ui): add missing null check
+054660	2026-06-14T19:15:26	ci(deps): align naming with spec
