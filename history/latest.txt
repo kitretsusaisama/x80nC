@@ -1,1 +1,1 @@
-054648	2026-06-14T10:17:08	perf(build): verify checksum before write
+054649	2026-06-14T10:34:03	ci(build): add missing null check
