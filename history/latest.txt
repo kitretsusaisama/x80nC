@@ -1,1 +1,1 @@
-054657	2026-06-14T16:26:00	chore(ui): batch writes before flush
+054658	2026-06-14T17:44:34	feat(core): add integration fixture
