@@ -1,1 +1,1 @@
-054656	2026-06-14T15:48:18	ci(core): reduce allocation in hot loop
+054657	2026-06-14T16:26:00	chore(ui): batch writes before flush
