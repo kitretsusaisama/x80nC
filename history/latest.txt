@@ -1,1 +1,1 @@
-054658	2026-06-14T17:44:34	feat(core): add integration fixture
+054659	2026-06-14T18:39:12	feat(ui): add missing null check
