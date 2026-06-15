@@ -1,1 +1,1 @@
-054661	2026-06-14T19:31:12	fix(docs): add schema version field
+054662	2026-06-15T12:13:07	refactor(ui): split loader from parser
