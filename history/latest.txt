@@ -1,1 +1,1 @@
-054675	2026-06-15T17:21:00	feat(core): bound queue growth
+054676	2026-06-15T17:53:31	build(runtime): drop deprecated option alias
