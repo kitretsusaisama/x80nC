@@ -1,1 +1,1 @@
-054666	2026-06-15T13:33:36	test(api): add bench for sort path
+054667	2026-06-15T14:04:56	fix(docs): bound queue growth
