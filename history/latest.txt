@@ -1,1 +1,1 @@
-054668	2026-06-15T14:42:51	feat(ui): add structured log fields
+054669	2026-06-15T15:15:09	perf(cli): shorten critical section
