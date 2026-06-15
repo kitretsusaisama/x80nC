@@ -1,1 +1,1 @@
-054680	2026-06-15T19:42:35	refactor(store): clean up unused imports
+054681	2026-06-15T20:06:00	test(core): fix race in init order
