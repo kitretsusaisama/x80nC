@@ -1,1 +1,1 @@
-054678	2026-06-15T19:08:24	fix(deps): bound queue growth
+054679	2026-06-15T19:12:19	ci(ui): add schema version field
