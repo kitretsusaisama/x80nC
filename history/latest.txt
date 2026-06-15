@@ -1,1 +1,1 @@
-054662	2026-06-15T12:13:07	refactor(ui): split loader from parser
+054663	2026-06-15T12:48:25	style(api): drop deprecated option alias
