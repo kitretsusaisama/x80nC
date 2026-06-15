@@ -1,1 +1,1 @@
-054676	2026-06-15T17:53:31	build(runtime): drop deprecated option alias
+054677	2026-06-15T18:22:30	ci(core): surface parse errors early
