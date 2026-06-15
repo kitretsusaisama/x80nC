@@ -1,0 +1,3 @@
+2026-06-15T17:21:00 feat(core)
+feat(core): bound queue growth
+synthetic commit 54675/60000
