@@ -1,1 +1,1 @@
-054677	2026-06-15T18:22:30	ci(core): surface parse errors early
+054678	2026-06-15T19:08:24	fix(deps): bound queue growth
