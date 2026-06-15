@@ -1,1 +1,1 @@
-054667	2026-06-15T14:04:56	fix(docs): bound queue growth
+054668	2026-06-15T14:42:51	feat(ui): add structured log fields
