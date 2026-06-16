@@ -1,1 +1,1 @@
-054687	2026-06-16T14:47:10	docs(cli): harden path normalisation
+054688	2026-06-16T16:50:11	chore(api): add regression test for parser
