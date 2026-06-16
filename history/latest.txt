@@ -1,1 +1,1 @@
-054688	2026-06-16T16:50:11	chore(api): add regression test for parser
+054689	2026-06-16T19:31:01	refactor(api): align naming with spec
