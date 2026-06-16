@@ -1,0 +1,3 @@
+2026-06-16T14:47:10 docs(cli)
+docs(cli): harden path normalisation
+synthetic commit 54687/60000
