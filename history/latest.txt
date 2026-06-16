@@ -1,1 +1,1 @@
-054689	2026-06-16T19:31:01	refactor(api): align naming with spec
+054690	2026-06-16T21:05:30	fix(ui): add regression test for parser
