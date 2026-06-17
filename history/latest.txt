@@ -1,1 +1,1 @@
-054710	2026-06-17T15:13:30	ci(api): add compat shim
+054711	2026-06-17T15:24:40	chore(store): fix race in init order
