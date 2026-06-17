@@ -1,1 +1,1 @@
-054721	2026-06-17T17:18:09	test(core): fix off-by-one in pagination
+054722	2026-06-17T17:25:56	docs(deps): replace magic number with constant
