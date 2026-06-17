@@ -1,1 +1,1 @@
-054724	2026-06-17T17:43:06	refactor(docs): replace magic number with constant
+054725	2026-06-17T17:59:35	perf(config): simplify state machine
