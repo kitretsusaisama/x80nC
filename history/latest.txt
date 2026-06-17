@@ -1,1 +1,1 @@
-054692	2026-06-17T11:45:59	style(cli): make shutdown idempotent
+054693	2026-06-17T11:56:40	feat(build): add missing null check
