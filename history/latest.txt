@@ -1,1 +1,1 @@
-054705	2026-06-17T14:16:50	chore(config): reduce allocation in hot loop
+054706	2026-06-17T14:30:18	perf(build): document error codes
