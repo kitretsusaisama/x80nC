@@ -1,1 +1,1 @@
-054723	2026-06-17T17:35:53	test(config): add schema version field
+054724	2026-06-17T17:43:06	refactor(docs): replace magic number with constant
