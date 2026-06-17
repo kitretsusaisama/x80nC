@@ -1,1 +1,1 @@
-054717	2026-06-17T16:05:44	refactor(api): add structured log fields
+054718	2026-06-17T16:17:16	feat(ui): collapse duplicate helpers
