@@ -1,1 +1,1 @@
-054715	2026-06-17T15:58:56	fix(core): add timeout to outbound call
+054716	2026-06-17T16:03:38	test(cli): add integration fixture
