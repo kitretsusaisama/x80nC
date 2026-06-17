@@ -1,1 +1,1 @@
-054691	2026-06-17T11:40:38	test(api): shorten critical section
+054692	2026-06-17T11:45:59	style(cli): make shutdown idempotent
