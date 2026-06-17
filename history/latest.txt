@@ -1,1 +1,1 @@
-054703	2026-06-17T13:53:12	test(build): normalise unicode input
+054704	2026-06-17T14:08:41	feat(cli): stabilise ordering of results
