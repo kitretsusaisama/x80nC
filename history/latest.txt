@@ -1,1 +1,1 @@
-054731	2026-06-17T18:52:39	test(cli): normalise unicode input
+054732	2026-06-17T19:14:08	refactor(api): collapse duplicate helpers
