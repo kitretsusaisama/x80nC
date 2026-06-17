@@ -1,1 +1,1 @@
-054716	2026-06-17T16:03:38	test(cli): add integration fixture
+054717	2026-06-17T16:05:44	refactor(api): add structured log fields
