@@ -1,1 +1,1 @@
-054704	2026-06-17T14:08:41	feat(cli): stabilise ordering of results
+054705	2026-06-17T14:16:50	chore(config): reduce allocation in hot loop
