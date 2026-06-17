@@ -1,1 +1,1 @@
-054709	2026-06-17T15:02:35	build(config): make shutdown idempotent
+054710	2026-06-17T15:13:30	ci(api): add compat shim
