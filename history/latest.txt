@@ -1,1 +1,1 @@
-054696	2026-06-17T12:19:53	fix(api): verify checksum before write
+054697	2026-06-17T12:42:42	chore(build): move constants to module
