@@ -1,1 +1,1 @@
-054690	2026-06-16T21:05:30	fix(ui): add regression test for parser
+054691	2026-06-17T11:40:38	test(api): shorten critical section
