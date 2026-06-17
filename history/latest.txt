@@ -1,1 +1,1 @@
-054720	2026-06-17T16:58:32	feat(ui): normalise unicode input
+054721	2026-06-17T17:18:09	test(core): fix off-by-one in pagination
