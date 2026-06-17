@@ -1,1 +1,1 @@
-054697	2026-06-17T12:42:42	chore(build): move constants to module
+054698	2026-06-17T12:54:40	test(ui): move constants to module
