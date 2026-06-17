@@ -1,1 +1,1 @@
-054711	2026-06-17T15:24:40	chore(store): fix race in init order
+054712	2026-06-17T15:46:51	feat(api): guard against empty payload
