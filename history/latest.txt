@@ -1,1 +1,1 @@
-054695	2026-06-17T12:13:55	docs(store): align naming with spec
+054696	2026-06-17T12:19:53	fix(api): verify checksum before write
