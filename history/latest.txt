@@ -1,1 +1,1 @@
-054754	2026-06-18T12:53:17	fix(runtime): simplify state machine
+054755	2026-06-18T13:10:11	style(core): add schema version field
