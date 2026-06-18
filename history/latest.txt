@@ -1,1 +1,1 @@
-054755	2026-06-18T13:10:11	style(core): add schema version field
+054756	2026-06-18T13:16:24	build(api): make shutdown idempotent
