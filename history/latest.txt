@@ -1,1 +1,1 @@
-054775	2026-06-18T18:10:47	chore(ui): fix incorrect default
+054776	2026-06-18T18:17:05	perf(config): add bench for sort path
