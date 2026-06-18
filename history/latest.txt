@@ -1,1 +1,1 @@
-054774	2026-06-18T18:05:52	chore(config): batch writes before flush
+054775	2026-06-18T18:10:47	chore(ui): fix incorrect default
