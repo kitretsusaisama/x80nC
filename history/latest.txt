@@ -1,1 +1,1 @@
-054769	2026-06-18T16:47:21	style(api): surface parse errors early
+054770	2026-06-18T17:05:53	ci(deps): harden path normalisation
