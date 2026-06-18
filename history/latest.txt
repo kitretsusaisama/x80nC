@@ -1,1 +1,1 @@
-054761	2026-06-18T14:49:40	style(build): verify checksum before write
+054762	2026-06-18T15:19:21	test(cli): guard against empty payload
