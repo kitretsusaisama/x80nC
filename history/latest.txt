@@ -1,1 +1,1 @@
-054773	2026-06-18T17:39:35	ci(deps): bound queue growth
+054774	2026-06-18T18:05:52	chore(config): batch writes before flush
