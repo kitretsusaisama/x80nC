@@ -1,1 +1,1 @@
-054752	2026-06-18T12:27:43	perf(docs): remove dead branch
+054753	2026-06-18T12:44:59	refactor(store): shorten critical section

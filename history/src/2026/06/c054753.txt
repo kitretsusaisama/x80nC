@@ -1,0 +1,3 @@
+2026-06-18T12:44:59 refactor(store)
+refactor(store): shorten critical section
+synthetic commit 54753/60000
