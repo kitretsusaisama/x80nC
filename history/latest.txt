@@ -1,1 +1,1 @@
-054764	2026-06-18T15:47:24	style(deps): clean up unused imports
+054765	2026-06-18T16:13:55	ci(core): align naming with spec
