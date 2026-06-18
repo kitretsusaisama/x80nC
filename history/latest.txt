@@ -1,1 +1,1 @@
-054750	2026-06-18T11:48:58	chore(runtime): fix race in init order
+054751	2026-06-18T12:06:43	docs(api): document error codes
