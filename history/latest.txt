@@ -1,1 +1,1 @@
-054771	2026-06-18T17:18:11	style(api): surface parse errors early
+054772	2026-06-18T17:35:01	feat(api): fix race in init order
