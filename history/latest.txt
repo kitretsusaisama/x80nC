@@ -1,1 +1,1 @@
-054765	2026-06-18T16:13:55	ci(core): align naming with spec
+054766	2026-06-18T16:17:58	ci(runtime): fix off-by-one in pagination
