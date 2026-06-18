@@ -1,1 +1,1 @@
-054777	2026-06-18T18:40:40	refactor(cli): simplify state machine
+054778	2026-06-18T19:00:22	chore(api): avoid double close
