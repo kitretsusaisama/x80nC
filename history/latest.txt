@@ -1,1 +1,1 @@
-054767	2026-06-18T16:25:46	fix(cli): clean up unused imports
+054768	2026-06-18T16:44:36	ci(ui): make shutdown idempotent
