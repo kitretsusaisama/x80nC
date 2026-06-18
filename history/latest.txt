@@ -1,1 +1,1 @@
-054746	2026-06-18T10:42:15	ci(docs): add integration fixture
+054747	2026-06-18T11:02:50	docs(config): add guard for stale cursor
