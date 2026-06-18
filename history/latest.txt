@@ -1,1 +1,1 @@
-054758	2026-06-18T13:46:23	test(core): tighten input validation
+054759	2026-06-18T14:12:58	style(config): add timeout to outbound call
