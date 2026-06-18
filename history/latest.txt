@@ -1,1 +1,1 @@
-054753	2026-06-18T12:44:59	refactor(store): shorten critical section
+054754	2026-06-18T12:53:17	fix(runtime): simplify state machine
