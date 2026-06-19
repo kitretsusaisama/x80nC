@@ -1,0 +1,3 @@
+2026-06-19T17:51:22 refactor(ui)
+refactor(ui): harden path normalisation
+synthetic commit 54816/60000
