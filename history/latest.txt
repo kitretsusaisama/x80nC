@@ -1,1 +1,1 @@
-054820	2026-06-19T18:32:24	docs(ui): add structured log fields
+054821	2026-06-19T18:48:23	fix(config): bound queue growth
