@@ -1,1 +1,1 @@
-054792	2026-06-19T14:22:48	feat(deps): harden path normalisation
+054793	2026-06-19T14:33:55	feat(api): verify checksum before write
