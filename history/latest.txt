@@ -1,1 +1,1 @@
-054779	2026-06-18T19:10:15	style(store): add missing null check
+054780	2026-06-19T12:21:28	test(docs): drop deprecated option alias
