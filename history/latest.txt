@@ -1,1 +1,1 @@
-054812	2026-06-19T17:09:37	build(core): collapse duplicate helpers
+054813	2026-06-19T17:27:22	ci(cli): add structured log fields
