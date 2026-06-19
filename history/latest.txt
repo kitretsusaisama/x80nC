@@ -1,1 +1,1 @@
-054813	2026-06-19T17:27:22	ci(cli): add structured log fields
+054814	2026-06-19T17:34:49	refactor(config): add guard for stale cursor
