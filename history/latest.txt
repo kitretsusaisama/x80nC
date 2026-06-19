@@ -1,1 +1,1 @@
-054798	2026-06-19T15:14:52	feat(deps): move constants to module
+054799	2026-06-19T15:22:22	chore(deps): add structured log fields
