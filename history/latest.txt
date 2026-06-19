@@ -1,1 +1,1 @@
-054789	2026-06-19T13:51:03	refactor(deps): fix race in init order
+054790	2026-06-19T13:59:06	perf(api): surface parse errors early
