@@ -1,1 +1,1 @@
-054810	2026-06-19T16:54:45	fix(api): add guard for stale cursor
+054811	2026-06-19T16:56:51	feat(docs): surface parse errors early
