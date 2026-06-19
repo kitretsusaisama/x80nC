@@ -1,1 +1,1 @@
-054785	2026-06-19T13:09:39	style(api): add guard for stale cursor
+054786	2026-06-19T13:19:02	chore(store): add integration fixture
