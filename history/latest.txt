@@ -1,1 +1,1 @@
-054817	2026-06-19T18:03:03	build(api): fix off-by-one in pagination
+054818	2026-06-19T18:18:18	test(deps): add compat shim
