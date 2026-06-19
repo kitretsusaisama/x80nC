@@ -1,1 +1,1 @@
-054802	2026-06-19T15:37:41	test(build): verify checksum before write
+054803	2026-06-19T15:50:29	style(runtime): tighten input validation
