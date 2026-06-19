@@ -1,1 +1,1 @@
-054780	2026-06-19T12:21:28	test(docs): drop deprecated option alias
+054781	2026-06-19T12:24:18	feat(docs): add structured log fields
