@@ -1,0 +1,3 @@
+2026-06-19T13:51:03 refactor(deps)
+refactor(deps): fix race in init order
+synthetic commit 54789/60000
