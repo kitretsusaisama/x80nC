@@ -1,1 +1,1 @@
-054808	2026-06-19T16:43:03	docs(build): batch writes before flush
+054809	2026-06-19T16:49:45	refactor(api): tighten input validation
