@@ -1,1 +1,1 @@
-054783	2026-06-19T12:47:22	feat(cli): surface parse errors early
+054784	2026-06-19T13:06:54	docs(core): cache resolved config
