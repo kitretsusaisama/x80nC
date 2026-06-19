@@ -1,1 +1,1 @@
-054794	2026-06-19T14:49:03	fix(api): add retry backoff to client
+054795	2026-06-19T15:06:15	docs(ui): stabilise ordering of results
