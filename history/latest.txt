@@ -1,1 +1,1 @@
-054822	2026-06-19T18:54:11	test(api): fix race in init order
+054823	2026-06-19T19:12:08	fix(core): split loader from parser
