@@ -1,1 +1,1 @@
-054787	2026-06-19T13:24:21	docs(config): shorten critical section
+054788	2026-06-19T13:34:46	style(cli): add schema version field
