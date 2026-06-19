@@ -1,1 +1,1 @@
-054797	2026-06-19T15:11:09	ci(ui): fix off-by-one in pagination
+054798	2026-06-19T15:14:52	feat(deps): move constants to module
