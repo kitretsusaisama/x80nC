@@ -1,1 +1,1 @@
-054784	2026-06-19T13:06:54	docs(core): cache resolved config
+054785	2026-06-19T13:09:39	style(api): add guard for stale cursor
