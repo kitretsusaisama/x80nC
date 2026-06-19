@@ -1,1 +1,1 @@
-054800	2026-06-19T15:26:18	fix(deps): verify checksum before write
+054801	2026-06-19T15:30:30	fix(config): fix incorrect default
