@@ -1,1 +1,1 @@
-054821	2026-06-19T18:48:23	fix(config): bound queue growth
+054822	2026-06-19T18:54:11	test(api): fix race in init order
