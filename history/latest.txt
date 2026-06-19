@@ -1,1 +1,1 @@
-054790	2026-06-19T13:59:06	perf(api): surface parse errors early
+054791	2026-06-19T14:08:51	chore(cli): add guard for stale cursor
