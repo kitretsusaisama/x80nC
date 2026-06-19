@@ -1,1 +1,1 @@
-054823	2026-06-19T19:12:08	fix(core): split loader from parser
+054824	2026-06-19T19:19:11	ci(core): add missing null check
