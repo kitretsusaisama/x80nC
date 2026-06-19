@@ -1,1 +1,1 @@
-054796	2026-06-19T15:08:22	feat(build): simplify state machine
+054797	2026-06-19T15:11:09	ci(ui): fix off-by-one in pagination
