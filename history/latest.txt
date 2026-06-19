@@ -1,1 +1,1 @@
-054804	2026-06-19T15:56:05	feat(ui): add structured log fields
+054805	2026-06-19T16:10:42	perf(config): surface parse errors early
