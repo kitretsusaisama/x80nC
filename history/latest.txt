@@ -1,1 +1,1 @@
-054793	2026-06-19T14:33:55	feat(api): verify checksum before write
+054794	2026-06-19T14:49:03	fix(api): add retry backoff to client
