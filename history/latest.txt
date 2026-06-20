@@ -1,1 +1,1 @@
-054846	2026-06-20T17:03:05	chore(build): align naming with spec
+054847	2026-06-20T17:19:03	chore(store): add missing null check
