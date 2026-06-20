@@ -1,1 +1,1 @@
-054826	2026-06-20T09:25:03	refactor(runtime): document migration steps
+054827	2026-06-20T09:35:24	perf(runtime): surface parse errors early
