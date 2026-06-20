@@ -1,0 +1,3 @@
+2026-06-20T12:09:50 fix(cli)
+fix(cli): tighten input validation
+synthetic commit 54834/60000

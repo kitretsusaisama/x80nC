@@ -1,1 +1,1 @@
-054833	2026-06-20T12:04:55	build(config): fix incorrect default
+054834	2026-06-20T12:09:50	fix(cli): tighten input validation
