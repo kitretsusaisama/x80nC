@@ -1,1 +1,1 @@
-054847	2026-06-20T17:19:03	chore(store): add missing null check
+054848	2026-06-20T17:32:26	perf(config): replace magic number with constant
