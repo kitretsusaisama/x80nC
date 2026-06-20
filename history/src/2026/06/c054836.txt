@@ -1,0 +1,3 @@
+2026-06-20T12:48:50 refactor(store)
+refactor(store): harden path normalisation
+synthetic commit 54836/60000
