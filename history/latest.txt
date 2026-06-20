@@ -1,1 +1,1 @@
-054851	2026-06-20T18:46:17	chore(core): normalise unicode input
+054852	2026-06-20T19:28:51	perf(deps): add compat shim
