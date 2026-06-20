@@ -1,1 +1,1 @@
-054828	2026-06-20T10:25:32	perf(core): align naming with spec
+054829	2026-06-20T10:38:23	ci(cli): add guard for stale cursor
