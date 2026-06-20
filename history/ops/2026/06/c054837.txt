@@ -1,0 +1,3 @@
+2026-06-20T12:52:48 ci(store)
+ci(store): move constants to module
+synthetic commit 54837/60000
