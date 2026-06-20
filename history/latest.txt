@@ -1,1 +1,1 @@
-054830	2026-06-20T10:56:21	ci(cli): add retry backoff to client
+054831	2026-06-20T11:05:13	build(cli): replace magic number with constant
