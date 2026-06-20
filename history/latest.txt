@@ -1,1 +1,1 @@
-054843	2026-06-20T15:31:25	build(config): normalise unicode input
+054844	2026-06-20T16:16:52	chore(build): fix off-by-one in pagination
