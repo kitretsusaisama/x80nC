@@ -1,1 +1,1 @@
-054831	2026-06-20T11:05:13	build(cli): replace magic number with constant
+054832	2026-06-20T11:51:10	docs(cli): extract shared serializer
