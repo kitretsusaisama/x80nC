@@ -1,1 +1,1 @@
-054839	2026-06-20T14:18:00	perf(docs): fix race in init order
+054840	2026-06-20T14:32:45	perf(cli): split loader from parser
