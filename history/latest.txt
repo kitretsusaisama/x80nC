@@ -1,1 +1,1 @@
-054838	2026-06-20T13:37:29	fix(config): add schema version field
+054839	2026-06-20T14:18:00	perf(docs): fix race in init order
