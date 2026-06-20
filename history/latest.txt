@@ -1,1 +1,1 @@
-054850	2026-06-20T18:26:39	style(runtime): tighten input validation
+054851	2026-06-20T18:46:17	chore(core): normalise unicode input
