@@ -1,1 +1,1 @@
-054841	2026-06-20T14:53:17	feat(ui): batch writes before flush
+054842	2026-06-20T15:06:07	ci(runtime): add missing null check
