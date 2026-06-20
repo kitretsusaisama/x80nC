@@ -1,1 +1,1 @@
-054837	2026-06-20T12:52:48	ci(store): move constants to module
+054838	2026-06-20T13:37:29	fix(config): add schema version field
