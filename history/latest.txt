@@ -1,1 +1,1 @@
-054829	2026-06-20T10:38:23	ci(cli): add guard for stale cursor
+054830	2026-06-20T10:56:21	ci(cli): add retry backoff to client
