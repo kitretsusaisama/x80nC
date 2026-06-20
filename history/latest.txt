@@ -1,1 +1,1 @@
-054840	2026-06-20T14:32:45	perf(cli): split loader from parser
+054841	2026-06-20T14:53:17	feat(ui): batch writes before flush
