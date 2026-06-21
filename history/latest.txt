@@ -1,1 +1,1 @@
-054894	2026-06-21T17:05:48	refactor(api): batch writes before flush
+054895	2026-06-21T17:12:19	refactor(deps): drop deprecated option alias
