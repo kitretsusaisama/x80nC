@@ -1,1 +1,1 @@
-054864	2026-06-21T14:13:15	perf(deps): verify checksum before write
+054865	2026-06-21T14:21:27	style(store): extract shared serializer
