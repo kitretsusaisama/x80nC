@@ -1,1 +1,1 @@
-054891	2026-06-21T16:45:22	perf(store): surface parse errors early
+054892	2026-06-21T16:48:20	fix(api): add schema version field
