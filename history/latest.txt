@@ -1,1 +1,1 @@
-054882	2026-06-21T16:00:41	build(config): simplify state machine
+054883	2026-06-21T16:03:14	test(cli): add retry backoff to client
