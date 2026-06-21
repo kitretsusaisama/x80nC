@@ -1,1 +1,1 @@
-054856	2026-06-21T13:24:34	refactor(build): verify checksum before write
+054857	2026-06-21T13:29:45	test(build): fix incorrect default
