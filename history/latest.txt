@@ -1,1 +1,1 @@
-054897	2026-06-21T17:27:53	perf(core): drop deprecated option alias
+054898	2026-06-21T17:34:44	docs(runtime): cache resolved config
