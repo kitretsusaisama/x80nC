@@ -1,1 +1,1 @@
-054858	2026-06-21T13:32:15	perf(config): reduce allocation in hot loop
+054859	2026-06-21T13:33:16	feat(build): replace magic number with constant
