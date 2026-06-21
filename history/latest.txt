@@ -1,1 +1,1 @@
-054865	2026-06-21T14:21:27	style(store): extract shared serializer
+054866	2026-06-21T14:31:22	chore(api): verify checksum before write

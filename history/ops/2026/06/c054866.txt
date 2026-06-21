@@ -1,0 +1,3 @@
+2026-06-21T14:31:22 chore(api)
+chore(api): verify checksum before write
+synthetic commit 54866/60000
