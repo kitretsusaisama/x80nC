@@ -1,1 +1,1 @@
-054902	2026-06-21T18:02:12	test(cli): batch writes before flush
+054903	2026-06-21T18:03:09	build(cli): surface parse errors early
