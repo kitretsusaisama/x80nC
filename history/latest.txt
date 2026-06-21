@@ -1,1 +1,1 @@
-054913	2026-06-21T18:45:55	fix(ui): fix incorrect default
+054914	2026-06-21T18:48:39	perf(config): split loader from parser
