@@ -1,1 +1,1 @@
-054859	2026-06-21T13:33:16	feat(build): replace magic number with constant
+054860	2026-06-21T13:40:12	refactor(ui): fix off-by-one in pagination
