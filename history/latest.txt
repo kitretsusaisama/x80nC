@@ -1,1 +1,1 @@
-054860	2026-06-21T13:40:12	refactor(ui): fix off-by-one in pagination
+054861	2026-06-21T13:47:14	refactor(runtime): surface parse errors early
