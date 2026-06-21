@@ -1,1 +1,1 @@
-054909	2026-06-21T18:28:27	test(runtime): collapse duplicate helpers
+054910	2026-06-21T18:33:52	docs(docs): batch writes before flush
