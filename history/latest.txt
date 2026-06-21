@@ -1,1 +1,1 @@
-054895	2026-06-21T17:12:19	refactor(deps): drop deprecated option alias
+054896	2026-06-21T17:19:41	perf(api): remove dead branch
