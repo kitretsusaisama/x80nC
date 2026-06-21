@@ -1,1 +1,1 @@
-054912	2026-06-21T18:45:10	docs(core): guard against empty payload
+054913	2026-06-21T18:45:55	fix(ui): fix incorrect default
