@@ -1,1 +1,1 @@
-054873	2026-06-21T15:00:21	feat(api): add timeout to outbound call
+054874	2026-06-21T15:01:34	style(build): replace magic number with constant
