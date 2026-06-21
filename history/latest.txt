@@ -1,1 +1,1 @@
-054861	2026-06-21T13:47:14	refactor(runtime): surface parse errors early
+054862	2026-06-21T13:56:52	test(api): add retry backoff to client
