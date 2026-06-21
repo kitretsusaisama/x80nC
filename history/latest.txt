@@ -1,1 +1,1 @@
-054890	2026-06-21T16:42:18	build(cli): align naming with spec
+054891	2026-06-21T16:45:22	perf(store): surface parse errors early
