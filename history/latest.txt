@@ -1,1 +1,1 @@
-054867	2026-06-21T14:34:26	feat(ui): bound queue growth
+054868	2026-06-21T14:43:59	test(api): extract shared serializer
