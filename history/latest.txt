@@ -1,1 +1,1 @@
-054876	2026-06-21T15:13:48	feat(ui): pin dependency range
+054877	2026-06-21T15:24:10	build(docs): reduce allocation in hot loop
