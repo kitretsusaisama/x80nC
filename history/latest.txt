@@ -1,1 +1,1 @@
-054885	2026-06-21T16:14:42	style(api): document error codes
+054886	2026-06-21T16:17:47	docs(api): harden path normalisation
