@@ -1,1 +1,1 @@
-054881	2026-06-21T15:56:33	test(cli): add compat shim
+054882	2026-06-21T16:00:41	build(config): simplify state machine
