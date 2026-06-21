@@ -1,1 +1,1 @@
-054857	2026-06-21T13:29:45	test(build): fix incorrect default
+054858	2026-06-21T13:32:15	perf(config): reduce allocation in hot loop
