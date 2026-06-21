@@ -1,1 +1,1 @@
-054900	2026-06-21T17:55:23	feat(deps): align naming with spec
+054901	2026-06-21T17:59:23	chore(runtime): add schema version field
