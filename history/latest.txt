@@ -1,1 +1,1 @@
-054855	2026-06-21T13:14:53	ci(api): simplify state machine
+054856	2026-06-21T13:24:34	refactor(build): verify checksum before write
