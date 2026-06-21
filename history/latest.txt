@@ -1,1 +1,1 @@
-054896	2026-06-21T17:19:41	perf(api): remove dead branch
+054897	2026-06-21T17:27:53	perf(core): drop deprecated option alias
