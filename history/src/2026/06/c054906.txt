@@ -1,0 +1,3 @@
+2026-06-21T18:13:06 refactor(api)
+refactor(api): drop deprecated option alias
+synthetic commit 54906/60000
