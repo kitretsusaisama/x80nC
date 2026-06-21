@@ -1,1 +1,1 @@
-054892	2026-06-21T16:48:20	fix(api): add schema version field
+054893	2026-06-21T16:58:25	style(core): add compat shim
