@@ -1,1 +1,1 @@
-054910	2026-06-21T18:33:52	docs(docs): batch writes before flush
+054911	2026-06-21T18:37:33	refactor(build): add structured log fields
