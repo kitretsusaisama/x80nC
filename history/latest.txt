@@ -1,1 +1,1 @@
-054901	2026-06-21T17:59:23	chore(runtime): add schema version field
+054902	2026-06-21T18:02:12	test(cli): batch writes before flush
