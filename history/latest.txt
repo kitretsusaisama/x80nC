@@ -1,1 +1,1 @@
-054874	2026-06-21T15:01:34	style(build): replace magic number with constant
+054875	2026-06-21T15:03:35	docs(config): collapse duplicate helpers
