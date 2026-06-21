@@ -1,1 +1,1 @@
-054887	2026-06-21T16:23:37	ci(config): clean up unused imports
+054888	2026-06-21T16:28:24	test(build): extract shared serializer
