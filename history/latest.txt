@@ -1,1 +1,1 @@
-054877	2026-06-21T15:24:10	build(docs): reduce allocation in hot loop
+054878	2026-06-21T15:33:23	perf(build): drop deprecated option alias
