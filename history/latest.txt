@@ -1,1 +1,1 @@
-054915	2026-06-21T18:50:23	style(docs): add retry backoff to client
+054916	2026-06-21T18:59:31	feat(api): batch writes before flush
