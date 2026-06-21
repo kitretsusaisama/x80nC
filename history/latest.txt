@@ -1,1 +1,1 @@
-054893	2026-06-21T16:58:25	style(core): add compat shim
+054894	2026-06-21T17:05:48	refactor(api): batch writes before flush
