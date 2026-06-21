@@ -1,1 +1,1 @@
-054866	2026-06-21T14:31:22	chore(api): verify checksum before write
+054867	2026-06-21T14:34:26	feat(ui): bound queue growth
