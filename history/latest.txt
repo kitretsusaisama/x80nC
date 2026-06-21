@@ -1,1 +1,1 @@
-054911	2026-06-21T18:37:33	refactor(build): add structured log fields
+054912	2026-06-21T18:45:10	docs(core): guard against empty payload
