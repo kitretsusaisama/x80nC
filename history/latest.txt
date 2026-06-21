@@ -1,1 +1,1 @@
-054904	2026-06-21T18:06:37	refactor(build): stabilise ordering of results
+054905	2026-06-21T18:12:01	refactor(core): extract shared serializer
