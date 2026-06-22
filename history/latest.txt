@@ -1,1 +1,1 @@
-054916	2026-06-21T18:59:31	feat(api): batch writes before flush
+054917	2026-06-22T11:06:41	docs(core): shorten critical section
