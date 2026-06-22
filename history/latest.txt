@@ -1,1 +1,1 @@
-054921	2026-06-22T21:38:16	refactor(core): collapse duplicate helpers
+054922	2026-06-22T22:22:48	build(store): make shutdown idempotent
