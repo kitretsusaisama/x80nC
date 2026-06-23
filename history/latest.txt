@@ -1,1 +1,1 @@
-054930	2026-06-23T17:25:44	docs(ui): document migration steps
+054931	2026-06-23T18:15:37	build(ui): normalise unicode input
