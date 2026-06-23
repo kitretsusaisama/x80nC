@@ -1,1 +1,1 @@
-054931	2026-06-23T18:15:37	build(ui): normalise unicode input
+054932	2026-06-23T18:53:39	test(cli): guard against empty payload
