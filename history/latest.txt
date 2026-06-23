@@ -1,1 +1,1 @@
-054924	2026-06-23T12:56:09	feat(cli): document migration steps
+054925	2026-06-23T13:59:11	test(cli): make shutdown idempotent
