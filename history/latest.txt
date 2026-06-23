@@ -1,1 +1,1 @@
-054928	2026-06-23T15:22:09	refactor(docs): add bench for sort path
+054929	2026-06-23T16:24:00	feat(core): batch writes before flush
