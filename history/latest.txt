@@ -1,1 +1,1 @@
-054934	2026-06-23T20:02:41	refactor(store): move constants to module
+054935	2026-06-24T09:52:26	docs(config): fix off-by-one in pagination
