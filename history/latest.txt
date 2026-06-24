@@ -1,1 +1,1 @@
-054936	2026-06-24T11:18:53	build(api): replace magic number with constant
+054937	2026-06-24T14:06:05	perf(build): fix race in init order
