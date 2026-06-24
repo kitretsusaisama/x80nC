@@ -1,1 +1,1 @@
-054939	2026-06-24T18:04:11	ci(runtime): extract shared serializer
+054940	2026-06-24T19:55:27	chore(build): add compat shim
