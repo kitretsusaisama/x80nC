@@ -1,1 +1,1 @@
-054938	2026-06-24T16:22:14	test(build): split loader from parser
+054939	2026-06-24T18:04:11	ci(runtime): extract shared serializer
