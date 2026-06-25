@@ -1,1 +1,1 @@
-054970	2026-06-25T17:14:36	docs(ui): drop deprecated option alias
+054971	2026-06-25T17:27:30	ci(core): add schema version field
