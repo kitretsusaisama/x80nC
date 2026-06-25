@@ -1,1 +1,1 @@
-054942	2026-06-25T11:36:00	perf(deps): add structured log fields
+054943	2026-06-25T11:44:37	fix(build): add regression test for parser
