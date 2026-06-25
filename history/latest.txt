@@ -1,1 +1,1 @@
-054977	2026-06-25T18:20:13	style(deps): harden path normalisation
+054978	2026-06-25T18:28:26	feat(config): add timeout to outbound call
