@@ -1,1 +1,1 @@
-054950	2026-06-25T13:33:56	perf(build): add missing null check
+054951	2026-06-25T13:42:13	build(deps): add regression test for parser
