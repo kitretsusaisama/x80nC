@@ -1,1 +1,1 @@
-054960	2026-06-25T15:40:22	perf(build): avoid double close
+054961	2026-06-25T15:58:42	refactor(config): tighten input validation
