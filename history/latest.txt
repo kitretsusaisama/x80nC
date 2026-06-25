@@ -1,1 +1,1 @@
-054974	2026-06-25T17:48:28	perf(core): add retry backoff to client
+054975	2026-06-25T18:08:16	docs(core): document migration steps
