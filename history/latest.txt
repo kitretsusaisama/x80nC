@@ -1,1 +1,1 @@
-054946	2026-06-25T12:33:57	test(deps): fix race in init order
+054947	2026-06-25T12:52:13	feat(core): bound queue growth
