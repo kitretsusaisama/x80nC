@@ -1,1 +1,1 @@
-054972	2026-06-25T17:30:12	docs(build): add timeout to outbound call
+054973	2026-06-25T17:36:00	test(cli): add structured log fields
