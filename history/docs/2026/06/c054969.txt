@@ -1,0 +1,3 @@
+2026-06-25T16:51:40 docs(docs)
+docs(docs): fix off-by-one in pagination
+synthetic commit 54969/60000
