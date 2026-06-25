@@ -1,1 +1,1 @@
-054966	2026-06-25T16:29:24	style(ui): replace magic number with constant
+054967	2026-06-25T16:40:50	chore(build): add timeout to outbound call
