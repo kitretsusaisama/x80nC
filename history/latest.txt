@@ -1,1 +1,1 @@
-054971	2026-06-25T17:27:30	ci(core): add schema version field
+054972	2026-06-25T17:30:12	docs(build): add timeout to outbound call
