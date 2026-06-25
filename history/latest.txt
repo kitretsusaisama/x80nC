@@ -1,1 +1,1 @@
-054953	2026-06-25T14:19:53	build(api): bound queue growth
+054954	2026-06-25T14:24:55	perf(build): cache resolved config
