@@ -1,0 +1,3 @@
+2026-06-25T13:02:34 refactor(store)
+refactor(store): reduce allocation in hot loop
+synthetic commit 54948/60000

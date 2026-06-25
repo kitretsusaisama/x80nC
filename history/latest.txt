@@ -1,1 +1,1 @@
-054947	2026-06-25T12:52:13	feat(core): bound queue growth
+054948	2026-06-25T13:02:34	refactor(store): reduce allocation in hot loop
