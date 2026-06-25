@@ -1,1 +1,1 @@
-054973	2026-06-25T17:36:00	test(cli): add structured log fields
+054974	2026-06-25T17:48:28	perf(core): add retry backoff to client
