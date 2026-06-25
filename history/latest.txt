@@ -1,1 +1,1 @@
-054961	2026-06-25T15:58:42	refactor(config): tighten input validation
+054962	2026-06-25T16:05:36	chore(docs): batch writes before flush
