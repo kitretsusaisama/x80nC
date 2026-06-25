@@ -1,1 +1,1 @@
-054944	2026-06-25T12:03:43	test(cli): drop deprecated option alias
+054945	2026-06-25T12:23:08	fix(ui): harden path normalisation
