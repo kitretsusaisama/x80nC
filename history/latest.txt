@@ -1,1 +1,1 @@
-054983	2026-06-26T17:10:09	test(build): fix off-by-one in pagination
+054984	2026-06-26T20:31:58	docs(ui): move constants to module
