@@ -1,1 +1,1 @@
-054979	2026-06-25T18:31:35	perf(deps): collapse duplicate helpers
+054980	2026-06-26T12:26:37	docs(config): extract shared serializer
