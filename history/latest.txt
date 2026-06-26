@@ -1,1 +1,1 @@
-054981	2026-06-26T12:54:05	build(runtime): batch writes before flush
+054982	2026-06-26T13:48:06	fix(build): pin dependency range
