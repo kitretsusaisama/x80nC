@@ -1,1 +1,1 @@
-054980	2026-06-26T12:26:37	docs(config): extract shared serializer
+054981	2026-06-26T12:54:05	build(runtime): batch writes before flush
