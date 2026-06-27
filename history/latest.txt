@@ -1,1 +1,1 @@
-055023	2026-06-27T15:25:35	chore(core): add bench for sort path
+055024	2026-06-27T15:37:35	ci(cli): add compat shim
