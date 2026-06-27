@@ -1,1 +1,1 @@
-055014	2026-06-27T14:10:12	build(config): drop deprecated option alias
+055015	2026-06-27T14:17:36	test(config): add missing null check
