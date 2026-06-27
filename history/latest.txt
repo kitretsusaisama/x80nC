@@ -1,1 +1,1 @@
-055018	2026-06-27T14:36:27	perf(api): document migration steps
+055019	2026-06-27T14:38:32	feat(docs): split loader from parser
