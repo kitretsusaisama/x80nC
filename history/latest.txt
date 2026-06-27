@@ -1,1 +1,1 @@
-055020	2026-06-27T14:50:10	ci(cli): split loader from parser
+055021	2026-06-27T14:55:07	test(config): replace magic number with constant
