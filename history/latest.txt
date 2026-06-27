@@ -1,1 +1,1 @@
-055041	2026-06-27T18:17:56	test(runtime): document error codes
+055042	2026-06-27T18:25:57	fix(docs): replace magic number with constant
