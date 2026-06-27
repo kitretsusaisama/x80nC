@@ -1,1 +1,1 @@
-055016	2026-06-27T14:22:50	perf(store): harden path normalisation
+055017	2026-06-27T14:32:21	test(config): make shutdown idempotent
