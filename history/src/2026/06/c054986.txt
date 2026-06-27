@@ -1,0 +1,3 @@
+2026-06-27T10:34:56 style(docs)
+style(docs): add missing null check
+synthetic commit 54986/60000
