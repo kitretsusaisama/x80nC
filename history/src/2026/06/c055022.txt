@@ -1,0 +1,3 @@
+2026-06-27T15:10:02 fix(docs)
+fix(docs): replace magic number with constant
+synthetic commit 55022/60000
