@@ -1,1 +1,1 @@
-055013	2026-06-27T14:00:21	chore(runtime): add integration fixture
+055014	2026-06-27T14:10:12	build(config): drop deprecated option alias
