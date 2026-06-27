@@ -1,1 +1,1 @@
-055007	2026-06-27T13:13:02	test(store): simplify state machine
+055008	2026-06-27T13:27:40	perf(store): add missing null check
