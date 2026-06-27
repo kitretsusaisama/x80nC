@@ -1,1 +1,1 @@
-054996	2026-06-27T12:01:25	style(config): reduce allocation in hot loop
+054997	2026-06-27T12:03:54	test(cli): normalise unicode input
