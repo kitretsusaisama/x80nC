@@ -1,1 +1,1 @@
-054991	2026-06-27T11:33:00	refactor(build): make shutdown idempotent
+054992	2026-06-27T11:37:06	test(build): simplify state machine
