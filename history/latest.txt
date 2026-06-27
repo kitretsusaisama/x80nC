@@ -1,1 +1,1 @@
-055001	2026-06-27T12:31:24	refactor(api): stabilise ordering of results
+055002	2026-06-27T12:36:06	refactor(runtime): extract shared serializer
