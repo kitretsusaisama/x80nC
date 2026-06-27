@@ -1,1 +1,1 @@
-054997	2026-06-27T12:03:54	test(cli): normalise unicode input
+054998	2026-06-27T12:11:11	chore(cli): cache resolved config
