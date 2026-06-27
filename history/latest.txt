@@ -1,1 +1,1 @@
-055035	2026-06-27T17:29:30	refactor(docs): tighten input validation
+055036	2026-06-27T17:43:58	docs(cli): reduce allocation in hot loop
