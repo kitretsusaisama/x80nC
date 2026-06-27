@@ -1,1 +1,1 @@
-054999	2026-06-27T12:26:26	style(core): bound queue growth
+055000	2026-06-27T12:29:42	feat(config): surface parse errors early
