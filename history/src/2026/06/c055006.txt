@@ -1,0 +1,3 @@
+2026-06-27T13:06:52 fix(ui)
+fix(ui): normalise unicode input
+synthetic commit 55006/60000
