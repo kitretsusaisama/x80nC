@@ -1,1 +1,1 @@
-055036	2026-06-27T17:43:58	docs(cli): reduce allocation in hot loop
+055037	2026-06-27T17:48:17	docs(config): replace magic number with constant
