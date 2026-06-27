@@ -1,1 +1,1 @@
-055000	2026-06-27T12:29:42	feat(config): surface parse errors early
+055001	2026-06-27T12:31:24	refactor(api): stabilise ordering of results
