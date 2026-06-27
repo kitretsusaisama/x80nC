@@ -1,1 +1,1 @@
-055017	2026-06-27T14:32:21	test(config): make shutdown idempotent
+055018	2026-06-27T14:36:27	perf(api): document migration steps
