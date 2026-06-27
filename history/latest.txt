@@ -1,1 +1,1 @@
-055027	2026-06-27T16:13:25	test(deps): surface parse errors early
+055028	2026-06-27T16:27:15	refactor(api): replace magic number with constant
