@@ -1,1 +1,1 @@
-054988	2026-06-27T10:58:14	chore(build): fix race in init order
+054989	2026-06-27T11:06:47	perf(config): add regression test for parser
