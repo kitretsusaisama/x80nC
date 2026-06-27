@@ -1,1 +1,1 @@
-055010	2026-06-27T13:30:11	test(deps): add missing null check
+055011	2026-06-27T13:36:33	refactor(docs): add integration fixture
