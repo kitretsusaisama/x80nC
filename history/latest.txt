@@ -1,1 +1,1 @@
-055004	2026-06-27T12:47:21	style(ui): split loader from parser
+055005	2026-06-27T12:53:59	refactor(core): add schema version field
