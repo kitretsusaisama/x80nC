@@ -1,1 +1,1 @@
-055026	2026-06-27T15:59:41	docs(api): add schema version field
+055027	2026-06-27T16:13:25	test(deps): surface parse errors early
