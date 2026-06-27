@@ -1,1 +1,1 @@
-054990	2026-06-27T11:22:31	perf(cli): batch writes before flush
+054991	2026-06-27T11:33:00	refactor(build): make shutdown idempotent
