@@ -1,1 +1,1 @@
-054995	2026-06-27T11:53:09	ci(docs): normalise unicode input
+054996	2026-06-27T12:01:25	style(config): reduce allocation in hot loop
