@@ -1,1 +1,1 @@
-055032	2026-06-27T16:57:14	perf(build): remove dead branch
+055033	2026-06-27T17:05:57	refactor(store): fix incorrect default
