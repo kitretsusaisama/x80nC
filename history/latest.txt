@@ -1,1 +1,1 @@
-055024	2026-06-27T15:37:35	ci(cli): add compat shim
+055025	2026-06-27T15:46:36	build(runtime): document migration steps
