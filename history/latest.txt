@@ -1,1 +1,1 @@
-055015	2026-06-27T14:17:36	test(config): add missing null check
+055016	2026-06-27T14:22:50	perf(store): harden path normalisation
