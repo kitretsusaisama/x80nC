@@ -1,1 +1,1 @@
-055037	2026-06-27T17:48:17	docs(config): replace magic number with constant
+055038	2026-06-27T17:54:31	test(config): harden path normalisation
