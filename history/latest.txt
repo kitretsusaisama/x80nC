@@ -1,1 +1,1 @@
-055045	2026-06-28T09:57:52	style(store): fix race in init order
+055046	2026-06-28T10:06:51	refactor(core): pin dependency range
