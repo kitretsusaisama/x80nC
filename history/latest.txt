@@ -1,1 +1,1 @@
-055046	2026-06-28T10:06:51	refactor(core): pin dependency range
+055047	2026-06-28T10:21:29	perf(store): cache resolved config
