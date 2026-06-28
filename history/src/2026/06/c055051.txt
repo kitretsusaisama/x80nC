@@ -1,0 +1,3 @@
+2026-06-28T12:23:28 feat(store)
+feat(store): move constants to module
+synthetic commit 55051/60000
