@@ -1,1 +1,1 @@
-055059	2026-06-28T17:23:56	chore(core): add missing null check
+055060	2026-06-28T18:29:29	build(ui): cache resolved config
