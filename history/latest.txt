@@ -1,1 +1,1 @@
-055058	2026-06-28T17:19:16	feat(runtime): batch writes before flush
+055059	2026-06-28T17:23:56	chore(core): add missing null check
