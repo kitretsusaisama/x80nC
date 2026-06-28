@@ -1,0 +1,3 @@
+2026-06-28T09:39:51 refactor(cli)
+refactor(cli): surface parse errors early
+synthetic commit 55044/60000
