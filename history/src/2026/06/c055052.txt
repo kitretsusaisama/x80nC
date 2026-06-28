@@ -1,0 +1,3 @@
+2026-06-28T13:22:00 refactor(store)
+refactor(store): normalise unicode input
+synthetic commit 55052/60000
