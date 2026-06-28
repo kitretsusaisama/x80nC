@@ -1,1 +1,1 @@
-055049	2026-06-28T11:11:20	chore(build): add timeout to outbound call
+055050	2026-06-28T11:31:41	fix(ui): cache resolved config
