@@ -1,1 +1,1 @@
-055056	2026-06-28T16:04:05	test(cli): collapse duplicate helpers
+055057	2026-06-28T16:56:24	chore(cli): guard against empty payload
