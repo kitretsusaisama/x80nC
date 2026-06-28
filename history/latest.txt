@@ -1,1 +1,1 @@
-055057	2026-06-28T16:56:24	chore(cli): guard against empty payload
+055058	2026-06-28T17:19:16	feat(runtime): batch writes before flush

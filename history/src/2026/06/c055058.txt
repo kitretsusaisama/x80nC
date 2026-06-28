@@ -1,0 +1,3 @@
+2026-06-28T17:19:16 feat(runtime)
+feat(runtime): batch writes before flush
+synthetic commit 55058/60000
