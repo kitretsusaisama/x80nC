@@ -1,1 +1,1 @@
-055044	2026-06-28T09:39:51	refactor(cli): surface parse errors early
+055045	2026-06-28T09:57:52	style(store): fix race in init order
