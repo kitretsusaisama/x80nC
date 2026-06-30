@@ -1,1 +1,1 @@
-055091	2026-06-30T15:24:53	perf(deps): align naming with spec
+055092	2026-06-30T15:32:22	fix(runtime): collapse duplicate helpers
