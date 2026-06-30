@@ -1,1 +1,1 @@
-055083	2026-06-30T13:27:33	test(api): tighten input validation
+055084	2026-06-30T13:40:02	feat(deps): add guard for stale cursor
