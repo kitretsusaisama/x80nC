@@ -1,1 +1,1 @@
-055076	2026-06-30T11:22:00	perf(store): add retry backoff to client
+055077	2026-06-30T11:27:02	fix(api): bound queue growth
