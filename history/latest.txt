@@ -1,1 +1,1 @@
-055067	2026-06-29T19:52:12	style(api): extract shared serializer
+055068	2026-06-30T09:10:51	docs(build): guard against empty payload
