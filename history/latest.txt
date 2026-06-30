@@ -1,1 +1,1 @@
-055086	2026-06-30T13:55:34	test(core): stabilise ordering of results
+055087	2026-06-30T14:24:25	chore(api): make shutdown idempotent
