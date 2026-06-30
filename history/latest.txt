@@ -1,1 +1,1 @@
-055087	2026-06-30T14:24:25	chore(api): make shutdown idempotent
+055088	2026-06-30T14:25:10	fix(config): reduce allocation in hot loop
