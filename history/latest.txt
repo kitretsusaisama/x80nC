@@ -1,1 +1,1 @@
-055084	2026-06-30T13:40:02	feat(deps): add guard for stale cursor
+055085	2026-06-30T13:41:51	test(docs): add retry backoff to client
