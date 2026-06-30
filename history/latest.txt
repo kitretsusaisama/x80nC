@@ -1,1 +1,1 @@
-055079	2026-06-30T12:10:11	refactor(deps): fix race in init order
+055080	2026-06-30T12:21:27	build(cli): pin dependency range
