@@ -1,1 +1,1 @@
-055097	2026-06-30T17:28:10	style(core): document error codes
+055098	2026-06-30T17:51:36	style(runtime): replace magic number with constant
