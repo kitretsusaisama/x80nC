@@ -1,1 +1,1 @@
-055090	2026-06-30T14:54:19	ci(store): tighten input validation
+055091	2026-06-30T15:24:53	perf(deps): align naming with spec
