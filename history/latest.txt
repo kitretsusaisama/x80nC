@@ -1,1 +1,1 @@
-055073	2026-06-30T10:45:40	fix(build): add timeout to outbound call
+055074	2026-06-30T10:46:31	feat(runtime): fix race in init order

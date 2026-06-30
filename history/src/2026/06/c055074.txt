@@ -1,0 +1,3 @@
+2026-06-30T10:46:31 feat(runtime)
+feat(runtime): fix race in init order
+synthetic commit 55074/60000
