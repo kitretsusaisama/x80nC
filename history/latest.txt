@@ -1,1 +1,1 @@
-055104	2026-06-30T19:55:23	feat(config): simplify state machine
+055105	2026-06-30T20:16:17	refactor(api): fix off-by-one in pagination
