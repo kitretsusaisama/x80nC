@@ -1,1 +1,1 @@
-055089	2026-06-30T14:28:24	fix(config): simplify state machine
+055090	2026-06-30T14:54:19	ci(store): tighten input validation
