@@ -1,1 +1,1 @@
-055069	2026-06-30T09:25:16	feat(deps): add timeout to outbound call
+055070	2026-06-30T09:43:26	chore(core): batch writes before flush
