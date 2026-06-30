@@ -1,1 +1,1 @@
-055096	2026-06-30T17:03:54	feat(runtime): verify checksum before write
+055097	2026-06-30T17:28:10	style(core): document error codes
