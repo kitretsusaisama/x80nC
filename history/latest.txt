@@ -1,1 +1,1 @@
-055101	2026-06-30T18:34:14	style(store): document migration steps
+055102	2026-06-30T19:00:34	docs(deps): move constants to module
