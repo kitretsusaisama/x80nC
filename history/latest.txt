@@ -1,1 +1,1 @@
-055095	2026-06-30T16:46:08	chore(core): collapse duplicate helpers
+055096	2026-06-30T17:03:54	feat(runtime): verify checksum before write
