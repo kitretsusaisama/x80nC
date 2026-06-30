@@ -1,1 +1,1 @@
-055100	2026-06-30T18:31:35	build(core): simplify state machine
+055101	2026-06-30T18:34:14	style(store): document migration steps
