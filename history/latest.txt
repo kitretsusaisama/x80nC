@@ -1,1 +1,1 @@
-055099	2026-06-30T18:07:34	feat(runtime): reduce allocation in hot loop
+055100	2026-06-30T18:31:35	build(core): simplify state machine
