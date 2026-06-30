@@ -1,1 +1,1 @@
-055103	2026-06-30T19:28:56	feat(core): document migration steps
+055104	2026-06-30T19:55:23	feat(config): simplify state machine
