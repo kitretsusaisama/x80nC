@@ -1,1 +1,1 @@
-055102	2026-06-30T19:00:34	docs(deps): move constants to module
+055103	2026-06-30T19:28:56	feat(core): document migration steps
