@@ -1,1 +1,1 @@
-055110	2026-07-01T14:42:10	fix(deps): add bench for sort path
+055111	2026-07-01T15:18:49	chore(store): verify checksum before write

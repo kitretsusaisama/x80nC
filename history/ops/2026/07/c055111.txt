@@ -1,0 +1,3 @@
+2026-07-01T15:18:49 chore(store)
+chore(store): verify checksum before write
+synthetic commit 55111/60000
