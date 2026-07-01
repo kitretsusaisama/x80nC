@@ -1,1 +1,1 @@
-055107	2026-06-30T20:39:06	test(cli): add compat shim
+055108	2026-07-01T12:47:26	refactor(build): add structured log fields
