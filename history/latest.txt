@@ -1,1 +1,1 @@
-055137	2026-07-02T19:39:52	refactor(ui): stabilise ordering of results
+055138	2026-07-02T20:19:08	chore(core): add bench for sort path
