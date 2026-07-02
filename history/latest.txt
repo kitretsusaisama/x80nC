@@ -1,1 +1,1 @@
-055130	2026-07-02T16:45:36	docs(cli): normalise unicode input
+055131	2026-07-02T16:53:28	chore(config): drop deprecated option alias
