@@ -1,1 +1,1 @@
-055123	2026-07-02T14:14:02	build(runtime): extract shared serializer
+055124	2026-07-02T14:27:55	style(deps): add retry backoff to client
