@@ -1,1 +1,1 @@
-055134	2026-07-02T17:54:06	refactor(deps): shorten critical section
+055135	2026-07-02T18:35:07	ci(build): add missing null check
