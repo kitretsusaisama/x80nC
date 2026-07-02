@@ -1,1 +1,1 @@
-055114	2026-07-02T10:12:55	style(api): fix off-by-one in pagination
+055115	2026-07-02T10:47:23	perf(config): stabilise ordering of results
