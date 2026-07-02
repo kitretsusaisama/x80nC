@@ -1,1 +1,1 @@
-055115	2026-07-02T10:47:23	perf(config): stabilise ordering of results
+055116	2026-07-02T11:35:47	perf(store): reduce allocation in hot loop
