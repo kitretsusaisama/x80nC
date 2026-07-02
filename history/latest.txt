@@ -1,1 +1,1 @@
-055116	2026-07-02T11:35:47	perf(store): reduce allocation in hot loop
+055117	2026-07-02T11:48:32	chore(cli): add schema version field
