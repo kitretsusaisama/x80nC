@@ -1,1 +1,1 @@
-055122	2026-07-02T14:07:08	test(api): stabilise ordering of results
+055123	2026-07-02T14:14:02	build(runtime): extract shared serializer
