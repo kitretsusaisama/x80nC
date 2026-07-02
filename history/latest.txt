@@ -1,1 +1,1 @@
-055135	2026-07-02T18:35:07	ci(build): add missing null check
+055136	2026-07-02T19:03:03	feat(store): bound queue growth
