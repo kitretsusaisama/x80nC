@@ -1,1 +1,1 @@
-055132	2026-07-02T17:03:42	feat(build): document error codes
+055133	2026-07-02T17:22:31	perf(deps): simplify state machine
