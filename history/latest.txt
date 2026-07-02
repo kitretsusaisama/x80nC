@@ -1,1 +1,1 @@
-055138	2026-07-02T20:19:08	chore(core): add bench for sort path
+055139	2026-07-02T20:38:59	refactor(cli): add schema version field
