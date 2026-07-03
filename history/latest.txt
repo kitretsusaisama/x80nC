@@ -1,1 +1,1 @@
-055166	2026-07-03T17:00:08	ci(cli): stabilise ordering of results
+055167	2026-07-03T17:01:31	chore(store): drop deprecated option alias
