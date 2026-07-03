@@ -1,1 +1,1 @@
-055174	2026-07-03T18:26:51	fix(docs): pin dependency range
+055175	2026-07-03T18:41:55	test(store): fix off-by-one in pagination
