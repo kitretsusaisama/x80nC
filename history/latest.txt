@@ -1,1 +1,1 @@
-055164	2026-07-03T16:33:31	refactor(docs): add guard for stale cursor
+055165	2026-07-03T16:48:51	chore(core): bound queue growth
