@@ -1,1 +1,1 @@
-055188	2026-07-03T20:32:39	refactor(build): replace magic number with constant
+055189	2026-07-03T20:36:46	fix(store): stabilise ordering of results
