@@ -1,1 +1,1 @@
-055139	2026-07-02T20:38:59	refactor(cli): add schema version field
+055140	2026-07-03T13:21:10	style(cli): surface parse errors early
