@@ -1,1 +1,1 @@
-055156	2026-07-03T15:12:17	docs(core): cache resolved config
+055157	2026-07-03T15:16:08	style(runtime): add structured log fields
