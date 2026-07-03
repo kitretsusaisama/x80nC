@@ -1,1 +1,1 @@
-055186	2026-07-03T20:18:01	chore(api): add guard for stale cursor
+055187	2026-07-03T20:22:34	docs(docs): drop deprecated option alias
