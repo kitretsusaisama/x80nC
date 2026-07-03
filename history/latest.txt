@@ -1,1 +1,1 @@
-055176	2026-07-03T18:44:05	docs(cli): batch writes before flush
+055177	2026-07-03T18:55:22	test(cli): add schema version field
