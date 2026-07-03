@@ -1,1 +1,1 @@
-055189	2026-07-03T20:36:46	fix(store): stabilise ordering of results
+055190	2026-07-03T20:42:41	refactor(cli): make shutdown idempotent
