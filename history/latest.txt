@@ -1,1 +1,1 @@
-055172	2026-07-03T17:55:37	chore(config): pin dependency range
+055173	2026-07-03T18:10:42	refactor(runtime): fix race in init order
