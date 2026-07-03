@@ -1,1 +1,1 @@
-055140	2026-07-03T13:21:10	style(cli): surface parse errors early
+055141	2026-07-03T13:23:06	refactor(build): add missing null check
