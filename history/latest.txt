@@ -1,1 +1,1 @@
-055171	2026-07-03T17:39:09	ci(deps): guard against empty payload
+055172	2026-07-03T17:55:37	chore(config): pin dependency range
