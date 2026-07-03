@@ -1,1 +1,1 @@
-055187	2026-07-03T20:22:34	docs(docs): drop deprecated option alias
+055188	2026-07-03T20:32:39	refactor(build): replace magic number with constant
