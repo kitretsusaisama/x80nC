@@ -1,1 +1,1 @@
-055147	2026-07-03T14:02:19	ci(docs): fix race in init order
+055148	2026-07-03T14:04:21	docs(core): replace magic number with constant
