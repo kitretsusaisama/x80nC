@@ -1,1 +1,1 @@
-055167	2026-07-03T17:01:31	chore(store): drop deprecated option alias
+055168	2026-07-03T17:02:58	refactor(ui): harden path normalisation
