@@ -1,1 +1,1 @@
-055163	2026-07-03T16:20:23	build(core): remove dead branch
+055164	2026-07-03T16:33:31	refactor(docs): add guard for stale cursor
