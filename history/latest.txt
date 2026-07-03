@@ -1,1 +1,1 @@
-055175	2026-07-03T18:41:55	test(store): fix off-by-one in pagination
+055176	2026-07-03T18:44:05	docs(cli): batch writes before flush
