@@ -1,1 +1,1 @@
-055170	2026-07-03T17:32:02	chore(config): add compat shim
+055171	2026-07-03T17:39:09	ci(deps): guard against empty payload
