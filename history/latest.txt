@@ -1,1 +1,1 @@
-055152	2026-07-03T14:34:53	test(api): fix off-by-one in pagination
+055153	2026-07-03T14:41:45	feat(docs): collapse duplicate helpers
