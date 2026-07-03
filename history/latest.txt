@@ -1,1 +1,1 @@
-055190	2026-07-03T20:42:41	refactor(cli): make shutdown idempotent
+055191	2026-07-03T20:54:17	refactor(store): extract shared serializer
