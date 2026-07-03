@@ -1,1 +1,1 @@
-055165	2026-07-03T16:48:51	chore(core): bound queue growth
+055166	2026-07-03T17:00:08	ci(cli): stabilise ordering of results
