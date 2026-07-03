@@ -1,1 +1,1 @@
-055142	2026-07-03T13:34:18	style(docs): replace magic number with constant
+055143	2026-07-03T13:38:12	chore(store): batch writes before flush
