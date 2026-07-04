@@ -1,1 +1,1 @@
-055202	2026-07-04T15:27:45	style(runtime): split loader from parser
+055203	2026-07-04T16:54:04	docs(build): extract shared serializer
