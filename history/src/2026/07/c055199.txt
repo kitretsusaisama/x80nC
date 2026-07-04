@@ -1,0 +1,3 @@
+2026-07-04T12:54:35 style(cli)
+style(cli): add regression test for parser
+synthetic commit 55199/60000
