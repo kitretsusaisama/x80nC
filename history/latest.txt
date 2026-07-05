@@ -1,1 +1,1 @@
-055231	2026-07-05T19:46:27	perf(runtime): avoid double close
+055232	2026-07-05T20:06:29	ci(config): replace magic number with constant
