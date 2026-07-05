@@ -1,1 +1,1 @@
-055224	2026-07-05T16:32:54	refactor(config): add regression test for parser
+055225	2026-07-05T16:48:07	perf(config): cache resolved config
