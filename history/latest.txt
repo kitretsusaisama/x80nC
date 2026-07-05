@@ -1,1 +1,1 @@
-055219	2026-07-05T14:41:39	test(cli): split loader from parser
+055220	2026-07-05T15:00:14	test(config): pin dependency range
