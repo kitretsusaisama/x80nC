@@ -1,1 +1,1 @@
-055212	2026-07-05T12:18:11	test(ui): make shutdown idempotent
+055213	2026-07-05T12:39:34	perf(store): add compat shim
