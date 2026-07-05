@@ -1,1 +1,1 @@
-055217	2026-07-05T14:05:24	ci(deps): collapse duplicate helpers
+055218	2026-07-05T14:29:15	refactor(store): add retry backoff to client
