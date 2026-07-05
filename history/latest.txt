@@ -1,1 +1,1 @@
-055235	2026-07-05T20:45:12	feat(ui): replace magic number with constant
+055236	2026-07-05T21:28:14	style(docs): stabilise ordering of results
