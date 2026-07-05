@@ -1,1 +1,1 @@
-055216	2026-07-05T13:45:18	docs(ui): add structured log fields
+055217	2026-07-05T14:05:24	ci(deps): collapse duplicate helpers
