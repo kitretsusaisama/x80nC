@@ -1,1 +1,1 @@
-055227	2026-07-05T17:47:39	build(build): simplify state machine
+055228	2026-07-05T18:13:12	perf(ui): align naming with spec
