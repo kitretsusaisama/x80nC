@@ -1,1 +1,1 @@
-055213	2026-07-05T12:39:34	perf(store): add compat shim
+055214	2026-07-05T13:06:07	ci(runtime): add integration fixture
