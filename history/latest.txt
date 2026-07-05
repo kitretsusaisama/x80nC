@@ -1,1 +1,1 @@
-055221	2026-07-05T15:06:04	feat(cli): surface parse errors early
+055222	2026-07-05T15:16:50	fix(ui): normalise unicode input
