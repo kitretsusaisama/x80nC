@@ -1,0 +1,3 @@
+2026-07-05T10:45:22 perf(ui)
+perf(ui): add compat shim
+synthetic commit 55209/60000
