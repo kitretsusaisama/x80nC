@@ -1,1 +1,1 @@
-055223	2026-07-05T15:47:54	docs(store): verify checksum before write
+055224	2026-07-05T16:32:54	refactor(config): add regression test for parser
