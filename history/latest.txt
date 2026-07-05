@@ -1,1 +1,1 @@
-055220	2026-07-05T15:00:14	test(config): pin dependency range
+055221	2026-07-05T15:06:04	feat(cli): surface parse errors early
