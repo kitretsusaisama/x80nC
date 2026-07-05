@@ -1,1 +1,1 @@
-055233	2026-07-05T20:15:56	chore(build): shorten critical section
+055234	2026-07-05T20:33:54	perf(build): add retry backoff to client
