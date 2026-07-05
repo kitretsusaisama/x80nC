@@ -1,1 +1,1 @@
-055211	2026-07-05T12:08:33	fix(build): normalise unicode input
+055212	2026-07-05T12:18:11	test(ui): make shutdown idempotent
