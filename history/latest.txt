@@ -1,1 +1,1 @@
-055207	2026-07-05T09:58:51	perf(api): harden path normalisation
+055208	2026-07-05T10:14:34	fix(ui): add regression test for parser
