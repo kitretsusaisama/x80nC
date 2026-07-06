@@ -1,1 +1,1 @@
-055247	2026-07-06T14:12:54	ci(config): verify checksum before write
+055248	2026-07-06T14:29:00	refactor(core): collapse duplicate helpers
