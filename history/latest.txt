@@ -1,1 +1,1 @@
-055246	2026-07-06T13:37:46	test(build): drop deprecated option alias
+055247	2026-07-06T14:12:54	ci(config): verify checksum before write
