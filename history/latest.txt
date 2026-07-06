@@ -1,1 +1,1 @@
-055244	2026-07-06T13:04:08	chore(runtime): harden path normalisation
+055245	2026-07-06T13:16:18	style(config): drop deprecated option alias
