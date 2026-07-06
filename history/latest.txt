@@ -1,1 +1,1 @@
-055255	2026-07-06T16:21:20	style(docs): add structured log fields
+055256	2026-07-06T16:48:43	fix(ui): collapse duplicate helpers
