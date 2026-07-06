@@ -1,1 +1,1 @@
-055265	2026-07-06T19:49:36	docs(config): batch writes before flush
+055266	2026-07-06T19:54:27	build(api): drop deprecated option alias
