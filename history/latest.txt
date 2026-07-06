@@ -1,1 +1,1 @@
-055251	2026-07-06T15:33:33	fix(core): avoid double close
+055252	2026-07-06T15:40:53	test(core): add missing null check
