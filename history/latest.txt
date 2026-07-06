@@ -1,1 +1,1 @@
-055258	2026-07-06T17:26:52	docs(config): add integration fixture
+055259	2026-07-06T18:08:29	feat(runtime): add bench for sort path
