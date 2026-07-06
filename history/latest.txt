@@ -1,1 +1,1 @@
-055254	2026-07-06T16:08:15	test(ui): fix off-by-one in pagination
+055255	2026-07-06T16:21:20	style(docs): add structured log fields
