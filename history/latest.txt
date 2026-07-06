@@ -1,1 +1,1 @@
-055262	2026-07-06T18:40:35	feat(api): drop deprecated option alias
+055263	2026-07-06T19:07:24	chore(runtime): align naming with spec
