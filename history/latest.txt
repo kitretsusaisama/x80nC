@@ -1,1 +1,1 @@
-055242	2026-07-06T12:35:31	build(ui): add guard for stale cursor
+055243	2026-07-06T12:54:40	test(ui): cache resolved config
