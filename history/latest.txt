@@ -1,1 +1,1 @@
-055263	2026-07-06T19:07:24	chore(runtime): align naming with spec
+055264	2026-07-06T19:32:41	feat(core): verify checksum before write
