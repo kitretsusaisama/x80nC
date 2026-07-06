@@ -1,1 +1,1 @@
-055241	2026-07-06T12:23:54	feat(config): replace magic number with constant
+055242	2026-07-06T12:35:31	build(ui): add guard for stale cursor
