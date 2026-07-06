@@ -1,1 +1,1 @@
-055250	2026-07-06T15:17:31	test(runtime): add schema version field
+055251	2026-07-06T15:33:33	fix(core): avoid double close
