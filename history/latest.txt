@@ -1,1 +1,1 @@
-055256	2026-07-06T16:48:43	fix(ui): collapse duplicate helpers
+055257	2026-07-06T17:02:04	chore(core): avoid double close
