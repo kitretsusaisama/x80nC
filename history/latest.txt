@@ -1,1 +1,1 @@
-055249	2026-07-06T14:58:50	fix(docs): surface parse errors early
+055250	2026-07-06T15:17:31	test(runtime): add schema version field
