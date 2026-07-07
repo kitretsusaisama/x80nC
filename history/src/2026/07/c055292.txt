@@ -1,0 +1,3 @@
+2026-07-07T13:33:07 style(core)
+style(core): avoid double close
+synthetic commit 55292/60000

@@ -1,1 +1,1 @@
-055291	2026-07-07T13:24:33	build(runtime): replace magic number with constant
+055292	2026-07-07T13:33:07	style(core): avoid double close
