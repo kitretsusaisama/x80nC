@@ -1,1 +1,1 @@
-055292	2026-07-07T13:33:07	style(core): avoid double close
+055293	2026-07-07T13:34:33	ci(core): split loader from parser
