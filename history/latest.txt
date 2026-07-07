@@ -1,1 +1,1 @@
-055314	2026-07-07T15:44:22	docs(config): verify checksum before write
+055315	2026-07-07T15:46:32	chore(runtime): collapse duplicate helpers
