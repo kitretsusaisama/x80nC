@@ -1,1 +1,1 @@
-055326	2026-07-07T17:01:41	docs(store): move constants to module
+055327	2026-07-07T17:07:19	perf(cli): avoid double close
