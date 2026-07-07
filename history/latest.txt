@@ -1,1 +1,1 @@
-055303	2026-07-07T14:30:22	refactor(runtime): move constants to module
+055304	2026-07-07T14:41:40	build(store): add missing null check
