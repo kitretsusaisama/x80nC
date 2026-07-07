@@ -1,1 +1,1 @@
-055287	2026-07-07T13:02:42	feat(docs): remove dead branch
+055288	2026-07-07T13:05:09	build(config): drop deprecated option alias
