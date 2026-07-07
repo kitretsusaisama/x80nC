@@ -1,1 +1,1 @@
-055304	2026-07-07T14:41:40	build(store): add missing null check
+055305	2026-07-07T14:51:39	test(api): batch writes before flush
