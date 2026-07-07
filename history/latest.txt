@@ -1,1 +1,1 @@
-055301	2026-07-07T14:15:52	fix(deps): harden path normalisation
+055302	2026-07-07T14:26:41	docs(deps): pin dependency range
