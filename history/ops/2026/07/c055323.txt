@@ -1,0 +1,3 @@
+2026-07-07T16:41:05 ci(cli)
+ci(cli): split loader from parser
+synthetic commit 55323/60000
