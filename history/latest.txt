@@ -1,1 +1,1 @@
-055333	2026-07-07T17:49:56	build(core): simplify state machine
+055334	2026-07-07T17:57:28	chore(docs): add timeout to outbound call
