@@ -1,1 +1,1 @@
-055290	2026-07-07T13:16:21	test(api): add timeout to outbound call
+055291	2026-07-07T13:24:33	build(runtime): replace magic number with constant
