@@ -1,1 +1,1 @@
-055330	2026-07-07T17:24:43	style(docs): fix race in init order
+055331	2026-07-07T17:29:29	perf(store): add structured log fields
