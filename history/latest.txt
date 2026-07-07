@@ -1,1 +1,1 @@
-055274	2026-07-07T11:46:49	build(store): normalise unicode input
+055275	2026-07-07T11:53:27	feat(cli): normalise unicode input
