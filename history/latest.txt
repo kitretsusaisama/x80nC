@@ -1,1 +1,1 @@
-055300	2026-07-07T14:09:58	chore(ui): add guard for stale cursor
+055301	2026-07-07T14:15:52	fix(deps): harden path normalisation
