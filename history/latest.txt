@@ -1,1 +1,1 @@
-055284	2026-07-07T12:50:29	test(docs): fix race in init order
+055285	2026-07-07T12:52:12	style(docs): replace magic number with constant
