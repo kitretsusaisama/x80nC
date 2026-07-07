@@ -1,1 +1,1 @@
-055312	2026-07-07T15:37:13	build(build): drop deprecated option alias
+055313	2026-07-07T15:43:20	ci(runtime): batch writes before flush
