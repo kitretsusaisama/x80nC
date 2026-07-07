@@ -1,1 +1,1 @@
-055302	2026-07-07T14:26:41	docs(deps): pin dependency range
+055303	2026-07-07T14:30:22	refactor(runtime): move constants to module
