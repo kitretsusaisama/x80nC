@@ -1,1 +1,1 @@
-055272	2026-07-06T22:10:39	fix(docs): shorten critical section
+055273	2026-07-07T11:35:32	build(store): split loader from parser
