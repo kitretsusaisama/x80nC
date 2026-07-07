@@ -1,1 +1,1 @@
-055283	2026-07-07T12:44:44	fix(docs): align naming with spec
+055284	2026-07-07T12:50:29	test(docs): fix race in init order
