@@ -1,1 +1,1 @@
-055309	2026-07-07T15:26:49	test(ui): extract shared serializer
+055310	2026-07-07T15:30:42	refactor(build): normalise unicode input
