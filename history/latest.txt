@@ -1,1 +1,1 @@
-055327	2026-07-07T17:07:19	perf(cli): avoid double close
+055328	2026-07-07T17:09:18	fix(core): add timeout to outbound call
