@@ -1,1 +1,1 @@
-055313	2026-07-07T15:43:20	ci(runtime): batch writes before flush
+055314	2026-07-07T15:44:22	docs(config): verify checksum before write
