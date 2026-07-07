@@ -1,1 +1,1 @@
-055335	2026-07-07T18:04:26	build(api): fix off-by-one in pagination
+055336	2026-07-07T18:15:26	build(build): align naming with spec
