@@ -1,0 +1,3 @@
+2026-07-07T13:11:55 refactor(cli)
+refactor(cli): simplify state machine
+synthetic commit 55289/60000

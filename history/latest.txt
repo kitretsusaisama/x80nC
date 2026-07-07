@@ -1,1 +1,1 @@
-055288	2026-07-07T13:05:09	build(config): drop deprecated option alias
+055289	2026-07-07T13:11:55	refactor(cli): simplify state machine
