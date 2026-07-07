@@ -1,1 +1,1 @@
-055306	2026-07-07T15:00:32	build(build): bound queue growth
+055307	2026-07-07T15:08:55	test(store): reduce allocation in hot loop
