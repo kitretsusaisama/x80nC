@@ -1,1 +1,1 @@
-055325	2026-07-07T16:56:36	ci(docs): stabilise ordering of results
+055326	2026-07-07T17:01:41	docs(store): move constants to module
