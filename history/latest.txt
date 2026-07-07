@@ -1,1 +1,1 @@
-055308	2026-07-07T15:16:03	refactor(docs): harden path normalisation
+055309	2026-07-07T15:26:49	test(ui): extract shared serializer
