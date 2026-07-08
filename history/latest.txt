@@ -1,1 +1,1 @@
-055362	2026-07-08T16:17:22	fix(api): cache resolved config
+055363	2026-07-08T16:22:48	docs(config): avoid double close
