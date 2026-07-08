@@ -1,1 +1,1 @@
-055348	2026-07-08T09:20:00	build(config): extract shared serializer
+055349	2026-07-08T09:57:10	refactor(build): batch writes before flush
