@@ -1,1 +1,1 @@
-055352	2026-07-08T11:24:11	ci(deps): move constants to module
+055353	2026-07-08T11:51:09	build(ui): shorten critical section
