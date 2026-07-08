@@ -1,0 +1,3 @@
+2026-07-08T21:57:08 fix(ui)
+fix(ui): guard against empty payload
+synthetic commit 55375/60000

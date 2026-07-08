@@ -1,1 +1,1 @@
-055374	2026-07-08T21:48:29	test(build): collapse duplicate helpers
+055375	2026-07-08T21:57:08	fix(ui): guard against empty payload
