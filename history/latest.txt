@@ -1,1 +1,1 @@
-055371	2026-07-08T21:19:28	chore(store): document error codes
+055372	2026-07-08T21:26:07	build(cli): collapse duplicate helpers

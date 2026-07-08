@@ -1,0 +1,3 @@
+2026-07-08T21:26:07 build(cli)
+build(cli): collapse duplicate helpers
+synthetic commit 55372/60000
