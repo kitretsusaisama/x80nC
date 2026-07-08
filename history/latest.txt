@@ -1,1 +1,1 @@
-055364	2026-07-08T17:12:23	feat(ui): avoid double close
+055365	2026-07-08T18:04:23	refactor(store): document error codes
