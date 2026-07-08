@@ -1,1 +1,1 @@
-055351	2026-07-08T10:54:45	perf(deps): split loader from parser
+055352	2026-07-08T11:24:11	ci(deps): move constants to module
