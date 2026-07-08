@@ -1,1 +1,1 @@
-055357	2026-07-08T13:10:00	chore(cli): add schema version field
+055358	2026-07-08T13:35:08	refactor(ui): fix off-by-one in pagination
