@@ -1,1 +1,1 @@
-055368	2026-07-08T20:08:12	refactor(ui): remove dead branch
+055369	2026-07-08T20:45:45	build(core): simplify state machine
