@@ -1,1 +1,1 @@
-055360	2026-07-08T15:06:21	test(api): make shutdown idempotent
+055361	2026-07-08T15:53:33	test(build): reduce allocation in hot loop
