@@ -1,1 +1,1 @@
-055355	2026-07-08T12:49:28	style(deps): collapse duplicate helpers
+055356	2026-07-08T12:55:16	build(ui): add schema version field
