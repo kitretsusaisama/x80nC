@@ -1,1 +1,1 @@
-055375	2026-07-08T21:57:08	fix(ui): guard against empty payload
+055376	2026-07-08T22:41:51	test(config): reduce allocation in hot loop
