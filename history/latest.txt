@@ -1,1 +1,1 @@
-055366	2026-07-08T18:37:18	ci(store): pin dependency range
+055367	2026-07-08T19:22:53	ci(docs): fix race in init order
