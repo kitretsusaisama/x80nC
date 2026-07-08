@@ -1,1 +1,1 @@
-055349	2026-07-08T09:57:10	refactor(build): batch writes before flush
+055350	2026-07-08T10:38:58	fix(ui): tighten input validation
