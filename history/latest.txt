@@ -1,1 +1,1 @@
-055347	2026-07-08T09:10:58	fix(api): reduce allocation in hot loop
+055348	2026-07-08T09:20:00	build(config): extract shared serializer
