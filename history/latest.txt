@@ -1,1 +1,1 @@
-055380	2026-07-09T13:29:22	docs(build): split loader from parser
+055381	2026-07-09T15:44:12	refactor(runtime): add missing null check
