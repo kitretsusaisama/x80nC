@@ -1,0 +1,3 @@
+2026-07-09T11:17:04 style(core)
+style(core): harden path normalisation
+synthetic commit 55378/60000
