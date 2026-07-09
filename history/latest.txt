@@ -1,1 +1,1 @@
-055378	2026-07-09T11:17:04	style(core): harden path normalisation
+055379	2026-07-09T11:39:23	chore(config): bound queue growth
