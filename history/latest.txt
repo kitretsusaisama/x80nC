@@ -1,1 +1,1 @@
-055426	2026-07-10T17:46:30	chore(ui): batch writes before flush
+055427	2026-07-10T18:02:50	chore(deps): add missing null check
