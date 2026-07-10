@@ -1,1 +1,1 @@
-055397	2026-07-10T12:45:36	docs(config): fix off-by-one in pagination
+055398	2026-07-10T12:46:22	build(config): stabilise ordering of results
