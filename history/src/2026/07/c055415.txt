@@ -1,0 +1,3 @@
+2026-07-10T16:04:13 fix(runtime)
+fix(runtime): add regression test for parser
+synthetic commit 55415/60000

@@ -1,1 +1,1 @@
-055414	2026-07-10T15:58:22	build(ui): pin dependency range
+055415	2026-07-10T16:04:13	fix(runtime): add regression test for parser
