@@ -1,1 +1,1 @@
-055443	2026-07-10T21:07:50	build(deps): add schema version field
+055444	2026-07-10T21:21:56	ci(config): move constants to module
