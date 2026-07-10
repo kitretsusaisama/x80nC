@@ -1,1 +1,1 @@
-055407	2026-07-10T14:38:55	chore(docs): add regression test for parser
+055408	2026-07-10T14:41:27	perf(cli): add integration fixture
