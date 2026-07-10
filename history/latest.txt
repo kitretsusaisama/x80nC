@@ -1,1 +1,1 @@
-055432	2026-07-10T18:46:13	docs(config): add compat shim
+055433	2026-07-10T19:04:44	fix(cli): replace magic number with constant
