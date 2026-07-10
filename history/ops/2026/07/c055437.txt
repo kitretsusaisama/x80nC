@@ -1,0 +1,3 @@
+2026-07-10T19:57:18 build(cli)
+build(cli): batch writes before flush
+synthetic commit 55437/60000
