@@ -1,0 +1,3 @@
+2026-07-10T14:28:21 fix(core)
+fix(core): make shutdown idempotent
+synthetic commit 55406/60000
