@@ -1,1 +1,1 @@
-055434	2026-07-10T19:17:37	build(cli): avoid double close
+055435	2026-07-10T19:34:45	ci(docs): add integration fixture
