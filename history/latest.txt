@@ -1,1 +1,1 @@
-055390	2026-07-10T11:18:11	feat(store): avoid double close
+055391	2026-07-10T11:19:00	build(config): cache resolved config
