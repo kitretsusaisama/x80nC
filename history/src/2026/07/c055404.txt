@@ -1,0 +1,3 @@
+2026-07-10T14:02:16 refactor(deps)
+refactor(deps): add structured log fields
+synthetic commit 55404/60000
