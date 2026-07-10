@@ -1,1 +1,1 @@
-055446	2026-07-10T21:35:23	fix(config): verify checksum before write
+055447	2026-07-10T21:38:38	chore(runtime): reduce allocation in hot loop
