@@ -1,1 +1,1 @@
-055401	2026-07-10T13:20:45	fix(ui): split loader from parser
+055402	2026-07-10T13:28:20	fix(config): add schema version field
