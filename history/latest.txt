@@ -1,1 +1,1 @@
-055425	2026-07-10T17:37:11	test(ui): add guard for stale cursor
+055426	2026-07-10T17:46:30	chore(ui): batch writes before flush

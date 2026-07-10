@@ -1,0 +1,3 @@
+2026-07-10T17:46:30 chore(ui)
+chore(ui): batch writes before flush
+synthetic commit 55426/60000
