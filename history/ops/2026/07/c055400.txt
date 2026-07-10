@@ -1,0 +1,3 @@
+2026-07-10T13:06:35 chore(cli)
+chore(cli): surface parse errors early
+synthetic commit 55400/60000

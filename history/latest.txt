@@ -1,1 +1,1 @@
-055399	2026-07-10T13:04:55	build(cli): guard against empty payload
+055400	2026-07-10T13:06:35	chore(cli): surface parse errors early
