@@ -1,1 +1,1 @@
-055395	2026-07-10T12:05:52	docs(cli): pin dependency range
+055396	2026-07-10T12:26:28	refactor(cli): bound queue growth
