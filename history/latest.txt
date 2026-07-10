@@ -1,1 +1,1 @@
-055400	2026-07-10T13:06:35	chore(cli): surface parse errors early
+055401	2026-07-10T13:20:45	fix(ui): split loader from parser
