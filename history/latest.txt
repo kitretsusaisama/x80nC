@@ -1,1 +1,1 @@
-055437	2026-07-10T19:57:18	build(cli): batch writes before flush
+055438	2026-07-10T20:13:46	refactor(store): stabilise ordering of results
