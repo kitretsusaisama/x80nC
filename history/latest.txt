@@ -1,1 +1,1 @@
-055429	2026-07-10T18:21:02	chore(docs): cache resolved config
+055430	2026-07-10T18:35:30	refactor(runtime): fix off-by-one in pagination
