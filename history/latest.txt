@@ -1,1 +1,1 @@
-055402	2026-07-10T13:28:20	fix(config): add schema version field
+055403	2026-07-10T13:48:49	test(ui): verify checksum before write
