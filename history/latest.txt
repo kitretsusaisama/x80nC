@@ -1,1 +1,1 @@
-055430	2026-07-10T18:35:30	refactor(runtime): fix off-by-one in pagination
+055431	2026-07-10T18:41:00	refactor(core): move constants to module
