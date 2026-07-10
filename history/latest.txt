@@ -1,1 +1,1 @@
-055444	2026-07-10T21:21:56	ci(config): move constants to module
+055445	2026-07-10T21:28:04	refactor(deps): add regression test for parser
