@@ -1,1 +1,1 @@
-055445	2026-07-10T21:28:04	refactor(deps): add regression test for parser
+055446	2026-07-10T21:35:23	fix(config): verify checksum before write
