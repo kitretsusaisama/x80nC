@@ -1,1 +1,1 @@
-055408	2026-07-10T14:41:27	perf(cli): add integration fixture
+055409	2026-07-10T14:44:17	feat(config): harden path normalisation
