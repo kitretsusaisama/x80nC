@@ -1,1 +1,1 @@
-055447	2026-07-10T21:38:38	chore(runtime): reduce allocation in hot loop
+055448	2026-07-10T21:45:57	ci(config): add regression test for parser
