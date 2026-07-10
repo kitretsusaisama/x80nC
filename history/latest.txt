@@ -1,1 +1,1 @@
-055396	2026-07-10T12:26:28	refactor(cli): bound queue growth
+055397	2026-07-10T12:45:36	docs(config): fix off-by-one in pagination
