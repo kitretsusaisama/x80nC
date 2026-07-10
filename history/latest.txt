@@ -1,1 +1,1 @@
-055393	2026-07-10T11:44:32	ci(ui): batch writes before flush
+055394	2026-07-10T11:46:19	test(ui): add structured log fields
