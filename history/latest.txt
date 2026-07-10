@@ -1,1 +1,1 @@
-055421	2026-07-10T16:49:49	chore(deps): bound queue growth
+055422	2026-07-10T17:02:07	docs(cli): make shutdown idempotent
