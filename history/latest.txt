@@ -1,1 +1,1 @@
-055433	2026-07-10T19:04:44	fix(cli): replace magic number with constant
+055434	2026-07-10T19:17:37	build(cli): avoid double close
