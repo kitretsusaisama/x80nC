@@ -1,1 +1,1 @@
-055410	2026-07-10T14:50:54	test(config): add compat shim
+055411	2026-07-10T15:10:11	feat(deps): drop deprecated option alias
