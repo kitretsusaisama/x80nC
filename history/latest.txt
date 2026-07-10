@@ -1,1 +1,1 @@
-055406	2026-07-10T14:28:21	fix(core): make shutdown idempotent
+055407	2026-07-10T14:38:55	chore(docs): add regression test for parser
