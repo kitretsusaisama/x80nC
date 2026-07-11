@@ -1,1 +1,1 @@
-055487	2026-07-11T19:28:57	ci(ui): batch writes before flush
+055488	2026-07-11T19:36:06	docs(build): bound queue growth
