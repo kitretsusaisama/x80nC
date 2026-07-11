@@ -1,1 +1,1 @@
-055489	2026-07-11T19:42:14	fix(docs): add structured log fields
+055490	2026-07-11T20:04:07	chore(build): tighten input validation
