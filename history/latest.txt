@@ -1,1 +1,1 @@
-055473	2026-07-11T16:36:38	feat(docs): drop deprecated option alias
+055474	2026-07-11T16:43:02	perf(api): harden path normalisation
