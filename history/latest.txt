@@ -1,1 +1,1 @@
-055456	2026-07-11T13:24:56	refactor(cli): cache resolved config
+055457	2026-07-11T13:27:15	ci(ui): guard against empty payload

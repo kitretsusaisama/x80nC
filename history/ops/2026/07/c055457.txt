@@ -1,0 +1,3 @@
+2026-07-11T13:27:15 ci(ui)
+ci(ui): guard against empty payload
+synthetic commit 55457/60000
