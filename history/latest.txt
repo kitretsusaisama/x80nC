@@ -1,1 +1,1 @@
-055483	2026-07-11T18:38:46	perf(core): avoid double close
+055484	2026-07-11T18:42:33	style(cli): avoid double close
