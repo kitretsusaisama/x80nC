@@ -1,1 +1,1 @@
-055457	2026-07-11T13:27:15	ci(ui): guard against empty payload
+055458	2026-07-11T13:39:58	docs(ui): add guard for stale cursor
