@@ -1,1 +1,1 @@
-055488	2026-07-11T19:36:06	docs(build): bound queue growth
+055489	2026-07-11T19:42:14	fix(docs): add structured log fields
