@@ -1,1 +1,1 @@
-055464	2026-07-11T14:38:24	fix(cli): split loader from parser
+055465	2026-07-11T14:47:12	style(cli): simplify state machine
