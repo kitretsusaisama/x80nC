@@ -1,1 +1,1 @@
-055460	2026-07-11T14:13:00	feat(api): reduce allocation in hot loop
+055461	2026-07-11T14:16:39	chore(config): drop deprecated option alias
