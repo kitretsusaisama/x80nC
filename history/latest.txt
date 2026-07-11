@@ -1,1 +1,1 @@
-055463	2026-07-11T14:32:33	docs(core): fix off-by-one in pagination
+055464	2026-07-11T14:38:24	fix(cli): split loader from parser
