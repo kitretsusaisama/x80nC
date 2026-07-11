@@ -1,1 +1,1 @@
-055482	2026-07-11T18:36:20	fix(cli): add integration fixture
+055483	2026-07-11T18:38:46	perf(core): avoid double close

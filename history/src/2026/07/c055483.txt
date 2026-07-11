@@ -1,0 +1,3 @@
+2026-07-11T18:38:46 perf(core)
+perf(core): avoid double close
+synthetic commit 55483/60000
