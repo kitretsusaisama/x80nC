@@ -1,0 +1,3 @@
+2026-07-11T19:28:57 ci(ui)
+ci(ui): batch writes before flush
+synthetic commit 55487/60000

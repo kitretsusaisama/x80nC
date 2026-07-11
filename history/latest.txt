@@ -1,1 +1,1 @@
-055486	2026-07-11T19:21:43	perf(api): avoid double close
+055487	2026-07-11T19:28:57	ci(ui): batch writes before flush
