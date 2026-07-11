@@ -1,1 +1,1 @@
-055477	2026-07-11T17:07:08	style(config): replace magic number with constant
+055478	2026-07-11T17:20:36	fix(api): pin dependency range
