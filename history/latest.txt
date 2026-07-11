@@ -1,1 +1,1 @@
-055459	2026-07-11T13:54:04	perf(runtime): clean up unused imports
+055460	2026-07-11T14:13:00	feat(api): reduce allocation in hot loop
