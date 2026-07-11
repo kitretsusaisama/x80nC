@@ -1,1 +1,1 @@
-055454	2026-07-11T13:04:58	refactor(runtime): simplify state machine
+055455	2026-07-11T13:17:32	chore(build): cache resolved config
