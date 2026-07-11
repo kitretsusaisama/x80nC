@@ -1,0 +1,3 @@
+2026-07-11T13:04:58 refactor(runtime)
+refactor(runtime): simplify state machine
+synthetic commit 55454/60000
