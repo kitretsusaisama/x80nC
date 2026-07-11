@@ -1,1 +1,1 @@
-055474	2026-07-11T16:43:02	perf(api): harden path normalisation
+055475	2026-07-11T16:46:43	perf(deps): make shutdown idempotent
