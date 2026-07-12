@@ -1,1 +1,1 @@
-055493	2026-07-12T10:16:45	docs(ui): document error codes
+055494	2026-07-12T10:33:47	refactor(core): bound queue growth
