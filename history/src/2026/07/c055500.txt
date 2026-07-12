@@ -1,0 +1,3 @@
+2026-07-12T15:25:12 perf(config)
+perf(config): add bench for sort path
+synthetic commit 55500/60000

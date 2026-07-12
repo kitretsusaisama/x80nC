@@ -1,1 +1,1 @@
-055499	2026-07-12T15:05:56	refactor(core): bound queue growth
+055500	2026-07-12T15:25:12	perf(config): add bench for sort path
