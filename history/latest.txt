@@ -1,1 +1,1 @@
-055494	2026-07-12T10:33:47	refactor(core): bound queue growth
+055495	2026-07-12T11:18:34	refactor(core): batch writes before flush
