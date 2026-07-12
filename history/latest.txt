@@ -1,1 +1,1 @@
-055490	2026-07-11T20:04:07	chore(build): tighten input validation
+055491	2026-07-12T09:50:56	style(cli): drop deprecated option alias
