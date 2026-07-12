@@ -1,1 +1,1 @@
-055495	2026-07-12T11:18:34	refactor(core): batch writes before flush
+055496	2026-07-12T12:09:43	feat(docs): fix off-by-one in pagination

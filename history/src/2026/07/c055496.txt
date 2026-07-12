@@ -1,0 +1,3 @@
+2026-07-12T12:09:43 feat(docs)
+feat(docs): fix off-by-one in pagination
+synthetic commit 55496/60000
