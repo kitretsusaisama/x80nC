@@ -1,1 +1,1 @@
-055504	2026-07-13T12:41:11	test(api): remove dead branch
+055505	2026-07-13T13:50:12	chore(cli): add schema version field
