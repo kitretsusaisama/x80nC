@@ -1,1 +1,1 @@
-055506	2026-07-13T16:50:18	docs(store): add bench for sort path
+055507	2026-07-13T18:32:21	build(docs): add retry backoff to client
