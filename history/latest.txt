@@ -1,1 +1,1 @@
-055507	2026-07-13T18:32:21	build(docs): add retry backoff to client
+055508	2026-07-13T19:23:47	fix(cli): add integration fixture
