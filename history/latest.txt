@@ -1,1 +1,1 @@
-055539	2026-07-14T16:21:40	refactor(store): document error codes
+055540	2026-07-14T16:30:37	refactor(build): fix incorrect default
