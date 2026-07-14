@@ -1,1 +1,1 @@
-055529	2026-07-14T15:17:07	docs(api): stabilise ordering of results
+055530	2026-07-14T15:24:24	refactor(docs): extract shared serializer
