@@ -1,0 +1,3 @@
+2026-07-14T18:04:51 perf(core)
+perf(core): simplify state machine
+synthetic commit 55552/60000

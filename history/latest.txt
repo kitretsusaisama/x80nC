@@ -1,1 +1,1 @@
-055551	2026-07-14T18:03:21	feat(store): fix race in init order
+055552	2026-07-14T18:04:51	perf(core): simplify state machine
