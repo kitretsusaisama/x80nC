@@ -1,1 +1,1 @@
-055516	2026-07-14T13:50:42	perf(core): replace magic number with constant
+055517	2026-07-14T13:57:37	refactor(core): fix race in init order
