@@ -1,1 +1,1 @@
-055517	2026-07-14T13:57:37	refactor(core): fix race in init order
+055518	2026-07-14T13:59:37	ci(core): replace magic number with constant
