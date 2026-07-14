@@ -1,0 +1,3 @@
+2026-07-14T15:10:16 feat(core)
+feat(core): add schema version field
+synthetic commit 55528/60000
