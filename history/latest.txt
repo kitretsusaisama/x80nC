@@ -1,1 +1,1 @@
-055553	2026-07-14T18:11:54	ci(cli): replace magic number with constant
+055554	2026-07-14T18:12:39	chore(docs): guard against empty payload
