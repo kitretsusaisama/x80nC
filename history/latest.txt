@@ -1,1 +1,1 @@
-055545	2026-07-14T17:14:16	refactor(build): add guard for stale cursor
+055546	2026-07-14T17:21:34	refactor(build): pin dependency range
