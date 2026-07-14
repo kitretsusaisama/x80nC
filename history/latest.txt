@@ -1,1 +1,1 @@
-055510	2026-07-14T13:00:48	perf(store): extract shared serializer
+055511	2026-07-14T13:10:19	style(build): add compat shim
