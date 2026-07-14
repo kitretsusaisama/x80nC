@@ -1,1 +1,1 @@
-055550	2026-07-14T17:52:44	build(runtime): document migration steps
+055551	2026-07-14T18:03:21	feat(store): fix race in init order
