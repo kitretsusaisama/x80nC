@@ -1,1 +1,1 @@
-055544	2026-07-14T17:10:43	feat(store): clean up unused imports
+055545	2026-07-14T17:14:16	refactor(build): add guard for stale cursor

@@ -1,0 +1,3 @@
+2026-07-14T17:14:16 refactor(build)
+refactor(build): add guard for stale cursor
+synthetic commit 55545/60000
