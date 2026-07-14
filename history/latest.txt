@@ -1,1 +1,1 @@
-055534	2026-07-14T15:55:43	chore(store): move constants to module
+055535	2026-07-14T16:00:14	build(core): split loader from parser
