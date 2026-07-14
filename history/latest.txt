@@ -1,1 +1,1 @@
-055509	2026-07-14T12:53:36	test(runtime): stabilise ordering of results
+055510	2026-07-14T13:00:48	perf(store): extract shared serializer
