@@ -1,1 +1,1 @@
-055532	2026-07-14T15:41:07	refactor(build): simplify state machine
+055533	2026-07-14T15:48:30	perf(docs): batch writes before flush

@@ -1,0 +1,3 @@
+2026-07-14T15:48:30 perf(docs)
+perf(docs): batch writes before flush
+synthetic commit 55533/60000
