@@ -1,0 +1,3 @@
+2026-07-14T14:52:27 perf(core)
+perf(core): surface parse errors early
+synthetic commit 55526/60000

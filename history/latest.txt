@@ -1,1 +1,1 @@
-055525	2026-07-14T14:44:15	perf(build): shorten critical section
+055526	2026-07-14T14:52:27	perf(core): surface parse errors early
