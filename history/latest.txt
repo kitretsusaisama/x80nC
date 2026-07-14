@@ -1,1 +1,1 @@
-055514	2026-07-14T13:38:48	chore(store): fix race in init order
+055515	2026-07-14T13:49:08	fix(core): align naming with spec
