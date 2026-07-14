@@ -1,1 +1,1 @@
-055530	2026-07-14T15:24:24	refactor(docs): extract shared serializer
+055531	2026-07-14T15:29:34	docs(ui): add timeout to outbound call
