@@ -1,1 +1,1 @@
-055526	2026-07-14T14:52:27	perf(core): surface parse errors early
+055527	2026-07-14T15:00:10	perf(build): add timeout to outbound call
