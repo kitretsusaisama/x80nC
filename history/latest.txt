@@ -1,1 +1,1 @@
-055535	2026-07-14T16:00:14	build(core): split loader from parser
+055536	2026-07-14T16:01:13	fix(ui): add structured log fields
