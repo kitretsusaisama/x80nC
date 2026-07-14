@@ -1,0 +1,3 @@
+2026-07-14T15:55:43 chore(store)
+chore(store): move constants to module
+synthetic commit 55534/60000
