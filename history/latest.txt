@@ -1,1 +1,1 @@
-055552	2026-07-14T18:04:51	perf(core): simplify state machine
+055553	2026-07-14T18:11:54	ci(cli): replace magic number with constant
