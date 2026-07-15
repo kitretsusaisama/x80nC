@@ -1,1 +1,1 @@
-055555	2026-07-15T09:22:35	ci(deps): reduce allocation in hot loop
+055556	2026-07-15T11:09:31	docs(core): batch writes before flush
