@@ -1,1 +1,1 @@
-055556	2026-07-15T11:09:31	docs(core): batch writes before flush
+055557	2026-07-15T12:51:03	docs(core): extract shared serializer
