@@ -1,1 +1,1 @@
-055554	2026-07-14T18:12:39	chore(docs): guard against empty payload
+055555	2026-07-15T09:22:35	ci(deps): reduce allocation in hot loop
