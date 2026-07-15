@@ -1,1 +1,1 @@
-055558	2026-07-15T14:33:05	feat(runtime): document migration steps
+055559	2026-07-15T16:58:47	refactor(store): add compat shim
