@@ -1,1 +1,1 @@
-055567	2026-07-16T17:04:12	ci(deps): shorten critical section
+055568	2026-07-16T18:34:29	build(docs): add schema version field
