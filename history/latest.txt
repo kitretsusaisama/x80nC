@@ -1,1 +1,1 @@
-055564	2026-07-16T13:31:32	test(api): avoid double close
+055565	2026-07-16T14:30:48	style(cli): add compat shim
