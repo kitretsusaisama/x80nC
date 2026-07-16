@@ -1,0 +1,3 @@
+2026-07-16T15:35:43 docs(core)
+docs(core): guard against empty payload
+synthetic commit 55566/60000

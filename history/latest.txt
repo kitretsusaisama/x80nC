@@ -1,1 +1,1 @@
-055565	2026-07-16T14:30:48	style(cli): add compat shim
+055566	2026-07-16T15:35:43	docs(core): guard against empty payload
