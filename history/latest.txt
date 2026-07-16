@@ -1,1 +1,1 @@
-055566	2026-07-16T15:35:43	docs(core): guard against empty payload
+055567	2026-07-16T17:04:12	ci(deps): shorten critical section
