@@ -1,1 +1,1 @@
-055569	2026-07-16T19:20:58	refactor(config): bound queue growth
+055570	2026-07-16T19:40:33	feat(build): simplify state machine
