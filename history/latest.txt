@@ -1,1 +1,1 @@
-055568	2026-07-16T18:34:29	build(docs): add schema version field
+055569	2026-07-16T19:20:58	refactor(config): bound queue growth
