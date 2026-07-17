@@ -1,1 +1,1 @@
-055584	2026-07-17T13:10:45	chore(config): add schema version field
+055585	2026-07-17T13:19:42	style(core): fix incorrect default
