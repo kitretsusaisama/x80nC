@@ -1,1 +1,1 @@
-055639	2026-07-17T19:59:33	test(deps): add schema version field
+055640	2026-07-17T20:11:00	perf(config): add regression test for parser
