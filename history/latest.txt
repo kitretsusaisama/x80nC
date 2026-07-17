@@ -1,1 +1,1 @@
-055624	2026-07-17T17:59:15	ci(deps): add compat shim
+055625	2026-07-17T18:08:11	fix(api): add schema version field
