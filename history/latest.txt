@@ -1,1 +1,1 @@
-055637	2026-07-17T19:46:58	ci(config): harden path normalisation
+055638	2026-07-17T19:53:39	feat(cli): add missing null check
