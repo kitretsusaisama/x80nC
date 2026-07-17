@@ -1,1 +1,1 @@
-055626	2026-07-17T18:16:02	style(config): add retry backoff to client
+055627	2026-07-17T18:27:07	fix(docs): stabilise ordering of results
