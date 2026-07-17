@@ -1,1 +1,1 @@
-055640	2026-07-17T20:11:00	perf(config): add regression test for parser
+055641	2026-07-17T20:18:07	build(cli): add bench for sort path
