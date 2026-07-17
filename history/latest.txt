@@ -1,1 +1,1 @@
-055589	2026-07-17T13:36:54	ci(store): harden path normalisation
+055590	2026-07-17T13:48:18	fix(store): reduce allocation in hot loop
