@@ -1,1 +1,1 @@
-055603	2026-07-17T15:34:37	style(config): move constants to module
+055604	2026-07-17T15:37:55	fix(build): pin dependency range
