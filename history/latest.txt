@@ -1,1 +1,1 @@
-055601	2026-07-17T15:27:05	refactor(build): surface parse errors early
+055602	2026-07-17T15:29:15	build(core): add timeout to outbound call
