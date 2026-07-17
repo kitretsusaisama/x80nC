@@ -1,1 +1,1 @@
-055612	2026-07-17T16:37:52	perf(config): remove dead branch
+055613	2026-07-17T16:44:48	refactor(ui): add retry backoff to client
