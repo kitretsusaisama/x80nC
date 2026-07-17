@@ -1,1 +1,1 @@
-055585	2026-07-17T13:19:42	style(core): fix incorrect default
+055586	2026-07-17T13:26:55	docs(core): replace magic number with constant
