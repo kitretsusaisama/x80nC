@@ -1,1 +1,1 @@
-055583	2026-07-17T13:08:12	perf(runtime): surface parse errors early
+055584	2026-07-17T13:10:45	chore(config): add schema version field
