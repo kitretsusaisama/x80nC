@@ -1,0 +1,3 @@
+2026-07-17T13:58:05 build(ui)
+build(ui): surface parse errors early
+synthetic commit 55591/60000
