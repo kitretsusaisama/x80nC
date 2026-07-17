@@ -1,1 +1,1 @@
-055599	2026-07-17T15:03:10	perf(deps): simplify state machine
+055600	2026-07-17T15:14:38	test(cli): shorten critical section
