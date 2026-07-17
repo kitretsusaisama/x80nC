@@ -1,1 +1,1 @@
-055619	2026-07-17T17:23:56	docs(api): stabilise ordering of results
+055620	2026-07-17T17:26:41	docs(cli): extract shared serializer
