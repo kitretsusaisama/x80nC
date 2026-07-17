@@ -1,1 +1,1 @@
-055629	2026-07-17T18:43:26	style(cli): shorten critical section
+055630	2026-07-17T18:54:20	feat(build): add missing null check
