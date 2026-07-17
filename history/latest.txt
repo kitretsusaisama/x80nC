@@ -1,1 +1,1 @@
-055609	2026-07-17T16:16:04	fix(core): make shutdown idempotent
+055610	2026-07-17T16:28:50	ci(cli): tighten input validation
