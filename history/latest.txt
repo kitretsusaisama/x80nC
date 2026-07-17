@@ -1,1 +1,1 @@
-055591	2026-07-17T13:58:05	build(ui): surface parse errors early
+055592	2026-07-17T14:03:04	refactor(api): add missing null check
