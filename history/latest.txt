@@ -1,1 +1,1 @@
-055570	2026-07-16T19:40:33	feat(build): simplify state machine
+055571	2026-07-17T11:48:29	ci(store): add missing null check
