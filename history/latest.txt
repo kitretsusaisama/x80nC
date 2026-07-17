@@ -1,1 +1,1 @@
-055630	2026-07-17T18:54:20	feat(build): add missing null check
+055631	2026-07-17T18:57:24	feat(cli): extract shared serializer
