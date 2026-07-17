@@ -1,1 +1,1 @@
-055600	2026-07-17T15:14:38	test(cli): shorten critical section
+055601	2026-07-17T15:27:05	refactor(build): surface parse errors early
