@@ -1,1 +1,1 @@
-055610	2026-07-17T16:28:50	ci(cli): tighten input validation
+055611	2026-07-17T16:36:37	ci(deps): harden path normalisation
