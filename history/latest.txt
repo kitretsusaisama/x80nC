@@ -1,1 +1,1 @@
-055581	2026-07-17T12:49:59	fix(config): fix race in init order
+055582	2026-07-17T13:02:57	feat(store): replace magic number with constant
