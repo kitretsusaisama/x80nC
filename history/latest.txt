@@ -1,1 +1,1 @@
-055571	2026-07-17T11:48:29	ci(store): add missing null check
+055572	2026-07-17T11:49:48	feat(docs): document migration steps
