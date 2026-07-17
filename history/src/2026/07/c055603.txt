@@ -1,0 +1,3 @@
+2026-07-17T15:34:37 style(config)
+style(config): move constants to module
+synthetic commit 55603/60000

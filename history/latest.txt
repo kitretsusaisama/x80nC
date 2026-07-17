@@ -1,1 +1,1 @@
-055602	2026-07-17T15:29:15	build(core): add timeout to outbound call
+055603	2026-07-17T15:34:37	style(config): move constants to module
