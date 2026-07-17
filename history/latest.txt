@@ -1,1 +1,1 @@
-055616	2026-07-17T16:56:43	perf(core): document error codes
+055617	2026-07-17T17:07:09	docs(deps): fix race in init order
