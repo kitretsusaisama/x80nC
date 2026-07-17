@@ -1,0 +1,3 @@
+2026-07-17T17:41:42 chore(runtime)
+chore(runtime): surface parse errors early
+synthetic commit 55622/60000

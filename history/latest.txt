@@ -1,1 +1,1 @@
-055621	2026-07-17T17:35:21	ci(docs): document error codes
+055622	2026-07-17T17:41:42	chore(runtime): surface parse errors early
