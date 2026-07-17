@@ -1,1 +1,1 @@
-055586	2026-07-17T13:26:55	docs(core): replace magic number with constant
+055587	2026-07-17T13:31:17	feat(deps): shorten critical section
