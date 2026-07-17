@@ -1,1 +1,1 @@
-055582	2026-07-17T13:02:57	feat(store): replace magic number with constant
+055583	2026-07-17T13:08:12	perf(runtime): surface parse errors early
