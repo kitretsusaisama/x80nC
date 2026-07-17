@@ -1,1 +1,1 @@
-055607	2026-07-17T16:05:16	docs(docs): add timeout to outbound call
+055608	2026-07-17T16:12:47	feat(runtime): collapse duplicate helpers
