@@ -1,1 +1,1 @@
-055576	2026-07-17T12:08:01	chore(api): add compat shim
+055577	2026-07-17T12:18:35	fix(store): surface parse errors early
