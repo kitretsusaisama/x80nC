@@ -1,1 +1,1 @@
-055656	2026-07-18T13:56:55	chore(deps): tighten input validation
+055657	2026-07-18T14:05:44	perf(api): add schema version field
