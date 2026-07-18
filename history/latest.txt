@@ -1,1 +1,1 @@
-055707	2026-07-18T18:06:54	refactor(core): add regression test for parser
+055708	2026-07-18T18:09:58	fix(core): avoid double close
