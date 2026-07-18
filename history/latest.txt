@@ -1,1 +1,1 @@
-055696	2026-07-18T17:15:19	test(api): fix off-by-one in pagination
+055697	2026-07-18T17:16:37	chore(ui): fix race in init order
