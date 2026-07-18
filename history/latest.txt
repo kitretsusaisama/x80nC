@@ -1,1 +1,1 @@
-055699	2026-07-18T17:24:54	perf(build): add schema version field
+055700	2026-07-18T17:32:42	style(cli): surface parse errors early
