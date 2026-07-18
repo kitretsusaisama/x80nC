@@ -1,1 +1,1 @@
-055708	2026-07-18T18:09:58	fix(core): avoid double close
+055709	2026-07-18T18:18:52	build(store): add schema version field
