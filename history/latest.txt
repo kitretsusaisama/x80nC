@@ -1,1 +1,1 @@
-055661	2026-07-18T14:26:42	build(cli): replace magic number with constant
+055662	2026-07-18T14:28:01	docs(config): replace magic number with constant
