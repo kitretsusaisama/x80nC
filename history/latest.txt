@@ -1,1 +1,1 @@
-055714	2026-07-18T18:50:01	docs(ui): split loader from parser
+055715	2026-07-18T18:54:21	docs(store): make shutdown idempotent
