@@ -1,0 +1,3 @@
+2026-07-18T17:19:11 feat(config)
+feat(config): surface parse errors early
+synthetic commit 55698/60000
