@@ -1,1 +1,1 @@
-055655	2026-07-18T13:54:40	fix(build): replace magic number with constant
+055656	2026-07-18T13:56:55	chore(deps): tighten input validation
