@@ -1,0 +1,3 @@
+2026-07-18T17:34:44 build(api)
+build(api): guard against empty payload
+synthetic commit 55701/60000
