@@ -1,1 +1,1 @@
-055689	2026-07-18T16:43:12	perf(runtime): reduce allocation in hot loop
+055690	2026-07-18T16:50:32	refactor(config): split loader from parser
