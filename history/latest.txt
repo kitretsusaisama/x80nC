@@ -1,1 +1,1 @@
-055653	2026-07-18T13:40:18	chore(runtime): collapse duplicate helpers
+055654	2026-07-18T13:46:36	test(build): make shutdown idempotent
