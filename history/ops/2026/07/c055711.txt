@@ -1,0 +1,3 @@
+2026-07-18T18:29:05 chore(cli)
+chore(cli): avoid double close
+synthetic commit 55711/60000
