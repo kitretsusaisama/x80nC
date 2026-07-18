@@ -1,1 +1,1 @@
-055654	2026-07-18T13:46:36	test(build): make shutdown idempotent
+055655	2026-07-18T13:54:40	fix(build): replace magic number with constant
