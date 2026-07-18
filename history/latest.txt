@@ -1,1 +1,1 @@
-055675	2026-07-18T15:22:45	chore(config): stabilise ordering of results
+055676	2026-07-18T15:31:35	refactor(config): bound queue growth
