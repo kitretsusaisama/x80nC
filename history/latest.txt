@@ -1,1 +1,1 @@
-055662	2026-07-18T14:28:01	docs(config): replace magic number with constant
+055663	2026-07-18T14:32:54	style(ui): bound queue growth
