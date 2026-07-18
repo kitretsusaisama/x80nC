@@ -1,1 +1,1 @@
-055658	2026-07-18T14:09:37	refactor(core): add structured log fields
+055659	2026-07-18T14:13:05	refactor(cli): collapse duplicate helpers
