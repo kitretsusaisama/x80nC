@@ -1,1 +1,1 @@
-055652	2026-07-18T13:36:48	build(ui): bound queue growth
+055653	2026-07-18T13:40:18	chore(runtime): collapse duplicate helpers
