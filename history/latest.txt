@@ -1,1 +1,1 @@
-055701	2026-07-18T17:34:44	build(api): guard against empty payload
+055702	2026-07-18T17:35:42	perf(build): split loader from parser
