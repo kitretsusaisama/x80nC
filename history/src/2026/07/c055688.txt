@@ -1,0 +1,3 @@
+2026-07-18T16:41:45 refactor(core)
+refactor(core): extract shared serializer
+synthetic commit 55688/60000

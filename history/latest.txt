@@ -1,1 +1,1 @@
-055687	2026-07-18T16:34:16	style(store): fix race in init order
+055688	2026-07-18T16:41:45	refactor(core): extract shared serializer
