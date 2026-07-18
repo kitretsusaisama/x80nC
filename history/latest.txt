@@ -1,1 +1,1 @@
-055691	2026-07-18T16:53:12	chore(ui): fix incorrect default
+055692	2026-07-18T17:01:48	build(config): cache resolved config
