@@ -1,1 +1,1 @@
-055678	2026-07-18T15:45:20	build(api): document error codes
+055679	2026-07-18T15:49:53	test(core): fix off-by-one in pagination
