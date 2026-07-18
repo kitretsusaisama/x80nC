@@ -1,1 +1,1 @@
-055648	2026-07-18T13:20:40	ci(config): make shutdown idempotent
+055649	2026-07-18T13:26:05	build(build): simplify state machine
