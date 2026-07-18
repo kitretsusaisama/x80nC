@@ -1,1 +1,1 @@
-055706	2026-07-18T17:58:49	refactor(ui): surface parse errors early
+055707	2026-07-18T18:06:54	refactor(core): add regression test for parser
