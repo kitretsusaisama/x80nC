@@ -1,1 +1,1 @@
-055674	2026-07-18T15:17:15	chore(cli): batch writes before flush
+055675	2026-07-18T15:22:45	chore(config): stabilise ordering of results
