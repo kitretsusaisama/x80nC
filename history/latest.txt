@@ -1,1 +1,1 @@
-055676	2026-07-18T15:31:35	refactor(config): bound queue growth
+055677	2026-07-18T15:37:15	fix(cli): fix incorrect default
