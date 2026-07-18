@@ -1,1 +1,1 @@
-055670	2026-07-18T15:08:31	feat(cli): cache resolved config
+055671	2026-07-18T15:12:00	chore(store): add schema version field
