@@ -1,1 +1,1 @@
-055682	2026-07-18T16:06:46	style(deps): simplify state machine
+055683	2026-07-18T16:09:29	style(store): fix race in init order
