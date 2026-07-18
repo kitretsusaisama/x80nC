@@ -1,1 +1,1 @@
-055686	2026-07-18T16:26:56	test(config): surface parse errors early
+055687	2026-07-18T16:34:16	style(store): fix race in init order
