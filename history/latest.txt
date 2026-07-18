@@ -1,1 +1,1 @@
-055698	2026-07-18T17:19:11	feat(config): surface parse errors early
+055699	2026-07-18T17:24:54	perf(build): add schema version field
