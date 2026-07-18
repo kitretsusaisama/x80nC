@@ -1,1 +1,1 @@
-055704	2026-07-18T17:44:25	fix(cli): drop deprecated option alias
+055705	2026-07-18T17:52:45	perf(store): simplify state machine
