@@ -1,1 +1,1 @@
-055645	2026-07-18T13:04:47	build(core): document migration steps
+055646	2026-07-18T13:09:58	perf(ui): collapse duplicate helpers

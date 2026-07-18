@@ -1,0 +1,3 @@
+2026-07-18T13:09:58 perf(ui)
+perf(ui): collapse duplicate helpers
+synthetic commit 55646/60000
