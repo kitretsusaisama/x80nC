@@ -1,1 +1,1 @@
-055685	2026-07-18T16:18:56	fix(ui): harden path normalisation
+055686	2026-07-18T16:26:56	test(config): surface parse errors early
