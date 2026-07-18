@@ -1,0 +1,3 @@
+2026-07-18T14:40:02 docs(core)
+docs(core): add retry backoff to client
+synthetic commit 55665/60000
