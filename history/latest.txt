@@ -1,1 +1,1 @@
-055660	2026-07-18T14:18:11	refactor(core): add timeout to outbound call
+055661	2026-07-18T14:26:42	build(cli): replace magic number with constant

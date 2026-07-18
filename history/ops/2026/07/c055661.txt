@@ -1,0 +1,3 @@
+2026-07-18T14:26:42 build(cli)
+build(cli): replace magic number with constant
+synthetic commit 55661/60000
