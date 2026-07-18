@@ -1,1 +1,1 @@
-055688	2026-07-18T16:41:45	refactor(core): extract shared serializer
+055689	2026-07-18T16:43:12	perf(runtime): reduce allocation in hot loop

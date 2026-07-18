@@ -1,0 +1,3 @@
+2026-07-18T16:43:12 perf(runtime)
+perf(runtime): reduce allocation in hot loop
+synthetic commit 55689/60000
