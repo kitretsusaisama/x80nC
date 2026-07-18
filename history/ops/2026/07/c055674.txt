@@ -1,0 +1,3 @@
+2026-07-18T15:17:15 chore(cli)
+chore(cli): batch writes before flush
+synthetic commit 55674/60000
