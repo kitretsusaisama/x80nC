@@ -1,0 +1,3 @@
+2026-07-18T18:50:01 docs(ui)
+docs(ui): split loader from parser
+synthetic commit 55714/60000
