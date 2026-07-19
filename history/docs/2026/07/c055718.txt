@@ -1,0 +1,3 @@
+2026-07-19T12:49:48 docs(cli)
+docs(cli): verify checksum before write
+synthetic commit 55718/60000

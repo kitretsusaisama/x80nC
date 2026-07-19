@@ -1,1 +1,1 @@
-055717	2026-07-18T19:00:08	ci(runtime): document migration steps
+055718	2026-07-19T12:49:48	docs(cli): verify checksum before write
