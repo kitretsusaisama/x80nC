@@ -1,1 +1,1 @@
-055722	2026-07-19T20:02:07	build(runtime): surface parse errors early
+055723	2026-07-19T22:42:38	feat(api): guard against empty payload
