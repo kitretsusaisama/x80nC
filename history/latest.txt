@@ -1,1 +1,1 @@
-055718	2026-07-19T12:49:48	docs(cli): verify checksum before write
+055719	2026-07-19T15:48:30	chore(api): add integration fixture
