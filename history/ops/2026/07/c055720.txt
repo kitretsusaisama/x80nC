@@ -1,0 +1,3 @@
+2026-07-19T15:49:15 build(ui)
+build(ui): replace magic number with constant
+synthetic commit 55720/60000
