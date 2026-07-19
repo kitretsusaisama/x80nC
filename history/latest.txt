@@ -1,1 +1,1 @@
-055720	2026-07-19T15:49:15	build(ui): replace magic number with constant
+055721	2026-07-19T17:04:03	ci(api): add integration fixture
