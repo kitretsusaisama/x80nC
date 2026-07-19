@@ -1,1 +1,1 @@
-055721	2026-07-19T17:04:03	ci(api): add integration fixture
+055722	2026-07-19T20:02:07	build(runtime): surface parse errors early
