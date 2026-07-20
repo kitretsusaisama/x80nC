@@ -1,1 +1,1 @@
-055763	2026-07-20T17:33:47	ci(ui): split loader from parser
+055764	2026-07-20T17:58:28	fix(runtime): extract shared serializer
