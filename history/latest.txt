@@ -1,1 +1,1 @@
-055743	2026-07-20T13:19:18	perf(config): normalise unicode input
+055744	2026-07-20T13:33:11	build(build): fix off-by-one in pagination
