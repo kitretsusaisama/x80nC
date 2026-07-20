@@ -1,1 +1,1 @@
-055762	2026-07-20T17:28:40	refactor(store): add schema version field
+055763	2026-07-20T17:33:47	ci(ui): split loader from parser
