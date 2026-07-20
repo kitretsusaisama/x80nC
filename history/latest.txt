@@ -1,1 +1,1 @@
-055758	2026-07-20T16:41:11	refactor(api): drop deprecated option alias
+055759	2026-07-20T17:04:56	style(api): bound queue growth
