@@ -1,1 +1,1 @@
-055760	2026-07-20T17:13:10	test(api): batch writes before flush
+055761	2026-07-20T17:19:06	refactor(ui): shorten critical section
