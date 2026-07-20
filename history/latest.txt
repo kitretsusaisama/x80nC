@@ -1,1 +1,1 @@
-055770	2026-07-20T19:26:40	test(docs): move constants to module
+055771	2026-07-20T19:29:04	perf(core): cache resolved config
