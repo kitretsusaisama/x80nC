@@ -1,1 +1,1 @@
-055765	2026-07-20T18:15:04	chore(cli): add compat shim
+055766	2026-07-20T18:27:30	build(config): add structured log fields
