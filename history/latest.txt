@@ -1,1 +1,1 @@
-055744	2026-07-20T13:33:11	build(build): fix off-by-one in pagination
+055745	2026-07-20T13:54:49	docs(cli): add schema version field
