@@ -1,1 +1,1 @@
-055750	2026-07-20T15:03:07	feat(config): simplify state machine
+055751	2026-07-20T15:14:34	ci(runtime): normalise unicode input
