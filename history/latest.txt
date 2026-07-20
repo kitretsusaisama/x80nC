@@ -1,1 +1,1 @@
-055754	2026-07-20T16:02:49	chore(config): add schema version field
+055755	2026-07-20T16:26:33	refactor(core): add timeout to outbound call
