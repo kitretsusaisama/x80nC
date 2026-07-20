@@ -1,1 +1,1 @@
-055747	2026-07-20T14:14:57	feat(cli): shorten critical section
+055748	2026-07-20T14:26:47	test(build): stabilise ordering of results
