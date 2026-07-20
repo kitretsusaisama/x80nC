@@ -1,1 +1,1 @@
-055777	2026-07-20T20:22:36	docs(store): harden path normalisation
+055778	2026-07-20T20:24:56	feat(core): cache resolved config
