@@ -1,1 +1,1 @@
-055752	2026-07-20T15:28:21	test(cli): add retry backoff to client
+055753	2026-07-20T15:42:49	chore(deps): document migration steps
