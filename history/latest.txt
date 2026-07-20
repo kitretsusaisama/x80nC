@@ -1,1 +1,1 @@
-055780	2026-07-20T21:11:08	fix(build): shorten critical section
+055781	2026-07-20T21:23:52	ci(runtime): split loader from parser
