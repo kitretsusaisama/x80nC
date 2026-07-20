@@ -1,1 +1,1 @@
-055729	2026-07-20T10:24:33	build(store): reduce allocation in hot loop
+055730	2026-07-20T10:48:59	style(store): shorten critical section
