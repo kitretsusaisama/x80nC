@@ -1,1 +1,1 @@
-055775	2026-07-20T20:08:34	test(deps): extract shared serializer
+055776	2026-07-20T20:11:40	refactor(store): add compat shim
