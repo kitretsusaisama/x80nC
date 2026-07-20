@@ -1,1 +1,1 @@
-055779	2026-07-20T20:49:36	chore(core): fix race in init order
+055780	2026-07-20T21:11:08	fix(build): shorten critical section
