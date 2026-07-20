@@ -1,1 +1,1 @@
-055786	2026-07-20T22:15:22	ci(ui): normalise unicode input
+055787	2026-07-20T22:34:20	style(deps): fix incorrect default
