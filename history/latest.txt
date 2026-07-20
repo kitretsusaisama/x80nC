@@ -1,1 +1,1 @@
-055787	2026-07-20T22:34:20	style(deps): fix incorrect default
+055788	2026-07-20T22:37:38	ci(build): fix off-by-one in pagination
