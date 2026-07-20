@@ -1,1 +1,1 @@
-055738	2026-07-20T12:15:59	refactor(api): remove dead branch
+055739	2026-07-20T12:23:09	build(docs): make shutdown idempotent
