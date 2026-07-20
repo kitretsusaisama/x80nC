@@ -1,1 +1,1 @@
-055764	2026-07-20T17:58:28	fix(runtime): extract shared serializer
+055765	2026-07-20T18:15:04	chore(cli): add compat shim
