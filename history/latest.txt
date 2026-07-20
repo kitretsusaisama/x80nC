@@ -1,1 +1,1 @@
-055774	2026-07-20T20:06:33	ci(cli): move constants to module
+055775	2026-07-20T20:08:34	test(deps): extract shared serializer
