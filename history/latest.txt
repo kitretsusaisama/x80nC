@@ -1,1 +1,1 @@
-055759	2026-07-20T17:04:56	style(api): bound queue growth
+055760	2026-07-20T17:13:10	test(api): batch writes before flush
