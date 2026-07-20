@@ -1,1 +1,1 @@
-055725	2026-07-20T09:33:34	perf(store): harden path normalisation
+055726	2026-07-20T09:48:51	chore(api): simplify state machine
