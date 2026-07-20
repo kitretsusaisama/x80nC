@@ -1,1 +1,1 @@
-055782	2026-07-20T21:27:12	fix(core): align naming with spec
+055783	2026-07-20T21:40:38	build(runtime): fix incorrect default
