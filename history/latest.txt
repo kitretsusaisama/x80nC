@@ -1,1 +1,1 @@
-055781	2026-07-20T21:23:52	ci(runtime): split loader from parser
+055782	2026-07-20T21:27:12	fix(core): align naming with spec
