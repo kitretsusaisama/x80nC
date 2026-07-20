@@ -1,1 +1,1 @@
-055749	2026-07-20T14:50:24	docs(deps): fix race in init order
+055750	2026-07-20T15:03:07	feat(config): simplify state machine
