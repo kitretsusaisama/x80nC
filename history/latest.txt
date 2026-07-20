@@ -1,1 +1,1 @@
-055783	2026-07-20T21:40:38	build(runtime): fix incorrect default
+055784	2026-07-20T21:49:19	refactor(core): make shutdown idempotent
