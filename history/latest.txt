@@ -1,1 +1,1 @@
-055727	2026-07-20T10:05:03	docs(config): add bench for sort path
+055728	2026-07-20T10:19:44	feat(cli): simplify state machine
