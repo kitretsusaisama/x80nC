@@ -1,1 +1,1 @@
-055757	2026-07-20T16:34:20	perf(store): extract shared serializer
+055758	2026-07-20T16:41:11	refactor(api): drop deprecated option alias
