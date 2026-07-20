@@ -1,0 +1,3 @@
+2026-07-20T10:24:33 build(store)
+build(store): reduce allocation in hot loop
+synthetic commit 55729/60000

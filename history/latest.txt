@@ -1,1 +1,1 @@
-055728	2026-07-20T10:19:44	feat(cli): simplify state machine
+055729	2026-07-20T10:24:33	build(store): reduce allocation in hot loop
