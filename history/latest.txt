@@ -1,1 +1,1 @@
-055740	2026-07-20T12:45:40	ci(ui): fix incorrect default
+055741	2026-07-20T12:59:34	style(ui): normalise unicode input
