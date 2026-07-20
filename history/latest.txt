@@ -1,1 +1,1 @@
-055756	2026-07-20T16:30:35	feat(core): collapse duplicate helpers
+055757	2026-07-20T16:34:20	perf(store): extract shared serializer
