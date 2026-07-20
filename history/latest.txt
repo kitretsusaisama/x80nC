@@ -1,1 +1,1 @@
-055771	2026-07-20T19:29:04	perf(core): cache resolved config
+055772	2026-07-20T19:42:35	feat(docs): make shutdown idempotent
