@@ -1,1 +1,1 @@
-055753	2026-07-20T15:42:49	chore(deps): document migration steps
+055754	2026-07-20T16:02:49	chore(config): add schema version field
