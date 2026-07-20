@@ -1,1 +1,1 @@
-055733	2026-07-20T11:19:08	build(api): add timeout to outbound call
+055734	2026-07-20T11:31:24	feat(docs): tighten input validation
