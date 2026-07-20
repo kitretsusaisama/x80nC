@@ -1,1 +1,1 @@
-055739	2026-07-20T12:23:09	build(docs): make shutdown idempotent
+055740	2026-07-20T12:45:40	ci(ui): fix incorrect default
