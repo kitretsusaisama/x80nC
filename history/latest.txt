@@ -1,1 +1,1 @@
-055773	2026-07-20T19:45:31	refactor(deps): cache resolved config
+055774	2026-07-20T20:06:33	ci(cli): move constants to module
