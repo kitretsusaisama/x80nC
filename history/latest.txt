@@ -1,1 +1,1 @@
-055767	2026-07-20T18:46:17	ci(deps): add guard for stale cursor
+055768	2026-07-20T18:56:49	docs(ui): avoid double close
