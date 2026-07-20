@@ -1,1 +1,1 @@
-055776	2026-07-20T20:11:40	refactor(store): add compat shim
+055777	2026-07-20T20:22:36	docs(store): harden path normalisation
