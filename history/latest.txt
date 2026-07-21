@@ -1,1 +1,1 @@
-055790	2026-07-21T13:34:00	test(store): remove dead branch
+055791	2026-07-21T14:06:31	build(api): collapse duplicate helpers
