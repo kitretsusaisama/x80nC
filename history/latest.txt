@@ -1,1 +1,1 @@
-055793	2026-07-21T15:07:23	test(deps): add regression test for parser
+055794	2026-07-21T15:28:15	perf(store): add regression test for parser
