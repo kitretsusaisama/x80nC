@@ -1,1 +1,1 @@
-055796	2026-07-21T17:41:04	chore(build): pin dependency range
+055797	2026-07-21T18:00:12	feat(deps): move constants to module
