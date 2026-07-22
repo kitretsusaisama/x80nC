@@ -1,1 +1,1 @@
-055800	2026-07-22T14:40:00	chore(ui): add structured log fields
+055801	2026-07-22T17:58:28	build(runtime): avoid double close
