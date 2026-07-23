@@ -1,1 +1,1 @@
-055834	2026-07-23T19:58:03	fix(core): batch writes before flush
+055835	2026-07-23T20:01:09	feat(config): normalise unicode input
