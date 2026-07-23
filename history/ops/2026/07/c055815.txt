@@ -1,0 +1,3 @@
+2026-07-23T15:48:26 build(api)
+build(api): avoid double close
+synthetic commit 55815/60000

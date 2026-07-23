@@ -1,1 +1,1 @@
-055814	2026-07-23T15:34:25	ci(docs): add integration fixture
+055815	2026-07-23T15:48:26	build(api): avoid double close
