@@ -1,1 +1,1 @@
-055828	2026-07-23T18:32:48	refactor(ui): add structured log fields
+055829	2026-07-23T18:51:24	perf(runtime): add schema version field
