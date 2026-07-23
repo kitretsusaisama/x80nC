@@ -1,0 +1,3 @@
+2026-07-23T20:18:03 build(core)
+build(core): add schema version field
+synthetic commit 55837/60000
