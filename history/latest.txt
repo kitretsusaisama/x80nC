@@ -1,1 +1,1 @@
-055816	2026-07-23T15:51:35	test(config): pin dependency range
+055817	2026-07-23T16:07:08	feat(core): tighten input validation
