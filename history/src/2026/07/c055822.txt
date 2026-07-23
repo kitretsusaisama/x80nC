@@ -1,0 +1,3 @@
+2026-07-23T16:57:36 feat(ui)
+feat(ui): add retry backoff to client
+synthetic commit 55822/60000
