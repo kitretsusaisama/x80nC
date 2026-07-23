@@ -1,1 +1,1 @@
-055808	2026-07-23T13:50:09	build(store): add missing null check
+055809	2026-07-23T13:58:48	chore(core): make shutdown idempotent
