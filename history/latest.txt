@@ -1,1 +1,1 @@
-055842	2026-07-23T21:15:29	fix(cli): bound queue growth
+055843	2026-07-23T21:28:53	docs(ui): add guard for stale cursor
