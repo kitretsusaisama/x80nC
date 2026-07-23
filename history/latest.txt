@@ -1,1 +1,1 @@
-055840	2026-07-23T20:41:44	test(core): add missing null check
+055841	2026-07-23T20:49:07	ci(config): pin dependency range
