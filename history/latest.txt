@@ -1,1 +1,1 @@
-055805	2026-07-23T12:58:11	build(runtime): harden path normalisation
+055806	2026-07-23T13:08:11	perf(core): add integration fixture
