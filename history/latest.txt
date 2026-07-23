@@ -1,1 +1,1 @@
-055818	2026-07-23T16:14:02	perf(docs): add integration fixture
+055819	2026-07-23T16:21:12	build(store): extract shared serializer
