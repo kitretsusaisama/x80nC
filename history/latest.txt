@@ -1,1 +1,1 @@
-055819	2026-07-23T16:21:12	build(store): extract shared serializer
+055820	2026-07-23T16:28:59	feat(store): pin dependency range
