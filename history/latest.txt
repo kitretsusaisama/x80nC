@@ -1,1 +1,1 @@
-055832	2026-07-23T19:26:24	build(ui): guard against empty payload
+055833	2026-07-23T19:45:51	style(ui): add structured log fields
