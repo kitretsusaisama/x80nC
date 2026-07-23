@@ -1,1 +1,1 @@
-055839	2026-07-23T20:35:59	style(api): drop deprecated option alias
+055840	2026-07-23T20:41:44	test(core): add missing null check
