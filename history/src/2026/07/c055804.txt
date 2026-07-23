@@ -1,0 +1,3 @@
+2026-07-23T12:50:58 perf(core)
+perf(core): fix off-by-one in pagination
+synthetic commit 55804/60000
