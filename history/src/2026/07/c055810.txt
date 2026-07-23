@@ -1,0 +1,3 @@
+2026-07-23T14:23:05 style(cli)
+style(cli): add schema version field
+synthetic commit 55810/60000

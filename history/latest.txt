@@ -1,1 +1,1 @@
-055809	2026-07-23T13:58:48	chore(core): make shutdown idempotent
+055810	2026-07-23T14:23:05	style(cli): add schema version field
