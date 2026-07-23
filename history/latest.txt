@@ -1,1 +1,1 @@
-055815	2026-07-23T15:48:26	build(api): avoid double close
+055816	2026-07-23T15:51:35	test(config): pin dependency range
