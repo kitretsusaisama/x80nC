@@ -1,1 +1,1 @@
-055843	2026-07-23T21:28:53	docs(ui): add guard for stale cursor
+055844	2026-07-24T12:18:42	perf(cli): bound queue growth
