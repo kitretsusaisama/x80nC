@@ -1,1 +1,1 @@
-055845	2026-07-24T13:49:21	feat(build): surface parse errors early
+055846	2026-07-24T15:57:24	chore(build): make shutdown idempotent
