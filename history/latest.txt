@@ -1,1 +1,1 @@
-055897	2026-07-25T15:56:58	ci(core): add retry backoff to client
+055898	2026-07-25T16:00:33	perf(store): shorten critical section
