@@ -1,1 +1,1 @@
-055898	2026-07-25T16:00:33	perf(store): shorten critical section
+055899	2026-07-25T16:06:55	feat(core): add compat shim
