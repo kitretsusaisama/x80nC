@@ -1,1 +1,1 @@
-055862	2026-07-25T13:23:08	build(ui): move constants to module
+055863	2026-07-25T13:25:13	chore(core): align naming with spec
