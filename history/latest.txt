@@ -1,1 +1,1 @@
-055891	2026-07-25T15:18:17	perf(docs): surface parse errors early
+055892	2026-07-25T15:24:35	build(cli): fix incorrect default
