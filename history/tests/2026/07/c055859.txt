@@ -1,0 +1,3 @@
+2026-07-25T13:02:11 test(store)
+test(store): reduce allocation in hot loop
+synthetic commit 55859/60000

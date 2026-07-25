@@ -1,1 +1,1 @@
-055858	2026-07-25T12:53:07	perf(docs): drop deprecated option alias
+055859	2026-07-25T13:02:11	test(store): reduce allocation in hot loop
