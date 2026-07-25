@@ -1,1 +1,1 @@
-055893	2026-07-25T15:30:39	docs(store): drop deprecated option alias
+055894	2026-07-25T15:35:08	refactor(ui): shorten critical section
