@@ -1,1 +1,1 @@
-055904	2026-07-25T16:28:22	build(deps): add missing null check
+055905	2026-07-25T16:32:17	refactor(ui): split loader from parser

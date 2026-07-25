@@ -1,0 +1,3 @@
+2026-07-25T16:32:17 refactor(ui)
+refactor(ui): split loader from parser
+synthetic commit 55905/60000
