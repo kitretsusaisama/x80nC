@@ -1,1 +1,1 @@
-055870	2026-07-25T13:56:01	chore(config): drop deprecated option alias
+055871	2026-07-25T14:04:18	docs(ui): fix off-by-one in pagination
