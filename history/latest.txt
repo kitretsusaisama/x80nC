@@ -1,1 +1,1 @@
-055852	2026-07-25T12:25:06	refactor(cli): add structured log fields
+055853	2026-07-25T12:27:47	build(store): harden path normalisation
