@@ -1,1 +1,1 @@
-055878	2026-07-25T14:25:08	docs(config): reduce allocation in hot loop
+055879	2026-07-25T14:30:23	fix(build): fix incorrect default
