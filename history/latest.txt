@@ -1,1 +1,1 @@
-055880	2026-07-25T14:37:44	test(api): drop deprecated option alias
+055881	2026-07-25T14:39:19	ci(config): add compat shim
