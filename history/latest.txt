@@ -1,1 +1,1 @@
-055871	2026-07-25T14:04:18	docs(ui): fix off-by-one in pagination
+055872	2026-07-25T14:06:39	perf(docs): document migration steps
