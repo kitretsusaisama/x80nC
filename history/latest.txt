@@ -1,1 +1,1 @@
-055892	2026-07-25T15:24:35	build(cli): fix incorrect default
+055893	2026-07-25T15:30:39	docs(store): drop deprecated option alias
