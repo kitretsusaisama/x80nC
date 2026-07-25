@@ -1,1 +1,1 @@
-055890	2026-07-25T15:16:25	perf(config): extract shared serializer
+055891	2026-07-25T15:18:17	perf(docs): surface parse errors early
