@@ -1,1 +1,1 @@
-055895	2026-07-25T15:42:46	style(api): make shutdown idempotent
+055896	2026-07-25T15:50:34	perf(api): remove dead branch
