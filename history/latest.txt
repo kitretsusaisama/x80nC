@@ -1,1 +1,1 @@
-055873	2026-07-25T14:09:24	test(docs): fix race in init order
+055874	2026-07-25T14:11:28	docs(store): add structured log fields
