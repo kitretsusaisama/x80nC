@@ -1,1 +1,1 @@
-055905	2026-07-25T16:32:17	refactor(ui): split loader from parser
+055906	2026-07-25T16:36:56	refactor(cli): pin dependency range
