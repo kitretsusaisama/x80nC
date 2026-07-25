@@ -1,1 +1,1 @@
-055876	2026-07-25T14:14:35	chore(build): add missing null check
+055877	2026-07-25T14:17:05	fix(build): replace magic number with constant
