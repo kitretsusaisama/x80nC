@@ -1,1 +1,1 @@
-055913	2026-07-25T17:09:49	build(config): fix off-by-one in pagination
+055914	2026-07-25T17:15:45	build(api): add retry backoff to client
