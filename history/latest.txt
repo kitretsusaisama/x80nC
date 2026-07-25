@@ -1,1 +1,1 @@
-055899	2026-07-25T16:06:55	feat(core): add compat shim
+055900	2026-07-25T16:08:17	fix(build): add compat shim
