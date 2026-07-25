@@ -1,1 +1,1 @@
-055889	2026-07-25T15:10:44	docs(api): cache resolved config
+055890	2026-07-25T15:16:25	perf(config): extract shared serializer
