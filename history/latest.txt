@@ -1,1 +1,1 @@
-055908	2026-07-25T16:42:52	feat(build): verify checksum before write
+055909	2026-07-25T16:46:22	docs(deps): fix off-by-one in pagination
