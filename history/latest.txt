@@ -1,1 +1,1 @@
-055900	2026-07-25T16:08:17	fix(build): add compat shim
+055901	2026-07-25T16:16:45	test(core): fix incorrect default
