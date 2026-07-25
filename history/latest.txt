@@ -1,1 +1,1 @@
-055851	2026-07-25T12:23:02	test(build): drop deprecated option alias
+055852	2026-07-25T12:25:06	refactor(cli): add structured log fields
