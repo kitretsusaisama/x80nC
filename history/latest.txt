@@ -1,1 +1,1 @@
-055883	2026-07-25T14:52:25	perf(store): avoid double close
+055884	2026-07-25T14:54:24	chore(deps): tighten input validation
