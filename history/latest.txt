@@ -1,1 +1,1 @@
-055915	2026-07-25T17:21:38	chore(build): fix incorrect default
+055916	2026-07-25T17:28:51	feat(ui): verify checksum before write
