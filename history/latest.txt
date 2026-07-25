@@ -1,1 +1,1 @@
-055894	2026-07-25T15:35:08	refactor(ui): shorten critical section
+055895	2026-07-25T15:42:46	style(api): make shutdown idempotent
