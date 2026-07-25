@@ -1,1 +1,1 @@
-055853	2026-07-25T12:27:47	build(store): harden path normalisation
+055854	2026-07-25T12:31:33	feat(deps): fix race in init order
