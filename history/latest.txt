@@ -1,1 +1,1 @@
-055860	2026-07-25T13:08:45	style(deps): collapse duplicate helpers
+055861	2026-07-25T13:17:45	feat(cli): batch writes before flush
