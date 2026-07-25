@@ -1,1 +1,1 @@
-055879	2026-07-25T14:30:23	fix(build): fix incorrect default
+055880	2026-07-25T14:37:44	test(api): drop deprecated option alias
