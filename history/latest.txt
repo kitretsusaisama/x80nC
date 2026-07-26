@@ -1,1 +1,1 @@
-055923	2026-07-26T12:54:21	perf(store): add schema version field
+055924	2026-07-26T13:34:52	perf(docs): simplify state machine
