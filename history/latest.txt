@@ -1,1 +1,1 @@
-055935	2026-07-26T18:01:58	feat(docs): move constants to module
+055936	2026-07-26T18:14:17	docs(build): add structured log fields
