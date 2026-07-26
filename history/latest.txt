@@ -1,1 +1,1 @@
-055934	2026-07-26T17:39:19	refactor(deps): surface parse errors early
+055935	2026-07-26T18:01:58	feat(docs): move constants to module
