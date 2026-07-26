@@ -1,1 +1,1 @@
-055926	2026-07-26T14:27:34	chore(deps): align naming with spec
+055927	2026-07-26T15:05:18	build(config): split loader from parser
