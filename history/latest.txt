@@ -1,1 +1,1 @@
-055917	2026-07-25T17:34:40	docs(ui): guard against empty payload
+055918	2026-07-26T10:15:36	test(store): add missing null check
