@@ -1,1 +1,1 @@
-055919	2026-07-26T11:05:12	docs(build): avoid double close
+055920	2026-07-26T11:27:39	test(cli): shorten critical section
