@@ -1,1 +1,1 @@
-055933	2026-07-26T17:37:55	ci(api): stabilise ordering of results
+055934	2026-07-26T17:39:19	refactor(deps): surface parse errors early
