@@ -1,1 +1,1 @@
-055959	2026-07-27T15:54:31	chore(cli): tighten input validation
+055960	2026-07-27T16:06:32	docs(docs): add regression test for parser
