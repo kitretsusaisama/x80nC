@@ -1,1 +1,1 @@
-055942	2026-07-27T12:12:13	fix(config): replace magic number with constant
+055943	2026-07-27T12:14:53	perf(core): batch writes before flush
