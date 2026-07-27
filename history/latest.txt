@@ -1,1 +1,1 @@
-055941	2026-07-27T11:55:56	style(build): guard against empty payload
+055942	2026-07-27T12:12:13	fix(config): replace magic number with constant
