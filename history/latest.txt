@@ -1,1 +1,1 @@
-055948	2026-07-27T13:16:44	fix(ui): add timeout to outbound call
+055949	2026-07-27T13:36:00	perf(config): add guard for stale cursor
