@@ -1,1 +1,1 @@
-055972	2026-07-27T18:34:55	fix(build): add structured log fields
+055973	2026-07-27T18:52:19	refactor(ui): fix off-by-one in pagination
