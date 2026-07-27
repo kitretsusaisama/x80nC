@@ -1,1 +1,1 @@
-055979	2026-07-27T20:18:00	test(deps): add regression test for parser
+055980	2026-07-27T20:27:35	refactor(core): simplify state machine
