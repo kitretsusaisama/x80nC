@@ -1,1 +1,1 @@
-055958	2026-07-27T15:50:06	style(deps): add schema version field
+055959	2026-07-27T15:54:31	chore(cli): tighten input validation
