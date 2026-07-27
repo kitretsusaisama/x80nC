@@ -1,1 +1,1 @@
-055965	2026-07-27T17:09:33	docs(build): add regression test for parser
+055966	2026-07-27T17:23:21	ci(build): drop deprecated option alias
