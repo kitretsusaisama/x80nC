@@ -1,1 +1,1 @@
-055971	2026-07-27T18:11:54	ci(deps): harden path normalisation
+055972	2026-07-27T18:34:55	fix(build): add structured log fields
