@@ -1,1 +1,1 @@
-055951	2026-07-27T14:16:22	refactor(docs): surface parse errors early
+055952	2026-07-27T14:29:53	docs(api): add bench for sort path
