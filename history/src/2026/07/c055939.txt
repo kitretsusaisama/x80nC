@@ -1,0 +1,3 @@
+2026-07-27T11:31:29 feat(runtime)
+feat(runtime): make shutdown idempotent
+synthetic commit 55939/60000

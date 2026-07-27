@@ -1,1 +1,1 @@
-055938	2026-07-27T11:22:03	docs(api): drop deprecated option alias
+055939	2026-07-27T11:31:29	feat(runtime): make shutdown idempotent
