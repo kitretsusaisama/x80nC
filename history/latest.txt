@@ -1,1 +1,1 @@
-055966	2026-07-27T17:23:21	ci(build): drop deprecated option alias
+055967	2026-07-27T17:28:00	docs(deps): cache resolved config
