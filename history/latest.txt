@@ -1,1 +1,1 @@
-055969	2026-07-27T17:51:16	ci(config): make shutdown idempotent
+055970	2026-07-27T18:09:35	test(core): extract shared serializer
