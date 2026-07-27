@@ -1,1 +1,1 @@
-055975	2026-07-27T19:07:25	test(ui): tighten input validation
+055976	2026-07-27T19:28:39	perf(cli): guard against empty payload
