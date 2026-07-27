@@ -1,1 +1,1 @@
-055961	2026-07-27T16:10:28	test(api): document migration steps
+055962	2026-07-27T16:26:11	perf(ui): surface parse errors early
