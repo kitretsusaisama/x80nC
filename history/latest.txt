@@ -1,1 +1,1 @@
-055978	2026-07-27T20:05:37	style(docs): cache resolved config
+055979	2026-07-27T20:18:00	test(deps): add regression test for parser
