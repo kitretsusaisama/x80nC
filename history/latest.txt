@@ -1,1 +1,1 @@
-055976	2026-07-27T19:28:39	perf(cli): guard against empty payload
+055977	2026-07-27T19:44:03	test(build): add schema version field
