@@ -1,1 +1,1 @@
-055946	2026-07-27T12:47:25	fix(docs): verify checksum before write
+055947	2026-07-27T12:55:57	ci(core): fix race in init order
