@@ -1,1 +1,1 @@
-055937	2026-07-27T11:16:33	perf(runtime): bound queue growth
+055938	2026-07-27T11:22:03	docs(api): drop deprecated option alias
