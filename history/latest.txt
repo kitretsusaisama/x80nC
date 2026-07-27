@@ -1,1 +1,1 @@
-055962	2026-07-27T16:26:11	perf(ui): surface parse errors early
+055963	2026-07-27T16:34:21	test(cli): add compat shim
