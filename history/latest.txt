@@ -1,1 +1,1 @@
-055945	2026-07-27T12:37:37	feat(core): align naming with spec
+055946	2026-07-27T12:47:25	fix(docs): verify checksum before write
