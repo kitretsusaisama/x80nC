@@ -1,1 +1,1 @@
-055949	2026-07-27T13:36:00	perf(config): add guard for stale cursor
+055950	2026-07-27T13:53:44	build(runtime): align naming with spec
