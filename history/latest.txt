@@ -1,1 +1,1 @@
-055943	2026-07-27T12:14:53	perf(core): batch writes before flush
+055944	2026-07-27T12:26:31	build(docs): align naming with spec
