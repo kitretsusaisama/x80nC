@@ -1,1 +1,1 @@
-055955	2026-07-27T14:54:25	ci(ui): pin dependency range
+055956	2026-07-27T15:09:00	feat(store): fix race in init order
