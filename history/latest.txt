@@ -1,1 +1,1 @@
-055954	2026-07-27T14:39:03	test(deps): harden path normalisation
+055955	2026-07-27T14:54:25	ci(ui): pin dependency range
