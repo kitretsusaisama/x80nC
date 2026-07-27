@@ -1,1 +1,1 @@
-055950	2026-07-27T13:53:44	build(runtime): align naming with spec
+055951	2026-07-27T14:16:22	refactor(docs): surface parse errors early
