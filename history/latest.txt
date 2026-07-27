@@ -1,1 +1,1 @@
-055964	2026-07-27T16:50:06	feat(core): reduce allocation in hot loop
+055965	2026-07-27T17:09:33	docs(build): add regression test for parser
