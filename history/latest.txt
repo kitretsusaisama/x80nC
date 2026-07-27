@@ -1,1 +1,1 @@
-055963	2026-07-27T16:34:21	test(cli): add compat shim
+055964	2026-07-27T16:50:06	feat(core): reduce allocation in hot loop
