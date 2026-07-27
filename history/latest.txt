@@ -1,1 +1,1 @@
-055980	2026-07-27T20:27:35	refactor(core): simplify state machine
+055981	2026-07-27T20:29:04	perf(deps): add guard for stale cursor
