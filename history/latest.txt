@@ -1,1 +1,1 @@
-055973	2026-07-27T18:52:19	refactor(ui): fix off-by-one in pagination
+055974	2026-07-27T19:02:29	style(ui): harden path normalisation
