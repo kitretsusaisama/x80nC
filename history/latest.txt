@@ -1,1 +1,1 @@
-055968	2026-07-27T17:37:19	ci(runtime): add retry backoff to client
+055969	2026-07-27T17:51:16	ci(config): make shutdown idempotent
