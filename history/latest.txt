@@ -1,1 +1,1 @@
-056046	2026-07-28T19:19:52	style(build): add bench for sort path
+056047	2026-07-28T19:22:01	chore(core): add compat shim
