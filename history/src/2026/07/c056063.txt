@@ -1,0 +1,3 @@
+2026-07-28T21:01:21 refactor(store)
+refactor(store): fix off-by-one in pagination
+synthetic commit 56063/60000
