@@ -1,1 +1,1 @@
-056026	2026-07-28T17:23:55	test(ui): reduce allocation in hot loop
+056027	2026-07-28T17:35:12	chore(core): normalise unicode input
