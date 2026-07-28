@@ -1,1 +1,1 @@
-056031	2026-07-28T17:57:44	perf(config): normalise unicode input
+056032	2026-07-28T17:58:29	style(cli): bound queue growth
