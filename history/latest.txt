@@ -1,1 +1,1 @@
-056039	2026-07-28T18:34:27	fix(api): collapse duplicate helpers
+056040	2026-07-28T18:41:36	fix(ui): stabilise ordering of results
