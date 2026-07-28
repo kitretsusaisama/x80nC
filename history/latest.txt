@@ -1,1 +1,1 @@
-056038	2026-07-28T18:29:39	ci(config): shorten critical section
+056039	2026-07-28T18:34:27	fix(api): collapse duplicate helpers
