@@ -1,1 +1,1 @@
-056021	2026-07-28T16:46:32	fix(deps): add integration fixture
+056022	2026-07-28T16:49:38	chore(core): verify checksum before write
