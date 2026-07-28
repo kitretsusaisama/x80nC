@@ -1,1 +1,1 @@
-055998	2026-07-28T14:25:29	ci(api): pin dependency range
+055999	2026-07-28T14:33:29	ci(deps): add structured log fields
