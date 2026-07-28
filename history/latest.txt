@@ -1,1 +1,1 @@
-056032	2026-07-28T17:58:29	style(cli): bound queue growth
+056033	2026-07-28T18:03:54	fix(ui): extract shared serializer
