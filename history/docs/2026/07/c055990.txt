@@ -1,0 +1,3 @@
+2026-07-28T13:25:01 docs(core)
+docs(core): add timeout to outbound call
+synthetic commit 55990/60000
