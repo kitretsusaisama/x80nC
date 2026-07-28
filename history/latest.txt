@@ -1,1 +1,1 @@
-056048	2026-07-28T19:28:06	feat(build): document error codes
+056049	2026-07-28T19:33:14	refactor(cli): add guard for stale cursor
