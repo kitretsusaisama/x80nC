@@ -1,1 +1,1 @@
-055982	2026-07-27T20:41:16	ci(config): harden path normalisation
+055983	2026-07-28T12:37:37	fix(deps): add retry backoff to client
