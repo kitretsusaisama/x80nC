@@ -1,1 +1,1 @@
-056034	2026-07-28T18:04:59	build(build): verify checksum before write
+056035	2026-07-28T18:15:01	docs(docs): add compat shim
