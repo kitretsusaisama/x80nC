@@ -1,1 +1,1 @@
-055991	2026-07-28T13:35:28	docs(core): harden path normalisation
+055992	2026-07-28T13:46:09	feat(api): split loader from parser
