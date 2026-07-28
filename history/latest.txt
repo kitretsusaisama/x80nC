@@ -1,1 +1,1 @@
-056049	2026-07-28T19:33:14	refactor(cli): add guard for stale cursor
+056050	2026-07-28T19:38:39	chore(runtime): make shutdown idempotent
