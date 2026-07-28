@@ -1,1 +1,1 @@
-056027	2026-07-28T17:35:12	chore(core): normalise unicode input
+056028	2026-07-28T17:36:59	feat(ui): replace magic number with constant
