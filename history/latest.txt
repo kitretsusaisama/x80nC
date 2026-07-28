@@ -1,1 +1,1 @@
-055985	2026-07-28T12:43:03	test(ui): simplify state machine
+055986	2026-07-28T12:52:33	fix(ui): split loader from parser
