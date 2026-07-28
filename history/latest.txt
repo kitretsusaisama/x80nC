@@ -1,1 +1,1 @@
-056029	2026-07-28T17:40:36	feat(api): add retry backoff to client
+056030	2026-07-28T17:47:39	chore(runtime): add schema version field

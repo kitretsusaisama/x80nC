@@ -1,0 +1,3 @@
+2026-07-28T17:47:39 chore(runtime)
+chore(runtime): add schema version field
+synthetic commit 56030/60000
