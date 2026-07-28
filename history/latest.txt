@@ -1,1 +1,1 @@
-056022	2026-07-28T16:49:38	chore(core): verify checksum before write
+056023	2026-07-28T16:55:20	style(store): guard against empty payload
