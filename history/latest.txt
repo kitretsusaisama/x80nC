@@ -1,1 +1,1 @@
-056015	2026-07-28T16:14:39	test(runtime): surface parse errors early
+056016	2026-07-28T16:17:08	feat(build): split loader from parser
