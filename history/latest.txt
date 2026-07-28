@@ -1,1 +1,1 @@
-056010	2026-07-28T15:33:29	feat(docs): verify checksum before write
+056011	2026-07-28T15:39:42	refactor(store): guard against empty payload
