@@ -1,1 +1,1 @@
-056028	2026-07-28T17:36:59	feat(ui): replace magic number with constant
+056029	2026-07-28T17:40:36	feat(api): add retry backoff to client
