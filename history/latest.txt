@@ -1,1 +1,1 @@
-056004	2026-07-28T14:55:32	fix(build): avoid double close
+056005	2026-07-28T15:01:33	docs(docs): make shutdown idempotent
