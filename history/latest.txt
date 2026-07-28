@@ -1,1 +1,1 @@
-056009	2026-07-28T15:25:23	refactor(ui): add compat shim
+056010	2026-07-28T15:33:29	feat(docs): verify checksum before write
