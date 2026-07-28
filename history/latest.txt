@@ -1,1 +1,1 @@
-056030	2026-07-28T17:47:39	chore(runtime): add schema version field
+056031	2026-07-28T17:57:44	perf(config): normalise unicode input
