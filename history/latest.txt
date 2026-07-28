@@ -1,1 +1,1 @@
-056014	2026-07-28T16:03:04	chore(runtime): document migration steps
+056015	2026-07-28T16:14:39	test(runtime): surface parse errors early
