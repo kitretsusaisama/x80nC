@@ -1,1 +1,1 @@
-056001	2026-07-28T14:38:28	build(store): avoid double close
+056002	2026-07-28T14:43:55	docs(api): cache resolved config
