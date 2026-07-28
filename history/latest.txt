@@ -1,1 +1,1 @@
-056019	2026-07-28T16:37:14	perf(config): add structured log fields
+056020	2026-07-28T16:43:13	perf(ui): drop deprecated option alias
