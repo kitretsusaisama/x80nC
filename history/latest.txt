@@ -1,1 +1,1 @@
-056061	2026-07-28T20:44:17	chore(core): drop deprecated option alias
+056062	2026-07-28T20:51:17	docs(ui): fix race in init order
