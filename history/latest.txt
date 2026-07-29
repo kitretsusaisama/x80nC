@@ -1,1 +1,1 @@
-056071	2026-07-29T17:49:32	docs(deps): replace magic number with constant
+056072	2026-07-29T20:51:05	perf(deps): align naming with spec
