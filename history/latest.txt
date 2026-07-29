@@ -1,1 +1,1 @@
-056068	2026-07-29T14:32:43	test(ui): simplify state machine
+056069	2026-07-29T16:42:50	docs(runtime): surface parse errors early
