@@ -1,1 +1,1 @@
-056077	2026-07-30T18:55:56	refactor(runtime): verify checksum before write
+056078	2026-07-30T20:55:33	test(runtime): fix race in init order
