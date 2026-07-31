@@ -1,1 +1,1 @@
-056089	2026-07-31T13:40:41	refactor(config): add guard for stale cursor
+056090	2026-07-31T13:58:49	perf(build): replace magic number with constant
