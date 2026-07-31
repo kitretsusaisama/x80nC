@@ -1,1 +1,1 @@
-056080	2026-07-31T11:45:46	chore(cli): fix off-by-one in pagination
+056081	2026-07-31T11:58:53	feat(cli): shorten critical section
