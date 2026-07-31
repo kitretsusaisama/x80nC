@@ -1,1 +1,1 @@
-056088	2026-07-31T13:31:56	build(config): add timeout to outbound call
+056089	2026-07-31T13:40:41	refactor(config): add guard for stale cursor
