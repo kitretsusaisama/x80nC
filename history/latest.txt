@@ -1,1 +1,1 @@
-056078	2026-07-30T20:55:33	test(runtime): fix race in init order
+056079	2026-07-31T11:36:17	docs(core): pin dependency range
