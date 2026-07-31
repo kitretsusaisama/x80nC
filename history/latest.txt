@@ -1,1 +1,1 @@
-056091	2026-07-31T14:23:43	fix(store): surface parse errors early
+056092	2026-07-31T14:27:11	refactor(deps): fix race in init order
