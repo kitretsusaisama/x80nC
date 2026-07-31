@@ -1,1 +1,1 @@
-056096	2026-07-31T15:38:00	build(store): add schema version field
+056097	2026-07-31T15:45:51	style(cli): move constants to module
