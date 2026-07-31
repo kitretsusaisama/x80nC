@@ -1,1 +1,1 @@
-056090	2026-07-31T13:58:49	perf(build): replace magic number with constant
+056091	2026-07-31T14:23:43	fix(store): surface parse errors early
