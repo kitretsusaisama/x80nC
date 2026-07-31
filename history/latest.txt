@@ -1,1 +1,1 @@
-056098	2026-07-31T15:50:41	build(ui): surface parse errors early
+056099	2026-07-31T16:09:53	chore(runtime): verify checksum before write
