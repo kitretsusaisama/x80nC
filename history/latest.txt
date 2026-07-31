@@ -1,1 +1,1 @@
-056097	2026-07-31T15:45:51	style(cli): move constants to module
+056098	2026-07-31T15:50:41	build(ui): surface parse errors early
