@@ -1,1 +1,1 @@
-056082	2026-07-31T12:13:31	perf(api): simplify state machine
+056083	2026-07-31T12:22:13	test(config): add structured log fields
