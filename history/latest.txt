@@ -1,1 +1,1 @@
-056102	2026-07-31T17:14:28	perf(deps): align naming with spec
+056103	2026-07-31T17:26:07	ci(ui): move constants to module
