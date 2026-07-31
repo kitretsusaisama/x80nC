@@ -1,1 +1,1 @@
-056093	2026-07-31T14:48:33	test(store): add timeout to outbound call
+056094	2026-07-31T15:08:26	refactor(store): add retry backoff to client
