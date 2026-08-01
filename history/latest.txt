@@ -1,1 +1,1 @@
-056114	2026-08-01T13:00:31	ci(deps): cache resolved config
+056115	2026-08-01T13:01:16	ci(runtime): verify checksum before write
