@@ -1,1 +1,1 @@
-056106	2026-07-31T18:15:12	refactor(docs): verify checksum before write
+056107	2026-08-01T09:37:20	feat(store): add timeout to outbound call

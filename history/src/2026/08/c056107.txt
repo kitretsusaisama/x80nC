@@ -1,0 +1,3 @@
+2026-08-01T09:37:20 feat(store)
+feat(store): add timeout to outbound call
+synthetic commit 56107/60000
