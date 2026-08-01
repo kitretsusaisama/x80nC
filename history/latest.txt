@@ -1,1 +1,1 @@
-056110	2026-08-01T11:10:29	build(ui): simplify state machine
+056111	2026-08-01T11:39:06	perf(deps): fix off-by-one in pagination
