@@ -1,1 +1,1 @@
-056135	2026-08-01T19:29:57	ci(config): add missing null check
+056136	2026-08-01T19:59:20	fix(build): document migration steps
