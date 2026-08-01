@@ -1,1 +1,1 @@
-056136	2026-08-01T19:59:20	fix(build): document migration steps
+056137	2026-08-01T20:34:01	build(core): replace magic number with constant
