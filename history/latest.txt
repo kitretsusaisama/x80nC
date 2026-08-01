@@ -1,1 +1,1 @@
-056112	2026-08-01T12:17:32	fix(api): clean up unused imports
+056113	2026-08-01T12:31:19	ci(runtime): add guard for stale cursor
