@@ -1,0 +1,3 @@
+2026-08-01T18:00:59 refactor(api)
+refactor(api): reduce allocation in hot loop
+synthetic commit 56131/60000
