@@ -1,1 +1,1 @@
-056128	2026-08-01T17:13:31	perf(docs): make shutdown idempotent
+056129	2026-08-01T17:15:45	docs(store): add structured log fields
