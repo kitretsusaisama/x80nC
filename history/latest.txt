@@ -1,1 +1,1 @@
-056107	2026-08-01T09:37:20	feat(store): add timeout to outbound call
+056108	2026-08-01T09:58:28	style(build): add retry backoff to client
