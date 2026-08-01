@@ -1,1 +1,1 @@
-056131	2026-08-01T18:00:59	refactor(api): reduce allocation in hot loop
+056132	2026-08-01T18:20:19	refactor(cli): reduce allocation in hot loop
