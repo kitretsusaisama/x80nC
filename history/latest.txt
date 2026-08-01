@@ -1,1 +1,1 @@
-056122	2026-08-01T16:18:10	perf(store): remove dead branch
+056123	2026-08-01T16:19:26	test(store): avoid double close
