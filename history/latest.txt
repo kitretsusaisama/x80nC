@@ -1,1 +1,1 @@
-056154	2026-08-02T17:09:54	fix(store): shorten critical section
+056155	2026-08-02T17:31:37	refactor(config): normalise unicode input
