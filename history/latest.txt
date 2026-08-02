@@ -1,1 +1,1 @@
-056153	2026-08-02T16:49:17	docs(api): stabilise ordering of results
+056154	2026-08-02T17:09:54	fix(store): shorten critical section
