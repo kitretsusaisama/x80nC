@@ -1,1 +1,1 @@
-056142	2026-08-02T13:23:58	style(core): bound queue growth
+056143	2026-08-02T13:43:22	refactor(deps): add bench for sort path
