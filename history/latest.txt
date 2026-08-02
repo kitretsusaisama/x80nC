@@ -1,1 +1,1 @@
-056141	2026-08-02T12:50:02	test(core): simplify state machine
+056142	2026-08-02T13:23:58	style(core): bound queue growth
