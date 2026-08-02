@@ -1,1 +1,1 @@
-056147	2026-08-02T14:52:00	test(ui): stabilise ordering of results
+056148	2026-08-02T15:03:07	test(runtime): drop deprecated option alias
