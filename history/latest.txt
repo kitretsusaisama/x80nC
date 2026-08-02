@@ -1,1 +1,1 @@
-056144	2026-08-02T13:58:12	perf(cli): split loader from parser
+056145	2026-08-02T14:29:11	perf(runtime): avoid double close
