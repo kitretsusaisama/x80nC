@@ -1,1 +1,1 @@
-056138	2026-08-02T12:05:29	chore(docs): remove dead branch
+056139	2026-08-02T12:21:19	fix(ui): add missing null check
