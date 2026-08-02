@@ -1,1 +1,1 @@
-056146	2026-08-02T14:48:26	ci(build): surface parse errors early
+056147	2026-08-02T14:52:00	test(ui): stabilise ordering of results
