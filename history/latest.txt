@@ -1,1 +1,1 @@
-056157	2026-08-02T17:53:33	test(config): align naming with spec
+056158	2026-08-02T17:59:42	style(cli): add guard for stale cursor
