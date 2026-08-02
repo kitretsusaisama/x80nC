@@ -1,1 +1,1 @@
-056148	2026-08-02T15:03:07	test(runtime): drop deprecated option alias
+056149	2026-08-02T15:20:27	chore(build): reduce allocation in hot loop
