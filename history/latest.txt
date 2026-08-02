@@ -1,1 +1,1 @@
-056150	2026-08-02T15:45:11	fix(build): add compat shim
+056151	2026-08-02T15:53:57	build(deps): reduce allocation in hot loop
