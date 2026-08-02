@@ -1,1 +1,1 @@
-056139	2026-08-02T12:21:19	fix(ui): add missing null check
+056140	2026-08-02T12:29:53	chore(ui): document migration steps
