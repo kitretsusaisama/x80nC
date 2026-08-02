@@ -1,1 +1,1 @@
-056160	2026-08-02T19:01:28	feat(ui): shorten critical section
+056161	2026-08-02T19:18:24	docs(runtime): harden path normalisation
