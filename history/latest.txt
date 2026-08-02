@@ -1,1 +1,1 @@
-056155	2026-08-02T17:31:37	refactor(config): normalise unicode input
+056156	2026-08-02T17:46:58	test(docs): extract shared serializer
