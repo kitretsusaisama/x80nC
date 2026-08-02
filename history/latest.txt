@@ -1,1 +1,1 @@
-056143	2026-08-02T13:43:22	refactor(deps): add bench for sort path
+056144	2026-08-02T13:58:12	perf(cli): split loader from parser
