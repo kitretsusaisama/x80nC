@@ -1,1 +1,1 @@
-056205	2026-08-03T15:55:31	fix(store): shorten critical section
+056206	2026-08-03T16:01:36	chore(api): reduce allocation in hot loop
