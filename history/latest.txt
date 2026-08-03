@@ -1,1 +1,1 @@
-056166	2026-08-03T12:17:51	feat(deps): fix race in init order
+056167	2026-08-03T12:27:11	build(cli): add structured log fields
