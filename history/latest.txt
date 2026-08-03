@@ -1,1 +1,1 @@
-056163	2026-08-03T12:07:23	perf(deps): add compat shim
+056164	2026-08-03T12:08:51	ci(ui): move constants to module
