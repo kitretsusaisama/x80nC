@@ -1,1 +1,1 @@
-056173	2026-08-03T12:59:16	refactor(runtime): guard against empty payload
+056174	2026-08-03T13:04:47	chore(cli): add compat shim
