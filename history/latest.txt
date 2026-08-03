@@ -1,1 +1,1 @@
-056187	2026-08-03T14:11:52	perf(api): guard against empty payload
+056188	2026-08-03T14:18:30	refactor(cli): document migration steps
