@@ -1,1 +1,1 @@
-056198	2026-08-03T15:22:22	style(runtime): fix race in init order
+056199	2026-08-03T15:24:50	chore(runtime): add structured log fields
