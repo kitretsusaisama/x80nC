@@ -1,1 +1,1 @@
-056167	2026-08-03T12:27:11	build(cli): add structured log fields
+056168	2026-08-03T12:28:00	feat(store): avoid double close
