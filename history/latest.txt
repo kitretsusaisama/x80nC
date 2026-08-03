@@ -1,1 +1,1 @@
-056170	2026-08-03T12:36:28	fix(cli): normalise unicode input
+056171	2026-08-03T12:45:07	chore(store): add structured log fields
