@@ -1,1 +1,1 @@
-056201	2026-08-03T15:36:25	chore(deps): add guard for stale cursor
+056202	2026-08-03T15:37:10	build(core): fix race in init order
