@@ -1,1 +1,1 @@
-056197	2026-08-03T15:12:17	perf(api): document error codes
+056198	2026-08-03T15:22:22	style(runtime): fix race in init order
