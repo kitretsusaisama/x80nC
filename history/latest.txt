@@ -1,1 +1,1 @@
-056180	2026-08-03T13:45:26	build(core): pin dependency range
+056181	2026-08-03T13:47:28	chore(cli): verify checksum before write
