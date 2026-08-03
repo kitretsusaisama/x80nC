@@ -1,1 +1,1 @@
-056164	2026-08-03T12:08:51	ci(ui): move constants to module
+056165	2026-08-03T12:14:05	refactor(ui): simplify state machine
