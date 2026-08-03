@@ -1,1 +1,1 @@
-056215	2026-08-03T17:04:43	perf(docs): clean up unused imports
+056216	2026-08-03T17:10:30	refactor(cli): document migration steps
