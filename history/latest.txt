@@ -1,1 +1,1 @@
-056168	2026-08-03T12:28:00	feat(store): avoid double close
+056169	2026-08-03T12:32:41	perf(core): extract shared serializer
