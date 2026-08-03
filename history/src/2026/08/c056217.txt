@@ -1,0 +1,3 @@
+2026-08-03T17:16:38 perf(docs)
+perf(docs): avoid double close
+synthetic commit 56217/60000
