@@ -1,1 +1,1 @@
-056200	2026-08-03T15:32:29	ci(deps): clean up unused imports
+056201	2026-08-03T15:36:25	chore(deps): add guard for stale cursor
