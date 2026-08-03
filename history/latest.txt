@@ -1,1 +1,1 @@
-056186	2026-08-03T14:09:17	perf(runtime): pin dependency range
+056187	2026-08-03T14:11:52	perf(api): guard against empty payload

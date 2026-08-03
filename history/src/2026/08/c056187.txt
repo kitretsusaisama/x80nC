@@ -1,0 +1,3 @@
+2026-08-03T14:11:52 perf(api)
+perf(api): guard against empty payload
+synthetic commit 56187/60000
