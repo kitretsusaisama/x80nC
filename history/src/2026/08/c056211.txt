@@ -1,0 +1,3 @@
+2026-08-03T16:34:27 refactor(core)
+refactor(core): shorten critical section
+synthetic commit 56211/60000

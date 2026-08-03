@@ -1,1 +1,1 @@
-056210	2026-08-03T16:30:04	build(cli): collapse duplicate helpers
+056211	2026-08-03T16:34:27	refactor(core): shorten critical section
