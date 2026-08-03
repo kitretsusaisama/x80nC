@@ -1,1 +1,1 @@
-056203	2026-08-03T15:39:15	refactor(core): tighten input validation
+056204	2026-08-03T15:48:46	style(cli): add regression test for parser
