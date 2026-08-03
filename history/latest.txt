@@ -1,1 +1,1 @@
-056206	2026-08-03T16:01:36	chore(api): reduce allocation in hot loop
+056207	2026-08-03T16:11:28	test(cli): add guard for stale cursor
