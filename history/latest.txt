@@ -1,1 +1,1 @@
-056204	2026-08-03T15:48:46	style(cli): add regression test for parser
+056205	2026-08-03T15:55:31	fix(store): shorten critical section
