@@ -1,1 +1,1 @@
-056172	2026-08-03T12:51:43	build(api): avoid double close
+056173	2026-08-03T12:59:16	refactor(runtime): guard against empty payload
