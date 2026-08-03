@@ -1,1 +1,1 @@
-056171	2026-08-03T12:45:07	chore(store): add structured log fields
+056172	2026-08-03T12:51:43	build(api): avoid double close
