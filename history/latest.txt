@@ -1,1 +1,1 @@
-056211	2026-08-03T16:34:27	refactor(core): shorten critical section
+056212	2026-08-03T16:42:49	test(cli): add bench for sort path
