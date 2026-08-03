@@ -1,0 +1,3 @@
+2026-08-03T14:48:29 fix(ui)
+fix(ui): bound queue growth
+synthetic commit 56193/60000

@@ -1,1 +1,1 @@
-056192	2026-08-03T14:45:21	perf(ui): remove dead branch
+056193	2026-08-03T14:48:29	fix(ui): bound queue growth
