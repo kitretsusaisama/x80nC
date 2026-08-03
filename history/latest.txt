@@ -1,1 +1,1 @@
-056213	2026-08-03T16:49:11	feat(config): add timeout to outbound call
+056214	2026-08-03T16:56:52	refactor(runtime): guard against empty payload

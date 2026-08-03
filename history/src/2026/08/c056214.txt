@@ -1,0 +1,3 @@
+2026-08-03T16:56:52 refactor(runtime)
+refactor(runtime): guard against empty payload
+synthetic commit 56214/60000
