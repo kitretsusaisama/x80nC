@@ -1,1 +1,1 @@
-056184	2026-08-03T14:02:17	perf(api): verify checksum before write
+056185	2026-08-03T14:04:22	chore(docs): normalise unicode input
