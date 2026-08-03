@@ -1,1 +1,1 @@
-056189	2026-08-03T14:26:58	refactor(cli): move constants to module
+056190	2026-08-03T14:31:42	test(cli): cache resolved config
