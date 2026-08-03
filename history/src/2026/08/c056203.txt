@@ -1,0 +1,3 @@
+2026-08-03T15:39:15 refactor(core)
+refactor(core): tighten input validation
+synthetic commit 56203/60000

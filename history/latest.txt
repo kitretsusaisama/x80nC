@@ -1,1 +1,1 @@
-056202	2026-08-03T15:37:10	build(core): fix race in init order
+056203	2026-08-03T15:39:15	refactor(core): tighten input validation
