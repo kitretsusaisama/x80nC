@@ -1,1 +1,1 @@
-056217	2026-08-03T17:16:38	perf(docs): avoid double close
+056218	2026-08-03T17:23:40	style(store): extract shared serializer
