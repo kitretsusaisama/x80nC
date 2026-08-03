@@ -1,1 +1,1 @@
-056165	2026-08-03T12:14:05	refactor(ui): simplify state machine
+056166	2026-08-03T12:17:51	feat(deps): fix race in init order
