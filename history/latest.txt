@@ -1,1 +1,1 @@
-056178	2026-08-03T13:29:46	feat(docs): align naming with spec
+056179	2026-08-03T13:40:01	perf(deps): batch writes before flush
