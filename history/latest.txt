@@ -1,1 +1,1 @@
-056222	2026-08-04T12:38:47	chore(api): cache resolved config
+056223	2026-08-04T14:23:13	test(runtime): simplify state machine
