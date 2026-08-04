@@ -1,1 +1,1 @@
-056225	2026-08-04T15:35:57	chore(config): align naming with spec
+056226	2026-08-04T18:56:10	test(runtime): move constants to module
