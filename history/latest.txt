@@ -1,1 +1,1 @@
-056221	2026-08-04T11:25:28	docs(build): avoid double close
+056222	2026-08-04T12:38:47	chore(api): cache resolved config
