@@ -1,1 +1,1 @@
-056236	2026-08-05T14:40:27	ci(api): reduce allocation in hot loop
+056237	2026-08-05T15:29:38	perf(deps): pin dependency range
