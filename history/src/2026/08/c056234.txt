@@ -1,0 +1,3 @@
+2026-08-05T13:04:13 style(runtime)
+style(runtime): verify checksum before write
+synthetic commit 56234/60000
