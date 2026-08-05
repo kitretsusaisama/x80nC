@@ -1,1 +1,1 @@
-056234	2026-08-05T13:04:13	style(runtime): verify checksum before write
+056235	2026-08-05T13:43:39	style(store): make shutdown idempotent
