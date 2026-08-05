@@ -1,1 +1,1 @@
-056235	2026-08-05T13:43:39	style(store): make shutdown idempotent
+056236	2026-08-05T14:40:27	ci(api): reduce allocation in hot loop
