@@ -1,1 +1,1 @@
-056240	2026-08-05T16:44:34	test(runtime): add bench for sort path
+056241	2026-08-05T17:39:17	test(ui): shorten critical section
