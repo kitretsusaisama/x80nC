@@ -1,1 +1,1 @@
-056238	2026-08-05T15:30:23	test(api): add bench for sort path
+056239	2026-08-05T16:17:47	test(deps): guard against empty payload
