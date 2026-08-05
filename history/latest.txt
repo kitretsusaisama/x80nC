@@ -1,1 +1,1 @@
-056231	2026-08-05T11:25:05	feat(core): add compat shim
+056232	2026-08-05T12:21:46	feat(api): stabilise ordering of results
