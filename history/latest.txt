@@ -1,1 +1,1 @@
-056253	2026-08-06T15:45:13	perf(build): split loader from parser
+056254	2026-08-06T16:23:14	style(deps): stabilise ordering of results
