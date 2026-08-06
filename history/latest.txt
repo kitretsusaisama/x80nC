@@ -1,1 +1,1 @@
-056252	2026-08-06T15:23:29	build(build): harden path normalisation
+056253	2026-08-06T15:45:13	perf(build): split loader from parser
