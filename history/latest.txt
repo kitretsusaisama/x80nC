@@ -1,1 +1,1 @@
-056254	2026-08-06T16:23:14	style(deps): stabilise ordering of results
+056255	2026-08-06T17:09:16	refactor(build): reduce allocation in hot loop
