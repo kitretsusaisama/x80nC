@@ -1,1 +1,1 @@
-056255	2026-08-06T17:09:16	refactor(build): reduce allocation in hot loop
+056256	2026-08-06T17:52:56	style(config): normalise unicode input
