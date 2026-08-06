@@ -1,1 +1,1 @@
-056245	2026-08-06T13:29:18	docs(build): guard against empty payload
+056246	2026-08-06T13:45:09	feat(store): drop deprecated option alias
