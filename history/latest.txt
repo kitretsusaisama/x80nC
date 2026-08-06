@@ -1,1 +1,1 @@
-056241	2026-08-05T17:39:17	test(ui): shorten critical section
+056242	2026-08-06T11:52:52	ci(build): add timeout to outbound call
