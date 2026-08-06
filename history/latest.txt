@@ -1,1 +1,1 @@
-056247	2026-08-06T14:07:18	build(ui): bound queue growth
+056248	2026-08-06T14:08:12	perf(cli): split loader from parser
