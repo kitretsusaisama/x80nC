@@ -1,1 +1,1 @@
-056246	2026-08-06T13:45:09	feat(store): drop deprecated option alias
+056247	2026-08-06T14:07:18	build(ui): bound queue growth
