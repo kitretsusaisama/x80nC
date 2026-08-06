@@ -1,1 +1,1 @@
-056250	2026-08-06T14:41:38	test(docs): document migration steps
+056251	2026-08-06T14:43:28	style(core): harden path normalisation
