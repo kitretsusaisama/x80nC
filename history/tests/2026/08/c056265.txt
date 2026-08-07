@@ -1,0 +1,3 @@
+2026-08-07T15:02:58 test(cli)
+test(cli): reduce allocation in hot loop
+synthetic commit 56265/60000

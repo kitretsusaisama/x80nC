@@ -1,1 +1,1 @@
-056264	2026-08-07T15:01:49	refactor(core): normalise unicode input
+056265	2026-08-07T15:02:58	test(cli): reduce allocation in hot loop
