@@ -1,1 +1,1 @@
-056260	2026-08-07T09:40:24	test(runtime): fix race in init order
+056261	2026-08-07T11:03:12	style(build): shorten critical section
