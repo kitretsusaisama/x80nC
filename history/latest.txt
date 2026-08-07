@@ -1,1 +1,1 @@
-056262	2026-08-07T12:21:15	docs(core): simplify state machine
+056263	2026-08-07T13:35:51	style(ui): avoid double close
