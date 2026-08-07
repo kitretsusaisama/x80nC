@@ -1,1 +1,1 @@
-056267	2026-08-07T16:28:43	ci(api): document migration steps
+056268	2026-08-07T18:23:19	style(docs): replace magic number with constant
