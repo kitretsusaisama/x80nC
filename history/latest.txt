@@ -1,1 +1,1 @@
-056269	2026-08-07T18:29:18	style(ui): drop deprecated option alias
+056270	2026-08-07T20:20:58	chore(cli): make shutdown idempotent
