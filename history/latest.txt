@@ -1,1 +1,1 @@
-056265	2026-08-07T15:02:58	test(cli): reduce allocation in hot loop
+056266	2026-08-07T16:10:06	ci(config): pin dependency range
