@@ -1,1 +1,1 @@
-056268	2026-08-07T18:23:19	style(docs): replace magic number with constant
+056269	2026-08-07T18:29:18	style(ui): drop deprecated option alias
