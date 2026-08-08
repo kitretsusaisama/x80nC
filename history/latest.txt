@@ -1,1 +1,1 @@
-056281	2026-08-08T15:37:30	docs(build): add structured log fields
+056282	2026-08-08T15:51:34	perf(config): avoid double close

@@ -1,0 +1,3 @@
+2026-08-08T15:51:34 perf(config)
+perf(config): avoid double close
+synthetic commit 56282/60000
