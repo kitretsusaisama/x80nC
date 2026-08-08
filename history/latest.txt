@@ -1,1 +1,1 @@
-056279	2026-08-08T14:45:49	feat(cli): add guard for stale cursor
+056280	2026-08-08T15:16:32	ci(runtime): add missing null check
