@@ -1,1 +1,1 @@
-056286	2026-08-08T17:03:10	feat(api): align naming with spec
+056287	2026-08-08T17:13:46	fix(api): cache resolved config
