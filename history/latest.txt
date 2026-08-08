@@ -1,1 +1,1 @@
-056287	2026-08-08T17:13:46	fix(api): cache resolved config
+056288	2026-08-08T17:21:23	feat(deps): pin dependency range
