@@ -1,1 +1,1 @@
-056289	2026-08-08T18:00:07	fix(core): document error codes
+056290	2026-08-08T18:24:39	docs(core): extract shared serializer
