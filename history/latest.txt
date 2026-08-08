@@ -1,1 +1,1 @@
-056278	2026-08-08T14:29:04	refactor(runtime): guard against empty payload
+056279	2026-08-08T14:45:49	feat(cli): add guard for stale cursor
