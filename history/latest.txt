@@ -1,1 +1,1 @@
-056271	2026-08-07T21:28:42	docs(config): harden path normalisation
+056272	2026-08-08T12:30:53	feat(store): extract shared serializer
