@@ -1,0 +1,3 @@
+2026-08-08T13:59:37 docs(core)
+docs(core): reduce allocation in hot loop
+synthetic commit 56276/60000

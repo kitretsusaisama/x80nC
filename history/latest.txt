@@ -1,1 +1,1 @@
-056275	2026-08-08T13:56:13	fix(deps): fix race in init order
+056276	2026-08-08T13:59:37	docs(core): reduce allocation in hot loop
