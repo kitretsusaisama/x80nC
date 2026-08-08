@@ -1,1 +1,1 @@
-056277	2026-08-08T14:13:21	docs(core): batch writes before flush
+056278	2026-08-08T14:29:04	refactor(runtime): guard against empty payload
