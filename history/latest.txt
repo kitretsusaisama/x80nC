@@ -1,1 +1,1 @@
-056280	2026-08-08T15:16:32	ci(runtime): add missing null check
+056281	2026-08-08T15:37:30	docs(build): add structured log fields
