@@ -1,0 +1,3 @@
+2026-08-08T14:13:21 docs(core)
+docs(core): batch writes before flush
+synthetic commit 56277/60000

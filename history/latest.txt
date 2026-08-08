@@ -1,1 +1,1 @@
-056276	2026-08-08T13:59:37	docs(core): reduce allocation in hot loop
+056277	2026-08-08T14:13:21	docs(core): batch writes before flush
