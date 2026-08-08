@@ -1,1 +1,1 @@
-056272	2026-08-08T12:30:53	feat(store): extract shared serializer
+056273	2026-08-08T13:03:59	fix(core): document migration steps
