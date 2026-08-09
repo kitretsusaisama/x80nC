@@ -1,1 +1,1 @@
-056295	2026-08-09T15:22:51	build(core): bound queue growth
+056296	2026-08-09T16:05:46	feat(docs): make shutdown idempotent
