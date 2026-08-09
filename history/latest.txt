@@ -1,1 +1,1 @@
-056294	2026-08-09T13:56:42	chore(store): move constants to module
+056295	2026-08-09T15:22:51	build(core): bound queue growth
