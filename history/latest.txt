@@ -1,1 +1,1 @@
-056298	2026-08-09T17:41:14	fix(deps): remove dead branch
+056299	2026-08-09T18:47:44	fix(core): replace magic number with constant
