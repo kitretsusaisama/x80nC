@@ -1,1 +1,1 @@
-056305	2026-08-10T17:32:32	refactor(core): add missing null check
+056306	2026-08-10T18:47:58	build(core): simplify state machine
