@@ -1,1 +1,1 @@
-056303	2026-08-10T15:07:51	fix(build): fix off-by-one in pagination
+056304	2026-08-10T15:39:27	feat(docs): make shutdown idempotent
