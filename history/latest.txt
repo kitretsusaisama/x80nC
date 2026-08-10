@@ -1,1 +1,1 @@
-056304	2026-08-10T15:39:27	feat(docs): make shutdown idempotent
+056305	2026-08-10T17:32:32	refactor(core): add missing null check
