@@ -1,1 +1,1 @@
-056307	2026-08-11T09:08:39	build(api): split loader from parser
+056308	2026-08-11T10:00:57	ci(cli): drop deprecated option alias
