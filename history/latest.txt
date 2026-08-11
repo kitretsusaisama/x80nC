@@ -1,1 +1,1 @@
-056317	2026-08-11T17:11:15	docs(config): extract shared serializer
+056318	2026-08-11T17:42:21	fix(deps): add retry backoff to client
