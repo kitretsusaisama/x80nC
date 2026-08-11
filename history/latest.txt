@@ -1,1 +1,1 @@
-056319	2026-08-11T18:36:42	test(core): add regression test for parser
+056320	2026-08-11T19:31:43	perf(build): pin dependency range
