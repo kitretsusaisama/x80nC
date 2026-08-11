@@ -1,1 +1,1 @@
-056311	2026-08-11T13:15:20	test(docs): reduce allocation in hot loop
+056312	2026-08-11T13:59:29	build(build): document migration steps
