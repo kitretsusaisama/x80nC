@@ -1,1 +1,1 @@
-056310	2026-08-11T11:51:04	chore(cli): align naming with spec
+056311	2026-08-11T13:15:20	test(docs): reduce allocation in hot loop
