@@ -1,1 +1,1 @@
-056316	2026-08-11T16:35:29	feat(store): normalise unicode input
+056317	2026-08-11T17:11:15	docs(config): extract shared serializer
