@@ -1,1 +1,1 @@
-056312	2026-08-11T13:59:29	build(build): document migration steps
+056313	2026-08-11T14:24:42	style(deps): add guard for stale cursor
