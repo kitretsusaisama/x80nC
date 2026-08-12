@@ -1,1 +1,1 @@
-056321	2026-08-11T19:38:27	perf(ui): split loader from parser
+056322	2026-08-12T10:29:54	build(runtime): fix race in init order
