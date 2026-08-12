@@ -1,1 +1,1 @@
-056322	2026-08-12T10:29:54	build(runtime): fix race in init order
+056323	2026-08-12T11:21:52	ci(core): bound queue growth
