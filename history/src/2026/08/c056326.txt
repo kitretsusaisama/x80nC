@@ -1,0 +1,3 @@
+2026-08-12T18:35:11 fix(deps)
+fix(deps): surface parse errors early
+synthetic commit 56326/60000
