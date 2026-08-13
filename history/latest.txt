@@ -1,1 +1,1 @@
-056372	2026-08-13T18:50:27	build(docs): verify checksum before write
+056373	2026-08-13T18:53:00	style(store): fix race in init order
