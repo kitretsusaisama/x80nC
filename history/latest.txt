@@ -1,1 +1,1 @@
-056375	2026-08-13T19:18:42	fix(core): add guard for stale cursor
+056376	2026-08-13T19:32:12	docs(config): bound queue growth
