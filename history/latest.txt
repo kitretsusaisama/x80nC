@@ -1,1 +1,1 @@
-056394	2026-08-13T22:28:48	perf(store): shorten critical section
+056395	2026-08-13T22:39:53	perf(api): add missing null check
