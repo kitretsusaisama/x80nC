@@ -1,1 +1,1 @@
-056393	2026-08-13T22:15:54	feat(core): collapse duplicate helpers
+056394	2026-08-13T22:28:48	perf(store): shorten critical section
