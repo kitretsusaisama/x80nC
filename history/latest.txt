@@ -1,1 +1,1 @@
-056369	2026-08-13T18:20:14	docs(store): fix off-by-one in pagination
+056370	2026-08-13T18:34:23	fix(store): split loader from parser
