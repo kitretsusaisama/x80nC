@@ -1,1 +1,1 @@
-056361	2026-08-13T16:59:10	chore(deps): split loader from parser
+056362	2026-08-13T17:15:37	ci(api): batch writes before flush
