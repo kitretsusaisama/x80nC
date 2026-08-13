@@ -1,1 +1,1 @@
-056380	2026-08-13T20:01:32	feat(store): collapse duplicate helpers
+056381	2026-08-13T20:17:55	refactor(core): add schema version field

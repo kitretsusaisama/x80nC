@@ -1,0 +1,3 @@
+2026-08-13T20:17:55 refactor(core)
+refactor(core): add schema version field
+synthetic commit 56381/60000
