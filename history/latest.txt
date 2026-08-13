@@ -1,1 +1,1 @@
-056337	2026-08-13T13:19:12	docs(runtime): verify checksum before write
+056338	2026-08-13T13:20:18	style(config): shorten critical section
