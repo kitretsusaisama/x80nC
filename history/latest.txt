@@ -1,1 +1,1 @@
-056379	2026-08-13T19:56:35	perf(docs): align naming with spec
+056380	2026-08-13T20:01:32	feat(store): collapse duplicate helpers
