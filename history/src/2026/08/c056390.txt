@@ -1,0 +1,3 @@
+2026-08-13T21:52:10 perf(api)
+perf(api): tighten input validation
+synthetic commit 56390/60000

@@ -1,1 +1,1 @@
-056389	2026-08-13T21:37:26	test(runtime): harden path normalisation
+056390	2026-08-13T21:52:10	perf(api): tighten input validation
