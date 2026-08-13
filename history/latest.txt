@@ -1,1 +1,1 @@
-056390	2026-08-13T21:52:10	perf(api): tighten input validation
+056391	2026-08-13T21:59:39	fix(ui): extract shared serializer
