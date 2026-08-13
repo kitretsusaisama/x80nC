@@ -1,1 +1,1 @@
-056378	2026-08-13T19:53:53	feat(cli): guard against empty payload
+056379	2026-08-13T19:56:35	perf(docs): align naming with spec
