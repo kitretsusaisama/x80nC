@@ -1,1 +1,1 @@
-056335	2026-08-13T12:46:12	style(runtime): add bench for sort path
+056336	2026-08-13T13:01:44	refactor(store): add schema version field
