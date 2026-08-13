@@ -1,0 +1,3 @@
+2026-08-13T16:42:36 perf(core)
+perf(core): add bench for sort path
+synthetic commit 56360/60000
