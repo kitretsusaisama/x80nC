@@ -1,1 +1,1 @@
-056366	2026-08-13T17:56:49	build(cli): document error codes
+056367	2026-08-13T18:08:03	ci(deps): avoid double close
