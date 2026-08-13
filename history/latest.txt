@@ -1,1 +1,1 @@
-056387	2026-08-13T21:12:35	style(runtime): reduce allocation in hot loop
+056388	2026-08-13T21:27:25	docs(store): split loader from parser
