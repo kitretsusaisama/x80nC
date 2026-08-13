@@ -1,1 +1,1 @@
-056367	2026-08-13T18:08:03	ci(deps): avoid double close
+056368	2026-08-13T18:09:39	chore(store): stabilise ordering of results
