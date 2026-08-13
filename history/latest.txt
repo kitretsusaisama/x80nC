@@ -1,1 +1,1 @@
-056350	2026-08-13T15:11:58	build(core): move constants to module
+056351	2026-08-13T15:27:02	chore(docs): surface parse errors early
