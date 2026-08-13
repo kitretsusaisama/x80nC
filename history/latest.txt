@@ -1,1 +1,1 @@
-056339	2026-08-13T13:28:46	feat(build): avoid double close
+056340	2026-08-13T13:43:25	feat(core): pin dependency range
