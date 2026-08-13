@@ -1,1 +1,1 @@
-056348	2026-08-13T15:00:21	perf(cli): make shutdown idempotent
+056349	2026-08-13T15:03:45	ci(cli): cache resolved config
