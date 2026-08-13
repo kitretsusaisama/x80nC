@@ -1,1 +1,1 @@
-056341	2026-08-13T13:52:50	docs(store): align naming with spec
+056342	2026-08-13T13:53:51	refactor(api): add timeout to outbound call
