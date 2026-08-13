@@ -1,1 +1,1 @@
-056347	2026-08-13T14:46:37	fix(config): add retry backoff to client
+056348	2026-08-13T15:00:21	perf(cli): make shutdown idempotent
