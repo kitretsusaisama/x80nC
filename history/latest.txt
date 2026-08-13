@@ -1,1 +1,1 @@
-056351	2026-08-13T15:27:02	chore(docs): surface parse errors early
+056352	2026-08-13T15:35:26	chore(build): add missing null check
