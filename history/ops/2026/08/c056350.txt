@@ -1,0 +1,3 @@
+2026-08-13T15:11:58 build(core)
+build(core): move constants to module
+synthetic commit 56350/60000
