@@ -1,1 +1,1 @@
-056377	2026-08-13T19:46:58	build(ui): collapse duplicate helpers
+056378	2026-08-13T19:53:53	feat(cli): guard against empty payload
