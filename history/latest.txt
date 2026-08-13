@@ -1,1 +1,1 @@
-056357	2026-08-13T16:17:53	docs(core): simplify state machine
+056358	2026-08-13T16:33:56	test(core): collapse duplicate helpers
