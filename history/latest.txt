@@ -1,1 +1,1 @@
-056338	2026-08-13T13:20:18	style(config): shorten critical section
+056339	2026-08-13T13:28:46	feat(build): avoid double close
