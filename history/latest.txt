@@ -1,1 +1,1 @@
-056343	2026-08-13T14:11:01	chore(docs): simplify state machine
+056344	2026-08-13T14:18:16	docs(core): surface parse errors early
