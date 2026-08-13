@@ -1,0 +1,3 @@
+2026-08-13T20:44:33 fix(core)
+fix(core): harden path normalisation
+synthetic commit 56385/60000
