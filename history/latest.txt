@@ -1,1 +1,1 @@
-056332	2026-08-13T12:00:26	ci(config): shorten critical section
+056333	2026-08-13T12:17:46	feat(deps): add missing null check
