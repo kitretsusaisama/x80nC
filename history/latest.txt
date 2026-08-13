@@ -1,1 +1,1 @@
-056333	2026-08-13T12:17:46	feat(deps): add missing null check
+056334	2026-08-13T12:35:27	refactor(api): reduce allocation in hot loop
