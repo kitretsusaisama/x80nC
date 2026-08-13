@@ -1,1 +1,1 @@
-056395	2026-08-13T22:39:53	perf(api): add missing null check
+056396	2026-08-13T22:58:44	feat(core): add schema version field
