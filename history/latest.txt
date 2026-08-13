@@ -1,1 +1,1 @@
-056368	2026-08-13T18:09:39	chore(store): stabilise ordering of results
+056369	2026-08-13T18:20:14	docs(store): fix off-by-one in pagination
