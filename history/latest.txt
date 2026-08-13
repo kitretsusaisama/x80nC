@@ -1,1 +1,1 @@
-056352	2026-08-13T15:35:26	chore(build): add missing null check
+056353	2026-08-13T15:45:07	style(cli): fix race in init order
