@@ -1,1 +1,1 @@
-056342	2026-08-13T13:53:51	refactor(api): add timeout to outbound call
+056343	2026-08-13T14:11:01	chore(docs): simplify state machine
