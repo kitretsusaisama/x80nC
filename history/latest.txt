@@ -1,1 +1,1 @@
-056334	2026-08-13T12:35:27	refactor(api): reduce allocation in hot loop
+056335	2026-08-13T12:46:12	style(runtime): add bench for sort path
