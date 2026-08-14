@@ -1,1 +1,1 @@
-056419	2026-08-14T14:41:55	chore(ui): add regression test for parser
+056420	2026-08-14T14:55:05	ci(core): normalise unicode input
