@@ -1,1 +1,1 @@
-056441	2026-08-14T17:54:15	test(core): guard against empty payload
+056442	2026-08-14T18:10:52	refactor(core): fix off-by-one in pagination
