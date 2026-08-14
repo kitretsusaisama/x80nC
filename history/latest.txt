@@ -1,1 +1,1 @@
-056429	2026-08-14T16:18:12	feat(store): replace magic number with constant
+056430	2026-08-14T16:23:16	chore(config): add missing null check
