@@ -1,1 +1,1 @@
-056418	2026-08-14T14:27:01	ci(core): replace magic number with constant
+056419	2026-08-14T14:41:55	chore(ui): add regression test for parser
