@@ -1,0 +1,3 @@
+2026-08-14T19:39:20 style(core)
+style(core): add timeout to outbound call
+synthetic commit 56453/60000
