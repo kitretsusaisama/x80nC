@@ -1,1 +1,1 @@
-056401	2026-08-14T11:55:14	refactor(cli): surface parse errors early
+056402	2026-08-14T12:01:53	test(deps): add timeout to outbound call
