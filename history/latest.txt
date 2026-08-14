@@ -1,1 +1,1 @@
-056457	2026-08-14T20:24:49	fix(config): add schema version field
+056458	2026-08-14T20:26:24	feat(cli): stabilise ordering of results
