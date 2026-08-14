@@ -1,0 +1,3 @@
+2026-08-14T17:26:32 ci(api)
+ci(api): add missing null check
+synthetic commit 56437/60000
