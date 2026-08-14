@@ -1,1 +1,1 @@
-056465	2026-08-14T21:22:05	style(store): add schema version field
+056466	2026-08-14T21:26:09	build(docs): simplify state machine
