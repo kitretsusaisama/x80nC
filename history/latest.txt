@@ -1,1 +1,1 @@
-056397	2026-08-14T11:21:06	fix(ui): reduce allocation in hot loop
+056398	2026-08-14T11:31:46	ci(runtime): fix incorrect default
