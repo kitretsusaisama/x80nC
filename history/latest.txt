@@ -1,1 +1,1 @@
-056460	2026-08-14T20:43:48	build(ui): shorten critical section
+056461	2026-08-14T20:52:37	feat(cli): replace magic number with constant
