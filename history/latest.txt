@@ -1,1 +1,1 @@
-056423	2026-08-14T15:25:19	fix(docs): add timeout to outbound call
+056424	2026-08-14T15:26:45	feat(config): add guard for stale cursor
