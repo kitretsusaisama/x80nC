@@ -1,0 +1,3 @@
+2026-08-14T19:00:55 feat(ui)
+feat(ui): guard against empty payload
+synthetic commit 56448/60000

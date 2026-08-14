@@ -1,1 +1,1 @@
-056447	2026-08-14T18:50:50	fix(api): avoid double close
+056448	2026-08-14T19:00:55	feat(ui): guard against empty payload
