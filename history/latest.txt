@@ -1,1 +1,1 @@
-056403	2026-08-14T12:03:23	style(core): make shutdown idempotent
+056404	2026-08-14T12:04:42	build(build): shorten critical section
