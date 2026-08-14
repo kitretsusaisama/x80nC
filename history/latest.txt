@@ -1,1 +1,1 @@
-056420	2026-08-14T14:55:05	ci(core): normalise unicode input
+056421	2026-08-14T15:11:19	refactor(core): surface parse errors early
