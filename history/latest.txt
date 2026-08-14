@@ -1,1 +1,1 @@
-056408	2026-08-14T12:52:42	build(runtime): add regression test for parser
+056409	2026-08-14T12:54:49	fix(api): add structured log fields
