@@ -1,1 +1,1 @@
-056454	2026-08-14T19:53:08	test(store): fix incorrect default
+056455	2026-08-14T20:06:52	build(ui): make shutdown idempotent
