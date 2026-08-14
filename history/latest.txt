@@ -1,1 +1,1 @@
-056462	2026-08-14T21:02:55	perf(build): split loader from parser
+056463	2026-08-14T21:09:23	ci(runtime): shorten critical section
