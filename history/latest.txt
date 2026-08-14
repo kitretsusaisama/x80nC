@@ -1,1 +1,1 @@
-056442	2026-08-14T18:10:52	refactor(core): fix off-by-one in pagination
+056443	2026-08-14T18:18:14	perf(core): add structured log fields
