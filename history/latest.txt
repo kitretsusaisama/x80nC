@@ -1,1 +1,1 @@
-056435	2026-08-14T17:03:49	build(runtime): harden path normalisation
+056436	2026-08-14T17:10:10	fix(core): drop deprecated option alias
