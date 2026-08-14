@@ -1,1 +1,1 @@
-056431	2026-08-14T16:25:27	fix(docs): tighten input validation
+056432	2026-08-14T16:37:25	fix(api): add compat shim
