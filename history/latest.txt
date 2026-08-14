@@ -1,1 +1,1 @@
-056456	2026-08-14T20:16:32	docs(api): fix off-by-one in pagination
+056457	2026-08-14T20:24:49	fix(config): add schema version field
