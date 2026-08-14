@@ -1,1 +1,1 @@
-056409	2026-08-14T12:54:49	fix(api): add structured log fields
+056410	2026-08-14T13:02:21	style(config): tighten input validation
