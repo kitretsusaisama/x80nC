@@ -1,1 +1,1 @@
-056453	2026-08-14T19:39:20	style(core): add timeout to outbound call
+056454	2026-08-14T19:53:08	test(store): fix incorrect default
