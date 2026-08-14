@@ -1,1 +1,1 @@
-056417	2026-08-14T14:12:40	build(store): collapse duplicate helpers
+056418	2026-08-14T14:27:01	ci(core): replace magic number with constant
