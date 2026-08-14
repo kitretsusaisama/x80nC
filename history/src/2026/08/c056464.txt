@@ -1,0 +1,3 @@
+2026-08-14T21:19:23 fix(ui)
+fix(ui): harden path normalisation
+synthetic commit 56464/60000
