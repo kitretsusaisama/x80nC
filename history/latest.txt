@@ -1,1 +1,1 @@
-056402	2026-08-14T12:01:53	test(deps): add timeout to outbound call
+056403	2026-08-14T12:03:23	style(core): make shutdown idempotent
