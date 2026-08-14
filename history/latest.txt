@@ -1,1 +1,1 @@
-056438	2026-08-14T17:34:48	refactor(store): normalise unicode input
+056439	2026-08-14T17:42:30	ci(ui): tighten input validation
