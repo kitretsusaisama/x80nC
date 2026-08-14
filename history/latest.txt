@@ -1,1 +1,1 @@
-056424	2026-08-14T15:26:45	feat(config): add guard for stale cursor
+056425	2026-08-14T15:40:28	test(docs): add schema version field
