@@ -1,1 +1,1 @@
-056449	2026-08-14T19:02:15	style(store): add schema version field
+056450	2026-08-14T19:16:54	build(config): guard against empty payload
