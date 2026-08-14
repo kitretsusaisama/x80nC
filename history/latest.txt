@@ -1,1 +1,1 @@
-056428	2026-08-14T16:07:24	perf(build): tighten input validation
+056429	2026-08-14T16:18:12	feat(store): replace magic number with constant

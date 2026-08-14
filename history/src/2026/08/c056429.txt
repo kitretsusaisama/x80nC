@@ -1,0 +1,3 @@
+2026-08-14T16:18:12 feat(store)
+feat(store): replace magic number with constant
+synthetic commit 56429/60000
