@@ -1,1 +1,1 @@
-056398	2026-08-14T11:31:46	ci(runtime): fix incorrect default
+056399	2026-08-14T11:35:30	refactor(cli): shorten critical section
