@@ -1,1 +1,1 @@
-056464	2026-08-14T21:19:23	fix(ui): harden path normalisation
+056465	2026-08-14T21:22:05	style(store): add schema version field
