@@ -1,1 +1,1 @@
-056466	2026-08-14T21:26:09	build(docs): simplify state machine
+056467	2026-08-14T21:33:11	ci(deps): avoid double close
