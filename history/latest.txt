@@ -1,1 +1,1 @@
-056491	2026-08-15T16:35:45	perf(store): add timeout to outbound call
+056492	2026-08-15T16:44:06	refactor(store): bound queue growth
