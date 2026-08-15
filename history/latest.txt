@@ -1,1 +1,1 @@
-056482	2026-08-15T14:56:40	build(deps): bound queue growth
+056483	2026-08-15T15:05:12	refactor(cli): add guard for stale cursor
