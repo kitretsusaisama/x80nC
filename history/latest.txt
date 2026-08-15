@@ -1,1 +1,1 @@
-056480	2026-08-15T14:28:22	test(cli): add schema version field
+056481	2026-08-15T14:34:56	test(ui): cache resolved config
