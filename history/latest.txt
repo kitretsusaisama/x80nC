@@ -1,1 +1,1 @@
-056495	2026-08-15T17:23:17	style(cli): extract shared serializer
+056496	2026-08-15T17:31:05	refactor(config): fix incorrect default
