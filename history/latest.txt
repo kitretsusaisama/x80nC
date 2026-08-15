@@ -1,1 +1,1 @@
-056486	2026-08-15T15:48:17	docs(runtime): fix race in init order
+056487	2026-08-15T16:10:03	feat(docs): fix race in init order
