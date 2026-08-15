@@ -1,1 +1,1 @@
-056496	2026-08-15T17:31:05	refactor(config): fix incorrect default
+056497	2026-08-15T17:42:45	docs(cli): pin dependency range
