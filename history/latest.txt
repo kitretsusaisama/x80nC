@@ -1,1 +1,1 @@
-056489	2026-08-15T16:26:05	style(build): add timeout to outbound call
+056490	2026-08-15T16:27:19	chore(cli): surface parse errors early
