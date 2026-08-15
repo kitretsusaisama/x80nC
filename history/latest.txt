@@ -1,1 +1,1 @@
-056469	2026-08-14T21:52:46	style(core): batch writes before flush
+056470	2026-08-15T12:31:51	feat(ui): make shutdown idempotent
