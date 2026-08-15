@@ -1,1 +1,1 @@
-056487	2026-08-15T16:10:03	feat(docs): fix race in init order
+056488	2026-08-15T16:18:39	test(build): batch writes before flush
