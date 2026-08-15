@@ -1,1 +1,1 @@
-056497	2026-08-15T17:42:45	docs(cli): pin dependency range
+056498	2026-08-15T18:04:10	chore(core): guard against empty payload
