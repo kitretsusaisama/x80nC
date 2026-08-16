@@ -1,1 +1,1 @@
-056506	2026-08-16T18:06:41	docs(deps): tighten input validation
+056507	2026-08-16T19:37:34	feat(deps): drop deprecated option alias
