@@ -1,1 +1,1 @@
-056503	2026-08-16T11:58:08	ci(docs): reduce allocation in hot loop
+056504	2026-08-16T12:46:20	chore(store): make shutdown idempotent
