@@ -1,1 +1,1 @@
-056505	2026-08-16T16:14:25	feat(cli): fix incorrect default
+056506	2026-08-16T18:06:41	docs(deps): tighten input validation
