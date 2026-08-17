@@ -1,1 +1,1 @@
-056525	2026-08-17T17:46:31	chore(config): cache resolved config
+056526	2026-08-17T17:56:34	ci(runtime): guard against empty payload
