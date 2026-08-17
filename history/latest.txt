@@ -1,1 +1,1 @@
-056518	2026-08-17T16:08:18	test(ui): normalise unicode input
+056519	2026-08-17T16:19:33	ci(runtime): reduce allocation in hot loop
