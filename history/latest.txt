@@ -1,1 +1,1 @@
-056533	2026-08-17T19:53:49	feat(config): add guard for stale cursor
+056534	2026-08-17T20:02:19	chore(cli): drop deprecated option alias
