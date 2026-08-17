@@ -1,0 +1,3 @@
+2026-08-17T21:13:08 perf(config)
+perf(config): stabilise ordering of results
+synthetic commit 56537/60000
