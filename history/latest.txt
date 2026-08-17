@@ -1,1 +1,1 @@
-056508	2026-08-17T11:59:26	docs(deps): add missing null check
+056509	2026-08-17T12:35:23	refactor(core): tighten input validation
