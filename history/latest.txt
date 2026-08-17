@@ -1,1 +1,1 @@
-056531	2026-08-17T19:34:32	perf(runtime): simplify state machine
+056532	2026-08-17T19:45:40	build(config): reduce allocation in hot loop
