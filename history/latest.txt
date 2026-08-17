@@ -1,1 +1,1 @@
-056519	2026-08-17T16:19:33	ci(runtime): reduce allocation in hot loop
+056520	2026-08-17T16:51:24	test(cli): reduce allocation in hot loop
