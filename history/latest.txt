@@ -1,1 +1,1 @@
-056517	2026-08-17T15:50:05	ci(api): align naming with spec
+056518	2026-08-17T16:08:18	test(ui): normalise unicode input
