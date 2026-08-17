@@ -1,1 +1,1 @@
-056514	2026-08-17T14:36:56	perf(build): document migration steps
+056515	2026-08-17T14:55:42	refactor(config): harden path normalisation
