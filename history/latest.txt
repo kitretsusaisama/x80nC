@@ -1,1 +1,1 @@
-056510	2026-08-17T13:02:42	perf(deps): shorten critical section
+056511	2026-08-17T13:35:53	ci(store): add retry backoff to client
