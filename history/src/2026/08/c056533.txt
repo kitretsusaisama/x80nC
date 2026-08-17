@@ -1,0 +1,3 @@
+2026-08-17T19:53:49 feat(config)
+feat(config): add guard for stale cursor
+synthetic commit 56533/60000

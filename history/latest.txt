@@ -1,1 +1,1 @@
-056532	2026-08-17T19:45:40	build(config): reduce allocation in hot loop
+056533	2026-08-17T19:53:49	feat(config): add guard for stale cursor
