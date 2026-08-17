@@ -1,1 +1,1 @@
-056520	2026-08-17T16:51:24	test(cli): reduce allocation in hot loop
+056521	2026-08-17T17:12:18	fix(core): add structured log fields
