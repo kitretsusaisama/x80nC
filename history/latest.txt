@@ -1,1 +1,1 @@
-056522	2026-08-17T17:23:53	fix(deps): clean up unused imports
+056523	2026-08-17T17:30:14	refactor(docs): drop deprecated option alias
