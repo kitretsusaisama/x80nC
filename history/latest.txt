@@ -1,1 +1,1 @@
-056529	2026-08-17T19:10:18	build(docs): document error codes
+056530	2026-08-17T19:16:03	refactor(api): replace magic number with constant
