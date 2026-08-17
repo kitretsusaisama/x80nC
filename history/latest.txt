@@ -1,1 +1,1 @@
-056530	2026-08-17T19:16:03	refactor(api): replace magic number with constant
+056531	2026-08-17T19:34:32	perf(runtime): simplify state machine
