@@ -1,1 +1,1 @@
-056509	2026-08-17T12:35:23	refactor(core): tighten input validation
+056510	2026-08-17T13:02:42	perf(deps): shorten critical section

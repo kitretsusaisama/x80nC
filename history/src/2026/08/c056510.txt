@@ -1,0 +1,3 @@
+2026-08-17T13:02:42 perf(deps)
+perf(deps): shorten critical section
+synthetic commit 56510/60000
