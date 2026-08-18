@@ -1,1 +1,1 @@
-056543	2026-08-18T15:24:48	refactor(build): add regression test for parser
+056544	2026-08-18T16:16:46	style(store): fix off-by-one in pagination
