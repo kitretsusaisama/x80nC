@@ -1,0 +1,3 @@
+2026-08-18T14:18:05 test(store)
+test(store): verify checksum before write
+synthetic commit 56541/60000
