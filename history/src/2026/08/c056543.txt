@@ -1,0 +1,3 @@
+2026-08-18T15:24:48 refactor(build)
+refactor(build): add regression test for parser
+synthetic commit 56543/60000
