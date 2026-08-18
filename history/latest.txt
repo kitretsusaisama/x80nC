@@ -1,1 +1,1 @@
-056541	2026-08-18T14:18:05	test(store): verify checksum before write
+056542	2026-08-18T14:34:27	feat(config): add structured log fields
