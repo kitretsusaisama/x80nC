@@ -1,1 +1,1 @@
-056539	2026-08-18T12:50:44	fix(docs): extract shared serializer
+056540	2026-08-18T13:16:58	feat(api): bound queue growth
