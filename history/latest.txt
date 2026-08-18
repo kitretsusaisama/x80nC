@@ -1,1 +1,1 @@
-056547	2026-08-18T17:32:44	feat(runtime): surface parse errors early
+056548	2026-08-18T18:07:23	chore(build): pin dependency range
