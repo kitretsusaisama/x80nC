@@ -1,1 +1,1 @@
-056571	2026-08-19T16:21:08	docs(core): add missing null check
+056572	2026-08-19T16:29:58	perf(docs): tighten input validation
