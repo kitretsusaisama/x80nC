@@ -1,1 +1,1 @@
-056560	2026-08-19T14:27:07	fix(config): replace magic number with constant
+056561	2026-08-19T14:45:11	ci(runtime): add retry backoff to client
