@@ -1,1 +1,1 @@
-056566	2026-08-19T15:19:44	chore(runtime): batch writes before flush
+056567	2026-08-19T15:26:43	feat(docs): batch writes before flush
