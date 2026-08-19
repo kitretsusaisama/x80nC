@@ -1,1 +1,1 @@
-056580	2026-08-19T17:18:36	refactor(core): add bench for sort path
+056581	2026-08-19T17:34:30	build(store): simplify state machine
