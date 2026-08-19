@@ -1,1 +1,1 @@
-056559	2026-08-19T14:08:50	fix(runtime): add structured log fields
+056560	2026-08-19T14:27:07	fix(config): replace magic number with constant
