@@ -1,1 +1,1 @@
-056578	2026-08-19T17:13:08	docs(config): fix race in init order
+056579	2026-08-19T17:15:52	test(core): verify checksum before write
