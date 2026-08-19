@@ -1,1 +1,1 @@
-056577	2026-08-19T17:12:14	feat(core): extract shared serializer
+056578	2026-08-19T17:13:08	docs(config): fix race in init order
