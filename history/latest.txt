@@ -1,1 +1,1 @@
-056570	2026-08-19T16:09:12	style(store): shorten critical section
+056571	2026-08-19T16:21:08	docs(core): add missing null check
