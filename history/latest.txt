@@ -1,1 +1,1 @@
-056574	2026-08-19T16:48:08	fix(store): tighten input validation
+056575	2026-08-19T16:55:01	refactor(docs): fix off-by-one in pagination
