@@ -1,1 +1,1 @@
-056564	2026-08-19T15:11:51	ci(ui): add guard for stale cursor
+056565	2026-08-19T15:12:36	feat(build): surface parse errors early

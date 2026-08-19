@@ -1,0 +1,3 @@
+2026-08-19T15:12:36 feat(build)
+feat(build): surface parse errors early
+synthetic commit 56565/60000
