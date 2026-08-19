@@ -1,1 +1,1 @@
-056563	2026-08-19T14:56:37	build(store): add compat shim
+056564	2026-08-19T15:11:51	ci(ui): add guard for stale cursor
