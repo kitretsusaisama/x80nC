@@ -1,1 +1,1 @@
-056565	2026-08-19T15:12:36	feat(build): surface parse errors early
+056566	2026-08-19T15:19:44	chore(runtime): batch writes before flush
