@@ -1,1 +1,1 @@
-056572	2026-08-19T16:29:58	perf(docs): tighten input validation
+056573	2026-08-19T16:41:13	fix(docs): surface parse errors early
