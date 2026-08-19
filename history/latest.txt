@@ -1,1 +1,1 @@
-056579	2026-08-19T17:15:52	test(core): verify checksum before write
+056580	2026-08-19T17:18:36	refactor(core): add bench for sort path
