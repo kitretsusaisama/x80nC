@@ -1,1 +1,1 @@
-056567	2026-08-19T15:26:43	feat(docs): batch writes before flush
+056568	2026-08-19T15:35:26	chore(build): fix incorrect default
