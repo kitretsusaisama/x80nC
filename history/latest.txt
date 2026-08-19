@@ -1,1 +1,1 @@
-056558	2026-08-19T13:51:37	style(deps): add missing null check
+056559	2026-08-19T14:08:50	fix(runtime): add structured log fields
