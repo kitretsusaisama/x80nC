@@ -1,1 +1,1 @@
-056555	2026-08-19T13:15:13	docs(runtime): remove dead branch
+056556	2026-08-19T13:29:50	chore(cli): drop deprecated option alias
