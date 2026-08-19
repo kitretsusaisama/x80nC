@@ -1,1 +1,1 @@
-056569	2026-08-19T15:53:56	docs(api): add regression test for parser
+056570	2026-08-19T16:09:12	style(store): shorten critical section
