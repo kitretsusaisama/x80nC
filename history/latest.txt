@@ -1,1 +1,1 @@
-056568	2026-08-19T15:35:26	chore(build): fix incorrect default
+056569	2026-08-19T15:53:56	docs(api): add regression test for parser
