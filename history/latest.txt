@@ -1,1 +1,1 @@
-056587	2026-08-20T14:24:13	build(deps): fix off-by-one in pagination
+056588	2026-08-20T14:24:58	refactor(store): normalise unicode input
