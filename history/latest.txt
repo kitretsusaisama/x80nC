@@ -1,1 +1,1 @@
-056586	2026-08-20T12:00:19	docs(core): tighten input validation
+056587	2026-08-20T14:24:13	build(deps): fix off-by-one in pagination
