@@ -1,1 +1,1 @@
-056588	2026-08-20T14:24:58	refactor(store): normalise unicode input
+056589	2026-08-20T16:42:32	refactor(core): add schema version field
