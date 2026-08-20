@@ -1,1 +1,1 @@
-056590	2026-08-20T18:13:09	fix(cli): add timeout to outbound call
+056591	2026-08-20T20:23:50	test(ui): make shutdown idempotent
