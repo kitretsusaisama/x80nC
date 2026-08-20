@@ -1,1 +1,1 @@
-056589	2026-08-20T16:42:32	refactor(core): add schema version field
+056590	2026-08-20T18:13:09	fix(cli): add timeout to outbound call
