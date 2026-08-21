@@ -1,1 +1,1 @@
-056593	2026-08-21T13:55:46	refactor(config): cache resolved config
+056594	2026-08-21T15:05:40	style(store): pin dependency range
