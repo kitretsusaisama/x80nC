@@ -1,1 +1,1 @@
-056594	2026-08-21T15:05:40	style(store): pin dependency range
+056595	2026-08-21T15:57:02	chore(core): harden path normalisation
