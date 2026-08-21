@@ -1,1 +1,1 @@
-056597	2026-08-21T18:13:05	ci(build): align naming with spec
+056598	2026-08-21T18:55:08	style(deps): extract shared serializer
