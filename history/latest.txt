@@ -1,1 +1,1 @@
-056595	2026-08-21T15:57:02	chore(core): harden path normalisation
+056596	2026-08-21T16:54:07	refactor(cli): verify checksum before write
