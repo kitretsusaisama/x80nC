@@ -1,1 +1,1 @@
-056665	2026-08-22T17:12:03	refactor(deps): batch writes before flush
+056666	2026-08-22T17:14:21	docs(store): remove dead branch
