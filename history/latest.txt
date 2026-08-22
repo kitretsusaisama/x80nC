@@ -1,1 +1,1 @@
-056672	2026-08-22T17:57:55	perf(api): align naming with spec
+056673	2026-08-22T18:00:09	fix(build): batch writes before flush
