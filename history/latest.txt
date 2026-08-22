@@ -1,1 +1,1 @@
-056638	2026-08-22T14:00:56	test(config): cache resolved config
+056639	2026-08-22T14:10:22	build(api): add structured log fields
