@@ -1,1 +1,1 @@
-056626	2026-08-22T12:47:30	refactor(store): add compat shim
+056627	2026-08-22T12:53:52	style(api): add guard for stale cursor
