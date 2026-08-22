@@ -1,1 +1,1 @@
-056659	2026-08-22T16:26:46	chore(cli): bound queue growth
+056660	2026-08-22T16:31:23	style(api): collapse duplicate helpers
