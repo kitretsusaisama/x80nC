@@ -1,1 +1,1 @@
-056649	2026-08-22T15:13:35	test(cli): harden path normalisation
+056650	2026-08-22T15:19:47	docs(build): add bench for sort path
