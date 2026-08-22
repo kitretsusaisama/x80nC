@@ -1,1 +1,1 @@
-056598	2026-08-21T18:55:08	style(deps): extract shared serializer
+056599	2026-08-22T09:51:39	ci(store): shorten critical section
