@@ -1,1 +1,1 @@
-056668	2026-08-22T17:30:15	style(store): batch writes before flush
+056669	2026-08-22T17:37:59	feat(api): batch writes before flush
