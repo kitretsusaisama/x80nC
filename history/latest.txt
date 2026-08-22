@@ -1,1 +1,1 @@
-056641	2026-08-22T14:17:06	test(deps): tighten input validation
+056642	2026-08-22T14:28:27	ci(deps): replace magic number with constant
