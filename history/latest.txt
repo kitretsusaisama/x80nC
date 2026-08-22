@@ -1,1 +1,1 @@
-056616	2026-08-22T11:43:06	ci(runtime): pin dependency range
+056617	2026-08-22T11:53:30	build(core): add missing null check
