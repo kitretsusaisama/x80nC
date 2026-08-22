@@ -1,1 +1,1 @@
-056619	2026-08-22T12:07:44	build(deps): collapse duplicate helpers
+056620	2026-08-22T12:17:14	build(cli): verify checksum before write
