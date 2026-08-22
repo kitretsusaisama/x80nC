@@ -1,1 +1,1 @@
-056609	2026-08-22T10:48:56	perf(config): add retry backoff to client
+056610	2026-08-22T10:59:05	docs(ui): bound queue growth
