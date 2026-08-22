@@ -1,1 +1,1 @@
-056608	2026-08-22T10:38:19	chore(config): add retry backoff to client
+056609	2026-08-22T10:48:56	perf(config): add retry backoff to client
