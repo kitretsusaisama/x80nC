@@ -1,1 +1,1 @@
-056654	2026-08-22T15:50:56	ci(core): add compat shim
+056655	2026-08-22T15:53:00	docs(deps): bound queue growth
