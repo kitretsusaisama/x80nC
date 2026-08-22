@@ -1,1 +1,1 @@
-056667	2026-08-22T17:22:18	feat(api): reduce allocation in hot loop
+056668	2026-08-22T17:30:15	style(store): batch writes before flush
