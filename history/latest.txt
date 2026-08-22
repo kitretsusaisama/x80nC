@@ -1,1 +1,1 @@
-056651	2026-08-22T15:30:21	refactor(docs): replace magic number with constant
+056652	2026-08-22T15:34:27	test(cli): add timeout to outbound call
