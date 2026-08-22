@@ -1,1 +1,1 @@
-056607	2026-08-22T10:34:08	chore(api): verify checksum before write
+056608	2026-08-22T10:38:19	chore(config): add retry backoff to client
