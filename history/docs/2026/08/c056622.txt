@@ -1,0 +1,3 @@
+2026-08-22T12:20:09 docs(build)
+docs(build): batch writes before flush
+synthetic commit 56622/60000
