@@ -1,1 +1,1 @@
-056611	2026-08-22T11:05:50	test(docs): remove dead branch
+056612	2026-08-22T11:14:07	docs(cli): add missing null check
