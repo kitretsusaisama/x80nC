@@ -1,0 +1,3 @@
+2026-08-22T12:47:30 refactor(store)
+refactor(store): add compat shim
+synthetic commit 56626/60000

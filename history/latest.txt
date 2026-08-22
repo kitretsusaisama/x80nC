@@ -1,1 +1,1 @@
-056625	2026-08-22T12:39:50	build(deps): harden path normalisation
+056626	2026-08-22T12:47:30	refactor(store): add compat shim
