@@ -1,1 +1,1 @@
-056660	2026-08-22T16:31:23	style(api): collapse duplicate helpers
+056661	2026-08-22T16:37:00	refactor(docs): drop deprecated option alias
