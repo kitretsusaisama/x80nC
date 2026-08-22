@@ -1,0 +1,3 @@
+2026-08-22T15:30:21 refactor(docs)
+refactor(docs): replace magic number with constant
+synthetic commit 56651/60000

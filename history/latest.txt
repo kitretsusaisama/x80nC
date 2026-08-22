@@ -1,1 +1,1 @@
-056650	2026-08-22T15:19:47	docs(build): add bench for sort path
+056651	2026-08-22T15:30:21	refactor(docs): replace magic number with constant
