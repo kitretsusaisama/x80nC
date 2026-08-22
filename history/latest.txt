@@ -1,1 +1,1 @@
-056605	2026-08-22T10:19:02	style(store): stabilise ordering of results
+056606	2026-08-22T10:30:17	build(config): replace magic number with constant
