@@ -1,1 +1,1 @@
-056645	2026-08-22T14:50:52	perf(store): stabilise ordering of results
+056646	2026-08-22T14:52:40	chore(api): add retry backoff to client
