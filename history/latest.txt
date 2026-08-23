@@ -1,1 +1,1 @@
-056693	2026-08-23T15:09:41	style(runtime): add regression test for parser
+056694	2026-08-23T15:28:32	feat(runtime): add compat shim
