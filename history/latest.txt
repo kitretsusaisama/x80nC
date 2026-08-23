@@ -1,1 +1,1 @@
-056678	2026-08-23T10:47:39	style(cli): document migration steps
+056679	2026-08-23T11:18:15	ci(deps): batch writes before flush
