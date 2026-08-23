@@ -1,1 +1,1 @@
-056675	2026-08-23T09:28:39	docs(cli): pin dependency range
+056676	2026-08-23T09:41:46	docs(cli): add timeout to outbound call
