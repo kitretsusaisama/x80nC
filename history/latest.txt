@@ -1,1 +1,1 @@
-056676	2026-08-23T09:41:46	docs(cli): add timeout to outbound call
+056677	2026-08-23T10:16:25	perf(build): guard against empty payload
