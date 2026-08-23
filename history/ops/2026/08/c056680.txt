@@ -1,0 +1,3 @@
+2026-08-23T11:47:47 build(ui)
+build(ui): batch writes before flush
+synthetic commit 56680/60000
