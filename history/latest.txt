@@ -1,1 +1,1 @@
-056694	2026-08-23T15:28:32	feat(runtime): add compat shim
+056695	2026-08-23T15:56:21	test(api): reduce allocation in hot loop

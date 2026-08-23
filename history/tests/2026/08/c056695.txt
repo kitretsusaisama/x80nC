@@ -1,0 +1,3 @@
+2026-08-23T15:56:21 test(api)
+test(api): reduce allocation in hot loop
+synthetic commit 56695/60000
