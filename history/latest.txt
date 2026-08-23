@@ -1,1 +1,1 @@
-056712	2026-08-23T21:24:11	docs(store): add schema version field
+056713	2026-08-23T21:31:13	build(runtime): fix race in init order
