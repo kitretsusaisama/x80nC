@@ -1,1 +1,1 @@
-056709	2026-08-23T20:38:01	test(store): document error codes
+056710	2026-08-23T20:44:39	build(config): add retry backoff to client
