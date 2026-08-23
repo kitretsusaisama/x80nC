@@ -1,1 +1,1 @@
-056704	2026-08-23T19:13:47	perf(core): align naming with spec
+056705	2026-08-23T19:24:07	docs(config): drop deprecated option alias
