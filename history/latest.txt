@@ -1,1 +1,1 @@
-056706	2026-08-23T19:36:18	refactor(ui): reduce allocation in hot loop
+056707	2026-08-23T19:48:20	build(cli): make shutdown idempotent
