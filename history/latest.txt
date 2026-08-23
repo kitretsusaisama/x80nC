@@ -1,1 +1,1 @@
-056700	2026-08-23T18:10:56	ci(docs): fix race in init order
+056701	2026-08-23T18:23:39	build(docs): cache resolved config
