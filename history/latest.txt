@@ -1,1 +1,1 @@
-056682	2026-08-23T12:09:09	refactor(deps): add compat shim
+056683	2026-08-23T12:23:33	build(core): document migration steps
