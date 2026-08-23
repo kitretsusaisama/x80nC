@@ -1,1 +1,1 @@
-056690	2026-08-23T14:21:01	chore(core): reduce allocation in hot loop
+056691	2026-08-23T14:25:50	refactor(ui): avoid double close
