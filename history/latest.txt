@@ -1,1 +1,1 @@
-056677	2026-08-23T10:16:25	perf(build): guard against empty payload
+056678	2026-08-23T10:47:39	style(cli): document migration steps
