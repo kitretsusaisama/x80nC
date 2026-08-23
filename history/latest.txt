@@ -1,1 +1,1 @@
-056711	2026-08-23T20:55:25	build(store): shorten critical section
+056712	2026-08-23T21:24:11	docs(store): add schema version field
