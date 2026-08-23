@@ -1,1 +1,1 @@
-056710	2026-08-23T20:44:39	build(config): add retry backoff to client
+056711	2026-08-23T20:55:25	build(store): shorten critical section
