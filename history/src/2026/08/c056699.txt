@@ -1,0 +1,3 @@
+2026-08-23T17:51:16 refactor(runtime)
+refactor(runtime): avoid double close
+synthetic commit 56699/60000

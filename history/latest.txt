@@ -1,1 +1,1 @@
-056698	2026-08-23T17:31:48	ci(core): guard against empty payload
+056699	2026-08-23T17:51:16	refactor(runtime): avoid double close
