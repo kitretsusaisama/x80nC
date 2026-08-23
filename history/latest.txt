@@ -1,1 +1,1 @@
-056705	2026-08-23T19:24:07	docs(config): drop deprecated option alias
+056706	2026-08-23T19:36:18	refactor(ui): reduce allocation in hot loop
