@@ -1,1 +1,1 @@
-056686	2026-08-23T12:50:39	test(build): split loader from parser
+056687	2026-08-23T13:27:10	docs(runtime): add regression test for parser
