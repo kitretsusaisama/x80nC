@@ -1,1 +1,1 @@
-056696	2026-08-23T16:22:51	refactor(cli): drop deprecated option alias
+056697	2026-08-23T16:54:37	build(docs): batch writes before flush
