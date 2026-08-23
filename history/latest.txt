@@ -1,1 +1,1 @@
-056689	2026-08-23T14:07:09	refactor(ui): simplify state machine
+056690	2026-08-23T14:21:01	chore(core): reduce allocation in hot loop
