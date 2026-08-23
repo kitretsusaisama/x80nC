@@ -1,0 +1,3 @@
+2026-08-23T12:09:09 refactor(deps)
+refactor(deps): add compat shim
+synthetic commit 56682/60000
