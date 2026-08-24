@@ -1,1 +1,1 @@
-056713	2026-08-23T21:31:13	build(runtime): fix race in init order
+056714	2026-08-24T12:09:34	refactor(cli): fix incorrect default
