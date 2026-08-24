@@ -1,1 +1,1 @@
-056716	2026-08-24T14:11:04	style(docs): fix incorrect default
+056717	2026-08-24T14:45:10	build(docs): add timeout to outbound call
