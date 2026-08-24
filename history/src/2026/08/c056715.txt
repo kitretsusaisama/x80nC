@@ -1,0 +1,3 @@
+2026-08-24T13:13:55 style(api)
+style(api): batch writes before flush
+synthetic commit 56715/60000
