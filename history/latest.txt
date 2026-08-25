@@ -1,1 +1,1 @@
-056734	2026-08-25T16:19:41	refactor(docs): replace magic number with constant
+056735	2026-08-25T16:41:24	refactor(api): surface parse errors early
