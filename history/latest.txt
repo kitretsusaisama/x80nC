@@ -1,1 +1,1 @@
-056729	2026-08-25T15:32:29	chore(core): avoid double close
+056730	2026-08-25T15:51:50	docs(build): guard against empty payload
