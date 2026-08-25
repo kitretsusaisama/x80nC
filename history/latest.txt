@@ -1,1 +1,1 @@
-056743	2026-08-25T19:09:26	docs(store): guard against empty payload
+056744	2026-08-25T19:15:49	test(core): move constants to module
