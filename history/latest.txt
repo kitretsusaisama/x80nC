@@ -1,1 +1,1 @@
-056739	2026-08-25T18:06:58	fix(deps): harden path normalisation
+056740	2026-08-25T18:28:22	feat(docs): add compat shim
