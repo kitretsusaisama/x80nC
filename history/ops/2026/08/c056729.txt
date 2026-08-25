@@ -1,0 +1,3 @@
+2026-08-25T15:32:29 chore(core)
+chore(core): avoid double close
+synthetic commit 56729/60000
