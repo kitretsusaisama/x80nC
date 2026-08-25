@@ -1,1 +1,1 @@
-056733	2026-08-25T16:14:59	test(cli): normalise unicode input
+056734	2026-08-25T16:19:41	refactor(docs): replace magic number with constant
