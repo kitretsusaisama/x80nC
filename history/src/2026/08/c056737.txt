@@ -1,0 +1,3 @@
+2026-08-25T17:17:02 feat(ui)
+feat(ui): batch writes before flush
+synthetic commit 56737/60000

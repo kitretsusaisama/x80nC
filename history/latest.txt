@@ -1,1 +1,1 @@
-056736	2026-08-25T16:51:23	feat(store): add integration fixture
+056737	2026-08-25T17:17:02	feat(ui): batch writes before flush
