@@ -1,1 +1,1 @@
-056735	2026-08-25T16:41:24	refactor(api): surface parse errors early
+056736	2026-08-25T16:51:23	feat(store): add integration fixture
