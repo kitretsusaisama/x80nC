@@ -1,1 +1,1 @@
-056759	2026-08-26T15:18:17	build(ui): replace magic number with constant
+056760	2026-08-26T15:29:36	build(docs): add compat shim
