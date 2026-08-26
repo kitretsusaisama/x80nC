@@ -1,1 +1,1 @@
-056757	2026-08-26T14:59:06	perf(build): add retry backoff to client
+056758	2026-08-26T15:12:43	style(core): document error codes
