@@ -1,1 +1,1 @@
-056774	2026-08-26T19:37:55	feat(cli): add bench for sort path
+056775	2026-08-26T19:44:57	ci(store): add missing null check
