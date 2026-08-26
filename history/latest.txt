@@ -1,1 +1,1 @@
-056760	2026-08-26T15:29:36	build(docs): add compat shim
+056761	2026-08-26T15:36:30	refactor(store): fix off-by-one in pagination
