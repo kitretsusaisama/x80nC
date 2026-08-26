@@ -1,1 +1,1 @@
-056745	2026-08-25T19:18:48	style(docs): collapse duplicate helpers
+056746	2026-08-26T11:36:15	refactor(runtime): make shutdown idempotent
