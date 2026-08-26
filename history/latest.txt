@@ -1,1 +1,1 @@
-056763	2026-08-26T16:13:17	chore(build): add timeout to outbound call
+056764	2026-08-26T16:41:58	feat(docs): batch writes before flush
