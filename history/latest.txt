@@ -1,1 +1,1 @@
-056775	2026-08-26T19:44:57	ci(store): add missing null check
+056776	2026-08-26T20:07:44	fix(cli): pin dependency range
