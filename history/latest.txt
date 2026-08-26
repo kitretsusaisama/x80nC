@@ -1,1 +1,1 @@
-056769	2026-08-26T18:49:46	chore(ui): cache resolved config
+056770	2026-08-26T18:52:52	test(core): normalise unicode input
