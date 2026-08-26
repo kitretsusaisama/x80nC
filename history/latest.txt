@@ -1,1 +1,1 @@
-056776	2026-08-26T20:07:44	fix(cli): pin dependency range
+056777	2026-08-26T20:18:06	refactor(store): normalise unicode input
