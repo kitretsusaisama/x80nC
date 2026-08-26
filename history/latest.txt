@@ -1,1 +1,1 @@
-056765	2026-08-26T16:57:41	feat(runtime): fix off-by-one in pagination
+056766	2026-08-26T17:26:42	refactor(deps): extract shared serializer
