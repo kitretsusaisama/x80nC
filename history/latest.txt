@@ -1,1 +1,1 @@
-056766	2026-08-26T17:26:42	refactor(deps): extract shared serializer
+056767	2026-08-26T17:57:40	test(config): add bench for sort path
