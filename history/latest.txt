@@ -1,1 +1,1 @@
-056758	2026-08-26T15:12:43	style(core): document error codes
+056759	2026-08-26T15:18:17	build(ui): replace magic number with constant
