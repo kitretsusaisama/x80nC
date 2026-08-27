@@ -1,1 +1,1 @@
-056816	2026-08-27T18:33:20	perf(runtime): add guard for stale cursor
+056817	2026-08-27T18:53:18	fix(ui): add structured log fields
