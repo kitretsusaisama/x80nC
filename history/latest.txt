@@ -1,1 +1,1 @@
-056811	2026-08-27T17:50:53	style(deps): extract shared serializer
+056812	2026-08-27T17:59:07	style(build): verify checksum before write
