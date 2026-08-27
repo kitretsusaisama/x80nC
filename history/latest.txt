@@ -1,1 +1,1 @@
-056806	2026-08-27T16:46:59	ci(store): fix off-by-one in pagination
+056807	2026-08-27T17:03:18	feat(docs): add structured log fields
