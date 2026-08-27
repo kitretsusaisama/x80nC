@@ -1,1 +1,1 @@
-056798	2026-08-27T15:22:08	build(api): reduce allocation in hot loop
+056799	2026-08-27T15:29:14	style(config): pin dependency range
