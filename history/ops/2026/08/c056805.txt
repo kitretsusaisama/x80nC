@@ -1,0 +1,3 @@
+2026-08-27T16:32:07 build(ui)
+build(ui): add missing null check
+synthetic commit 56805/60000

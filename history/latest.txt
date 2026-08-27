@@ -1,1 +1,1 @@
-056804	2026-08-27T16:15:06	refactor(runtime): reduce allocation in hot loop
+056805	2026-08-27T16:32:07	build(ui): add missing null check
