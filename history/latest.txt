@@ -1,1 +1,1 @@
-056787	2026-08-27T13:16:48	build(docs): make shutdown idempotent
+056788	2026-08-27T13:27:52	refactor(core): document error codes
