@@ -1,1 +1,1 @@
-056812	2026-08-27T17:59:07	style(build): verify checksum before write
+056813	2026-08-27T18:05:53	refactor(deps): add missing null check
