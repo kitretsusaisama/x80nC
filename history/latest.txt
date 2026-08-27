@@ -1,1 +1,1 @@
-056791	2026-08-27T14:13:53	perf(cli): fix incorrect default
+056792	2026-08-27T14:27:56	perf(cli): make shutdown idempotent
