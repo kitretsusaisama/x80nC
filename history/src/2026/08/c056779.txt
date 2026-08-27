@@ -1,0 +1,3 @@
+2026-08-27T11:52:50 style(api)
+style(api): move constants to module
+synthetic commit 56779/60000
