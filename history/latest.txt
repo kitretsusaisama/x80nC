@@ -1,1 +1,1 @@
-056779	2026-08-27T11:52:50	style(api): move constants to module
+056780	2026-08-27T11:57:46	fix(ui): split loader from parser
