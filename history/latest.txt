@@ -1,1 +1,1 @@
-056795	2026-08-27T14:52:22	ci(store): document migration steps
+056796	2026-08-27T15:00:01	fix(config): normalise unicode input
