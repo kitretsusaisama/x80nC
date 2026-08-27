@@ -1,1 +1,1 @@
-056799	2026-08-27T15:29:14	style(config): pin dependency range
+056800	2026-08-27T15:49:05	style(config): add retry backoff to client
