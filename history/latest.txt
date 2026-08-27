@@ -1,1 +1,1 @@
-056780	2026-08-27T11:57:46	fix(ui): split loader from parser
+056781	2026-08-27T12:00:05	feat(runtime): tighten input validation
