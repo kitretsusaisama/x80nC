@@ -1,1 +1,1 @@
-056797	2026-08-27T15:15:23	test(ui): add retry backoff to client
+056798	2026-08-27T15:22:08	build(api): reduce allocation in hot loop
