@@ -1,1 +1,1 @@
-056792	2026-08-27T14:27:56	perf(cli): make shutdown idempotent
+056793	2026-08-27T14:31:09	chore(api): add bench for sort path
