@@ -1,1 +1,1 @@
-056805	2026-08-27T16:32:07	build(ui): add missing null check
+056806	2026-08-27T16:46:59	ci(store): fix off-by-one in pagination
