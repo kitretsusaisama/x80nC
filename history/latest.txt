@@ -1,1 +1,1 @@
-056809	2026-08-27T17:27:12	docs(cli): cache resolved config
+056810	2026-08-27T17:33:04	style(docs): replace magic number with constant
