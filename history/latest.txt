@@ -1,1 +1,1 @@
-056813	2026-08-27T18:05:53	refactor(deps): add missing null check
+056814	2026-08-27T18:09:31	refactor(ui): fix incorrect default
