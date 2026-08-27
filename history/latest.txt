@@ -1,1 +1,1 @@
-056810	2026-08-27T17:33:04	style(docs): replace magic number with constant
+056811	2026-08-27T17:50:53	style(deps): extract shared serializer
