@@ -1,1 +1,1 @@
-056796	2026-08-27T15:00:01	fix(config): normalise unicode input
+056797	2026-08-27T15:15:23	test(ui): add retry backoff to client
