@@ -1,1 +1,1 @@
-056777	2026-08-26T20:18:06	refactor(store): normalise unicode input
+056778	2026-08-27T11:47:15	docs(cli): reduce allocation in hot loop
