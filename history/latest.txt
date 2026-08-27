@@ -1,1 +1,1 @@
-056815	2026-08-27T18:13:35	build(api): cache resolved config
+056816	2026-08-27T18:33:20	perf(runtime): add guard for stale cursor
