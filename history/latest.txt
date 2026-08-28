@@ -1,1 +1,1 @@
-056833	2026-08-28T13:42:48	build(api): cache resolved config
+056834	2026-08-28T13:56:19	feat(config): surface parse errors early
