@@ -1,1 +1,1 @@
-056859	2026-08-28T17:36:06	perf(deps): fix race in init order
+056860	2026-08-28T17:49:15	style(docs): extract shared serializer
