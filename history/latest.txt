@@ -1,1 +1,1 @@
-056865	2026-08-28T18:46:19	ci(runtime): align naming with spec
+056866	2026-08-28T18:50:04	fix(core): add compat shim
