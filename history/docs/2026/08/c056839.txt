@@ -1,0 +1,3 @@
+2026-08-28T14:34:34 docs(core)
+docs(core): replace magic number with constant
+synthetic commit 56839/60000

@@ -1,1 +1,1 @@
-056838	2026-08-28T14:30:33	refactor(store): cache resolved config
+056839	2026-08-28T14:34:34	docs(core): replace magic number with constant
