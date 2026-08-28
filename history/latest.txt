@@ -1,1 +1,1 @@
-056843	2026-08-28T15:30:26	style(core): tighten input validation
+056844	2026-08-28T15:41:22	refactor(build): extract shared serializer
