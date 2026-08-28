@@ -1,1 +1,1 @@
-056854	2026-08-28T17:14:42	docs(docs): pin dependency range
+056855	2026-08-28T17:19:45	build(deps): add missing null check
