@@ -1,1 +1,1 @@
-056823	2026-08-28T12:24:42	refactor(docs): add bench for sort path
+056824	2026-08-28T12:32:45	test(deps): add integration fixture
