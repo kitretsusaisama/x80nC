@@ -1,1 +1,1 @@
-056832	2026-08-28T13:32:27	refactor(build): add schema version field
+056833	2026-08-28T13:42:48	build(api): cache resolved config
