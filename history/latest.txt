@@ -1,1 +1,1 @@
-056856	2026-08-28T17:27:49	test(docs): split loader from parser
+056857	2026-08-28T17:30:50	fix(store): add compat shim
