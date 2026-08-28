@@ -1,1 +1,1 @@
-056866	2026-08-28T18:50:04	fix(core): add compat shim
+056867	2026-08-28T19:00:43	test(core): add retry backoff to client
