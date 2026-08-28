@@ -1,1 +1,1 @@
-056837	2026-08-28T14:19:22	ci(build): stabilise ordering of results
+056838	2026-08-28T14:30:33	refactor(store): cache resolved config
