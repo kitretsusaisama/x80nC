@@ -1,1 +1,1 @@
-056844	2026-08-28T15:41:22	refactor(build): extract shared serializer
+056845	2026-08-28T15:58:21	fix(build): add regression test for parser
