@@ -1,1 +1,1 @@
-056860	2026-08-28T17:49:15	style(docs): extract shared serializer
+056861	2026-08-28T17:59:41	style(cli): add retry backoff to client
