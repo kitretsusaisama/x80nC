@@ -1,1 +1,1 @@
-056839	2026-08-28T14:34:34	docs(core): replace magic number with constant
+056840	2026-08-28T14:47:17	chore(store): add retry backoff to client
