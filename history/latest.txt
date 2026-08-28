@@ -1,1 +1,1 @@
-056824	2026-08-28T12:32:45	test(deps): add integration fixture
+056825	2026-08-28T12:34:23	test(ui): harden path normalisation
