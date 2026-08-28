@@ -1,0 +1,3 @@
+2026-08-28T14:03:29 perf(ui)
+perf(ui): verify checksum before write
+synthetic commit 56836/60000

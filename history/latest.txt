@@ -1,1 +1,1 @@
-056835	2026-08-28T13:59:57	chore(core): align naming with spec
+056836	2026-08-28T14:03:29	perf(ui): verify checksum before write
