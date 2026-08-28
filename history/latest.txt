@@ -1,1 +1,1 @@
-056846	2026-08-28T16:01:31	refactor(ui): add retry backoff to client
+056847	2026-08-28T16:10:08	perf(api): avoid double close
