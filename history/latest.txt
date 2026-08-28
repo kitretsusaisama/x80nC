@@ -1,1 +1,1 @@
-056852	2026-08-28T16:58:06	fix(api): add bench for sort path
+056853	2026-08-28T17:10:58	perf(config): add regression test for parser
