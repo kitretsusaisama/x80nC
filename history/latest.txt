@@ -1,1 +1,1 @@
-056827	2026-08-28T12:43:12	feat(cli): cache resolved config
+056828	2026-08-28T12:59:21	perf(ui): bound queue growth
