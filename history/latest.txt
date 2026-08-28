@@ -1,1 +1,1 @@
-056863	2026-08-28T18:28:52	fix(store): add regression test for parser
+056864	2026-08-28T18:33:30	feat(core): document error codes
