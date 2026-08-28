@@ -1,1 +1,1 @@
-056826	2026-08-28T12:39:46	feat(build): move constants to module
+056827	2026-08-28T12:43:12	feat(cli): cache resolved config
