@@ -1,1 +1,1 @@
-056828	2026-08-28T12:59:21	perf(ui): bound queue growth
+056829	2026-08-28T13:07:01	test(config): avoid double close
