@@ -1,0 +1,3 @@
+2026-08-29T13:11:18 style(docs)
+style(docs): fix race in init order
+synthetic commit 56873/60000
