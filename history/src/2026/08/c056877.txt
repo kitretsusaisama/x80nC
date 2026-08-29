@@ -1,0 +1,3 @@
+2026-08-29T20:52:22 style(api)
+style(api): split loader from parser
+synthetic commit 56877/60000

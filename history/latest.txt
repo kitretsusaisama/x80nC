@@ -1,1 +1,1 @@
-056876	2026-08-29T18:48:44	style(core): collapse duplicate helpers
+056877	2026-08-29T20:52:22	style(api): split loader from parser
