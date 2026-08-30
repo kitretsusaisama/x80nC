@@ -1,1 +1,1 @@
-056904	2026-08-30T17:41:45	perf(store): document migration steps
+056905	2026-08-30T17:57:34	style(api): make shutdown idempotent
