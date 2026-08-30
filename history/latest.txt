@@ -1,1 +1,1 @@
-056901	2026-08-30T17:07:34	feat(ui): add retry backoff to client
+056902	2026-08-30T17:08:19	feat(config): collapse duplicate helpers
