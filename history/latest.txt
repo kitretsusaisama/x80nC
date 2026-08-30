@@ -1,1 +1,1 @@
-056894	2026-08-30T14:51:36	build(build): remove dead branch
+056895	2026-08-30T14:57:27	style(api): simplify state machine
