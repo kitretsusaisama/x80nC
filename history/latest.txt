@@ -1,1 +1,1 @@
-056877	2026-08-29T20:52:22	style(api): split loader from parser
+056878	2026-08-30T09:37:11	ci(build): surface parse errors early
