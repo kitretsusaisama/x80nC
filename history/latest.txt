@@ -1,1 +1,1 @@
-056888	2026-08-30T12:16:34	test(build): avoid double close
+056889	2026-08-30T12:32:53	perf(core): collapse duplicate helpers
