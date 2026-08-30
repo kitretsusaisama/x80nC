@@ -1,1 +1,1 @@
-056883	2026-08-30T11:09:29	docs(build): bound queue growth
+056884	2026-08-30T11:17:40	fix(docs): move constants to module
