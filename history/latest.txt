@@ -1,1 +1,1 @@
-056897	2026-08-30T15:36:52	refactor(api): document error codes
+056898	2026-08-30T15:48:10	feat(ui): split loader from parser
