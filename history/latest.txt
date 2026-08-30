@@ -1,1 +1,1 @@
-056891	2026-08-30T13:23:51	chore(core): add integration fixture
+056892	2026-08-30T13:53:54	perf(build): make shutdown idempotent
