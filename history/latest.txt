@@ -1,1 +1,1 @@
-056880	2026-08-30T10:18:34	chore(ui): add timeout to outbound call
+056881	2026-08-30T10:49:15	perf(core): add guard for stale cursor
