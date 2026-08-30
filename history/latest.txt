@@ -1,1 +1,1 @@
-056903	2026-08-30T17:41:00	style(cli): add structured log fields
+056904	2026-08-30T17:41:45	perf(store): document migration steps
