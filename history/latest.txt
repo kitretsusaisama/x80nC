@@ -1,1 +1,1 @@
-056878	2026-08-30T09:37:11	ci(build): surface parse errors early
+056879	2026-08-30T09:53:16	chore(runtime): fix off-by-one in pagination
