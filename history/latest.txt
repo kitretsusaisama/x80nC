@@ -1,1 +1,1 @@
-056899	2026-08-30T16:02:36	docs(runtime): avoid double close
+056900	2026-08-30T16:34:31	style(runtime): add compat shim
