@@ -1,0 +1,3 @@
+2026-08-30T17:41:00 style(cli)
+style(cli): add structured log fields
+synthetic commit 56903/60000

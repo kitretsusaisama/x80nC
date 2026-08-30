@@ -1,1 +1,1 @@
-056902	2026-08-30T17:08:19	feat(config): collapse duplicate helpers
+056903	2026-08-30T17:41:00	style(cli): add structured log fields
