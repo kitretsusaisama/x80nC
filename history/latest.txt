@@ -1,1 +1,1 @@
-056910	2026-08-31T14:22:41	style(runtime): surface parse errors early
+056911	2026-08-31T15:32:35	refactor(store): add retry backoff to client
