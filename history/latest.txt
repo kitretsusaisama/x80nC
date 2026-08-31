@@ -1,1 +1,1 @@
-056914	2026-08-31T19:46:47	perf(config): drop deprecated option alias
+056915	2026-08-31T20:40:33	test(cli): drop deprecated option alias
