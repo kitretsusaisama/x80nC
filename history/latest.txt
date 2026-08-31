@@ -1,1 +1,1 @@
-056909	2026-08-31T13:53:08	refactor(store): drop deprecated option alias
+056910	2026-08-31T14:22:41	style(runtime): surface parse errors early
