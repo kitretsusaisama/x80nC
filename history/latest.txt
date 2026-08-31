@@ -1,1 +1,1 @@
-056915	2026-08-31T20:40:33	test(cli): drop deprecated option alias
+056916	2026-08-31T22:46:53	ci(docs): add bench for sort path
