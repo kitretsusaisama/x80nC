@@ -1,1 +1,1 @@
-056913	2026-08-31T18:23:38	feat(build): add bench for sort path
+056914	2026-08-31T19:46:47	perf(config): drop deprecated option alias
