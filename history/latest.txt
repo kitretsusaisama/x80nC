@@ -1,1 +1,1 @@
-056908	2026-08-31T12:36:04	docs(config): document error codes
+056909	2026-08-31T13:53:08	refactor(store): drop deprecated option alias
