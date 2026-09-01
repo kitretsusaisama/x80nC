@@ -1,1 +1,1 @@
-056922	2026-09-01T10:49:39	fix(cli): add structured log fields
+056923	2026-09-01T11:03:28	style(core): cache resolved config
