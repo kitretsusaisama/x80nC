@@ -1,1 +1,1 @@
-056919	2026-09-01T09:52:09	refactor(api): move constants to module
+056920	2026-09-01T10:12:05	feat(config): align naming with spec
