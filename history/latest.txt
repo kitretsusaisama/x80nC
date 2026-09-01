@@ -1,1 +1,1 @@
-056934	2026-09-01T13:11:33	style(config): add bench for sort path
+056935	2026-09-01T13:14:12	ci(config): add guard for stale cursor
