@@ -1,1 +1,1 @@
-056950	2026-09-01T16:10:35	test(config): add schema version field
+056951	2026-09-01T16:15:41	perf(cli): simplify state machine
