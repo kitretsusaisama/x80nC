@@ -1,1 +1,1 @@
-056947	2026-09-01T15:28:52	style(cli): tighten input validation
+056948	2026-09-01T15:37:05	refactor(ui): add schema version field
