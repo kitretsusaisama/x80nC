@@ -1,1 +1,1 @@
-056944	2026-09-01T14:30:09	chore(deps): cache resolved config
+056945	2026-09-01T14:49:23	build(ui): avoid double close
