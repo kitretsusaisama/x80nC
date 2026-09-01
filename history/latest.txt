@@ -1,1 +1,1 @@
-056961	2026-09-01T18:15:29	docs(build): split loader from parser
+056962	2026-09-01T18:17:36	refactor(config): bound queue growth
