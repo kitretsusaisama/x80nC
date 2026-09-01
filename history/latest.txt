@@ -1,1 +1,1 @@
-056954	2026-09-01T16:50:01	fix(config): align naming with spec
+056955	2026-09-01T16:55:59	feat(api): split loader from parser
