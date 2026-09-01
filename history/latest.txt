@@ -1,1 +1,1 @@
-056952	2026-09-01T16:21:31	fix(build): add structured log fields
+056953	2026-09-01T16:28:26	feat(store): fix race in init order
