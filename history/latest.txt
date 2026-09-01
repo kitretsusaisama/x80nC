@@ -1,1 +1,1 @@
-056923	2026-09-01T11:03:28	style(core): cache resolved config
+056924	2026-09-01T11:20:19	fix(store): fix off-by-one in pagination
