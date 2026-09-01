@@ -1,1 +1,1 @@
-056953	2026-09-01T16:28:26	feat(store): fix race in init order
+056954	2026-09-01T16:50:01	fix(config): align naming with spec
