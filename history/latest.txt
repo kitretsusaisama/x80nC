@@ -1,1 +1,1 @@
-056921	2026-09-01T10:32:34	chore(deps): add bench for sort path
+056922	2026-09-01T10:49:39	fix(cli): add structured log fields
