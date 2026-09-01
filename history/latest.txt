@@ -1,1 +1,1 @@
-056930	2026-09-01T12:38:20	chore(store): reduce allocation in hot loop
+056931	2026-09-01T12:54:36	fix(api): tighten input validation
