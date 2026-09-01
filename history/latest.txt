@@ -1,1 +1,1 @@
-056964	2026-09-01T18:29:49	docs(docs): add regression test for parser
+056965	2026-09-01T18:44:39	chore(cli): drop deprecated option alias
