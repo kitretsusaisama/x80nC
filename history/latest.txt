@@ -1,1 +1,1 @@
-056924	2026-09-01T11:20:19	fix(store): fix off-by-one in pagination
+056925	2026-09-01T11:41:03	style(build): harden path normalisation
