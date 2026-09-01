@@ -1,1 +1,1 @@
-056945	2026-09-01T14:49:23	build(ui): avoid double close
+056946	2026-09-01T15:07:11	ci(core): collapse duplicate helpers
