@@ -1,1 +1,1 @@
-056960	2026-09-01T18:10:05	docs(config): verify checksum before write
+056961	2026-09-01T18:15:29	docs(build): split loader from parser
