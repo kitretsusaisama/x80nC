@@ -1,1 +1,1 @@
-056941	2026-09-01T14:13:18	chore(build): collapse duplicate helpers
+056942	2026-09-01T14:20:12	test(runtime): add missing null check
