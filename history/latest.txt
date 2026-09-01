@@ -1,1 +1,1 @@
-056935	2026-09-01T13:14:12	ci(config): add guard for stale cursor
+056936	2026-09-01T13:21:58	fix(core): harden path normalisation
