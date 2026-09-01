@@ -1,1 +1,1 @@
-056937	2026-09-01T13:24:57	chore(ui): move constants to module
+056938	2026-09-01T13:46:02	feat(config): surface parse errors early
