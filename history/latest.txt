@@ -1,1 +1,1 @@
-056988	2026-09-02T18:02:31	feat(core): collapse duplicate helpers
+056989	2026-09-02T18:09:45	perf(build): add regression test for parser
