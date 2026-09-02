@@ -1,1 +1,1 @@
-056983	2026-09-02T15:22:40	fix(cli): fix off-by-one in pagination
+056984	2026-09-02T15:25:06	feat(docs): add compat shim
