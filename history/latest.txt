@@ -1,1 +1,1 @@
-056994	2026-09-02T19:07:35	feat(docs): add guard for stale cursor
+056995	2026-09-02T19:18:41	refactor(api): pin dependency range
