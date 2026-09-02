@@ -1,1 +1,1 @@
-056998	2026-09-02T20:49:29	style(core): split loader from parser
+056999	2026-09-02T21:26:45	style(core): fix race in init order
