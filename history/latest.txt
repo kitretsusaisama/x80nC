@@ -1,1 +1,1 @@
-056987	2026-09-02T17:25:15	ci(api): fix race in init order
+056988	2026-09-02T18:02:31	feat(core): collapse duplicate helpers
