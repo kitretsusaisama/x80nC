@@ -1,1 +1,1 @@
-057000	2026-09-02T21:51:48	perf(runtime): tighten input validation
+057001	2026-09-02T22:06:52	refactor(ui): normalise unicode input
