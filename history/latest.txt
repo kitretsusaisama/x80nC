@@ -1,1 +1,1 @@
-056986	2026-09-02T16:40:34	build(config): add missing null check
+056987	2026-09-02T17:25:15	ci(api): fix race in init order
