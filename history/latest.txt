@@ -1,1 +1,1 @@
-056970	2026-09-02T09:33:33	refactor(docs): reduce allocation in hot loop
+056971	2026-09-02T09:40:21	refactor(store): fix off-by-one in pagination
