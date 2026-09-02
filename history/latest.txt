@@ -1,1 +1,1 @@
-056973	2026-09-02T10:17:04	ci(store): add bench for sort path
+056974	2026-09-02T10:46:41	build(store): tighten input validation
