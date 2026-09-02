@@ -1,0 +1,3 @@
+2026-09-02T20:49:29 style(core)
+style(core): split loader from parser
+synthetic commit 56998/60000

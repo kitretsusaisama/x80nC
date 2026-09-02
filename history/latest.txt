@@ -1,1 +1,1 @@
-056997	2026-09-02T20:03:55	chore(deps): add missing null check
+056998	2026-09-02T20:49:29	style(core): split loader from parser
