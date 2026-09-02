@@ -1,1 +1,1 @@
-056969	2026-09-01T19:30:48	build(build): cache resolved config
+056970	2026-09-02T09:33:33	refactor(docs): reduce allocation in hot loop
