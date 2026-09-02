@@ -1,1 +1,1 @@
-056989	2026-09-02T18:09:45	perf(build): add regression test for parser
+056990	2026-09-02T18:20:54	perf(api): avoid double close
