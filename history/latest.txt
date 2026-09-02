@@ -1,1 +1,1 @@
-056971	2026-09-02T09:40:21	refactor(store): fix off-by-one in pagination
+056972	2026-09-02T10:02:28	chore(cli): add structured log fields
