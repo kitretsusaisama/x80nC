@@ -1,1 +1,1 @@
-056972	2026-09-02T10:02:28	chore(cli): add structured log fields
+056973	2026-09-02T10:17:04	ci(store): add bench for sort path
