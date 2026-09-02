@@ -1,1 +1,1 @@
-056990	2026-09-02T18:20:54	perf(api): avoid double close
+056991	2026-09-02T18:27:13	fix(store): add structured log fields
