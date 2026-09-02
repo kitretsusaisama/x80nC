@@ -1,1 +1,1 @@
-056975	2026-09-02T11:14:27	ci(build): add regression test for parser
+056976	2026-09-02T11:50:53	refactor(config): reduce allocation in hot loop
