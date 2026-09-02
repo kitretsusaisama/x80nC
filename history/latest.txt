@@ -1,1 +1,1 @@
-056999	2026-09-02T21:26:45	style(core): fix race in init order
+057000	2026-09-02T21:51:48	perf(runtime): tighten input validation
