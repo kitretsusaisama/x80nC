@@ -1,1 +1,1 @@
-057006	2026-09-03T15:29:45	perf(api): extract shared serializer
+057007	2026-09-03T15:47:56	refactor(cli): fix incorrect default
