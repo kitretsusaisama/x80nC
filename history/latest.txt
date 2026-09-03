@@ -1,1 +1,1 @@
-057013	2026-09-03T19:37:34	ci(config): avoid double close
+057014	2026-09-03T19:46:18	fix(build): verify checksum before write
