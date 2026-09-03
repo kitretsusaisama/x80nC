@@ -1,1 +1,1 @@
-057011	2026-09-03T19:00:47	chore(runtime): fix race in init order
+057012	2026-09-03T19:27:26	refactor(runtime): collapse duplicate helpers
