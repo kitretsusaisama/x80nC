@@ -1,1 +1,1 @@
-057002	2026-09-03T13:02:06	fix(deps): clean up unused imports
+057003	2026-09-03T13:50:31	chore(cli): add compat shim
