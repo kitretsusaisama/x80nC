@@ -1,1 +1,1 @@
-057010	2026-09-03T18:40:10	build(core): stabilise ordering of results
+057011	2026-09-03T19:00:47	chore(runtime): fix race in init order
