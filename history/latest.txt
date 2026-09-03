@@ -1,1 +1,1 @@
-057005	2026-09-03T15:17:25	style(build): add timeout to outbound call
+057006	2026-09-03T15:29:45	perf(api): extract shared serializer
