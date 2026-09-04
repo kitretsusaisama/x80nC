@@ -1,1 +1,1 @@
-057054	2026-09-04T17:27:58	perf(runtime): guard against empty payload
+057055	2026-09-04T17:43:48	chore(cli): shorten critical section
