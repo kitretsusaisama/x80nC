@@ -1,1 +1,1 @@
-057057	2026-09-04T18:18:03	ci(store): fix incorrect default
+057058	2026-09-04T18:32:30	build(core): move constants to module
