@@ -1,1 +1,1 @@
-057050	2026-09-04T16:46:26	feat(ui): extract shared serializer
+057051	2026-09-04T16:48:27	perf(ui): add retry backoff to client
