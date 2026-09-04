@@ -1,1 +1,1 @@
-057070	2026-09-04T21:13:22	style(config): add bench for sort path
+057071	2026-09-04T21:16:47	refactor(api): drop deprecated option alias
