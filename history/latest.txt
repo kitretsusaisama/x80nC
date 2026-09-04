@@ -1,1 +1,1 @@
-057051	2026-09-04T16:48:27	perf(ui): add retry backoff to client
+057052	2026-09-04T17:03:40	feat(store): add structured log fields
