@@ -1,1 +1,1 @@
-057019	2026-09-04T09:50:31	test(store): guard against empty payload
+057020	2026-09-04T10:12:01	style(docs): align naming with spec
