@@ -1,1 +1,1 @@
-057071	2026-09-04T21:16:47	refactor(api): drop deprecated option alias
+057072	2026-09-04T21:26:22	chore(build): verify checksum before write
