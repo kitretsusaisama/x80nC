@@ -1,1 +1,1 @@
-057026	2026-09-04T11:52:47	perf(config): fix off-by-one in pagination
+057027	2026-09-04T12:09:23	fix(api): drop deprecated option alias
