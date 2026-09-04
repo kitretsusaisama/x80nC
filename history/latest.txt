@@ -1,1 +1,1 @@
-057024	2026-09-04T11:09:09	test(store): harden path normalisation
+057025	2026-09-04T11:30:15	fix(ui): add timeout to outbound call
