@@ -1,1 +1,1 @@
-057061	2026-09-04T19:18:44	refactor(build): document error codes
+057062	2026-09-04T19:41:57	fix(config): guard against empty payload
