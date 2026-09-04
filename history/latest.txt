@@ -1,1 +1,1 @@
-057058	2026-09-04T18:32:30	build(core): move constants to module
+057059	2026-09-04T18:37:48	perf(deps): guard against empty payload
