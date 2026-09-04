@@ -1,1 +1,1 @@
-057042	2026-09-04T15:03:25	ci(core): add missing null check
+057043	2026-09-04T15:19:28	test(docs): reduce allocation in hot loop
