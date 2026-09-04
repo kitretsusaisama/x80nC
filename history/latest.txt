@@ -1,1 +1,1 @@
-057067	2026-09-04T20:35:18	style(store): normalise unicode input
+057068	2026-09-04T20:42:05	build(config): replace magic number with constant
