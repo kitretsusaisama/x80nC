@@ -1,1 +1,1 @@
-057027	2026-09-04T12:09:23	fix(api): drop deprecated option alias
+057028	2026-09-04T12:15:37	perf(deps): tighten input validation
