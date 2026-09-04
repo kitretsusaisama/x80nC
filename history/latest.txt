@@ -1,1 +1,1 @@
-057016	2026-09-04T09:24:23	refactor(cli): reduce allocation in hot loop
+057017	2026-09-04T09:25:42	refactor(cli): normalise unicode input
