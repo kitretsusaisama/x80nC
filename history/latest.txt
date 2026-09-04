@@ -1,1 +1,1 @@
-057041	2026-09-04T15:01:28	build(config): add structured log fields
+057042	2026-09-04T15:03:25	ci(core): add missing null check
