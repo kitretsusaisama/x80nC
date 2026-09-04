@@ -1,1 +1,1 @@
-057047	2026-09-04T16:07:43	test(core): extract shared serializer
+057048	2026-09-04T16:25:01	ci(config): add schema version field
