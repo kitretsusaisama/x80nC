@@ -1,1 +1,1 @@
-057063	2026-09-04T19:56:52	docs(build): move constants to module
+057064	2026-09-04T20:01:20	build(config): fix off-by-one in pagination
