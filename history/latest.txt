@@ -1,1 +1,1 @@
-057029	2026-09-04T12:17:05	perf(cli): document migration steps
+057030	2026-09-04T12:26:51	style(runtime): fix off-by-one in pagination
