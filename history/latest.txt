@@ -1,1 +1,1 @@
-057037	2026-09-04T13:57:16	refactor(docs): make shutdown idempotent
+057038	2026-09-04T14:04:03	ci(deps): document migration steps
