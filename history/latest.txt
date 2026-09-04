@@ -1,1 +1,1 @@
-057062	2026-09-04T19:41:57	fix(config): guard against empty payload
+057063	2026-09-04T19:56:52	docs(build): move constants to module
