@@ -1,1 +1,1 @@
-057039	2026-09-04T14:26:28	style(api): drop deprecated option alias
+057040	2026-09-04T14:40:48	test(api): add guard for stale cursor
