@@ -1,1 +1,1 @@
-057031	2026-09-04T12:36:33	refactor(config): drop deprecated option alias
+057032	2026-09-04T12:41:27	refactor(api): add timeout to outbound call
