@@ -1,1 +1,1 @@
-057030	2026-09-04T12:26:51	style(runtime): fix off-by-one in pagination
+057031	2026-09-04T12:36:33	refactor(config): drop deprecated option alias
