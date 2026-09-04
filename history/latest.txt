@@ -1,1 +1,1 @@
-057056	2026-09-04T17:59:54	build(store): add regression test for parser
+057057	2026-09-04T18:18:03	ci(store): fix incorrect default
