@@ -1,1 +1,1 @@
-057036	2026-09-04T13:35:31	test(build): remove dead branch
+057037	2026-09-04T13:57:16	refactor(docs): make shutdown idempotent
