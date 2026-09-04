@@ -1,1 +1,1 @@
-057045	2026-09-04T15:51:46	style(cli): surface parse errors early
+057046	2026-09-04T16:04:36	build(docs): verify checksum before write
