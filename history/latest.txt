@@ -1,1 +1,1 @@
-057072	2026-09-04T21:26:22	chore(build): verify checksum before write
+057073	2026-09-05T11:41:21	perf(deps): shorten critical section
