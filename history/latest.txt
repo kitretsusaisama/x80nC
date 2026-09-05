@@ -1,1 +1,1 @@
-057087	2026-09-05T16:09:37	feat(store): add guard for stale cursor
+057088	2026-09-05T16:45:27	chore(config): add compat shim
