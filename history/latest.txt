@@ -1,1 +1,1 @@
-057081	2026-09-05T13:54:14	perf(config): cache resolved config
+057082	2026-09-05T14:19:32	ci(runtime): extract shared serializer
