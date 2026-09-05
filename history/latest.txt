@@ -1,1 +1,1 @@
-057076	2026-09-05T11:53:58	fix(core): add retry backoff to client
+057077	2026-09-05T12:21:00	chore(core): avoid double close
