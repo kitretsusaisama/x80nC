@@ -1,1 +1,1 @@
-057079	2026-09-05T13:04:52	perf(store): replace magic number with constant
+057080	2026-09-05T13:18:51	ci(docs): add structured log fields
