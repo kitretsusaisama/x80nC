@@ -1,1 +1,1 @@
-057083	2026-09-05T14:50:52	docs(runtime): clean up unused imports
+057084	2026-09-05T15:17:52	refactor(core): drop deprecated option alias
