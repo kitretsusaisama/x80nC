@@ -1,1 +1,1 @@
-057086	2026-09-05T15:41:49	fix(deps): add bench for sort path
+057087	2026-09-05T16:09:37	feat(store): add guard for stale cursor
