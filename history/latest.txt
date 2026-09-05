@@ -1,1 +1,1 @@
-057084	2026-09-05T15:17:52	refactor(core): drop deprecated option alias
+057085	2026-09-05T15:29:42	fix(deps): remove dead branch
