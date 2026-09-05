@@ -1,1 +1,1 @@
-057091	2026-09-05T17:47:10	fix(core): add guard for stale cursor
+057092	2026-09-05T17:58:47	refactor(api): cache resolved config
