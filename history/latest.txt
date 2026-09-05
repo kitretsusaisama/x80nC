@@ -1,1 +1,1 @@
-057073	2026-09-05T11:41:21	perf(deps): shorten critical section
+057074	2026-09-05T11:47:55	refactor(store): avoid double close

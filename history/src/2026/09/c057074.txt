@@ -1,0 +1,3 @@
+2026-09-05T11:47:55 refactor(store)
+refactor(store): avoid double close
+synthetic commit 57074/60000
