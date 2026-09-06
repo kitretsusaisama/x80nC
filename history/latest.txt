@@ -1,1 +1,1 @@
-057104	2026-09-06T14:14:55	style(runtime): add timeout to outbound call
+057105	2026-09-06T14:19:36	feat(config): move constants to module
