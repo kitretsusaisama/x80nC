@@ -1,1 +1,1 @@
-057112	2026-09-06T16:17:48	chore(store): stabilise ordering of results
+057113	2026-09-06T16:27:59	ci(runtime): add compat shim
