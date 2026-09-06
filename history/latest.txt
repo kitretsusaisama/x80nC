@@ -1,1 +1,1 @@
-057105	2026-09-06T14:19:36	feat(config): move constants to module
+057106	2026-09-06T14:34:33	perf(config): split loader from parser
