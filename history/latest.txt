@@ -1,1 +1,1 @@
-057098	2026-09-06T12:14:47	fix(store): split loader from parser
+057099	2026-09-06T12:45:00	refactor(config): fix off-by-one in pagination
