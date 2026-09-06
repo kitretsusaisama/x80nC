@@ -1,1 +1,1 @@
-057106	2026-09-06T14:34:33	perf(config): split loader from parser
+057107	2026-09-06T15:02:57	style(docs): fix off-by-one in pagination
