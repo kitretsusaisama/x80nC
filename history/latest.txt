@@ -1,1 +1,1 @@
-057099	2026-09-06T12:45:00	refactor(config): fix off-by-one in pagination
+057100	2026-09-06T13:14:22	feat(ui): surface parse errors early
