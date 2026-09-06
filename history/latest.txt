@@ -1,1 +1,1 @@
-057114	2026-09-06T16:54:11	fix(docs): add timeout to outbound call
+057115	2026-09-06T17:20:23	perf(ui): shorten critical section
