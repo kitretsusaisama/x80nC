@@ -1,1 +1,1 @@
-057097	2026-09-06T12:13:21	test(core): document migration steps
+057098	2026-09-06T12:14:47	fix(store): split loader from parser
