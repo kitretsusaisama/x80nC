@@ -1,1 +1,1 @@
-057101	2026-09-06T13:15:07	fix(config): drop deprecated option alias
+057102	2026-09-06T13:28:22	feat(runtime): surface parse errors early
