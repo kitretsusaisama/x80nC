@@ -1,0 +1,3 @@
+2026-09-06T16:54:11 fix(docs)
+fix(docs): add timeout to outbound call
+synthetic commit 57114/60000
