@@ -1,1 +1,1 @@
-057187	2026-09-07T21:18:02	docs(deps): pin dependency range
+057188	2026-09-07T21:20:05	feat(deps): add guard for stale cursor
