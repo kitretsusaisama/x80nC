@@ -1,1 +1,1 @@
-057144	2026-09-07T15:07:55	chore(runtime): extract shared serializer
+057145	2026-09-07T15:24:22	build(build): add structured log fields
