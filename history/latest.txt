@@ -1,1 +1,1 @@
-057160	2026-09-07T17:36:45	ci(deps): add schema version field
+057161	2026-09-07T17:46:40	chore(core): avoid double close
