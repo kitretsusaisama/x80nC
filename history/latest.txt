@@ -1,1 +1,1 @@
-057165	2026-09-07T18:19:42	chore(config): move constants to module
+057166	2026-09-07T18:26:34	perf(docs): shorten critical section
