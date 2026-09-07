@@ -1,1 +1,1 @@
-057132	2026-09-07T13:22:42	fix(api): fix race in init order
+057133	2026-09-07T13:31:48	chore(store): extract shared serializer
