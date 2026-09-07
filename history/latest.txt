@@ -1,1 +1,1 @@
-057156	2026-09-07T17:10:27	docs(api): fix incorrect default
+057157	2026-09-07T17:12:23	style(cli): add schema version field
