@@ -1,1 +1,1 @@
-057130	2026-09-07T13:02:34	build(ui): extract shared serializer
+057131	2026-09-07T13:14:04	feat(build): tighten input validation
