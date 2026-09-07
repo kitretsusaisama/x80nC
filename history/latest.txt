@@ -1,1 +1,1 @@
-057153	2026-09-07T16:20:24	ci(ui): harden path normalisation
+057154	2026-09-07T16:37:33	refactor(core): fix off-by-one in pagination
