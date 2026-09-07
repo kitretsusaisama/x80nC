@@ -1,1 +1,1 @@
-057155	2026-09-07T16:53:33	test(deps): guard against empty payload
+057156	2026-09-07T17:10:27	docs(api): fix incorrect default
