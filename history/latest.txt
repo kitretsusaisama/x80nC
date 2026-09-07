@@ -1,1 +1,1 @@
-057146	2026-09-07T15:27:13	build(deps): verify checksum before write
+057147	2026-09-07T15:40:30	feat(docs): add integration fixture
