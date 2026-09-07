@@ -1,1 +1,1 @@
-057174	2026-09-07T19:40:42	fix(deps): simplify state machine
+057175	2026-09-07T19:45:24	docs(docs): add schema version field
