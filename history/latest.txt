@@ -1,1 +1,1 @@
-057179	2026-09-07T20:23:20	docs(cli): add guard for stale cursor
+057180	2026-09-07T20:26:02	fix(docs): collapse duplicate helpers
