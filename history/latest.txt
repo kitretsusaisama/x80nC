@@ -1,1 +1,1 @@
-057119	2026-09-07T11:16:06	feat(ui): add schema version field
+057120	2026-09-07T11:25:47	build(docs): move constants to module

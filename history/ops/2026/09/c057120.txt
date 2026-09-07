@@ -1,0 +1,3 @@
+2026-09-07T11:25:47 build(docs)
+build(docs): move constants to module
+synthetic commit 57120/60000
