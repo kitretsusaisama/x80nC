@@ -1,1 +1,1 @@
-057167	2026-09-07T18:29:45	build(cli): verify checksum before write
+057168	2026-09-07T18:44:20	docs(runtime): add missing null check
