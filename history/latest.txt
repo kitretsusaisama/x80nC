@@ -1,1 +1,1 @@
-057171	2026-09-07T19:10:37	build(runtime): bound queue growth
+057172	2026-09-07T19:19:55	build(runtime): pin dependency range
