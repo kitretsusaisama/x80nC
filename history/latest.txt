@@ -1,1 +1,1 @@
-057154	2026-09-07T16:37:33	refactor(core): fix off-by-one in pagination
+057155	2026-09-07T16:53:33	test(deps): guard against empty payload
