@@ -1,0 +1,3 @@
+2026-09-07T16:20:24 ci(ui)
+ci(ui): harden path normalisation
+synthetic commit 57153/60000
