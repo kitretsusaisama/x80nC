@@ -1,1 +1,1 @@
-057161	2026-09-07T17:46:40	chore(core): avoid double close
+057162	2026-09-07T17:53:14	docs(config): add regression test for parser
