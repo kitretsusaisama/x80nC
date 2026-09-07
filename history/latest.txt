@@ -1,1 +1,1 @@
-057172	2026-09-07T19:19:55	build(runtime): pin dependency range
+057173	2026-09-07T19:30:12	fix(store): add structured log fields
