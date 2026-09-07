@@ -1,1 +1,1 @@
-057123	2026-09-07T12:14:05	docs(deps): document migration steps
+057124	2026-09-07T12:16:23	perf(store): document error codes
