@@ -1,1 +1,1 @@
-057182	2026-09-07T20:42:11	refactor(store): add schema version field
+057183	2026-09-07T20:47:21	chore(store): add retry backoff to client
