@@ -1,1 +1,1 @@
-057200	2026-09-08T14:34:44	feat(runtime): make shutdown idempotent
+057201	2026-09-08T14:37:11	perf(api): verify checksum before write
