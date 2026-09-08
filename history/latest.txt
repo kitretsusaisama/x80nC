@@ -1,1 +1,1 @@
-057194	2026-09-08T13:13:22	fix(cli): reduce allocation in hot loop
+057195	2026-09-08T13:36:06	build(docs): simplify state machine
