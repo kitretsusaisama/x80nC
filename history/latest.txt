@@ -1,1 +1,1 @@
-057202	2026-09-08T14:55:09	fix(core): fix off-by-one in pagination
+057203	2026-09-08T15:13:43	chore(api): add missing null check
