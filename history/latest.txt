@@ -1,1 +1,1 @@
-057201	2026-09-08T14:37:11	perf(api): verify checksum before write
+057202	2026-09-08T14:55:09	fix(core): fix off-by-one in pagination
