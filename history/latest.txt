@@ -1,1 +1,1 @@
-057203	2026-09-08T15:13:43	chore(api): add missing null check
+057204	2026-09-08T15:24:46	build(core): add integration fixture
