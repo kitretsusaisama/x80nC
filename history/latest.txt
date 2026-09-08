@@ -1,1 +1,1 @@
-057196	2026-09-08T13:47:13	perf(cli): fix race in init order
+057197	2026-09-08T13:54:52	chore(core): collapse duplicate helpers
