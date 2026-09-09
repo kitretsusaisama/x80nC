@@ -1,1 +1,1 @@
-057216	2026-09-09T16:20:42	docs(api): add missing null check
+057217	2026-09-09T18:05:08	perf(docs): add retry backoff to client
