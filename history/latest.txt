@@ -1,1 +1,1 @@
-057215	2026-09-09T14:14:15	refactor(core): normalise unicode input
+057216	2026-09-09T16:20:42	docs(api): add missing null check
