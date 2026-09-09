@@ -1,1 +1,1 @@
-057217	2026-09-09T18:05:08	perf(docs): add retry backoff to client
+057218	2026-09-09T19:55:33	feat(api): add compat shim
