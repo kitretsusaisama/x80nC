@@ -1,1 +1,1 @@
-057254	2026-09-10T16:28:12	chore(ui): cache resolved config
+057255	2026-09-10T16:47:15	test(store): surface parse errors early
