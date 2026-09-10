@@ -1,1 +1,1 @@
-057237	2026-09-10T13:36:57	test(runtime): replace magic number with constant
+057238	2026-09-10T13:40:45	refactor(docs): add guard for stale cursor
