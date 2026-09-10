@@ -1,1 +1,1 @@
-057234	2026-09-10T13:24:19	chore(deps): batch writes before flush
+057235	2026-09-10T13:25:34	test(core): document migration steps
