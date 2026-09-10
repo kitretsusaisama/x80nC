@@ -1,1 +1,1 @@
-057279	2026-09-10T20:36:28	style(build): cache resolved config
+057280	2026-09-10T20:47:53	chore(api): extract shared serializer
