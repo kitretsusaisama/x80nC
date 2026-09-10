@@ -1,1 +1,1 @@
-057277	2026-09-10T20:17:44	perf(ui): normalise unicode input
+057278	2026-09-10T20:24:20	fix(docs): tighten input validation
