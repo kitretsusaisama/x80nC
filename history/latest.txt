@@ -1,1 +1,1 @@
-057257	2026-09-10T17:11:01	docs(store): add schema version field
+057258	2026-09-10T17:16:48	style(build): add regression test for parser
