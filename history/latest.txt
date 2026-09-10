@@ -1,1 +1,1 @@
-057227	2026-09-10T11:48:25	build(cli): surface parse errors early
+057228	2026-09-10T12:00:40	test(docs): make shutdown idempotent
