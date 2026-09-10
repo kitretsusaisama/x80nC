@@ -1,1 +1,1 @@
-057233	2026-09-10T13:07:45	chore(cli): extract shared serializer
+057234	2026-09-10T13:24:19	chore(deps): batch writes before flush
