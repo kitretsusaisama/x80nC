@@ -1,1 +1,1 @@
-057249	2026-09-10T15:33:39	style(store): remove dead branch
+057250	2026-09-10T15:43:11	style(build): verify checksum before write
