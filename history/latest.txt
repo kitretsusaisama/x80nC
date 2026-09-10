@@ -1,1 +1,1 @@
-057261	2026-09-10T17:54:05	chore(api): harden path normalisation
+057262	2026-09-10T18:02:21	chore(runtime): simplify state machine
