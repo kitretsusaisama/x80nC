@@ -1,1 +1,1 @@
-057256	2026-09-10T16:58:08	test(core): add bench for sort path
+057257	2026-09-10T17:11:01	docs(store): add schema version field
