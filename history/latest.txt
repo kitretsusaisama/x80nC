@@ -1,1 +1,1 @@
-057226	2026-09-10T11:45:29	build(config): document error codes
+057227	2026-09-10T11:48:25	build(cli): surface parse errors early
