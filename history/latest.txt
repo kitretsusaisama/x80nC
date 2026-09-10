@@ -1,1 +1,1 @@
-057247	2026-09-10T15:10:31	test(ui): avoid double close
+057248	2026-09-10T15:17:41	test(config): add integration fixture
