@@ -1,1 +1,1 @@
-057242	2026-09-10T14:25:27	perf(cli): verify checksum before write
+057243	2026-09-10T14:31:12	chore(build): fix off-by-one in pagination
