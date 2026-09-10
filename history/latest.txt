@@ -1,1 +1,1 @@
-057271	2026-09-10T19:20:23	test(api): add retry backoff to client
+057272	2026-09-10T19:38:10	fix(api): add schema version field
