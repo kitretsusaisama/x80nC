@@ -1,1 +1,1 @@
-057250	2026-09-10T15:43:11	style(build): verify checksum before write
+057251	2026-09-10T15:59:39	fix(build): document error codes
