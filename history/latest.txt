@@ -1,1 +1,1 @@
-057272	2026-09-10T19:38:10	fix(api): add schema version field
+057273	2026-09-10T19:46:56	fix(config): cache resolved config
