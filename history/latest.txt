@@ -1,1 +1,1 @@
-057260	2026-09-10T17:40:37	style(cli): surface parse errors early
+057261	2026-09-10T17:54:05	chore(api): harden path normalisation
