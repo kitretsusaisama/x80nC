@@ -1,1 +1,1 @@
-057238	2026-09-10T13:40:45	refactor(docs): add guard for stale cursor
+057239	2026-09-10T13:52:39	build(docs): add compat shim
