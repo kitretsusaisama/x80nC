@@ -1,1 +1,1 @@
-057232	2026-09-10T12:55:40	chore(api): bound queue growth
+057233	2026-09-10T13:07:45	chore(cli): extract shared serializer
