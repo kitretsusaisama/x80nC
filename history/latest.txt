@@ -1,1 +1,1 @@
-057265	2026-09-10T18:24:43	style(docs): fix off-by-one in pagination
+057266	2026-09-10T18:40:40	feat(deps): document migration steps
