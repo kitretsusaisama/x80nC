@@ -1,0 +1,3 @@
+2026-09-10T15:10:31 test(ui)
+test(ui): avoid double close
+synthetic commit 57247/60000
