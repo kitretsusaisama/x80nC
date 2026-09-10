@@ -1,1 +1,1 @@
-057262	2026-09-10T18:02:21	chore(runtime): simplify state machine
+057263	2026-09-10T18:07:27	fix(api): batch writes before flush
