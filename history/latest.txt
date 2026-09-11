@@ -1,1 +1,1 @@
-057295	2026-09-11T14:32:27	refactor(deps): move constants to module
+057296	2026-09-11T15:01:20	style(build): add integration fixture
