@@ -1,1 +1,1 @@
-057301	2026-09-11T17:12:43	fix(core): move constants to module
+057302	2026-09-11T17:40:48	perf(config): reduce allocation in hot loop
