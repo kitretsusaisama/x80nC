@@ -1,0 +1,3 @@
+2026-09-11T17:12:43 fix(core)
+fix(core): move constants to module
+synthetic commit 57301/60000
