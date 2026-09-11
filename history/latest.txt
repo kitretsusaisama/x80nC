@@ -1,1 +1,1 @@
-057284	2026-09-11T11:10:18	test(docs): shorten critical section
+057285	2026-09-11T11:46:10	feat(runtime): add retry backoff to client
