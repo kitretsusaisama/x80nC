@@ -1,1 +1,1 @@
-057302	2026-09-11T17:40:48	perf(config): reduce allocation in hot loop
+057303	2026-09-11T18:05:44	style(config): reduce allocation in hot loop
