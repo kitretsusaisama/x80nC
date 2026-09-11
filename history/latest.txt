@@ -1,1 +1,1 @@
-057285	2026-09-11T11:46:10	feat(runtime): add retry backoff to client
+057286	2026-09-11T12:09:24	perf(config): cache resolved config
