@@ -1,1 +1,1 @@
-057288	2026-09-11T12:38:32	ci(core): bound queue growth
+057289	2026-09-11T12:39:17	docs(runtime): add schema version field
