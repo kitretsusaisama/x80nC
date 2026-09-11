@@ -1,1 +1,1 @@
-057299	2026-09-11T16:25:03	refactor(deps): add schema version field
+057300	2026-09-11T16:50:04	chore(core): guard against empty payload
