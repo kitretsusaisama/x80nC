@@ -1,1 +1,1 @@
-057298	2026-09-11T15:56:40	fix(runtime): document migration steps
+057299	2026-09-11T16:25:03	refactor(deps): add schema version field
