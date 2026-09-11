@@ -1,1 +1,1 @@
-057294	2026-09-11T14:21:18	docs(ui): simplify state machine
+057295	2026-09-11T14:32:27	refactor(deps): move constants to module
