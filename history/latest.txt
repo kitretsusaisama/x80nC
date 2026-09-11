@@ -1,1 +1,1 @@
-057289	2026-09-11T12:39:17	docs(runtime): add schema version field
+057290	2026-09-11T13:00:37	ci(api): add compat shim
