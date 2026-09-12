@@ -1,1 +1,1 @@
-057311	2026-09-12T13:11:20	refactor(api): drop deprecated option alias
+057312	2026-09-12T13:14:27	ci(config): guard against empty payload
