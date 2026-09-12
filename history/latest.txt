@@ -1,1 +1,1 @@
-057320	2026-09-12T14:41:25	fix(config): avoid double close
+057321	2026-09-12T14:46:34	fix(core): fix race in init order
