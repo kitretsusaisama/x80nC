@@ -1,1 +1,1 @@
-057336	2026-09-12T18:30:01	fix(store): drop deprecated option alias
+057337	2026-09-12T18:33:07	perf(deps): cache resolved config
