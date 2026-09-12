@@ -1,1 +1,1 @@
-057304	2026-09-12T11:48:00	refactor(deps): fix off-by-one in pagination
+057305	2026-09-12T11:58:16	refactor(config): add retry backoff to client
