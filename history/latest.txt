@@ -1,1 +1,1 @@
-057319	2026-09-12T14:34:55	ci(api): verify checksum before write
+057320	2026-09-12T14:41:25	fix(config): avoid double close
