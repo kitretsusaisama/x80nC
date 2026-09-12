@@ -1,1 +1,1 @@
-057334	2026-09-12T18:10:03	test(deps): shorten critical section
+057335	2026-09-12T18:21:50	fix(cli): harden path normalisation
