@@ -1,1 +1,1 @@
-057303	2026-09-11T18:05:44	style(config): reduce allocation in hot loop
+057304	2026-09-12T11:48:00	refactor(deps): fix off-by-one in pagination
