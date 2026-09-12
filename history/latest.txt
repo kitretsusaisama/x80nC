@@ -1,1 +1,1 @@
-057332	2026-09-12T17:36:52	test(config): add guard for stale cursor
+057333	2026-09-12T17:52:18	fix(core): remove dead branch
