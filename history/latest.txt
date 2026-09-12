@@ -1,1 +1,1 @@
-057310	2026-09-12T12:46:20	refactor(ui): add bench for sort path
+057311	2026-09-12T13:11:20	refactor(api): drop deprecated option alias
