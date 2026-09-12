@@ -1,1 +1,1 @@
-057330	2026-09-12T16:54:08	ci(store): harden path normalisation
+057331	2026-09-12T17:17:37	refactor(docs): add schema version field
