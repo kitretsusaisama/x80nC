@@ -1,1 +1,1 @@
-057317	2026-09-12T14:06:13	style(runtime): clean up unused imports
+057318	2026-09-12T14:12:11	build(cli): verify checksum before write
