@@ -1,1 +1,1 @@
-057335	2026-09-12T18:21:50	fix(cli): harden path normalisation
+057336	2026-09-12T18:30:01	fix(store): drop deprecated option alias
