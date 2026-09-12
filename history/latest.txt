@@ -1,1 +1,1 @@
-057307	2026-09-12T12:23:50	test(store): add timeout to outbound call
+057308	2026-09-12T12:25:41	fix(runtime): add structured log fields
