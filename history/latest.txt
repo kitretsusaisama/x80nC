@@ -1,1 +1,1 @@
-057333	2026-09-12T17:52:18	fix(core): remove dead branch
+057334	2026-09-12T18:10:03	test(deps): shorten critical section
