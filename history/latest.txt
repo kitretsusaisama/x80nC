@@ -1,1 +1,1 @@
-057313	2026-09-12T13:22:47	perf(build): fix incorrect default
+057314	2026-09-12T13:44:28	ci(core): split loader from parser
