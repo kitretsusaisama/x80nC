@@ -1,1 +1,1 @@
-057360	2026-09-13T17:26:15	chore(api): cache resolved config
+057361	2026-09-13T17:51:08	feat(api): fix off-by-one in pagination
