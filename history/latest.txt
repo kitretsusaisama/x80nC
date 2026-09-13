@@ -1,1 +1,1 @@
-057342	2026-09-12T19:44:48	style(api): fix race in init order
+057343	2026-09-13T11:08:13	build(build): align naming with spec
