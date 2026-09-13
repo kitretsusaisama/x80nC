@@ -1,1 +1,1 @@
-057359	2026-09-13T17:10:07	perf(ui): add schema version field
+057360	2026-09-13T17:26:15	chore(api): cache resolved config
