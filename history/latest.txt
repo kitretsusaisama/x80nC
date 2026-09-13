@@ -1,1 +1,1 @@
-057361	2026-09-13T17:51:08	feat(api): fix off-by-one in pagination
+057362	2026-09-13T17:55:07	chore(build): simplify state machine
