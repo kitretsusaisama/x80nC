@@ -1,1 +1,1 @@
-057357	2026-09-13T16:17:13	docs(config): align naming with spec
+057358	2026-09-13T16:34:44	style(cli): avoid double close
