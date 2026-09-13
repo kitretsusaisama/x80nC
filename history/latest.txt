@@ -1,1 +1,1 @@
-057353	2026-09-13T15:26:15	refactor(store): collapse duplicate helpers
+057354	2026-09-13T15:42:42	refactor(build): simplify state machine
