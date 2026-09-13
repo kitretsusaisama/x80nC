@@ -1,1 +1,1 @@
-057354	2026-09-13T15:42:42	refactor(build): simplify state machine
+057355	2026-09-13T15:57:57	chore(runtime): add missing null check
