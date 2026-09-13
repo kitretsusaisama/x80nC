@@ -1,1 +1,1 @@
-057348	2026-09-13T13:34:30	perf(cli): harden path normalisation
+057349	2026-09-13T14:09:35	feat(cli): guard against empty payload
