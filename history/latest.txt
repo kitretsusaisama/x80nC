@@ -1,1 +1,1 @@
-057350	2026-09-13T14:28:00	build(build): add structured log fields
+057351	2026-09-13T14:34:22	build(docs): add compat shim
