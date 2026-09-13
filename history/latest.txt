@@ -1,1 +1,1 @@
-057349	2026-09-13T14:09:35	feat(cli): guard against empty payload
+057350	2026-09-13T14:28:00	build(build): add structured log fields
