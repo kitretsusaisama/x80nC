@@ -1,1 +1,1 @@
-057366	2026-09-14T16:42:24	refactor(docs): avoid double close
+057367	2026-09-14T17:30:37	chore(docs): surface parse errors early
