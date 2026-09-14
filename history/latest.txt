@@ -1,1 +1,1 @@
-057365	2026-09-14T15:07:58	chore(cli): make shutdown idempotent
+057366	2026-09-14T16:42:24	refactor(docs): avoid double close
