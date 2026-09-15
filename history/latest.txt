@@ -1,1 +1,1 @@
-057385	2026-09-15T13:18:01	perf(docs): bound queue growth
+057386	2026-09-15T13:23:10	perf(build): extract shared serializer
