@@ -1,1 +1,1 @@
-057388	2026-09-15T13:39:54	ci(ui): align naming with spec
+057389	2026-09-15T13:56:00	test(config): reduce allocation in hot loop
