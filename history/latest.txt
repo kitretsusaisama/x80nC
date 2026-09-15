@@ -1,1 +1,1 @@
-057399	2026-09-15T16:06:47	fix(config): add regression test for parser
+057400	2026-09-15T16:26:07	docs(api): batch writes before flush
