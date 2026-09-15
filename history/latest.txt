@@ -1,1 +1,1 @@
-057397	2026-09-15T16:00:29	perf(runtime): remove dead branch
+057398	2026-09-15T16:03:36	fix(runtime): simplify state machine
