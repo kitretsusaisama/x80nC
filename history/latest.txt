@@ -1,1 +1,1 @@
-057390	2026-09-15T14:06:45	style(build): add regression test for parser
+057391	2026-09-15T14:23:42	refactor(config): split loader from parser
