@@ -1,1 +1,1 @@
-057394	2026-09-15T15:06:50	docs(core): document error codes
+057395	2026-09-15T15:14:38	refactor(ui): add guard for stale cursor
