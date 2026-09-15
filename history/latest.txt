@@ -1,1 +1,1 @@
-057382	2026-09-15T12:30:16	feat(docs): simplify state machine
+057383	2026-09-15T12:43:42	build(cli): tighten input validation
