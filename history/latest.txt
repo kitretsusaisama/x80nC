@@ -1,1 +1,1 @@
-057395	2026-09-15T15:14:38	refactor(ui): add guard for stale cursor
+057396	2026-09-15T15:36:49	ci(ui): normalise unicode input
