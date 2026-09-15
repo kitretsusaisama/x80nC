@@ -1,1 +1,1 @@
-057386	2026-09-15T13:23:10	perf(build): extract shared serializer
+057387	2026-09-15T13:31:44	refactor(docs): simplify state machine
