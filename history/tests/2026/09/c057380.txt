@@ -1,0 +1,3 @@
+2026-09-15T12:05:48 test(runtime)
+test(runtime): drop deprecated option alias
+synthetic commit 57380/60000
