@@ -1,1 +1,1 @@
-057421	2026-09-16T12:40:43	ci(core): pin dependency range
+057422	2026-09-16T12:57:09	fix(store): reduce allocation in hot loop
