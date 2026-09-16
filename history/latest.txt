@@ -1,1 +1,1 @@
-057428	2026-09-16T14:04:15	ci(ui): add guard for stale cursor
+057429	2026-09-16T14:16:13	feat(api): batch writes before flush
