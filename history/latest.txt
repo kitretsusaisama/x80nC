@@ -1,1 +1,1 @@
-057436	2026-09-16T15:32:01	chore(cli): add retry backoff to client
+057437	2026-09-16T15:49:45	docs(config): align naming with spec
