@@ -1,1 +1,1 @@
-057408	2026-09-16T09:44:44	build(deps): shorten critical section
+057409	2026-09-16T10:06:57	ci(core): add integration fixture
