@@ -1,1 +1,1 @@
-057424	2026-09-16T13:19:55	docs(build): surface parse errors early
+057425	2026-09-16T13:43:39	test(build): fix incorrect default
