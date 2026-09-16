@@ -1,1 +1,1 @@
-057449	2026-09-16T18:50:05	build(ui): avoid double close
+057450	2026-09-16T19:09:45	docs(deps): move constants to module
