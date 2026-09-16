@@ -1,1 +1,1 @@
-057450	2026-09-16T19:09:45	docs(deps): move constants to module
+057451	2026-09-16T19:18:02	fix(api): pin dependency range
