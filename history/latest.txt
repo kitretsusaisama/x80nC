@@ -1,1 +1,1 @@
-057427	2026-09-16T13:45:09	ci(config): surface parse errors early
+057428	2026-09-16T14:04:15	ci(ui): add guard for stale cursor
