@@ -1,1 +1,1 @@
-057437	2026-09-16T15:49:45	docs(config): align naming with spec
+057438	2026-09-16T16:02:44	style(cli): add schema version field
