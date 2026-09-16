@@ -1,1 +1,1 @@
-057439	2026-09-16T16:22:45	chore(runtime): extract shared serializer
+057440	2026-09-16T16:27:09	chore(deps): cache resolved config
