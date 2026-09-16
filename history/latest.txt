@@ -1,1 +1,1 @@
-057430	2026-09-16T14:26:04	perf(config): add bench for sort path
+057431	2026-09-16T14:46:47	build(runtime): batch writes before flush
