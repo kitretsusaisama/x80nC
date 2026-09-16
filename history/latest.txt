@@ -1,1 +1,1 @@
-057433	2026-09-16T15:21:08	ci(store): drop deprecated option alias
+057434	2026-09-16T15:22:59	chore(store): split loader from parser
