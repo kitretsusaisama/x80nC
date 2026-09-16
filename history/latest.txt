@@ -1,1 +1,1 @@
-057434	2026-09-16T15:22:59	chore(store): split loader from parser
+057435	2026-09-16T15:26:47	perf(api): drop deprecated option alias
