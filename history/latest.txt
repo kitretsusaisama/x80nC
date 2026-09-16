@@ -1,1 +1,1 @@
-057416	2026-09-16T11:30:39	fix(config): add schema version field
+057417	2026-09-16T11:46:39	refactor(ui): batch writes before flush
