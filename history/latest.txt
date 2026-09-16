@@ -1,1 +1,1 @@
-057455	2026-09-16T19:56:31	perf(docs): avoid double close
+057456	2026-09-16T20:02:05	chore(core): remove dead branch
