@@ -1,1 +1,1 @@
-057419	2026-09-16T12:07:42	test(config): reduce allocation in hot loop
+057420	2026-09-16T12:28:35	chore(runtime): move constants to module
