@@ -1,1 +1,1 @@
-057418	2026-09-16T11:49:12	chore(docs): shorten critical section
+057419	2026-09-16T12:07:42	test(config): reduce allocation in hot loop
