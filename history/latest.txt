@@ -1,1 +1,1 @@
-057448	2026-09-16T18:43:33	test(ui): document migration steps
+057449	2026-09-16T18:50:05	build(ui): avoid double close
