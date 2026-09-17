@@ -1,1 +1,1 @@
-057462	2026-09-17T18:36:53	chore(core): add integration fixture
+057463	2026-09-17T21:02:09	feat(cli): bound queue growth
