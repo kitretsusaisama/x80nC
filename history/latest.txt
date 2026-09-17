@@ -1,1 +1,1 @@
-057458	2026-09-17T10:40:01	test(ui): batch writes before flush
+057459	2026-09-17T12:09:30	style(config): avoid double close
