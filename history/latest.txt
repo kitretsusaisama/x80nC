@@ -1,1 +1,1 @@
-057492	2026-09-18T19:36:00	fix(deps): batch writes before flush
+057493	2026-09-18T19:49:37	test(cli): add integration fixture
