@@ -1,1 +1,1 @@
-057479	2026-09-18T16:22:39	test(deps): make shutdown idempotent
+057480	2026-09-18T16:47:24	feat(api): document migration steps
