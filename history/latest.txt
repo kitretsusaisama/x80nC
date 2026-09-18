@@ -1,1 +1,1 @@
-057471	2026-09-18T14:04:42	feat(core): shorten critical section
+057472	2026-09-18T14:24:12	refactor(api): bound queue growth
