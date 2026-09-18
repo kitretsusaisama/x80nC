@@ -1,1 +1,1 @@
-057482	2026-09-18T17:22:47	refactor(api): replace magic number with constant
+057483	2026-09-18T17:27:30	docs(store): verify checksum before write

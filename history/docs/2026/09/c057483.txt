@@ -1,0 +1,3 @@
+2026-09-18T17:27:30 docs(store)
+docs(store): verify checksum before write
+synthetic commit 57483/60000
