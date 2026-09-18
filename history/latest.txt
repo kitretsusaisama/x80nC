@@ -1,1 +1,1 @@
-057494	2026-09-18T19:58:50	feat(deps): pin dependency range
+057495	2026-09-18T20:28:37	build(cli): verify checksum before write
