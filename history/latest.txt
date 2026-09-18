@@ -1,1 +1,1 @@
-057465	2026-09-18T12:44:59	fix(cli): shorten critical section
+057466	2026-09-18T13:03:34	perf(docs): add bench for sort path
