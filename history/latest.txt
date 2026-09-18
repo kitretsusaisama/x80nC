@@ -1,1 +1,1 @@
-057464	2026-09-18T12:19:08	test(store): stabilise ordering of results
+057465	2026-09-18T12:44:59	fix(cli): shorten critical section
