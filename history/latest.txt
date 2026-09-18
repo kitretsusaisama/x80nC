@@ -1,1 +1,1 @@
-057470	2026-09-18T13:53:26	perf(api): split loader from parser
+057471	2026-09-18T14:04:42	feat(core): shorten critical section
