@@ -1,1 +1,1 @@
-057467	2026-09-18T13:08:22	feat(deps): add compat shim
+057468	2026-09-18T13:12:07	fix(ui): verify checksum before write
