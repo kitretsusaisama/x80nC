@@ -1,1 +1,1 @@
-057480	2026-09-18T16:47:24	feat(api): document migration steps
+057481	2026-09-18T17:10:30	fix(core): surface parse errors early
