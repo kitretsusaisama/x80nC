@@ -1,1 +1,1 @@
-057499	2026-09-18T21:03:17	docs(core): split loader from parser
+057500	2026-09-18T21:06:36	fix(build): replace magic number with constant
