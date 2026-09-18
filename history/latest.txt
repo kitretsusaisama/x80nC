@@ -1,1 +1,1 @@
-057491	2026-09-18T19:32:42	style(build): shorten critical section
+057492	2026-09-18T19:36:00	fix(deps): batch writes before flush
