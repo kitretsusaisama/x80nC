@@ -1,1 +1,1 @@
-057507	2026-09-19T12:06:21	feat(cli): batch writes before flush
+057508	2026-09-19T12:18:24	test(api): extract shared serializer
