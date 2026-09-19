@@ -1,1 +1,1 @@
-057512	2026-09-19T13:28:27	test(cli): add retry backoff to client
+057513	2026-09-19T13:45:30	test(ui): document migration steps
