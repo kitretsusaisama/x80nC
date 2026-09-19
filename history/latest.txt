@@ -1,1 +1,1 @@
-057517	2026-09-19T14:24:16	docs(docs): document migration steps
+057518	2026-09-19T14:27:15	perf(core): avoid double close
