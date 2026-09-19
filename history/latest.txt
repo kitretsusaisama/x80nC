@@ -1,1 +1,1 @@
-057540	2026-09-19T18:16:21	ci(deps): collapse duplicate helpers
+057541	2026-09-19T18:19:56	perf(core): split loader from parser
