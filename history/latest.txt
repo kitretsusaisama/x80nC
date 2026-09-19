@@ -1,1 +1,1 @@
-057520	2026-09-19T14:41:15	build(cli): fix incorrect default
+057521	2026-09-19T14:44:25	test(build): align naming with spec
