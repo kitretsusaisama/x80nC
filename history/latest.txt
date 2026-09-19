@@ -1,1 +1,1 @@
-057528	2026-09-19T15:49:41	feat(core): harden path normalisation
+057529	2026-09-19T15:57:18	build(store): make shutdown idempotent
