@@ -1,1 +1,1 @@
-057538	2026-09-19T17:40:01	fix(cli): normalise unicode input
+057539	2026-09-19T17:57:15	fix(deps): reduce allocation in hot loop
