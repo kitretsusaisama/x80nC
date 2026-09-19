@@ -1,1 +1,1 @@
-057508	2026-09-19T12:18:24	test(api): extract shared serializer
+057509	2026-09-19T12:37:42	perf(runtime): document error codes
