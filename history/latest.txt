@@ -1,1 +1,1 @@
-057536	2026-09-19T17:08:18	style(cli): extract shared serializer
+057537	2026-09-19T17:25:07	style(docs): add schema version field
