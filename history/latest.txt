@@ -1,1 +1,1 @@
-057533	2026-09-19T16:45:49	build(deps): split loader from parser
+057534	2026-09-19T16:52:21	chore(config): drop deprecated option alias
