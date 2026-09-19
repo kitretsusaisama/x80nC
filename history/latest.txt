@@ -1,1 +1,1 @@
-057527	2026-09-19T15:35:28	ci(api): make shutdown idempotent
+057528	2026-09-19T15:49:41	feat(core): harden path normalisation
