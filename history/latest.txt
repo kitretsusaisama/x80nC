@@ -1,1 +1,1 @@
-057544	2026-09-19T18:49:00	refactor(api): drop deprecated option alias
+057545	2026-09-19T18:59:07	feat(store): tighten input validation
