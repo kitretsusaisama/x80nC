@@ -1,1 +1,1 @@
-057550	2026-09-19T19:56:31	perf(docs): add structured log fields
+057551	2026-09-19T20:03:42	docs(core): verify checksum before write
