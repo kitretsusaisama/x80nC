@@ -1,1 +1,1 @@
-057547	2026-09-19T19:26:16	build(deps): reduce allocation in hot loop
+057548	2026-09-19T19:31:47	feat(deps): add compat shim
