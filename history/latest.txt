@@ -1,1 +1,1 @@
-057541	2026-09-19T18:19:56	perf(core): split loader from parser
+057542	2026-09-19T18:21:23	chore(cli): drop deprecated option alias
