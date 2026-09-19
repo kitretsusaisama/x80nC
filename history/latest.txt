@@ -1,1 +1,1 @@
-057518	2026-09-19T14:27:15	perf(core): avoid double close
+057519	2026-09-19T14:36:13	test(api): fix race in init order
