@@ -1,0 +1,3 @@
+2026-09-19T17:40:01 fix(cli)
+fix(cli): normalise unicode input
+synthetic commit 57538/60000
