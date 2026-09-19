@@ -1,1 +1,1 @@
-057549	2026-09-19T19:39:55	perf(core): shorten critical section
+057550	2026-09-19T19:56:31	perf(docs): add structured log fields
