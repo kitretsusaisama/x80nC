@@ -1,1 +1,1 @@
-057526	2026-09-19T15:32:36	test(deps): document migration steps
+057527	2026-09-19T15:35:28	ci(api): make shutdown idempotent
