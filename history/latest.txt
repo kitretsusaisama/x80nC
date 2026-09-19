@@ -1,1 +1,1 @@
-057500	2026-09-18T21:06:36	fix(build): replace magic number with constant
+057501	2026-09-19T11:21:31	fix(store): tighten input validation
