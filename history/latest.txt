@@ -1,1 +1,1 @@
-057530	2026-09-19T16:08:42	feat(cli): reduce allocation in hot loop
+057531	2026-09-19T16:24:42	feat(store): fix race in init order
