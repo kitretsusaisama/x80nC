@@ -1,1 +1,1 @@
-057592	2026-09-20T15:28:03	refactor(api): shorten critical section
+057593	2026-09-20T15:41:22	build(deps): avoid double close
