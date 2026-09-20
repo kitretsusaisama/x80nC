@@ -1,1 +1,1 @@
-057590	2026-09-20T15:20:25	build(config): shorten critical section
+057591	2026-09-20T15:23:59	chore(config): add bench for sort path
