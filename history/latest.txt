@@ -1,1 +1,1 @@
-057583	2026-09-20T13:56:34	test(deps): document migration steps
+057584	2026-09-20T14:12:35	build(config): split loader from parser
