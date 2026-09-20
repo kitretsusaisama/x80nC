@@ -1,1 +1,1 @@
-057586	2026-09-20T14:34:12	refactor(core): stabilise ordering of results
+057587	2026-09-20T14:47:25	build(ui): add retry backoff to client
