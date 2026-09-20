@@ -1,1 +1,1 @@
-057569	2026-09-20T12:05:47	refactor(api): add structured log fields
+057570	2026-09-20T12:20:46	fix(runtime): make shutdown idempotent

@@ -1,0 +1,3 @@
+2026-09-20T12:20:46 fix(runtime)
+fix(runtime): make shutdown idempotent
+synthetic commit 57570/60000
