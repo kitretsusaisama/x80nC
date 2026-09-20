@@ -1,1 +1,1 @@
-057577	2026-09-20T13:15:00	ci(store): fix race in init order
+057578	2026-09-20T13:28:46	test(build): stabilise ordering of results
