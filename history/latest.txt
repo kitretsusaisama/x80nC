@@ -1,1 +1,1 @@
-057585	2026-09-20T14:18:46	test(docs): harden path normalisation
+057586	2026-09-20T14:34:12	refactor(core): stabilise ordering of results
