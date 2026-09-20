@@ -1,1 +1,1 @@
-057563	2026-09-20T11:12:46	style(cli): pin dependency range
+057564	2026-09-20T11:22:18	chore(runtime): move constants to module
