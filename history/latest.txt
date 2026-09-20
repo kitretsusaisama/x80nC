@@ -1,1 +1,1 @@
-057558	2026-09-20T10:34:12	feat(ui): pin dependency range
+057559	2026-09-20T10:50:12	fix(runtime): extract shared serializer
