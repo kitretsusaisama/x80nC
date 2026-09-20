@@ -1,1 +1,1 @@
-057576	2026-09-20T13:05:37	chore(api): tighten input validation
+057577	2026-09-20T13:15:00	ci(store): fix race in init order
