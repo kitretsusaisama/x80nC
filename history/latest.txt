@@ -1,1 +1,1 @@
-057606	2026-09-20T17:34:31	refactor(deps): remove dead branch
+057607	2026-09-20T17:38:14	perf(config): make shutdown idempotent
