@@ -1,1 +1,1 @@
-057561	2026-09-20T10:58:36	perf(deps): surface parse errors early
+057562	2026-09-20T11:11:29	perf(core): add timeout to outbound call
