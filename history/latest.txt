@@ -1,1 +1,1 @@
-057570	2026-09-20T12:20:46	fix(runtime): make shutdown idempotent
+057571	2026-09-20T12:34:59	build(api): add guard for stale cursor
