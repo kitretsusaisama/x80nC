@@ -1,1 +1,1 @@
-057571	2026-09-20T12:34:59	build(api): add guard for stale cursor
+057572	2026-09-20T12:36:51	build(api): add retry backoff to client
