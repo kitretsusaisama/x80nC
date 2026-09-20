@@ -1,1 +1,1 @@
-057591	2026-09-20T15:23:59	chore(config): add bench for sort path
+057592	2026-09-20T15:28:03	refactor(api): shorten critical section
