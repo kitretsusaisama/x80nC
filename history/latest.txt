@@ -1,1 +1,1 @@
-057560	2026-09-20T10:51:53	docs(runtime): document error codes
+057561	2026-09-20T10:58:36	perf(deps): surface parse errors early
