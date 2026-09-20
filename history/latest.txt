@@ -1,1 +1,1 @@
-057580	2026-09-20T13:40:22	refactor(ui): add integration fixture
+057581	2026-09-20T13:44:21	feat(deps): avoid double close
