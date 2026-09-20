@@ -1,1 +1,1 @@
-057584	2026-09-20T14:12:35	build(config): split loader from parser
+057585	2026-09-20T14:18:46	test(docs): harden path normalisation
