@@ -1,1 +1,1 @@
-057568	2026-09-20T12:02:54	style(deps): bound queue growth
+057569	2026-09-20T12:05:47	refactor(api): add structured log fields
