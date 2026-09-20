@@ -1,1 +1,1 @@
-057562	2026-09-20T11:11:29	perf(core): add timeout to outbound call
+057563	2026-09-20T11:12:46	style(cli): pin dependency range
