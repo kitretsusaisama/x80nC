@@ -1,1 +1,1 @@
-057628	2026-09-21T14:41:15	build(runtime): stabilise ordering of results
+057629	2026-09-21T14:43:48	style(config): verify checksum before write
