@@ -1,1 +1,1 @@
-057630	2026-09-21T14:59:53	test(config): drop deprecated option alias
+057631	2026-09-21T15:05:50	fix(core): extract shared serializer
