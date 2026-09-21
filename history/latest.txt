@@ -1,1 +1,1 @@
-057623	2026-09-21T13:20:27	ci(build): split loader from parser
+057624	2026-09-21T13:39:27	feat(ui): stabilise ordering of results
