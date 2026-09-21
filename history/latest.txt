@@ -1,1 +1,1 @@
-057624	2026-09-21T13:39:27	feat(ui): stabilise ordering of results
+057625	2026-09-21T13:44:05	fix(store): fix incorrect default
