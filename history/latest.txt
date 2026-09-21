@@ -1,1 +1,1 @@
-057631	2026-09-21T15:05:50	fix(core): extract shared serializer
+057632	2026-09-21T15:28:50	test(core): add bench for sort path
