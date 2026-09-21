@@ -1,1 +1,1 @@
-057638	2026-09-21T16:43:28	feat(runtime): reduce allocation in hot loop
+057639	2026-09-21T17:05:17	refactor(store): document migration steps
