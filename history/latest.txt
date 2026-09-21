@@ -1,1 +1,1 @@
-057613	2026-09-21T11:00:15	refactor(runtime): remove dead branch
+057614	2026-09-21T11:23:13	fix(ui): add integration fixture
