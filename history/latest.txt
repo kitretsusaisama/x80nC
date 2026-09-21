@@ -1,1 +1,1 @@
-057621	2026-09-21T12:51:10	test(api): add structured log fields
+057622	2026-09-21T13:17:04	chore(runtime): simplify state machine
