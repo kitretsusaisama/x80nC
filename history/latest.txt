@@ -1,1 +1,1 @@
-057626	2026-09-21T14:12:33	refactor(ui): fix incorrect default
+057627	2026-09-21T14:16:39	docs(api): split loader from parser
