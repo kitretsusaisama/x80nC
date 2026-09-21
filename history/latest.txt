@@ -1,1 +1,1 @@
-057610	2026-09-21T10:04:59	chore(build): document error codes
+057611	2026-09-21T10:18:59	style(ui): avoid double close
