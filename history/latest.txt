@@ -1,1 +1,1 @@
-057641	2026-09-21T17:24:51	fix(deps): add guard for stale cursor
+057642	2026-09-21T17:42:41	test(build): add regression test for parser
