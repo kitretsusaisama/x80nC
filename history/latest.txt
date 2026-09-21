@@ -1,1 +1,1 @@
-057634	2026-09-21T15:55:03	chore(store): tighten input validation
+057635	2026-09-21T16:12:23	docs(ui): add schema version field
