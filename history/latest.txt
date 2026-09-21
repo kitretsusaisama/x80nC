@@ -1,1 +1,1 @@
-057611	2026-09-21T10:18:59	style(ui): avoid double close
+057612	2026-09-21T10:34:54	refactor(docs): add timeout to outbound call
