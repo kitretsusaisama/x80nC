@@ -1,1 +1,1 @@
-057639	2026-09-21T17:05:17	refactor(store): document migration steps
+057640	2026-09-21T17:21:02	refactor(config): add guard for stale cursor
