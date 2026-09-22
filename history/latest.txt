@@ -1,1 +1,1 @@
-057656	2026-09-22T14:29:42	perf(config): simplify state machine
+057657	2026-09-22T14:45:27	docs(runtime): avoid double close
