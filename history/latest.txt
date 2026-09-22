@@ -1,1 +1,1 @@
-057652	2026-09-22T13:29:12	perf(build): align naming with spec
+057653	2026-09-22T13:43:28	ci(cli): fix race in init order
