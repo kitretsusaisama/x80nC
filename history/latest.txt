@@ -1,1 +1,1 @@
-057648	2026-09-22T12:58:22	build(api): bound queue growth
+057649	2026-09-22T13:06:49	feat(api): add guard for stale cursor
