@@ -1,1 +1,1 @@
-057664	2026-09-22T16:19:06	style(build): fix off-by-one in pagination
+057665	2026-09-22T16:34:13	refactor(cli): verify checksum before write
