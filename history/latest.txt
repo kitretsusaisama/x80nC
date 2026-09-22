@@ -1,1 +1,1 @@
-057663	2026-09-22T16:17:01	chore(config): reduce allocation in hot loop
+057664	2026-09-22T16:19:06	style(build): fix off-by-one in pagination
