@@ -1,1 +1,1 @@
-057681	2026-09-22T19:42:49	build(api): remove dead branch
+057682	2026-09-22T19:53:10	feat(store): drop deprecated option alias
