@@ -1,1 +1,1 @@
-057653	2026-09-22T13:43:28	ci(cli): fix race in init order
+057654	2026-09-22T14:00:40	fix(cli): simplify state machine
