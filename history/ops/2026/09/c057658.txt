@@ -1,0 +1,3 @@
+2026-09-22T15:03:31 chore(cli)
+chore(cli): reduce allocation in hot loop
+synthetic commit 57658/60000
