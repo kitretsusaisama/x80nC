@@ -1,1 +1,1 @@
-057686	2026-09-22T20:48:02	chore(cli): batch writes before flush
+057687	2026-09-22T20:56:35	feat(cli): collapse duplicate helpers
