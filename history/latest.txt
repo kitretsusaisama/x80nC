@@ -1,1 +1,1 @@
-057667	2026-09-22T17:05:09	docs(ui): add guard for stale cursor
+057668	2026-09-22T17:16:32	fix(deps): add guard for stale cursor
