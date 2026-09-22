@@ -1,1 +1,1 @@
-057668	2026-09-22T17:16:32	fix(deps): add guard for stale cursor
+057669	2026-09-22T17:23:25	feat(cli): document migration steps
