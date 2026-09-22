@@ -1,1 +1,1 @@
-057678	2026-09-22T18:56:12	refactor(api): document migration steps
+057679	2026-09-22T19:15:46	feat(store): add missing null check
