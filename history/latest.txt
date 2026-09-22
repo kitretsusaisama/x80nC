@@ -1,1 +1,1 @@
-057665	2026-09-22T16:34:13	refactor(cli): verify checksum before write
+057666	2026-09-22T16:48:24	style(cli): fix incorrect default
