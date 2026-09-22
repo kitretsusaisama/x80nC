@@ -1,1 +1,1 @@
-057643	2026-09-21T18:03:19	fix(store): add guard for stale cursor
+057644	2026-09-22T12:26:08	docs(docs): pin dependency range
