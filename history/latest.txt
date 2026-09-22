@@ -1,1 +1,1 @@
-057669	2026-09-22T17:23:25	feat(cli): document migration steps
+057670	2026-09-22T17:35:50	feat(runtime): pin dependency range
