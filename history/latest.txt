@@ -1,1 +1,1 @@
-057655	2026-09-22T14:18:57	ci(cli): stabilise ordering of results
+057656	2026-09-22T14:29:42	perf(config): simplify state machine
