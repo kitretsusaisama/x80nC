@@ -1,1 +1,1 @@
-057654	2026-09-22T14:00:40	fix(cli): simplify state machine
+057655	2026-09-22T14:18:57	ci(cli): stabilise ordering of results
