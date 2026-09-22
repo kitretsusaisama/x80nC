@@ -1,1 +1,1 @@
-057658	2026-09-22T15:03:31	chore(cli): reduce allocation in hot loop
+057659	2026-09-22T15:19:16	test(store): make shutdown idempotent
