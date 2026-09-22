@@ -1,1 +1,1 @@
-057687	2026-09-22T20:56:35	feat(cli): collapse duplicate helpers
+057688	2026-09-22T21:02:38	docs(ui): batch writes before flush
