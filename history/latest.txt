@@ -1,1 +1,1 @@
-057673	2026-09-22T18:08:02	refactor(runtime): fix race in init order
+057674	2026-09-22T18:21:14	chore(build): add compat shim
