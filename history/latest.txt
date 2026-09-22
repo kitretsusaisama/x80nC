@@ -1,1 +1,1 @@
-057659	2026-09-22T15:19:16	test(store): make shutdown idempotent
+057660	2026-09-22T15:34:26	test(build): fix race in init order
