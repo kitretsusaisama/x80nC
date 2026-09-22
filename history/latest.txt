@@ -1,1 +1,1 @@
-057662	2026-09-22T16:05:36	test(cli): batch writes before flush
+057663	2026-09-22T16:17:01	chore(config): reduce allocation in hot loop
