@@ -1,1 +1,1 @@
-057705	2026-09-23T16:35:48	test(config): split loader from parser
+057706	2026-09-23T16:59:25	test(deps): cache resolved config
