@@ -1,1 +1,1 @@
-057710	2026-09-23T19:09:05	style(runtime): add regression test for parser
+057711	2026-09-23T20:19:14	ci(runtime): replace magic number with constant
