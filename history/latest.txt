@@ -1,1 +1,1 @@
-057708	2026-09-23T17:57:43	build(api): reduce allocation in hot loop
+057709	2026-09-23T18:31:40	docs(api): normalise unicode input
