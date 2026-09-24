@@ -1,1 +1,1 @@
-057713	2026-09-24T10:20:27	docs(runtime): remove dead branch
+057714	2026-09-24T12:28:00	refactor(core): make shutdown idempotent
