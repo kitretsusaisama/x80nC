@@ -1,1 +1,1 @@
-057714	2026-09-24T12:28:00	refactor(core): make shutdown idempotent
+057715	2026-09-24T15:39:45	fix(runtime): add compat shim
