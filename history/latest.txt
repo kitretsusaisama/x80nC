@@ -1,1 +1,1 @@
-057711	2026-09-23T20:19:14	ci(runtime): replace magic number with constant
+057712	2026-09-24T10:19:42	chore(runtime): fix incorrect default
