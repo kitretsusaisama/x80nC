@@ -1,1 +1,1 @@
-057716	2026-09-24T17:25:09	fix(deps): replace magic number with constant
+057717	2026-09-24T20:23:16	test(cli): add bench for sort path
