@@ -1,1 +1,1 @@
-057715	2026-09-24T15:39:45	fix(runtime): add compat shim
+057716	2026-09-24T17:25:09	fix(deps): replace magic number with constant
