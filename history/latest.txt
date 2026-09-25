@@ -1,1 +1,1 @@
-057717	2026-09-24T20:23:16	test(cli): add bench for sort path
+057718	2026-09-25T09:12:31	chore(store): fix race in init order
