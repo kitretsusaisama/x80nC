@@ -1,1 +1,1 @@
-057720	2026-09-25T10:42:07	style(runtime): split loader from parser
+057721	2026-09-25T10:53:47	fix(config): fix off-by-one in pagination
