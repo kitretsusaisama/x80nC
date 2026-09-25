@@ -1,1 +1,1 @@
-057730	2026-09-25T14:50:55	test(deps): document migration steps
+057731	2026-09-25T15:09:52	ci(store): fix off-by-one in pagination
