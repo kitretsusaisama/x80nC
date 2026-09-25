@@ -1,1 +1,1 @@
-057743	2026-09-25T20:08:19	fix(deps): split loader from parser
+057744	2026-09-25T20:41:16	feat(config): make shutdown idempotent

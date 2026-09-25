@@ -1,0 +1,3 @@
+2026-09-25T20:41:16 feat(config)
+feat(config): make shutdown idempotent
+synthetic commit 57744/60000
