@@ -1,1 +1,1 @@
-057740	2026-09-25T19:13:26	refactor(build): drop deprecated option alias
+057741	2026-09-25T19:31:44	feat(runtime): document migration steps
