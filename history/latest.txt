@@ -1,1 +1,1 @@
-057744	2026-09-25T20:41:16	feat(config): make shutdown idempotent
+057745	2026-09-25T21:24:35	test(store): bound queue growth
