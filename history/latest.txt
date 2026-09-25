@@ -1,1 +1,1 @@
-057722	2026-09-25T11:25:11	style(api): fix race in init order
+057723	2026-09-25T12:20:22	build(runtime): replace magic number with constant
