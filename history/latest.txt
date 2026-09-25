@@ -1,1 +1,1 @@
-057739	2026-09-25T18:47:09	feat(runtime): add retry backoff to client
+057740	2026-09-25T19:13:26	refactor(build): drop deprecated option alias
