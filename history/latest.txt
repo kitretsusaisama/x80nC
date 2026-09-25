@@ -1,1 +1,1 @@
-057732	2026-09-25T15:50:19	chore(ui): reduce allocation in hot loop
+057733	2026-09-25T16:03:42	refactor(docs): fix incorrect default
