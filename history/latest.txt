@@ -1,1 +1,1 @@
-057724	2026-09-25T12:30:38	ci(runtime): split loader from parser
+057725	2026-09-25T13:04:41	test(cli): guard against empty payload
