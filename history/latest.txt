@@ -1,1 +1,1 @@
-057746	2026-09-25T22:11:05	refactor(docs): add compat shim
+057747	2026-09-25T22:33:32	refactor(config): fix off-by-one in pagination
