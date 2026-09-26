@@ -1,0 +1,3 @@
+2026-09-26T12:05:30 perf(cli)
+perf(cli): normalise unicode input
+synthetic commit 57748/60000

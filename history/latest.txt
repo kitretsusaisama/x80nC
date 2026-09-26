@@ -1,1 +1,1 @@
-057747	2026-09-25T22:33:32	refactor(config): fix off-by-one in pagination
+057748	2026-09-26T12:05:30	perf(cli): normalise unicode input
