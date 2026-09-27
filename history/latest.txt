@@ -1,1 +1,1 @@
-057773	2026-09-27T13:41:27	build(docs): guard against empty payload
+057774	2026-09-27T13:43:11	style(docs): verify checksum before write
