@@ -1,1 +1,1 @@
-057790	2026-09-27T15:28:31	docs(cli): shorten critical section
+057791	2026-09-27T15:30:06	ci(runtime): batch writes before flush
