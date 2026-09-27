@@ -1,1 +1,1 @@
-057766	2026-09-27T12:43:52	style(config): add bench for sort path
+057767	2026-09-27T12:54:14	ci(deps): shorten critical section
