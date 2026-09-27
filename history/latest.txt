@@ -1,1 +1,1 @@
-057779	2026-09-27T14:34:15	refactor(store): pin dependency range
+057780	2026-09-27T14:37:33	fix(ui): extract shared serializer
