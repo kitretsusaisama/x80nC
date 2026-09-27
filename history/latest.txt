@@ -1,1 +1,1 @@
-057782	2026-09-27T14:44:32	docs(config): batch writes before flush
+057783	2026-09-27T14:49:38	feat(cli): add compat shim
