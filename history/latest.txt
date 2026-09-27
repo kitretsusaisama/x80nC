@@ -1,1 +1,1 @@
-057771	2026-09-27T13:21:11	chore(cli): document migration steps
+057772	2026-09-27T13:32:34	feat(build): batch writes before flush
