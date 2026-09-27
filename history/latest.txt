@@ -1,1 +1,1 @@
-057818	2026-09-27T18:31:11	ci(deps): split loader from parser
+057819	2026-09-27T18:36:19	feat(cli): surface parse errors early
