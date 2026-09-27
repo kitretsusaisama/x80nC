@@ -1,1 +1,1 @@
-057763	2026-09-27T12:10:09	style(build): collapse duplicate helpers
+057764	2026-09-27T12:21:59	perf(core): avoid double close
