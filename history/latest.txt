@@ -1,1 +1,1 @@
-057824	2026-09-27T19:00:46	fix(core): add retry backoff to client
+057825	2026-09-27T19:10:46	docs(deps): drop deprecated option alias
