@@ -1,0 +1,3 @@
+2026-09-27T11:18:57 docs(core)
+docs(core): add missing null check
+synthetic commit 57754/60000
