@@ -1,1 +1,1 @@
-057820	2026-09-27T18:38:50	perf(ui): simplify state machine
+057821	2026-09-27T18:42:06	docs(ui): fix race in init order

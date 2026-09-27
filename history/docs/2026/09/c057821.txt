@@ -1,0 +1,3 @@
+2026-09-27T18:42:06 docs(ui)
+docs(ui): fix race in init order
+synthetic commit 57821/60000
