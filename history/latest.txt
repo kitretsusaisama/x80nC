@@ -1,1 +1,1 @@
-057759	2026-09-27T11:40:51	fix(core): tighten input validation
+057760	2026-09-27T11:52:02	test(cli): add structured log fields
