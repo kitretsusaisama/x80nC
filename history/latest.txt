@@ -1,1 +1,1 @@
-057767	2026-09-27T12:54:14	ci(deps): shorten critical section
+057768	2026-09-27T12:55:50	refactor(cli): add guard for stale cursor
