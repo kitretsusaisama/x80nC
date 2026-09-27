@@ -1,1 +1,1 @@
-057794	2026-09-27T15:37:06	feat(docs): add missing null check
+057795	2026-09-27T15:46:59	perf(deps): avoid double close
