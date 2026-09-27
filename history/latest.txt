@@ -1,1 +1,1 @@
-057829	2026-09-27T19:42:25	style(build): clean up unused imports
+057830	2026-09-27T19:48:22	test(runtime): extract shared serializer

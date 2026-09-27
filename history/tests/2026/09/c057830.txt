@@ -1,0 +1,3 @@
+2026-09-27T19:48:22 test(runtime)
+test(runtime): extract shared serializer
+synthetic commit 57830/60000
