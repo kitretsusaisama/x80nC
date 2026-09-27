@@ -1,1 +1,1 @@
-057808	2026-09-27T17:14:15	test(cli): simplify state machine
+057809	2026-09-27T17:26:07	perf(config): add guard for stale cursor
