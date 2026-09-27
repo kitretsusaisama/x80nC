@@ -1,1 +1,1 @@
-057804	2026-09-27T16:48:54	refactor(build): add retry backoff to client
+057805	2026-09-27T16:58:44	feat(config): add retry backoff to client
