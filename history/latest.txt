@@ -1,1 +1,1 @@
-057756	2026-09-27T11:23:07	style(deps): cache resolved config
+057757	2026-09-27T11:27:20	docs(api): add timeout to outbound call
