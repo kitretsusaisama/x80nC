@@ -1,1 +1,1 @@
-057823	2026-09-27T18:59:10	chore(docs): add timeout to outbound call
+057824	2026-09-27T19:00:46	fix(core): add retry backoff to client
