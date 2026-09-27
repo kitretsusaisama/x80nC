@@ -1,1 +1,1 @@
-057783	2026-09-27T14:49:38	feat(cli): add compat shim
+057784	2026-09-27T14:59:04	refactor(build): add compat shim
