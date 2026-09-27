@@ -1,1 +1,1 @@
-057826	2026-09-27T19:18:50	chore(store): add missing null check
+057827	2026-09-27T19:31:09	refactor(config): pin dependency range
