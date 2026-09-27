@@ -1,0 +1,3 @@
+2026-09-27T14:23:59 fix(api)
+fix(api): fix race in init order
+synthetic commit 57778/60000
