@@ -1,1 +1,1 @@
-057769	2026-09-27T13:03:44	style(ui): document error codes
+057770	2026-09-27T13:10:35	test(build): make shutdown idempotent
