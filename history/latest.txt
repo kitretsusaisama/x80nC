@@ -1,1 +1,1 @@
-057778	2026-09-27T14:23:59	fix(api): fix race in init order
+057779	2026-09-27T14:34:15	refactor(store): pin dependency range
