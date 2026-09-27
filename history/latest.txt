@@ -1,1 +1,1 @@
-057825	2026-09-27T19:10:46	docs(deps): drop deprecated option alias
+057826	2026-09-27T19:18:50	chore(store): add missing null check
