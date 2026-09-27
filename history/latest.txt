@@ -1,1 +1,1 @@
-057791	2026-09-27T15:30:06	ci(runtime): batch writes before flush
+057792	2026-09-27T15:32:23	test(store): add retry backoff to client
