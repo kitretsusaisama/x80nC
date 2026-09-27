@@ -1,1 +1,1 @@
-057770	2026-09-27T13:10:35	test(build): make shutdown idempotent
+057771	2026-09-27T13:21:11	chore(cli): document migration steps
