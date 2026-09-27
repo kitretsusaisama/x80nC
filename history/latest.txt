@@ -1,1 +1,1 @@
-057805	2026-09-27T16:58:44	feat(config): add retry backoff to client
+057806	2026-09-27T17:05:10	fix(deps): surface parse errors early
