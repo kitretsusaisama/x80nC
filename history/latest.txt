@@ -1,1 +1,1 @@
-057837	2026-09-28T17:19:46	fix(build): pin dependency range
+057838	2026-09-28T17:36:21	build(cli): add retry backoff to client
