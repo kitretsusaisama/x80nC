@@ -1,1 +1,1 @@
-057834	2026-09-28T15:01:17	build(store): add missing null check
+057835	2026-09-28T16:29:12	feat(config): pin dependency range
