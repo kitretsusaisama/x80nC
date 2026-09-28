@@ -1,0 +1,3 @@
+2026-09-28T17:19:46 fix(build)
+fix(build): pin dependency range
+synthetic commit 57837/60000
