@@ -1,1 +1,1 @@
-057830	2026-09-27T19:48:22	test(runtime): extract shared serializer
+057831	2026-09-28T12:39:39	fix(config): align naming with spec
