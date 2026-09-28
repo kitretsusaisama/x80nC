@@ -1,1 +1,1 @@
-057832	2026-09-28T13:34:28	chore(runtime): add bench for sort path
+057833	2026-09-28T13:47:10	style(store): surface parse errors early
