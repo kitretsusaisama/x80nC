@@ -1,1 +1,1 @@
-057831	2026-09-28T12:39:39	fix(config): align naming with spec
+057832	2026-09-28T13:34:28	chore(runtime): add bench for sort path
