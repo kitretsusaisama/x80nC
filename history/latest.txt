@@ -1,1 +1,1 @@
-057877	2026-09-29T17:43:53	ci(cli): document error codes
+057878	2026-09-29T17:58:24	fix(config): remove dead branch
