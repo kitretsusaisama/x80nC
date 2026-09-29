@@ -1,1 +1,1 @@
-057851	2026-09-29T12:10:28	test(cli): make shutdown idempotent
+057852	2026-09-29T12:22:00	docs(build): fix off-by-one in pagination
