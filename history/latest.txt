@@ -1,1 +1,1 @@
-057847	2026-09-29T11:33:12	test(deps): add retry backoff to client
+057848	2026-09-29T11:41:50	docs(cli): cache resolved config
