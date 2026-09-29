@@ -1,1 +1,1 @@
-057872	2026-09-29T16:57:26	style(deps): remove dead branch
+057873	2026-09-29T17:07:22	chore(core): drop deprecated option alias
