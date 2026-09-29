@@ -1,1 +1,1 @@
-057854	2026-09-29T12:48:19	ci(docs): reduce allocation in hot loop
+057855	2026-09-29T13:03:43	test(ui): fix off-by-one in pagination
