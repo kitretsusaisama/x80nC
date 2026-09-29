@@ -1,1 +1,1 @@
-057861	2026-09-29T14:40:06	ci(runtime): add compat shim
+057862	2026-09-29T14:55:00	refactor(runtime): shorten critical section
