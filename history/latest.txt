@@ -1,1 +1,1 @@
-057850	2026-09-29T11:58:12	test(store): simplify state machine
+057851	2026-09-29T12:10:28	test(cli): make shutdown idempotent
