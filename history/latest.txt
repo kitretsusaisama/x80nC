@@ -1,1 +1,1 @@
-057885	2026-09-29T18:59:11	perf(api): collapse duplicate helpers
+057886	2026-09-29T19:03:59	style(api): drop deprecated option alias
