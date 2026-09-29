@@ -1,1 +1,1 @@
-057881	2026-09-29T18:18:50	feat(docs): reduce allocation in hot loop
+057882	2026-09-29T18:30:13	test(build): reduce allocation in hot loop
