@@ -1,1 +1,1 @@
-057842	2026-09-29T10:19:48	style(deps): simplify state machine
+057843	2026-09-29T10:33:45	refactor(deps): extract shared serializer
