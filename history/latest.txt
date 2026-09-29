@@ -1,1 +1,1 @@
-057894	2026-09-29T20:06:41	test(store): fix incorrect default
+057895	2026-09-29T20:10:16	fix(ui): add missing null check
