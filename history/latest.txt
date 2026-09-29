@@ -1,1 +1,1 @@
-057843	2026-09-29T10:33:45	refactor(deps): extract shared serializer
+057844	2026-09-29T10:50:47	style(cli): fix race in init order
