@@ -1,1 +1,1 @@
-057865	2026-09-29T15:48:15	ci(config): collapse duplicate helpers
+057866	2026-09-29T16:07:13	style(cli): add compat shim
