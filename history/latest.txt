@@ -1,1 +1,1 @@
-057853	2026-09-29T12:29:11	style(deps): replace magic number with constant
+057854	2026-09-29T12:48:19	ci(docs): reduce allocation in hot loop
