@@ -1,1 +1,1 @@
-057868	2026-09-29T16:32:18	build(ui): document migration steps
+057869	2026-09-29T16:34:56	ci(config): guard against empty payload
