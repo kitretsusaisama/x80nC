@@ -1,1 +1,1 @@
-057891	2026-09-29T19:38:23	fix(core): harden path normalisation
+057892	2026-09-29T19:40:41	chore(config): guard against empty payload
