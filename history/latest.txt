@@ -1,1 +1,1 @@
-057878	2026-09-29T17:58:24	fix(config): remove dead branch
+057879	2026-09-29T17:59:09	feat(store): document migration steps
