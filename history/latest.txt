@@ -1,1 +1,1 @@
-057869	2026-09-29T16:34:56	ci(config): guard against empty payload
+057870	2026-09-29T16:36:31	build(config): bound queue growth
