@@ -1,1 +1,1 @@
-057880	2026-09-29T18:18:05	build(core): tighten input validation
+057881	2026-09-29T18:18:50	feat(docs): reduce allocation in hot loop
