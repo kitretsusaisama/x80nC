@@ -1,1 +1,1 @@
-057860	2026-09-29T14:22:40	chore(docs): batch writes before flush
+057861	2026-09-29T14:40:06	ci(runtime): add compat shim
