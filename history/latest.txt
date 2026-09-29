@@ -1,1 +1,1 @@
-057873	2026-09-29T17:07:22	chore(core): drop deprecated option alias
+057874	2026-09-29T17:18:30	refactor(build): move constants to module
