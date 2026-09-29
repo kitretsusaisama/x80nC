@@ -1,1 +1,1 @@
-057886	2026-09-29T19:03:59	style(api): drop deprecated option alias
+057887	2026-09-29T19:21:03	refactor(store): add integration fixture
