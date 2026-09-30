@@ -1,1 +1,1 @@
-057911	2026-09-30T14:25:33	perf(cli): simplify state machine
+057912	2026-09-30T14:55:49	style(api): fix incorrect default
