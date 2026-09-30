@@ -1,1 +1,1 @@
-057902	2026-09-30T10:50:40	build(api): reduce allocation in hot loop
+057903	2026-09-30T11:03:02	perf(docs): reduce allocation in hot loop
