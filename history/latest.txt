@@ -1,1 +1,1 @@
-057919	2026-09-30T17:32:54	refactor(docs): add guard for stale cursor
+057920	2026-09-30T17:40:01	chore(docs): avoid double close
