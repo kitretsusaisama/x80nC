@@ -1,1 +1,1 @@
-057897	2026-09-30T09:36:57	ci(docs): avoid double close
+057898	2026-09-30T09:52:24	test(config): add schema version field
