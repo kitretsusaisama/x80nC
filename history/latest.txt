@@ -1,1 +1,1 @@
-057924	2026-09-30T19:01:30	chore(runtime): add compat shim
+057925	2026-09-30T19:44:41	chore(docs): add missing null check
