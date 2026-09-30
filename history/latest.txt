@@ -1,1 +1,1 @@
-057920	2026-09-30T17:40:01	chore(docs): avoid double close
+057921	2026-09-30T17:50:29	style(core): add regression test for parser
