@@ -1,1 +1,1 @@
-057909	2026-09-30T13:51:28	feat(store): document error codes
+057910	2026-09-30T14:18:38	ci(deps): harden path normalisation
