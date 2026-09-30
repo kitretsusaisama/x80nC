@@ -1,1 +1,1 @@
-057912	2026-09-30T14:55:49	style(api): fix incorrect default
+057913	2026-09-30T15:09:07	chore(build): avoid double close
