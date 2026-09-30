@@ -1,1 +1,1 @@
-057918	2026-09-30T16:54:47	perf(ui): tighten input validation
+057919	2026-09-30T17:32:54	refactor(docs): add guard for stale cursor
