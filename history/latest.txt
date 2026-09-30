@@ -1,1 +1,1 @@
-057913	2026-09-30T15:09:07	chore(build): avoid double close
+057914	2026-09-30T15:21:13	ci(core): stabilise ordering of results
