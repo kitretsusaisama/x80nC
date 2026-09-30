@@ -1,0 +1,3 @@
+2026-09-30T18:30:04 perf(deps)
+perf(deps): fix off-by-one in pagination
+synthetic commit 57922/60000

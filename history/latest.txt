@@ -1,1 +1,1 @@
-057921	2026-09-30T17:50:29	style(core): add regression test for parser
+057922	2026-09-30T18:30:04	perf(deps): fix off-by-one in pagination
