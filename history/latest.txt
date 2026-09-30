@@ -1,1 +1,1 @@
-057895	2026-09-29T20:10:16	fix(ui): add missing null check
+057896	2026-09-30T09:20:08	refactor(config): document error codes
