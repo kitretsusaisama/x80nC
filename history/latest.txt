@@ -1,1 +1,1 @@
-057903	2026-09-30T11:03:02	perf(docs): reduce allocation in hot loop
+057904	2026-09-30T11:30:17	build(deps): collapse duplicate helpers
