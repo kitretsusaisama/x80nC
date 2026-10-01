@@ -1,1 +1,1 @@
-057929	2026-10-01T11:46:48	feat(docs): fix off-by-one in pagination
+057930	2026-10-01T14:24:14	feat(ui): pin dependency range
