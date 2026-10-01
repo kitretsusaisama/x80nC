@@ -1,1 +1,1 @@
-057935	2026-10-01T19:23:38	refactor(api): add guard for stale cursor
+057936	2026-10-01T19:46:48	style(api): replace magic number with constant
