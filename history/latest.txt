@@ -1,1 +1,1 @@
-057933	2026-10-01T18:31:53	feat(cli): replace magic number with constant
+057934	2026-10-01T19:19:25	feat(cli): align naming with spec
