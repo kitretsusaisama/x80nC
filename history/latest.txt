@@ -1,1 +1,1 @@
-057928	2026-10-01T09:13:42	docs(build): add retry backoff to client
+057929	2026-10-01T11:46:48	feat(docs): fix off-by-one in pagination
