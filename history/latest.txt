@@ -1,1 +1,1 @@
-057934	2026-10-01T19:19:25	feat(cli): align naming with spec
+057935	2026-10-01T19:23:38	refactor(api): add guard for stale cursor
