@@ -1,1 +1,1 @@
-057944	2026-10-02T17:20:54	ci(config): add structured log fields
+057945	2026-10-02T18:27:02	fix(cli): verify checksum before write
