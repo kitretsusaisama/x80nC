@@ -1,1 +1,1 @@
-057945	2026-10-02T18:27:02	fix(cli): verify checksum before write
+057946	2026-10-02T18:39:24	feat(deps): harden path normalisation
