@@ -1,1 +1,1 @@
-057940	2026-10-02T11:26:52	refactor(build): add schema version field
+057941	2026-10-02T12:54:07	refactor(core): stabilise ordering of results
