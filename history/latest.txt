@@ -1,1 +1,1 @@
-057938	2026-10-02T09:35:11	style(config): replace magic number with constant
+057939	2026-10-02T11:00:14	perf(docs): avoid double close
