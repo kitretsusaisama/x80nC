@@ -1,1 +1,1 @@
-057947	2026-10-02T19:16:13	chore(deps): collapse duplicate helpers
+057948	2026-10-02T19:32:56	refactor(build): surface parse errors early
