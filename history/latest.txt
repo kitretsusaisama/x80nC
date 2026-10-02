@@ -1,1 +1,1 @@
-057937	2026-10-02T09:17:01	docs(config): guard against empty payload
+057938	2026-10-02T09:35:11	style(config): replace magic number with constant
