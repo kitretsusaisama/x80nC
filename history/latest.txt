@@ -1,1 +1,1 @@
-057939	2026-10-02T11:00:14	perf(docs): avoid double close
+057940	2026-10-02T11:26:52	refactor(build): add schema version field
