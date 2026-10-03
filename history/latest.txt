@@ -1,1 +1,1 @@
-057989	2026-10-03T17:55:17	test(docs): add guard for stale cursor
+057990	2026-10-03T17:59:18	build(api): fix race in init order
