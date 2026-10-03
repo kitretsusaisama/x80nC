@@ -1,0 +1,3 @@
+2026-10-03T15:33:46 feat(store)
+feat(store): batch writes before flush
+synthetic commit 57974/60000
