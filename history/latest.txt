@@ -1,1 +1,1 @@
-057948	2026-10-02T19:32:56	refactor(build): surface parse errors early
+057949	2026-10-03T12:49:53	ci(cli): tighten input validation
