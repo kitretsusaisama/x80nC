@@ -1,1 +1,1 @@
-057986	2026-10-03T17:30:19	style(core): replace magic number with constant
+057987	2026-10-03T17:40:07	docs(docs): add compat shim
