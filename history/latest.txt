@@ -1,1 +1,1 @@
-057995	2026-10-03T18:36:10	perf(runtime): batch writes before flush
+057996	2026-10-03T18:41:13	build(core): replace magic number with constant
