@@ -1,1 +1,1 @@
-057977	2026-10-03T16:10:18	refactor(store): verify checksum before write
+057978	2026-10-03T16:19:48	docs(cli): fix incorrect default
