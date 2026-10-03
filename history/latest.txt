@@ -1,1 +1,1 @@
-058004	2026-10-03T19:54:17	test(docs): avoid double close
+058005	2026-10-03T19:57:47	refactor(api): avoid double close

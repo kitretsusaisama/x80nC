@@ -1,0 +1,3 @@
+2026-10-03T19:57:47 refactor(api)
+refactor(api): avoid double close
+synthetic commit 58005/60000
