@@ -1,1 +1,1 @@
-058000	2026-10-03T19:24:37	refactor(store): extract shared serializer
+058001	2026-10-03T19:38:14	docs(docs): replace magic number with constant
