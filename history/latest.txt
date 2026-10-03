@@ -1,1 +1,1 @@
-058013	2026-10-03T20:53:12	style(api): make shutdown idempotent
+058014	2026-10-03T21:00:12	build(store): document error codes
