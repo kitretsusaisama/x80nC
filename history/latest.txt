@@ -1,1 +1,1 @@
-058022	2026-10-03T22:04:52	perf(config): collapse duplicate helpers
+058023	2026-10-03T22:18:29	refactor(build): add retry backoff to client
