@@ -1,1 +1,1 @@
-058012	2026-10-03T20:50:00	docs(core): drop deprecated option alias
+058013	2026-10-03T20:53:12	style(api): make shutdown idempotent
