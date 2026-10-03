@@ -1,1 +1,1 @@
-057976	2026-10-03T15:59:24	ci(ui): align naming with spec
+057977	2026-10-03T16:10:18	refactor(store): verify checksum before write
