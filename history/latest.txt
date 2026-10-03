@@ -1,1 +1,1 @@
-057999	2026-10-03T19:18:40	test(api): add compat shim
+058000	2026-10-03T19:24:37	refactor(store): extract shared serializer
