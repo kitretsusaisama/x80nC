@@ -1,1 +1,1 @@
-058016	2026-10-03T21:21:04	refactor(ui): clean up unused imports
+058017	2026-10-03T21:32:01	style(store): add retry backoff to client
