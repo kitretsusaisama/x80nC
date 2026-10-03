@@ -1,1 +1,1 @@
-057974	2026-10-03T15:33:46	feat(store): batch writes before flush
+057975	2026-10-03T15:48:23	fix(core): fix race in init order
