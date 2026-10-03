@@ -1,1 +1,1 @@
-058002	2026-10-03T19:45:41	test(store): batch writes before flush
+058003	2026-10-03T19:52:48	refactor(ui): fix race in init order
