@@ -1,1 +1,1 @@
-057997	2026-10-03T18:53:58	build(core): cache resolved config
+057998	2026-10-03T19:08:17	ci(cli): tighten input validation
