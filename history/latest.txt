@@ -1,1 +1,1 @@
-057958	2026-10-03T13:52:57	perf(cli): document error codes
+057959	2026-10-03T13:54:25	ci(deps): extract shared serializer
