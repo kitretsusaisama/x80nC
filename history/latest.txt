@@ -1,1 +1,1 @@
-057964	2026-10-03T14:25:41	refactor(api): add missing null check
+057965	2026-10-03T14:27:28	build(cli): split loader from parser
