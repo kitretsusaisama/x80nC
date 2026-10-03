@@ -1,1 +1,1 @@
-057998	2026-10-03T19:08:17	ci(cli): tighten input validation
+057999	2026-10-03T19:18:40	test(api): add compat shim
