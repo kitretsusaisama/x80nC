@@ -1,0 +1,3 @@
+2026-10-03T22:04:52 perf(config)
+perf(config): collapse duplicate helpers
+synthetic commit 58022/60000

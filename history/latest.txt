@@ -1,1 +1,1 @@
-058021	2026-10-03T22:03:04	build(ui): bound queue growth
+058022	2026-10-03T22:04:52	perf(config): collapse duplicate helpers
