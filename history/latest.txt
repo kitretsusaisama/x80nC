@@ -1,1 +1,1 @@
-057982	2026-10-03T16:58:07	test(deps): normalise unicode input
+057983	2026-10-03T17:03:39	test(build): add schema version field
