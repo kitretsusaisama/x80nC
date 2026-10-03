@@ -1,1 +1,1 @@
-058020	2026-10-03T21:51:57	fix(core): avoid double close
+058021	2026-10-03T22:03:04	build(ui): bound queue growth
