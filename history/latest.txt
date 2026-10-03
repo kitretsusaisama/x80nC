@@ -1,1 +1,1 @@
-057959	2026-10-03T13:54:25	ci(deps): extract shared serializer
+057960	2026-10-03T13:59:44	feat(store): document error codes
