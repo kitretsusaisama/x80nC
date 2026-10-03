@@ -1,1 +1,1 @@
-058014	2026-10-03T21:00:12	build(store): document error codes
+058015	2026-10-03T21:11:32	fix(cli): add retry backoff to client
