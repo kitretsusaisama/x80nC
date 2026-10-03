@@ -1,1 +1,1 @@
-057968	2026-10-03T14:47:08	ci(build): bound queue growth
+057969	2026-10-03T14:56:08	test(store): add schema version field
