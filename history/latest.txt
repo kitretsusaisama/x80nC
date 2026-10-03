@@ -1,1 +1,1 @@
-058011	2026-10-03T20:39:56	perf(build): bound queue growth
+058012	2026-10-03T20:50:00	docs(core): drop deprecated option alias
