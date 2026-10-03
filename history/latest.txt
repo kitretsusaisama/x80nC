@@ -1,1 +1,1 @@
-058003	2026-10-03T19:52:48	refactor(ui): fix race in init order
+058004	2026-10-03T19:54:17	test(docs): avoid double close
