@@ -1,1 +1,1 @@
-057950	2026-10-03T12:56:55	docs(store): add structured log fields
+057951	2026-10-03T13:03:12	style(runtime): fix incorrect default
