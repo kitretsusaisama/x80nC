@@ -1,1 +1,1 @@
-057963	2026-10-03T14:15:17	build(docs): verify checksum before write
+057964	2026-10-03T14:25:41	refactor(api): add missing null check
