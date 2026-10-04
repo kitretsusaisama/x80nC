@@ -1,1 +1,1 @@
-058025	2026-10-04T11:48:48	chore(config): verify checksum before write
+058026	2026-10-04T12:06:24	ci(config): add structured log fields
