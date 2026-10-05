@@ -1,1 +1,1 @@
-058034	2026-10-05T15:55:34	refactor(ui): clean up unused imports
+058035	2026-10-05T18:28:05	ci(ui): add schema version field
