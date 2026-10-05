@@ -1,1 +1,1 @@
-058029	2026-10-04T19:21:45	fix(config): shorten critical section
+058030	2026-10-05T09:53:37	refactor(docs): replace magic number with constant
