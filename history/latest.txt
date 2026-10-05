@@ -1,1 +1,1 @@
-058036	2026-10-05T20:00:35	ci(ui): reduce allocation in hot loop
+058037	2026-10-05T20:56:00	feat(cli): simplify state machine
