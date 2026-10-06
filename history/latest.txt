@@ -1,1 +1,1 @@
-058060	2026-10-06T13:23:10	style(deps): avoid double close
+058061	2026-10-06T13:31:50	docs(api): add retry backoff to client
