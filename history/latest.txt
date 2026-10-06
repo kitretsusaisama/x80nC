@@ -1,1 +1,1 @@
-058056	2026-10-06T13:01:35	docs(docs): add schema version field
+058057	2026-10-06T13:11:08	test(cli): guard against empty payload
