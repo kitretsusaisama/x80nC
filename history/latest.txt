@@ -1,1 +1,1 @@
-058112	2026-10-06T18:29:29	ci(store): surface parse errors early
+058113	2026-10-06T18:33:16	fix(store): document error codes
