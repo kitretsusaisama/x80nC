@@ -1,1 +1,1 @@
-058053	2026-10-06T12:52:05	refactor(api): reduce allocation in hot loop
+058054	2026-10-06T12:57:35	test(build): guard against empty payload
