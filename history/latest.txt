@@ -1,1 +1,1 @@
-058044	2026-10-06T11:59:23	fix(deps): add integration fixture
+058045	2026-10-06T12:05:13	ci(runtime): batch writes before flush
