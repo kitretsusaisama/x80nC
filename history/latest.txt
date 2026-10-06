@@ -1,1 +1,1 @@
-058078	2026-10-06T15:06:15	test(docs): guard against empty payload
+058079	2026-10-06T15:08:11	refactor(core): fix incorrect default
