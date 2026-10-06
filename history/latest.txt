@@ -1,1 +1,1 @@
-058102	2026-10-06T17:25:04	docs(docs): add missing null check
+058103	2026-10-06T17:30:05	test(ui): reduce allocation in hot loop
