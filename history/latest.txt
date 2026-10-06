@@ -1,1 +1,1 @@
-058065	2026-10-06T13:45:07	feat(build): tighten input validation
+058066	2026-10-06T13:47:54	fix(runtime): surface parse errors early
