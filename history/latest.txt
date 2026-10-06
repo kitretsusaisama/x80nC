@@ -1,1 +1,1 @@
-058104	2026-10-06T17:39:10	chore(core): guard against empty payload
+058105	2026-10-06T17:42:45	ci(config): add compat shim
