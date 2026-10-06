@@ -1,1 +1,1 @@
-058050	2026-10-06T12:38:49	test(cli): guard against empty payload
+058051	2026-10-06T12:41:46	fix(docs): add structured log fields
