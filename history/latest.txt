@@ -1,1 +1,1 @@
-058064	2026-10-06T13:41:22	fix(deps): avoid double close
+058065	2026-10-06T13:45:07	feat(build): tighten input validation
