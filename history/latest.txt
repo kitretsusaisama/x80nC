@@ -1,1 +1,1 @@
-058079	2026-10-06T15:08:11	refactor(core): fix incorrect default
+058080	2026-10-06T15:18:35	perf(deps): fix race in init order
