@@ -1,1 +1,1 @@
-058113	2026-10-06T18:33:16	fix(store): document error codes
+058114	2026-10-06T18:40:17	fix(config): add schema version field
