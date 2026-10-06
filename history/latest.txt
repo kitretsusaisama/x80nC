@@ -1,1 +1,1 @@
-058093	2026-10-06T16:26:21	test(ui): guard against empty payload
+058094	2026-10-06T16:36:18	perf(build): align naming with spec
