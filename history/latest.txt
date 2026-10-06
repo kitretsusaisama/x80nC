@@ -1,1 +1,1 @@
-058099	2026-10-06T17:16:22	perf(api): fix off-by-one in pagination
+058100	2026-10-06T17:18:02	ci(docs): split loader from parser
