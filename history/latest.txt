@@ -1,1 +1,1 @@
-058110	2026-10-06T18:13:42	ci(cli): surface parse errors early
+058111	2026-10-06T18:19:55	perf(store): avoid double close
