@@ -1,1 +1,1 @@
-058068	2026-10-06T14:02:21	perf(cli): add bench for sort path
+058069	2026-10-06T14:12:09	style(docs): drop deprecated option alias
