@@ -1,1 +1,1 @@
-058071	2026-10-06T14:28:33	feat(api): bound queue growth
+058072	2026-10-06T14:38:13	feat(config): move constants to module
