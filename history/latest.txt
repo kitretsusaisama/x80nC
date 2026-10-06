@@ -1,1 +1,1 @@
-058049	2026-10-06T12:31:09	perf(core): pin dependency range
+058050	2026-10-06T12:38:49	test(cli): guard against empty payload
