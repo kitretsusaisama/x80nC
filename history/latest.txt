@@ -1,1 +1,1 @@
-058058	2026-10-06T13:13:44	fix(api): fix incorrect default
+058059	2026-10-06T13:20:01	chore(api): add missing null check
