@@ -1,1 +1,1 @@
-058111	2026-10-06T18:19:55	perf(store): avoid double close
+058112	2026-10-06T18:29:29	ci(store): surface parse errors early
