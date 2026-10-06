@@ -1,1 +1,1 @@
-058069	2026-10-06T14:12:09	style(docs): drop deprecated option alias
+058070	2026-10-06T14:19:47	refactor(build): simplify state machine
