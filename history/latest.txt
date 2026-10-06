@@ -1,1 +1,1 @@
-058100	2026-10-06T17:18:02	ci(docs): split loader from parser
+058101	2026-10-06T17:20:59	build(config): cache resolved config
