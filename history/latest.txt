@@ -1,1 +1,1 @@
-058077	2026-10-06T14:59:35	docs(api): bound queue growth
+058078	2026-10-06T15:06:15	test(docs): guard against empty payload
