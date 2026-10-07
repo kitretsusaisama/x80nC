@@ -1,1 +1,1 @@
-058133	2026-10-07T17:23:43	perf(docs): shorten critical section
+058134	2026-10-07T18:04:26	fix(deps): fix race in init order
