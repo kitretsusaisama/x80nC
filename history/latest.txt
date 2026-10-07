@@ -1,1 +1,1 @@
-058135	2026-10-07T18:32:43	chore(cli): add regression test for parser
+058136	2026-10-07T18:58:09	test(deps): bound queue growth
