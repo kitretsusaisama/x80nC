@@ -1,1 +1,1 @@
-058132	2026-10-07T17:13:33	chore(core): bound queue growth
+058133	2026-10-07T17:23:43	perf(docs): shorten critical section
