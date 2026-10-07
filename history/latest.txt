@@ -1,1 +1,1 @@
-058128	2026-10-07T15:43:44	chore(docs): move constants to module
+058129	2026-10-07T16:20:46	ci(runtime): shorten critical section
