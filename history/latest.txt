@@ -1,1 +1,1 @@
-058123	2026-10-07T14:11:38	refactor(docs): guard against empty payload
+058124	2026-10-07T14:13:21	chore(config): simplify state machine
