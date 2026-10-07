@@ -1,1 +1,1 @@
-058137	2026-10-07T19:32:08	ci(deps): surface parse errors early
+058138	2026-10-07T19:52:29	docs(ui): replace magic number with constant
