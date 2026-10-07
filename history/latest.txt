@@ -1,1 +1,1 @@
-058126	2026-10-07T14:56:22	chore(docs): clean up unused imports
+058127	2026-10-07T15:39:14	perf(deps): add schema version field
