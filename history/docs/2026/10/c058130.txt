@@ -1,0 +1,3 @@
+2026-10-07T16:35:42 docs(runtime)
+docs(runtime): avoid double close
+synthetic commit 58130/60000

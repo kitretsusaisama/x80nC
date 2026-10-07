@@ -1,1 +1,1 @@
-058129	2026-10-07T16:20:46	ci(runtime): shorten critical section
+058130	2026-10-07T16:35:42	docs(runtime): avoid double close
