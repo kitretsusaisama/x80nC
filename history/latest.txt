@@ -1,1 +1,1 @@
-058130	2026-10-07T16:35:42	docs(runtime): avoid double close
+058131	2026-10-07T16:41:44	chore(cli): add integration fixture
