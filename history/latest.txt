@@ -1,1 +1,1 @@
-058138	2026-10-07T19:52:29	docs(ui): replace magic number with constant
+058139	2026-10-07T20:06:31	fix(ui): make shutdown idempotent
