@@ -1,1 +1,1 @@
-058127	2026-10-07T15:39:14	perf(deps): add schema version field
+058128	2026-10-07T15:43:44	chore(docs): move constants to module
