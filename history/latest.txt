@@ -1,1 +1,1 @@
-058118	2026-10-07T12:17:04	test(api): harden path normalisation
+058119	2026-10-07T12:38:17	chore(store): shorten critical section
