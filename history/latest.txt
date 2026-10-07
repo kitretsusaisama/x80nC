@@ -1,1 +1,1 @@
-058142	2026-10-07T21:35:57	refactor(cli): align naming with spec
+058143	2026-10-07T21:39:12	feat(core): fix off-by-one in pagination
