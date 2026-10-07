@@ -1,1 +1,1 @@
-058119	2026-10-07T12:38:17	chore(store): shorten critical section
+058120	2026-10-07T12:40:57	perf(runtime): tighten input validation
