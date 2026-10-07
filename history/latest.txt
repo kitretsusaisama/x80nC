@@ -1,1 +1,1 @@
-058136	2026-10-07T18:58:09	test(deps): bound queue growth
+058137	2026-10-07T19:32:08	ci(deps): surface parse errors early
