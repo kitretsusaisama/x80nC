@@ -1,1 +1,1 @@
-058145	2026-10-08T12:53:44	build(docs): document error codes
+058146	2026-10-08T14:40:19	perf(api): extract shared serializer
