@@ -1,1 +1,1 @@
-058148	2026-10-08T18:04:27	docs(ui): add structured log fields
+058149	2026-10-08T18:24:02	test(build): verify checksum before write
