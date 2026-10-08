@@ -1,1 +1,1 @@
-058146	2026-10-08T14:40:19	perf(api): extract shared serializer
+058147	2026-10-08T16:09:22	build(ui): split loader from parser
