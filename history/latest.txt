@@ -1,1 +1,1 @@
-058144	2026-10-08T12:47:32	style(cli): fix race in init order
+058145	2026-10-08T12:53:44	build(docs): document error codes
