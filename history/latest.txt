@@ -1,1 +1,1 @@
-058156	2026-10-09T11:39:31	feat(docs): batch writes before flush
+058157	2026-10-09T11:45:59	style(runtime): shorten critical section
