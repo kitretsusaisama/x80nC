@@ -1,1 +1,1 @@
-058150	2026-10-09T10:52:36	style(ui): cache resolved config
+058151	2026-10-09T11:03:19	perf(config): split loader from parser
