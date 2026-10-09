@@ -1,1 +1,1 @@
-058171	2026-10-09T13:16:33	style(config): simplify state machine
+058172	2026-10-09T13:26:31	test(build): shorten critical section
