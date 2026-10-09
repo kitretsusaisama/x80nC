@@ -1,1 +1,1 @@
-058194	2026-10-09T15:55:38	style(core): simplify state machine
+058195	2026-10-09T16:03:15	refactor(docs): add retry backoff to client
