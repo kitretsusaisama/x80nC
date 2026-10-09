@@ -1,1 +1,1 @@
-058190	2026-10-09T15:39:08	build(docs): split loader from parser
+058191	2026-10-09T15:40:42	style(cli): add retry backoff to client
