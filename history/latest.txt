@@ -1,1 +1,1 @@
-058205	2026-10-09T17:03:14	test(cli): guard against empty payload
+058206	2026-10-09T17:06:14	feat(deps): fix off-by-one in pagination
