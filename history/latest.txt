@@ -1,1 +1,1 @@
-058181	2026-10-09T14:33:54	test(config): fix incorrect default
+058182	2026-10-09T14:44:04	build(ui): reduce allocation in hot loop
