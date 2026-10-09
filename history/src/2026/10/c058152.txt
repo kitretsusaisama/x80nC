@@ -1,0 +1,3 @@
+2026-10-09T11:12:43 refactor(cli)
+refactor(cli): add schema version field
+synthetic commit 58152/60000
