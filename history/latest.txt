@@ -1,1 +1,1 @@
-058186	2026-10-09T15:12:13	refactor(docs): normalise unicode input
+058187	2026-10-09T15:15:17	style(store): fix off-by-one in pagination
