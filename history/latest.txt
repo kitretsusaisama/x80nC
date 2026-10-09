@@ -1,1 +1,1 @@
-058161	2026-10-09T12:17:24	fix(cli): remove dead branch
+058162	2026-10-09T12:27:13	perf(store): add bench for sort path
