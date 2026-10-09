@@ -1,1 +1,1 @@
-058209	2026-10-09T17:21:14	docs(docs): add integration fixture
+058210	2026-10-09T17:25:46	ci(core): split loader from parser
