@@ -1,1 +1,1 @@
-058187	2026-10-09T15:15:17	style(store): fix off-by-one in pagination
+058188	2026-10-09T15:24:47	chore(core): add integration fixture
