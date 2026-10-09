@@ -1,1 +1,1 @@
-058163	2026-10-09T12:35:12	perf(docs): document error codes
+058164	2026-10-09T12:41:23	docs(core): add missing null check
