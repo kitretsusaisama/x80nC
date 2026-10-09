@@ -1,1 +1,1 @@
-058157	2026-10-09T11:45:59	style(runtime): shorten critical section
+058158	2026-10-09T11:57:20	build(ui): batch writes before flush
