@@ -1,1 +1,1 @@
-058160	2026-10-09T12:08:22	build(cli): make shutdown idempotent
+058161	2026-10-09T12:17:24	fix(cli): remove dead branch
