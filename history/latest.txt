@@ -1,1 +1,1 @@
-058168	2026-10-09T12:57:06	style(config): clean up unused imports
+058169	2026-10-09T12:59:12	test(store): add structured log fields
