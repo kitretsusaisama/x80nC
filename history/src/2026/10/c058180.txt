@@ -1,0 +1,3 @@
+2026-10-09T14:25:51 fix(build)
+fix(build): add schema version field
+synthetic commit 58180/60000
