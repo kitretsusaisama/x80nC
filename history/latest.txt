@@ -1,1 +1,1 @@
-058206	2026-10-09T17:06:14	feat(deps): fix off-by-one in pagination
+058207	2026-10-09T17:08:20	ci(docs): pin dependency range
