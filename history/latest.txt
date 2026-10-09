@@ -1,1 +1,1 @@
-058204	2026-10-09T16:57:50	perf(config): extract shared serializer
+058205	2026-10-09T17:03:14	test(cli): guard against empty payload
