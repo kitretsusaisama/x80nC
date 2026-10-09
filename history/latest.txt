@@ -1,1 +1,1 @@
-058212	2026-10-09T17:33:09	feat(config): add missing null check
+058213	2026-10-09T17:44:52	build(cli): fix incorrect default
