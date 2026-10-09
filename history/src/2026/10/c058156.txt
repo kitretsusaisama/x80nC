@@ -1,0 +1,3 @@
+2026-10-09T11:39:31 feat(docs)
+feat(docs): batch writes before flush
+synthetic commit 58156/60000
