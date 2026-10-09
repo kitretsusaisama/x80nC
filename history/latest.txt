@@ -1,1 +1,1 @@
-058191	2026-10-09T15:40:42	style(cli): add retry backoff to client
+058192	2026-10-09T15:43:59	build(store): document migration steps
