@@ -1,1 +1,1 @@
-058197	2026-10-09T16:08:56	fix(store): add schema version field
+058198	2026-10-09T16:20:02	ci(api): bound queue growth
