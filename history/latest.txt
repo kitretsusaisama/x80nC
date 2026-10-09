@@ -1,1 +1,1 @@
-058201	2026-10-09T16:33:02	docs(build): fix off-by-one in pagination
+058202	2026-10-09T16:45:14	test(store): extract shared serializer
