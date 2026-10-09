@@ -1,0 +1,3 @@
+2026-10-09T15:50:03 perf(api)
+perf(api): collapse duplicate helpers
+synthetic commit 58193/60000
