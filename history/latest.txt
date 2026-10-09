@@ -1,1 +1,1 @@
-058207	2026-10-09T17:08:20	ci(docs): pin dependency range
+058208	2026-10-09T17:14:44	refactor(store): collapse duplicate helpers
