@@ -1,1 +1,1 @@
-058173	2026-10-09T13:36:58	test(store): document migration steps
+058174	2026-10-09T13:48:22	feat(core): split loader from parser
