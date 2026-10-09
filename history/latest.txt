@@ -1,1 +1,1 @@
-058169	2026-10-09T12:59:12	test(store): add structured log fields
+058170	2026-10-09T13:05:24	fix(runtime): simplify state machine

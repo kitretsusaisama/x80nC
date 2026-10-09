@@ -1,0 +1,3 @@
+2026-10-09T13:05:24 fix(runtime)
+fix(runtime): simplify state machine
+synthetic commit 58170/60000
