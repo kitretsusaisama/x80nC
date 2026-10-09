@@ -1,1 +1,1 @@
-058159	2026-10-09T12:06:32	ci(api): cache resolved config
+058160	2026-10-09T12:08:22	build(cli): make shutdown idempotent
