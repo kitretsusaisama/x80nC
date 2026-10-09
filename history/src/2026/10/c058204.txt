@@ -1,0 +1,3 @@
+2026-10-09T16:57:50 perf(config)
+perf(config): extract shared serializer
+synthetic commit 58204/60000
