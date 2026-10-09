@@ -1,1 +1,1 @@
-058180	2026-10-09T14:25:51	fix(build): add schema version field
+058181	2026-10-09T14:33:54	test(config): fix incorrect default
