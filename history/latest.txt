@@ -1,1 +1,1 @@
-058183	2026-10-09T14:47:00	perf(ui): make shutdown idempotent
+058184	2026-10-09T14:52:29	test(cli): stabilise ordering of results
