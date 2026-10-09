@@ -1,1 +1,1 @@
-058210	2026-10-09T17:25:46	ci(core): split loader from parser
+058211	2026-10-09T17:31:46	fix(deps): avoid double close
