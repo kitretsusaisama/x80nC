@@ -1,1 +1,1 @@
-058178	2026-10-09T14:13:38	test(config): add retry backoff to client
+058179	2026-10-09T14:23:04	style(ui): reduce allocation in hot loop
