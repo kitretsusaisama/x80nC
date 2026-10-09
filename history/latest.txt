@@ -1,1 +1,1 @@
-058202	2026-10-09T16:45:14	test(store): extract shared serializer
+058203	2026-10-09T16:54:39	chore(ui): batch writes before flush
