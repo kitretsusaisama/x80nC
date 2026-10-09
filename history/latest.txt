@@ -1,1 +1,1 @@
-058211	2026-10-09T17:31:46	fix(deps): avoid double close
+058212	2026-10-09T17:33:09	feat(config): add missing null check
