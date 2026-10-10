@@ -1,1 +1,1 @@
-058247	2026-10-10T19:44:45	fix(runtime): add compat shim
+058248	2026-10-10T20:04:40	test(build): tighten input validation
