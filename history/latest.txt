@@ -1,1 +1,1 @@
-058235	2026-10-10T17:44:27	feat(docs): fix incorrect default
+058236	2026-10-10T18:03:22	fix(store): fix race in init order
