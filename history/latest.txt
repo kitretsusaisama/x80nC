@@ -1,1 +1,1 @@
-058238	2026-10-10T18:29:59	refactor(docs): normalise unicode input
+058239	2026-10-10T18:38:32	style(cli): avoid double close
