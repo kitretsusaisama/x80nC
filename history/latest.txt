@@ -1,1 +1,1 @@
-058230	2026-10-10T16:32:49	perf(docs): make shutdown idempotent
+058231	2026-10-10T16:44:40	fix(config): make shutdown idempotent
