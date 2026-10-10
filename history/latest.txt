@@ -1,1 +1,1 @@
-058251	2026-10-10T20:20:35	feat(core): reduce allocation in hot loop
+058252	2026-10-10T20:35:12	ci(cli): add timeout to outbound call
