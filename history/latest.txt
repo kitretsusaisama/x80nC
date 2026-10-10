@@ -1,1 +1,1 @@
-058237	2026-10-10T18:10:57	perf(cli): avoid double close
+058238	2026-10-10T18:29:59	refactor(docs): normalise unicode input
