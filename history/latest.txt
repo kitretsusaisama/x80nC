@@ -1,1 +1,1 @@
-058233	2026-10-10T17:16:46	docs(docs): pin dependency range
+058234	2026-10-10T17:35:00	test(build): surface parse errors early
