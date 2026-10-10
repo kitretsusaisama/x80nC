@@ -1,1 +1,1 @@
-058229	2026-10-10T16:13:39	build(api): move constants to module
+058230	2026-10-10T16:32:49	perf(docs): make shutdown idempotent
