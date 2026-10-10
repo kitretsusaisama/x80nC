@@ -1,1 +1,1 @@
-058218	2026-10-10T13:34:17	build(core): fix off-by-one in pagination
+058219	2026-10-10T13:56:30	docs(docs): add integration fixture
