@@ -1,1 +1,1 @@
-058214	2026-10-10T12:32:22	feat(api): move constants to module
+058215	2026-10-10T12:43:54	refactor(cli): add compat shim
