@@ -1,1 +1,1 @@
-058236	2026-10-10T18:03:22	fix(store): fix race in init order
+058237	2026-10-10T18:10:57	perf(cli): avoid double close
