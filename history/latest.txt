@@ -1,1 +1,1 @@
-058221	2026-10-10T14:34:04	ci(deps): document error codes
+058222	2026-10-10T14:53:29	refactor(ui): split loader from parser
