@@ -1,1 +1,1 @@
-058241	2026-10-10T18:57:01	docs(config): clean up unused imports
+058242	2026-10-10T19:14:45	feat(deps): reduce allocation in hot loop
