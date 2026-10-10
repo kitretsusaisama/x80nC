@@ -1,1 +1,1 @@
-058216	2026-10-10T13:02:39	feat(config): fix off-by-one in pagination
+058217	2026-10-10T13:24:48	fix(store): add regression test for parser
