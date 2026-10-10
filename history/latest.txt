@@ -1,1 +1,1 @@
-058246	2026-10-10T19:43:25	docs(api): document migration steps
+058247	2026-10-10T19:44:45	fix(runtime): add compat shim
