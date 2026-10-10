@@ -1,1 +1,1 @@
-058242	2026-10-10T19:14:45	feat(deps): reduce allocation in hot loop
+058243	2026-10-10T19:15:30	build(docs): pin dependency range
