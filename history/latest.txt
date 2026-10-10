@@ -1,1 +1,1 @@
-058224	2026-10-10T15:12:31	style(build): add compat shim
+058225	2026-10-10T15:23:48	style(deps): add bench for sort path
