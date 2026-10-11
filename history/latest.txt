@@ -1,1 +1,1 @@
-058253	2026-10-11T11:20:47	ci(runtime): replace magic number with constant
+058254	2026-10-11T11:29:09	test(cli): surface parse errors early
