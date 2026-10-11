@@ -1,1 +1,1 @@
-058255	2026-10-11T11:38:55	feat(build): pin dependency range
+058256	2026-10-11T11:55:11	ci(config): add missing null check
