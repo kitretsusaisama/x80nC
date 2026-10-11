@@ -1,1 +1,1 @@
-058280	2026-10-11T16:50:33	refactor(deps): reduce allocation in hot loop
+058281	2026-10-11T17:01:10	ci(cli): add timeout to outbound call
