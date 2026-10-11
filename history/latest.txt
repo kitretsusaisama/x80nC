@@ -1,1 +1,1 @@
-058260	2026-10-11T13:04:44	perf(ui): add structured log fields
+058261	2026-10-11T13:12:09	test(docs): batch writes before flush
