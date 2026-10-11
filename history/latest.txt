@@ -1,1 +1,1 @@
-058256	2026-10-11T11:55:11	ci(config): add missing null check
+058257	2026-10-11T12:08:50	docs(build): add schema version field
