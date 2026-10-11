@@ -1,1 +1,1 @@
-058276	2026-10-11T16:01:10	chore(ui): document error codes
+058277	2026-10-11T16:03:12	chore(store): make shutdown idempotent
