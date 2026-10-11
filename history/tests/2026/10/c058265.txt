@@ -1,0 +1,3 @@
+2026-10-11T14:01:25 test(core)
+test(core): fix race in init order
+synthetic commit 58265/60000

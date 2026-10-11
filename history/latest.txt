@@ -1,1 +1,1 @@
-058264	2026-10-11T13:46:34	docs(deps): add retry backoff to client
+058265	2026-10-11T14:01:25	test(core): fix race in init order
