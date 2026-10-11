@@ -1,1 +1,1 @@
-058279	2026-10-11T16:30:36	chore(store): split loader from parser
+058280	2026-10-11T16:50:33	refactor(deps): reduce allocation in hot loop
