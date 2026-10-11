@@ -1,1 +1,1 @@
-058271	2026-10-11T15:12:43	docs(store): reduce allocation in hot loop
+058272	2026-10-11T15:31:25	perf(build): fix incorrect default
