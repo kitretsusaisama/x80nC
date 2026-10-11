@@ -1,1 +1,1 @@
-058274	2026-10-11T15:44:56	ci(build): clean up unused imports
+058275	2026-10-11T15:56:08	perf(store): pin dependency range
