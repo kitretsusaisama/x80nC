@@ -1,1 +1,1 @@
-058263	2026-10-11T13:29:22	docs(core): replace magic number with constant
+058264	2026-10-11T13:46:34	docs(deps): add retry backoff to client
