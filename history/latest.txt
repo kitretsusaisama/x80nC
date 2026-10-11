@@ -1,1 +1,1 @@
-058265	2026-10-11T14:01:25	test(core): fix race in init order
+058266	2026-10-11T14:05:54	chore(config): add structured log fields
