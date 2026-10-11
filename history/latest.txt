@@ -1,1 +1,1 @@
-058254	2026-10-11T11:29:09	test(cli): surface parse errors early
+058255	2026-10-11T11:38:55	feat(build): pin dependency range
