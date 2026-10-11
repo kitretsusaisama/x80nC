@@ -1,1 +1,1 @@
-058285	2026-10-11T17:32:42	fix(docs): replace magic number with constant
+058286	2026-10-11T17:46:28	build(api): reduce allocation in hot loop
