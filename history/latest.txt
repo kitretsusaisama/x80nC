@@ -1,1 +1,1 @@
-058258	2026-10-11T12:29:08	chore(core): surface parse errors early
+058259	2026-10-11T12:47:24	fix(api): harden path normalisation
