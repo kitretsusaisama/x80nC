@@ -1,1 +1,1 @@
-058261	2026-10-11T13:12:09	test(docs): batch writes before flush
+058262	2026-10-11T13:13:20	ci(build): surface parse errors early
