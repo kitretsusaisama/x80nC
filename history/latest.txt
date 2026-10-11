@@ -1,1 +1,1 @@
-058284	2026-10-11T17:28:52	build(store): stabilise ordering of results
+058285	2026-10-11T17:32:42	fix(docs): replace magic number with constant
