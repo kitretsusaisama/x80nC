@@ -1,1 +1,1 @@
-058270	2026-10-11T14:54:46	ci(runtime): make shutdown idempotent
+058271	2026-10-11T15:12:43	docs(store): reduce allocation in hot loop
