@@ -1,1 +1,1 @@
-058272	2026-10-11T15:31:25	perf(build): fix incorrect default
+058273	2026-10-11T15:41:07	refactor(cli): drop deprecated option alias
