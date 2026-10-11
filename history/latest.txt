@@ -1,1 +1,1 @@
-058252	2026-10-10T20:35:12	ci(cli): add timeout to outbound call
+058253	2026-10-11T11:20:47	ci(runtime): replace magic number with constant

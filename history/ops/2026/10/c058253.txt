@@ -1,0 +1,3 @@
+2026-10-11T11:20:47 ci(runtime)
+ci(runtime): replace magic number with constant
+synthetic commit 58253/60000
