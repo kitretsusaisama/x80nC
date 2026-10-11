@@ -1,1 +1,1 @@
-058267	2026-10-11T14:14:21	build(api): move constants to module
+058268	2026-10-11T14:27:58	chore(core): tighten input validation
