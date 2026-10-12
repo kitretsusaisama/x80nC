@@ -1,1 +1,1 @@
-058298	2026-10-12T12:06:01	fix(runtime): avoid double close
+058299	2026-10-12T12:06:57	feat(api): add schema version field
