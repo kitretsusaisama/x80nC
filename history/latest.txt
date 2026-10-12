@@ -1,1 +1,1 @@
-058329	2026-10-12T17:14:16	refactor(cli): harden path normalisation
+058330	2026-10-12T17:16:25	style(config): stabilise ordering of results
