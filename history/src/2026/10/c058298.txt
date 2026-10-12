@@ -1,0 +1,3 @@
+2026-10-12T12:06:01 fix(runtime)
+fix(runtime): avoid double close
+synthetic commit 58298/60000
