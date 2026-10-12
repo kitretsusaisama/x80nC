@@ -1,1 +1,1 @@
-058334	2026-10-12T17:40:59	test(core): shorten critical section
+058335	2026-10-12T17:46:49	build(runtime): replace magic number with constant
