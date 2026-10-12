@@ -1,1 +1,1 @@
-058322	2026-10-12T16:18:16	feat(build): add retry backoff to client
+058323	2026-10-12T16:24:41	refactor(docs): add timeout to outbound call
