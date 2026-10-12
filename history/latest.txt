@@ -1,1 +1,1 @@
-058308	2026-10-12T13:51:53	perf(store): extract shared serializer
+058309	2026-10-12T14:08:00	chore(build): shorten critical section
