@@ -1,1 +1,1 @@
-058304	2026-10-12T13:13:20	perf(cli): stabilise ordering of results
+058305	2026-10-12T13:24:37	docs(build): batch writes before flush
