@@ -1,1 +1,1 @@
-058301	2026-10-12T12:35:53	refactor(build): add structured log fields
+058302	2026-10-12T12:51:33	docs(ui): move constants to module
