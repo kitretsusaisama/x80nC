@@ -1,1 +1,1 @@
-058313	2026-10-12T14:48:57	perf(runtime): split loader from parser
+058314	2026-10-12T15:04:25	ci(docs): add retry backoff to client
