@@ -1,1 +1,1 @@
-058331	2026-10-12T17:19:54	style(config): add schema version field
+058332	2026-10-12T17:31:52	chore(deps): bound queue growth
