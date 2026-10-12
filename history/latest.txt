@@ -1,1 +1,1 @@
-058315	2026-10-12T15:18:26	perf(api): surface parse errors early
+058316	2026-10-12T15:27:44	style(docs): drop deprecated option alias
