@@ -1,0 +1,3 @@
+2026-10-12T17:19:54 style(config)
+style(config): add schema version field
+synthetic commit 58331/60000
