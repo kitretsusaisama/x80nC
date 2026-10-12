@@ -1,1 +1,1 @@
-058314	2026-10-12T15:04:25	ci(docs): add retry backoff to client
+058315	2026-10-12T15:18:26	perf(api): surface parse errors early
