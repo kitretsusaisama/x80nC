@@ -1,1 +1,1 @@
-058319	2026-10-12T15:54:03	docs(store): fix off-by-one in pagination
+058320	2026-10-12T16:10:37	fix(store): add schema version field
