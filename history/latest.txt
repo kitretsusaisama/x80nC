@@ -1,1 +1,1 @@
-058335	2026-10-12T17:46:49	build(runtime): replace magic number with constant
+058336	2026-10-12T17:57:32	fix(store): add regression test for parser
