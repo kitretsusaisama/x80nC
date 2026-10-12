@@ -1,1 +1,1 @@
-058307	2026-10-12T13:50:38	perf(build): add integration fixture
+058308	2026-10-12T13:51:53	perf(store): extract shared serializer
