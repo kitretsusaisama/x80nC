@@ -1,1 +1,1 @@
-058327	2026-10-12T17:03:27	feat(cli): document error codes
+058328	2026-10-12T17:05:27	ci(config): batch writes before flush
