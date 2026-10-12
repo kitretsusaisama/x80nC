@@ -1,0 +1,3 @@
+2026-10-12T17:14:16 refactor(cli)
+refactor(cli): harden path normalisation
+synthetic commit 58329/60000
