@@ -1,1 +1,1 @@
-058316	2026-10-12T15:27:44	style(docs): drop deprecated option alias
+058317	2026-10-12T15:40:59	build(core): add bench for sort path
