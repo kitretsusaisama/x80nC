@@ -1,1 +1,1 @@
-058321	2026-10-12T16:17:27	docs(api): shorten critical section
+058322	2026-10-12T16:18:16	feat(build): add retry backoff to client
