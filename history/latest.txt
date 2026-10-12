@@ -1,1 +1,1 @@
-058333	2026-10-12T17:32:52	build(config): split loader from parser
+058334	2026-10-12T17:40:59	test(core): shorten critical section
