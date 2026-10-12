@@ -1,1 +1,1 @@
-058332	2026-10-12T17:31:52	chore(deps): bound queue growth
+058333	2026-10-12T17:32:52	build(config): split loader from parser
