@@ -1,1 +1,1 @@
-058303	2026-10-12T13:00:39	refactor(runtime): drop deprecated option alias
+058304	2026-10-12T13:13:20	perf(cli): stabilise ordering of results
