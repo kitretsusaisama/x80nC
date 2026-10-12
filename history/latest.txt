@@ -1,1 +1,1 @@
-058295	2026-10-12T11:45:21	ci(api): fix incorrect default
+058296	2026-10-12T11:48:26	chore(ui): reduce allocation in hot loop
