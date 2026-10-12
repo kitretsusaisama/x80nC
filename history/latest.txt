@@ -1,1 +1,1 @@
-058317	2026-10-12T15:40:59	build(core): add bench for sort path
+058318	2026-10-12T15:49:05	style(ui): fix off-by-one in pagination
