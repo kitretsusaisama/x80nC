@@ -1,1 +1,1 @@
-058299	2026-10-12T12:06:57	feat(api): add schema version field
+058300	2026-10-12T12:20:59	refactor(docs): surface parse errors early
