@@ -1,1 +1,1 @@
-058300	2026-10-12T12:20:59	refactor(docs): surface parse errors early
+058301	2026-10-12T12:35:53	refactor(build): add structured log fields
