@@ -1,1 +1,1 @@
-058341	2026-10-13T11:09:23	style(ui): avoid double close
+058342	2026-10-13T13:36:25	fix(build): split loader from parser
