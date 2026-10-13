@@ -1,1 +1,1 @@
-058340	2026-10-13T09:18:03	perf(deps): fix race in init order
+058341	2026-10-13T11:09:23	style(ui): avoid double close
