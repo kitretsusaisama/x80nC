@@ -1,1 +1,1 @@
-058415	2026-10-14T21:15:09	perf(api): add regression test for parser
+058416	2026-10-14T21:28:08	docs(store): fix off-by-one in pagination
