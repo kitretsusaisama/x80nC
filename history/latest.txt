@@ -1,1 +1,1 @@
-058413	2026-10-14T20:54:46	feat(runtime): guard against empty payload
+058414	2026-10-14T21:01:39	fix(build): tighten input validation

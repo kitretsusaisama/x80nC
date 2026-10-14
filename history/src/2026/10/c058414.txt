@@ -1,0 +1,3 @@
+2026-10-14T21:01:39 fix(build)
+fix(build): tighten input validation
+synthetic commit 58414/60000
