@@ -1,1 +1,1 @@
-058365	2026-10-14T13:01:18	chore(api): document migration steps
+058366	2026-10-14T13:13:30	refactor(runtime): surface parse errors early
