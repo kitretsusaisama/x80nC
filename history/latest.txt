@@ -1,1 +1,1 @@
-058345	2026-10-13T18:21:30	feat(build): document migration steps
+058346	2026-10-14T10:10:53	feat(cli): batch writes before flush
