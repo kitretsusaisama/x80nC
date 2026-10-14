@@ -1,1 +1,1 @@
-058370	2026-10-14T13:55:02	ci(core): extract shared serializer
+058371	2026-10-14T14:06:55	docs(ui): replace magic number with constant
