@@ -1,1 +1,1 @@
-058418	2026-10-14T21:44:00	ci(store): add regression test for parser
+058419	2026-10-14T21:58:55	chore(store): fix incorrect default
