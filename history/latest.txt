@@ -1,1 +1,1 @@
-058351	2026-10-14T10:56:54	ci(cli): normalise unicode input
+058352	2026-10-14T11:08:49	chore(api): add structured log fields
