@@ -1,1 +1,1 @@
-058354	2026-10-14T11:21:33	style(core): batch writes before flush
+058355	2026-10-14T11:27:05	feat(build): add structured log fields
