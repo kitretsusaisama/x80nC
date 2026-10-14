@@ -1,1 +1,1 @@
-058366	2026-10-14T13:13:30	refactor(runtime): surface parse errors early
+058367	2026-10-14T13:27:38	style(runtime): fix race in init order

@@ -1,0 +1,3 @@
+2026-10-14T13:27:38 style(runtime)
+style(runtime): fix race in init order
+synthetic commit 58367/60000
