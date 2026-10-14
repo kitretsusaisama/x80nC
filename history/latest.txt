@@ -1,1 +1,1 @@
-058358	2026-10-14T12:05:51	refactor(cli): stabilise ordering of results
+058359	2026-10-14T12:09:54	ci(runtime): reduce allocation in hot loop
