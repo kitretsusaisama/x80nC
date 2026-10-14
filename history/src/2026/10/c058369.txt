@@ -1,0 +1,3 @@
+2026-10-14T13:42:07 feat(store)
+feat(store): bound queue growth
+synthetic commit 58369/60000
