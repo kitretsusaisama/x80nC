@@ -1,1 +1,1 @@
-058417	2026-10-14T21:43:15	style(store): extract shared serializer
+058418	2026-10-14T21:44:00	ci(store): add regression test for parser
