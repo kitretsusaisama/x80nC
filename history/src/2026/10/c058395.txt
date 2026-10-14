@@ -1,0 +1,3 @@
+2026-10-14T18:14:10 fix(runtime)
+fix(runtime): replace magic number with constant
+synthetic commit 58395/60000
