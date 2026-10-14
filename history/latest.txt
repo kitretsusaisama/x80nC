@@ -1,1 +1,1 @@
-058369	2026-10-14T13:42:07	feat(store): bound queue growth
+058370	2026-10-14T13:55:02	ci(core): extract shared serializer
