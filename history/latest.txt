@@ -1,1 +1,1 @@
-058406	2026-10-14T19:59:43	ci(api): guard against empty payload
+058407	2026-10-14T20:00:28	refactor(runtime): add missing null check
