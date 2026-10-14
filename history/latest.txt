@@ -1,1 +1,1 @@
-058352	2026-10-14T11:08:49	chore(api): add structured log fields
+058353	2026-10-14T11:14:07	docs(docs): add retry backoff to client
