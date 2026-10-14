@@ -1,1 +1,1 @@
-058349	2026-10-14T10:33:39	chore(core): replace magic number with constant
+058350	2026-10-14T10:42:54	build(deps): batch writes before flush
