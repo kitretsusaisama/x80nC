@@ -1,1 +1,1 @@
-058391	2026-10-14T17:47:51	style(api): fix race in init order
+058392	2026-10-14T17:56:39	docs(config): collapse duplicate helpers
