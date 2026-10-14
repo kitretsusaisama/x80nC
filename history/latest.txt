@@ -1,1 +1,1 @@
-058346	2026-10-14T10:10:53	feat(cli): batch writes before flush
+058347	2026-10-14T10:14:18	perf(cli): make shutdown idempotent
