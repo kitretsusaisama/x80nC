@@ -1,1 +1,1 @@
-058373	2026-10-14T14:27:04	build(core): fix race in init order
+058374	2026-10-14T14:34:01	fix(docs): fix incorrect default
