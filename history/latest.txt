@@ -1,1 +1,1 @@
-058375	2026-10-14T14:49:00	feat(build): shorten critical section
+058376	2026-10-14T15:02:26	perf(api): add guard for stale cursor
