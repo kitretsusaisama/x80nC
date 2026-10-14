@@ -1,1 +1,1 @@
-058363	2026-10-14T12:26:45	style(build): add regression test for parser
+058364	2026-10-14T12:44:23	style(runtime): add missing null check
