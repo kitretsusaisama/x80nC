@@ -1,1 +1,1 @@
-058392	2026-10-14T17:56:39	docs(config): collapse duplicate helpers
+058393	2026-10-14T18:04:44	feat(api): add structured log fields
