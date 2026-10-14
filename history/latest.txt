@@ -1,1 +1,1 @@
-058397	2026-10-14T18:40:29	ci(api): clean up unused imports
+058398	2026-10-14T18:57:55	perf(core): add missing null check
