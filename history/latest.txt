@@ -1,1 +1,1 @@
-058348	2026-10-14T10:31:09	refactor(store): stabilise ordering of results
+058349	2026-10-14T10:33:39	chore(core): replace magic number with constant
