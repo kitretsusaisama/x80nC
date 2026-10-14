@@ -1,1 +1,1 @@
-058395	2026-10-14T18:14:10	fix(runtime): replace magic number with constant
+058396	2026-10-14T18:26:07	build(config): collapse duplicate helpers
