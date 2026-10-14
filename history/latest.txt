@@ -1,1 +1,1 @@
-058350	2026-10-14T10:42:54	build(deps): batch writes before flush
+058351	2026-10-14T10:56:54	ci(cli): normalise unicode input
