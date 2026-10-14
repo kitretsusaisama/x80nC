@@ -1,1 +1,1 @@
-058385	2026-10-14T16:38:12	refactor(cli): tighten input validation
+058386	2026-10-14T16:52:03	refactor(runtime): add structured log fields
