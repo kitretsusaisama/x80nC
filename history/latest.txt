@@ -1,1 +1,1 @@
-058380	2026-10-14T15:52:00	chore(store): add bench for sort path
+058381	2026-10-14T16:04:59	refactor(ui): reduce allocation in hot loop
