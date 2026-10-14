@@ -1,1 +1,1 @@
-058402	2026-10-14T19:22:50	build(runtime): collapse duplicate helpers
+058403	2026-10-14T19:33:04	docs(runtime): add timeout to outbound call
