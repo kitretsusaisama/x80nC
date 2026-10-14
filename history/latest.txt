@@ -1,1 +1,1 @@
-058381	2026-10-14T16:04:59	refactor(ui): reduce allocation in hot loop
+058382	2026-10-14T16:18:20	test(runtime): pin dependency range
