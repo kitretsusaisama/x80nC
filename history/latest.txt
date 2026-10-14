@@ -1,1 +1,1 @@
-058378	2026-10-14T15:30:14	fix(docs): add guard for stale cursor
+058379	2026-10-14T15:38:28	build(store): add missing null check
