@@ -1,1 +1,1 @@
-058387	2026-10-14T17:07:00	chore(api): pin dependency range
+058388	2026-10-14T17:23:31	style(build): add regression test for parser
