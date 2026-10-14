@@ -1,1 +1,1 @@
-058359	2026-10-14T12:09:54	ci(runtime): reduce allocation in hot loop
+058360	2026-10-14T12:10:39	build(store): fix incorrect default
