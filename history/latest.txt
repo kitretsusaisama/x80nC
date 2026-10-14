@@ -1,1 +1,1 @@
-058388	2026-10-14T17:23:31	style(build): add regression test for parser
+058389	2026-10-14T17:36:51	perf(cli): add integration fixture
