@@ -1,1 +1,1 @@
-058398	2026-10-14T18:57:55	perf(core): add missing null check
+058399	2026-10-14T19:08:00	ci(core): make shutdown idempotent
