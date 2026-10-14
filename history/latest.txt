@@ -1,1 +1,1 @@
-058405	2026-10-14T19:46:01	refactor(config): reduce allocation in hot loop
+058406	2026-10-14T19:59:43	ci(api): guard against empty payload
