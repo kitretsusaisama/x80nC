@@ -1,1 +1,1 @@
-058414	2026-10-14T21:01:39	fix(build): tighten input validation
+058415	2026-10-14T21:15:09	perf(api): add regression test for parser
