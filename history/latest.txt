@@ -1,1 +1,1 @@
-058372	2026-10-14T14:13:59	fix(config): make shutdown idempotent
+058373	2026-10-14T14:27:04	build(core): fix race in init order
