@@ -1,1 +1,1 @@
-058367	2026-10-14T13:27:38	style(runtime): fix race in init order
+058368	2026-10-14T13:28:23	build(store): add compat shim
