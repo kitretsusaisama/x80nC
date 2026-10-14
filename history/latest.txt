@@ -1,1 +1,1 @@
-058416	2026-10-14T21:28:08	docs(store): fix off-by-one in pagination
+058417	2026-10-14T21:43:15	style(store): extract shared serializer
