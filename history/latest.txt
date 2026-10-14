@@ -1,1 +1,1 @@
-058377	2026-10-14T15:15:25	perf(docs): add integration fixture
+058378	2026-10-14T15:30:14	fix(docs): add guard for stale cursor
