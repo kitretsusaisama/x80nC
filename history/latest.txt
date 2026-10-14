@@ -1,1 +1,1 @@
-058371	2026-10-14T14:06:55	docs(ui): replace magic number with constant
+058372	2026-10-14T14:13:59	fix(config): make shutdown idempotent
