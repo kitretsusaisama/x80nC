@@ -1,1 +1,1 @@
-058382	2026-10-14T16:18:20	test(runtime): pin dependency range
+058383	2026-10-14T16:27:50	refactor(core): surface parse errors early
