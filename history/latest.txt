@@ -1,1 +1,1 @@
-058379	2026-10-14T15:38:28	build(store): add missing null check
+058380	2026-10-14T15:52:00	chore(store): add bench for sort path
