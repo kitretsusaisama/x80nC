@@ -1,0 +1,3 @@
+2026-10-14T19:46:01 refactor(config)
+refactor(config): reduce allocation in hot loop
+synthetic commit 58405/60000

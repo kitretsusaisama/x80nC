@@ -1,1 +1,1 @@
-058404	2026-10-14T19:36:21	chore(core): fix incorrect default
+058405	2026-10-14T19:46:01	refactor(config): reduce allocation in hot loop
