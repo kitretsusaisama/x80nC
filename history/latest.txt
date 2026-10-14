@@ -1,1 +1,1 @@
-058407	2026-10-14T20:00:28	refactor(runtime): add missing null check
+058408	2026-10-14T20:15:04	feat(config): document error codes
