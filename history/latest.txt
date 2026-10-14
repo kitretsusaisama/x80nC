@@ -1,1 +1,1 @@
-058347	2026-10-14T10:14:18	perf(cli): make shutdown idempotent
+058348	2026-10-14T10:31:09	refactor(store): stabilise ordering of results
