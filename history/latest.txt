@@ -1,1 +1,1 @@
-058422	2026-10-15T15:45:40	test(core): add schema version field
+058423	2026-10-15T16:14:48	perf(runtime): add schema version field
