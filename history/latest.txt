@@ -1,1 +1,1 @@
-058424	2026-10-15T17:03:16	chore(core): normalise unicode input
+058425	2026-10-15T18:51:17	fix(api): fix race in init order
