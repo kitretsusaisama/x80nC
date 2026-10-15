@@ -1,1 +1,1 @@
-058423	2026-10-15T16:14:48	perf(runtime): add schema version field
+058424	2026-10-15T17:03:16	chore(core): normalise unicode input
