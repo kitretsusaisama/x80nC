@@ -1,0 +1,3 @@
+2026-10-16T14:01:29 docs(store)
+docs(store): add missing null check
+synthetic commit 58435/60000

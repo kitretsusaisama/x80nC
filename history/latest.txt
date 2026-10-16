@@ -1,1 +1,1 @@
-058434	2026-10-16T13:44:19	ci(core): add guard for stale cursor
+058435	2026-10-16T14:01:29	docs(store): add missing null check
