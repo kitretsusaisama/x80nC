@@ -1,1 +1,1 @@
-058447	2026-10-16T18:19:01	build(cli): add compat shim
+058448	2026-10-16T18:45:26	ci(build): collapse duplicate helpers
