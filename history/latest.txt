@@ -1,1 +1,1 @@
-058430	2026-10-16T12:43:12	style(deps): tighten input validation
+058431	2026-10-16T13:07:31	perf(ui): extract shared serializer
