@@ -1,1 +1,1 @@
-058435	2026-10-16T14:01:29	docs(store): add missing null check
+058436	2026-10-16T14:05:17	perf(docs): add schema version field
