@@ -1,1 +1,1 @@
-058426	2026-10-16T11:24:33	refactor(deps): replace magic number with constant
+058427	2026-10-16T11:29:48	perf(runtime): split loader from parser
