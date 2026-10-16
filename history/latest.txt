@@ -1,1 +1,1 @@
-058442	2026-10-16T16:22:24	fix(store): fix race in init order
+058443	2026-10-16T16:37:50	ci(ui): reduce allocation in hot loop
