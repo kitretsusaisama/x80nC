@@ -1,1 +1,1 @@
-058427	2026-10-16T11:29:48	perf(runtime): split loader from parser
+058428	2026-10-16T11:52:03	refactor(ui): drop deprecated option alias
