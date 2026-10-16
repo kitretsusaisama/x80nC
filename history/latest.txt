@@ -1,1 +1,1 @@
-058438	2026-10-16T15:11:56	chore(config): align naming with spec
+058439	2026-10-16T15:22:45	ci(runtime): make shutdown idempotent
