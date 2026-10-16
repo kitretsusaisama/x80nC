@@ -1,1 +1,1 @@
-058436	2026-10-16T14:05:17	perf(docs): add schema version field
+058437	2026-10-16T14:44:54	fix(config): simplify state machine
