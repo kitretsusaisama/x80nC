@@ -1,1 +1,1 @@
-058425	2026-10-15T18:51:17	fix(api): fix race in init order
+058426	2026-10-16T11:24:33	refactor(deps): replace magic number with constant
