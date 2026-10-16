@@ -1,1 +1,1 @@
-058433	2026-10-16T13:33:38	feat(ui): clean up unused imports
+058434	2026-10-16T13:44:19	ci(core): add guard for stale cursor
