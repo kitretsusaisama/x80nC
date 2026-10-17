@@ -1,1 +1,1 @@
-058450	2026-10-17T11:00:36	refactor(config): tighten input validation
+058451	2026-10-17T11:54:05	test(build): pin dependency range
