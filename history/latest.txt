@@ -1,1 +1,1 @@
-058452	2026-10-17T13:32:02	build(runtime): extract shared serializer
+058453	2026-10-17T15:14:03	refactor(ui): replace magic number with constant
