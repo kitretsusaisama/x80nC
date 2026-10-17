@@ -1,1 +1,1 @@
-058449	2026-10-16T19:09:46	chore(deps): pin dependency range
+058450	2026-10-17T11:00:36	refactor(config): tighten input validation
