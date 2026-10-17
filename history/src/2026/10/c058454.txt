@@ -1,0 +1,3 @@
+2026-10-17T16:11:53 perf(runtime)
+perf(runtime): cache resolved config
+synthetic commit 58454/60000
