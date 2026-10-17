@@ -1,1 +1,1 @@
-058454	2026-10-17T16:11:53	perf(runtime): cache resolved config
+058455	2026-10-17T18:06:31	feat(runtime): tighten input validation
