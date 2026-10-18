@@ -1,1 +1,1 @@
-058475	2026-10-18T13:22:12	docs(build): pin dependency range
+058476	2026-10-18T13:34:22	fix(runtime): document error codes
