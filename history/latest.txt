@@ -1,1 +1,1 @@
-058528	2026-10-18T19:57:21	refactor(store): guard against empty payload
+058529	2026-10-18T20:11:57	build(runtime): add schema version field
