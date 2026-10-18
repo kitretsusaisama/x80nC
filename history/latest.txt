@@ -1,1 +1,1 @@
-058459	2026-10-18T11:03:30	feat(ui): make shutdown idempotent
+058460	2026-10-18T11:17:38	test(ui): document migration steps
