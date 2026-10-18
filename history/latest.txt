@@ -1,1 +1,1 @@
-058530	2026-10-18T20:26:39	feat(config): avoid double close
+058531	2026-10-18T20:33:51	fix(api): add schema version field
