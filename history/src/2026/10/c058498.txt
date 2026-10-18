@@ -1,0 +1,3 @@
+2026-10-18T15:59:42 refactor(api)
+refactor(api): make shutdown idempotent
+synthetic commit 58498/60000
