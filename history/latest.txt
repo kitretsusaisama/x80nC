@@ -1,1 +1,1 @@
-058518	2026-10-18T18:50:09	refactor(build): collapse duplicate helpers
+058519	2026-10-18T18:57:20	docs(runtime): move constants to module

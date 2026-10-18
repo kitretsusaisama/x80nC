@@ -1,0 +1,3 @@
+2026-10-18T18:57:20 docs(runtime)
+docs(runtime): move constants to module
+synthetic commit 58519/60000
