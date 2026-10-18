@@ -1,1 +1,1 @@
-058514	2026-10-18T18:02:41	chore(deps): document error codes
+058515	2026-10-18T18:15:12	build(runtime): verify checksum before write
