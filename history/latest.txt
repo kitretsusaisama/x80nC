@@ -1,1 +1,1 @@
-058457	2026-10-18T10:42:21	style(api): add compat shim
+058458	2026-10-18T10:49:57	build(store): add timeout to outbound call
