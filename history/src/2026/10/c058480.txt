@@ -1,0 +1,3 @@
+2026-10-18T13:53:24 style(store)
+style(store): add regression test for parser
+synthetic commit 58480/60000
