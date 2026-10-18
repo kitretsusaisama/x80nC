@@ -1,1 +1,1 @@
-058503	2026-10-18T16:40:59	feat(config): fix incorrect default
+058504	2026-10-18T16:45:27	refactor(docs): fix off-by-one in pagination
