@@ -1,1 +1,1 @@
-058460	2026-10-18T11:17:38	test(ui): document migration steps
+058461	2026-10-18T11:24:53	refactor(ui): pin dependency range
