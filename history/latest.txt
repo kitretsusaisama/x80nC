@@ -1,1 +1,1 @@
-058495	2026-10-18T15:34:14	chore(runtime): add bench for sort path
+058496	2026-10-18T15:48:16	chore(deps): batch writes before flush
