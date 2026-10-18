@@ -1,1 +1,1 @@
-058511	2026-10-18T17:40:34	perf(runtime): bound queue growth
+058512	2026-10-18T17:55:32	style(cli): cache resolved config
