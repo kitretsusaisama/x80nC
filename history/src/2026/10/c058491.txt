@@ -1,0 +1,3 @@
+2026-10-18T15:03:06 fix(store)
+fix(store): drop deprecated option alias
+synthetic commit 58491/60000

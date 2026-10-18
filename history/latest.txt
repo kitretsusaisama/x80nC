@@ -1,1 +1,1 @@
-058490	2026-10-18T14:54:10	test(docs): stabilise ordering of results
+058491	2026-10-18T15:03:06	fix(store): drop deprecated option alias
