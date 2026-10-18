@@ -1,1 +1,1 @@
-058498	2026-10-18T15:59:42	refactor(api): make shutdown idempotent
+058499	2026-10-18T16:07:02	perf(build): add compat shim
