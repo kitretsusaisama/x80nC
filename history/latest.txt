@@ -1,1 +1,1 @@
-058462	2026-10-18T11:35:55	style(build): collapse duplicate helpers
+058463	2026-10-18T11:36:41	ci(docs): guard against empty payload

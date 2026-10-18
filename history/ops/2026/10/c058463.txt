@@ -1,0 +1,3 @@
+2026-10-18T11:36:41 ci(docs)
+ci(docs): guard against empty payload
+synthetic commit 58463/60000
