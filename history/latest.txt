@@ -1,1 +1,1 @@
-058502	2026-10-18T16:29:50	test(deps): add structured log fields
+058503	2026-10-18T16:40:59	feat(config): fix incorrect default
