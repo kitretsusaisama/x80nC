@@ -1,1 +1,1 @@
-058532	2026-10-18T20:39:31	ci(runtime): add schema version field
+058533	2026-10-18T20:50:08	perf(build): add missing null check
