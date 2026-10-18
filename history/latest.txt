@@ -1,1 +1,1 @@
-058463	2026-10-18T11:36:41	ci(docs): guard against empty payload
+058464	2026-10-18T11:37:56	style(docs): remove dead branch
