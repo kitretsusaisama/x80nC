@@ -1,1 +1,1 @@
-058531	2026-10-18T20:33:51	fix(api): add schema version field
+058532	2026-10-18T20:39:31	ci(runtime): add schema version field
