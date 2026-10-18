@@ -1,1 +1,1 @@
-058501	2026-10-18T16:16:34	chore(cli): stabilise ordering of results
+058502	2026-10-18T16:29:50	test(deps): add structured log fields
