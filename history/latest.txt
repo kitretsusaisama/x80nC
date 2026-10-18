@@ -1,1 +1,1 @@
-058525	2026-10-18T19:34:39	ci(api): fix incorrect default
+058526	2026-10-18T19:41:24	build(docs): cache resolved config
