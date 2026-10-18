@@ -1,1 +1,1 @@
-058509	2026-10-18T17:31:51	feat(cli): simplify state machine
+058510	2026-10-18T17:34:03	ci(build): split loader from parser
