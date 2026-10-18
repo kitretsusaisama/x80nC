@@ -1,1 +1,1 @@
-058516	2026-10-18T18:26:59	chore(store): fix race in init order
+058517	2026-10-18T18:41:43	test(build): add retry backoff to client
