@@ -1,1 +1,1 @@
-058480	2026-10-18T13:53:24	style(store): add regression test for parser
+058481	2026-10-18T13:59:29	fix(cli): add missing null check
