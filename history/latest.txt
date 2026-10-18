@@ -1,1 +1,1 @@
-058469	2026-10-18T12:15:39	docs(cli): reduce allocation in hot loop
+058470	2026-10-18T12:26:14	chore(deps): harden path normalisation
