@@ -1,1 +1,1 @@
-058529	2026-10-18T20:11:57	build(runtime): add schema version field
+058530	2026-10-18T20:26:39	feat(config): avoid double close
