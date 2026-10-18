@@ -1,1 +1,1 @@
-058496	2026-10-18T15:48:16	chore(deps): batch writes before flush
+058497	2026-10-18T15:49:58	ci(cli): replace magic number with constant
