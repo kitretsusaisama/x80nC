@@ -1,1 +1,1 @@
-058520	2026-10-18T18:58:39	perf(deps): tighten input validation
+058521	2026-10-18T19:08:45	chore(core): shorten critical section
