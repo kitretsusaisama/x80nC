@@ -1,1 +1,1 @@
-058483	2026-10-18T14:05:00	test(store): document error codes
+058484	2026-10-18T14:14:33	test(api): add retry backoff to client
