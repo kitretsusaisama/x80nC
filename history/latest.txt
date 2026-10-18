@@ -1,1 +1,1 @@
-058505	2026-10-18T16:58:41	refactor(core): fix race in init order
+058506	2026-10-18T17:02:29	perf(config): add compat shim
