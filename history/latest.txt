@@ -1,1 +1,1 @@
-058467	2026-10-18T11:59:20	docs(build): batch writes before flush
+058468	2026-10-18T12:12:06	test(store): replace magic number with constant
