@@ -1,1 +1,1 @@
-058481	2026-10-18T13:59:29	fix(cli): add missing null check
+058482	2026-10-18T14:01:43	style(config): add timeout to outbound call
