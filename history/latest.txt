@@ -1,1 +1,1 @@
-058476	2026-10-18T13:34:22	fix(runtime): document error codes
+058477	2026-10-18T13:36:46	build(deps): bound queue growth
