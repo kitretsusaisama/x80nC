@@ -1,1 +1,1 @@
-058486	2026-10-18T14:24:16	docs(runtime): move constants to module
+058487	2026-10-18T14:30:21	ci(store): add regression test for parser
