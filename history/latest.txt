@@ -1,1 +1,1 @@
-058465	2026-10-18T11:41:34	perf(cli): add timeout to outbound call
+058466	2026-10-18T11:51:19	feat(cli): fix race in init order
