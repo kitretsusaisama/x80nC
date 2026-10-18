@@ -1,1 +1,1 @@
-058478	2026-10-18T13:40:28	style(build): reduce allocation in hot loop
+058479	2026-10-18T13:41:23	ci(ui): add timeout to outbound call
