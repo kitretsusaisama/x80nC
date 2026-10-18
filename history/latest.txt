@@ -1,1 +1,1 @@
-058521	2026-10-18T19:08:45	chore(core): shorten critical section
+058522	2026-10-18T19:16:35	feat(build): add bench for sort path
