@@ -1,1 +1,1 @@
-058545	2026-10-19T16:46:54	refactor(ui): cache resolved config
+058546	2026-10-19T17:01:51	build(docs): guard against empty payload
