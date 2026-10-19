@@ -1,1 +1,1 @@
-058547	2026-10-19T18:14:43	style(cli): make shutdown idempotent
+058548	2026-10-19T19:19:44	test(core): cache resolved config
