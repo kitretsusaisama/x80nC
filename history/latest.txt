@@ -1,1 +1,1 @@
-058535	2026-10-19T09:46:36	refactor(store): add integration fixture
+058536	2026-10-19T10:38:51	refactor(ui): verify checksum before write
