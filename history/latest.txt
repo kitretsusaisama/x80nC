@@ -1,1 +1,1 @@
-058548	2026-10-19T19:19:44	test(core): cache resolved config
+058549	2026-10-19T20:33:02	build(config): harden path normalisation
