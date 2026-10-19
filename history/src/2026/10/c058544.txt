@@ -1,0 +1,3 @@
+2026-10-19T16:39:30 fix(config)
+fix(config): move constants to module
+synthetic commit 58544/60000

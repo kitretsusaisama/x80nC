@@ -1,1 +1,1 @@
-058543	2026-10-19T15:32:15	refactor(config): bound queue growth
+058544	2026-10-19T16:39:30	fix(config): move constants to module
