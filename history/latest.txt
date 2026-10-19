@@ -1,1 +1,1 @@
-058536	2026-10-19T10:38:51	refactor(ui): verify checksum before write
+058537	2026-10-19T12:04:35	chore(api): add timeout to outbound call
