@@ -1,1 +1,1 @@
-058551	2026-10-19T22:37:59	fix(deps): pin dependency range
+058552	2026-10-19T22:40:10	test(config): fix incorrect default
