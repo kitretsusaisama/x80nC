@@ -1,1 +1,1 @@
-058533	2026-10-18T20:50:08	perf(build): add missing null check
+058534	2026-10-19T09:04:16	perf(store): document migration steps
