@@ -1,1 +1,1 @@
-058561	2026-10-20T15:48:09	feat(runtime): extract shared serializer
+058562	2026-10-20T16:26:02	test(runtime): add structured log fields
