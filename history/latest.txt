@@ -1,1 +1,1 @@
-058553	2026-10-20T12:45:15	style(runtime): clean up unused imports
+058554	2026-10-20T13:17:50	fix(ui): fix race in init order
