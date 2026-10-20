@@ -1,1 +1,1 @@
-058564	2026-10-20T17:04:42	feat(config): tighten input validation
+058565	2026-10-20T17:44:35	build(runtime): replace magic number with constant
