@@ -1,1 +1,1 @@
-058569	2026-10-20T19:43:23	style(docs): add integration fixture
+058570	2026-10-20T20:06:35	ci(api): make shutdown idempotent
