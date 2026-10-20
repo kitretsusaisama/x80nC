@@ -1,1 +1,1 @@
-058558	2026-10-20T14:40:18	test(config): add missing null check
+058559	2026-10-20T15:08:48	ci(core): drop deprecated option alias
