@@ -1,1 +1,1 @@
-058554	2026-10-20T13:17:50	fix(ui): fix race in init order
+058555	2026-10-20T13:41:33	chore(docs): harden path normalisation
