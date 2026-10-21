@@ -1,1 +1,1 @@
-058575	2026-10-21T12:54:42	build(deps): tighten input validation
+058576	2026-10-21T16:02:27	refactor(runtime): document migration steps
