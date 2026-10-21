@@ -1,0 +1,3 @@
+2026-10-21T12:54:42 build(deps)
+build(deps): tighten input validation
+synthetic commit 58575/60000
