@@ -1,1 +1,1 @@
-058577	2026-10-21T18:18:43	style(store): add bench for sort path
+058578	2026-10-21T19:22:14	perf(cli): document migration steps
