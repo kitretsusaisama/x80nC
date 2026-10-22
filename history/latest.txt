@@ -1,1 +1,1 @@
-058583	2026-10-22T13:10:31	feat(store): move constants to module
+058584	2026-10-22T13:12:23	refactor(cli): drop deprecated option alias

@@ -1,0 +1,3 @@
+2026-10-22T13:12:23 refactor(cli)
+refactor(cli): drop deprecated option alias
+synthetic commit 58584/60000
