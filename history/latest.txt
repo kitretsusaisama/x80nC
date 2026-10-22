@@ -1,1 +1,1 @@
-058631	2026-10-22T21:14:48	test(config): harden path normalisation
+058632	2026-10-22T21:16:22	chore(ui): add missing null check
