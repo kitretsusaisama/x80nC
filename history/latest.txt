@@ -1,1 +1,1 @@
-058580	2026-10-22T12:49:47	fix(cli): fix incorrect default
+058581	2026-10-22T12:58:21	test(docs): add bench for sort path
