@@ -1,1 +1,1 @@
-058629	2026-10-22T20:39:24	style(docs): document error codes
+058630	2026-10-22T20:56:20	chore(runtime): reduce allocation in hot loop
