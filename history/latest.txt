@@ -1,1 +1,1 @@
-058632	2026-10-22T21:16:22	chore(ui): add missing null check
+058633	2026-10-22T21:18:00	feat(deps): align naming with spec
