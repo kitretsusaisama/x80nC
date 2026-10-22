@@ -1,1 +1,1 @@
-058610	2026-10-22T17:08:58	feat(deps): document migration steps
+058611	2026-10-22T17:24:23	style(deps): guard against empty payload
