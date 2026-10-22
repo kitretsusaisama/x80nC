@@ -1,1 +1,1 @@
-058625	2026-10-22T19:51:30	docs(cli): stabilise ordering of results
+058626	2026-10-22T19:58:44	fix(ui): add schema version field
