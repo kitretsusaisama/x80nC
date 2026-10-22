@@ -1,0 +1,3 @@
+2026-10-22T16:54:45 fix(build)
+fix(build): add missing null check
+synthetic commit 58609/60000
