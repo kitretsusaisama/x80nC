@@ -1,1 +1,1 @@
-058609	2026-10-22T16:54:45	fix(build): add missing null check
+058610	2026-10-22T17:08:58	feat(deps): document migration steps
