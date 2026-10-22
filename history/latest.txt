@@ -1,1 +1,1 @@
-058590	2026-10-22T13:50:04	feat(config): add bench for sort path
+058591	2026-10-22T14:06:08	chore(build): add schema version field
