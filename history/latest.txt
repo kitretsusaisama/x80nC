@@ -1,1 +1,1 @@
-058622	2026-10-22T19:01:03	fix(core): surface parse errors early
+058623	2026-10-22T19:19:19	perf(cli): verify checksum before write
