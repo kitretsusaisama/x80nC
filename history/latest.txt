@@ -1,1 +1,1 @@
-058582	2026-10-22T12:59:18	test(api): simplify state machine
+058583	2026-10-22T13:10:31	feat(store): move constants to module
