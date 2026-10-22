@@ -1,1 +1,1 @@
-058587	2026-10-22T13:27:04	test(cli): add missing null check
+058588	2026-10-22T13:32:11	build(docs): fix incorrect default
