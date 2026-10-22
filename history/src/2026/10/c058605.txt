@@ -1,0 +1,3 @@
+2026-10-22T16:06:44 fix(cli)
+fix(cli): replace magic number with constant
+synthetic commit 58605/60000
