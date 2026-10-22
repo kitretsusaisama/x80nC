@@ -1,1 +1,1 @@
-058602	2026-10-22T15:38:51	build(api): document migration steps
+058603	2026-10-22T15:49:50	feat(api): add retry backoff to client
