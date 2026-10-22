@@ -1,1 +1,1 @@
-058578	2026-10-21T19:22:14	perf(cli): document migration steps
+058579	2026-10-22T12:31:36	feat(ui): add regression test for parser
