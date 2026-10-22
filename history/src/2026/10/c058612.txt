@@ -1,0 +1,3 @@
+2026-10-22T17:31:08 style(cli)
+style(cli): replace magic number with constant
+synthetic commit 58612/60000
