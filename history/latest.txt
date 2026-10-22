@@ -1,1 +1,1 @@
-058635	2026-10-22T21:43:59	feat(core): document error codes
+058636	2026-10-22T22:01:37	ci(store): add missing null check
