@@ -1,1 +1,1 @@
-058591	2026-10-22T14:06:08	chore(build): add schema version field
+058592	2026-10-22T14:08:49	test(docs): add guard for stale cursor
