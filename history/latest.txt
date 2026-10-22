@@ -1,1 +1,1 @@
-058579	2026-10-22T12:31:36	feat(ui): add regression test for parser
+058580	2026-10-22T12:49:47	fix(cli): fix incorrect default
