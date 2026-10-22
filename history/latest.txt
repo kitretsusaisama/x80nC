@@ -1,1 +1,1 @@
-058584	2026-10-22T13:12:23	refactor(cli): drop deprecated option alias
+058585	2026-10-22T13:15:28	docs(runtime): harden path normalisation
