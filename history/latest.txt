@@ -1,1 +1,1 @@
-058593	2026-10-22T14:20:10	ci(docs): bound queue growth
+058594	2026-10-22T14:24:44	feat(ui): fix race in init order
