@@ -1,1 +1,1 @@
-058606	2026-10-22T16:25:40	build(api): cache resolved config
+058607	2026-10-22T16:29:06	refactor(build): reduce allocation in hot loop

@@ -1,0 +1,3 @@
+2026-10-22T16:29:06 refactor(build)
+refactor(build): reduce allocation in hot loop
+synthetic commit 58607/60000
