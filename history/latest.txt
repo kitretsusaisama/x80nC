@@ -1,1 +1,1 @@
-058617	2026-10-22T18:09:24	feat(config): add guard for stale cursor
+058618	2026-10-22T18:27:15	build(runtime): surface parse errors early

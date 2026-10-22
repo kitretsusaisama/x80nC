@@ -1,0 +1,3 @@
+2026-10-22T18:27:15 build(runtime)
+build(runtime): surface parse errors early
+synthetic commit 58618/60000
