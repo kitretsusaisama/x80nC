@@ -1,1 +1,1 @@
-058646	2026-10-23T14:07:22	chore(cli): tighten input validation
+058647	2026-10-23T14:09:41	fix(deps): stabilise ordering of results
