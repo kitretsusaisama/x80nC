@@ -1,1 +1,1 @@
-058644	2026-10-23T13:37:46	style(core): add regression test for parser
+058645	2026-10-23T13:54:49	ci(deps): surface parse errors early
