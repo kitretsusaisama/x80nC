@@ -1,1 +1,1 @@
-058645	2026-10-23T13:54:49	ci(deps): surface parse errors early
+058646	2026-10-23T14:07:22	chore(cli): tighten input validation
