@@ -1,1 +1,1 @@
-058649	2026-10-23T14:58:36	docs(store): add structured log fields
+058650	2026-10-23T15:03:36	refactor(cli): replace magic number with constant
