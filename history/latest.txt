@@ -1,1 +1,1 @@
-058652	2026-10-23T15:33:23	ci(api): add structured log fields
+058653	2026-10-23T16:09:07	fix(store): batch writes before flush
