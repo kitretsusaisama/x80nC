@@ -1,1 +1,1 @@
-058660	2026-10-23T18:47:15	feat(docs): add schema version field
+058661	2026-10-23T19:11:01	style(ui): add retry backoff to client
