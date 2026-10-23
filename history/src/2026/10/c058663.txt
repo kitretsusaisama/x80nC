@@ -1,0 +1,3 @@
+2026-10-23T19:46:18 refactor(api)
+refactor(api): tighten input validation
+synthetic commit 58663/60000

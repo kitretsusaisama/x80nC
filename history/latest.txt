@@ -1,1 +1,1 @@
-058662	2026-10-23T19:17:02	build(cli): align naming with spec
+058663	2026-10-23T19:46:18	refactor(api): tighten input validation
