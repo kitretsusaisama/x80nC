@@ -1,1 +1,1 @@
-058654	2026-10-23T16:21:26	docs(config): add missing null check
+058655	2026-10-23T16:40:30	docs(cli): add structured log fields
