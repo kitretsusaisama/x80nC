@@ -1,1 +1,1 @@
-058659	2026-10-23T18:32:15	fix(api): fix race in init order
+058660	2026-10-23T18:47:15	feat(docs): add schema version field
