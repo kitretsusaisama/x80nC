@@ -1,1 +1,1 @@
-058639	2026-10-23T11:58:43	chore(api): align naming with spec
+058640	2026-10-23T12:07:54	build(build): replace magic number with constant
