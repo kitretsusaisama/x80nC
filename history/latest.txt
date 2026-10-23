@@ -1,1 +1,1 @@
-058640	2026-10-23T12:07:54	build(build): replace magic number with constant
+058641	2026-10-23T12:33:49	fix(build): normalise unicode input
