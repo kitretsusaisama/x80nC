@@ -1,1 +1,1 @@
-058650	2026-10-23T15:03:36	refactor(cli): replace magic number with constant
+058651	2026-10-23T15:10:35	build(deps): shorten critical section
