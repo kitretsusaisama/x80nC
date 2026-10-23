@@ -1,1 +1,1 @@
-058643	2026-10-23T13:19:01	test(ui): harden path normalisation
+058644	2026-10-23T13:37:46	style(core): add regression test for parser
