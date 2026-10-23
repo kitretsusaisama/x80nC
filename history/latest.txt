@@ -1,1 +1,1 @@
-058657	2026-10-23T17:41:22	perf(config): tighten input validation
+058658	2026-10-23T18:14:53	ci(docs): surface parse errors early
