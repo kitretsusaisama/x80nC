@@ -1,1 +1,1 @@
-058656	2026-10-23T17:15:40	fix(build): fix race in init order
+058657	2026-10-23T17:41:22	perf(config): tighten input validation
