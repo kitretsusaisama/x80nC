@@ -1,1 +1,1 @@
-058653	2026-10-23T16:09:07	fix(store): batch writes before flush
+058654	2026-10-23T16:21:26	docs(config): add missing null check
