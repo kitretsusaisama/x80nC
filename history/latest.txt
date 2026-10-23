@@ -1,1 +1,1 @@
-058637	2026-10-22T22:17:12	style(deps): pin dependency range
+058638	2026-10-23T11:37:00	build(config): normalise unicode input
