@@ -1,1 +1,1 @@
-058671	2026-10-24T14:31:56	chore(core): align naming with spec
+058672	2026-10-24T14:44:42	refactor(store): stabilise ordering of results
