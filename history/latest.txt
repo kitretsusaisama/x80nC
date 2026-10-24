@@ -1,1 +1,1 @@
-058683	2026-10-24T19:29:29	docs(cli): replace magic number with constant
+058684	2026-10-24T19:46:45	build(docs): add schema version field
