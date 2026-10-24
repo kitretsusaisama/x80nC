@@ -1,1 +1,1 @@
-058685	2026-10-24T19:54:16	refactor(deps): fix race in init order
+058686	2026-10-24T19:56:58	docs(config): add schema version field
