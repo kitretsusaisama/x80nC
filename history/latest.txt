@@ -1,1 +1,1 @@
-058682	2026-10-24T18:54:51	chore(runtime): add bench for sort path
+058683	2026-10-24T19:29:29	docs(cli): replace magic number with constant
