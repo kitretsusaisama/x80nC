@@ -1,0 +1,3 @@
+2026-10-24T16:13:23 perf(build)
+perf(build): tighten input validation
+synthetic commit 58677/60000
