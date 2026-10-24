@@ -1,1 +1,1 @@
-058668	2026-10-24T13:24:30	chore(core): reduce allocation in hot loop
+058669	2026-10-24T13:38:37	ci(store): surface parse errors early
