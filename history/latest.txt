@@ -1,1 +1,1 @@
-058686	2026-10-24T19:56:58	docs(config): add schema version field
+058687	2026-10-25T11:02:08	chore(ui): cache resolved config
