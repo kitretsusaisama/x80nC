@@ -1,1 +1,1 @@
-058691	2026-10-25T19:41:39	feat(runtime): extract shared serializer
+058692	2026-10-25T20:41:28	style(store): add schema version field
