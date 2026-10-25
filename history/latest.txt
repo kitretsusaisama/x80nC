@@ -1,1 +1,1 @@
-058690	2026-10-25T16:56:01	test(ui): add missing null check
+058691	2026-10-25T19:41:39	feat(runtime): extract shared serializer
