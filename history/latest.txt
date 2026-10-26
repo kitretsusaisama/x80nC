@@ -1,1 +1,1 @@
-058702	2026-10-26T14:07:51	feat(cli): cache resolved config
+058703	2026-10-26T14:37:08	style(config): avoid double close
