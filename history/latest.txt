@@ -1,1 +1,1 @@
-058704	2026-10-26T15:03:07	chore(runtime): simplify state machine
+058705	2026-10-26T15:49:55	build(build): surface parse errors early
