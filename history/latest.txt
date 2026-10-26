@@ -1,1 +1,1 @@
-058711	2026-10-26T18:55:47	refactor(core): fix race in init order
+058712	2026-10-26T19:29:40	perf(api): batch writes before flush
