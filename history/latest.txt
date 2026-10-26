@@ -1,1 +1,1 @@
-058705	2026-10-26T15:49:55	build(build): surface parse errors early
+058706	2026-10-26T16:02:28	perf(ui): add regression test for parser
