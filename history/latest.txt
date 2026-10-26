@@ -1,1 +1,1 @@
-058709	2026-10-26T17:52:46	fix(deps): bound queue growth
+058710	2026-10-26T18:43:50	feat(api): align naming with spec
