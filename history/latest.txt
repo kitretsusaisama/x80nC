@@ -1,1 +1,1 @@
-058718	2026-10-26T21:56:51	refactor(runtime): fix incorrect default
+058719	2026-10-26T22:12:31	fix(ui): drop deprecated option alias
