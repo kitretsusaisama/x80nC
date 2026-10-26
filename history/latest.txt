@@ -1,1 +1,1 @@
-058703	2026-10-26T14:37:08	style(config): avoid double close
+058704	2026-10-26T15:03:07	chore(runtime): simplify state machine
