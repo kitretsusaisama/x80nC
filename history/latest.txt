@@ -1,1 +1,1 @@
-058693	2026-10-26T09:51:59	feat(ui): move constants to module
+058694	2026-10-26T10:34:44	ci(build): batch writes before flush
