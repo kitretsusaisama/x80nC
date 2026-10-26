@@ -1,1 +1,1 @@
-058700	2026-10-26T13:52:41	refactor(api): avoid double close
+058701	2026-10-26T13:59:24	perf(runtime): guard against empty payload
