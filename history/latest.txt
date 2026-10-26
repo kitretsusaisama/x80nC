@@ -1,1 +1,1 @@
-058706	2026-10-26T16:02:28	perf(ui): add regression test for parser
+058707	2026-10-26T16:59:14	docs(config): fix off-by-one in pagination
