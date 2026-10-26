@@ -1,1 +1,1 @@
-058717	2026-10-26T21:12:46	docs(docs): cache resolved config
+058718	2026-10-26T21:56:51	refactor(runtime): fix incorrect default
