@@ -1,1 +1,1 @@
-058715	2026-10-26T20:38:18	refactor(core): reduce allocation in hot loop
+058716	2026-10-26T21:01:28	chore(docs): align naming with spec
