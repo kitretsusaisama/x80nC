@@ -1,1 +1,1 @@
-058694	2026-10-26T10:34:44	ci(build): batch writes before flush
+058695	2026-10-26T11:14:24	test(store): avoid double close
