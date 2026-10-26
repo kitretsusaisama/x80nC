@@ -1,1 +1,1 @@
-058714	2026-10-26T20:24:22	style(build): drop deprecated option alias
+058715	2026-10-26T20:38:18	refactor(core): reduce allocation in hot loop
