@@ -1,1 +1,1 @@
-058710	2026-10-26T18:43:50	feat(api): align naming with spec
+058711	2026-10-26T18:55:47	refactor(core): fix race in init order
