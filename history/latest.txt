@@ -1,1 +1,1 @@
-058701	2026-10-26T13:59:24	perf(runtime): guard against empty payload
+058702	2026-10-26T14:07:51	feat(cli): cache resolved config
