@@ -1,1 +1,1 @@
-058719	2026-10-26T22:12:31	fix(ui): drop deprecated option alias
+058720	2026-10-27T11:46:02	refactor(config): cache resolved config
