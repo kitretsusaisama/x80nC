@@ -1,1 +1,1 @@
-058723	2026-10-27T14:30:54	ci(cli): add guard for stale cursor
+058724	2026-10-27T15:55:53	refactor(config): add compat shim
