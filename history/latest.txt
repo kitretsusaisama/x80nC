@@ -1,1 +1,1 @@
-058722	2026-10-27T13:04:12	docs(ui): stabilise ordering of results
+058723	2026-10-27T14:30:54	ci(cli): add guard for stale cursor
