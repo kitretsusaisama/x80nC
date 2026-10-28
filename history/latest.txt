@@ -1,1 +1,1 @@
-058738	2026-10-28T14:12:04	ci(cli): stabilise ordering of results
+058739	2026-10-28T14:22:51	feat(docs): split loader from parser
