@@ -1,1 +1,1 @@
-058755	2026-10-28T16:39:06	style(docs): split loader from parser
+058756	2026-10-28T16:44:22	perf(cli): replace magic number with constant
