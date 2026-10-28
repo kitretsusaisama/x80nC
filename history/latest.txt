@@ -1,1 +1,1 @@
-058736	2026-10-28T13:49:09	style(build): extract shared serializer
+058737	2026-10-28T14:00:42	perf(docs): fix off-by-one in pagination

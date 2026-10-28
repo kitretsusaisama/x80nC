@@ -1,0 +1,3 @@
+2026-10-28T14:00:42 perf(docs)
+perf(docs): fix off-by-one in pagination
+synthetic commit 58737/60000
