@@ -1,1 +1,1 @@
-058743	2026-10-28T15:00:15	chore(store): add bench for sort path
+058744	2026-10-28T15:03:33	style(deps): extract shared serializer
