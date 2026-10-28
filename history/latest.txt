@@ -1,1 +1,1 @@
-058767	2026-10-28T18:16:12	ci(build): verify checksum before write
+058768	2026-10-28T18:31:03	refactor(deps): add compat shim
