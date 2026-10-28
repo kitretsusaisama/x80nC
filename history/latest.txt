@@ -1,1 +1,1 @@
-058734	2026-10-28T13:26:45	test(store): fix race in init order
+058735	2026-10-28T13:33:44	ci(ui): add schema version field
