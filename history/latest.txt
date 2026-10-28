@@ -1,1 +1,1 @@
-058764	2026-10-28T17:40:26	build(cli): normalise unicode input
+058765	2026-10-28T17:52:32	build(runtime): surface parse errors early
