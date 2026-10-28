@@ -1,1 +1,1 @@
-058751	2026-10-28T16:21:17	style(config): add compat shim
+058752	2026-10-28T16:28:43	perf(ui): fix race in init order
