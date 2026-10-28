@@ -1,1 +1,1 @@
-058725	2026-10-27T17:42:00	docs(cli): harden path normalisation
+058726	2026-10-28T12:21:29	refactor(deps): document error codes
