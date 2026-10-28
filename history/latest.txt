@@ -1,1 +1,1 @@
-058765	2026-10-28T17:52:32	build(runtime): surface parse errors early
+058766	2026-10-28T18:04:08	test(deps): fix race in init order
