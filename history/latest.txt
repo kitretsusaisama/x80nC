@@ -1,1 +1,1 @@
-058733	2026-10-28T13:16:13	test(config): tighten input validation
+058734	2026-10-28T13:26:45	test(store): fix race in init order
