@@ -1,1 +1,1 @@
-058760	2026-10-28T17:12:57	style(store): add integration fixture
+058761	2026-10-28T17:21:42	feat(config): add retry backoff to client
