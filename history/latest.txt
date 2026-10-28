@@ -1,1 +1,1 @@
-058731	2026-10-28T13:03:04	style(store): add schema version field
+058732	2026-10-28T13:07:24	refactor(core): surface parse errors early
