@@ -1,1 +1,1 @@
-058766	2026-10-28T18:04:08	test(deps): fix race in init order
+058767	2026-10-28T18:16:12	ci(build): verify checksum before write
