@@ -1,1 +1,1 @@
-058744	2026-10-28T15:03:33	style(deps): extract shared serializer
+058745	2026-10-28T15:14:36	style(config): reduce allocation in hot loop
