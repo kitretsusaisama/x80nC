@@ -1,1 +1,1 @@
-058762	2026-10-28T17:28:07	style(deps): add missing null check
+058763	2026-10-28T17:38:56	refactor(config): pin dependency range
