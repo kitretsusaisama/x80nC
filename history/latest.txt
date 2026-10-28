@@ -1,1 +1,1 @@
-058759	2026-10-28T17:00:39	ci(build): make shutdown idempotent
+058760	2026-10-28T17:12:57	style(store): add integration fixture
