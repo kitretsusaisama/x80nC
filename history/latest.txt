@@ -1,1 +1,1 @@
-058750	2026-10-28T16:07:06	refactor(core): fix off-by-one in pagination
+058751	2026-10-28T16:21:17	style(config): add compat shim
