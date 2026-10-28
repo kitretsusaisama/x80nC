@@ -1,0 +1,3 @@
+2026-10-28T16:49:11 chore(ui)
+chore(ui): reduce allocation in hot loop
+synthetic commit 58758/60000

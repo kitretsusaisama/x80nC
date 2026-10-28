@@ -1,1 +1,1 @@
-058757	2026-10-28T16:45:59	ci(runtime): move constants to module
+058758	2026-10-28T16:49:11	chore(ui): reduce allocation in hot loop
