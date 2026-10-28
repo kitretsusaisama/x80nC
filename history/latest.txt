@@ -1,1 +1,1 @@
-058728	2026-10-28T12:38:34	chore(cli): simplify state machine
+058729	2026-10-28T12:44:19	ci(build): collapse duplicate helpers
