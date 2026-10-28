@@ -1,1 +1,1 @@
-058763	2026-10-28T17:38:56	refactor(config): pin dependency range
+058764	2026-10-28T17:40:26	build(cli): normalise unicode input
