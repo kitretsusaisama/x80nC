@@ -1,1 +1,1 @@
-058756	2026-10-28T16:44:22	perf(cli): replace magic number with constant
+058757	2026-10-28T16:45:59	ci(runtime): move constants to module
