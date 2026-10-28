@@ -1,1 +1,1 @@
-058747	2026-10-28T15:29:51	fix(core): pin dependency range
+058748	2026-10-28T15:44:24	build(build): collapse duplicate helpers
