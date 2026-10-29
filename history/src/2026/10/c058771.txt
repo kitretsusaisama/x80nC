@@ -1,0 +1,3 @@
+2026-10-29T15:39:31 feat(api)
+feat(api): surface parse errors early
+synthetic commit 58771/60000

@@ -1,1 +1,1 @@
-058770	2026-10-29T13:34:12	chore(ui): cache resolved config
+058771	2026-10-29T15:39:31	feat(api): surface parse errors early
