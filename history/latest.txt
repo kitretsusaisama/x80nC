@@ -1,1 +1,1 @@
-058768	2026-10-28T18:31:03	refactor(deps): add compat shim
+058769	2026-10-29T10:03:06	perf(config): add integration fixture
