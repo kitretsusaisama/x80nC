@@ -1,1 +1,1 @@
-058773	2026-10-29T17:47:57	ci(config): extract shared serializer
+058774	2026-10-29T20:00:53	test(config): move constants to module
