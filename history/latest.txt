@@ -1,1 +1,1 @@
-058772	2026-10-29T16:18:39	feat(api): avoid double close
+058773	2026-10-29T17:47:57	ci(config): extract shared serializer
