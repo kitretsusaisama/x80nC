@@ -1,1 +1,1 @@
-058816	2026-10-30T16:40:49	feat(deps): simplify state machine
+058817	2026-10-30T16:49:40	build(runtime): extract shared serializer
