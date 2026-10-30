@@ -1,1 +1,1 @@
-058827	2026-10-30T17:44:53	fix(runtime): shorten critical section
+058828	2026-10-30T17:46:35	refactor(cli): add bench for sort path
