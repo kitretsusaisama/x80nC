@@ -1,1 +1,1 @@
-058828	2026-10-30T17:46:35	refactor(cli): add bench for sort path
+058829	2026-10-30T17:47:51	feat(config): replace magic number with constant
