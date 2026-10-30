@@ -1,1 +1,1 @@
-058824	2026-10-30T17:23:49	perf(config): add guard for stale cursor
+058825	2026-10-30T17:34:38	perf(api): fix off-by-one in pagination
