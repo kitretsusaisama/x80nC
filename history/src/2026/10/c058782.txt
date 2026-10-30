@@ -1,0 +1,3 @@
+2026-10-30T13:04:42 feat(api)
+feat(api): add missing null check
+synthetic commit 58782/60000

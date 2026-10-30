@@ -1,1 +1,1 @@
-058781	2026-10-30T13:01:50	style(runtime): add bench for sort path
+058782	2026-10-30T13:04:42	feat(api): add missing null check
