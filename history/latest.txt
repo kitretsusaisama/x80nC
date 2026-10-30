@@ -1,1 +1,1 @@
-058776	2026-10-30T12:26:37	style(ui): extract shared serializer
+058777	2026-10-30T12:35:41	perf(config): simplify state machine
