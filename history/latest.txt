@@ -1,1 +1,1 @@
-058807	2026-10-30T15:23:45	perf(store): normalise unicode input
+058808	2026-10-30T15:34:53	fix(cli): align naming with spec
