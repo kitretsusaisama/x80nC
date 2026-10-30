@@ -1,1 +1,1 @@
-058793	2026-10-30T13:59:00	ci(api): verify checksum before write
+058794	2026-10-30T14:09:42	docs(core): harden path normalisation
