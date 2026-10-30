@@ -1,1 +1,1 @@
-058786	2026-10-30T13:29:13	style(api): add schema version field
+058787	2026-10-30T13:31:41	feat(core): add structured log fields
