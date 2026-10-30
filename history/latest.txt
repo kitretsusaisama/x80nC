@@ -1,1 +1,1 @@
-058792	2026-10-30T13:57:40	chore(build): cache resolved config
+058793	2026-10-30T13:59:00	ci(api): verify checksum before write
