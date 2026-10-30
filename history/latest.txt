@@ -1,1 +1,1 @@
-058790	2026-10-30T13:51:53	perf(ui): add integration fixture
+058791	2026-10-30T13:56:44	refactor(deps): shorten critical section
