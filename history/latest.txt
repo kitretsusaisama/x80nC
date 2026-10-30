@@ -1,1 +1,1 @@
-058812	2026-10-30T16:13:59	perf(docs): shorten critical section
+058813	2026-10-30T16:15:22	chore(store): move constants to module
