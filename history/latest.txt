@@ -1,1 +1,1 @@
-058825	2026-10-30T17:34:38	perf(api): fix off-by-one in pagination
+058826	2026-10-30T17:37:28	docs(cli): surface parse errors early

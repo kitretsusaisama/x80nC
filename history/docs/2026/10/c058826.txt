@@ -1,0 +1,3 @@
+2026-10-30T17:37:28 docs(cli)
+docs(cli): surface parse errors early
+synthetic commit 58826/60000
