@@ -1,1 +1,1 @@
-058796	2026-10-30T14:19:12	chore(docs): align naming with spec
+058797	2026-10-30T14:28:25	perf(ui): drop deprecated option alias
