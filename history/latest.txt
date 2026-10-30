@@ -1,1 +1,1 @@
-058822	2026-10-30T17:15:19	docs(cli): surface parse errors early
+058823	2026-10-30T17:21:02	fix(deps): cache resolved config
