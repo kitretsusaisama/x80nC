@@ -1,1 +1,1 @@
-058801	2026-10-30T14:55:39	perf(store): cache resolved config
+058802	2026-10-30T15:01:56	build(docs): split loader from parser
