@@ -1,1 +1,1 @@
-058779	2026-10-30T12:54:28	docs(api): add structured log fields
+058780	2026-10-30T12:57:10	test(docs): add regression test for parser
