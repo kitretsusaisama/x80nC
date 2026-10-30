@@ -1,1 +1,1 @@
-058808	2026-10-30T15:34:53	fix(cli): align naming with spec
+058809	2026-10-30T15:45:47	feat(build): harden path normalisation
