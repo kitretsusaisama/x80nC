@@ -1,1 +1,1 @@
-058799	2026-10-30T14:46:42	test(deps): cache resolved config
+058800	2026-10-30T14:51:58	ci(api): tighten input validation
