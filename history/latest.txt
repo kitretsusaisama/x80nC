@@ -1,1 +1,1 @@
-058814	2026-10-30T16:23:33	fix(ui): add structured log fields
+058815	2026-10-30T16:29:54	chore(build): tighten input validation
