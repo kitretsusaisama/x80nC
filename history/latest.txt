@@ -1,1 +1,1 @@
-058788	2026-10-30T13:42:45	perf(api): document error codes
+058789	2026-10-30T13:46:22	chore(api): drop deprecated option alias
