@@ -1,1 +1,1 @@
-058777	2026-10-30T12:35:41	perf(config): simplify state machine
+058778	2026-10-30T12:43:58	refactor(cli): verify checksum before write
