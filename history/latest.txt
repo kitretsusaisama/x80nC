@@ -1,1 +1,1 @@
-058823	2026-10-30T17:21:02	fix(deps): cache resolved config
+058824	2026-10-30T17:23:49	perf(config): add guard for stale cursor
