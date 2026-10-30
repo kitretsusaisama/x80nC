@@ -1,1 +1,1 @@
-058819	2026-10-30T16:55:47	ci(cli): add missing null check
+058820	2026-10-30T16:59:28	docs(runtime): batch writes before flush
