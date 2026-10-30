@@ -1,1 +1,1 @@
-058805	2026-10-30T15:13:43	chore(ui): shorten critical section
+058806	2026-10-30T15:14:56	style(build): add retry backoff to client
