@@ -1,1 +1,1 @@
-058815	2026-10-30T16:29:54	chore(build): tighten input validation
+058816	2026-10-30T16:40:49	feat(deps): simplify state machine
