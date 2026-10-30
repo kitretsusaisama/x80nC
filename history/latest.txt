@@ -1,1 +1,1 @@
-058791	2026-10-30T13:56:44	refactor(deps): shorten critical section
+058792	2026-10-30T13:57:40	chore(build): cache resolved config
