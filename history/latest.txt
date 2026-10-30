@@ -1,1 +1,1 @@
-058794	2026-10-30T14:09:42	docs(core): harden path normalisation
+058795	2026-10-30T14:18:27	chore(config): avoid double close
