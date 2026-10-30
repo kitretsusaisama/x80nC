@@ -1,1 +1,1 @@
-058818	2026-10-30T16:51:22	refactor(docs): add integration fixture
+058819	2026-10-30T16:55:47	ci(cli): add missing null check
