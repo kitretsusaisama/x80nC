@@ -1,0 +1,3 @@
+2026-10-30T13:21:02 perf(cli)
+perf(cli): make shutdown idempotent
+synthetic commit 58784/60000
