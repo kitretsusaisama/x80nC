@@ -1,1 +1,1 @@
-058778	2026-10-30T12:43:58	refactor(cli): verify checksum before write
+058779	2026-10-30T12:54:28	docs(api): add structured log fields
