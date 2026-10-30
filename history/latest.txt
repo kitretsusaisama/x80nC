@@ -1,1 +1,1 @@
-058826	2026-10-30T17:37:28	docs(cli): surface parse errors early
+058827	2026-10-30T17:44:53	fix(runtime): shorten critical section
