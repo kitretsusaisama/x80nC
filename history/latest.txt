@@ -1,1 +1,1 @@
-058775	2026-10-30T12:17:13	refactor(store): harden path normalisation
+058776	2026-10-30T12:26:37	style(ui): extract shared serializer
