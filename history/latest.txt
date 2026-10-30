@@ -1,1 +1,1 @@
-058803	2026-10-30T15:03:55	perf(docs): align naming with spec
+058804	2026-10-30T15:06:37	chore(ui): add regression test for parser
