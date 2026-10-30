@@ -1,1 +1,1 @@
-058800	2026-10-30T14:51:58	ci(api): tighten input validation
+058801	2026-10-30T14:55:39	perf(store): cache resolved config
