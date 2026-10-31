@@ -1,1 +1,1 @@
-058830	2026-10-31T10:47:23	perf(deps): add integration fixture
+058831	2026-10-31T11:14:30	fix(api): pin dependency range
