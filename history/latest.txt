@@ -1,1 +1,1 @@
-058851	2026-11-01T13:50:05	build(cli): move constants to module
+058852	2026-11-01T13:58:54	style(store): move constants to module
