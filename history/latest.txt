@@ -1,1 +1,1 @@
-058839	2026-11-01T11:55:57	fix(store): reduce allocation in hot loop
+058840	2026-11-01T12:01:50	fix(api): surface parse errors early
