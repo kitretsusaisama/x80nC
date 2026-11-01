@@ -1,1 +1,1 @@
-058854	2026-11-01T14:24:38	refactor(core): tighten input validation
+058855	2026-11-01T14:43:52	style(docs): surface parse errors early
