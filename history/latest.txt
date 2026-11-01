@@ -1,1 +1,1 @@
-058857	2026-11-01T15:10:07	feat(config): guard against empty payload
+058858	2026-11-01T15:12:58	style(build): add regression test for parser
