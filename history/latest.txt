@@ -1,1 +1,1 @@
-058843	2026-11-01T12:36:39	build(api): make shutdown idempotent
+058844	2026-11-01T12:43:52	perf(config): add integration fixture
