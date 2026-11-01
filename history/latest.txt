@@ -1,1 +1,1 @@
-058848	2026-11-01T13:30:56	docs(runtime): fix race in init order
+058849	2026-11-01T13:41:30	perf(store): add missing null check
