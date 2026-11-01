@@ -1,1 +1,1 @@
-058835	2026-10-31T18:52:00	feat(deps): align naming with spec
+058836	2026-11-01T11:06:14	build(core): normalise unicode input
