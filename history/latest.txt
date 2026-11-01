@@ -1,1 +1,1 @@
-058866	2026-11-01T16:32:06	build(api): pin dependency range
+058867	2026-11-01T16:42:19	feat(build): fix off-by-one in pagination
