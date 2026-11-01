@@ -1,0 +1,3 @@
+2026-11-01T11:43:36 ci(build)
+ci(build): split loader from parser
+synthetic commit 58838/60000
