@@ -1,1 +1,1 @@
-058856	2026-11-01T14:53:36	ci(runtime): add regression test for parser
+058857	2026-11-01T15:10:07	feat(config): guard against empty payload
