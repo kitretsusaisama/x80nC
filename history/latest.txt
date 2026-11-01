@@ -1,1 +1,1 @@
-058877	2026-11-01T18:56:23	refactor(api): pin dependency range
+058878	2026-11-01T19:00:47	ci(cli): fix off-by-one in pagination
