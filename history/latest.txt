@@ -1,1 +1,1 @@
-058855	2026-11-01T14:43:52	style(docs): surface parse errors early
+058856	2026-11-01T14:53:36	ci(runtime): add regression test for parser
