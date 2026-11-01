@@ -1,1 +1,1 @@
-058867	2026-11-01T16:42:19	feat(build): fix off-by-one in pagination
+058868	2026-11-01T16:51:57	test(deps): document error codes
