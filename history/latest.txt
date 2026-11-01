@@ -1,1 +1,1 @@
-058865	2026-11-01T16:26:53	chore(config): avoid double close
+058866	2026-11-01T16:32:06	build(api): pin dependency range
