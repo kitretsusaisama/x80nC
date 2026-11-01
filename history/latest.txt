@@ -1,1 +1,1 @@
-058844	2026-11-01T12:43:52	perf(config): add integration fixture
+058845	2026-11-01T13:04:33	build(store): fix incorrect default
