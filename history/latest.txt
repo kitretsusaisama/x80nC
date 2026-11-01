@@ -1,1 +1,1 @@
-058862	2026-11-01T15:43:32	chore(deps): shorten critical section
+058863	2026-11-01T15:48:42	test(cli): add structured log fields
