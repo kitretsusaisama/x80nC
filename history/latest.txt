@@ -1,1 +1,1 @@
-058836	2026-11-01T11:06:14	build(core): normalise unicode input
+058837	2026-11-01T11:24:44	test(core): collapse duplicate helpers
