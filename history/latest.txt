@@ -1,1 +1,1 @@
-058860	2026-11-01T15:34:38	fix(deps): tighten input validation
+058861	2026-11-01T15:37:47	chore(ui): bound queue growth
