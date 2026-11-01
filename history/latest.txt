@@ -1,1 +1,1 @@
-058864	2026-11-01T16:07:20	docs(runtime): normalise unicode input
+058865	2026-11-01T16:26:53	chore(config): avoid double close
