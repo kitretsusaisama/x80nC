@@ -1,1 +1,1 @@
-058838	2026-11-01T11:43:36	ci(build): split loader from parser
+058839	2026-11-01T11:55:57	fix(store): reduce allocation in hot loop
