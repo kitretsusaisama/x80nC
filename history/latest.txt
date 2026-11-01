@@ -1,1 +1,1 @@
-058850	2026-11-01T13:45:31	style(api): pin dependency range
+058851	2026-11-01T13:50:05	build(cli): move constants to module
