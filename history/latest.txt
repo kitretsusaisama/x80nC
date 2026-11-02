@@ -1,1 +1,1 @@
-058883	2026-11-02T20:43:40	test(deps): reduce allocation in hot loop
+058884	2026-11-02T21:33:47	style(build): guard against empty payload
