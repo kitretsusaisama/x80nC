@@ -1,1 +1,1 @@
-058878	2026-11-01T19:00:47	ci(cli): fix off-by-one in pagination
+058879	2026-11-02T10:28:39	ci(ui): fix incorrect default
