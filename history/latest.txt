@@ -1,1 +1,1 @@
-058882	2026-11-02T19:34:26	chore(cli): shorten critical section
+058883	2026-11-02T20:43:40	test(deps): reduce allocation in hot loop
