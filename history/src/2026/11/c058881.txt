@@ -1,0 +1,3 @@
+2026-11-02T15:57:53 feat(ui)
+feat(ui): fix off-by-one in pagination
+synthetic commit 58881/60000
