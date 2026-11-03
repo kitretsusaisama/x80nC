@@ -1,1 +1,1 @@
-058929	2026-11-03T16:56:51	feat(cli): stabilise ordering of results
+058930	2026-11-03T17:07:33	feat(store): simplify state machine
