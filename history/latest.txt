@@ -1,1 +1,1 @@
-058916	2026-11-03T15:05:50	style(runtime): collapse duplicate helpers
+058917	2026-11-03T15:15:08	perf(core): add timeout to outbound call
