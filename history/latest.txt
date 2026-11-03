@@ -1,1 +1,1 @@
-058889	2026-11-03T11:28:01	ci(core): batch writes before flush
+058890	2026-11-03T11:43:07	ci(deps): add guard for stale cursor
