@@ -1,0 +1,3 @@
+2026-11-03T20:27:26 build(cli)
+build(cli): add structured log fields
+synthetic commit 58954/60000
