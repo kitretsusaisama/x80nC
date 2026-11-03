@@ -1,1 +1,1 @@
-058938	2026-11-03T18:27:51	fix(runtime): normalise unicode input
+058939	2026-11-03T18:34:18	perf(cli): batch writes before flush
