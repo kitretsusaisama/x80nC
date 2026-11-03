@@ -1,1 +1,1 @@
-058902	2026-11-03T13:16:34	perf(api): avoid double close
+058903	2026-11-03T13:24:10	refactor(cli): remove dead branch
