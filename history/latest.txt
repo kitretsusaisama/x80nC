@@ -1,1 +1,1 @@
-058941	2026-11-03T18:59:54	refactor(deps): add structured log fields
+058942	2026-11-03T19:07:19	docs(store): add retry backoff to client
