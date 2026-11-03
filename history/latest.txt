@@ -1,1 +1,1 @@
-058923	2026-11-03T16:10:00	build(runtime): replace magic number with constant
+058924	2026-11-03T16:26:02	build(api): add integration fixture
