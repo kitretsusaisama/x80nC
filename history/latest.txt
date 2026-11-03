@@ -1,1 +1,1 @@
-058914	2026-11-03T14:43:32	refactor(config): batch writes before flush
+058915	2026-11-03T14:52:41	docs(config): reduce allocation in hot loop
