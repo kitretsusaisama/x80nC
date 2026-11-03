@@ -1,1 +1,1 @@
-058895	2026-11-03T12:25:14	chore(api): add missing null check
+058896	2026-11-03T12:36:55	ci(docs): simplify state machine
