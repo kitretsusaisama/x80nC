@@ -1,1 +1,1 @@
-058940	2026-11-03T18:48:04	perf(api): document migration steps
+058941	2026-11-03T18:59:54	refactor(deps): add structured log fields
