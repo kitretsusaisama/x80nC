@@ -1,1 +1,1 @@
-058887	2026-11-03T11:08:13	style(docs): pin dependency range
+058888	2026-11-03T11:15:42	chore(ui): move constants to module
