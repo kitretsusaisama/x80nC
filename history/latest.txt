@@ -1,1 +1,1 @@
-058928	2026-11-03T16:44:29	refactor(store): harden path normalisation
+058929	2026-11-03T16:56:51	feat(cli): stabilise ordering of results
