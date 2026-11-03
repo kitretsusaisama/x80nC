@@ -1,1 +1,1 @@
-058897	2026-11-03T12:45:39	style(deps): align naming with spec
+058898	2026-11-03T12:49:52	perf(store): move constants to module
