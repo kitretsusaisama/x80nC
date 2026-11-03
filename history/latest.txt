@@ -1,1 +1,1 @@
-058899	2026-11-03T12:53:16	fix(build): stabilise ordering of results
+058900	2026-11-03T13:06:49	perf(config): add schema version field
