@@ -1,1 +1,1 @@
-058905	2026-11-03T13:28:53	test(store): simplify state machine
+058906	2026-11-03T13:30:34	perf(cli): add retry backoff to client
