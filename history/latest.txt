@@ -1,1 +1,1 @@
-058912	2026-11-03T14:27:56	chore(build): add retry backoff to client
+058913	2026-11-03T14:34:18	ci(cli): add regression test for parser
