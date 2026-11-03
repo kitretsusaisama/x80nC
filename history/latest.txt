@@ -1,1 +1,1 @@
-058943	2026-11-03T19:17:05	test(runtime): add compat shim
+058944	2026-11-03T19:24:03	test(runtime): add guard for stale cursor
