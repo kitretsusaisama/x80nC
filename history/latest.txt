@@ -1,1 +1,1 @@
-058888	2026-11-03T11:15:42	chore(ui): move constants to module
+058889	2026-11-03T11:28:01	ci(core): batch writes before flush
