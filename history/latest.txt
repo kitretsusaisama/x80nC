@@ -1,1 +1,1 @@
-058927	2026-11-03T16:42:32	ci(store): fix race in init order
+058928	2026-11-03T16:44:29	refactor(store): harden path normalisation
