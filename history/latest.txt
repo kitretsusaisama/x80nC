@@ -1,1 +1,1 @@
-058946	2026-11-03T19:34:23	test(deps): shorten critical section
+058947	2026-11-03T19:37:46	feat(docs): replace magic number with constant
