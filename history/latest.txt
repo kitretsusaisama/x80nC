@@ -1,1 +1,1 @@
-058904	2026-11-03T13:26:23	refactor(deps): document error codes
+058905	2026-11-03T13:28:53	test(store): simplify state machine
