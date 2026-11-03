@@ -1,0 +1,3 @@
+2026-11-03T20:07:42 test(api)
+test(api): add missing null check
+synthetic commit 58952/60000
