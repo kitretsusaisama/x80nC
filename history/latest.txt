@@ -1,1 +1,1 @@
-058955	2026-11-03T20:37:43	refactor(build): batch writes before flush
+058956	2026-11-03T20:50:38	fix(deps): add regression test for parser
