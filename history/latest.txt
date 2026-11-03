@@ -1,1 +1,1 @@
-058890	2026-11-03T11:43:07	ci(deps): add guard for stale cursor
+058891	2026-11-03T11:54:07	feat(deps): align naming with spec
