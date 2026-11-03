@@ -1,1 +1,1 @@
-058954	2026-11-03T20:27:26	build(cli): add structured log fields
+058955	2026-11-03T20:37:43	refactor(build): batch writes before flush
