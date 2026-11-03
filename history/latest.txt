@@ -1,1 +1,1 @@
-058917	2026-11-03T15:15:08	perf(core): add timeout to outbound call
+058918	2026-11-03T15:16:24	ci(deps): add compat shim
