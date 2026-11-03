@@ -1,1 +1,1 @@
-058918	2026-11-03T15:16:24	ci(deps): add compat shim
+058919	2026-11-03T15:32:18	perf(store): normalise unicode input
