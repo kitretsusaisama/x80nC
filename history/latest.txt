@@ -1,1 +1,1 @@
-058921	2026-11-03T15:48:31	fix(api): fix incorrect default
+058922	2026-11-03T15:59:22	build(core): add missing null check
