@@ -1,1 +1,1 @@
-058939	2026-11-03T18:34:18	perf(cli): batch writes before flush
+058940	2026-11-03T18:48:04	perf(api): document migration steps
