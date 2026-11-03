@@ -1,1 +1,1 @@
-058948	2026-11-03T19:50:52	fix(store): document migration steps
+058949	2026-11-03T19:58:04	build(ui): surface parse errors early
