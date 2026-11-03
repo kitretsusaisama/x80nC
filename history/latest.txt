@@ -1,1 +1,1 @@
-058919	2026-11-03T15:32:18	perf(store): normalise unicode input
+058920	2026-11-03T15:37:45	refactor(docs): avoid double close
