@@ -1,1 +1,1 @@
-058922	2026-11-03T15:59:22	build(core): add missing null check
+058923	2026-11-03T16:10:00	build(runtime): replace magic number with constant
