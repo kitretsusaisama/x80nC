@@ -1,1 +1,1 @@
-058909	2026-11-03T14:04:09	docs(docs): add guard for stale cursor
+058910	2026-11-03T14:11:40	docs(runtime): add regression test for parser
