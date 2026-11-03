@@ -1,1 +1,1 @@
-058930	2026-11-03T17:07:33	feat(store): simplify state machine
+058931	2026-11-03T17:17:48	feat(ui): normalise unicode input
