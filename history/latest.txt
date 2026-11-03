@@ -1,1 +1,1 @@
-058910	2026-11-03T14:11:40	docs(runtime): add regression test for parser
+058911	2026-11-03T14:17:12	style(ui): add missing null check
