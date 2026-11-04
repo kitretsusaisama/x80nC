@@ -1,1 +1,1 @@
-058982	2026-11-04T15:27:26	ci(ui): document migration steps
+058983	2026-11-04T15:32:48	chore(build): add retry backoff to client
