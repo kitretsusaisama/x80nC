@@ -1,1 +1,1 @@
-058980	2026-11-04T15:02:57	feat(deps): add compat shim
+058981	2026-11-04T15:15:09	feat(runtime): batch writes before flush
