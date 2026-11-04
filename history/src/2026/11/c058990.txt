@@ -1,0 +1,3 @@
+2026-11-04T16:23:44 fix(build)
+fix(build): move constants to module
+synthetic commit 58990/60000

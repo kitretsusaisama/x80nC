@@ -1,1 +1,1 @@
-058989	2026-11-04T16:08:08	refactor(core): fix incorrect default
+058990	2026-11-04T16:23:44	fix(build): move constants to module
