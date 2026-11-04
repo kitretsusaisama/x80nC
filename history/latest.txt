@@ -1,1 +1,1 @@
-058972	2026-11-04T13:58:56	chore(api): cache resolved config
+058973	2026-11-04T14:07:19	build(api): add regression test for parser
