@@ -1,1 +1,1 @@
-058964	2026-11-04T12:52:37	test(runtime): surface parse errors early
+058965	2026-11-04T12:57:47	feat(build): add regression test for parser
