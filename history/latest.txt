@@ -1,1 +1,1 @@
-059009	2026-11-04T19:03:28	fix(api): reduce allocation in hot loop
+059010	2026-11-04T19:11:55	ci(deps): batch writes before flush
