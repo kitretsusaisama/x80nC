@@ -1,1 +1,1 @@
-059017	2026-11-04T20:11:33	feat(runtime): add integration fixture
+059018	2026-11-04T20:23:18	refactor(cli): normalise unicode input
