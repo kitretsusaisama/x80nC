@@ -1,1 +1,1 @@
-059008	2026-11-04T19:02:32	feat(build): add missing null check
+059009	2026-11-04T19:03:28	fix(api): reduce allocation in hot loop
