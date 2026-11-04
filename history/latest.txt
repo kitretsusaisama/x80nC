@@ -1,1 +1,1 @@
-058992	2026-11-04T16:34:31	docs(core): harden path normalisation
+058993	2026-11-04T16:46:14	refactor(config): normalise unicode input
