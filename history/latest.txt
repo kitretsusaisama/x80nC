@@ -1,1 +1,1 @@
-059007	2026-11-04T18:54:32	docs(deps): make shutdown idempotent
+059008	2026-11-04T19:02:32	feat(build): add missing null check

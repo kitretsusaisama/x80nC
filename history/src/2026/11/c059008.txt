@@ -1,0 +1,3 @@
+2026-11-04T19:02:32 feat(build)
+feat(build): add missing null check
+synthetic commit 59008/60000
