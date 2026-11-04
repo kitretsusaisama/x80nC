@@ -1,1 +1,1 @@
-058997	2026-11-04T17:21:58	fix(config): harden path normalisation
+058998	2026-11-04T17:37:32	chore(deps): harden path normalisation
