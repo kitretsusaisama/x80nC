@@ -1,1 +1,1 @@
-059004	2026-11-04T18:29:28	perf(cli): clean up unused imports
+059005	2026-11-04T18:38:11	refactor(config): surface parse errors early
