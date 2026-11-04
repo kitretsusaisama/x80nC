@@ -1,1 +1,1 @@
-059014	2026-11-04T19:43:34	feat(build): document migration steps
+059015	2026-11-04T19:52:00	fix(build): add retry backoff to client
