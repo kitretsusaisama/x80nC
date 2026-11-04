@@ -1,1 +1,1 @@
-059000	2026-11-04T17:55:57	chore(build): simplify state machine
+059001	2026-11-04T18:04:04	ci(deps): extract shared serializer
