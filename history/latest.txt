@@ -1,1 +1,1 @@
-059018	2026-11-04T20:23:18	refactor(cli): normalise unicode input
+059019	2026-11-04T20:25:55	perf(ui): stabilise ordering of results
