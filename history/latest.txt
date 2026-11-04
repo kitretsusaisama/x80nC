@@ -1,1 +1,1 @@
-059015	2026-11-04T19:52:00	fix(build): add retry backoff to client
+059016	2026-11-04T20:00:21	chore(api): shorten critical section
