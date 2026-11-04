@@ -1,1 +1,1 @@
-058958	2026-11-04T11:52:56	ci(runtime): drop deprecated option alias
+058959	2026-11-04T12:03:59	docs(deps): reduce allocation in hot loop
