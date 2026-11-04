@@ -1,1 +1,1 @@
-058965	2026-11-04T12:57:47	feat(build): add regression test for parser
+058966	2026-11-04T13:11:54	test(core): add regression test for parser
