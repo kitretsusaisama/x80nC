@@ -1,1 +1,1 @@
-058988	2026-11-04T15:55:33	chore(api): stabilise ordering of results
+058989	2026-11-04T16:08:08	refactor(core): fix incorrect default
