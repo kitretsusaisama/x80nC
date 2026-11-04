@@ -1,1 +1,1 @@
-059006	2026-11-04T18:43:23	feat(docs): document migration steps
+059007	2026-11-04T18:54:32	docs(deps): make shutdown idempotent
