@@ -1,1 +1,1 @@
-058975	2026-11-04T14:29:21	fix(docs): add guard for stale cursor
+058976	2026-11-04T14:37:51	style(api): guard against empty payload
