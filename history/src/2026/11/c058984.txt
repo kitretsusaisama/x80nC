@@ -1,0 +1,3 @@
+2026-11-04T15:43:15 style(ui)
+style(ui): fix off-by-one in pagination
+synthetic commit 58984/60000

@@ -1,1 +1,1 @@
-058983	2026-11-04T15:32:48	chore(build): add retry backoff to client
+058984	2026-11-04T15:43:15	style(ui): fix off-by-one in pagination
