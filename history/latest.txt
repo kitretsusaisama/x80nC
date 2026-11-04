@@ -1,1 +1,1 @@
-058974	2026-11-04T14:17:29	feat(config): fix incorrect default
+058975	2026-11-04T14:29:21	fix(docs): add guard for stale cursor
