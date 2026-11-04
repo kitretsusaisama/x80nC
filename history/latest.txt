@@ -1,1 +1,1 @@
-059021	2026-11-04T20:43:47	style(deps): add missing null check
+059022	2026-11-04T20:55:09	style(core): batch writes before flush
