@@ -1,0 +1,3 @@
+2026-11-04T17:21:58 fix(config)
+fix(config): harden path normalisation
+synthetic commit 58997/60000

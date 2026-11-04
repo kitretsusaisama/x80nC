@@ -1,1 +1,1 @@
-058996	2026-11-04T17:10:23	test(core): extract shared serializer
+058997	2026-11-04T17:21:58	fix(config): harden path normalisation
