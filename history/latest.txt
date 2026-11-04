@@ -1,1 +1,1 @@
-058967	2026-11-04T13:23:48	docs(api): stabilise ordering of results
+058968	2026-11-04T13:33:25	chore(ui): reduce allocation in hot loop
