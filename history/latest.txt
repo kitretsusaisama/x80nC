@@ -1,1 +1,1 @@
-059002	2026-11-04T18:16:21	chore(config): make shutdown idempotent
+059003	2026-11-04T18:24:32	ci(config): bound queue growth
