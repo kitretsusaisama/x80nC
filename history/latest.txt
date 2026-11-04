@@ -1,1 +1,1 @@
-058979	2026-11-04T14:55:03	ci(deps): extract shared serializer
+058980	2026-11-04T15:02:57	feat(deps): add compat shim
