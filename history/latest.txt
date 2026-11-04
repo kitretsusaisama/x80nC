@@ -1,1 +1,1 @@
-058968	2026-11-04T13:33:25	chore(ui): reduce allocation in hot loop
+058969	2026-11-04T13:39:04	chore(cli): document migration steps
