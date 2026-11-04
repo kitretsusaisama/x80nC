@@ -1,1 +1,1 @@
-059019	2026-11-04T20:25:55	perf(ui): stabilise ordering of results
+059020	2026-11-04T20:32:04	refactor(store): add retry backoff to client
