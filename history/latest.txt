@@ -1,1 +1,1 @@
-058995	2026-11-04T17:05:15	build(docs): clean up unused imports
+058996	2026-11-04T17:10:23	test(core): extract shared serializer
