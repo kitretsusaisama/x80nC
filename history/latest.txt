@@ -1,1 +1,1 @@
-059012	2026-11-04T19:26:37	refactor(ui): replace magic number with constant
+059013	2026-11-04T19:39:22	build(docs): split loader from parser
