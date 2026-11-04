@@ -1,1 +1,1 @@
-058981	2026-11-04T15:15:09	feat(runtime): batch writes before flush
+058982	2026-11-04T15:27:26	ci(ui): document migration steps
