@@ -1,1 +1,1 @@
-058999	2026-11-04T17:43:00	docs(runtime): split loader from parser
+059000	2026-11-04T17:55:57	chore(build): simplify state machine
