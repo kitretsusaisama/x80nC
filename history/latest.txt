@@ -1,1 +1,1 @@
-058986	2026-11-04T15:51:05	refactor(core): guard against empty payload
+058987	2026-11-04T15:53:17	docs(store): document migration steps
