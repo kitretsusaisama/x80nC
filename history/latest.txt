@@ -1,1 +1,1 @@
-058977	2026-11-04T14:42:16	fix(build): add regression test for parser
+058978	2026-11-04T14:49:11	feat(docs): add compat shim
