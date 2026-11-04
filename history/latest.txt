@@ -1,1 +1,1 @@
-058957	2026-11-03T20:55:50	refactor(ui): align naming with spec
+058958	2026-11-04T11:52:56	ci(runtime): drop deprecated option alias
