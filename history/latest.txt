@@ -1,1 +1,1 @@
-059026	2026-11-04T21:27:48	fix(build): fix race in init order
+059027	2026-11-04T21:40:05	test(runtime): document error codes
