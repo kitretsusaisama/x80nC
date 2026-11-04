@@ -1,1 +1,1 @@
-059022	2026-11-04T20:55:09	style(core): batch writes before flush
+059023	2026-11-04T20:56:36	feat(runtime): simplify state machine
