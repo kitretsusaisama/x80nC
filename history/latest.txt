@@ -1,1 +1,1 @@
-059065	2026-11-05T18:54:05	test(deps): shorten critical section
+059066	2026-11-05T19:18:20	build(config): fix race in init order
