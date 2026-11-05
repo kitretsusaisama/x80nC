@@ -1,1 +1,1 @@
-059046	2026-11-05T13:28:32	fix(runtime): add missing null check
+059047	2026-11-05T13:34:37	refactor(store): fix incorrect default
