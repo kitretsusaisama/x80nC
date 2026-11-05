@@ -1,1 +1,1 @@
-059064	2026-11-05T18:18:25	build(cli): harden path normalisation
+059065	2026-11-05T18:54:05	test(deps): shorten critical section
