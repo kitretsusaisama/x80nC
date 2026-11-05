@@ -1,1 +1,1 @@
-059054	2026-11-05T15:29:10	refactor(build): add schema version field
+059055	2026-11-05T16:00:09	chore(store): add missing null check

@@ -1,0 +1,3 @@
+2026-11-05T16:00:09 chore(store)
+chore(store): add missing null check
+synthetic commit 59055/60000
