@@ -1,1 +1,1 @@
-059061	2026-11-05T17:23:37	perf(ui): fix race in init order
+059062	2026-11-05T17:43:05	test(cli): stabilise ordering of results
