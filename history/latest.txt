@@ -1,1 +1,1 @@
-059036	2026-11-05T10:27:51	test(core): stabilise ordering of results
+059037	2026-11-05T10:46:55	docs(store): move constants to module
