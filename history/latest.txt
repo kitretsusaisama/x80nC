@@ -1,1 +1,1 @@
-059045	2026-11-05T12:52:42	feat(deps): collapse duplicate helpers
+059046	2026-11-05T13:28:32	fix(runtime): add missing null check
