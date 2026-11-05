@@ -1,1 +1,1 @@
-059033	2026-11-05T09:38:29	perf(cli): add bench for sort path
+059034	2026-11-05T09:42:37	fix(store): remove dead branch
