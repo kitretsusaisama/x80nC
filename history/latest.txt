@@ -1,1 +1,1 @@
-059060	2026-11-05T17:01:22	fix(core): add integration fixture
+059061	2026-11-05T17:23:37	perf(ui): fix race in init order
