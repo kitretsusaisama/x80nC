@@ -1,1 +1,1 @@
-059059	2026-11-05T16:52:04	fix(runtime): normalise unicode input
+059060	2026-11-05T17:01:22	fix(core): add integration fixture
