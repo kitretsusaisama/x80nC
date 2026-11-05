@@ -1,0 +1,3 @@
+2026-11-05T18:18:25 build(cli)
+build(cli): harden path normalisation
+synthetic commit 59064/60000

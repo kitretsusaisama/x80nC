@@ -1,1 +1,1 @@
-059063	2026-11-05T17:50:56	chore(runtime): surface parse errors early
+059064	2026-11-05T18:18:25	build(cli): harden path normalisation
