@@ -1,1 +1,1 @@
-059042	2026-11-05T11:50:24	build(ui): clean up unused imports
+059043	2026-11-05T12:17:16	chore(store): tighten input validation
