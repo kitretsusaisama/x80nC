@@ -1,1 +1,1 @@
-059056	2026-11-05T16:23:53	ci(build): harden path normalisation
+059057	2026-11-05T16:28:51	refactor(deps): extract shared serializer
