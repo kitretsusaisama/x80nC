@@ -1,1 +1,1 @@
-059072	2026-11-06T13:53:21	fix(api): replace magic number with constant
+059073	2026-11-06T14:18:17	perf(runtime): add compat shim
