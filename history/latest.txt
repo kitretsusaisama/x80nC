@@ -1,1 +1,1 @@
-059086	2026-11-06T20:13:17	perf(deps): tighten input validation
+059087	2026-11-06T20:27:09	fix(store): add compat shim
