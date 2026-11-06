@@ -1,1 +1,1 @@
-059068	2026-11-06T11:09:24	docs(store): split loader from parser
+059069	2026-11-06T11:52:20	style(runtime): add guard for stale cursor
