@@ -1,1 +1,1 @@
-059075	2026-11-06T14:55:14	perf(deps): add schema version field
+059076	2026-11-06T15:45:28	docs(store): tighten input validation
