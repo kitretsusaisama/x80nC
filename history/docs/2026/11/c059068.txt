@@ -1,0 +1,3 @@
+2026-11-06T11:09:24 docs(store)
+docs(store): split loader from parser
+synthetic commit 59068/60000
