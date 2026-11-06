@@ -1,1 +1,1 @@
-059083	2026-11-06T19:19:54	build(store): add regression test for parser
+059084	2026-11-06T20:02:11	feat(build): drop deprecated option alias
