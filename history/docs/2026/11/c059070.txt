@@ -1,0 +1,3 @@
+2026-11-06T12:23:02 docs(config)
+docs(config): split loader from parser
+synthetic commit 59070/60000
