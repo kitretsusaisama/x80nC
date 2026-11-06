@@ -1,1 +1,1 @@
-059077	2026-11-06T16:30:19	style(cli): stabilise ordering of results
+059078	2026-11-06T16:40:05	refactor(ui): simplify state machine
