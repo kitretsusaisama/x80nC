@@ -1,0 +1,3 @@
+2026-11-06T18:25:14 refactor(deps)
+refactor(deps): batch writes before flush
+synthetic commit 59081/60000

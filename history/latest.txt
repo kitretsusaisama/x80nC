@@ -1,1 +1,1 @@
-059080	2026-11-06T17:40:19	test(store): extract shared serializer
+059081	2026-11-06T18:25:14	refactor(deps): batch writes before flush
