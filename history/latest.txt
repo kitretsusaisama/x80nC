@@ -1,1 +1,1 @@
-059082	2026-11-06T18:33:29	fix(runtime): reduce allocation in hot loop
+059083	2026-11-06T19:19:54	build(store): add regression test for parser
