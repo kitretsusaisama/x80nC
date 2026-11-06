@@ -1,1 +1,1 @@
-059081	2026-11-06T18:25:14	refactor(deps): batch writes before flush
+059082	2026-11-06T18:33:29	fix(runtime): reduce allocation in hot loop

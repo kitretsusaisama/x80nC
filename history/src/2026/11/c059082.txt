@@ -1,0 +1,3 @@
+2026-11-06T18:33:29 fix(runtime)
+fix(runtime): reduce allocation in hot loop
+synthetic commit 59082/60000
