@@ -1,1 +1,1 @@
-059066	2026-11-05T19:18:20	build(config): fix race in init order
+059067	2026-11-06T10:56:46	build(docs): add integration fixture
