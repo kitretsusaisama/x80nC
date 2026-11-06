@@ -1,0 +1,3 @@
+2026-11-06T13:09:28 style(deps)
+style(deps): move constants to module
+synthetic commit 59071/60000

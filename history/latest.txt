@@ -1,1 +1,1 @@
-059070	2026-11-06T12:23:02	docs(config): split loader from parser
+059071	2026-11-06T13:09:28	style(deps): move constants to module
