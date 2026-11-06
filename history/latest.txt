@@ -1,1 +1,1 @@
-059085	2026-11-06T20:02:56	chore(core): add integration fixture
+059086	2026-11-06T20:13:17	perf(deps): tighten input validation
