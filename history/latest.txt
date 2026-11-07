@@ -1,1 +1,1 @@
-059106	2026-11-07T16:32:23	style(build): drop deprecated option alias
+059107	2026-11-07T16:40:53	feat(cli): make shutdown idempotent
