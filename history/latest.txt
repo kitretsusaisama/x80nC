@@ -1,1 +1,1 @@
-059092	2026-11-07T12:35:46	docs(cli): simplify state machine
+059093	2026-11-07T13:00:22	refactor(api): stabilise ordering of results
