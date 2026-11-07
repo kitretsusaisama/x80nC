@@ -1,1 +1,1 @@
-059109	2026-11-07T16:59:52	fix(build): shorten critical section
+059110	2026-11-07T17:05:57	perf(api): document error codes
