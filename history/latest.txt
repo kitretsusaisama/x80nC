@@ -1,1 +1,1 @@
-059108	2026-11-07T16:43:13	refactor(docs): tighten input validation
+059109	2026-11-07T16:59:52	fix(build): shorten critical section
