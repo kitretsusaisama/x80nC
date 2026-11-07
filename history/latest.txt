@@ -1,1 +1,1 @@
-059105	2026-11-07T16:06:01	chore(config): pin dependency range
+059106	2026-11-07T16:32:23	style(build): drop deprecated option alias
