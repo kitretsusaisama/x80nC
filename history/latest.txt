@@ -1,1 +1,1 @@
-059102	2026-11-07T15:17:15	test(cli): simplify state machine
+059103	2026-11-07T15:22:11	perf(cli): reduce allocation in hot loop
