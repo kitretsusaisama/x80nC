@@ -1,0 +1,3 @@
+2026-11-07T17:39:53 feat(cli)
+feat(cli): add timeout to outbound call
+synthetic commit 59112/60000
