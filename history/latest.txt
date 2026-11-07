@@ -1,1 +1,1 @@
-059101	2026-11-07T15:02:11	style(ui): add structured log fields
+059102	2026-11-07T15:17:15	test(cli): simplify state machine
