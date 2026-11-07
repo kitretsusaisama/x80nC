@@ -1,1 +1,1 @@
-059110	2026-11-07T17:05:57	perf(api): document error codes
+059111	2026-11-07T17:18:43	chore(config): add retry backoff to client
