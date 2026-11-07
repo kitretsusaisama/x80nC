@@ -1,1 +1,1 @@
-059103	2026-11-07T15:22:11	perf(cli): reduce allocation in hot loop
+059104	2026-11-07T15:45:38	perf(api): remove dead branch
