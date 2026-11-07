@@ -1,1 +1,1 @@
-059087	2026-11-06T20:27:09	fix(store): add compat shim
+059088	2026-11-07T12:00:53	feat(deps): make shutdown idempotent
