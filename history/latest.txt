@@ -1,1 +1,1 @@
-059094	2026-11-07T13:04:21	ci(deps): clean up unused imports
+059095	2026-11-07T13:12:08	ci(cli): move constants to module
