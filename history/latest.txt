@@ -1,1 +1,1 @@
-059104	2026-11-07T15:45:38	perf(api): remove dead branch
+059105	2026-11-07T16:06:01	chore(config): pin dependency range
