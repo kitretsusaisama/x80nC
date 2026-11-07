@@ -1,1 +1,1 @@
-059098	2026-11-07T14:14:36	perf(deps): drop deprecated option alias
+059099	2026-11-07T14:26:40	test(api): simplify state machine
