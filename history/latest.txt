@@ -1,1 +1,1 @@
-059107	2026-11-07T16:40:53	feat(cli): make shutdown idempotent
+059108	2026-11-07T16:43:13	refactor(docs): tighten input validation
