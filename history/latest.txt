@@ -1,1 +1,1 @@
-059091	2026-11-07T12:33:09	test(config): add missing null check
+059092	2026-11-07T12:35:46	docs(cli): simplify state machine
