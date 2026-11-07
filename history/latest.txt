@@ -1,1 +1,1 @@
-059090	2026-11-07T12:25:14	fix(cli): harden path normalisation
+059091	2026-11-07T12:33:09	test(config): add missing null check
