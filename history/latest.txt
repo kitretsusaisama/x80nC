@@ -1,1 +1,1 @@
-059150	2026-11-08T22:38:02	style(docs): add structured log fields
+059151	2026-11-08T22:38:47	perf(store): batch writes before flush
