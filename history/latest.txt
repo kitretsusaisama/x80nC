@@ -1,1 +1,1 @@
-059142	2026-11-08T20:00:05	perf(api): fix off-by-one in pagination
+059143	2026-11-08T20:20:01	build(api): fix race in init order
