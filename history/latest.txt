@@ -1,1 +1,1 @@
-059144	2026-11-08T20:42:30	feat(core): shorten critical section
+059145	2026-11-08T21:04:03	refactor(docs): fix off-by-one in pagination
