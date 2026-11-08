@@ -1,1 +1,1 @@
-059146	2026-11-08T21:14:43	fix(docs): add schema version field
+059147	2026-11-08T21:32:20	ci(runtime): make shutdown idempotent
