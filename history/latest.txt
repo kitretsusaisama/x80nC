@@ -1,1 +1,1 @@
-059124	2026-11-08T15:54:27	build(ui): collapse duplicate helpers
+059125	2026-11-08T16:07:37	chore(deps): extract shared serializer
