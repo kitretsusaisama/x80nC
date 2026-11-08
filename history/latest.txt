@@ -1,1 +1,1 @@
-059123	2026-11-08T15:31:59	style(config): extract shared serializer
+059124	2026-11-08T15:54:27	build(ui): collapse duplicate helpers
