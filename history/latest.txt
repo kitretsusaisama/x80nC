@@ -1,1 +1,1 @@
-059143	2026-11-08T20:20:01	build(api): fix race in init order
+059144	2026-11-08T20:42:30	feat(core): shorten critical section
