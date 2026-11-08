@@ -1,1 +1,1 @@
-059121	2026-11-08T15:07:59	docs(config): replace magic number with constant
+059122	2026-11-08T15:10:04	test(core): document migration steps
