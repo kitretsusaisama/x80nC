@@ -1,0 +1,3 @@
+2026-11-08T19:31:15 fix(deps)
+fix(deps): add schema version field
+synthetic commit 59140/60000
