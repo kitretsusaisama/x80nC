@@ -1,1 +1,1 @@
-059113	2026-11-08T12:56:53	style(build): remove dead branch
+059114	2026-11-08T13:04:49	ci(cli): add missing null check
