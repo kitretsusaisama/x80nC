@@ -1,1 +1,1 @@
-059128	2026-11-08T16:49:55	ci(store): add structured log fields
+059129	2026-11-08T17:14:35	perf(docs): make shutdown idempotent
