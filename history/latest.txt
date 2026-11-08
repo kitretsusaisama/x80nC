@@ -1,1 +1,1 @@
-059152	2026-11-08T22:41:57	fix(ui): replace magic number with constant
+059153	2026-11-08T22:46:36	build(build): simplify state machine
