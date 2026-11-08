@@ -1,1 +1,1 @@
-059129	2026-11-08T17:14:35	perf(docs): make shutdown idempotent
+059130	2026-11-08T17:39:58	fix(api): add schema version field
