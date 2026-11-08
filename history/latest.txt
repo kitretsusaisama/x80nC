@@ -1,1 +1,1 @@
-059147	2026-11-08T21:32:20	ci(runtime): make shutdown idempotent
+059148	2026-11-08T21:46:20	ci(deps): shorten critical section
