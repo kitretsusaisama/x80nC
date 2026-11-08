@@ -1,1 +1,1 @@
-059127	2026-11-08T16:32:28	docs(core): normalise unicode input
+059128	2026-11-08T16:49:55	ci(store): add structured log fields
