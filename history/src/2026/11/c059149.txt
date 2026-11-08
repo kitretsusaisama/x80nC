@@ -1,0 +1,3 @@
+2026-11-08T22:13:39 style(config)
+style(config): drop deprecated option alias
+synthetic commit 59149/60000
