@@ -1,1 +1,1 @@
-059145	2026-11-08T21:04:03	refactor(docs): fix off-by-one in pagination
+059146	2026-11-08T21:14:43	fix(docs): add schema version field
