@@ -1,1 +1,1 @@
-059151	2026-11-08T22:38:47	perf(store): batch writes before flush
+059152	2026-11-08T22:41:57	fix(ui): replace magic number with constant
