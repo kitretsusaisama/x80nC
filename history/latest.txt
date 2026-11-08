@@ -1,1 +1,1 @@
-059133	2026-11-08T18:25:10	chore(cli): stabilise ordering of results
+059134	2026-11-08T18:32:46	docs(deps): add missing null check
