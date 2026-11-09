@@ -1,1 +1,1 @@
-059198	2026-11-09T16:49:59	style(core): remove dead branch
+059199	2026-11-09T16:52:29	chore(store): batch writes before flush
