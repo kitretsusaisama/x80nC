@@ -1,1 +1,1 @@
-059187	2026-11-09T15:28:56	refactor(api): add retry backoff to client
+059188	2026-11-09T15:40:49	style(core): add compat shim
