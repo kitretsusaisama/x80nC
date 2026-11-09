@@ -1,1 +1,1 @@
-059166	2026-11-09T12:33:40	chore(ui): shorten critical section
+059167	2026-11-09T12:36:59	refactor(cli): move constants to module
