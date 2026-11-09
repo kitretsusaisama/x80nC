@@ -1,1 +1,1 @@
-059223	2026-11-09T19:51:04	ci(deps): tighten input validation
+059224	2026-11-09T20:03:35	style(store): normalise unicode input
