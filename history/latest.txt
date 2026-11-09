@@ -1,1 +1,1 @@
-059178	2026-11-09T14:13:50	refactor(build): batch writes before flush
+059179	2026-11-09T14:24:08	build(build): reduce allocation in hot loop
