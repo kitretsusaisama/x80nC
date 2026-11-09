@@ -1,1 +1,1 @@
-059194	2026-11-09T16:20:23	ci(api): add retry backoff to client
+059195	2026-11-09T16:32:25	ci(deps): add compat shim
