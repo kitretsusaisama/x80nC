@@ -1,1 +1,1 @@
-059184	2026-11-09T14:59:32	refactor(build): fix incorrect default
+059185	2026-11-09T15:15:09	test(store): replace magic number with constant
