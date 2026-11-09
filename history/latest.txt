@@ -1,1 +1,1 @@
-059219	2026-11-09T19:16:37	docs(cli): fix incorrect default
+059220	2026-11-09T19:24:23	chore(deps): bound queue growth
