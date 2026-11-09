@@ -1,1 +1,1 @@
-059186	2026-11-09T15:19:54	refactor(deps): normalise unicode input
+059187	2026-11-09T15:28:56	refactor(api): add retry backoff to client
