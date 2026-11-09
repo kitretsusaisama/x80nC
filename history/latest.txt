@@ -1,1 +1,1 @@
-059177	2026-11-09T14:11:14	perf(core): add bench for sort path
+059178	2026-11-09T14:13:50	refactor(build): batch writes before flush
