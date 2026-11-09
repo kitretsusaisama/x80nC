@@ -1,1 +1,1 @@
-059159	2026-11-09T11:44:23	style(ui): drop deprecated option alias
+059160	2026-11-09T11:47:12	style(runtime): replace magic number with constant
