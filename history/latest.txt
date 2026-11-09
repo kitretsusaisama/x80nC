@@ -1,1 +1,1 @@
-059188	2026-11-09T15:40:49	style(core): add compat shim
+059189	2026-11-09T15:53:09	chore(deps): split loader from parser

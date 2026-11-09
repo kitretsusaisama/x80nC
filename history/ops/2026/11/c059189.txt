@@ -1,0 +1,3 @@
+2026-11-09T15:53:09 chore(deps)
+chore(deps): split loader from parser
+synthetic commit 59189/60000
