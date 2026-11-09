@@ -1,1 +1,1 @@
-059225	2026-11-09T20:14:22	ci(ui): verify checksum before write
+059226	2026-11-09T20:19:12	feat(build): add structured log fields
