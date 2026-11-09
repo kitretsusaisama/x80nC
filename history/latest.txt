@@ -1,1 +1,1 @@
-059224	2026-11-09T20:03:35	style(store): normalise unicode input
+059225	2026-11-09T20:14:22	ci(ui): verify checksum before write

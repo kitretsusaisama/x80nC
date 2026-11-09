@@ -1,0 +1,3 @@
+2026-11-09T20:14:22 ci(ui)
+ci(ui): verify checksum before write
+synthetic commit 59225/60000
