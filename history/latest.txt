@@ -1,1 +1,1 @@
-059175	2026-11-09T13:45:46	chore(api): fix off-by-one in pagination
+059176	2026-11-09T13:55:53	build(docs): avoid double close
