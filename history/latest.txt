@@ -1,1 +1,1 @@
-059207	2026-11-09T17:44:25	build(runtime): tighten input validation
+059208	2026-11-09T17:52:05	chore(core): move constants to module
