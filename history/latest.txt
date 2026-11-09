@@ -1,1 +1,1 @@
-059173	2026-11-09T13:29:49	ci(ui): align naming with spec
+059174	2026-11-09T13:32:47	refactor(ui): add timeout to outbound call
