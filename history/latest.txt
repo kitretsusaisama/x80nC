@@ -1,1 +1,1 @@
-059169	2026-11-09T12:52:56	build(build): add schema version field
+059170	2026-11-09T13:06:20	ci(cli): fix incorrect default
