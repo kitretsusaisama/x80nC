@@ -1,1 +1,1 @@
-059199	2026-11-09T16:52:29	chore(store): batch writes before flush
+059200	2026-11-09T16:59:41	build(runtime): fix race in init order
