@@ -1,1 +1,1 @@
-059185	2026-11-09T15:15:09	test(store): replace magic number with constant
+059186	2026-11-09T15:19:54	refactor(deps): normalise unicode input
