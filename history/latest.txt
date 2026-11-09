@@ -1,1 +1,1 @@
-059154	2026-11-09T11:00:27	build(build): align naming with spec
+059155	2026-11-09T11:08:14	refactor(docs): add schema version field
