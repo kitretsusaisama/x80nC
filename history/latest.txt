@@ -1,1 +1,1 @@
-059222	2026-11-09T19:35:59	chore(store): surface parse errors early
+059223	2026-11-09T19:51:04	ci(deps): tighten input validation
