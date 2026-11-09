@@ -1,1 +1,1 @@
-059197	2026-11-09T16:47:19	refactor(core): shorten critical section
+059198	2026-11-09T16:49:59	style(core): remove dead branch
