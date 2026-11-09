@@ -1,1 +1,1 @@
-059171	2026-11-09T13:10:47	feat(cli): fix incorrect default
+059172	2026-11-09T13:26:32	refactor(api): document error codes
