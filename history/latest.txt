@@ -1,1 +1,1 @@
-059196	2026-11-09T16:34:44	refactor(core): add timeout to outbound call
+059197	2026-11-09T16:47:19	refactor(core): shorten critical section
