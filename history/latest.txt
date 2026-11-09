@@ -1,1 +1,1 @@
-059195	2026-11-09T16:32:25	ci(deps): add compat shim
+059196	2026-11-09T16:34:44	refactor(core): add timeout to outbound call
