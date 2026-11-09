@@ -1,1 +1,1 @@
-059220	2026-11-09T19:24:23	chore(deps): bound queue growth
+059221	2026-11-09T19:26:22	perf(deps): align naming with spec
