@@ -1,1 +1,1 @@
-059215	2026-11-09T18:52:14	fix(api): shorten critical section
+059216	2026-11-09T18:57:58	ci(build): surface parse errors early
