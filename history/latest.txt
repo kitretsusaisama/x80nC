@@ -1,1 +1,1 @@
-059217	2026-11-09T19:07:59	perf(runtime): guard against empty payload
+059218	2026-11-09T19:12:21	style(ui): normalise unicode input
