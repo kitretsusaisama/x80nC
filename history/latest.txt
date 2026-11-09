@@ -1,1 +1,1 @@
-059161	2026-11-09T11:56:55	chore(docs): replace magic number with constant
+059162	2026-11-09T12:04:52	chore(deps): document migration steps
