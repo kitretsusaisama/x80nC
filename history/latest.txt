@@ -1,1 +1,1 @@
-059226	2026-11-09T20:19:12	feat(build): add structured log fields
+059227	2026-11-10T12:01:36	test(build): surface parse errors early
