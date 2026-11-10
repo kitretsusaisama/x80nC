@@ -1,1 +1,1 @@
-059228	2026-11-10T12:43:38	fix(api): document error codes
+059229	2026-11-10T14:35:23	ci(ui): add retry backoff to client

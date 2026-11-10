@@ -1,0 +1,3 @@
+2026-11-10T14:35:23 ci(ui)
+ci(ui): add retry backoff to client
+synthetic commit 59229/60000
