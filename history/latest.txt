@@ -1,1 +1,1 @@
-059230	2026-11-10T14:53:52	style(ui): add missing null check
+059231	2026-11-10T16:07:14	ci(core): replace magic number with constant
