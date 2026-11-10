@@ -1,1 +1,1 @@
-059231	2026-11-10T16:07:14	ci(core): replace magic number with constant
+059232	2026-11-10T16:41:36	build(build): add timeout to outbound call
