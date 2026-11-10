@@ -1,1 +1,1 @@
-059229	2026-11-10T14:35:23	ci(ui): add retry backoff to client
+059230	2026-11-10T14:53:52	style(ui): add missing null check
