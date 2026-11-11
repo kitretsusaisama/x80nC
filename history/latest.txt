@@ -1,1 +1,1 @@
-059243	2026-11-11T13:54:50	style(cli): add missing null check
+059244	2026-11-11T14:02:44	chore(store): avoid double close
