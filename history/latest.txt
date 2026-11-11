@@ -1,1 +1,1 @@
-059239	2026-11-11T12:57:25	fix(cli): fix off-by-one in pagination
+059240	2026-11-11T13:02:51	feat(config): bound queue growth
