@@ -1,1 +1,1 @@
-059241	2026-11-11T13:25:02	style(build): add retry backoff to client
+059242	2026-11-11T13:28:52	docs(core): collapse duplicate helpers
