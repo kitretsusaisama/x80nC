@@ -1,1 +1,1 @@
-059235	2026-11-10T19:12:57	test(config): pin dependency range
+059236	2026-11-11T12:27:17	build(core): add guard for stale cursor
