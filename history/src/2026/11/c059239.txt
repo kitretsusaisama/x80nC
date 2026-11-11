@@ -1,0 +1,3 @@
+2026-11-11T12:57:25 fix(cli)
+fix(cli): fix off-by-one in pagination
+synthetic commit 59239/60000
