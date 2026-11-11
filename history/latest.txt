@@ -1,1 +1,1 @@
-059259	2026-11-11T17:09:31	test(runtime): harden path normalisation
+059260	2026-11-11T17:23:36	build(build): reduce allocation in hot loop
