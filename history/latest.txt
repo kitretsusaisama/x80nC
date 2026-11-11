@@ -1,1 +1,1 @@
-059249	2026-11-11T15:27:48	test(build): add regression test for parser
+059250	2026-11-11T15:37:33	feat(config): make shutdown idempotent
