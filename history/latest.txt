@@ -1,1 +1,1 @@
-059242	2026-11-11T13:28:52	docs(core): collapse duplicate helpers
+059243	2026-11-11T13:54:50	style(cli): add missing null check
