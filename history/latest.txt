@@ -1,1 +1,1 @@
-059256	2026-11-11T16:38:53	chore(runtime): fix race in init order
+059257	2026-11-11T16:42:49	docs(ui): align naming with spec
