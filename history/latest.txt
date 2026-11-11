@@ -1,1 +1,1 @@
-059250	2026-11-11T15:37:33	feat(config): make shutdown idempotent
+059251	2026-11-11T16:03:16	test(docs): split loader from parser
