@@ -1,1 +1,1 @@
-059252	2026-11-11T16:07:23	build(runtime): split loader from parser
+059253	2026-11-11T16:12:57	refactor(store): drop deprecated option alias
