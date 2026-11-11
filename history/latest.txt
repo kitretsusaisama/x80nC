@@ -1,1 +1,1 @@
-059255	2026-11-11T16:28:51	fix(api): harden path normalisation
+059256	2026-11-11T16:38:53	chore(runtime): fix race in init order
