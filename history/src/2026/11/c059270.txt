@@ -1,0 +1,3 @@
+2026-11-12T18:56:58 perf(runtime)
+perf(runtime): simplify state machine
+synthetic commit 59270/60000

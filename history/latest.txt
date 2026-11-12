@@ -1,1 +1,1 @@
-059269	2026-11-12T17:55:28	perf(deps): split loader from parser
+059270	2026-11-12T18:56:58	perf(runtime): simplify state machine
