@@ -1,1 +1,1 @@
-059266	2026-11-12T13:41:23	refactor(config): remove dead branch
+059267	2026-11-12T15:05:10	build(ui): add schema version field
