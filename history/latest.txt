@@ -1,1 +1,1 @@
-059265	2026-11-12T11:56:01	docs(ui): avoid double close
+059266	2026-11-12T13:41:23	refactor(config): remove dead branch
