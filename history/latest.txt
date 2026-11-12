@@ -1,1 +1,1 @@
-059268	2026-11-12T16:43:02	feat(store): fix off-by-one in pagination
+059269	2026-11-12T17:55:28	perf(deps): split loader from parser
