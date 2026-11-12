@@ -1,1 +1,1 @@
-059264	2026-11-11T18:16:02	feat(config): verify checksum before write
+059265	2026-11-12T11:56:01	docs(ui): avoid double close
