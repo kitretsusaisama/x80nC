@@ -1,1 +1,1 @@
-059282	2026-11-13T11:59:18	ci(store): clean up unused imports
+059283	2026-11-13T12:15:49	chore(cli): add integration fixture
