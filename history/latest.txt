@@ -1,1 +1,1 @@
-059289	2026-11-13T13:42:25	feat(runtime): normalise unicode input
+059290	2026-11-13T14:01:13	test(store): move constants to module
