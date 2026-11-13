@@ -1,1 +1,1 @@
-059316	2026-11-13T19:51:51	test(api): reduce allocation in hot loop
+059317	2026-11-13T20:17:35	fix(api): add regression test for parser
