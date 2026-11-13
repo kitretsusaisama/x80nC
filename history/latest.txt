@@ -1,1 +1,1 @@
-059296	2026-11-13T15:00:02	style(store): replace magic number with constant
+059297	2026-11-13T15:15:33	refactor(store): reduce allocation in hot loop
