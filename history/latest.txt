@@ -1,1 +1,1 @@
-059278	2026-11-13T10:57:06	test(store): add timeout to outbound call
+059279	2026-11-13T11:09:23	style(core): drop deprecated option alias
