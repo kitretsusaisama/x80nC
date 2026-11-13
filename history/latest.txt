@@ -1,1 +1,1 @@
-059293	2026-11-13T14:24:11	feat(ui): stabilise ordering of results
+059294	2026-11-13T14:35:28	feat(runtime): split loader from parser
