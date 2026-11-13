@@ -1,1 +1,1 @@
-059270	2026-11-12T18:56:58	perf(runtime): simplify state machine
+059271	2026-11-13T09:38:55	build(docs): avoid double close
