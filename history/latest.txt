@@ -1,1 +1,1 @@
-059317	2026-11-13T20:17:35	fix(api): add regression test for parser
+059318	2026-11-13T20:31:25	perf(api): stabilise ordering of results
