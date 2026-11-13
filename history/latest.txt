@@ -1,1 +1,1 @@
-059284	2026-11-13T12:37:52	perf(core): extract shared serializer
+059285	2026-11-13T12:56:26	chore(cli): add guard for stale cursor
