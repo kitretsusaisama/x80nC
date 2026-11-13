@@ -1,1 +1,1 @@
-059285	2026-11-13T12:56:26	chore(cli): add guard for stale cursor
+059286	2026-11-13T13:21:03	style(store): add guard for stale cursor
