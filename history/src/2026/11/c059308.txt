@@ -1,0 +1,3 @@
+2026-11-13T17:53:06 refactor(store)
+refactor(store): collapse duplicate helpers
+synthetic commit 59308/60000

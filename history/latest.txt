@@ -1,1 +1,1 @@
-059307	2026-11-13T17:43:24	chore(config): add compat shim
+059308	2026-11-13T17:53:06	refactor(store): collapse duplicate helpers
