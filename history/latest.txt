@@ -1,1 +1,1 @@
-059279	2026-11-13T11:09:23	style(core): drop deprecated option alias
+059280	2026-11-13T11:24:50	ci(store): fix incorrect default
