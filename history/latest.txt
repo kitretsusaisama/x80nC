@@ -1,1 +1,1 @@
-059295	2026-11-13T14:37:05	style(deps): add guard for stale cursor
+059296	2026-11-13T15:00:02	style(store): replace magic number with constant
