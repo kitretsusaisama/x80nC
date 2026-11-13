@@ -1,1 +1,1 @@
-059298	2026-11-13T15:20:45	feat(build): surface parse errors early
+059299	2026-11-13T15:38:48	fix(core): align naming with spec
