@@ -1,1 +1,1 @@
-059274	2026-11-13T10:06:14	fix(deps): avoid double close
+059275	2026-11-13T10:20:52	style(config): document migration steps
