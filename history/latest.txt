@@ -1,1 +1,1 @@
-059315	2026-11-13T19:39:10	ci(deps): stabilise ordering of results
+059316	2026-11-13T19:51:51	test(api): reduce allocation in hot loop
