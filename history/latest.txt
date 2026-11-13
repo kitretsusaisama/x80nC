@@ -1,1 +1,1 @@
-059277	2026-11-13T10:52:26	perf(deps): document migration steps
+059278	2026-11-13T10:57:06	test(store): add timeout to outbound call
