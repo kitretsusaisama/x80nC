@@ -1,1 +1,1 @@
-059283	2026-11-13T12:15:49	chore(cli): add integration fixture
+059284	2026-11-13T12:37:52	perf(core): extract shared serializer
