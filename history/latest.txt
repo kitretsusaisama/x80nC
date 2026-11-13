@@ -1,1 +1,1 @@
-059310	2026-11-13T18:13:33	test(deps): reduce allocation in hot loop
+059311	2026-11-13T18:37:15	test(deps): simplify state machine
