@@ -1,1 +1,1 @@
-059272	2026-11-13T09:44:15	ci(docs): align naming with spec
+059273	2026-11-13T10:00:03	docs(config): fix race in init order
