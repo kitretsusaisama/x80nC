@@ -1,1 +1,1 @@
-059304	2026-11-13T17:14:34	refactor(api): harden path normalisation
+059305	2026-11-13T17:35:41	chore(api): split loader from parser
