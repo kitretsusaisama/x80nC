@@ -1,1 +1,1 @@
-059273	2026-11-13T10:00:03	docs(config): fix race in init order
+059274	2026-11-13T10:06:14	fix(deps): avoid double close
