@@ -1,1 +1,1 @@
-059327	2026-11-14T12:35:57	build(docs): add missing null check
+059328	2026-11-14T13:18:30	chore(docs): pin dependency range
