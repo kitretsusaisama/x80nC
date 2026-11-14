@@ -1,1 +1,1 @@
-059334	2026-11-14T16:05:54	style(store): cache resolved config
+059335	2026-11-14T16:46:34	style(runtime): make shutdown idempotent

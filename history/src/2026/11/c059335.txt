@@ -1,0 +1,3 @@
+2026-11-14T16:46:34 style(runtime)
+style(runtime): make shutdown idempotent
+synthetic commit 59335/60000
