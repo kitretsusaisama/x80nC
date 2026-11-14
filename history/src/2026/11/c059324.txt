@@ -1,0 +1,3 @@
+2026-11-14T10:54:10 perf(docs)
+perf(docs): split loader from parser
+synthetic commit 59324/60000

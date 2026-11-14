@@ -1,1 +1,1 @@
-059323	2026-11-14T10:49:22	test(ui): document error codes
+059324	2026-11-14T10:54:10	perf(docs): split loader from parser
