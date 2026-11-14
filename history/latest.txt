@@ -1,1 +1,1 @@
-059332	2026-11-14T15:14:06	build(core): batch writes before flush
+059333	2026-11-14T15:23:02	test(api): pin dependency range
