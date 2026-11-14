@@ -1,1 +1,1 @@
-059331	2026-11-14T14:37:14	docs(build): add integration fixture
+059332	2026-11-14T15:14:06	build(core): batch writes before flush
