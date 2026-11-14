@@ -1,0 +1,3 @@
+2026-11-14T17:35:51 build(config)
+build(config): make shutdown idempotent
+synthetic commit 59336/60000
