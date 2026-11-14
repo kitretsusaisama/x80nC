@@ -1,0 +1,3 @@
+2026-11-14T11:30:09 ci(api)
+ci(api): make shutdown idempotent
+synthetic commit 59325/60000
