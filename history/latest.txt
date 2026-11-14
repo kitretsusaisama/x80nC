@@ -1,1 +1,1 @@
-059338	2026-11-14T18:22:39	chore(store): extract shared serializer
+059339	2026-11-14T19:26:42	build(store): surface parse errors early
