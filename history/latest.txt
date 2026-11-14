@@ -1,1 +1,1 @@
-059321	2026-11-14T10:18:33	build(cli): fix incorrect default
+059322	2026-11-14T10:38:24	test(deps): add compat shim
