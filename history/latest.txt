@@ -1,1 +1,1 @@
-059320	2026-11-14T09:19:44	docs(store): remove dead branch
+059321	2026-11-14T10:18:33	build(cli): fix incorrect default
