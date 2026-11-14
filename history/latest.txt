@@ -1,1 +1,1 @@
-059328	2026-11-14T13:18:30	chore(docs): pin dependency range
+059329	2026-11-14T13:59:38	test(runtime): guard against empty payload
