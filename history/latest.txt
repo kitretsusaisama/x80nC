@@ -1,1 +1,1 @@
-059344	2026-11-15T11:02:52	test(build): add regression test for parser
+059345	2026-11-15T12:14:24	fix(cli): extract shared serializer

@@ -1,0 +1,3 @@
+2026-11-15T12:14:24 fix(cli)
+fix(cli): extract shared serializer
+synthetic commit 59345/60000
