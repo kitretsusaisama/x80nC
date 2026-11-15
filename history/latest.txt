@@ -1,1 +1,1 @@
-059346	2026-11-15T13:06:49	build(core): fix incorrect default
+059347	2026-11-15T14:09:02	feat(deps): fix race in init order
