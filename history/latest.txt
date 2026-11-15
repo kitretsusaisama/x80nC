@@ -1,1 +1,1 @@
-059352	2026-11-15T17:07:26	ci(config): surface parse errors early
+059353	2026-11-15T17:27:03	chore(runtime): bound queue growth
