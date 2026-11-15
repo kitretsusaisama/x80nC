@@ -1,1 +1,1 @@
-059345	2026-11-15T12:14:24	fix(cli): extract shared serializer
+059346	2026-11-15T13:06:49	build(core): fix incorrect default
