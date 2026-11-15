@@ -1,1 +1,1 @@
-059354	2026-11-15T17:36:10	style(docs): add structured log fields
+059355	2026-11-15T18:27:28	ci(store): fix off-by-one in pagination
