@@ -1,1 +1,1 @@
-059343	2026-11-15T09:57:35	build(runtime): add schema version field
+059344	2026-11-15T11:02:52	test(build): add regression test for parser
