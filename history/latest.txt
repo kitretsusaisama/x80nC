@@ -1,1 +1,1 @@
-059353	2026-11-15T17:27:03	chore(runtime): bound queue growth
+059354	2026-11-15T17:36:10	style(docs): add structured log fields
