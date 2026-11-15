@@ -1,1 +1,1 @@
-059347	2026-11-15T14:09:02	feat(deps): fix race in init order
+059348	2026-11-15T14:32:50	style(cli): add guard for stale cursor
