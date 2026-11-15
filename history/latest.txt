@@ -1,1 +1,1 @@
-059342	2026-11-15T09:48:30	docs(cli): reduce allocation in hot loop
+059343	2026-11-15T09:57:35	build(runtime): add schema version field
