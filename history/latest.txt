@@ -1,1 +1,1 @@
-059341	2026-11-14T21:24:45	perf(build): document migration steps
+059342	2026-11-15T09:48:30	docs(cli): reduce allocation in hot loop
