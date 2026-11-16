@@ -1,1 +1,1 @@
-059373	2026-11-16T19:43:12	perf(store): extract shared serializer
+059374	2026-11-16T19:49:51	ci(runtime): add missing null check
