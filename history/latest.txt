@@ -1,1 +1,1 @@
-059356	2026-11-16T09:05:50	feat(deps): extract shared serializer
+059357	2026-11-16T09:17:55	build(ui): add missing null check
