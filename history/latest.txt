@@ -1,1 +1,1 @@
-059365	2026-11-16T13:32:41	fix(store): add bench for sort path
+059366	2026-11-16T13:45:21	refactor(deps): document migration steps
