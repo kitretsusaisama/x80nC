@@ -1,1 +1,1 @@
-059360	2026-11-16T10:36:35	build(ui): avoid double close
+059361	2026-11-16T11:02:56	docs(build): fix race in init order
