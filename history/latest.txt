@@ -1,1 +1,1 @@
-059355	2026-11-15T18:27:28	ci(store): fix off-by-one in pagination
+059356	2026-11-16T09:05:50	feat(deps): extract shared serializer
