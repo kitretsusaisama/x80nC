@@ -1,1 +1,1 @@
-059376	2026-11-16T20:40:45	perf(api): normalise unicode input
+059377	2026-11-16T20:47:08	chore(store): replace magic number with constant
