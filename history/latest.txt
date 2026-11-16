@@ -1,1 +1,1 @@
-059369	2026-11-16T16:41:02	chore(config): surface parse errors early
+059370	2026-11-16T17:28:47	perf(docs): add missing null check
