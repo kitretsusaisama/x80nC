@@ -1,1 +1,1 @@
-059375	2026-11-16T19:59:17	ci(cli): add bench for sort path
+059376	2026-11-16T20:40:45	perf(api): normalise unicode input
