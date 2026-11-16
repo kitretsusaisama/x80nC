@@ -1,1 +1,1 @@
-059374	2026-11-16T19:49:51	ci(runtime): add missing null check
+059375	2026-11-16T19:59:17	ci(cli): add bench for sort path
