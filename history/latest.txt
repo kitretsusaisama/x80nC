@@ -1,1 +1,1 @@
-059372	2026-11-16T18:41:02	build(api): avoid double close
+059373	2026-11-16T19:43:12	perf(store): extract shared serializer
