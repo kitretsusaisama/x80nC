@@ -1,1 +1,1 @@
-059359	2026-11-16T10:18:13	build(ui): reduce allocation in hot loop
+059360	2026-11-16T10:36:35	build(ui): avoid double close
