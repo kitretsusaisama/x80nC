@@ -1,1 +1,1 @@
-059361	2026-11-16T11:02:56	docs(build): fix race in init order
+059362	2026-11-16T11:40:33	feat(ui): reduce allocation in hot loop
