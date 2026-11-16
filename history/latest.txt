@@ -1,1 +1,1 @@
-059362	2026-11-16T11:40:33	feat(ui): reduce allocation in hot loop
+059363	2026-11-16T12:22:27	docs(api): collapse duplicate helpers
