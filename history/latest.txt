@@ -1,1 +1,1 @@
-059378	2026-11-17T12:41:50	build(build): document error codes
+059379	2026-11-17T13:13:05	docs(config): fix off-by-one in pagination
