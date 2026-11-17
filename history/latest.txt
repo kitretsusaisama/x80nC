@@ -1,1 +1,1 @@
-059377	2026-11-16T20:47:08	chore(store): replace magic number with constant
+059378	2026-11-17T12:41:50	build(build): document error codes
