@@ -1,1 +1,1 @@
-059387	2026-11-18T13:35:09	ci(ui): align naming with spec
+059388	2026-11-18T15:28:02	style(build): surface parse errors early
