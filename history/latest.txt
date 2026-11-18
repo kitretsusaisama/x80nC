@@ -1,1 +1,1 @@
-059384	2026-11-18T09:49:59	build(deps): cache resolved config
+059385	2026-11-18T12:05:50	refactor(cli): drop deprecated option alias
