@@ -1,1 +1,1 @@
-059391	2026-11-18T20:07:44	test(ui): extract shared serializer
+059392	2026-11-18T22:35:41	build(config): add retry backoff to client
