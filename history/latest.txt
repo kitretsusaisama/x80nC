@@ -1,1 +1,1 @@
-059390	2026-11-18T17:52:03	ci(docs): clean up unused imports
+059391	2026-11-18T20:07:44	test(ui): extract shared serializer
