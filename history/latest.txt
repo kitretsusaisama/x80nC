@@ -1,1 +1,1 @@
-059412	2026-11-19T14:40:29	docs(store): surface parse errors early
+059413	2026-11-19T14:56:36	build(api): normalise unicode input
