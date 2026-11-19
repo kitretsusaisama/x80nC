@@ -1,1 +1,1 @@
-059438	2026-11-19T21:37:34	chore(config): add integration fixture
+059439	2026-11-19T22:04:35	chore(build): extract shared serializer
