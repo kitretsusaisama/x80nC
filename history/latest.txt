@@ -1,1 +1,1 @@
-059423	2026-11-19T17:45:36	ci(core): guard against empty payload
+059424	2026-11-19T17:49:05	build(cli): verify checksum before write
