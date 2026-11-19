@@ -1,1 +1,1 @@
-059401	2026-11-19T11:32:09	refactor(deps): shorten critical section
+059402	2026-11-19T11:55:53	style(runtime): add structured log fields
