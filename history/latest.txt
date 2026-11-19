@@ -1,1 +1,1 @@
-059402	2026-11-19T11:55:53	style(runtime): add structured log fields
+059403	2026-11-19T12:22:11	feat(deps): split loader from parser
