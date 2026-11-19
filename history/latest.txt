@@ -1,1 +1,1 @@
-059421	2026-11-19T17:12:35	perf(cli): add retry backoff to client
+059422	2026-11-19T17:38:43	ci(deps): split loader from parser
