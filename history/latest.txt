@@ -1,1 +1,1 @@
-059399	2026-11-19T10:37:43	ci(core): batch writes before flush
+059400	2026-11-19T10:59:50	refactor(build): fix off-by-one in pagination
