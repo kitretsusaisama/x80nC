@@ -1,1 +1,1 @@
-059408	2026-11-19T13:48:37	style(config): add structured log fields
+059409	2026-11-19T13:52:03	perf(store): add guard for stale cursor
