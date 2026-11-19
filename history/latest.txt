@@ -1,1 +1,1 @@
-059398	2026-11-19T10:29:08	test(ui): collapse duplicate helpers
+059399	2026-11-19T10:37:43	ci(core): batch writes before flush

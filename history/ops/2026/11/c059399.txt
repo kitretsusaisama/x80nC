@@ -1,0 +1,3 @@
+2026-11-19T10:37:43 ci(core)
+ci(core): batch writes before flush
+synthetic commit 59399/60000
