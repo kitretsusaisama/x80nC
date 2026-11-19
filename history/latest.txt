@@ -1,1 +1,1 @@
-059407	2026-11-19T13:40:43	chore(cli): harden path normalisation
+059408	2026-11-19T13:48:37	style(config): add structured log fields
