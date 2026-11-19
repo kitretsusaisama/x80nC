@@ -1,1 +1,1 @@
-059425	2026-11-19T17:53:18	build(deps): bound queue growth
+059426	2026-11-19T18:18:20	test(cli): add regression test for parser
