@@ -1,1 +1,1 @@
-059409	2026-11-19T13:52:03	perf(store): add guard for stale cursor
+059410	2026-11-19T14:02:20	docs(build): drop deprecated option alias
