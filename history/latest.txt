@@ -1,1 +1,1 @@
-059406	2026-11-19T13:23:51	build(config): stabilise ordering of results
+059407	2026-11-19T13:40:43	chore(cli): harden path normalisation
