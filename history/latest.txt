@@ -1,1 +1,1 @@
-059415	2026-11-19T15:26:10	perf(ui): add regression test for parser
+059416	2026-11-19T15:43:59	test(ui): add structured log fields
