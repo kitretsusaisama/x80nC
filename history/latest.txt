@@ -1,1 +1,1 @@
-059410	2026-11-19T14:02:20	docs(build): drop deprecated option alias
+059411	2026-11-19T14:14:30	refactor(deps): tighten input validation
