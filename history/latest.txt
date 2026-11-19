@@ -1,1 +1,1 @@
-059417	2026-11-19T16:02:40	perf(docs): align naming with spec
+059418	2026-11-19T16:30:25	build(api): add compat shim
