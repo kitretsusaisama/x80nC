@@ -1,1 +1,1 @@
-059432	2026-11-19T19:25:58	test(store): bound queue growth
+059433	2026-11-19T19:42:25	build(deps): add schema version field
