@@ -1,1 +1,1 @@
-059400	2026-11-19T10:59:50	refactor(build): fix off-by-one in pagination
+059401	2026-11-19T11:32:09	refactor(deps): shorten critical section
