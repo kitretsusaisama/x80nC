@@ -1,1 +1,1 @@
-059393	2026-11-19T09:02:53	docs(config): harden path normalisation
+059394	2026-11-19T09:24:57	perf(core): add bench for sort path
