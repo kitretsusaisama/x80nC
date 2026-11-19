@@ -1,1 +1,1 @@
-059418	2026-11-19T16:30:25	build(api): add compat shim
+059419	2026-11-19T16:38:22	fix(core): add schema version field
