@@ -1,1 +1,1 @@
-059405	2026-11-19T13:08:22	perf(docs): reduce allocation in hot loop
+059406	2026-11-19T13:23:51	build(config): stabilise ordering of results
