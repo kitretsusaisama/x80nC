@@ -1,1 +1,1 @@
-059434	2026-11-19T20:03:58	fix(deps): add structured log fields
+059435	2026-11-19T20:09:56	chore(runtime): fix incorrect default
