@@ -1,1 +1,1 @@
-059426	2026-11-19T18:18:20	test(cli): add regression test for parser
+059427	2026-11-19T18:20:58	feat(cli): normalise unicode input
