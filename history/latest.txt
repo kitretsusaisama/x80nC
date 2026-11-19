@@ -1,1 +1,1 @@
-059428	2026-11-19T18:42:13	docs(build): add integration fixture
+059429	2026-11-19T18:51:15	perf(api): simplify state machine
