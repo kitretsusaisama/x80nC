@@ -1,1 +1,1 @@
-059441	2026-11-20T12:18:40	perf(config): drop deprecated option alias
+059442	2026-11-20T12:30:32	refactor(api): cache resolved config
