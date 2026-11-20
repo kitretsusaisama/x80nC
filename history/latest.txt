@@ -1,1 +1,1 @@
-059442	2026-11-20T12:30:32	refactor(api): cache resolved config
+059443	2026-11-20T15:02:02	fix(store): simplify state machine
