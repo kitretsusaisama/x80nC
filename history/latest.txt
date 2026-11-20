@@ -1,1 +1,1 @@
-059440	2026-11-19T22:12:48	test(core): collapse duplicate helpers
+059441	2026-11-20T12:18:40	perf(config): drop deprecated option alias
