@@ -1,1 +1,1 @@
-059443	2026-11-20T15:02:02	fix(store): simplify state machine
+059444	2026-11-20T17:16:01	docs(runtime): remove dead branch
