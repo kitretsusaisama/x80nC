@@ -1,1 +1,1 @@
-059445	2026-11-20T18:55:01	refactor(build): drop deprecated option alias
+059446	2026-11-20T20:21:30	chore(api): reduce allocation in hot loop
