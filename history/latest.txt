@@ -1,1 +1,1 @@
-059494	2026-11-21T20:32:49	style(deps): collapse duplicate helpers
+059495	2026-11-21T20:41:28	ci(cli): add guard for stale cursor
