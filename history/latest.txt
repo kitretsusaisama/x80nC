@@ -1,1 +1,1 @@
-059483	2026-11-21T19:02:55	perf(store): batch writes before flush
+059484	2026-11-21T19:05:13	chore(store): bound queue growth
