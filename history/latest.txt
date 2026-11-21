@@ -1,1 +1,1 @@
-059482	2026-11-21T18:50:33	feat(config): clean up unused imports
+059483	2026-11-21T19:02:55	perf(store): batch writes before flush
