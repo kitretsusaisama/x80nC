@@ -1,1 +1,1 @@
-059495	2026-11-21T20:41:28	ci(cli): add guard for stale cursor
+059496	2026-11-21T20:58:47	style(deps): surface parse errors early
