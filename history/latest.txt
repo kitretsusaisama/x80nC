@@ -1,1 +1,1 @@
-059484	2026-11-21T19:05:13	chore(store): bound queue growth
+059485	2026-11-21T19:26:26	style(cli): fix off-by-one in pagination
