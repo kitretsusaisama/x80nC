@@ -1,0 +1,3 @@
+2026-11-21T16:43:51 refactor(cli)
+refactor(cli): add bench for sort path
+synthetic commit 59471/60000
