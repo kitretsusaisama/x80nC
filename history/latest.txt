@@ -1,1 +1,1 @@
-059462	2026-11-21T15:32:39	style(ui): fix off-by-one in pagination
+059463	2026-11-21T15:39:26	feat(config): simplify state machine
