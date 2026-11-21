@@ -1,1 +1,1 @@
-059489	2026-11-21T19:56:19	perf(cli): split loader from parser
+059490	2026-11-21T20:01:41	refactor(config): add structured log fields
