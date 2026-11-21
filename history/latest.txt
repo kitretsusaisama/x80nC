@@ -1,1 +1,1 @@
-059500	2026-11-21T21:47:12	build(ui): simplify state machine
+059501	2026-11-21T22:08:11	feat(cli): harden path normalisation
