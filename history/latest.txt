@@ -1,1 +1,1 @@
-059496	2026-11-21T20:58:47	style(deps): surface parse errors early
+059497	2026-11-21T21:18:34	ci(core): extract shared serializer
