@@ -1,1 +1,1 @@
-059465	2026-11-21T15:54:46	build(deps): shorten critical section
+059466	2026-11-21T16:16:40	build(ui): collapse duplicate helpers
