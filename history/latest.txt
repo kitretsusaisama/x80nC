@@ -1,1 +1,1 @@
-059492	2026-11-21T20:15:12	perf(core): add missing null check
+059493	2026-11-21T20:30:35	fix(docs): add regression test for parser
