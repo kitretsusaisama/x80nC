@@ -1,1 +1,1 @@
-059487	2026-11-21T19:44:56	style(store): batch writes before flush
+059488	2026-11-21T19:53:13	refactor(docs): add integration fixture
