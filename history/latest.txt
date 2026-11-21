@@ -1,1 +1,1 @@
-059486	2026-11-21T19:41:10	chore(config): add missing null check
+059487	2026-11-21T19:44:56	style(store): batch writes before flush

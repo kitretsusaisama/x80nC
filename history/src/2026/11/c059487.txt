@@ -1,0 +1,3 @@
+2026-11-21T19:44:56 style(store)
+style(store): batch writes before flush
+synthetic commit 59487/60000
