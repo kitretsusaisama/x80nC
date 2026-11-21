@@ -1,1 +1,1 @@
-059447	2026-11-21T12:14:08	ci(core): simplify state machine
+059448	2026-11-21T12:35:07	build(deps): batch writes before flush
