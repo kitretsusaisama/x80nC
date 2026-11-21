@@ -1,1 +1,1 @@
-059467	2026-11-21T16:21:01	style(runtime): surface parse errors early
+059468	2026-11-21T16:29:15	build(store): cache resolved config
