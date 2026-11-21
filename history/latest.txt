@@ -1,1 +1,1 @@
-059459	2026-11-21T14:43:38	chore(store): harden path normalisation
+059460	2026-11-21T14:56:17	fix(docs): cache resolved config
