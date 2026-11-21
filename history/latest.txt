@@ -1,1 +1,1 @@
-059461	2026-11-21T15:13:12	style(config): surface parse errors early
+059462	2026-11-21T15:32:39	style(ui): fix off-by-one in pagination
