@@ -1,1 +1,1 @@
-059466	2026-11-21T16:16:40	build(ui): collapse duplicate helpers
+059467	2026-11-21T16:21:01	style(runtime): surface parse errors early
