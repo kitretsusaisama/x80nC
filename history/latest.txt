@@ -1,1 +1,1 @@
-059446	2026-11-20T20:21:30	chore(api): reduce allocation in hot loop
+059447	2026-11-21T12:14:08	ci(core): simplify state machine
