@@ -1,1 +1,1 @@
-059481	2026-11-21T18:41:28	refactor(docs): drop deprecated option alias
+059482	2026-11-21T18:50:33	feat(config): clean up unused imports
