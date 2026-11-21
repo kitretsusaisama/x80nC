@@ -1,1 +1,1 @@
-059454	2026-11-21T14:11:56	perf(store): batch writes before flush
+059455	2026-11-21T14:22:14	feat(build): stabilise ordering of results
