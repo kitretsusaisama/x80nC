@@ -1,1 +1,1 @@
-059464	2026-11-21T15:47:01	perf(config): guard against empty payload
+059465	2026-11-21T15:54:46	build(deps): shorten critical section
