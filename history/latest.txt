@@ -1,1 +1,1 @@
-059493	2026-11-21T20:30:35	fix(docs): add regression test for parser
+059494	2026-11-21T20:32:49	style(deps): collapse duplicate helpers
