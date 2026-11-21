@@ -1,1 +1,1 @@
-059485	2026-11-21T19:26:26	style(cli): fix off-by-one in pagination
+059486	2026-11-21T19:41:10	chore(config): add missing null check
