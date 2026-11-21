@@ -1,1 +1,1 @@
-059476	2026-11-21T17:40:05	perf(docs): shorten critical section
+059477	2026-11-21T17:53:32	chore(cli): add structured log fields
