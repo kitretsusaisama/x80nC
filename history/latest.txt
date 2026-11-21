@@ -1,1 +1,1 @@
-059469	2026-11-21T16:34:34	chore(config): replace magic number with constant
+059470	2026-11-21T16:39:07	style(deps): add missing null check
