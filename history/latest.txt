@@ -1,1 +1,1 @@
-059499	2026-11-21T21:33:02	build(deps): shorten critical section
+059500	2026-11-21T21:47:12	build(ui): simplify state machine
