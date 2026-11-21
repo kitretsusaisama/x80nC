@@ -1,1 +1,1 @@
-059471	2026-11-21T16:43:51	refactor(cli): add bench for sort path
+059472	2026-11-21T16:56:15	docs(ui): add guard for stale cursor

@@ -1,0 +1,3 @@
+2026-11-21T16:56:15 docs(ui)
+docs(ui): add guard for stale cursor
+synthetic commit 59472/60000
