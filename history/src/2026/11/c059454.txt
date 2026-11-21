@@ -1,0 +1,3 @@
+2026-11-21T14:11:56 perf(store)
+perf(store): batch writes before flush
+synthetic commit 59454/60000
