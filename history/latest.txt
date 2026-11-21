@@ -1,1 +1,1 @@
-059478	2026-11-21T18:05:21	ci(runtime): split loader from parser
+059479	2026-11-21T18:07:58	ci(store): surface parse errors early
