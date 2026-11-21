@@ -1,1 +1,1 @@
-059448	2026-11-21T12:35:07	build(deps): batch writes before flush
+059449	2026-11-21T12:56:43	feat(runtime): add timeout to outbound call
