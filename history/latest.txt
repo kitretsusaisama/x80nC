@@ -1,1 +1,1 @@
-059525	2026-11-22T15:18:14	docs(core): stabilise ordering of results
+059526	2026-11-22T15:23:03	chore(runtime): pin dependency range
