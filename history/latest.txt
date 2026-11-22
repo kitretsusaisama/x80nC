@@ -1,1 +1,1 @@
-059505	2026-11-22T11:53:53	test(ui): add guard for stale cursor
+059506	2026-11-22T12:04:09	feat(api): collapse duplicate helpers
