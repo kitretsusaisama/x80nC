@@ -1,1 +1,1 @@
-059501	2026-11-21T22:08:11	feat(cli): harden path normalisation
+059502	2026-11-22T11:30:44	ci(build): replace magic number with constant
