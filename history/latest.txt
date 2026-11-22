@@ -1,1 +1,1 @@
-059557	2026-11-22T20:06:26	build(ui): harden path normalisation
+059558	2026-11-22T20:18:11	docs(runtime): add bench for sort path
