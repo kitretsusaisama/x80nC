@@ -1,1 +1,1 @@
-059526	2026-11-22T15:23:03	chore(runtime): pin dependency range
+059527	2026-11-22T15:25:20	style(api): verify checksum before write
