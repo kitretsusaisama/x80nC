@@ -1,1 +1,1 @@
-059515	2026-11-22T13:41:11	fix(config): move constants to module
+059516	2026-11-22T13:56:38	refactor(ui): move constants to module
