@@ -1,1 +1,1 @@
-059528	2026-11-22T15:28:24	perf(config): add regression test for parser
+059529	2026-11-22T15:45:10	chore(store): extract shared serializer
