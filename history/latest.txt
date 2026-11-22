@@ -1,1 +1,1 @@
-059508	2026-11-22T12:22:12	ci(config): clean up unused imports
+059509	2026-11-22T12:30:37	perf(cli): drop deprecated option alias
