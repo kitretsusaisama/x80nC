@@ -1,1 +1,1 @@
-059539	2026-11-22T17:07:29	docs(api): collapse duplicate helpers
+059540	2026-11-22T17:22:24	feat(docs): batch writes before flush
