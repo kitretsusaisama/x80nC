@@ -1,1 +1,1 @@
-059532	2026-11-22T16:02:41	fix(api): align naming with spec
+059533	2026-11-22T16:03:41	refactor(config): fix off-by-one in pagination
