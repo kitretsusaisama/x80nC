@@ -1,1 +1,1 @@
-059535	2026-11-22T16:20:01	refactor(config): avoid double close
+059536	2026-11-22T16:36:49	docs(runtime): add retry backoff to client
