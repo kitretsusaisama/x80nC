@@ -1,1 +1,1 @@
-059536	2026-11-22T16:36:49	docs(runtime): add retry backoff to client
+059537	2026-11-22T16:51:22	perf(docs): add compat shim
