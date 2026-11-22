@@ -1,1 +1,1 @@
-059529	2026-11-22T15:45:10	chore(store): extract shared serializer
+059530	2026-11-22T15:53:53	chore(api): stabilise ordering of results
