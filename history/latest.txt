@@ -1,1 +1,1 @@
-059518	2026-11-22T14:21:02	style(cli): split loader from parser
+059519	2026-11-22T14:29:51	test(cli): add bench for sort path
