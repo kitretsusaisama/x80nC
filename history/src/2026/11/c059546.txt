@@ -1,0 +1,3 @@
+2026-11-22T18:02:20 fix(core)
+fix(core): cache resolved config
+synthetic commit 59546/60000
