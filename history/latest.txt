@@ -1,1 +1,1 @@
-059534	2026-11-22T16:08:42	style(build): pin dependency range
+059535	2026-11-22T16:20:01	refactor(config): avoid double close

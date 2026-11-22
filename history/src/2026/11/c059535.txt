@@ -1,0 +1,3 @@
+2026-11-22T16:20:01 refactor(config)
+refactor(config): avoid double close
+synthetic commit 59535/60000
