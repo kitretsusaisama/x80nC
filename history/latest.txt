@@ -1,1 +1,1 @@
-059509	2026-11-22T12:30:37	perf(cli): drop deprecated option alias
+059510	2026-11-22T12:47:03	ci(config): add bench for sort path
