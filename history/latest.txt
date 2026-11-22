@@ -1,1 +1,1 @@
-059531	2026-11-22T15:59:50	perf(runtime): extract shared serializer
+059532	2026-11-22T16:02:41	fix(api): align naming with spec
