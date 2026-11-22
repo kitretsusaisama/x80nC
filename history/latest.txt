@@ -1,1 +1,1 @@
-059511	2026-11-22T13:02:50	docs(core): replace magic number with constant
+059512	2026-11-22T13:17:21	ci(api): document error codes
