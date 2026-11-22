@@ -1,1 +1,1 @@
-059523	2026-11-22T14:55:52	ci(docs): add timeout to outbound call
+059524	2026-11-22T15:03:21	ci(core): add regression test for parser
