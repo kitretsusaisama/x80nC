@@ -1,1 +1,1 @@
-059555	2026-11-22T19:44:45	docs(build): document migration steps
+059556	2026-11-22T19:56:01	build(cli): make shutdown idempotent
