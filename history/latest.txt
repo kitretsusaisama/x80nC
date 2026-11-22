@@ -1,1 +1,1 @@
-059549	2026-11-22T18:34:39	fix(cli): shorten critical section
+059550	2026-11-22T18:45:09	style(core): add guard for stale cursor
