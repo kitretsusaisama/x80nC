@@ -1,1 +1,1 @@
-059550	2026-11-22T18:45:09	style(core): add guard for stale cursor
+059551	2026-11-22T19:02:19	chore(deps): remove dead branch
