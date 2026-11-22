@@ -1,1 +1,1 @@
-059522	2026-11-22T14:55:07	refactor(store): align naming with spec
+059523	2026-11-22T14:55:52	ci(docs): add timeout to outbound call
