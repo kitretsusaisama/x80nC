@@ -1,1 +1,1 @@
-059517	2026-11-22T14:13:01	ci(runtime): simplify state machine
+059518	2026-11-22T14:21:02	style(cli): split loader from parser
