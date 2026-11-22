@@ -1,1 +1,1 @@
-059548	2026-11-22T18:26:35	perf(api): avoid double close
+059549	2026-11-22T18:34:39	fix(cli): shorten critical section
