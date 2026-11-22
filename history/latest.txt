@@ -1,1 +1,1 @@
-059553	2026-11-22T19:27:49	feat(docs): fix race in init order
+059554	2026-11-22T19:34:57	refactor(docs): fix incorrect default
