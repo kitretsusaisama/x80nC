@@ -1,1 +1,1 @@
-059626	2026-11-23T17:41:38	build(cli): add schema version field
+059627	2026-11-23T17:45:49	feat(deps): simplify state machine
