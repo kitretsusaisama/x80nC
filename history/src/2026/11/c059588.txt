@@ -1,0 +1,3 @@
+2026-11-23T14:11:11 feat(api)
+feat(api): add structured log fields
+synthetic commit 59588/60000

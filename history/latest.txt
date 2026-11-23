@@ -1,1 +1,1 @@
-059587	2026-11-23T14:03:40	build(ui): shorten critical section
+059588	2026-11-23T14:11:11	feat(api): add structured log fields
