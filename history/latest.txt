@@ -1,1 +1,1 @@
-059603	2026-11-23T15:40:50	ci(store): add regression test for parser
+059604	2026-11-23T15:41:35	chore(ui): collapse duplicate helpers
