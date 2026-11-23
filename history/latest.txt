@@ -1,1 +1,1 @@
-059562	2026-11-23T12:07:38	style(core): extract shared serializer
+059563	2026-11-23T12:16:43	refactor(docs): add retry backoff to client
