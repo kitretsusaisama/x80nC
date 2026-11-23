@@ -1,1 +1,1 @@
-059583	2026-11-23T13:48:53	test(deps): fix incorrect default
+059584	2026-11-23T13:49:38	refactor(build): bound queue growth
