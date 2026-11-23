@@ -1,1 +1,1 @@
-059604	2026-11-23T15:41:35	chore(ui): collapse duplicate helpers
+059605	2026-11-23T15:50:15	build(ui): make shutdown idempotent
