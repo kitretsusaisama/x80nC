@@ -1,0 +1,3 @@
+2026-11-23T15:08:53 fix(store)
+fix(store): fix off-by-one in pagination
+synthetic commit 59597/60000

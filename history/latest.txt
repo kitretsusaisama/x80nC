@@ -1,1 +1,1 @@
-059596	2026-11-23T14:59:40	feat(ui): reduce allocation in hot loop
+059597	2026-11-23T15:08:53	fix(store): fix off-by-one in pagination
