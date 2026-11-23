@@ -1,1 +1,1 @@
-059571	2026-11-23T12:57:45	ci(runtime): fix incorrect default
+059572	2026-11-23T12:59:54	style(config): make shutdown idempotent
