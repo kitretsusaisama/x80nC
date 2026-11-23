@@ -1,0 +1,3 @@
+2026-11-23T16:44:36 perf(runtime)
+perf(runtime): add bench for sort path
+synthetic commit 59614/60000
