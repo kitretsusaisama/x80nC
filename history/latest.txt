@@ -1,1 +1,1 @@
-059625	2026-11-23T17:39:33	chore(config): normalise unicode input
+059626	2026-11-23T17:41:38	build(cli): add schema version field
