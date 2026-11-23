@@ -1,1 +1,1 @@
-059564	2026-11-23T12:20:00	build(build): add compat shim
+059565	2026-11-23T12:24:57	style(runtime): verify checksum before write
