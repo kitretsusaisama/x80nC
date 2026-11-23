@@ -1,1 +1,1 @@
-059589	2026-11-23T14:17:10	perf(config): simplify state machine
+059590	2026-11-23T14:22:22	chore(deps): fix incorrect default
