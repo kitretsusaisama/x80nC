@@ -1,1 +1,1 @@
-059616	2026-11-23T17:00:55	test(config): shorten critical section
+059617	2026-11-23T17:05:12	test(runtime): fix off-by-one in pagination
