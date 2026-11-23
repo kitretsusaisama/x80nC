@@ -1,1 +1,1 @@
-059588	2026-11-23T14:11:11	feat(api): add structured log fields
+059589	2026-11-23T14:17:10	perf(config): simplify state machine
