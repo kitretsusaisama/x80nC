@@ -1,1 +1,1 @@
-059627	2026-11-23T17:45:49	feat(deps): simplify state machine
+059628	2026-11-23T17:46:49	feat(cli): extract shared serializer
