@@ -1,1 +1,1 @@
-059608	2026-11-23T16:13:37	refactor(core): fix off-by-one in pagination
+059609	2026-11-23T16:20:48	feat(core): add compat shim
