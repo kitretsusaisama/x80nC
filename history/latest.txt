@@ -1,1 +1,1 @@
-059578	2026-11-23T13:31:57	style(build): avoid double close
+059579	2026-11-23T13:35:43	build(config): add bench for sort path
