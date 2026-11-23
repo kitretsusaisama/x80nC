@@ -1,1 +1,1 @@
-059611	2026-11-23T16:29:24	feat(ui): add schema version field
+059612	2026-11-23T16:36:00	test(core): remove dead branch
