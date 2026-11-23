@@ -1,1 +1,1 @@
-059570	2026-11-23T12:49:25	fix(core): pin dependency range
+059571	2026-11-23T12:57:45	ci(runtime): fix incorrect default
