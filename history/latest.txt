@@ -1,1 +1,1 @@
-059610	2026-11-23T16:22:58	refactor(ui): add compat shim
+059611	2026-11-23T16:29:24	feat(ui): add schema version field
