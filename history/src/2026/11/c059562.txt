@@ -1,0 +1,3 @@
+2026-11-23T12:07:38 style(core)
+style(core): extract shared serializer
+synthetic commit 59562/60000
