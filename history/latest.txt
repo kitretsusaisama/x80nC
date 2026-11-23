@@ -1,1 +1,1 @@
-059602	2026-11-23T15:35:01	chore(deps): document error codes
+059603	2026-11-23T15:40:50	ci(store): add regression test for parser

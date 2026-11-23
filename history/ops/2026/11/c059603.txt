@@ -1,0 +1,3 @@
+2026-11-23T15:40:50 ci(store)
+ci(store): add regression test for parser
+synthetic commit 59603/60000
