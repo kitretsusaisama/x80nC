@@ -1,1 +1,1 @@
-059605	2026-11-23T15:50:15	build(ui): make shutdown idempotent
+059606	2026-11-23T15:58:38	perf(deps): document error codes
