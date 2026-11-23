@@ -1,1 +1,1 @@
-059569	2026-11-23T12:43:36	perf(config): fix off-by-one in pagination
+059570	2026-11-23T12:49:25	fix(core): pin dependency range
