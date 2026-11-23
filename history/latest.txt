@@ -1,1 +1,1 @@
-059590	2026-11-23T14:22:22	chore(deps): fix incorrect default
+059591	2026-11-23T14:30:12	build(store): cache resolved config
