@@ -1,0 +1,3 @@
+2026-11-23T14:59:40 feat(ui)
+feat(ui): reduce allocation in hot loop
+synthetic commit 59596/60000
