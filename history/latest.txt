@@ -1,1 +1,1 @@
-059615	2026-11-23T16:51:57	perf(core): document migration steps
+059616	2026-11-23T17:00:55	test(config): shorten critical section
