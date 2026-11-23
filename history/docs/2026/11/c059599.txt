@@ -1,0 +1,3 @@
+2026-11-23T15:16:44 docs(docs)
+docs(docs): make shutdown idempotent
+synthetic commit 59599/60000
