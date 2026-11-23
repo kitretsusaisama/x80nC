@@ -1,1 +1,1 @@
-059577	2026-11-23T13:25:58	style(store): drop deprecated option alias
+059578	2026-11-23T13:31:57	style(build): avoid double close
