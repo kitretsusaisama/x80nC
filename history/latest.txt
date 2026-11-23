@@ -1,1 +1,1 @@
-059624	2026-11-23T17:35:30	test(deps): extract shared serializer
+059625	2026-11-23T17:39:33	chore(config): normalise unicode input
