@@ -1,1 +1,1 @@
-059622	2026-11-23T17:25:17	perf(build): verify checksum before write
+059623	2026-11-23T17:29:04	ci(config): document error codes
