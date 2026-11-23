@@ -1,1 +1,1 @@
-059601	2026-11-23T15:31:15	ci(deps): move constants to module
+059602	2026-11-23T15:35:01	chore(deps): document error codes
