@@ -1,1 +1,1 @@
-059584	2026-11-23T13:49:38	refactor(build): bound queue growth
+059585	2026-11-23T13:50:30	build(runtime): add schema version field
