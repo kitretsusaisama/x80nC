@@ -1,1 +1,1 @@
-059619	2026-11-23T17:15:50	docs(cli): add timeout to outbound call
+059620	2026-11-23T17:21:44	refactor(runtime): document error codes
