@@ -1,0 +1,3 @@
+2026-11-23T13:25:58 style(store)
+style(store): drop deprecated option alias
+synthetic commit 59577/60000
