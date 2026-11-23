@@ -1,1 +1,1 @@
-059585	2026-11-23T13:50:30	build(runtime): add schema version field
+059586	2026-11-23T13:59:28	chore(docs): add retry backoff to client
