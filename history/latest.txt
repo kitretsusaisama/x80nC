@@ -1,1 +1,1 @@
-059628	2026-11-23T17:46:49	feat(cli): extract shared serializer
+059629	2026-11-23T17:50:28	build(cli): add retry backoff to client
