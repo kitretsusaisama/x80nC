@@ -1,1 +1,1 @@
-059568	2026-11-23T12:36:57	fix(build): add bench for sort path
+059569	2026-11-23T12:43:36	perf(config): fix off-by-one in pagination
