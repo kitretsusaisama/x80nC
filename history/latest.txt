@@ -1,1 +1,1 @@
-059563	2026-11-23T12:16:43	refactor(docs): add retry backoff to client
+059564	2026-11-23T12:20:00	build(build): add compat shim
