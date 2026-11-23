@@ -1,0 +1,3 @@
+2026-11-23T16:39:16 docs(cli)
+docs(cli): make shutdown idempotent
+synthetic commit 59613/60000
