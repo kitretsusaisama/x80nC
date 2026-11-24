@@ -1,1 +1,1 @@
-059630	2026-11-23T17:58:39	feat(api): add guard for stale cursor
+059631	2026-11-24T10:37:48	fix(runtime): verify checksum before write
