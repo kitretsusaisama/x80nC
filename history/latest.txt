@@ -1,1 +1,1 @@
-059633	2026-11-24T12:59:15	refactor(store): pin dependency range
+059634	2026-11-24T15:27:08	chore(ui): surface parse errors early
