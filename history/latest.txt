@@ -1,1 +1,1 @@
-059631	2026-11-24T10:37:48	fix(runtime): verify checksum before write
+059632	2026-11-24T11:57:15	refactor(store): document error codes
