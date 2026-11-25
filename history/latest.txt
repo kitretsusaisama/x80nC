@@ -1,1 +1,1 @@
-059668	2026-11-25T16:00:20	ci(runtime): collapse duplicate helpers
+059669	2026-11-25T16:13:12	perf(docs): normalise unicode input
