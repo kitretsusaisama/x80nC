@@ -1,0 +1,3 @@
+2026-11-25T21:36:36 style(api)
+style(api): verify checksum before write
+synthetic commit 59711/60000

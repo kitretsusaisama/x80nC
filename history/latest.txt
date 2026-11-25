@@ -1,1 +1,1 @@
-059710	2026-11-25T21:27:13	fix(docs): stabilise ordering of results
+059711	2026-11-25T21:36:36	style(api): verify checksum before write
