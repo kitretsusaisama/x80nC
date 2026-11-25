@@ -1,1 +1,1 @@
-059690	2026-11-25T18:53:03	perf(config): fix off-by-one in pagination
+059691	2026-11-25T18:57:05	ci(runtime): split loader from parser
