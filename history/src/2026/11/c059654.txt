@@ -1,0 +1,3 @@
+2026-11-25T13:54:12 fix(docs)
+fix(docs): avoid double close
+synthetic commit 59654/60000
