@@ -1,0 +1,3 @@
+2026-11-25T18:13:16 chore(core)
+chore(core): fix race in init order
+synthetic commit 59684/60000

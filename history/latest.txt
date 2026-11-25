@@ -1,1 +1,1 @@
-059683	2026-11-25T17:59:58	fix(api): split loader from parser
+059684	2026-11-25T18:13:16	chore(core): fix race in init order
