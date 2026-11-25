@@ -1,1 +1,1 @@
-059670	2026-11-25T16:21:48	fix(runtime): add regression test for parser
+059671	2026-11-25T16:23:25	refactor(config): fix off-by-one in pagination
