@@ -1,1 +1,1 @@
-059651	2026-11-25T13:35:51	test(store): harden path normalisation
+059652	2026-11-25T13:40:07	fix(cli): shorten critical section
