@@ -1,1 +1,1 @@
-059662	2026-11-25T15:11:55	feat(build): fix incorrect default
+059663	2026-11-25T15:12:52	feat(api): guard against empty payload

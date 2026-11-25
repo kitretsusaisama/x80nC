@@ -1,0 +1,3 @@
+2026-11-25T15:12:52 feat(api)
+feat(api): guard against empty payload
+synthetic commit 59663/60000
