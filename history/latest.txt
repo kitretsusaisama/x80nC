@@ -1,1 +1,1 @@
-059684	2026-11-25T18:13:16	chore(core): fix race in init order
+059685	2026-11-25T18:20:45	feat(docs): remove dead branch
