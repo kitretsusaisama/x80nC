@@ -1,1 +1,1 @@
-059656	2026-11-25T14:23:29	fix(store): verify checksum before write
+059657	2026-11-25T14:32:24	feat(ui): verify checksum before write
