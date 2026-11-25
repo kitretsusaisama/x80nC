@@ -1,1 +1,1 @@
-059702	2026-11-25T20:34:37	style(store): add structured log fields
+059703	2026-11-25T20:37:40	docs(build): batch writes before flush
