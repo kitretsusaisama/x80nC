@@ -1,1 +1,1 @@
-059664	2026-11-25T15:27:42	refactor(runtime): guard against empty payload
+059665	2026-11-25T15:41:39	docs(build): simplify state machine
