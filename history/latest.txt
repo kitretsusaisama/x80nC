@@ -1,1 +1,1 @@
-059666	2026-11-25T15:53:25	refactor(store): simplify state machine
+059667	2026-11-25T15:55:03	perf(deps): fix race in init order
