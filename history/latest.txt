@@ -1,1 +1,1 @@
-059669	2026-11-25T16:13:12	perf(docs): normalise unicode input
+059670	2026-11-25T16:21:48	fix(runtime): add regression test for parser
