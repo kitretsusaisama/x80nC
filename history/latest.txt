@@ -1,1 +1,1 @@
-059667	2026-11-25T15:55:03	perf(deps): fix race in init order
+059668	2026-11-25T16:00:20	ci(runtime): collapse duplicate helpers
