@@ -1,1 +1,1 @@
-059675	2026-11-25T16:46:38	build(deps): add timeout to outbound call
+059676	2026-11-25T16:54:11	test(store): shorten critical section
