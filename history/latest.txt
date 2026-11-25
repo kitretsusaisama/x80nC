@@ -1,1 +1,1 @@
-059677	2026-11-25T17:04:32	refactor(api): add regression test for parser
+059678	2026-11-25T17:11:48	docs(ui): cache resolved config
