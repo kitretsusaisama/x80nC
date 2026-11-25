@@ -1,1 +1,1 @@
-059693	2026-11-25T19:06:41	test(store): add regression test for parser
+059694	2026-11-25T19:21:06	feat(store): guard against empty payload
