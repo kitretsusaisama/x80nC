@@ -1,1 +1,1 @@
-059704	2026-11-25T20:44:56	feat(build): move constants to module
+059705	2026-11-25T20:52:13	refactor(cli): tighten input validation
