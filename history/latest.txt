@@ -1,1 +1,1 @@
-059652	2026-11-25T13:40:07	fix(cli): shorten critical section
+059653	2026-11-25T13:40:59	chore(build): simplify state machine
