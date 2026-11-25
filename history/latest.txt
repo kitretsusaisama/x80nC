@@ -1,1 +1,1 @@
-059665	2026-11-25T15:41:39	docs(build): simplify state machine
+059666	2026-11-25T15:53:25	refactor(store): simplify state machine
