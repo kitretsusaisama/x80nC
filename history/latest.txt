@@ -1,1 +1,1 @@
-059706	2026-11-25T21:02:22	docs(ui): fix incorrect default
+059707	2026-11-25T21:08:30	test(docs): drop deprecated option alias
