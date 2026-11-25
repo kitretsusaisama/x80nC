@@ -1,0 +1,3 @@
+2026-11-25T18:53:03 perf(config)
+perf(config): fix off-by-one in pagination
+synthetic commit 59690/60000
