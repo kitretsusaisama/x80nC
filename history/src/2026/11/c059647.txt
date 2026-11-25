@@ -1,0 +1,3 @@
+2026-11-25T13:07:23 perf(api)
+perf(api): reduce allocation in hot loop
+synthetic commit 59647/60000

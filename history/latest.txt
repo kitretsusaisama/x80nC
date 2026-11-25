@@ -1,1 +1,1 @@
-059646	2026-11-25T13:03:15	test(ui): align naming with spec
+059647	2026-11-25T13:07:23	perf(api): reduce allocation in hot loop
