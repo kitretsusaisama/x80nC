@@ -1,1 +1,1 @@
-059643	2026-11-25T12:31:57	ci(runtime): move constants to module
+059644	2026-11-25T12:45:47	feat(store): add missing null check
