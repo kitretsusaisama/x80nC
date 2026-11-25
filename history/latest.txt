@@ -1,1 +1,1 @@
-059679	2026-11-25T17:23:47	build(runtime): bound queue growth
+059680	2026-11-25T17:38:43	ci(core): verify checksum before write
