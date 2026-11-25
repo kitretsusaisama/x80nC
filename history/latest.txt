@@ -1,1 +1,1 @@
-059692	2026-11-25T19:02:55	perf(ui): clean up unused imports
+059693	2026-11-25T19:06:41	test(store): add regression test for parser
