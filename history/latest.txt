@@ -1,1 +1,1 @@
-059676	2026-11-25T16:54:11	test(store): shorten critical section
+059677	2026-11-25T17:04:32	refactor(api): add regression test for parser
