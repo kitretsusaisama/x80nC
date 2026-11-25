@@ -1,1 +1,1 @@
-059655	2026-11-25T14:08:54	fix(build): extract shared serializer
+059656	2026-11-25T14:23:29	fix(store): verify checksum before write
