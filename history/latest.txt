@@ -1,1 +1,1 @@
-059641	2026-11-25T12:16:12	style(api): fix incorrect default
+059642	2026-11-25T12:29:50	ci(core): batch writes before flush
