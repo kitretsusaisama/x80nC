@@ -1,1 +1,1 @@
-059703	2026-11-25T20:37:40	docs(build): batch writes before flush
+059704	2026-11-25T20:44:56	feat(build): move constants to module
