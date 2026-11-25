@@ -1,1 +1,1 @@
-059680	2026-11-25T17:38:43	ci(core): verify checksum before write
+059681	2026-11-25T17:44:50	feat(cli): split loader from parser
