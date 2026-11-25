@@ -1,1 +1,1 @@
-059661	2026-11-25T15:10:28	docs(runtime): simplify state machine
+059662	2026-11-25T15:11:55	feat(build): fix incorrect default
