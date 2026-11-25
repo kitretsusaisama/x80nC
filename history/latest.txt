@@ -1,1 +1,1 @@
-059711	2026-11-25T21:36:36	style(api): verify checksum before write
+059712	2026-11-25T21:49:24	ci(cli): move constants to module
