@@ -1,1 +1,1 @@
-059654	2026-11-25T13:54:12	fix(docs): avoid double close
+059655	2026-11-25T14:08:54	fix(build): extract shared serializer
