@@ -1,1 +1,1 @@
-059715	2026-11-26T10:39:52	feat(core): cache resolved config
+059716	2026-11-26T10:40:54	chore(docs): split loader from parser
