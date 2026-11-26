@@ -1,1 +1,1 @@
-059744	2026-11-26T16:35:51	ci(api): guard against empty payload
+059745	2026-11-26T16:48:49	build(cli): fix race in init order
