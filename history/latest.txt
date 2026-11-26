@@ -1,1 +1,1 @@
-059714	2026-11-26T10:30:23	perf(ui): add regression test for parser
+059715	2026-11-26T10:39:52	feat(core): cache resolved config
