@@ -1,1 +1,1 @@
-059746	2026-11-26T17:04:12	perf(core): stabilise ordering of results
+059747	2026-11-26T17:19:56	refactor(deps): replace magic number with constant
