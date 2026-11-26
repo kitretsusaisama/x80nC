@@ -1,1 +1,1 @@
-059720	2026-11-26T11:43:07	chore(core): add structured log fields
+059721	2026-11-26T11:50:00	ci(core): collapse duplicate helpers
