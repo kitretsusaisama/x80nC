@@ -1,1 +1,1 @@
-059749	2026-11-26T17:40:09	docs(config): drop deprecated option alias
+059750	2026-11-26T17:57:04	style(cli): bound queue growth
