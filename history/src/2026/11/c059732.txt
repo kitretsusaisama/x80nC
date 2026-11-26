@@ -1,0 +1,3 @@
+2026-11-26T13:49:13 feat(deps)
+feat(deps): move constants to module
+synthetic commit 59732/60000

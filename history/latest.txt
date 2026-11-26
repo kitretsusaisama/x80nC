@@ -1,1 +1,1 @@
-059731	2026-11-26T13:30:57	style(ui): add compat shim
+059732	2026-11-26T13:49:13	feat(deps): move constants to module
