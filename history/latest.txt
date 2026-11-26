@@ -1,1 +1,1 @@
-059732	2026-11-26T13:49:13	feat(deps): move constants to module
+059733	2026-11-26T14:00:24	feat(ui): normalise unicode input
