@@ -1,1 +1,1 @@
-059742	2026-11-26T16:17:12	docs(api): split loader from parser
+059743	2026-11-26T16:24:41	docs(api): add guard for stale cursor
