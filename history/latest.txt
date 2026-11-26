@@ -1,1 +1,1 @@
-059748	2026-11-26T17:33:48	docs(deps): verify checksum before write
+059749	2026-11-26T17:40:09	docs(config): drop deprecated option alias
