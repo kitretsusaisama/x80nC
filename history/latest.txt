@@ -1,1 +1,1 @@
-059725	2026-11-26T12:23:49	refactor(docs): collapse duplicate helpers
+059726	2026-11-26T12:24:34	test(build): surface parse errors early
