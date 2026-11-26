@@ -1,1 +1,1 @@
-059739	2026-11-26T15:41:40	test(api): fix race in init order
+059740	2026-11-26T15:53:53	docs(api): fix incorrect default
