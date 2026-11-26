@@ -1,1 +1,1 @@
-059745	2026-11-26T16:48:49	build(cli): fix race in init order
+059746	2026-11-26T17:04:12	perf(core): stabilise ordering of results
