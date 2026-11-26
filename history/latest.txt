@@ -1,1 +1,1 @@
-059729	2026-11-26T13:04:58	refactor(config): collapse duplicate helpers
+059730	2026-11-26T13:12:36	style(core): fix race in init order
