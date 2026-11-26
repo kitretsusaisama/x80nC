@@ -1,1 +1,1 @@
-059741	2026-11-26T16:10:28	chore(config): surface parse errors early
+059742	2026-11-26T16:17:12	docs(api): split loader from parser
