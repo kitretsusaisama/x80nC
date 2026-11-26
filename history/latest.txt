@@ -1,1 +1,1 @@
-059737	2026-11-26T15:03:45	docs(store): add structured log fields
+059738	2026-11-26T15:20:53	docs(runtime): batch writes before flush
