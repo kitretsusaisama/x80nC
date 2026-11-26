@@ -1,1 +1,1 @@
-059740	2026-11-26T15:53:53	docs(api): fix incorrect default
+059741	2026-11-26T16:10:28	chore(config): surface parse errors early
