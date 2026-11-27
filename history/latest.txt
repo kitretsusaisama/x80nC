@@ -1,1 +1,1 @@
-059758	2026-11-27T15:41:59	build(core): add missing null check
+059759	2026-11-27T17:05:04	build(cli): add missing null check
