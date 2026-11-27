@@ -1,1 +1,1 @@
-059754	2026-11-27T10:34:38	docs(core): verify checksum before write
+059755	2026-11-27T12:20:07	ci(api): add regression test for parser
