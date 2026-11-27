@@ -1,1 +1,1 @@
-059753	2026-11-27T10:07:29	refactor(store): fix incorrect default
+059754	2026-11-27T10:34:38	docs(core): verify checksum before write
