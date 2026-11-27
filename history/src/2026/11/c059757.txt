@@ -1,0 +1,3 @@
+2026-11-27T14:20:01 perf(build)
+perf(build): stabilise ordering of results
+synthetic commit 59757/60000
