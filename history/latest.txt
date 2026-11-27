@@ -1,1 +1,1 @@
-059759	2026-11-27T17:05:04	build(cli): add missing null check
+059760	2026-11-27T17:47:11	docs(deps): replace magic number with constant
