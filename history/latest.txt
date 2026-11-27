@@ -1,1 +1,1 @@
-059752	2026-11-26T18:14:43	chore(store): document migration steps
+059753	2026-11-27T10:07:29	refactor(store): fix incorrect default
