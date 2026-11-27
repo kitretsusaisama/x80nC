@@ -1,1 +1,1 @@
-059757	2026-11-27T14:20:01	perf(build): stabilise ordering of results
+059758	2026-11-27T15:41:59	build(core): add missing null check
