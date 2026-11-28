@@ -1,1 +1,1 @@
-059769	2026-11-28T18:38:02	ci(core): align naming with spec
+059770	2026-11-28T19:00:09	ci(core): move constants to module
