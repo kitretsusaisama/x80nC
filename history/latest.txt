@@ -1,1 +1,1 @@
-059764	2026-11-27T21:04:24	perf(api): normalise unicode input
+059765	2026-11-28T12:08:07	style(store): align naming with spec
