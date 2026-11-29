@@ -1,1 +1,1 @@
-059774	2026-11-29T12:07:53	docs(docs): batch writes before flush
+059775	2026-11-29T12:18:36	chore(cli): fix off-by-one in pagination
