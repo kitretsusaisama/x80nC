@@ -1,1 +1,1 @@
-059791	2026-11-29T14:33:02	test(docs): add missing null check
+059792	2026-11-29T14:49:21	build(cli): verify checksum before write
