@@ -1,1 +1,1 @@
-059818	2026-11-29T18:18:36	style(runtime): guard against empty payload
+059819	2026-11-29T18:28:29	chore(config): add missing null check

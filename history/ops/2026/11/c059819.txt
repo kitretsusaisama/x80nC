@@ -1,0 +1,3 @@
+2026-11-29T18:28:29 chore(config)
+chore(config): add missing null check
+synthetic commit 59819/60000
