@@ -1,1 +1,1 @@
-059804	2026-11-29T16:07:01	feat(deps): verify checksum before write
+059805	2026-11-29T16:15:59	fix(ui): add regression test for parser
