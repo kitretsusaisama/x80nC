@@ -1,1 +1,1 @@
-059815	2026-11-29T17:53:09	perf(docs): batch writes before flush
+059816	2026-11-29T18:06:25	chore(docs): add guard for stale cursor
