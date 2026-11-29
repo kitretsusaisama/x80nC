@@ -1,1 +1,1 @@
-059796	2026-11-29T15:08:18	chore(deps): add compat shim
+059797	2026-11-29T15:11:17	build(store): fix off-by-one in pagination
