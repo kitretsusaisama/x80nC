@@ -1,1 +1,1 @@
-059785	2026-11-29T13:35:00	style(docs): add regression test for parser
+059786	2026-11-29T13:39:49	refactor(runtime): add compat shim
