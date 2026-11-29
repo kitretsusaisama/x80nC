@@ -1,1 +1,1 @@
-059819	2026-11-29T18:28:29	chore(config): add missing null check
+059820	2026-11-29T18:41:01	fix(cli): align naming with spec
