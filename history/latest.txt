@@ -1,1 +1,1 @@
-059817	2026-11-29T18:17:09	perf(api): add bench for sort path
+059818	2026-11-29T18:18:36	style(runtime): guard against empty payload
