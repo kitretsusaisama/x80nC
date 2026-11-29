@@ -1,1 +1,1 @@
-059813	2026-11-29T17:30:18	perf(api): split loader from parser
+059814	2026-11-29T17:40:38	perf(core): extract shared serializer
