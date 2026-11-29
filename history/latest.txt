@@ -1,1 +1,1 @@
-059783	2026-11-29T13:27:23	perf(api): add retry backoff to client
+059784	2026-11-29T13:31:40	fix(config): fix race in init order
