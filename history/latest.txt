@@ -1,1 +1,1 @@
-059810	2026-11-29T16:56:30	build(api): verify checksum before write
+059811	2026-11-29T17:10:57	test(store): document migration steps
