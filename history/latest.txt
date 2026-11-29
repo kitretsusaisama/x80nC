@@ -1,1 +1,1 @@
-059777	2026-11-29T12:27:56	chore(config): fix race in init order
+059778	2026-11-29T12:31:03	test(ui): reduce allocation in hot loop

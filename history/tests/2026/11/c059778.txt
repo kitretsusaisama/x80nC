@@ -1,0 +1,3 @@
+2026-11-29T12:31:03 test(ui)
+test(ui): reduce allocation in hot loop
+synthetic commit 59778/60000
