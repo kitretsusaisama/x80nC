@@ -1,0 +1,3 @@
+2026-11-29T11:40:13 refactor(store)
+refactor(store): extract shared serializer
+synthetic commit 59771/60000

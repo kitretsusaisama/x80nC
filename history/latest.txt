@@ -1,1 +1,1 @@
-059770	2026-11-28T19:00:09	ci(core): move constants to module
+059771	2026-11-29T11:40:13	refactor(store): extract shared serializer
