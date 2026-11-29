@@ -1,1 +1,1 @@
-059814	2026-11-29T17:40:38	perf(core): extract shared serializer
+059815	2026-11-29T17:53:09	perf(docs): batch writes before flush
