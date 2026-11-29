@@ -1,1 +1,1 @@
-059784	2026-11-29T13:31:40	fix(config): fix race in init order
+059785	2026-11-29T13:35:00	style(docs): add regression test for parser
