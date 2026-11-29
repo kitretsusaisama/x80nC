@@ -1,1 +1,1 @@
-059788	2026-11-29T13:58:45	ci(build): tighten input validation
+059789	2026-11-29T14:11:24	perf(api): reduce allocation in hot loop
