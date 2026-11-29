@@ -1,1 +1,1 @@
-059806	2026-11-29T16:26:39	docs(config): verify checksum before write
+059807	2026-11-29T16:30:32	style(api): cache resolved config
