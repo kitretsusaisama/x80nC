@@ -1,1 +1,1 @@
-059811	2026-11-29T17:10:57	test(store): document migration steps
+059812	2026-11-29T17:14:25	refactor(deps): extract shared serializer
