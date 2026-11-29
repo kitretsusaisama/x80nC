@@ -1,1 +1,1 @@
-059782	2026-11-29T13:13:58	style(deps): align naming with spec
+059783	2026-11-29T13:27:23	perf(api): add retry backoff to client
