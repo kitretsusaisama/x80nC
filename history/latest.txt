@@ -1,1 +1,1 @@
-059800	2026-11-29T15:33:09	refactor(cli): add compat shim
+059801	2026-11-29T15:49:25	ci(config): guard against empty payload
