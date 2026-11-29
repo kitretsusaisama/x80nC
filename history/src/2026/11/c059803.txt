@@ -1,0 +1,3 @@
+2026-11-29T15:59:13 style(runtime)
+style(runtime): avoid double close
+synthetic commit 59803/60000

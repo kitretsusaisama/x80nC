@@ -1,1 +1,1 @@
-059802	2026-11-29T15:56:17	build(cli): align naming with spec
+059803	2026-11-29T15:59:13	style(runtime): avoid double close
