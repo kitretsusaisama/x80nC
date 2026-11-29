@@ -1,1 +1,1 @@
-059778	2026-11-29T12:31:03	test(ui): reduce allocation in hot loop
+059779	2026-11-29T12:42:40	perf(config): guard against empty payload
