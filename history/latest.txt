@@ -1,1 +1,1 @@
-059812	2026-11-29T17:14:25	refactor(deps): extract shared serializer
+059813	2026-11-29T17:30:18	perf(api): split loader from parser
