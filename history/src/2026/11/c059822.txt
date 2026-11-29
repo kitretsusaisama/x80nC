@@ -1,0 +1,3 @@
+2026-11-29T18:54:33 fix(runtime)
+fix(runtime): add missing null check
+synthetic commit 59822/60000
