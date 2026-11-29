@@ -1,1 +1,1 @@
-059776	2026-11-29T12:24:56	style(ui): shorten critical section
+059777	2026-11-29T12:27:56	chore(config): fix race in init order
