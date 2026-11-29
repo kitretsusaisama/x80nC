@@ -1,1 +1,1 @@
-059809	2026-11-29T16:50:08	chore(deps): add regression test for parser
+059810	2026-11-29T16:56:30	build(api): verify checksum before write
