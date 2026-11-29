@@ -1,1 +1,1 @@
-059820	2026-11-29T18:41:01	fix(cli): align naming with spec
+059821	2026-11-29T18:48:28	refactor(deps): batch writes before flush
