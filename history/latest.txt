@@ -1,1 +1,1 @@
-059787	2026-11-29T13:54:32	test(build): pin dependency range
+059788	2026-11-29T13:58:45	ci(build): tighten input validation
