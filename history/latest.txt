@@ -1,1 +1,1 @@
-059795	2026-11-29T14:58:33	perf(config): split loader from parser
+059796	2026-11-29T15:08:18	chore(deps): add compat shim
