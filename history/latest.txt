@@ -1,1 +1,1 @@
-059822	2026-11-29T18:54:33	fix(runtime): add missing null check
+059823	2026-11-29T19:04:37	perf(config): add guard for stale cursor
