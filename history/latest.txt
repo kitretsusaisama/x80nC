@@ -1,1 +1,1 @@
-059793	2026-11-29T14:53:10	docs(deps): clean up unused imports
+059794	2026-11-29T14:57:18	fix(docs): add guard for stale cursor
