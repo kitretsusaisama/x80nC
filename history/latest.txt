@@ -1,1 +1,1 @@
-059775	2026-11-29T12:18:36	chore(cli): fix off-by-one in pagination
+059776	2026-11-29T12:24:56	style(ui): shorten critical section
