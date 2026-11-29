@@ -1,1 +1,1 @@
-059771	2026-11-29T11:40:13	refactor(store): extract shared serializer
+059772	2026-11-29T11:46:25	chore(config): align naming with spec
