@@ -1,1 +1,1 @@
-059805	2026-11-29T16:15:59	fix(ui): add regression test for parser
+059806	2026-11-29T16:26:39	docs(config): verify checksum before write

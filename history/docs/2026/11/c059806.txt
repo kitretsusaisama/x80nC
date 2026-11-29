@@ -1,0 +1,3 @@
+2026-11-29T16:26:39 docs(config)
+docs(config): verify checksum before write
+synthetic commit 59806/60000
