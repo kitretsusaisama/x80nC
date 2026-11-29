@@ -1,1 +1,1 @@
-059779	2026-11-29T12:42:40	perf(config): guard against empty payload
+059780	2026-11-29T12:58:56	chore(store): make shutdown idempotent
