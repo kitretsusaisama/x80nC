@@ -1,1 +1,1 @@
-059799	2026-11-29T15:29:34	perf(build): remove dead branch
+059800	2026-11-29T15:33:09	refactor(cli): add compat shim
