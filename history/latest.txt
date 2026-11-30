@@ -1,1 +1,1 @@
-059826	2026-11-30T14:04:19	ci(api): pin dependency range
+059827	2026-11-30T14:27:30	refactor(ui): simplify state machine
