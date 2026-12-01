@@ -1,1 +1,1 @@
-059850	2026-12-01T17:21:33	style(ui): extract shared serializer
+059851	2026-12-01T17:42:16	docs(deps): add retry backoff to client
