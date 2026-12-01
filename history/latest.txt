@@ -1,1 +1,1 @@
-059843	2026-12-01T15:52:35	build(core): harden path normalisation
+059844	2026-12-01T16:16:10	refactor(api): tighten input validation
