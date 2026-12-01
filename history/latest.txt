@@ -1,1 +1,1 @@
-059833	2026-12-01T12:59:24	ci(ui): add timeout to outbound call
+059834	2026-12-01T13:30:43	chore(build): add retry backoff to client
