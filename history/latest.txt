@@ -1,1 +1,1 @@
-059840	2026-12-01T15:04:52	fix(core): drop deprecated option alias
+059841	2026-12-01T15:24:31	refactor(cli): tighten input validation
