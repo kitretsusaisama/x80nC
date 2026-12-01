@@ -1,1 +1,1 @@
-059831	2026-12-01T12:24:50	perf(build): add bench for sort path
+059832	2026-12-01T12:56:05	build(config): normalise unicode input
