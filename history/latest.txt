@@ -1,1 +1,1 @@
-059846	2026-12-01T16:28:21	refactor(cli): add retry backoff to client
+059847	2026-12-01T16:46:45	feat(runtime): verify checksum before write
