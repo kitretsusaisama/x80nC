@@ -1,1 +1,1 @@
-059832	2026-12-01T12:56:05	build(config): normalise unicode input
+059833	2026-12-01T12:59:24	ci(ui): add timeout to outbound call
