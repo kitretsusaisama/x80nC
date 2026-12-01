@@ -1,1 +1,1 @@
-059835	2026-12-01T13:41:55	test(docs): guard against empty payload
+059836	2026-12-01T14:05:36	build(config): verify checksum before write
