@@ -1,1 +1,1 @@
-059845	2026-12-01T16:25:01	style(docs): fix incorrect default
+059846	2026-12-01T16:28:21	refactor(cli): add retry backoff to client
