@@ -1,1 +1,1 @@
-059837	2026-12-01T14:18:49	docs(api): simplify state machine
+059838	2026-12-01T14:28:11	style(store): collapse duplicate helpers
