@@ -1,0 +1,3 @@
+2026-12-01T16:55:45 perf(cli)
+perf(cli): harden path normalisation
+synthetic commit 59848/60000
