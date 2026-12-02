@@ -1,1 +1,1 @@
-059851	2026-12-01T17:42:16	docs(deps): add retry backoff to client
+059852	2026-12-02T09:14:06	test(api): bound queue growth
