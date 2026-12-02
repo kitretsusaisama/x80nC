@@ -1,1 +1,1 @@
-059867	2026-12-02T14:13:10	ci(runtime): fix race in init order
+059868	2026-12-02T14:30:25	test(config): replace magic number with constant
