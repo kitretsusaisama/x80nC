@@ -1,1 +1,1 @@
-059866	2026-12-02T14:04:00	ci(store): add bench for sort path
+059867	2026-12-02T14:13:10	ci(runtime): fix race in init order
