@@ -1,1 +1,1 @@
-059853	2026-12-02T09:34:26	fix(build): clean up unused imports
+059854	2026-12-02T10:11:04	feat(build): add compat shim
