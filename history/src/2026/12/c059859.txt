@@ -1,0 +1,3 @@
+2026-12-02T11:37:28 feat(runtime)
+feat(runtime): verify checksum before write
+synthetic commit 59859/60000

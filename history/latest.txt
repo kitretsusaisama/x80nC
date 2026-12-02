@@ -1,1 +1,1 @@
-059858	2026-12-02T11:29:56	build(api): document error codes
+059859	2026-12-02T11:37:28	feat(runtime): verify checksum before write
