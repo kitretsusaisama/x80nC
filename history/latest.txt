@@ -1,1 +1,1 @@
-059862	2026-12-02T12:35:16	build(deps): guard against empty payload
+059863	2026-12-02T13:04:30	refactor(cli): document error codes
