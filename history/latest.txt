@@ -1,1 +1,1 @@
-059876	2026-12-02T17:36:14	chore(build): drop deprecated option alias
+059877	2026-12-02T17:37:48	feat(build): fix off-by-one in pagination
