@@ -1,1 +1,1 @@
-059869	2026-12-02T15:09:11	feat(runtime): batch writes before flush
+059870	2026-12-02T15:30:16	perf(docs): normalise unicode input
