@@ -1,0 +1,3 @@
+2026-12-02T21:00:29 perf(config)
+perf(config): normalise unicode input
+synthetic commit 59885/60000
