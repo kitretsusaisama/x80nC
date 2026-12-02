@@ -1,0 +1,3 @@
+2026-12-02T20:29:33 build(config)
+build(config): tighten input validation
+synthetic commit 59884/60000
