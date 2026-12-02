@@ -1,1 +1,1 @@
-059854	2026-12-02T10:11:04	feat(build): add compat shim
+059855	2026-12-02T10:43:01	ci(build): add bench for sort path
