@@ -1,1 +1,1 @@
-059877	2026-12-02T17:37:48	feat(build): fix off-by-one in pagination
+059878	2026-12-02T18:12:51	style(store): fix incorrect default
