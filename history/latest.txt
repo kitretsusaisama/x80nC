@@ -1,1 +1,1 @@
-059870	2026-12-02T15:30:16	perf(docs): normalise unicode input
+059871	2026-12-02T15:46:25	chore(deps): verify checksum before write
