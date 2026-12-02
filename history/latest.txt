@@ -1,1 +1,1 @@
-059860	2026-12-02T11:53:34	style(deps): make shutdown idempotent
+059861	2026-12-02T12:05:02	test(deps): batch writes before flush
