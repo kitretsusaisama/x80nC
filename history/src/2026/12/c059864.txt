@@ -1,0 +1,3 @@
+2026-12-02T13:12:23 fix(runtime)
+fix(runtime): batch writes before flush
+synthetic commit 59864/60000
