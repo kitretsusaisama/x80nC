@@ -1,1 +1,1 @@
-059861	2026-12-02T12:05:02	test(deps): batch writes before flush
+059862	2026-12-02T12:35:16	build(deps): guard against empty payload
