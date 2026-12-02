@@ -1,1 +1,1 @@
-059855	2026-12-02T10:43:01	ci(build): add bench for sort path
+059856	2026-12-02T10:59:17	chore(store): simplify state machine
