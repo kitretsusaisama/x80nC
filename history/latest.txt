@@ -1,1 +1,1 @@
-059859	2026-12-02T11:37:28	feat(runtime): verify checksum before write
+059860	2026-12-02T11:53:34	style(deps): make shutdown idempotent

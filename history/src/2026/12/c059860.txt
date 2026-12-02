@@ -1,0 +1,3 @@
+2026-12-02T11:53:34 style(deps)
+style(deps): make shutdown idempotent
+synthetic commit 59860/60000
