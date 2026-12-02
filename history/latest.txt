@@ -1,1 +1,1 @@
-059856	2026-12-02T10:59:17	chore(store): simplify state machine
+059857	2026-12-02T11:12:07	style(store): add compat shim
