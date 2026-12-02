@@ -1,1 +1,1 @@
-059871	2026-12-02T15:46:25	chore(deps): verify checksum before write
+059872	2026-12-02T15:56:04	fix(api): batch writes before flush

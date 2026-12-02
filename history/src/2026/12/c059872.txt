@@ -1,0 +1,3 @@
+2026-12-02T15:56:04 fix(api)
+fix(api): batch writes before flush
+synthetic commit 59872/60000
