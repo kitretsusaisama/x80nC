@@ -1,1 +1,1 @@
-059879	2026-12-02T18:38:19	test(api): align naming with spec
+059880	2026-12-02T19:10:48	perf(cli): batch writes before flush
