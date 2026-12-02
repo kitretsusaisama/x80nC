@@ -1,1 +1,1 @@
-059875	2026-12-02T17:20:44	refactor(api): add integration fixture
+059876	2026-12-02T17:36:14	chore(build): drop deprecated option alias
