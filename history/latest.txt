@@ -1,1 +1,1 @@
-059945	2026-12-03T18:12:14	style(api): drop deprecated option alias
+059946	2026-12-03T18:16:53	chore(config): verify checksum before write
