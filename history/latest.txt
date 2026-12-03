@@ -1,1 +1,1 @@
-059930	2026-12-03T17:05:33	refactor(api): collapse duplicate helpers
+059931	2026-12-03T17:08:05	build(core): normalise unicode input
