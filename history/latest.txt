@@ -1,1 +1,1 @@
-059905	2026-12-03T15:01:31	perf(config): make shutdown idempotent
+059906	2026-12-03T15:05:27	perf(build): shorten critical section
