@@ -1,1 +1,1 @@
-059915	2026-12-03T15:39:01	perf(deps): normalise unicode input
+059916	2026-12-03T15:41:39	build(docs): fix race in init order
