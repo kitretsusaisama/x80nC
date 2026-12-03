@@ -1,1 +1,1 @@
-059944	2026-12-03T18:06:05	style(docs): clean up unused imports
+059945	2026-12-03T18:12:14	style(api): drop deprecated option alias
