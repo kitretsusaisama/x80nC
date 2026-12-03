@@ -1,0 +1,3 @@
+2026-12-03T18:20:11 docs(store)
+docs(store): avoid double close
+synthetic commit 59948/60000

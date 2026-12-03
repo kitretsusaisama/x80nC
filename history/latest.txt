@@ -1,1 +1,1 @@
-059947	2026-12-03T18:17:38	refactor(api): replace magic number with constant
+059948	2026-12-03T18:20:11	docs(store): avoid double close
