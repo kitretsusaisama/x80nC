@@ -1,0 +1,3 @@
+2026-12-03T15:39:01 perf(deps)
+perf(deps): normalise unicode input
+synthetic commit 59915/60000
