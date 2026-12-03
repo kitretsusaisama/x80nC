@@ -1,1 +1,1 @@
-059904	2026-12-03T14:55:21	chore(deps): add regression test for parser
+059905	2026-12-03T15:01:31	perf(config): make shutdown idempotent

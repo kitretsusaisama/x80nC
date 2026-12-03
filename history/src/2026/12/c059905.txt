@@ -1,0 +1,3 @@
+2026-12-03T15:01:31 perf(config)
+perf(config): make shutdown idempotent
+synthetic commit 59905/60000
