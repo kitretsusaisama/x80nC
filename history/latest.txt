@@ -1,1 +1,1 @@
-059924	2026-12-03T16:30:07	refactor(ui): document migration steps
+059925	2026-12-03T16:34:52	style(core): reduce allocation in hot loop
