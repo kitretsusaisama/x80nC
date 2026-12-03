@@ -1,1 +1,1 @@
-059886	2026-12-03T13:24:22	chore(build): add missing null check
+059887	2026-12-03T13:28:20	build(build): add compat shim
