@@ -1,1 +1,1 @@
-059917	2026-12-03T15:49:47	test(config): make shutdown idempotent
+059918	2026-12-03T15:57:23	build(ui): align naming with spec
