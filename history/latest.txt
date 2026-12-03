@@ -1,1 +1,1 @@
-059941	2026-12-03T17:57:20	feat(deps): add regression test for parser
+059942	2026-12-03T18:02:39	chore(core): add missing null check
