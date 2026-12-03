@@ -1,0 +1,3 @@
+2026-12-03T17:27:30 ci(deps)
+ci(deps): guard against empty payload
+synthetic commit 59935/60000
