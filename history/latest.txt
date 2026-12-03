@@ -1,1 +1,1 @@
-059913	2026-12-03T15:29:05	build(runtime): replace magic number with constant
+059914	2026-12-03T15:30:40	test(docs): shorten critical section
