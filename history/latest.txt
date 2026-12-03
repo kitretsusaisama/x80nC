@@ -1,1 +1,1 @@
-059911	2026-12-03T15:17:21	ci(deps): add schema version field
+059912	2026-12-03T15:20:37	ci(ui): extract shared serializer
