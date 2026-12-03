@@ -1,1 +1,1 @@
-059895	2026-12-03T14:10:59	docs(runtime): pin dependency range
+059896	2026-12-03T14:14:29	test(runtime): add compat shim
