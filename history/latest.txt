@@ -1,1 +1,1 @@
-059897	2026-12-03T14:21:37	perf(runtime): add structured log fields
+059898	2026-12-03T14:26:03	test(runtime): harden path normalisation
