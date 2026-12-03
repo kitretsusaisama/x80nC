@@ -1,1 +1,1 @@
-059922	2026-12-03T16:19:47	refactor(config): document migration steps
+059923	2026-12-03T16:25:00	feat(api): pin dependency range
