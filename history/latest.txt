@@ -1,1 +1,1 @@
-059919	2026-12-03T16:01:41	style(docs): move constants to module
+059920	2026-12-03T16:08:55	fix(ui): shorten critical section
