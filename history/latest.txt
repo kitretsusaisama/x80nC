@@ -1,1 +1,1 @@
-059951	2026-12-03T18:35:35	fix(api): add guard for stale cursor
+059952	2026-12-03T18:38:36	ci(cli): bound queue growth
