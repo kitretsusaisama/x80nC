@@ -1,0 +1,3 @@
+2026-12-03T13:24:22 chore(build)
+chore(build): add missing null check
+synthetic commit 59886/60000
