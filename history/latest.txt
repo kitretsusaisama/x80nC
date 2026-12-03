@@ -1,1 +1,1 @@
-059889	2026-12-03T13:43:01	docs(deps): normalise unicode input
+059890	2026-12-03T13:47:11	perf(cli): document error codes
