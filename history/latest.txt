@@ -1,1 +1,1 @@
-059932	2026-12-03T17:14:01	chore(docs): fix race in init order
+059933	2026-12-03T17:20:53	ci(deps): add guard for stale cursor
