@@ -1,1 +1,1 @@
-059920	2026-12-03T16:08:55	fix(ui): shorten critical section
+059921	2026-12-03T16:12:09	chore(store): add compat shim
