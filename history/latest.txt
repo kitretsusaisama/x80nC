@@ -1,1 +1,1 @@
-059892	2026-12-03T13:55:03	test(store): harden path normalisation
+059893	2026-12-03T14:03:14	style(core): guard against empty payload
