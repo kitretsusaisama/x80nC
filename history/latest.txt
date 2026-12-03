@@ -1,1 +1,1 @@
-059949	2026-12-03T18:25:40	test(cli): extract shared serializer
+059950	2026-12-03T18:33:08	fix(store): guard against empty payload
