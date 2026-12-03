@@ -1,1 +1,1 @@
-059931	2026-12-03T17:08:05	build(core): normalise unicode input
+059932	2026-12-03T17:14:01	chore(docs): fix race in init order
