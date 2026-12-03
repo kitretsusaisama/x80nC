@@ -1,1 +1,1 @@
-059887	2026-12-03T13:28:20	build(build): add compat shim
+059888	2026-12-03T13:36:25	chore(runtime): normalise unicode input
