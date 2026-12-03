@@ -1,1 +1,1 @@
-059937	2026-12-03T17:35:10	test(runtime): add timeout to outbound call
+059938	2026-12-03T17:40:49	perf(api): reduce allocation in hot loop
