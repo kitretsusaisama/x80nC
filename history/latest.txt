@@ -1,1 +1,1 @@
-059908	2026-12-03T15:08:14	perf(cli): add compat shim
+059909	2026-12-03T15:11:43	test(api): fix race in init order
