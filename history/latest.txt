@@ -1,1 +1,1 @@
-059896	2026-12-03T14:14:29	test(runtime): add compat shim
+059897	2026-12-03T14:21:37	perf(runtime): add structured log fields
