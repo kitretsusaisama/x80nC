@@ -1,1 +1,1 @@
-059898	2026-12-03T14:26:03	test(runtime): harden path normalisation
+059899	2026-12-03T14:31:39	ci(config): move constants to module
