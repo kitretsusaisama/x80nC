@@ -1,1 +1,1 @@
-059900	2026-12-03T14:36:41	style(deps): split loader from parser
+059901	2026-12-03T14:41:39	test(core): align naming with spec
