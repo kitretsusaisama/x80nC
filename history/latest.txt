@@ -1,1 +1,1 @@
-059899	2026-12-03T14:31:39	ci(config): move constants to module
+059900	2026-12-03T14:36:41	style(deps): split loader from parser
