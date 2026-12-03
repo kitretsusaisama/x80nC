@@ -1,1 +1,1 @@
-059946	2026-12-03T18:16:53	chore(config): verify checksum before write
+059947	2026-12-03T18:17:38	refactor(api): replace magic number with constant
