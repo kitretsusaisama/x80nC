@@ -1,1 +1,1 @@
-059907	2026-12-03T15:06:12	ci(ui): normalise unicode input
+059908	2026-12-03T15:08:14	perf(cli): add compat shim
