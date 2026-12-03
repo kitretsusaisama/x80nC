@@ -1,1 +1,1 @@
-059950	2026-12-03T18:33:08	fix(store): guard against empty payload
+059951	2026-12-03T18:35:35	fix(api): add guard for stale cursor
