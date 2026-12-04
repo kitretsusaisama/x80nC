@@ -1,1 +1,1 @@
-059955	2026-12-04T13:22:11	chore(api): add timeout to outbound call
+059956	2026-12-04T14:52:25	feat(deps): shorten critical section
