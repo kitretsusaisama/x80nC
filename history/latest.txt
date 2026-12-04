@@ -1,1 +1,1 @@
-059953	2026-12-03T18:42:52	refactor(api): harden path normalisation
+059954	2026-12-04T11:25:09	ci(build): shorten critical section
