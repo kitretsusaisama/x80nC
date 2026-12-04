@@ -1,0 +1,3 @@
+2026-12-04T19:23:53 build(ui)
+build(ui): move constants to module
+synthetic commit 59959/60000

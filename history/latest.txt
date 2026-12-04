@@ -1,1 +1,1 @@
-059958	2026-12-04T16:26:44	feat(config): fix off-by-one in pagination
+059959	2026-12-04T19:23:53	build(ui): move constants to module
