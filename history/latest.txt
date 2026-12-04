@@ -1,1 +1,1 @@
-059957	2026-12-04T16:00:45	style(ui): shorten critical section
+059958	2026-12-04T16:26:44	feat(config): fix off-by-one in pagination
