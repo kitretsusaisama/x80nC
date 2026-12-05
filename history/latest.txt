@@ -1,1 +1,1 @@
-059960	2026-12-05T09:09:18	build(api): document migration steps
+059961	2026-12-05T09:42:23	style(store): split loader from parser
