@@ -1,1 +1,1 @@
-059992	2026-12-05T19:12:01	test(config): normalise unicode input
+059993	2026-12-05T19:17:31	build(store): reduce allocation in hot loop
