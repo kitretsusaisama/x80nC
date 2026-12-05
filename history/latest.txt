@@ -1,1 +1,1 @@
-059983	2026-12-05T15:35:43	chore(deps): verify checksum before write
+059984	2026-12-05T16:07:21	refactor(build): add retry backoff to client
