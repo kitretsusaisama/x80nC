@@ -1,1 +1,1 @@
-059964	2026-12-05T10:19:36	fix(runtime): replace magic number with constant
+059965	2026-12-05T10:49:01	fix(runtime): split loader from parser
