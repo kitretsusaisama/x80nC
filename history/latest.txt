@@ -1,1 +1,1 @@
-059969	2026-12-05T12:08:06	fix(deps): add schema version field
+059970	2026-12-05T12:32:38	chore(ui): move constants to module
