@@ -1,1 +1,1 @@
-059967	2026-12-05T11:08:42	chore(docs): stabilise ordering of results
+059968	2026-12-05T11:35:26	build(core): guard against empty payload
