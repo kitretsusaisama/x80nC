@@ -1,1 +1,1 @@
-059988	2026-12-05T17:46:48	chore(cli): fix off-by-one in pagination
+059989	2026-12-05T18:12:26	build(api): normalise unicode input
