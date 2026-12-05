@@ -1,1 +1,1 @@
-059966	2026-12-05T11:07:37	build(config): replace magic number with constant
+059967	2026-12-05T11:08:42	chore(docs): stabilise ordering of results
