@@ -1,1 +1,1 @@
-059990	2026-12-05T18:30:11	ci(cli): add schema version field
+059991	2026-12-05T18:48:31	fix(deps): batch writes before flush
