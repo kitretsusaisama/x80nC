@@ -1,1 +1,1 @@
-059986	2026-12-05T17:06:00	build(config): drop deprecated option alias
+059987	2026-12-05T17:37:11	refactor(store): verify checksum before write
