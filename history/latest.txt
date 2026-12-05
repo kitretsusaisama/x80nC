@@ -1,1 +1,1 @@
-059974	2026-12-05T13:22:10	refactor(docs): move constants to module
+059975	2026-12-05T13:24:15	feat(core): add timeout to outbound call
