@@ -1,1 +1,1 @@
-059977	2026-12-05T14:05:50	chore(runtime): simplify state machine
+059978	2026-12-05T14:16:13	fix(ui): add missing null check
