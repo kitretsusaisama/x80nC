@@ -1,1 +1,1 @@
-059975	2026-12-05T13:24:15	feat(core): add timeout to outbound call
+059976	2026-12-05T13:56:21	docs(api): guard against empty payload
