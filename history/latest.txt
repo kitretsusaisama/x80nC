@@ -1,1 +1,1 @@
-059991	2026-12-05T18:48:31	fix(deps): batch writes before flush
+059992	2026-12-05T19:12:01	test(config): normalise unicode input
