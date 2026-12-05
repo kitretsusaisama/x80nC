@@ -1,1 +1,1 @@
-059985	2026-12-05T16:36:31	fix(config): normalise unicode input
+059986	2026-12-05T17:06:00	build(config): drop deprecated option alias
