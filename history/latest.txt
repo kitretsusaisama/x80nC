@@ -1,1 +1,1 @@
-059982	2026-12-05T15:34:58	build(api): pin dependency range
+059983	2026-12-05T15:35:43	chore(deps): verify checksum before write
