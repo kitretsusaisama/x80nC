@@ -1,1 +1,1 @@
-059968	2026-12-05T11:35:26	build(core): guard against empty payload
+059969	2026-12-05T12:08:06	fix(deps): add schema version field
