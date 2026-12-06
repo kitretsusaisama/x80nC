@@ -1,1 +1,1 @@
-059995	2026-12-06T09:54:29	fix(ui): reduce allocation in hot loop
+059996	2026-12-06T10:53:27	feat(deps): tighten input validation
