@@ -1,0 +1,41 @@
+{
+    "tool": {
+        "name": "generate-history",
+        "version": "2.0.0",
+        "engine": "fast-import",
+        "dry_run": true
+    },
+    "repository": "<repo>",
+    "branch": "main",
+    "base_commit": "",
+    "new_tip": "",
+    "config": {
+        "total_commits": 36000,
+        "seed": 20240101,
+        "start": "2021-12-07T00:00:00",
+        "end": "2026-12-06T23:59:59",
+        "timezone": "Asia/Kolkata"
+    },
+    "plan_stats": {
+        "days_in_window": 1826,
+        "days_populated": 1826,
+        "zero_days": 0,
+        "total_commits": 36000,
+        "floor": 3,
+        "ceiling": 90,
+        "min_per_day": 3,
+        "max_per_day": 78,
+        "mean_per_day": 19.72,
+        "weekday_mean": 23.4,
+        "weekend_mean": 10.2,
+        "burst_days": 40,
+        "months_covered": 61,
+        "seed": 20240101
+    },
+    "result": {
+        "status": "dry-run",
+        "published": "pending"
+    },
+    "generated_at": "2026-12-07T00:00:00Z",
+    "note": "Synthetic timestamps, deterministic seed, day-complete coverage."
+}
