@@ -1,5 +1,5 @@
 {
-  "total_commits": 36000,
+  "total_commits": 60000,
   "repository": ".",
   "branch": "",
   "start_date": "2021-12-07T00:00:00",
@@ -8,8 +8,8 @@
   "seed": 20240101,
   "coverage": {
     "mode": "daily",
-    "min_per_day": 3,
-    "max_per_day": 90,
+    "min_per_day": 6,
+    "max_per_day": 89,
     "weekend_factor": 0.35,
     "burst_days": 40,
     "burst_multiplier": 4.0

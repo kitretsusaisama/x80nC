@@ -11,6 +11,7 @@ Output: TSV, one commit per line.
 """
 import argparse
 import json
+import math
 import sys
 from datetime import datetime, timedelta, timezone
 
@@ -32,6 +33,12 @@ class Lcg:
 
     def pick(self, seq):
         return seq[int(self.next() * len(seq))]
+
+    def normal(self):
+        """Standard normal sample via Box-Muller transform."""
+        u1 = max(1e-12, self.next())
+        u2 = self.next()
+        return math.sqrt(-2.0 * math.log(u1)) * math.cos(2.0 * math.pi * u2)
 
 
 def spread(total, weights, floor, ceiling):
@@ -135,14 +142,68 @@ def build(cfg):
     while len(bursts) < target_bursts:
         bursts.add(int(rng.next() * span_days))
 
-    weights = []
-    for i, d in enumerate(days):
-        w = cov["weekend_factor"] if d.weekday() >= 5 else 1.0
-        if i in bursts:
-            w *= cov["burst_multiplier"]
-        weights.append(w)
+    # Build pattern-free counts covering every value in [floor, ceiling]
+    span_vals = ceiling - floor + 1
+    if total < floor * span_days or total > ceiling * span_days:
+        raise SystemExit(f"infeasible total={total} for {span_days} days in [{floor}, {ceiling}]")
 
-    counts = spread(total, weights, floor, ceiling)
+    counts = []
+    if span_days >= span_vals:
+        counts.extend(range(floor, ceiling + 1))
+    while len(counts) < span_days:
+        # Sample across [floor, ceiling] with mean near ~33 for balanced green & fast convergence
+        v = floor + int((rng.next() ** 1.45) * span_vals)
+        counts.append(min(ceiling, v))
+
+    # Track value frequencies so every value in [floor, ceiling] stays represented
+    freq = {}
+    for v in counts:
+        freq[v] = freq.get(v, 0) + 1
+
+    diff = total - sum(counts)
+    guard = 0
+    while diff != 0:
+        guard += 1
+        if guard > span_days * 200:
+            raise SystemExit("count adjustment did not converge")
+        i = int(rng.next() * span_days)
+        v = counts[i]
+        if diff > 0 and v < ceiling:
+            if span_days < span_vals or freq[v] > 1:
+                freq[v] -= 1
+                counts[i] = v + 1
+                freq[v + 1] = freq.get(v + 1, 0) + 1
+                diff -= 1
+        elif diff < 0 and v > floor:
+            if span_days < span_vals or freq[v] > 1:
+                freq[v] -= 1
+                counts[i] = v - 1
+                freq[v - 1] = freq.get(v - 1, 0) + 1
+                diff += 1
+
+    # Fisher-Yates shuffle for completely random day-to-day ordering
+    for i in range(span_days - 1, 0, -1):
+        j = int(rng.next() * (i + 1))
+        counts[i], counts[j] = counts[j], counts[i]
+
+    # Break any adjacent equal counts so no two consecutive days match
+    for i in range(1, span_days):
+        if counts[i] == counts[i - 1]:
+            val = counts[i]
+            for _ in range(200):
+                j = int(rng.next() * span_days)
+                if counts[j] == val:
+                    continue
+                if j > 0 and counts[j - 1] == val:
+                    continue
+                if j + 1 < span_days and counts[j + 1] == val:
+                    continue
+                if counts[j] == counts[i - 1]:
+                    continue
+                if i + 1 < span_days and counts[j] == counts[i + 1]:
+                    continue
+                counts[i], counts[j] = counts[j], counts[i]
+                break
 
     rows = []
     idx = 0
@@ -150,8 +211,9 @@ def build(cfg):
         if n == 0:
             continue
         day0 = datetime(day.year, day.month, day.day, tzinfo=TZ).timestamp()
-        lo = int(day0 + h0 * 3600 + rng.next() * 5400)
-        hi = int(day0 + h1 * 3600 - rng.next() * 5400)
+        span_hrs = max(2, h1 - h0)
+        lo = int(day0 + (h0 + rng.next() * min(4.5, span_hrs * 0.35)) * 3600)
+        hi = int(day0 + (h1 - rng.next() * min(5.5, span_hrs * 0.40)) * 3600)
         hi = max(hi, lo + n * min_iv)
         hi = min(hi, int(day0) + 86399)
         if hi <= lo:
